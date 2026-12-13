@@ -94,7 +94,14 @@ def apply_results(args):
         report.extend(r["report"])
         e = dict(e)
         kept_local = [f for f in e.get("formats", []) if f["type"] in ("xlsx", "docx")]
-        e["formats"] = r["formats"] + kept_local
+        merged, seen = [], set()
+        for f in r["formats"] + kept_local:
+            key = (f["type"], f["url"])
+            if key in seen:
+                continue
+            seen.add(key)
+            merged.append(f)
+        e["formats"] = merged
         if not r["pageOk"]:
             e.pop("page", None)
         if r["badFormats"]:

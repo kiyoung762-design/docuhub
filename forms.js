@@ -13684,13 +13684,6 @@ window.DOCUHUB_FORMS = [
    "size": 38684,
    "filename": "내용증명.docx",
    "label": "DOCX"
-  },
-  {
-   "type": "docx",
-   "url": "forms/내용증명.docx",
-   "size": 38684,
-   "filename": "내용증명.docx",
-   "label": "DOCX"
   }
  ],
  "type": "free"
@@ -13719,13 +13712,6 @@ window.DOCUHUB_FORMS = [
    "size": 38854,
    "filename": "위임장.docx",
    "label": "DOCX"
-  },
-  {
-   "type": "docx",
-   "url": "forms/위임장.docx",
-   "size": 38854,
-   "filename": "위임장.docx",
-   "label": "DOCX"
   }
  ],
  "type": "free"
@@ -13747,13 +13733,6 @@ window.DOCUHUB_FORMS = [
  ],
  "note": "성명·소속·직위·입사일·담당업무·용도. 회사 직인과 대표자 서명란 포함.",
  "formats": [
-  {
-   "type": "docx",
-   "url": "forms/재직증명서.docx",
-   "size": 38639,
-   "filename": "재직증명서.docx",
-   "label": "DOCX"
-  },
   {
    "type": "docx",
    "url": "forms/재직증명서.docx",
@@ -13788,13 +13767,6 @@ window.DOCUHUB_FORMS = [
    "size": 38804,
    "filename": "사직서.docx",
    "label": "DOCX"
-  },
-  {
-   "type": "docx",
-   "url": "forms/사직서.docx",
-   "size": 38804,
-   "filename": "사직서.docx",
-   "label": "DOCX"
   }
  ],
  "type": "free"
@@ -13823,13 +13795,6 @@ window.DOCUHUB_FORMS = [
    "size": 39816,
    "filename": "사업계획서-개요.docx",
    "label": "DOCX"
-  },
-  {
-   "type": "docx",
-   "url": "forms/사업계획서-개요.docx",
-   "size": 39816,
-   "filename": "사업계획서-개요.docx",
-   "label": "DOCX"
   }
  ],
  "type": "free"
@@ -13852,13 +13817,6 @@ window.DOCUHUB_FORMS = [
  ],
  "note": "금액·변제기일·이자·특약과 보증인란. 금액이 크면 공증을 함께 알아보세요.",
  "formats": [
-  {
-   "type": "docx",
-   "url": "forms/차용증.docx",
-   "size": 38840,
-   "filename": "차용증.docx",
-   "label": "DOCX"
-  },
   {
    "type": "docx",
    "url": "forms/차용증.docx",
