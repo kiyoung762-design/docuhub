@@ -129,7 +129,7 @@ def build_quote(path):
     wb = Workbook()
     ws = wb.active
     ws.title = "견적서"
-    widths = {"A": 9, "B": 24, "C": 14, "D": 8, "E": 11, "F": 14, "G": 10, "H": 16}
+    widths = {"A": 9, "B": 24, "C": 13, "D": 13, "E": 11, "F": 14, "G": 10, "H": 16}
     for col, w in widths.items():
         ws.column_dimensions[col].width = w
     page_setup(ws)
