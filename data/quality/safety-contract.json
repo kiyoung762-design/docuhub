@@ -1,0 +1,38 @@
+{
+ "id": "safety-contract",
+ "name": "안전·보건관리 업무계약서",
+ "metrics": {
+  "cells": 63,
+  "merges": 75,
+  "hangul": 648,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9323,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "safety-contract",
+  "name": "안전·보건관리 업무계약서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/safety-contract.xlsx"
+ },
+ "src": {
+  "cells": 63,
+  "merges": 71,
+  "hangul": 648,
+  "grid": 540,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   15
+  ],
+  "snapErr": 0
+ }
+}

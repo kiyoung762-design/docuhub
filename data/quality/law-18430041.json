@@ -1,0 +1,38 @@
+{
+ "id": "law-18430041",
+ "name": "전기설비 공사계획 신고서",
+ "metrics": {
+  "cells": 34,
+  "merges": 44,
+  "hangul": 536,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8512,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18430041",
+  "name": "전기설비 공사계획 신고서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18430041.xlsx"
+ },
+ "src": {
+  "cells": 34,
+  "merges": 44,
+  "hangul": 536,
+  "grid": 408,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   17
+  ],
+  "snapErr": 0
+ }
+}

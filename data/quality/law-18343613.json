@@ -1,0 +1,41 @@
+{
+ "id": "law-18343613",
+ "name": "관세 등 납세증명서",
+ "metrics": {
+  "cells": 47,
+  "merges": 64,
+  "hangul": 484,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9861,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18343613",
+  "name": "관세 등 납세증명서",
+  "cat": "관세·무역",
+  "nestedTables": 1,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18343613.xlsx"
+ },
+ "src": {
+  "cells": 47,
+  "merges": 63,
+  "hangul": 484,
+  "grid": 427,
+  "tables": 2,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   7,
+   13
+  ],
+  "snapErr": 0
+ }
+}

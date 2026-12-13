@@ -1,0 +1,41 @@
+{
+ "id": "law-17897249",
+ "name": "건설공사 기성실적증명 신청서",
+ "metrics": {
+  "cells": 81,
+  "merges": 106,
+  "hangul": 1638,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 14084,
+  "risks": [
+   "중첩표 10줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-17897249",
+  "name": "건설공사 기성실적증명 신청서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 10,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-17897249.xlsx"
+ },
+ "src": {
+  "cells": 78,
+  "merges": 97,
+  "hangul": 1638,
+  "grid": 1210,
+  "tables": 2,
+  "nested": 10,
+  "vertical": 0,
+  "colset": [
+   1,
+   43
+  ],
+  "snapErr": 0
+ }
+}

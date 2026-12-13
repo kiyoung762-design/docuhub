@@ -1,0 +1,38 @@
+{
+ "id": "law-18177011",
+ "name": "노인주거복지시설 설치신고서",
+ "metrics": {
+  "cells": 44,
+  "merges": 44,
+  "hangul": 677,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8691,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18177011",
+  "name": "노인주거복지시설 설치신고서",
+  "cat": "복지·사회서비스",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18177011.xlsx"
+ },
+ "src": {
+  "cells": 44,
+  "merges": 44,
+  "hangul": 677,
+  "grid": 351,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   13
+  ],
+  "snapErr": 0
+ }
+}

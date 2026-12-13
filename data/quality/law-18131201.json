@@ -1,0 +1,41 @@
+{
+ "id": "law-18131201",
+ "name": "아세안 원산지증명서 서식",
+ "metrics": {
+  "cells": 27,
+  "merges": 25,
+  "hangul": 1234,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9520,
+  "risks": [
+   "중첩표 4줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18131201",
+  "name": "아세안 원산지증명서 서식",
+  "cat": "관세·무역",
+  "nestedTables": 4,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18131201.xlsx"
+ },
+ "src": {
+  "cells": 22,
+  "merges": 19,
+  "hangul": 1234,
+  "grid": 96,
+  "tables": 2,
+  "nested": 4,
+  "vertical": 0,
+  "colset": [
+   2,
+   8
+  ],
+  "snapErr": 0
+ }
+}

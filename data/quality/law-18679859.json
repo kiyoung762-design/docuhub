@@ -1,0 +1,38 @@
+{
+ "id": "law-18679859",
+ "name": "공사 개요서",
+ "metrics": {
+  "cells": 36,
+  "merges": 52,
+  "hangul": 157,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7473,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18679859",
+  "name": "공사 개요서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18679859.xlsx"
+ },
+ "src": {
+  "cells": 36,
+  "merges": 52,
+  "hangul": 157,
+  "grid": 286,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   13
+  ],
+  "snapErr": 0
+ }
+}

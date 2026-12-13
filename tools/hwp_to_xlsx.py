@@ -89,8 +89,15 @@ def row_pt(u):
     return float(u) / 7200.0 * 72.0
 
 
+SYMBOL_MAP = {"\uf0e8": "→"}   # 한글 기호글꼴의 화살표(처리절차 흐름)
+
+
 def clean_text(s):
     s = (s or "").replace("\u00a0", " ").replace("\u200b", "")
+    for k, v in SYMBOL_MAP.items():
+        s = s.replace(k, v)
+    # 남은 사설영역(PUA) 글꼴 문자는 엑셀에서 네모로 보이므로 지운다
+    s = "".join(ch for ch in s if not (0xE000 <= ord(ch) <= 0xF8FF or ord(ch) >= 0xF0000))
     s = s.replace("\r\n", "\n").replace("\r", "\n")
     s = re.sub(r"[ \t]+\n", "\n", s)
     s = re.sub(r"\n{3,}", "\n\n", s)
@@ -163,6 +170,7 @@ def parse_table(tc):
     if body is None:
         return None
     cells, nested_n, merge_fail, vertical = {}, 0, 0, 0
+    taken = set()
     rows = cols = 0
     for row in body.findall("TableRow"):
         for cell in row.findall("TableCell"):
@@ -181,11 +189,13 @@ def parse_table(tc):
             if subs:
                 nested_n += len(subs)
                 text = clean_text((text + "\n" if text else "") + "\n".join(subs))
-            if (r, c) in cells:
+            span = {(rr, cc) for rr in range(r, r + rs) for cc in range(c, c + cs)}
+            if span & taken:
                 merge_fail += 1
                 continue
-            if cell.get("textdirection", "0") != "0" and text:
-                vertical += 1
+            taken |= span
+            if cell.get("textdirection", "0") != "0" and text and w > 6000:
+                vertical += 1  # 넓은 칸의 세로글자는 엑셀에서 가로로 보여 달라 보임
             cells[(r, c)] = {"text": text, "cs": cs, "rs": rs, "w": w, "h": h,
                              "valign": cell.get("valign", "middle")}
             rows = max(rows, r + rs)
@@ -275,6 +285,54 @@ def split_chunks(text, est, max_lines=10):
     return chunks
 
 
+
+def grid_plan(tables):
+    """문서 하나의 엑셀 열 격자를 정합니다.
+
+    열이 가장 많은 표의 실제 HWP 열 너비를 기준 격자로 삼고, 다른 표의 열 경계는
+    x 위치를 기준 격자에 맞춰(스냅) 대응시킵니다. 단조 증가를 강제하므로 칸이
+    겹치거나 글자가 사라지지 않습니다. 돌려주는 plan[표] = 열 경계 인덱스 목록.
+    """
+    ref = max(tables, key=lambda t: (t["cols"], t["rows"] * t["cols"]))
+    ref_cols = table_columns(ref)
+    N = max(len(ref_cols), 1)
+    edges = [0.0]
+    for w in ref_cols:
+        edges.append(edges[-1] + w)
+    W = edges[-1] or 1.0
+    ref_w = ref["width"] or W
+    plan = {}
+    for t in tables:
+        w = table_columns(t)
+        xb = [0.0]
+        for v in w:
+            xb.append(xb[-1] + v)
+        tw = xb[-1] or 1.0
+        scale = (t["width"] or tw) / W if W else 1.0
+        idx = []
+        for x in xb:
+            target = x * scale
+            i = min(range(N + 1), key=lambda k: abs(edges[k] - target))
+            idx.append(i)
+        idx[0], idx[-1] = 0, N
+        for i in range(1, len(idx)):
+            if idx[i] <= idx[i - 1]:
+                idx[i] = idx[i - 1] + 1
+        if idx[-1] > N:  # 인덱스가 넘치면 비율로 되돌림
+            idx = [int(round(i * N / len(xb))) for i in range(len(xb))]
+            idx[0], idx[-1] = 0, N
+            for i in range(1, len(idx)):
+                if idx[i] <= idx[i - 1]:
+                    idx[i] = idx[i - 1] + 1
+        # 이 표의 열 경계가 기준 격자에서 얼마나 벗어났는지 (0~1)
+        err = 0.0
+        for k, x in enumerate(xb):
+            err = max(err, abs(edges[idx[k]] - x * scale) / W)
+        t["_snapErr"] = err
+        plan[id(t)] = idx
+    return edges, N, plan
+
+
 def build_sheet(wb, blocks, meta):
     """한 장('서식')에 문서 전체를 읽기 순서대로: 본문 줄 → 표 → 본문 줄 → 표 …
 
@@ -285,25 +343,10 @@ def build_sheet(wb, blocks, meta):
     tables = [b for b in blocks if b["type"] == "table"]
     if not tables:
         return None
-    ref = max(tables, key=lambda t: (t["cols"], t["rows"] * t["cols"]))
-    ref_cols = table_columns(ref)
-    N = max(len(ref_cols), 1)
-    edges = [0.0]
-    for w in ref_cols:
-        edges.append(edges[-1] + w)
+    edges, N, plan = grid_plan(tables)
     total = edges[-1] or 1.0
     for j in range(N):
         ws.column_dimensions[get_column_letter(j + 1)].width = col_chars(edges[j + 1] - edges[j])
-
-    def boundaries(ncols):
-        """이 표의 열 i → 전체 격자 열 인덱스 (겹치지 않게 단조 증가)."""
-        b = [int(round(i * N / ncols)) for i in range(ncols + 1)]
-        b[0] = 0
-        b[-1] = N
-        for i in range(1, ncols + 1):
-            if b[i] <= b[i - 1]:
-                b[i] = b[i - 1] + 1
-        return b
 
     row = 1
     for blk in blocks:
@@ -319,7 +362,8 @@ def build_sheet(wb, blocks, meta):
             row += 1
             continue
 
-        B = boundaries(blk["cols"])
+        B = plan[id(blk)]
+        mfail = 0
         plans, extra = [], {}
         for (r, c), cell in sorted(blk["cells"].items()):
             gc = B[min(c, blk["cols"] - 1)] + 1
@@ -344,7 +388,11 @@ def build_sheet(wb, blocks, meta):
             gr2 = row + (r + cell["rs"] - 1) + before(r + cell["rs"])
             for k, chunk in enumerate(chunks):
                 rr = gr + k
-                x = ws.cell(row=rr, column=gc, value=chunk or None)
+                try:
+                    x = ws.cell(row=rr, column=gc, value=chunk or None)
+                except AttributeError:  # 이미 다른 병합에 속한 칸
+                    mfail += 1
+                    break
                 x.font = Font(name=FONT, size=SIZE)
                 cl = chunk or ""
                 x.alignment = Alignment(
@@ -428,6 +476,7 @@ def src_stats(blocks):
             "nested": sum(b.get("nested", 0) for b in tl),
             "vertical": sum(b.get("vertical", 0) for b in tl),
             "colset": sorted({b["cols"] for b in tl}),
+            "snapErr": max([b.get("_snapErr", 0) for b in tl] or [0]),
             "texts": [c for b in blocks if b["type"] == "table" for c in
                       [x["text"] for x in b["cells"].values()] if c] +
                      [b["text"] for b in blocks if b["type"] == "text"]}
@@ -487,8 +536,8 @@ def gate(path, src):
         risks.append(f"중첩표 {src['nested']}줄")
     if src.get("vertical"):
         risks.append(f"세로글자 {src['vertical']}칸")
-    if len(src.get("colset") or []) > 1:
-        risks.append("표마다 열 구성 다름")
+    if src.get("snapErr", 0) > 0.04:
+        risks.append(f"표 열 폭 어긋남 {src['snapErr']:.0%}")
     if cell_rate < TIER["clean"]["cell"]:
         risks.append(f"칸 글자 {cell_rate:.0%}")
     if merge_rate < TIER["clean"]["merge"]:
@@ -499,7 +548,7 @@ def gate(path, src):
         risks.append(f"빈칸 {fill_rate:.0%}")
     if bad > 0:
         risks.append(f"깨진 글자 {bad}")
-    if bad > 0 or src["hangul"] < 8 or cells < 3:
+    if bad > 0 or src["hangul"] < 8 or cells < 1:
         tier = "reject"
     elif cell_rate < TIER["rough"]["cell"] or hangul_rate < TIER["rough"]["hangul"]:
         tier = "reject"

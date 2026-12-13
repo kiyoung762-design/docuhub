@@ -1,0 +1,41 @@
+{
+ "id": "law-18131205",
+ "name": "인도 원산지증명서 서식",
+ "metrics": {
+  "cells": 25,
+  "merges": 22,
+  "hangul": 896,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8699,
+  "risks": [
+   "중첩표 4줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18131205",
+  "name": "인도 원산지증명서 서식",
+  "cat": "관세·무역",
+  "nestedTables": 4,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18131205.xlsx"
+ },
+ "src": {
+  "cells": 21,
+  "merges": 16,
+  "hangul": 896,
+  "grid": 74,
+  "tables": 2,
+  "nested": 4,
+  "vertical": 0,
+  "colset": [
+   1,
+   6
+  ],
+  "snapErr": 0
+ }
+}

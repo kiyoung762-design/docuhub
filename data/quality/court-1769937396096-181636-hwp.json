@@ -1,0 +1,38 @@
+{
+ "id": "court-1769937396096-181636-hwp",
+ "name": "채권압류 및 추심명령 신청서",
+ "metrics": {
+  "cells": 132,
+  "merges": 51,
+  "hangul": 3939,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 11794,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "court-1769937396096-181636-hwp",
+  "name": "채권압류 및 추심명령 신청서",
+  "cat": "법원·채권",
+  "nestedTables": 0,
+  "tableCount": 18,
+  "file": "forms/xlsx/court-1769937396096-181636-hwp.xlsx"
+ },
+ "src": {
+  "cells": 68,
+  "merges": 0,
+  "hangul": 3939,
+  "grid": 18,
+  "tables": 18,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1
+  ],
+  "snapErr": 0
+ }
+}

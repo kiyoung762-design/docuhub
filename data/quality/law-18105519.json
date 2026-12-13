@@ -1,0 +1,39 @@
+{
+ "id": "law-18105519",
+ "name": "주민등록신고서",
+ "metrics": {
+  "cells": 49,
+  "merges": 81,
+  "hangul": 1389,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 11003,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18105519",
+  "name": "주민등록신고서",
+  "cat": "민원·증명",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18105519.xlsx"
+ },
+ "src": {
+  "cells": 46,
+  "merges": 78,
+  "hangul": 1389,
+  "grid": 614,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   4,
+   18
+  ],
+  "snapErr": 0
+ }
+}

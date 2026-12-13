@@ -1,0 +1,43 @@
+{
+ "id": "ftc-it",
+ "name": "정보통신공사업종 표준하도급계약서",
+ "metrics": {
+  "cells": 903,
+  "merges": 929,
+  "hangul": 46347,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 68768,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "ftc-it",
+  "name": "정보통신공사업종 표준하도급계약서",
+  "cat": "계약·하도급",
+  "nestedTables": 0,
+  "tableCount": 19,
+  "file": "forms/xlsx/ftc-it.xlsx"
+ },
+ "src": {
+  "cells": 903,
+  "merges": 32,
+  "hangul": 46347,
+  "grid": 266,
+  "tables": 19,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9
+  ],
+  "snapErr": 0
+ }
+}

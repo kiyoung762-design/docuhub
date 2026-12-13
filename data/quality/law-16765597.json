@@ -1,0 +1,39 @@
+{
+ "id": "law-16765597",
+ "name": "인감(변경)신고서",
+ "metrics": {
+  "cells": 61,
+  "merges": 82,
+  "hangul": 1273,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10740,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-16765597",
+  "name": "인감(변경)신고서",
+  "cat": "민원·증명",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-16765597.xlsx"
+ },
+ "src": {
+  "cells": 59,
+  "merges": 77,
+  "hangul": 1273,
+  "grid": 564,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   12,
+   14
+  ],
+  "snapErr": 0
+ }
+}

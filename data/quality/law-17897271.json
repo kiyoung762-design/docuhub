@@ -1,0 +1,38 @@
+{
+ "id": "law-17897271",
+ "name": "재하도급 승낙통보서",
+ "metrics": {
+  "cells": 22,
+  "merges": 11,
+  "hangul": 380,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 6669,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-17897271",
+  "name": "재하도급 승낙통보서",
+  "cat": "계약·하도급",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-17897271.xlsx"
+ },
+ "src": {
+  "cells": 22,
+  "merges": 11,
+  "hangul": 380,
+  "grid": 51,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   3
+  ],
+  "snapErr": 0
+ }
+}

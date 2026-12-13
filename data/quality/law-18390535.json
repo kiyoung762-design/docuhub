@@ -1,0 +1,38 @@
+{
+ "id": "law-18390535",
+ "name": "가축인공수정사 면허신청서",
+ "metrics": {
+  "cells": 27,
+  "merges": 34,
+  "hangul": 311,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7634,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18390535",
+  "name": "가축인공수정사 면허신청서",
+  "cat": "농림·수산·식품",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18390535.xlsx"
+ },
+ "src": {
+  "cells": 27,
+  "merges": 34,
+  "hangul": 311,
+  "grid": 294,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   14
+  ],
+  "snapErr": 0
+ }
+}

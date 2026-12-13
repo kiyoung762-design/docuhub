@@ -1,0 +1,38 @@
+{
+ "id": "law-17414605",
+ "name": "장기등이식대기자 등록신청서",
+ "metrics": {
+  "cells": 26,
+  "merges": 30,
+  "hangul": 301,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7247,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-17414605",
+  "name": "장기등이식대기자 등록신청서",
+  "cat": "보건·의료",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-17414605.xlsx"
+ },
+ "src": {
+  "cells": 26,
+  "merges": 26,
+  "hangul": 301,
+  "grid": 144,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   9
+  ],
+  "snapErr": 0
+ }
+}

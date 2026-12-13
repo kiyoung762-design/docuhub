@@ -1,0 +1,38 @@
+{
+ "id": "law-18560457",
+ "name": "소방공사감리자 지정신고서",
+ "metrics": {
+  "cells": 57,
+  "merges": 111,
+  "hangul": 655,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10450,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18560457",
+  "name": "소방공사감리자 지정신고서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18560457.xlsx"
+ },
+ "src": {
+  "cells": 57,
+  "merges": 111,
+  "hangul": 655,
+  "grid": 767,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   13
+  ],
+  "snapErr": 0
+ }
+}

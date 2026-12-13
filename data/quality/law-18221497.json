@@ -1,0 +1,39 @@
+{
+ "id": "law-18221497",
+ "name": "농업경영체 변경등록신청서",
+ "metrics": {
+  "cells": 89,
+  "merges": 87,
+  "hangul": 2771,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 12441,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18221497",
+  "name": "농업경영체 변경등록신청서",
+  "cat": "농림·수산·식품",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18221497.xlsx"
+ },
+ "src": {
+  "cells": 86,
+  "merges": 81,
+  "hangul": 2771,
+  "grid": 597,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   9,
+   11
+  ],
+  "snapErr": 0
+ }
+}

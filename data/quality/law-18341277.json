@@ -1,0 +1,38 @@
+{
+ "id": "law-18341277",
+ "name": "부설주차장 설치의무 면제신청서",
+ "metrics": {
+  "cells": 46,
+  "merges": 70,
+  "hangul": 441,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8452,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18341277",
+  "name": "부설주차장 설치의무 면제신청서",
+  "cat": "교통·자동차·물류",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18341277.xlsx"
+ },
+ "src": {
+  "cells": 46,
+  "merges": 70,
+  "hangul": 441,
+  "grid": 340,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   10
+  ],
+  "snapErr": 0
+ }
+}

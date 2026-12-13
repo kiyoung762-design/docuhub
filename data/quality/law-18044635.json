@@ -1,0 +1,39 @@
+{
+ "id": "law-18044635",
+ "name": "부동산임대공급가액명세서",
+ "metrics": {
+  "cells": 31,
+  "merges": 42,
+  "hangul": 828,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8996,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18044635",
+  "name": "부동산임대공급가액명세서",
+  "cat": "세무·사업자",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18044635.xlsx"
+ },
+ "src": {
+  "cells": 31,
+  "merges": 36,
+  "hangul": 828,
+  "grid": 310,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1,
+   16
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "bid-reg-cert",
+ "name": "경쟁입찰참가자격등록증",
+ "metrics": {
+  "cells": 26,
+  "merges": 18,
+  "hangul": 301,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7019,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "bid-reg-cert",
+  "name": "경쟁입찰참가자격등록증",
+  "cat": "조달·국가계약",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/bid-reg-cert.xlsx"
+ },
+ "src": {
+  "cells": 26,
+  "merges": 18,
+  "hangul": 301,
+  "grid": 105,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   7
+  ],
+  "snapErr": 0
+ }
+}

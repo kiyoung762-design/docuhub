@@ -1,0 +1,39 @@
+{
+ "id": "law-18578351",
+ "name": "소음도 검사 신청서",
+ "metrics": {
+  "cells": 52,
+  "merges": 82,
+  "hangul": 502,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9831,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18578351",
+  "name": "소음도 검사 신청서",
+  "cat": "환경·에너지",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18578351.xlsx"
+ },
+ "src": {
+  "cells": 52,
+  "merges": 77,
+  "hangul": 502,
+  "grid": 595,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   10,
+   15
+  ],
+  "snapErr": 0
+ }
+}

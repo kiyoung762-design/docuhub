@@ -1,0 +1,40 @@
+{
+ "id": "court-1670304837871-143357-hwp",
+ "name": "지급명령신청서 표준양식 (구상금)",
+ "metrics": {
+  "cells": 15,
+  "merges": 1,
+  "hangul": 653,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7097,
+  "risks": [
+   "중첩표 8줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "court-1670304837871-143357-hwp",
+  "name": "지급명령신청서 표준양식 (구상금)",
+  "cat": "법원·채권",
+  "nestedTables": 8,
+  "tableCount": 1,
+  "file": "forms/xlsx/court-1670304837871-143357-hwp.xlsx"
+ },
+ "src": {
+  "cells": 15,
+  "merges": 0,
+  "hangul": 653,
+  "grid": 15,
+  "tables": 1,
+  "nested": 8,
+  "vertical": 0,
+  "colset": [
+   1
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "id": "withholding-receipt",
+ "name": "근로소득 원천징수영수증",
+ "metrics": {
+  "cells": 1536,
+  "merges": 3681,
+  "hangul": 23833,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 248143,
+  "risks": [
+   "중첩표 84줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "withholding-receipt",
+  "name": "근로소득 원천징수영수증",
+  "cat": "세무·사업자",
+  "nestedTables": 84,
+  "tableCount": 28,
+  "file": "forms/xlsx/withholding-receipt.xlsx"
+ },
+ "src": {
+  "cells": 1492,
+  "merges": 2685,
+  "hangul": 23833,
+  "grid": 19531,
+  "tables": 28,
+  "nested": 84,
+  "vertical": 0,
+  "colset": [
+   2,
+   3,
+   8,
+   9,
+   12,
+   14,
+   15,
+   16,
+   17,
+   19,
+   20,
+   23,
+   25,
+   26,
+   29,
+   35,
+   49,
+   88
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "law-17831953",
+ "name": "장기요양인정 신청서",
+ "metrics": {
+  "cells": 73,
+  "merges": 64,
+  "hangul": 2128,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 11157,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-17831953",
+  "name": "장기요양인정 신청서",
+  "cat": "복지·사회서비스",
+  "nestedTables": 0,
+  "tableCount": 3,
+  "file": "forms/xlsx/law-17831953.xlsx"
+ },
+ "src": {
+  "cells": 68,
+  "merges": 56,
+  "hangul": 2128,
+  "grid": 357,
+  "tables": 3,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   6,
+   9
+  ],
+  "snapErr": 0
+ }
+}

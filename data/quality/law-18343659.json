@@ -1,0 +1,38 @@
+{
+ "id": "law-18343659",
+ "name": "용역거래 정상가격 산출방법 신고서",
+ "metrics": {
+  "cells": 29,
+  "merges": 36,
+  "hangul": 165,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7114,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18343659",
+  "name": "용역거래 정상가격 산출방법 신고서",
+  "cat": "관세·무역",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18343659.xlsx"
+ },
+ "src": {
+  "cells": 29,
+  "merges": 36,
+  "hangul": 165,
+  "grid": 200,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   10
+  ],
+  "snapErr": 0
+ }
+}

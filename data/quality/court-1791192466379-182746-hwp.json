@@ -1,0 +1,40 @@
+{
+ "id": "court-1791192466379-182746-hwp",
+ "name": "민사 소장",
+ "metrics": {
+  "cells": 57,
+  "merges": 51,
+  "hangul": 1027,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8436,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "court-1791192466379-182746-hwp",
+  "name": "민사 소장",
+  "cat": "법원·채권",
+  "nestedTables": 0,
+  "tableCount": 6,
+  "file": "forms/xlsx/court-1791192466379-182746-hwp.xlsx"
+ },
+ "src": {
+  "cells": 57,
+  "merges": 3,
+  "hangul": 1027,
+  "grid": 21,
+  "tables": 6,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1,
+   2,
+   4
+  ],
+  "snapErr": 0
+ }
+}

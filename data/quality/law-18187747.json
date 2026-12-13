@@ -1,0 +1,40 @@
+{
+ "id": "law-18187747",
+ "name": "수산가공식품 원산지인증 신청서",
+ "metrics": {
+  "cells": 56,
+  "merges": 63,
+  "hangul": 646,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9099,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18187747",
+  "name": "수산가공식품 원산지인증 신청서",
+  "cat": "농림·수산·식품",
+  "nestedTables": 1,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18187747.xlsx"
+ },
+ "src": {
+  "cells": 56,
+  "merges": 63,
+  "hangul": 646,
+  "grid": 525,
+  "tables": 1,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   15
+  ],
+  "snapErr": 0
+ }
+}

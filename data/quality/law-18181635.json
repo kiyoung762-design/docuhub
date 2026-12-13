@@ -1,0 +1,40 @@
+{
+ "id": "law-18181635",
+ "name": "건강기능식품 영업신고서",
+ "metrics": {
+  "cells": 44,
+  "merges": 54,
+  "hangul": 1401,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10185,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18181635",
+  "name": "건강기능식품 영업신고서",
+  "cat": "농림·수산·식품",
+  "nestedTables": 1,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18181635.xlsx"
+ },
+ "src": {
+  "cells": 44,
+  "merges": 52,
+  "hangul": 1401,
+  "grid": 551,
+  "tables": 1,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   19
+  ],
+  "snapErr": 0
+ }
+}

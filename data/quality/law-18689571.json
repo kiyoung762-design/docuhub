@@ -1,0 +1,40 @@
+{
+ "id": "law-18689571",
+ "name": "야생생물 포획·채취 허가 신청서",
+ "metrics": {
+  "cells": 28,
+  "merges": 43,
+  "hangul": 557,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8230,
+  "risks": [
+   "중첩표 2줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18689571",
+  "name": "야생생물 포획·채취 허가 신청서",
+  "cat": "환경·에너지",
+  "nestedTables": 2,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18689571.xlsx"
+ },
+ "src": {
+  "cells": 28,
+  "merges": 43,
+  "hangul": 557,
+  "grid": 360,
+  "tables": 1,
+  "nested": 2,
+  "vertical": 0,
+  "colset": [
+   15
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "law-18502531",
+ "name": "취득세·등록면허세 납부확인서",
+ "metrics": {
+  "cells": 6,
+  "merges": 5,
+  "hangul": 188,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 6193,
+  "risks": [
+   "중첩표 15줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18502531",
+  "name": "취득세·등록면허세 납부확인서",
+  "cat": "세무·사업자",
+  "nestedTables": 15,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18502531.xlsx"
+ },
+ "src": {
+  "cells": 6,
+  "merges": 5,
+  "hangul": 188,
+  "grid": 12,
+  "tables": 1,
+  "nested": 15,
+  "vertical": 0,
+  "colset": [
+   2
+  ],
+  "snapErr": 0
+ }
+}

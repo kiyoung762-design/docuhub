@@ -1,0 +1,41 @@
+{
+ "id": "law-17981267",
+ "name": "국민연금 반환일시금·사망일시금 지급 청구서",
+ "metrics": {
+  "cells": 92,
+  "merges": 128,
+  "hangul": 1769,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 16148,
+  "risks": [
+   "중첩표 12줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-17981267",
+  "name": "국민연금 반환일시금·사망일시금 지급 청구서",
+  "cat": "4대보험",
+  "nestedTables": 12,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-17981267.xlsx"
+ },
+ "src": {
+  "cells": 92,
+  "merges": 126,
+  "hangul": 1769,
+  "grid": 1781,
+  "tables": 2,
+  "nested": 12,
+  "vertical": 0,
+  "colset": [
+   3,
+   38
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "law-18482129",
+ "name": "건강보험 체납보험료 분할납부 신청서",
+ "metrics": {
+  "cells": 89,
+  "merges": 198,
+  "hangul": 873,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 13114,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18482129",
+  "name": "건강보험 체납보험료 분할납부 신청서",
+  "cat": "4대보험",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18482129.xlsx"
+ },
+ "src": {
+  "cells": 89,
+  "merges": 181,
+  "hangul": 873,
+  "grid": 1018,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   7,
+   22
+  ],
+  "snapErr": 0
+ }
+}

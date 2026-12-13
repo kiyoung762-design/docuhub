@@ -1,0 +1,39 @@
+{
+ "id": "law-18684421",
+ "name": "공공도서관 등록·변경등록 신청서",
+ "metrics": {
+  "cells": 56,
+  "merges": 63,
+  "hangul": 631,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9115,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18684421",
+  "name": "공공도서관 등록·변경등록 신청서",
+  "cat": "문화·관광·체육",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18684421.xlsx"
+ },
+ "src": {
+  "cells": 56,
+  "merges": 59,
+  "hangul": 631,
+  "grid": 503,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   13,
+   15
+  ],
+  "snapErr": 0
+ }
+}

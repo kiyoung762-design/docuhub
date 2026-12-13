@@ -1,0 +1,41 @@
+{
+ "id": "law-18522801",
+ "name": "농지의 타용도일시사용 허가신청서",
+ "metrics": {
+  "cells": 53,
+  "merges": 127,
+  "hangul": 783,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10513,
+  "risks": [
+   "중첩표 7줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18522801",
+  "name": "농지의 타용도일시사용 허가신청서",
+  "cat": "농림·수산·식품",
+  "nestedTables": 7,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18522801.xlsx"
+ },
+ "src": {
+  "cells": 53,
+  "merges": 75,
+  "hangul": 783,
+  "grid": 555,
+  "tables": 2,
+  "nested": 7,
+  "vertical": 0,
+  "colset": [
+   9,
+   15
+  ],
+  "snapErr": 0
+ }
+}

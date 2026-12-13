@@ -1,0 +1,42 @@
+{
+ "id": "law-18497099",
+ "name": "장애인 고용부담금·고용장려금 신고서",
+ "metrics": {
+  "cells": 168,
+  "merges": 352,
+  "hangul": 5650,
+  "bad": 0,
+  "cellRate": 0.9935,
+  "mergeRate": 1.0,
+  "hangulRate": 0.986,
+  "fillRate": 1.0,
+  "recall": 0.995,
+  "size": 28736,
+  "risks": [
+   "중첩표 6줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18497099",
+  "name": "장애인 고용부담금·고용장려금 신고서",
+  "cat": "복지·사회서비스",
+  "nestedTables": 6,
+  "tableCount": 3,
+  "file": "forms/xlsx/law-18497099.xlsx"
+ },
+ "src": {
+  "cells": 153,
+  "merges": 324,
+  "hangul": 5728,
+  "grid": 3418,
+  "tables": 3,
+  "nested": 6,
+  "vertical": 0,
+  "colset": [
+   1,
+   3,
+   53
+  ],
+  "snapErr": 0
+ }
+}

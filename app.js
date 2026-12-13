@@ -219,11 +219,13 @@
       ? ' download="' + escapeHtml(fmt.filename || '') + '"'
       : ' target="_blank" rel="noopener"';
     var title = (fmt.filename ? fmt.filename + ' 내려받기' : '원본 내려받기');
-    if (fmt.type === 'xlsx') title = '엑셀 편집본(참고) 내려받기 — 제출은 HWP·PDF 원본';
+    if (fmt.type === 'xlsx') title = (fmt.label && fmt.label.indexOf('참고') >= 0
+      ? '엑셀 참고본 내려받기 — 서체·여백이 원본과 다릅니다. 제출은 HWP·PDF 원본'
+      : '엑셀 편집본 내려받기 — 표 구조를 그대로 옮겼습니다. 제출은 HWP·PDF 원본');
     var style = st.cls ? '' : 'background:' + st.bg + ';color:' + (st.fg || '#fff') + ';';
     return '<a href="' + escapeHtml(url) + '"' + attrs + ' style="' + style + '"' +
       ' class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl ' + st.cls + ' text-[11.5px] sm:text-xs font-extrabold shadow-sm transition active:scale-95" title="' + escapeHtml(title) + '">' +
-      '<i class="fa-solid ' + st.icon + ' text-[10px]"></i>' + escapeHtml(st.label) +
+      '<i class="fa-solid ' + st.icon + ' text-[10px]"></i>' + escapeHtml(fmt.label || st.label) +
       (fmt.size ? '<span style="opacity:.72" class="font-bold">' + kb(fmt.size) + '</span>' : '') + '</a>';
   }
 
@@ -479,7 +481,7 @@
   function card(f) {
     var isFree = f.type === 'free';
     var t = theme(f.cat);
-    var formats = (f.formats || []).filter(function (x) { return isFree || x.type !== 'xlsx'; }).slice().sort(function (a, b) {
+    var formats = (f.formats || []).slice().sort(function (a, b) {
       var order = { pdf: 0, hwp: 1, xlsx: 2, docx: 3 };
       return (order[a.type] == null ? 9 : order[a.type]) - (order[b.type] == null ? 9 : order[b.type]);
     }).map(fileBtn).join('');
@@ -489,7 +491,7 @@
         '<i class="fa-solid fa-arrow-up-right-from-square text-[9px] text-[#c0ac8a]"></i>' + escapeHtml(pageLabel) + '</a>'
       : '';
     var hasHwp = (f.formats || []).some(function (x) { return x.type === 'hwp'; });
-    var hasXlsx = isFree ? (f.formats || []).some(function (x) { return x.type === 'xlsx'; }) : false;
+    var hasXlsx = (f.formats || []).some(function (x) { return x.type === 'xlsx'; });
     var head = isFree
       ? '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-extrabold" style="background:#fff0ea;color:#b3401c;border:1.5px solid #ffc0ad">' +
         '<i class="fa-solid fa-pen-ruler text-[9px]"></i>자유 양식 · 참고용</span>'
@@ -509,6 +511,12 @@
       (hasHwp && !hasXlsx ? '<p class="text-[10.5px] text-[#a6926f]">엑셀판은 아직 없어요 · 필요하면 요청해 주세요</p>' : '') +
       (hasHwp && !hasXlsx ? '<div>' + requestBtn(f, 'excel') + '</div>' : '') +
 
+      (hasXlsx && !isFree && f.xlsxTier === 'rough'
+        ? '<p class="text-[10.5px] text-[#a6926f] leading-snug"><i class="fa-solid fa-circle-info mr-1"></i>참고용 변환본이에요 — 서체·여백이 원본과 달라요</p>'
+        : '') +
+      (hasXlsx && !isFree && f.xlsxTier !== 'rough'
+        ? '<p class="text-[10.5px] text-[#a6926f] leading-snug"><i class="fa-solid fa-circle-check text-[#12b8a6] mr-1"></i>표 구조·한글 검증 통과 — 제출은 HWP·PDF 원본</p>'
+        : '') +
       (isFree ? '<div class="pt-1">' + requestBtn(f, 'free') + '</div>' : '') +
       '</article>';
   }

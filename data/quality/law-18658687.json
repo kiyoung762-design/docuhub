@@ -1,0 +1,39 @@
+{
+ "id": "law-18658687",
+ "name": "예방접종 후 이상반응 발생신고서",
+ "metrics": {
+  "cells": 72,
+  "merges": 104,
+  "hangul": 1888,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 13443,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18658687",
+  "name": "예방접종 후 이상반응 발생신고서",
+  "cat": "보건·의료",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18658687.xlsx"
+ },
+ "src": {
+  "cells": 72,
+  "merges": 102,
+  "hangul": 1888,
+  "grid": 836,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   2,
+   20
+  ],
+  "snapErr": 0
+ }
+}

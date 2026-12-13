@@ -1,0 +1,39 @@
+{
+ "id": "law-18275199",
+ "name": "4대보험 사업장 탈퇴·소멸신고서",
+ "metrics": {
+  "cells": 96,
+  "merges": 113,
+  "hangul": 1580,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 12730,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18275199",
+  "name": "4대보험 사업장 탈퇴·소멸신고서",
+  "cat": "4대보험",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18275199.xlsx"
+ },
+ "src": {
+  "cells": 96,
+  "merges": 105,
+  "hangul": 1580,
+  "grid": 974,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   15,
+   17
+  ],
+  "snapErr": 0
+ }
+}

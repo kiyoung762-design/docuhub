@@ -1,0 +1,38 @@
+{
+ "id": "law-16618229",
+ "name": "건설근로자 퇴직공제 가입 신청서",
+ "metrics": {
+  "cells": 56,
+  "merges": 73,
+  "hangul": 529,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9348,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-16618229",
+  "name": "건설근로자 퇴직공제 가입 신청서",
+  "cat": "4대보험",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-16618229.xlsx"
+ },
+ "src": {
+  "cells": 56,
+  "merges": 73,
+  "hangul": 529,
+  "grid": 589,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   19
+  ],
+  "snapErr": 0
+ }
+}

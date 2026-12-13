@@ -1,0 +1,38 @@
+{
+ "id": "law-18284281",
+ "name": "의료급여기관 선택 사실 통보서",
+ "metrics": {
+  "cells": 21,
+  "merges": 25,
+  "hangul": 336,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 6950,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18284281",
+  "name": "의료급여기관 선택 사실 통보서",
+  "cat": "보건·의료",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18284281.xlsx"
+ },
+ "src": {
+  "cells": 21,
+  "merges": 22,
+  "hangul": 336,
+  "grid": 104,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   8
+  ],
+  "snapErr": 0
+ }
+}

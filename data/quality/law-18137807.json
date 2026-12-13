@@ -1,0 +1,39 @@
+{
+ "id": "law-18137807",
+ "name": "특허취소신청서·실용신안등록취소신청서",
+ "metrics": {
+  "cells": 66,
+  "merges": 79,
+  "hangul": 3029,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 12606,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18137807",
+  "name": "특허취소신청서·실용신안등록취소신청서",
+  "cat": "특허·지식재산",
+  "nestedTables": 0,
+  "tableCount": 3,
+  "file": "forms/xlsx/law-18137807.xlsx"
+ },
+ "src": {
+  "cells": 55,
+  "merges": 55,
+  "hangul": 3029,
+  "grid": 441,
+  "tables": 3,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1,
+   13
+  ],
+  "snapErr": 0
+ }
+}

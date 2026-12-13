@@ -1,0 +1,39 @@
+{
+ "id": "law-18443255",
+ "name": "식품 영업 신고서",
+ "metrics": {
+  "cells": 88,
+  "merges": 97,
+  "hangul": 3416,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 13644,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18443255",
+  "name": "식품 영업 신고서",
+  "cat": "농림·수산·식품",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18443255.xlsx"
+ },
+ "src": {
+  "cells": 88,
+  "merges": 82,
+  "hangul": 3416,
+  "grid": 809,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   15,
+   17
+  ],
+  "snapErr": 0
+ }
+}

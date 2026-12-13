@@ -1,0 +1,40 @@
+{
+ "id": "law-18343615",
+ "name": "수출·반송 신고서",
+ "metrics": {
+  "cells": 96,
+  "merges": 173,
+  "hangul": 2573,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 15681,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18343615",
+  "name": "수출·반송 신고서",
+  "cat": "관세·무역",
+  "nestedTables": 0,
+  "tableCount": 3,
+  "file": "forms/xlsx/law-18343615.xlsx"
+ },
+ "src": {
+  "cells": 88,
+  "merges": 147,
+  "hangul": 2573,
+  "grid": 944,
+  "tables": 3,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1,
+   10,
+   25
+  ],
+  "snapErr": 0
+ }
+}

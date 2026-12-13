@@ -1,0 +1,38 @@
+{
+ "id": "law-18698219",
+ "name": "수출식물 검역신청서",
+ "metrics": {
+  "cells": 66,
+  "merges": 119,
+  "hangul": 523,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 13112,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18698219",
+  "name": "수출식물 검역신청서",
+  "cat": "농림·수산·식품",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18698219.xlsx"
+ },
+ "src": {
+  "cells": 66,
+  "merges": 119,
+  "hangul": 523,
+  "grid": 1560,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   39
+  ],
+  "snapErr": 0
+ }
+}

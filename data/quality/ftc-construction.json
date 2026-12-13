@@ -1,0 +1,43 @@
+{
+ "id": "ftc-construction",
+ "name": "건설업종 표준하도급계약서",
+ "metrics": {
+  "cells": 898,
+  "merges": 922,
+  "hangul": 46170,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 68745,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "ftc-construction",
+  "name": "건설업종 표준하도급계약서",
+  "cat": "계약·하도급",
+  "nestedTables": 0,
+  "tableCount": 21,
+  "file": "forms/xlsx/ftc-construction.xlsx"
+ },
+ "src": {
+  "cells": 898,
+  "merges": 32,
+  "hangul": 46170,
+  "grid": 278,
+  "tables": 21,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9
+  ],
+  "snapErr": 0
+ }
+}

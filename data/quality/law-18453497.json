@@ -1,0 +1,39 @@
+{
+ "id": "law-18453497",
+ "name": "미지급 아동수당 지급 청구서",
+ "metrics": {
+  "cells": 62,
+  "merges": 108,
+  "hangul": 882,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10668,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18453497",
+  "name": "미지급 아동수당 지급 청구서",
+  "cat": "복지·사회서비스",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18453497.xlsx"
+ },
+ "src": {
+  "cells": 62,
+  "merges": 105,
+  "hangul": 882,
+  "grid": 664,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   12,
+   16
+  ],
+  "snapErr": 0
+ }
+}

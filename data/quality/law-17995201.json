@@ -1,0 +1,39 @@
+{
+ "id": "law-17995201",
+ "name": "감리보고서",
+ "metrics": {
+  "cells": 238,
+  "merges": 262,
+  "hangul": 2519,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 16863,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-17995201",
+  "name": "감리보고서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 0,
+  "tableCount": 3,
+  "file": "forms/xlsx/law-17995201.xlsx"
+ },
+ "src": {
+  "cells": 238,
+  "merges": 174,
+  "hangul": 2519,
+  "grid": 1086,
+  "tables": 3,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   6,
+   18
+  ],
+  "snapErr": 0
+ }
+}

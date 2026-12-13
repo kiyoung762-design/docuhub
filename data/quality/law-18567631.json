@@ -1,0 +1,41 @@
+{
+ "id": "law-18567631",
+ "name": "임대사업자 등록신청서",
+ "metrics": {
+  "cells": 203,
+  "merges": 313,
+  "hangul": 4778,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 21203,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18567631",
+  "name": "임대사업자 등록신청서",
+  "cat": "부동산·임대차",
+  "nestedTables": 0,
+  "tableCount": 4,
+  "file": "forms/xlsx/law-18567631.xlsx"
+ },
+ "src": {
+  "cells": 203,
+  "merges": 246,
+  "hangul": 4778,
+  "grid": 1402,
+  "tables": 4,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   5,
+   12,
+   17,
+   19
+  ],
+  "snapErr": 0
+ }
+}

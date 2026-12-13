@@ -1,0 +1,38 @@
+{
+ "id": "law-18430039",
+ "name": "전기설비 공사계획 인가 신청서",
+ "metrics": {
+  "cells": 39,
+  "merges": 51,
+  "hangul": 528,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8778,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18430039",
+  "name": "전기설비 공사계획 인가 신청서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18430039.xlsx"
+ },
+ "src": {
+  "cells": 39,
+  "merges": 51,
+  "hangul": 528,
+  "grid": 468,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   18
+  ],
+  "snapErr": 0
+ }
+}

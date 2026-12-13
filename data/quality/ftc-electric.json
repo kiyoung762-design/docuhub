@@ -1,0 +1,43 @@
+{
+ "id": "ftc-electric",
+ "name": "전기공사업종 표준하도급계약서",
+ "metrics": {
+  "cells": 891,
+  "merges": 916,
+  "hangul": 46126,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 68867,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "ftc-electric",
+  "name": "전기공사업종 표준하도급계약서",
+  "cat": "계약·하도급",
+  "nestedTables": 0,
+  "tableCount": 20,
+  "file": "forms/xlsx/ftc-electric.xlsx"
+ },
+ "src": {
+  "cells": 891,
+  "merges": 32,
+  "hangul": 46126,
+  "grid": 268,
+  "tables": 20,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "law-18497035",
+ "name": "장애인 보조공학기기·장비 지원 신청서",
+ "metrics": {
+  "cells": 57,
+  "merges": 71,
+  "hangul": 918,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10392,
+  "risks": [
+   "중첩표 2줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18497035",
+  "name": "장애인 보조공학기기·장비 지원 신청서",
+  "cat": "복지·사회서비스",
+  "nestedTables": 2,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18497035.xlsx"
+ },
+ "src": {
+  "cells": 57,
+  "merges": 67,
+  "hangul": 918,
+  "grid": 784,
+  "tables": 2,
+  "nested": 2,
+  "vertical": 0,
+  "colset": [
+   1,
+   23
+  ],
+  "snapErr": 0
+ }
+}

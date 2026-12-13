@@ -1,0 +1,41 @@
+{
+ "id": "law-18194829",
+ "name": "상표등록출원서",
+ "metrics": {
+  "cells": 87,
+  "merges": 81,
+  "hangul": 8863,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 18511,
+  "risks": [
+   "중첩표 13줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18194829",
+  "name": "상표등록출원서",
+  "cat": "특허·지식재산",
+  "nestedTables": 13,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18194829.xlsx"
+ },
+ "src": {
+  "cells": 42,
+  "merges": 35,
+  "hangul": 8863,
+  "grid": 132,
+  "tables": 2,
+  "nested": 13,
+  "vertical": 0,
+  "colset": [
+   3,
+   9
+  ],
+  "snapErr": 0
+ }
+}

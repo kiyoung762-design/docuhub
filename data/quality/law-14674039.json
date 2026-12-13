@@ -1,0 +1,39 @@
+{
+ "id": "law-14674039",
+ "name": "퇴직연금규약 신고서",
+ "metrics": {
+  "cells": 45,
+  "merges": 85,
+  "hangul": 1108,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9723,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-14674039",
+  "name": "퇴직연금규약 신고서",
+  "cat": "인사·노무",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-14674039.xlsx"
+ },
+ "src": {
+  "cells": 45,
+  "merges": 70,
+  "hangul": 1108,
+  "grid": 391,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   8,
+   11
+  ],
+  "snapErr": 0
+ }
+}

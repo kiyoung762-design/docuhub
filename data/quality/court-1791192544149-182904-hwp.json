@@ -1,0 +1,39 @@
+{
+ "id": "court-1791192544149-182904-hwp",
+ "name": "민사 조정신청서",
+ "metrics": {
+  "cells": 40,
+  "merges": 36,
+  "hangul": 591,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7257,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "court-1791192544149-182904-hwp",
+  "name": "민사 조정신청서",
+  "cat": "법원·채권",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/court-1791192544149-182904-hwp.xlsx"
+ },
+ "src": {
+  "cells": 40,
+  "merges": 1,
+  "hangul": 591,
+  "grid": 9,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1,
+   4
+  ],
+  "snapErr": 0
+ }
+}

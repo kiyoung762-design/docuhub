@@ -1,0 +1,51 @@
+{
+ "id": "law-18045797",
+ "name": "상속세 과세표준신고 및 자진납부계산서",
+ "metrics": {
+  "cells": 537,
+  "merges": 1395,
+  "hangul": 10253,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 67835,
+  "risks": [
+   "중첩표 45줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18045797",
+  "name": "상속세 과세표준신고 및 자진납부계산서",
+  "cat": "세무·사업자",
+  "nestedTables": 45,
+  "tableCount": 17,
+  "file": "forms/xlsx/law-18045797.xlsx"
+ },
+ "src": {
+  "cells": 525,
+  "merges": 1032,
+  "hangul": 10253,
+  "grid": 6288,
+  "tables": 17,
+  "nested": 45,
+  "vertical": 0,
+  "colset": [
+   1,
+   6,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14,
+   19,
+   21,
+   29,
+   31
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "law-18024271",
+ "name": "미납국세 등 열람신청서 (주택·상가 임차)",
+ "metrics": {
+  "cells": 50,
+  "merges": 92,
+  "hangul": 773,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10214,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18024271",
+  "name": "미납국세 등 열람신청서 (주택·상가 임차)",
+  "cat": "부동산·임대차",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18024271.xlsx"
+ },
+ "src": {
+  "cells": 50,
+  "merges": 82,
+  "hangul": 773,
+  "grid": 657,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   13,
+   16
+  ],
+  "snapErr": 0
+ }
+}

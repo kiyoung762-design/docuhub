@@ -1,0 +1,38 @@
+{
+ "id": "law-17796693",
+ "name": "환경영향평가 대상사업 착공·준공 통보서",
+ "metrics": {
+  "cells": 30,
+  "merges": 31,
+  "hangul": 210,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7223,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-17796693",
+  "name": "환경영향평가 대상사업 착공·준공 통보서",
+  "cat": "환경·에너지",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-17796693.xlsx"
+ },
+ "src": {
+  "cells": 30,
+  "merges": 31,
+  "hangul": 210,
+  "grid": 200,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   8
+  ],
+  "snapErr": 0
+ }
+}

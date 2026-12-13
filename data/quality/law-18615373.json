@@ -1,0 +1,40 @@
+{
+ "id": "law-18615373",
+ "name": "토양정화업 등록신청서",
+ "metrics": {
+  "cells": 40,
+  "merges": 55,
+  "hangul": 582,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9635,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18615373",
+  "name": "토양정화업 등록신청서",
+  "cat": "환경·에너지",
+  "nestedTables": 1,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18615373.xlsx"
+ },
+ "src": {
+  "cells": 40,
+  "merges": 55,
+  "hangul": 582,
+  "grid": 754,
+  "tables": 1,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   26
+  ],
+  "snapErr": 0
+ }
+}

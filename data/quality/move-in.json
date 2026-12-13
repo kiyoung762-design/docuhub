@@ -1,0 +1,38 @@
+{
+ "id": "move-in",
+ "name": "전입신고서",
+ "metrics": {
+  "cells": 32,
+  "merges": 29,
+  "hangul": 1327,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9174,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "move-in",
+  "name": "전입신고서",
+  "cat": "민원·증명",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/move-in.xlsx"
+ },
+ "src": {
+  "cells": 32,
+  "merges": 29,
+  "hangul": 1327,
+  "grid": 200,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   10
+  ],
+  "snapErr": 0
+ }
+}

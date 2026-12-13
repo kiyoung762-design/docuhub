@@ -1,0 +1,42 @@
+{
+ "id": "law-18161431",
+ "name": "소득자별 근로소득 원천징수부",
+ "metrics": {
+  "cells": 438,
+  "merges": 1269,
+  "hangul": 1886,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 48972,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18161431",
+  "name": "소득자별 근로소득 원천징수부",
+  "cat": "세무·사업자",
+  "nestedTables": 0,
+  "tableCount": 6,
+  "file": "forms/xlsx/law-18161431.xlsx"
+ },
+ "src": {
+  "cells": 438,
+  "merges": 902,
+  "hangul": 1886,
+  "grid": 5647,
+  "tables": 6,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   15,
+   28,
+   31,
+   33,
+   60
+  ],
+  "snapErr": 0
+ }
+}

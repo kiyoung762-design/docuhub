@@ -1,0 +1,40 @@
+{
+ "id": "law-18570485",
+ "name": "저작권 등록증",
+ "metrics": {
+  "cells": 3,
+  "merges": 0,
+  "hangul": 115,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 5750,
+  "risks": [
+   "중첩표 13줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18570485",
+  "name": "저작권 등록증",
+  "cat": "문화·관광·체육",
+  "nestedTables": 13,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18570485.xlsx"
+ },
+ "src": {
+  "cells": 3,
+  "merges": 0,
+  "hangul": 115,
+  "grid": 3,
+  "tables": 1,
+  "nested": 13,
+  "vertical": 0,
+  "colset": [
+   1
+  ],
+  "snapErr": 0
+ }
+}

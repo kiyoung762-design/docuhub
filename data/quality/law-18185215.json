@@ -1,0 +1,38 @@
+{
+ "id": "law-18185215",
+ "name": "상가건물 임대차 현황서",
+ "metrics": {
+  "cells": 40,
+  "merges": 65,
+  "hangul": 272,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7973,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18185215",
+  "name": "상가건물 임대차 현황서",
+  "cat": "부동산·임대차",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18185215.xlsx"
+ },
+ "src": {
+  "cells": 40,
+  "merges": 46,
+  "hangul": 272,
+  "grid": 280,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   10
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "ftc-machine",
+ "name": "기계(기타 기계장비)업종 표준하도급계약서",
+ "metrics": {
+  "cells": 751,
+  "merges": 780,
+  "hangul": 37309,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 57608,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "ftc-machine",
+  "name": "기계(기타 기계장비)업종 표준하도급계약서",
+  "cat": "계약·하도급",
+  "nestedTables": 0,
+  "tableCount": 19,
+  "file": "forms/xlsx/ftc-machine.xlsx"
+ },
+ "src": {
+  "cells": 751,
+  "merges": 36,
+  "hangul": 37309,
+  "grid": 261,
+  "tables": 19,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "law-18343627",
+ "name": "종교용품 등 관세 면제 신청 자료",
+ "metrics": {
+  "cells": 15,
+  "merges": 13,
+  "hangul": 90,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 6542,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18343627",
+  "name": "종교용품 등 관세 면제 신청 자료",
+  "cat": "관세·무역",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18343627.xlsx"
+ },
+ "src": {
+  "cells": 15,
+  "merges": 13,
+  "hangul": 90,
+  "grid": 150,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   5
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "law-18479369",
+ "name": "육아휴직·육아기 근로시간단축 급여 신청서",
+ "metrics": {
+  "cells": 119,
+  "merges": 190,
+  "hangul": 4414,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 17987,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18479369",
+  "name": "육아휴직·육아기 근로시간단축 급여 신청서",
+  "cat": "4대보험",
+  "nestedTables": 0,
+  "tableCount": 3,
+  "file": "forms/xlsx/law-18479369.xlsx"
+ },
+ "src": {
+  "cells": 114,
+  "merges": 161,
+  "hangul": 4414,
+  "grid": 1116,
+  "tables": 3,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   3,
+   12,
+   18
+  ],
+  "snapErr": 0
+ }
+}

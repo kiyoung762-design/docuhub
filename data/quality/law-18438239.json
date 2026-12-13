@@ -1,0 +1,41 @@
+{
+ "id": "law-18438239",
+ "name": "신용카드등 소득공제신청서",
+ "metrics": {
+  "cells": 72,
+  "merges": 116,
+  "hangul": 2172,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 13568,
+  "risks": [
+   "중첩표 4줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18438239",
+  "name": "신용카드등 소득공제신청서",
+  "cat": "세무·사업자",
+  "nestedTables": 4,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18438239.xlsx"
+ },
+ "src": {
+  "cells": 66,
+  "merges": 104,
+  "hangul": 2172,
+  "grid": 895,
+  "tables": 2,
+  "nested": 4,
+  "vertical": 0,
+  "colset": [
+   1,
+   33
+  ],
+  "snapErr": 0
+ }
+}

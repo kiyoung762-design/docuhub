@@ -1,0 +1,38 @@
+{
+ "id": "law-18611317",
+ "name": "어린이집 폐지·휴지·재개 신고서",
+ "metrics": {
+  "cells": 42,
+  "merges": 54,
+  "hangul": 434,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9084,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18611317",
+  "name": "어린이집 폐지·휴지·재개 신고서",
+  "cat": "교육·학교",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18611317.xlsx"
+ },
+ "src": {
+  "cells": 42,
+  "merges": 54,
+  "hangul": 434,
+  "grid": 650,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   25
+  ],
+  "snapErr": 0
+ }
+}

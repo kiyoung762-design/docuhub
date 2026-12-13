@@ -1,0 +1,40 @@
+{
+ "id": "law-18687505",
+ "name": "한부모가족증명서",
+ "metrics": {
+  "cells": 3,
+  "merges": 0,
+  "hangul": 153,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 5848,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18687505",
+  "name": "한부모가족증명서",
+  "cat": "복지·사회서비스",
+  "nestedTables": 1,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18687505.xlsx"
+ },
+ "src": {
+  "cells": 3,
+  "merges": 0,
+  "hangul": 153,
+  "grid": 3,
+  "tables": 1,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   1
+  ],
+  "snapErr": 0
+ }
+}

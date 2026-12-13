@@ -1,0 +1,40 @@
+{
+ "id": "law-18482059",
+ "name": "건강보험증 발급·변경 신청서",
+ "metrics": {
+  "cells": 52,
+  "merges": 79,
+  "hangul": 909,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9777,
+  "risks": [
+   "중첩표 2줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18482059",
+  "name": "건강보험증 발급·변경 신청서",
+  "cat": "4대보험",
+  "nestedTables": 2,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18482059.xlsx"
+ },
+ "src": {
+  "cells": 52,
+  "merges": 79,
+  "hangul": 909,
+  "grid": 504,
+  "tables": 2,
+  "nested": 2,
+  "vertical": 0,
+  "colset": [
+   14
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "biz-reg",
+ "name": "사업자등록 신청서 (개인사업자)",
+ "metrics": {
+  "cells": 521,
+  "merges": 783,
+  "hangul": 4687,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 38421,
+  "risks": [
+   "중첩표 2줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "biz-reg",
+  "name": "사업자등록 신청서 (개인사업자)",
+  "cat": "세무·사업자",
+  "nestedTables": 2,
+  "tableCount": 7,
+  "file": "forms/xlsx/biz-reg.xlsx"
+ },
+ "src": {
+  "cells": 519,
+  "merges": 613,
+  "hangul": 4687,
+  "grid": 3236,
+  "tables": 7,
+  "nested": 2,
+  "vertical": 0,
+  "colset": [
+   7,
+   8,
+   12,
+   15,
+   18,
+   35
+  ],
+  "snapErr": 0
+ }
+}

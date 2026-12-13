@@ -1,0 +1,38 @@
+{
+ "id": "law-17649087",
+ "name": "유해화학물질관리자 선임·해임 신고서",
+ "metrics": {
+  "cells": 31,
+  "merges": 34,
+  "hangul": 272,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7666,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-17649087",
+  "name": "유해화학물질관리자 선임·해임 신고서",
+  "cat": "환경·에너지",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-17649087.xlsx"
+ },
+ "src": {
+  "cells": 31,
+  "merges": 33,
+  "hangul": 272,
+  "grid": 264,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   12
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "work-rules-standard",
+ "name": "표준취업규칙 (2025년 개정)",
+ "metrics": {
+  "cells": 698,
+  "merges": 778,
+  "hangul": 78059,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 118114,
+  "risks": [
+   "중첩표 35줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "work-rules-standard",
+  "name": "표준취업규칙 (2025년 개정)",
+  "cat": "인사·노무",
+  "nestedTables": 35,
+  "tableCount": 22,
+  "file": "forms/xlsx/work-rules-standard.xlsx"
+ },
+ "src": {
+  "cells": 692,
+  "merges": 100,
+  "hangul": 78059,
+  "grid": 1004,
+  "tables": 22,
+  "nested": 35,
+  "vertical": 0,
+  "colset": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10
+  ],
+  "snapErr": 0
+ }
+}

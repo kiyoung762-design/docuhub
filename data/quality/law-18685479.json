@@ -1,0 +1,44 @@
+{
+ "id": "law-18685479",
+ "name": "의료기관 개설신고서",
+ "metrics": {
+  "cells": 376,
+  "merges": 513,
+  "hangul": 3008,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 28883,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18685479",
+  "name": "의료기관 개설신고서",
+  "cat": "보건·의료",
+  "nestedTables": 1,
+  "tableCount": 5,
+  "file": "forms/xlsx/law-18685479.xlsx"
+ },
+ "src": {
+  "cells": 376,
+  "merges": 457,
+  "hangul": 3008,
+  "grid": 3223,
+  "tables": 5,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   3,
+   9,
+   23,
+   35,
+   37
+  ],
+  "snapErr": 0
+ }
+}

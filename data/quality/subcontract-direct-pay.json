@@ -1,0 +1,40 @@
+{
+ "id": "subcontract-direct-pay",
+ "name": "하도급대금 직접지급 합의서",
+ "metrics": {
+  "cells": 7,
+  "merges": 1,
+  "hangul": 568,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 6588,
+  "risks": [
+   "중첩표 11줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "subcontract-direct-pay",
+  "name": "하도급대금 직접지급 합의서",
+  "cat": "계약·하도급",
+  "nestedTables": 11,
+  "tableCount": 1,
+  "file": "forms/xlsx/subcontract-direct-pay.xlsx"
+ },
+ "src": {
+  "cells": 4,
+  "merges": 0,
+  "hangul": 568,
+  "grid": 4,
+  "tables": 1,
+  "nested": 11,
+  "vertical": 0,
+  "colset": [
+   1
+  ],
+  "snapErr": 0
+ }
+}

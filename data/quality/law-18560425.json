@@ -1,0 +1,38 @@
+{
+ "id": "law-18560425",
+ "name": "소방시설업 등록사항 변경신고서",
+ "metrics": {
+  "cells": 56,
+  "merges": 150,
+  "hangul": 876,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 11458,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18560425",
+  "name": "소방시설업 등록사항 변경신고서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18560425.xlsx"
+ },
+ "src": {
+  "cells": 56,
+  "merges": 150,
+  "hangul": 876,
+  "grid": 990,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   18
+  ],
+  "snapErr": 0
+ }
+}

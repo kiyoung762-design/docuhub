@@ -1,0 +1,39 @@
+{
+ "id": "law-17649065",
+ "name": "유해화학물질 영업 허가신청서·신고서",
+ "metrics": {
+  "cells": 98,
+  "merges": 118,
+  "hangul": 1988,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 12581,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-17649065",
+  "name": "유해화학물질 영업 허가신청서·신고서",
+  "cat": "환경·에너지",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-17649065.xlsx"
+ },
+ "src": {
+  "cells": 98,
+  "merges": 86,
+  "hangul": 1988,
+  "grid": 714,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   12,
+   18
+  ],
+  "snapErr": 0
+ }
+}

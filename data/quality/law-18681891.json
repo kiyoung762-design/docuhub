@@ -1,0 +1,38 @@
+{
+ "id": "law-18681891",
+ "name": "지정정비사업자 지정신청서",
+ "metrics": {
+  "cells": 31,
+  "merges": 40,
+  "hangul": 277,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7794,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18681891",
+  "name": "지정정비사업자 지정신청서",
+  "cat": "교통·자동차·물류",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18681891.xlsx"
+ },
+ "src": {
+  "cells": 31,
+  "merges": 39,
+  "hangul": 277,
+  "grid": 312,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   13
+  ],
+  "snapErr": 0
+ }
+}

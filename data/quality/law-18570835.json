@@ -1,0 +1,40 @@
+{
+ "id": "law-18570835",
+ "name": "관광지(관광단지) 지정 신청서",
+ "metrics": {
+  "cells": 22,
+  "merges": 21,
+  "hangul": 278,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7027,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18570835",
+  "name": "관광지(관광단지) 지정 신청서",
+  "cat": "문화·관광·체육",
+  "nestedTables": 1,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18570835.xlsx"
+ },
+ "src": {
+  "cells": 22,
+  "merges": 21,
+  "hangul": 278,
+  "grid": 160,
+  "tables": 1,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   16
+  ],
+  "snapErr": 0
+ }
+}

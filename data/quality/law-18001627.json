@@ -1,0 +1,39 @@
+{
+ "id": "law-18001627",
+ "name": "노동조합 설립·변경 신고서",
+ "metrics": {
+  "cells": 76,
+  "merges": 224,
+  "hangul": 781,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 13492,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18001627",
+  "name": "노동조합 설립·변경 신고서",
+  "cat": "인사·노무",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18001627.xlsx"
+ },
+ "src": {
+  "cells": 76,
+  "merges": 187,
+  "hangul": 781,
+  "grid": 1386,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   18,
+   24
+  ],
+  "snapErr": 0
+ }
+}

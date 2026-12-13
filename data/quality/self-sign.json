@@ -1,0 +1,40 @@
+{
+ "id": "self-sign",
+ "name": "본인서명사실확인서",
+ "metrics": {
+  "cells": 31,
+  "merges": 36,
+  "hangul": 1184,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8989,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "self-sign",
+  "name": "본인서명사실확인서",
+  "cat": "민원·증명",
+  "nestedTables": 1,
+  "tableCount": 1,
+  "file": "forms/xlsx/self-sign.xlsx"
+ },
+ "src": {
+  "cells": 28,
+  "merges": 33,
+  "hangul": 1184,
+  "grid": 210,
+  "tables": 1,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   10
+  ],
+  "snapErr": 0
+ }
+}

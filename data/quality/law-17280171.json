@@ -1,0 +1,41 @@
+{
+ "id": "law-17280171",
+ "name": "건축물 해체 허가신청서·해체 신고서",
+ "metrics": {
+  "cells": 82,
+  "merges": 163,
+  "hangul": 1692,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 13762,
+  "risks": [
+   "중첩표 2줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-17280171",
+  "name": "건축물 해체 허가신청서·해체 신고서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 2,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-17280171.xlsx"
+ },
+ "src": {
+  "cells": 82,
+  "merges": 108,
+  "hangul": 1692,
+  "grid": 1020,
+  "tables": 2,
+  "nested": 2,
+  "vertical": 0,
+  "colset": [
+   12,
+   24
+  ],
+  "snapErr": 0
+ }
+}

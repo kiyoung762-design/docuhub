@@ -1,0 +1,39 @@
+{
+ "id": "local-tax-clear",
+ "name": "지방세 납세증명(신청)서",
+ "metrics": {
+  "cells": 55,
+  "merges": 83,
+  "hangul": 581,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10903,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "local-tax-clear",
+  "name": "지방세 납세증명(신청)서",
+  "cat": "세무·사업자",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/local-tax-clear.xlsx"
+ },
+ "src": {
+  "cells": 55,
+  "merges": 81,
+  "hangul": 581,
+  "grid": 630,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   6,
+   18
+  ],
+  "snapErr": 0
+ }
+}

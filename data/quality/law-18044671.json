@@ -1,0 +1,40 @@
+{
+ "id": "law-18044671",
+ "name": "매출처별 세금계산서합계표",
+ "metrics": {
+  "cells": 65,
+  "merges": 393,
+  "hangul": 1439,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 16432,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18044671",
+  "name": "매출처별 세금계산서합계표",
+  "cat": "세무·사업자",
+  "nestedTables": 0,
+  "tableCount": 3,
+  "file": "forms/xlsx/law-18044671.xlsx"
+ },
+ "src": {
+  "cells": 62,
+  "merges": 276,
+  "hangul": 1439,
+  "grid": 1494,
+  "tables": 3,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1,
+   21,
+   31
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "law-18525725",
+ "name": "수입식품등의 수입신고서",
+ "metrics": {
+  "cells": 312,
+  "merges": 593,
+  "hangul": 4137,
+  "bad": 0,
+  "cellRate": 0.9936,
+  "mergeRate": 1.0,
+  "hangulRate": 0.994,
+  "fillRate": 1.0,
+  "recall": 0.999,
+  "size": 50324,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18525725",
+  "name": "수입식품등의 수입신고서",
+  "cat": "농림·수산·식품",
+  "nestedTables": 0,
+  "tableCount": 4,
+  "file": "forms/xlsx/law-18525725.xlsx"
+ },
+ "src": {
+  "cells": 312,
+  "merges": 438,
+  "hangul": 4163,
+  "grid": 5093,
+  "tables": 4,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   5,
+   9,
+   35,
+   81
+  ],
+  "snapErr": 0
+ }
+}

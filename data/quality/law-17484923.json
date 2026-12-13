@@ -1,0 +1,40 @@
+{
+ "id": "law-17484923",
+ "name": "건축물부존재증명 발급신청서",
+ "metrics": {
+  "cells": 38,
+  "merges": 47,
+  "hangul": 334,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8334,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-17484923",
+  "name": "건축물부존재증명 발급신청서",
+  "cat": "부동산·임대차",
+  "nestedTables": 1,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-17484923.xlsx"
+ },
+ "src": {
+  "cells": 38,
+  "merges": 46,
+  "hangul": 334,
+  "grid": 459,
+  "tables": 1,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   17
+  ],
+  "snapErr": 0
+ }
+}

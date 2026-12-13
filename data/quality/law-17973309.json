@@ -1,0 +1,39 @@
+{
+ "id": "law-17973309",
+ "name": "부동산거래계약 변경 신고서",
+ "metrics": {
+  "cells": 79,
+  "merges": 123,
+  "hangul": 1221,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 11734,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-17973309",
+  "name": "부동산거래계약 변경 신고서",
+  "cat": "부동산·임대차",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-17973309.xlsx"
+ },
+ "src": {
+  "cells": 79,
+  "merges": 111,
+  "hangul": 1221,
+  "grid": 693,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   8,
+   17
+  ],
+  "snapErr": 0
+ }
+}

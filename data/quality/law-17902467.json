@@ -1,0 +1,40 @@
+{
+ "id": "law-17902467",
+ "name": "장애인 등록 및 서비스 신청서",
+ "metrics": {
+  "cells": 202,
+  "merges": 299,
+  "hangul": 4239,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 21188,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-17902467",
+  "name": "장애인 등록 및 서비스 신청서",
+  "cat": "복지·사회서비스",
+  "nestedTables": 0,
+  "tableCount": 4,
+  "file": "forms/xlsx/law-17902467.xlsx"
+ },
+ "src": {
+  "cells": 199,
+  "merges": 272,
+  "hangul": 4239,
+  "grid": 1553,
+  "tables": 4,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   4,
+   8,
+   15
+  ],
+  "snapErr": 0
+ }
+}

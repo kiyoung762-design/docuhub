@@ -1,0 +1,39 @@
+{
+ "id": "law-17336899",
+ "name": "특수교육 심사청구서 (고등학교 이하)",
+ "metrics": {
+  "cells": 35,
+  "merges": 54,
+  "hangul": 445,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8467,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-17336899",
+  "name": "특수교육 심사청구서 (고등학교 이하)",
+  "cat": "교육·학교",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-17336899.xlsx"
+ },
+ "src": {
+  "cells": 35,
+  "merges": 48,
+  "hangul": 445,
+  "grid": 286,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   9,
+   16
+  ],
+  "snapErr": 0
+ }
+}

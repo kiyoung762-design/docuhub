@@ -1,0 +1,41 @@
+{
+ "id": "law-18161573",
+ "name": "기부금영수증",
+ "metrics": {
+  "cells": 50,
+  "merges": 80,
+  "hangul": 1927,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 11082,
+  "risks": [
+   "중첩표 37줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18161573",
+  "name": "기부금영수증",
+  "cat": "세무·사업자",
+  "nestedTables": 37,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18161573.xlsx"
+ },
+ "src": {
+  "cells": 44,
+  "merges": 69,
+  "hangul": 1927,
+  "grid": 413,
+  "tables": 2,
+  "nested": 37,
+  "vertical": 0,
+  "colset": [
+   1,
+   12
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "law-17897243",
+ "name": "건설공사대장",
+ "metrics": {
+  "cells": 202,
+  "merges": 354,
+  "hangul": 3222,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 22000,
+  "risks": [
+   "중첩표 11줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-17897243",
+  "name": "건설공사대장",
+  "cat": "건설·설비·안전",
+  "nestedTables": 11,
+  "tableCount": 3,
+  "file": "forms/xlsx/law-17897243.xlsx"
+ },
+ "src": {
+  "cells": 202,
+  "merges": 299,
+  "hangul": 3222,
+  "grid": 1879,
+  "tables": 3,
+  "nested": 11,
+  "vertical": 0,
+  "colset": [
+   2,
+   21,
+   42
+  ],
+  "snapErr": 0
+ }
+}

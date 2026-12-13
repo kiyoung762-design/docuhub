@@ -1,0 +1,40 @@
+{
+ "id": "law-18676653",
+ "name": "운전면허 적성검사 신청서 (제1종 보통·제2종)",
+ "metrics": {
+  "cells": 138,
+  "merges": 203,
+  "hangul": 1827,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 19961,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18676653",
+  "name": "운전면허 적성검사 신청서 (제1종 보통·제2종)",
+  "cat": "교통·자동차·물류",
+  "nestedTables": 0,
+  "tableCount": 3,
+  "file": "forms/xlsx/law-18676653.xlsx"
+ },
+ "src": {
+  "cells": 138,
+  "merges": 188,
+  "hangul": 1827,
+  "grid": 2178,
+  "tables": 3,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   2,
+   23,
+   40
+  ],
+  "snapErr": 0
+ }
+}

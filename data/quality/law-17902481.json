@@ -1,0 +1,39 @@
+{
+ "id": "law-17902481",
+ "name": "장애인등록증 기재사항 변경신청서",
+ "metrics": {
+  "cells": 50,
+  "merges": 95,
+  "hangul": 630,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9794,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-17902481",
+  "name": "장애인등록증 기재사항 변경신청서",
+  "cat": "복지·사회서비스",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-17902481.xlsx"
+ },
+ "src": {
+  "cells": 50,
+  "merges": 91,
+  "hangul": 630,
+  "grid": 575,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   9,
+   13
+  ],
+  "snapErr": 0
+ }
+}

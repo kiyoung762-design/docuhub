@@ -1,0 +1,39 @@
+{
+ "id": "law-17973303",
+ "name": "주택취득자금 조달 및 입주계획서",
+ "metrics": {
+  "cells": 95,
+  "merges": 107,
+  "hangul": 3056,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 13399,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-17973303",
+  "name": "주택취득자금 조달 및 입주계획서",
+  "cat": "부동산·임대차",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-17973303.xlsx"
+ },
+ "src": {
+  "cells": 89,
+  "merges": 76,
+  "hangul": 3056,
+  "grid": 510,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   2,
+   13
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": "law-18161427",
+ "name": "간이지급명세서 (근로소득)",
+ "metrics": {
+  "cells": 300,
+  "merges": 721,
+  "hangul": 5065,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 33867,
+  "risks": [
+   "중첩표 27줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18161427",
+  "name": "간이지급명세서 (근로소득)",
+  "cat": "세무·사업자",
+  "nestedTables": 27,
+  "tableCount": 10,
+  "file": "forms/xlsx/law-18161427.xlsx"
+ },
+ "src": {
+  "cells": 286,
+  "merges": 474,
+  "hangul": 5065,
+  "grid": 2901,
+  "tables": 10,
+  "nested": 27,
+  "vertical": 0,
+  "colset": [
+   2,
+   8,
+   10,
+   14,
+   16,
+   18,
+   19,
+   23
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "law-18002337",
+ "name": "중학교 졸업학력 검정고시 응시원서",
+ "metrics": {
+  "cells": 82,
+  "merges": 94,
+  "hangul": 1278,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10381,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18002337",
+  "name": "중학교 졸업학력 검정고시 응시원서",
+  "cat": "교육·학교",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18002337.xlsx"
+ },
+ "src": {
+  "cells": 82,
+  "merges": 85,
+  "hangul": 1278,
+  "grid": 431,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   8,
+   9
+  ],
+  "snapErr": 0
+ }
+}

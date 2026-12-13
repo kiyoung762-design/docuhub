@@ -1,0 +1,39 @@
+{
+ "id": "law-18339289",
+ "name": "집합건물 하자심사 신청서",
+ "metrics": {
+  "cells": 91,
+  "merges": 112,
+  "hangul": 2202,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 13043,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18339289",
+  "name": "집합건물 하자심사 신청서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18339289.xlsx"
+ },
+ "src": {
+  "cells": 91,
+  "merges": 97,
+  "hangul": 2202,
+  "grid": 773,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   14,
+   15
+  ],
+  "snapErr": 0
+ }
+}

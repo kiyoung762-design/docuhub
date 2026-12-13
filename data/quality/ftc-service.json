@@ -1,0 +1,43 @@
+{
+ "id": "ftc-service",
+ "name": "용역(역무)업 표준하도급계약서",
+ "metrics": {
+  "cells": 760,
+  "merges": 781,
+  "hangul": 37737,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 57232,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "ftc-service",
+  "name": "용역(역무)업 표준하도급계약서",
+  "cat": "계약·하도급",
+  "nestedTables": 0,
+  "tableCount": 19,
+  "file": "forms/xlsx/ftc-service.xlsx"
+ },
+ "src": {
+  "cells": 760,
+  "merges": 33,
+  "hangul": 37737,
+  "grid": 265,
+  "tables": 19,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9
+  ],
+  "snapErr": 0
+ }
+}

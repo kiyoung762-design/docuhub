@@ -1,0 +1,38 @@
+{
+ "id": "goods-receipt",
+ "name": "물품납품 및 영수증",
+ "metrics": {
+  "cells": 44,
+  "merges": 79,
+  "hangul": 381,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8305,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "goods-receipt",
+  "name": "물품납품 및 영수증",
+  "cat": "조달·국가계약",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/goods-receipt.xlsx"
+ },
+ "src": {
+  "cells": 44,
+  "merges": 78,
+  "hangul": 381,
+  "grid": 340,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   17
+  ],
+  "snapErr": 0
+ }
+}

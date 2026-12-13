@@ -1,0 +1,38 @@
+{
+ "id": "law-18646233",
+ "name": "도시가스 공사계획 신고서",
+ "metrics": {
+  "cells": 34,
+  "merges": 43,
+  "hangul": 590,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8735,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18646233",
+  "name": "도시가스 공사계획 신고서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18646233.xlsx"
+ },
+ "src": {
+  "cells": 34,
+  "merges": 43,
+  "hangul": 590,
+  "grid": 460,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   20
+  ],
+  "snapErr": 0
+ }
+}

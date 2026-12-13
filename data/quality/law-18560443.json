@@ -1,0 +1,39 @@
+{
+ "id": "law-18560443",
+ "name": "소방시설공사 착공 신고서",
+ "metrics": {
+  "cells": 92,
+  "merges": 133,
+  "hangul": 1089,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 13596,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18560443",
+  "name": "소방시설공사 착공 신고서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18560443.xlsx"
+ },
+ "src": {
+  "cells": 92,
+  "merges": 126,
+  "hangul": 1089,
+  "grid": 1310,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   20,
+   30
+  ],
+  "snapErr": 0
+ }
+}

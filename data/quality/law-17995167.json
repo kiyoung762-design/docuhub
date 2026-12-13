@@ -1,0 +1,47 @@
+{
+ "id": "law-17995167",
+ "name": "건축·대수선·용도변경 신고서",
+ "metrics": {
+  "cells": 433,
+  "merges": 601,
+  "hangul": 5796,
+  "bad": 0,
+  "cellRate": 0.9954,
+  "mergeRate": 1.0,
+  "hangulRate": 0.972,
+  "fillRate": 1.0,
+  "recall": 0.995,
+  "size": 33231,
+  "risks": [
+   "중첩표 3줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-17995167",
+  "name": "건축·대수선·용도변경 신고서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 3,
+  "tableCount": 8,
+  "file": "forms/xlsx/law-17995167.xlsx"
+ },
+ "src": {
+  "cells": 431,
+  "merges": 447,
+  "hangul": 5961,
+  "grid": 2729,
+  "tables": 8,
+  "nested": 3,
+  "vertical": 0,
+  "colset": [
+   2,
+   4,
+   5,
+   8,
+   12,
+   14,
+   19,
+   22
+  ],
+  "snapErr": 0
+ }
+}

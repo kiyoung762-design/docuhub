@@ -1,0 +1,41 @@
+{
+ "id": "law-18293007",
+ "name": "개인과외교습자 신고증명서",
+ "metrics": {
+  "cells": 73,
+  "merges": 40,
+  "hangul": 474,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7347,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18293007",
+  "name": "개인과외교습자 신고증명서",
+  "cat": "교육·학교",
+  "nestedTables": 1,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18293007.xlsx"
+ },
+ "src": {
+  "cells": 73,
+  "merges": 26,
+  "hangul": 474,
+  "grid": 193,
+  "tables": 2,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   5,
+   6
+  ],
+  "snapErr": 0
+ }
+}

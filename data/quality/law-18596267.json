@@ -1,0 +1,41 @@
+{
+ "id": "law-18596267",
+ "name": "폐기물 수집·운반증 발급신청서",
+ "metrics": {
+  "cells": 47,
+  "merges": 71,
+  "hangul": 909,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10356,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18596267",
+  "name": "폐기물 수집·운반증 발급신청서",
+  "cat": "환경·에너지",
+  "nestedTables": 1,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18596267.xlsx"
+ },
+ "src": {
+  "cells": 47,
+  "merges": 69,
+  "hangul": 909,
+  "grid": 522,
+  "tables": 2,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   2,
+   20
+  ],
+  "snapErr": 0
+ }
+}

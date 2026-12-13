@@ -1,0 +1,39 @@
+{
+ "id": "law-18068001",
+ "name": "과세표준 및 세액의 결정(경정)청구서",
+ "metrics": {
+  "cells": 136,
+  "merges": 214,
+  "hangul": 1959,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 15809,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18068001",
+  "name": "과세표준 및 세액의 결정(경정)청구서",
+  "cat": "세무·사업자",
+  "nestedTables": 0,
+  "tableCount": 4,
+  "file": "forms/xlsx/law-18068001.xlsx"
+ },
+ "src": {
+  "cells": 134,
+  "merges": 184,
+  "hangul": 1959,
+  "grid": 1370,
+  "tables": 4,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1,
+   17
+  ],
+  "snapErr": 0
+ }
+}

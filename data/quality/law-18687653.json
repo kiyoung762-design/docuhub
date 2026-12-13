@@ -1,0 +1,38 @@
+{
+ "id": "law-18687653",
+ "name": "입찰참가신청증",
+ "metrics": {
+  "cells": 22,
+  "merges": 23,
+  "hangul": 150,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 6661,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18687653",
+  "name": "입찰참가신청증",
+  "cat": "조달·국가계약",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18687653.xlsx"
+ },
+ "src": {
+  "cells": 22,
+  "merges": 23,
+  "hangul": 150,
+  "grid": 96,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   8
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "law-18421857",
+ "name": "사회복지시설 설치·운영 신고서",
+ "metrics": {
+  "cells": 75,
+  "merges": 112,
+  "hangul": 541,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10535,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18421857",
+  "name": "사회복지시설 설치·운영 신고서",
+  "cat": "복지·사회서비스",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18421857.xlsx"
+ },
+ "src": {
+  "cells": 75,
+  "merges": 109,
+  "hangul": 541,
+  "grid": 744,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   13,
+   16
+  ],
+  "snapErr": 0
+ }
+}

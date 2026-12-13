@@ -1,0 +1,39 @@
+{
+ "id": "law-18187703",
+ "name": "수산물가공업 신고서",
+ "metrics": {
+  "cells": 88,
+  "merges": 126,
+  "hangul": 993,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 11686,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18187703",
+  "name": "수산물가공업 신고서",
+  "cat": "농림·수산·식품",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18187703.xlsx"
+ },
+ "src": {
+  "cells": 88,
+  "merges": 125,
+  "hangul": 993,
+  "grid": 825,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   10,
+   15
+  ],
+  "snapErr": 0
+ }
+}

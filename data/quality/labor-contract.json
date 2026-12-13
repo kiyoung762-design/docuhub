@@ -1,0 +1,41 @@
+{
+ "id": "labor-contract",
+ "name": "표준근로계약서 (2025년 개정)",
+ "metrics": {
+  "cells": 217,
+  "merges": 183,
+  "hangul": 3844,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 11876,
+  "risks": [
+   "중첩표 10줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "labor-contract",
+  "name": "표준근로계약서 (2025년 개정)",
+  "cat": "인사·노무",
+  "nestedTables": 10,
+  "tableCount": 8,
+  "file": "forms/xlsx/labor-contract.xlsx"
+ },
+ "src": {
+  "cells": 213,
+  "merges": 0,
+  "hangul": 3844,
+  "grid": 42,
+  "tables": 8,
+  "nested": 10,
+  "vertical": 0,
+  "colset": [
+   1,
+   7
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "law-17995183",
+ "name": "착공신고서",
+ "metrics": {
+  "cells": 102,
+  "merges": 130,
+  "hangul": 1470,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 13359,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-17995183",
+  "name": "착공신고서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 1,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-17995183.xlsx"
+ },
+ "src": {
+  "cells": 102,
+  "merges": 125,
+  "hangul": 1470,
+  "grid": 998,
+  "tables": 2,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   6,
+   20
+  ],
+  "snapErr": 0
+ }
+}

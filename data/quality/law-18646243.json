@@ -1,0 +1,40 @@
+{
+ "id": "law-18646243",
+ "name": "도시가스 시공감리 신청서",
+ "metrics": {
+  "cells": 31,
+  "merges": 41,
+  "hangul": 287,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8105,
+  "risks": [
+   "중첩표 3줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18646243",
+  "name": "도시가스 시공감리 신청서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 3,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18646243.xlsx"
+ },
+ "src": {
+  "cells": 31,
+  "merges": 41,
+  "hangul": 287,
+  "grid": 396,
+  "tables": 1,
+  "nested": 3,
+  "vertical": 0,
+  "colset": [
+   18
+  ],
+  "snapErr": 0
+ }
+}

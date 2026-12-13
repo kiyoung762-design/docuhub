@@ -1,0 +1,38 @@
+{
+ "id": "safety-officer",
+ "name": "안전관리자 등 선임 보고서",
+ "metrics": {
+  "cells": 59,
+  "merges": 91,
+  "hangul": 504,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9219,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "safety-officer",
+  "name": "안전관리자 등 선임 보고서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/safety-officer.xlsx"
+ },
+ "src": {
+  "cells": 59,
+  "merges": 87,
+  "hangul": 504,
+  "grid": 576,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   12
+  ],
+  "snapErr": 0
+ }
+}

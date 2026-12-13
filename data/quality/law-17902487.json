@@ -1,0 +1,40 @@
+{
+ "id": "law-17902487",
+ "name": "장애인 등록 취소 신청서",
+ "metrics": {
+  "cells": 40,
+  "merges": 58,
+  "hangul": 619,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9102,
+  "risks": [
+   "중첩표 3줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-17902487",
+  "name": "장애인 등록 취소 신청서",
+  "cat": "복지·사회서비스",
+  "nestedTables": 3,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-17902487.xlsx"
+ },
+ "src": {
+  "cells": 40,
+  "merges": 58,
+  "hangul": 619,
+  "grid": 551,
+  "tables": 1,
+  "nested": 3,
+  "vertical": 0,
+  "colset": [
+   19
+  ],
+  "snapErr": 0
+ }
+}

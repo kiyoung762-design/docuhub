@@ -1,0 +1,41 @@
+{
+ "id": "law-17973321",
+ "name": "주택 임대차 계약 해제 신고서",
+ "metrics": {
+  "cells": 65,
+  "merges": 82,
+  "hangul": 1606,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10646,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-17973321",
+  "name": "주택 임대차 계약 해제 신고서",
+  "cat": "부동산·임대차",
+  "nestedTables": 1,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-17973321.xlsx"
+ },
+ "src": {
+  "cells": 65,
+  "merges": 75,
+  "hangul": 1606,
+  "grid": 513,
+  "tables": 2,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   3,
+   15
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "law-18560489",
+ "name": "소방시설공사 실적증명서",
+ "metrics": {
+  "cells": 52,
+  "merges": 75,
+  "hangul": 377,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8470,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18560489",
+  "name": "소방시설공사 실적증명서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18560489.xlsx"
+ },
+ "src": {
+  "cells": 52,
+  "merges": 75,
+  "hangul": 377,
+  "grid": 408,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   12
+  ],
+  "snapErr": 0
+ }
+}

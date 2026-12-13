@@ -1,0 +1,41 @@
+{
+ "id": "law-18137733",
+ "name": "특허출원서",
+ "metrics": {
+  "cells": 59,
+  "merges": 57,
+  "hangul": 9129,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 17084,
+  "risks": [
+   "중첩표 18줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18137733",
+  "name": "특허출원서",
+  "cat": "특허·지식재산",
+  "nestedTables": 18,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18137733.xlsx"
+ },
+ "src": {
+  "cells": 11,
+  "merges": 4,
+  "hangul": 9129,
+  "grid": 12,
+  "tables": 2,
+  "nested": 18,
+  "vertical": 0,
+  "colset": [
+   1,
+   2
+  ],
+  "snapErr": 0
+ }
+}

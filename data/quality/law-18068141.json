@@ -1,0 +1,41 @@
+{
+ "id": "law-18068141",
+ "name": "과세전적부심사청구서",
+ "metrics": {
+  "cells": 56,
+  "merges": 83,
+  "hangul": 1004,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10605,
+  "risks": [
+   "중첩표 8줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18068141",
+  "name": "과세전적부심사청구서",
+  "cat": "세무·사업자",
+  "nestedTables": 8,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18068141.xlsx"
+ },
+ "src": {
+  "cells": 56,
+  "merges": 75,
+  "hangul": 1004,
+  "grid": 630,
+  "tables": 2,
+  "nested": 8,
+  "vertical": 0,
+  "colset": [
+   1,
+   19
+  ],
+  "snapErr": 0
+ }
+}

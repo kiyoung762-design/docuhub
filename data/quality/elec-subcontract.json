@@ -1,0 +1,38 @@
+{
+ "id": "elec-subcontract",
+ "name": "전기공사 하도급계약 통지서",
+ "metrics": {
+  "cells": 45,
+  "merges": 51,
+  "hangul": 371,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7607,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "elec-subcontract",
+  "name": "전기공사 하도급계약 통지서",
+  "cat": "계약·하도급",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/elec-subcontract.xlsx"
+ },
+ "src": {
+  "cells": 45,
+  "merges": 51,
+  "hangul": 371,
+  "grid": 240,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   8
+  ],
+  "snapErr": 0
+ }
+}

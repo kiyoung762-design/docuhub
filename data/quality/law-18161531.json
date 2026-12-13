@@ -1,0 +1,57 @@
+{
+ "id": "law-18161531",
+ "name": "종합소득세 과세표준확정신고 및 납부계산서",
+ "metrics": {
+  "cells": 1794,
+  "merges": 4192,
+  "hangul": 44053,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 293580,
+  "risks": [
+   "중첩표 99줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18161531",
+  "name": "종합소득세 과세표준확정신고 및 납부계산서",
+  "cat": "세무·사업자",
+  "nestedTables": 99,
+  "tableCount": 48,
+  "file": "forms/xlsx/law-18161531.xlsx"
+ },
+ "src": {
+  "cells": 1687,
+  "merges": 3090,
+  "hangul": 44053,
+  "grid": 21718,
+  "tables": 48,
+  "nested": 99,
+  "vertical": 0,
+  "colset": [
+   1,
+   5,
+   7,
+   8,
+   9,
+   14,
+   17,
+   18,
+   19,
+   22,
+   25,
+   26,
+   27,
+   29,
+   37,
+   47,
+   49,
+   66
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "court-1671438179522-172259-hwp",
+ "name": "집행문부여·송달증명·확정증명 신청서",
+ "metrics": {
+  "cells": 12,
+  "merges": 10,
+  "hangul": 496,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 6722,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "court-1671438179522-172259-hwp",
+  "name": "집행문부여·송달증명·확정증명 신청서",
+  "cat": "법원·채권",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/court-1671438179522-172259-hwp.xlsx"
+ },
+ "src": {
+  "cells": 12,
+  "merges": 6,
+  "hangul": 496,
+  "grid": 14,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   2
+  ],
+  "snapErr": 0
+ }
+}

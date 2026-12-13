@@ -1,0 +1,39 @@
+{
+ "id": "tax-invoice",
+ "name": "세금계산서",
+ "metrics": {
+  "cells": 142,
+  "merges": 322,
+  "hangul": 368,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 17468,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "tax-invoice",
+  "name": "세금계산서",
+  "cat": "세무·사업자",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/tax-invoice.xlsx"
+ },
+ "src": {
+  "cells": 142,
+  "merges": 319,
+  "hangul": 368,
+  "grid": 2940,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   69,
+   71
+  ],
+  "snapErr": 0
+ }
+}

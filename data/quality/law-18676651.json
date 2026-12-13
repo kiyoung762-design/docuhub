@@ -1,0 +1,40 @@
+{
+ "id": "law-18676651",
+ "name": "운전면허 적성검사 신청서 (제1종 대형·특수·소형)",
+ "metrics": {
+  "cells": 120,
+  "merges": 196,
+  "hangul": 1835,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 18155,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18676651",
+  "name": "운전면허 적성검사 신청서 (제1종 대형·특수·소형)",
+  "cat": "교통·자동차·물류",
+  "nestedTables": 0,
+  "tableCount": 3,
+  "file": "forms/xlsx/law-18676651.xlsx"
+ },
+ "src": {
+  "cells": 120,
+  "merges": 186,
+  "hangul": 1835,
+  "grid": 2071,
+  "tables": 3,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   2,
+   29,
+   37
+  ],
+  "snapErr": 0
+ }
+}

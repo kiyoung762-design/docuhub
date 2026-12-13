@@ -1,0 +1,42 @@
+{
+ "id": "resident-copy",
+ "name": "주민등록표 등·초본 교부 신청서",
+ "metrics": {
+  "cells": 91,
+  "merges": 101,
+  "hangul": 3479,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 13379,
+  "risks": [
+   "중첩표 3줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "resident-copy",
+  "name": "주민등록표 등·초본 교부 신청서",
+  "cat": "민원·증명",
+  "nestedTables": 3,
+  "tableCount": 3,
+  "file": "forms/xlsx/resident-copy.xlsx"
+ },
+ "src": {
+  "cells": 85,
+  "merges": 81,
+  "hangul": 3479,
+  "grid": 414,
+  "tables": 3,
+  "nested": 3,
+  "vertical": 0,
+  "colset": [
+   1,
+   6,
+   9
+  ],
+  "snapErr": 0
+ }
+}

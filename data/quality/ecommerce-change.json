@@ -1,0 +1,40 @@
+{
+ "id": "ecommerce-change",
+ "name": "통신판매업 변경신고서",
+ "metrics": {
+  "cells": 45,
+  "merges": 58,
+  "hangul": 579,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9085,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "ecommerce-change",
+  "name": "통신판매업 변경신고서",
+  "cat": "민원·증명",
+  "nestedTables": 1,
+  "tableCount": 1,
+  "file": "forms/xlsx/ecommerce-change.xlsx"
+ },
+ "src": {
+  "cells": 45,
+  "merges": 53,
+  "hangul": 579,
+  "grid": 495,
+  "tables": 1,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   15
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "law-18161533",
+ "name": "퇴직소득세 과세표준확정신고 및 정산계산서",
+ "metrics": {
+  "cells": 130,
+  "merges": 258,
+  "hangul": 1927,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 22107,
+  "risks": [
+   "중첩표 4줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18161533",
+  "name": "퇴직소득세 과세표준확정신고 및 정산계산서",
+  "cat": "세무·사업자",
+  "nestedTables": 4,
+  "tableCount": 3,
+  "file": "forms/xlsx/law-18161533.xlsx"
+ },
+ "src": {
+  "cells": 126,
+  "merges": 248,
+  "hangul": 1927,
+  "grid": 3196,
+  "tables": 3,
+  "nested": 4,
+  "vertical": 0,
+  "colset": [
+   3,
+   7,
+   49
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,1 +1,38 @@
-{"id": "contract-deposit", "name": "계약보증금납부서", "blocks": [{"type": "table", "rows": 12, "cols": 6, "nested": 0, "mergeFail": 0, "width": 44874, "height": 68004, "cells": [{"r": 0, "c": 0, "text": "[별지 제10호서식]", "cs": 6, "rs": 1, "w": 44874, "h": 1766, "valign": "middle"}, {"r": 1, "c": 0, "text": "계약보증금납부서", "cs": 6, "rs": 1, "w": 44874, "h": 7870, "valign": "middle"}, {"r": 2, "c": 0, "text": "입찰번호", "cs": 1, "rs": 1, "w": 10401, "h": 4030, "valign": "middle"}, {"r": 2, "c": 1, "text": "제    호", "cs": 1, "rs": 1, "w": 11603, "h": 4030, "valign": "middle"}, {"r": 2, "c": 2, "text": "입찰연월일", "cs": 2, "rs": 1, "w": 10444, "h": 4030, "valign": "middle"}, {"r": 2, "c": 4, "text": ".     .     .", "cs": 2, "rs": 1, "w": 12426, "h": 4030, "valign": "middle"}, {"r": 3, "c": 0, "text": "계약건명", "cs": 1, "rs": 1, "w": 10401, "h": 4030, "valign": "middle"}, {"r": 3, "c": 1, "text": "", "cs": 5, "rs": 1, "w": 34473, "h": 4030, "valign": "middle"}, {"r": 4, "c": 0, "text": "계약번호", "cs": 1, "rs": 1, "w": 10401, "h": 4030, "valign": "middle"}, {"r": 4, "c": 1, "text": "제    호", "cs": 1, "rs": 1, "w": 11603, "h": 4030, "valign": "middle"}, {"r": 4, "c": 2, "text": "계약(예정)연월일", "cs": 3, "rs": 1, "w": 10727, "h": 4030, "valign": "middle"}, {"r": 4, "c": 5, "text": ".     .     .", "cs": 1, "rs": 1, "w": 12143, "h": 4030, "valign": "middle"}, {"r": 5, "c": 0, "text": "계약금액", "cs": 1, "rs": 1, "w": 10401, "h": 4030, "valign": "middle"}, {"r": 5, "c": 1, "text": "금                  원정(￦             )", "cs": 5, "rs": 1, "w": 34473, "h": 4030, "valign": "middle"}, {"r": 6, "c": 0, "text": "계약보증금액", "cs": 1, "rs": 1, "w": 10401, "h": 4030, "valign": "middle"}, {"r": 6, "c": 1, "text": "금                  원정(￦             )", "cs": 5, "rs": 1, "w": 34473, "h": 4030, "valign": "middle"}, {"r": 7, "c": 0, "text": "보증금납부방법", "cs": 1, "rs": 1, "w": 10401, "h": 4030, "valign": "middle"}, {"r": 7, "c": 1, "text": "", "cs": 5, "rs": 1, "w": 34473, "h": 4030, "valign": "middle"}, {"r": 8, "c": 0, "text": "계약이행기간", "cs": 1, "rs": 1, "w": 10401, "h": 4030, "valign": "middle"}, {"r": 8, "c": 1, "text": "년   월    일부터     년   월   일까지(   년   개월)", "cs": 5, "rs": 1, "w": 34473, "h": 4030, "valign": "middle"}, {"r": 9, "c": 0, "text": "위의 금액을 계약보증금으로 납부합니다.\n.      .      .\n상호 또는 법인명칭 :           전화번호 :\n주소 :\n대표자 :                      (인)\n주민(법인)등록번호 :\n귀하", "cs": 6, "rs": 1, "w": 44874, "h": 20522, "valign": "middle"}, {"r": 10, "c": 0, "text": "세입세출 외 현금출납공무원  성명 :                               (인)\n유가증권취급공무원  성명 :                                  (인)", "cs": 6, "rs": 1, "w": 44874, "h": 5950, "valign": "middle"}, {"r": 11, "c": 0, "text": "22221-21011일\n95.6.30 승인", "cs": 3, "rs": 1, "w": 24764, "h": 1482, "valign": "middle"}, {"r": 11, "c": 3, "text": "210mm×297mm\n(신문용지 54g/㎡)", "cs": 3, "rs": 1, "w": 20110, "h": 1482, "valign": "middle"}]}], "src": {"cells": 22, "merges": 14, "hangul": 163, "tokens": ["별지", "제10호서식", "계약보증금납부서", "입찰번호", "입찰연월일", "계약건명", "계약번호", "계약", "예정", "연월일", "계약금액", "원정", "계약보증금액", "원정", "보증금납부방법", "계약이행기간", "일부터", "일까지", "개월", "위의", "금액을", "계약보증금으로", "납부합니다", "상호", "또는", "법인명칭", "전화번호", "주소", "대표자", "주민", "법인", "등록번호", "귀하", "세입세출", "현금출납공무원", "성명", "유가증권취급공무원", "성명", "22221", "21011일", "95", "30", "승인", "210mm", "297mm", "신문용지", "54g"], "grid": 72, "tables": 1}, "metrics": {"cells": 22, "merges": 20, "hangul": 163, "bad": 0, "cellRate": 1.0, "mergeRate": 1.0, "hangulRate": 1.0, "fillRate": 1.0, "recall": 1.0, "size": 6458, "tier": "clean", "tables": 1, "id": "contract-deposit", "name": "계약보증금납부서", "cat": "조달·국가계약", "nestedTables": 0, "tableCount": 1, "file": "forms/xlsx/contract-deposit.xlsx"}}
+{
+ "id": "contract-deposit",
+ "name": "계약보증금납부서",
+ "metrics": {
+  "cells": 22,
+  "merges": 14,
+  "hangul": 163,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 6434,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "contract-deposit",
+  "name": "계약보증금납부서",
+  "cat": "조달·국가계약",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/contract-deposit.xlsx"
+ },
+ "src": {
+  "cells": 22,
+  "merges": 14,
+  "hangul": 163,
+  "grid": 72,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   6
+  ],
+  "snapErr": 0
+ }
+}

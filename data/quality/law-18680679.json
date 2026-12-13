@@ -1,0 +1,40 @@
+{
+ "id": "law-18680679",
+ "name": "근로계약 해지서",
+ "metrics": {
+  "cells": 16,
+  "merges": 14,
+  "hangul": 137,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 6248,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18680679",
+  "name": "근로계약 해지서",
+  "cat": "인사·노무",
+  "nestedTables": 1,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18680679.xlsx"
+ },
+ "src": {
+  "cells": 16,
+  "merges": 14,
+  "hangul": 137,
+  "grid": 42,
+  "tables": 1,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   3
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "law-18105599",
+ "name": "주민등록증 분실신고서",
+ "metrics": {
+  "cells": 30,
+  "merges": 40,
+  "hangul": 508,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8076,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18105599",
+  "name": "주민등록증 분실신고서",
+  "cat": "민원·증명",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18105599.xlsx"
+ },
+ "src": {
+  "cells": 30,
+  "merges": 39,
+  "hangul": 508,
+  "grid": 312,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   12
+  ],
+  "snapErr": 0
+ }
+}

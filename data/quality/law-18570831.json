@@ -1,0 +1,38 @@
+{
+ "id": "law-18570831",
+ "name": "한국관광 품질인증 신청서",
+ "metrics": {
+  "cells": 38,
+  "merges": 42,
+  "hangul": 486,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8341,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18570831",
+  "name": "한국관광 품질인증 신청서",
+  "cat": "문화·관광·체육",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18570831.xlsx"
+ },
+ "src": {
+  "cells": 38,
+  "merges": 41,
+  "hangul": 486,
+  "grid": 375,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   15
+  ],
+  "snapErr": 0
+ }
+}

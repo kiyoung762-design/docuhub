@@ -1,0 +1,38 @@
+{
+ "id": "law-13268565",
+ "name": "학교급식 개시 보고서",
+ "metrics": {
+  "cells": 185,
+  "merges": 233,
+  "hangul": 802,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 14530,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-13268565",
+  "name": "학교급식 개시 보고서",
+  "cat": "교육·학교",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-13268565.xlsx"
+ },
+ "src": {
+  "cells": 185,
+  "merges": 233,
+  "hangul": 802,
+  "grid": 1748,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   38
+  ],
+  "snapErr": 0
+ }
+}

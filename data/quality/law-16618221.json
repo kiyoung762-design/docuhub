@@ -1,0 +1,40 @@
+{
+ "id": "law-16618221",
+ "name": "건설근로자 경력증명서",
+ "metrics": {
+  "cells": 31,
+  "merges": 53,
+  "hangul": 204,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7341,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-16618221",
+  "name": "건설근로자 경력증명서",
+  "cat": "인사·노무",
+  "nestedTables": 1,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-16618221.xlsx"
+ },
+ "src": {
+  "cells": 31,
+  "merges": 53,
+  "hangul": 204,
+  "grid": 232,
+  "tables": 1,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   8
+  ],
+  "snapErr": 0
+ }
+}

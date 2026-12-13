@@ -1,0 +1,41 @@
+{
+ "id": "law-18522877",
+ "name": "농지개량행위 신고서",
+ "metrics": {
+  "cells": 54,
+  "merges": 64,
+  "hangul": 815,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9464,
+  "risks": [
+   "중첩표 7줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18522877",
+  "name": "농지개량행위 신고서",
+  "cat": "농림·수산·식품",
+  "nestedTables": 7,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18522877.xlsx"
+ },
+ "src": {
+  "cells": 54,
+  "merges": 61,
+  "hangul": 815,
+  "grid": 336,
+  "tables": 2,
+  "nested": 7,
+  "vertical": 0,
+  "colset": [
+   3,
+   12
+  ],
+  "snapErr": 0
+ }
+}

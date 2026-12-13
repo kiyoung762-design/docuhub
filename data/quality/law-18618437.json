@@ -1,0 +1,38 @@
+{
+ "id": "law-18618437",
+ "name": "응급환자이송업 휴업·폐업·재개업 신고서",
+ "metrics": {
+  "cells": 26,
+  "merges": 33,
+  "hangul": 172,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7090,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18618437",
+  "name": "응급환자이송업 휴업·폐업·재개업 신고서",
+  "cat": "보건·의료",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18618437.xlsx"
+ },
+ "src": {
+  "cells": 26,
+  "merges": 33,
+  "hangul": 172,
+  "grid": 180,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   10
+  ],
+  "snapErr": 0
+ }
+}

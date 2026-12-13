@@ -1,0 +1,39 @@
+{
+ "id": "law-18105537",
+ "name": "전입신고서 (세대 일부 이동·위임용)",
+ "metrics": {
+  "cells": 79,
+  "merges": 99,
+  "hangul": 3289,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 14145,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18105537",
+  "name": "전입신고서 (세대 일부 이동·위임용)",
+  "cat": "민원·증명",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18105537.xlsx"
+ },
+ "src": {
+  "cells": 74,
+  "merges": 88,
+  "hangul": 3289,
+  "grid": 648,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   11,
+   15
+  ],
+  "snapErr": 0
+ }
+}

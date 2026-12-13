@@ -1,0 +1,38 @@
+{
+ "id": "law-18105039",
+ "name": "정신건강전문요원 자격증 발급신청서",
+ "metrics": {
+  "cells": 57,
+  "merges": 72,
+  "hangul": 473,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9431,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18105039",
+  "name": "정신건강전문요원 자격증 발급신청서",
+  "cat": "보건·의료",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18105039.xlsx"
+ },
+ "src": {
+  "cells": 57,
+  "merges": 72,
+  "hangul": 473,
+  "grid": 700,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   20
+  ],
+  "snapErr": 0
+ }
+}

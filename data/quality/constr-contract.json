@@ -1,0 +1,38 @@
+{
+ "id": "constr-contract",
+ "name": "공사도급표준계약서",
+ "metrics": {
+  "cells": 41,
+  "merges": 50,
+  "hangul": 407,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7850,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "constr-contract",
+  "name": "공사도급표준계약서",
+  "cat": "조달·국가계약",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/constr-contract.xlsx"
+ },
+ "src": {
+  "cells": 41,
+  "merges": 50,
+  "hangul": 407,
+  "grid": 225,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   9
+  ],
+  "snapErr": 0
+ }
+}

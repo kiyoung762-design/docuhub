@@ -1,0 +1,39 @@
+{
+ "id": "law-18001661",
+ "name": "단체협약신고서",
+ "metrics": {
+  "cells": 48,
+  "merges": 125,
+  "hangul": 350,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10025,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18001661",
+  "name": "단체협약신고서",
+  "cat": "인사·노무",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18001661.xlsx"
+ },
+ "src": {
+  "cells": 48,
+  "merges": 122,
+  "hangul": 350,
+  "grid": 709,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   11,
+   18
+  ],
+  "snapErr": 0
+ }
+}

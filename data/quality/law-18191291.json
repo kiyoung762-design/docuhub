@@ -1,0 +1,40 @@
+{
+ "id": "law-18191291",
+ "name": "취득세 신고서 (기한 내·기한 후)",
+ "metrics": {
+  "cells": 230,
+  "merges": 360,
+  "hangul": 5090,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 27123,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18191291",
+  "name": "취득세 신고서 (기한 내·기한 후)",
+  "cat": "세무·사업자",
+  "nestedTables": 0,
+  "tableCount": 4,
+  "file": "forms/xlsx/law-18191291.xlsx"
+ },
+ "src": {
+  "cells": 215,
+  "merges": 329,
+  "hangul": 5090,
+  "grid": 3254,
+  "tables": 4,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1,
+   33,
+   34
+  ],
+  "snapErr": 0
+ }
+}

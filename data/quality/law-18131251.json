@@ -1,0 +1,41 @@
+{
+ "id": "law-18131251",
+ "name": "업체별 원산지인증수출자 인증 신청서",
+ "metrics": {
+  "cells": 68,
+  "merges": 104,
+  "hangul": 1587,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 11234,
+  "risks": [
+   "중첩표 9줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18131251",
+  "name": "업체별 원산지인증수출자 인증 신청서",
+  "cat": "관세·무역",
+  "nestedTables": 9,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18131251.xlsx"
+ },
+ "src": {
+  "cells": 68,
+  "merges": 90,
+  "hangul": 1587,
+  "grid": 514,
+  "tables": 2,
+  "nested": 9,
+  "vertical": 0,
+  "colset": [
+   2,
+   13
+  ],
+  "snapErr": 0
+ }
+}

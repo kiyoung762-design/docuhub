@@ -1,0 +1,38 @@
+{
+ "id": "law-18191545",
+ "name": "주택 재산세 납부유예 신청서",
+ "metrics": {
+  "cells": 25,
+  "merges": 34,
+  "hangul": 533,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8044,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18191545",
+  "name": "주택 재산세 납부유예 신청서",
+  "cat": "세무·사업자",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18191545.xlsx"
+ },
+ "src": {
+  "cells": 25,
+  "merges": 33,
+  "hangul": 533,
+  "grid": 260,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   13
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "law-18438173",
+ "name": "소규모 개인사업자 부가가치세 감면신청서",
+ "metrics": {
+  "cells": 73,
+  "merges": 123,
+  "hangul": 1233,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 12848,
+  "risks": [
+   "중첩표 8줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18438173",
+  "name": "소규모 개인사업자 부가가치세 감면신청서",
+  "cat": "세무·사업자",
+  "nestedTables": 8,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18438173.xlsx"
+ },
+ "src": {
+  "cells": 73,
+  "merges": 118,
+  "hangul": 1233,
+  "grid": 1108,
+  "tables": 2,
+  "nested": 8,
+  "vertical": 0,
+  "colset": [
+   4,
+   28
+  ],
+  "snapErr": 0
+ }
+}

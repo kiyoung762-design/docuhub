@@ -1,0 +1,39 @@
+{
+ "id": "law-18482103",
+ "name": "보조기기(휠체어·의료용 스쿠터) 처방전",
+ "metrics": {
+  "cells": 155,
+  "merges": 171,
+  "hangul": 2178,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 14719,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18482103",
+  "name": "보조기기(휠체어·의료용 스쿠터) 처방전",
+  "cat": "보건·의료",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18482103.xlsx"
+ },
+ "src": {
+  "cells": 155,
+  "merges": 133,
+  "hangul": 2178,
+  "grid": 886,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   8,
+   15
+  ],
+  "snapErr": 0
+ }
+}

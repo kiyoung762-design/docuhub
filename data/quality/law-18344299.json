@@ -1,0 +1,38 @@
+{
+ "id": "law-18344299",
+ "name": "승강기 안전관리자 선임·변경 통보서",
+ "metrics": {
+  "cells": 57,
+  "merges": 70,
+  "hangul": 570,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10110,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18344299",
+  "name": "승강기 안전관리자 선임·변경 통보서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18344299.xlsx"
+ },
+ "src": {
+  "cells": 57,
+  "merges": 70,
+  "hangul": 570,
+  "grid": 837,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   27
+  ],
+  "snapErr": 0
+ }
+}

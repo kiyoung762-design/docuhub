@@ -1,0 +1,39 @@
+{
+ "id": "law-18687511",
+ "name": "한부모가족복지시설 설치신고서",
+ "metrics": {
+  "cells": 93,
+  "merges": 149,
+  "hangul": 494,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 12325,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18687511",
+  "name": "한부모가족복지시설 설치신고서",
+  "cat": "복지·사회서비스",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18687511.xlsx"
+ },
+ "src": {
+  "cells": 93,
+  "merges": 140,
+  "hangul": 494,
+  "grid": 1223,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   18,
+   29
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "law-18685499",
+ "name": "부속 의료기관 개설 신고·허가 신청서",
+ "metrics": {
+  "cells": 365,
+  "merges": 572,
+  "hangul": 2917,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 29384,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18685499",
+  "name": "부속 의료기관 개설 신고·허가 신청서",
+  "cat": "보건·의료",
+  "nestedTables": 0,
+  "tableCount": 4,
+  "file": "forms/xlsx/law-18685499.xlsx"
+ },
+ "src": {
+  "cells": 365,
+  "merges": 490,
+  "hangul": 2917,
+  "grid": 3464,
+  "tables": 4,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   9,
+   24,
+   36,
+   43
+  ],
+  "snapErr": 0
+ }
+}

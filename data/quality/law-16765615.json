@@ -1,0 +1,40 @@
+{
+ "id": "law-16765615",
+ "name": "인감증명서",
+ "metrics": {
+  "cells": 34,
+  "merges": 50,
+  "hangul": 1037,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9386,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-16765615",
+  "name": "인감증명서",
+  "cat": "민원·증명",
+  "nestedTables": 1,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-16765615.xlsx"
+ },
+ "src": {
+  "cells": 31,
+  "merges": 47,
+  "hangul": 1037,
+  "grid": 399,
+  "tables": 1,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   19
+  ],
+  "snapErr": 0
+ }
+}

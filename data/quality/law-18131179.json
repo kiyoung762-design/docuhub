@@ -1,0 +1,40 @@
+{
+ "id": "law-18131179",
+ "name": "협정관세 적용신청서 (FTA)",
+ "metrics": {
+  "cells": 257,
+  "merges": 249,
+  "hangul": 3617,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 16275,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18131179",
+  "name": "협정관세 적용신청서 (FTA)",
+  "cat": "관세·무역",
+  "nestedTables": 0,
+  "tableCount": 5,
+  "file": "forms/xlsx/law-18131179.xlsx"
+ },
+ "src": {
+  "cells": 257,
+  "merges": 66,
+  "hangul": 3617,
+  "grid": 575,
+  "tables": 5,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   3,
+   4,
+   9
+  ],
+  "snapErr": 0
+ }
+}

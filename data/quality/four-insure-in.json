@@ -1,0 +1,44 @@
+{
+ "id": "four-insure-in",
+ "name": "4대보험 자격취득 신고서",
+ "metrics": {
+  "cells": 237,
+  "merges": 360,
+  "hangul": 6053,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 30717,
+  "risks": [
+   "중첩표 8줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "four-insure-in",
+  "name": "4대보험 자격취득 신고서",
+  "cat": "인사·노무",
+  "nestedTables": 8,
+  "tableCount": 6,
+  "file": "forms/xlsx/four-insure-in.xlsx"
+ },
+ "src": {
+  "cells": 237,
+  "merges": 298,
+  "hangul": 6053,
+  "grid": 1782,
+  "tables": 6,
+  "nested": 8,
+  "vertical": 0,
+  "colset": [
+   1,
+   2,
+   5,
+   14,
+   31
+  ],
+  "snapErr": 0
+ }
+}

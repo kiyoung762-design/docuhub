@@ -1,0 +1,38 @@
+{
+ "id": "law-18002403",
+ "name": "학교발전기금 기탁서",
+ "metrics": {
+  "cells": 18,
+  "merges": 19,
+  "hangul": 237,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 6821,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18002403",
+  "name": "학교발전기금 기탁서",
+  "cat": "교육·학교",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18002403.xlsx"
+ },
+ "src": {
+  "cells": 18,
+  "merges": 19,
+  "hangul": 237,
+  "grid": 96,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   6
+  ],
+  "snapErr": 0
+ }
+}

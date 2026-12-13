@@ -1,0 +1,39 @@
+{
+ "id": "law-18275413",
+ "name": "자영업자 고용보험가입신청서",
+ "metrics": {
+  "cells": 55,
+  "merges": 79,
+  "hangul": 2079,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 11712,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18275413",
+  "name": "자영업자 고용보험가입신청서",
+  "cat": "4대보험",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18275413.xlsx"
+ },
+ "src": {
+  "cells": 55,
+  "merges": 77,
+  "hangul": 2079,
+  "grid": 442,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   3,
+   14
+  ],
+  "snapErr": 0
+ }
+}

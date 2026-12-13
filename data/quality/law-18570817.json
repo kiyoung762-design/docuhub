@@ -1,0 +1,38 @@
+{
+ "id": "law-18570817",
+ "name": "관광종사원 자격시험 면제신청서",
+ "metrics": {
+  "cells": 32,
+  "merges": 58,
+  "hangul": 522,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8913,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18570817",
+  "name": "관광종사원 자격시험 면제신청서",
+  "cat": "문화·관광·체육",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18570817.xlsx"
+ },
+ "src": {
+  "cells": 32,
+  "merges": 58,
+  "hangul": 522,
+  "grid": 540,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   18
+  ],
+  "snapErr": 0
+ }
+}

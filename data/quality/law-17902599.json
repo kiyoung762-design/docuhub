@@ -1,0 +1,38 @@
+{
+ "id": "law-17902599",
+ "name": "장애인복지급여수급계좌 입금 신청서",
+ "metrics": {
+  "cells": 31,
+  "merges": 37,
+  "hangul": 294,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7877,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-17902599",
+  "name": "장애인복지급여수급계좌 입금 신청서",
+  "cat": "복지·사회서비스",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-17902599.xlsx"
+ },
+ "src": {
+  "cells": 31,
+  "merges": 37,
+  "hangul": 294,
+  "grid": 336,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   16
+  ],
+  "snapErr": 0
+ }
+}

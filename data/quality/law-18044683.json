@@ -1,0 +1,41 @@
+{
+ "id": "law-18044683",
+ "name": "간이과세자 부가가치세 신고서",
+ "metrics": {
+  "cells": 391,
+  "merges": 634,
+  "hangul": 4920,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 37785,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18044683",
+  "name": "간이과세자 부가가치세 신고서",
+  "cat": "세무·사업자",
+  "nestedTables": 0,
+  "tableCount": 4,
+  "file": "forms/xlsx/law-18044683.xlsx"
+ },
+ "src": {
+  "cells": 383,
+  "merges": 451,
+  "hangul": 4920,
+  "grid": 4478,
+  "tables": 4,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   3,
+   7,
+   22,
+   48
+  ],
+  "snapErr": 0
+ }
+}

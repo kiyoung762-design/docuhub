@@ -1,0 +1,43 @@
+{
+ "id": "law-18438063",
+ "name": "근로·자녀장려금 신청서",
+ "metrics": {
+  "cells": 251,
+  "merges": 365,
+  "hangul": 5461,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 28379,
+  "risks": [
+   "중첩표 36줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18438063",
+  "name": "근로·자녀장려금 신청서",
+  "cat": "세무·사업자",
+  "nestedTables": 36,
+  "tableCount": 6,
+  "file": "forms/xlsx/law-18438063.xlsx"
+ },
+ "src": {
+  "cells": 235,
+  "merges": 305,
+  "hangul": 5461,
+  "grid": 2354,
+  "tables": 6,
+  "nested": 36,
+  "vertical": 0,
+  "colset": [
+   1,
+   2,
+   22,
+   41
+  ],
+  "snapErr": 0
+ }
+}

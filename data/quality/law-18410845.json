@@ -1,0 +1,39 @@
+{
+ "id": "law-18410845",
+ "name": "법인설립신고 및 사업자등록신청서",
+ "metrics": {
+  "cells": 185,
+  "merges": 305,
+  "hangul": 2518,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 26483,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18410845",
+  "name": "법인설립신고 및 사업자등록신청서",
+  "cat": "세무·사업자",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18410845.xlsx"
+ },
+ "src": {
+  "cells": 185,
+  "merges": 296,
+  "hangul": 2518,
+  "grid": 3802,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   14,
+   60
+  ],
+  "snapErr": 0
+ }
+}

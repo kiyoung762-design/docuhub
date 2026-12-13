@@ -1,0 +1,38 @@
+{
+ "id": "warranty-deposit",
+ "name": "하자보수보증금납부서",
+ "metrics": {
+  "cells": 32,
+  "merges": 28,
+  "hangul": 191,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 6812,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "warranty-deposit",
+  "name": "하자보수보증금납부서",
+  "cat": "조달·국가계약",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/warranty-deposit.xlsx"
+ },
+ "src": {
+  "cells": 32,
+  "merges": 28,
+  "hangul": 191,
+  "grid": 135,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   9
+  ],
+  "snapErr": 0
+ }
+}

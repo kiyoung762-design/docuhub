@@ -1,0 +1,38 @@
+{
+ "id": "fixed-date-house",
+ "name": "확정일자 (주택 임대차)",
+ "metrics": {
+  "cells": 2,
+  "merges": 0,
+  "hangul": 42,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 5568,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "fixed-date-house",
+  "name": "확정일자 (주택 임대차)",
+  "cat": "민원·증명",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/fixed-date-house.xlsx"
+ },
+ "src": {
+  "cells": 2,
+  "merges": 0,
+  "hangul": 42,
+  "grid": 3,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1
+  ],
+  "snapErr": 0
+ }
+}

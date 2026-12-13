@@ -1,0 +1,40 @@
+{
+ "id": "law-18615349",
+ "name": "토양오염검사 신청서",
+ "metrics": {
+  "cells": 32,
+  "merges": 41,
+  "hangul": 296,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8334,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18615349",
+  "name": "토양오염검사 신청서",
+  "cat": "환경·에너지",
+  "nestedTables": 1,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18615349.xlsx"
+ },
+ "src": {
+  "cells": 32,
+  "merges": 41,
+  "hangul": 296,
+  "grid": 513,
+  "tables": 1,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   19
+  ],
+  "snapErr": 0
+ }
+}

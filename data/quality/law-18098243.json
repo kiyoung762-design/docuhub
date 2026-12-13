@@ -1,0 +1,39 @@
+{
+ "id": "law-18098243",
+ "name": "기계설비성능점검업 등록신청서",
+ "metrics": {
+  "cells": 74,
+  "merges": 101,
+  "hangul": 1107,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 11205,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18098243",
+  "name": "기계설비성능점검업 등록신청서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18098243.xlsx"
+ },
+ "src": {
+  "cells": 74,
+  "merges": 91,
+  "hangul": 1107,
+  "grid": 827,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   17,
+   22
+  ],
+  "snapErr": 0
+ }
+}

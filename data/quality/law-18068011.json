@@ -1,0 +1,38 @@
+{
+ "id": "law-18068011",
+ "name": "국세환급금신청서",
+ "metrics": {
+  "cells": 24,
+  "merges": 61,
+  "hangul": 178,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7344,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18068011",
+  "name": "국세환급금신청서",
+  "cat": "세무·사업자",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18068011.xlsx"
+ },
+ "src": {
+  "cells": 24,
+  "merges": 61,
+  "hangul": 178,
+  "grid": 204,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   12
+  ],
+  "snapErr": 0
+ }
+}

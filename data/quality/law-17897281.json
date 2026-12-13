@@ -1,0 +1,38 @@
+{
+ "id": "law-17897281",
+ "name": "하도급계획서 (입찰 시)",
+ "metrics": {
+  "cells": 27,
+  "merges": 23,
+  "hangul": 445,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7231,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-17897281",
+  "name": "하도급계획서 (입찰 시)",
+  "cat": "계약·하도급",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-17897281.xlsx"
+ },
+ "src": {
+  "cells": 27,
+  "merges": 23,
+  "hangul": 445,
+  "grid": 144,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   9
+  ],
+  "snapErr": 0
+ }
+}

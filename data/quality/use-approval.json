@@ -1,0 +1,39 @@
+{
+ "id": "use-approval",
+ "name": "사용승인 조사·검사조서",
+ "metrics": {
+  "cells": 197,
+  "merges": 193,
+  "hangul": 1627,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 11829,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "use-approval",
+  "name": "사용승인 조사·검사조서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/use-approval.xlsx"
+ },
+ "src": {
+  "cells": 197,
+  "merges": 106,
+  "hangul": 1627,
+  "grid": 540,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   5,
+   10
+  ],
+  "snapErr": 0
+ }
+}

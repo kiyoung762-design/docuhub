@@ -1,0 +1,38 @@
+{
+ "id": "law-16959215",
+ "name": "자활센터 지정신청서",
+ "metrics": {
+  "cells": 66,
+  "merges": 99,
+  "hangul": 385,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10365,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-16959215",
+  "name": "자활센터 지정신청서",
+  "cat": "복지·사회서비스",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-16959215.xlsx"
+ },
+ "src": {
+  "cells": 66,
+  "merges": 99,
+  "hangul": 385,
+  "grid": 986,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   29
+  ],
+  "snapErr": 0
+ }
+}

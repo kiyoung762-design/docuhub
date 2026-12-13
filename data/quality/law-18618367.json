@@ -1,0 +1,38 @@
+{
+ "id": "law-18618367",
+ "name": "응급의료시설 설치신고서",
+ "metrics": {
+  "cells": 45,
+  "merges": 52,
+  "hangul": 300,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8399,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18618367",
+  "name": "응급의료시설 설치신고서",
+  "cat": "보건·의료",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18618367.xlsx"
+ },
+ "src": {
+  "cells": 45,
+  "merges": 50,
+  "hangul": 300,
+  "grid": 500,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   20
+  ],
+  "snapErr": 0
+ }
+}

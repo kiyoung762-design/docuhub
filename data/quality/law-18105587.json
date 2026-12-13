@@ -1,0 +1,39 @@
+{
+ "id": "law-18105587",
+ "name": "주민등록증 발급 신청서",
+ "metrics": {
+  "cells": 92,
+  "merges": 139,
+  "hangul": 2505,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 14084,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18105587",
+  "name": "주민등록증 발급 신청서",
+  "cat": "민원·증명",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18105587.xlsx"
+ },
+ "src": {
+  "cells": 90,
+  "merges": 115,
+  "hangul": 2505,
+  "grid": 797,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   7,
+   17
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "law-18613005",
+ "name": "항공기 입출항 신고서",
+ "metrics": {
+  "cells": 79,
+  "merges": 91,
+  "hangul": 854,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 12312,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18613005",
+  "name": "항공기 입출항 신고서",
+  "cat": "교통·자동차·물류",
+  "nestedTables": 0,
+  "tableCount": 4,
+  "file": "forms/xlsx/law-18613005.xlsx"
+ },
+ "src": {
+  "cells": 79,
+  "merges": 76,
+  "hangul": 854,
+  "grid": 462,
+  "tables": 4,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   6,
+   7,
+   19,
+   21
+  ],
+  "snapErr": 0
+ }
+}

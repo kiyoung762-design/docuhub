@@ -1,0 +1,40 @@
+{
+ "id": "law-18497033",
+ "name": "중증장애인 출퇴근 교통비 지원 신청서",
+ "metrics": {
+  "cells": 41,
+  "merges": 65,
+  "hangul": 691,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9007,
+  "risks": [
+   "중첩표 3줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18497033",
+  "name": "중증장애인 출퇴근 교통비 지원 신청서",
+  "cat": "복지·사회서비스",
+  "nestedTables": 3,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18497033.xlsx"
+ },
+ "src": {
+  "cells": 41,
+  "merges": 64,
+  "hangul": 691,
+  "grid": 403,
+  "tables": 1,
+  "nested": 3,
+  "vertical": 0,
+  "colset": [
+   13
+  ],
+  "snapErr": 0
+ }
+}

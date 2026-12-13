@@ -1,0 +1,40 @@
+{
+ "id": "law-18131183",
+ "name": "원산지증명서 발급(재발급·정정)신청서",
+ "metrics": {
+  "cells": 201,
+  "merges": 175,
+  "hangul": 3800,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 17380,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18131183",
+  "name": "원산지증명서 발급(재발급·정정)신청서",
+  "cat": "관세·무역",
+  "nestedTables": 0,
+  "tableCount": 4,
+  "file": "forms/xlsx/law-18131183.xlsx"
+ },
+ "src": {
+  "cells": 201,
+  "merges": 130,
+  "hangul": 3800,
+  "grid": 1105,
+  "tables": 4,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   4,
+   12,
+   19
+  ],
+  "snapErr": 0
+ }
+}

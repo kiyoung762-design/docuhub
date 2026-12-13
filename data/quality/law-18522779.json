@@ -1,0 +1,41 @@
+{
+ "id": "law-18522779",
+ "name": "농지전용허가신청서",
+ "metrics": {
+  "cells": 96,
+  "merges": 304,
+  "hangul": 1053,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 16799,
+  "risks": [
+   "중첩표 4줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18522779",
+  "name": "농지전용허가신청서",
+  "cat": "농림·수산·식품",
+  "nestedTables": 4,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18522779.xlsx"
+ },
+ "src": {
+  "cells": 96,
+  "merges": 293,
+  "hangul": 1053,
+  "grid": 1764,
+  "tables": 2,
+  "nested": 4,
+  "vertical": 0,
+  "colset": [
+   17,
+   33
+  ],
+  "snapErr": 0
+ }
+}

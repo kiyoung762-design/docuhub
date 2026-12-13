@@ -1,0 +1,39 @@
+{
+ "id": "law-18570767",
+ "name": "관광 편의시설업 지정신청서",
+ "metrics": {
+  "cells": 58,
+  "merges": 77,
+  "hangul": 1443,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 11591,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18570767",
+  "name": "관광 편의시설업 지정신청서",
+  "cat": "문화·관광·체육",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18570767.xlsx"
+ },
+ "src": {
+  "cells": 58,
+  "merges": 73,
+  "hangul": 1443,
+  "grid": 740,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   3,
+   23
+  ],
+  "snapErr": 0
+ }
+}

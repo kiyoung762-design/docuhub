@@ -1,0 +1,38 @@
+{
+ "id": "law-18201239",
+ "name": "배수설비 설치 승인신청서",
+ "metrics": {
+  "cells": 69,
+  "merges": 83,
+  "hangul": 476,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 10382,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18201239",
+  "name": "배수설비 설치 승인신청서",
+  "cat": "환경·에너지",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18201239.xlsx"
+ },
+ "src": {
+  "cells": 69,
+  "merges": 83,
+  "hangul": 476,
+  "grid": 952,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   28
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "law-18680645",
+ "name": "부당해고등의 구제 신청서",
+ "metrics": {
+  "cells": 45,
+  "merges": 53,
+  "hangul": 267,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8385,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18680645",
+  "name": "부당해고등의 구제 신청서",
+  "cat": "인사·노무",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18680645.xlsx"
+ },
+ "src": {
+  "cells": 45,
+  "merges": 53,
+  "hangul": 267,
+  "grid": 510,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   17
+  ],
+  "snapErr": 0
+ }
+}

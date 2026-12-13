@@ -1,0 +1,41 @@
+{
+ "id": "law-18596067",
+ "name": "사업장폐기물배출자 신고서",
+ "metrics": {
+  "cells": 75,
+  "merges": 103,
+  "hangul": 1085,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 11798,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18596067",
+  "name": "사업장폐기물배출자 신고서",
+  "cat": "환경·에너지",
+  "nestedTables": 1,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18596067.xlsx"
+ },
+ "src": {
+  "cells": 75,
+  "merges": 92,
+  "hangul": 1085,
+  "grid": 827,
+  "tables": 2,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   4,
+   25
+  ],
+  "snapErr": 0
+ }
+}

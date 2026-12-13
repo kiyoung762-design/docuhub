@@ -1,0 +1,41 @@
+{
+ "id": "law-18658681",
+ "name": "감염병 발생·사망 신고서",
+ "metrics": {
+  "cells": 79,
+  "merges": 96,
+  "hangul": 2227,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 13592,
+  "risks": [
+   "중첩표 28줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18658681",
+  "name": "감염병 발생·사망 신고서",
+  "cat": "보건·의료",
+  "nestedTables": 28,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18658681.xlsx"
+ },
+ "src": {
+  "cells": 74,
+  "merges": 75,
+  "hangul": 2227,
+  "grid": 624,
+  "tables": 2,
+  "nested": 28,
+  "vertical": 0,
+  "colset": [
+   6,
+   18
+  ],
+  "snapErr": 0
+ }
+}

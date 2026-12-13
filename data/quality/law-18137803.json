@@ -1,0 +1,41 @@
+{
+ "id": "law-18137803",
+ "name": "특허권 존속기간 연장등록출원서",
+ "metrics": {
+  "cells": 33,
+  "merges": 32,
+  "hangul": 4819,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 12475,
+  "risks": [
+   "중첩표 15줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18137803",
+  "name": "특허권 존속기간 연장등록출원서",
+  "cat": "특허·지식재산",
+  "nestedTables": 15,
+  "tableCount": 3,
+  "file": "forms/xlsx/law-18137803.xlsx"
+ },
+ "src": {
+  "cells": 9,
+  "merges": 4,
+  "hangul": 4819,
+  "grid": 13,
+  "tables": 3,
+  "nested": 15,
+  "vertical": 0,
+  "colset": [
+   1,
+   2
+  ],
+  "snapErr": 0
+ }
+}

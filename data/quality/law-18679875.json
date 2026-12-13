@@ -1,0 +1,39 @@
+{
+ "id": "law-18679875",
+ "name": "간이대지급금 지급청구서",
+ "metrics": {
+  "cells": 65,
+  "merges": 100,
+  "hangul": 2912,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 13017,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18679875",
+  "name": "간이대지급금 지급청구서",
+  "cat": "인사·노무",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18679875.xlsx"
+ },
+ "src": {
+  "cells": 60,
+  "merges": 87,
+  "hangul": 2912,
+  "grid": 690,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   10,
+   14
+  ],
+  "snapErr": 0
+ }
+}

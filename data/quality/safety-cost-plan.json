@@ -1,0 +1,39 @@
+{
+ "id": "safety-cost-plan",
+ "name": "산업안전보건관리비 사용계획서",
+ "metrics": {
+  "cells": 58,
+  "merges": 89,
+  "hangul": 355,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8611,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "safety-cost-plan",
+  "name": "산업안전보건관리비 사용계획서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/safety-cost-plan.xlsx"
+ },
+ "src": {
+  "cells": 58,
+  "merges": 59,
+  "hangul": 355,
+  "grid": 391,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   7,
+   11
+  ],
+  "snapErr": 0
+ }
+}

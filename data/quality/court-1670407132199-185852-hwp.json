@@ -1,0 +1,39 @@
+{
+ "id": "court-1670407132199-185852-hwp",
+ "name": "제소전 화해신청서",
+ "metrics": {
+  "cells": 44,
+  "merges": 40,
+  "hangul": 569,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7332,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "court-1670407132199-185852-hwp",
+  "name": "제소전 화해신청서",
+  "cat": "법원·채권",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/court-1670407132199-185852-hwp.xlsx"
+ },
+ "src": {
+  "cells": 44,
+  "merges": 1,
+  "hangul": 569,
+  "grid": 9,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1,
+   4
+  ],
+  "snapErr": 0
+ }
+}

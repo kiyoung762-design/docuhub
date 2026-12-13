@@ -1,0 +1,40 @@
+{
+ "id": "tax-clear",
+ "name": "국세 납세증명서",
+ "metrics": {
+  "cells": 42,
+  "merges": 60,
+  "hangul": 390,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8295,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "tax-clear",
+  "name": "국세 납세증명서",
+  "cat": "세무·사업자",
+  "nestedTables": 1,
+  "tableCount": 1,
+  "file": "forms/xlsx/tax-clear.xlsx"
+ },
+ "src": {
+  "cells": 42,
+  "merges": 55,
+  "hangul": 390,
+  "grid": 330,
+  "tables": 1,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   11
+  ],
+  "snapErr": 0
+ }
+}

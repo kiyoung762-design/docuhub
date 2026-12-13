@@ -1,0 +1,41 @@
+{
+ "id": "law-18275193",
+ "name": "4대보험 사업장 성립신고서",
+ "metrics": {
+  "cells": 247,
+  "merges": 393,
+  "hangul": 5170,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 32351,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18275193",
+  "name": "4대보험 사업장 성립신고서",
+  "cat": "4대보험",
+  "nestedTables": 0,
+  "tableCount": 4,
+  "file": "forms/xlsx/law-18275193.xlsx"
+ },
+ "src": {
+  "cells": 241,
+  "merges": 282,
+  "hangul": 5170,
+  "grid": 3206,
+  "tables": 4,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   6,
+   16,
+   18,
+   40
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "law-18131279",
+ "name": "협정관세 적용제한자 지정해제 신청서",
+ "metrics": {
+  "cells": 29,
+  "merges": 39,
+  "hangul": 284,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7849,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18131279",
+  "name": "협정관세 적용제한자 지정해제 신청서",
+  "cat": "관세·무역",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18131279.xlsx"
+ },
+ "src": {
+  "cells": 29,
+  "merges": 39,
+  "hangul": 284,
+  "grid": 220,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   10
+  ],
+  "snapErr": 0
+ }
+}

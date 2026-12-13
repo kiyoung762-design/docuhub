@@ -1,0 +1,39 @@
+{
+ "id": "law-17649083",
+ "name": "유해화학물질 취급 도급신고서",
+ "metrics": {
+  "cells": 53,
+  "merges": 55,
+  "hangul": 586,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9044,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-17649083",
+  "name": "유해화학물질 취급 도급신고서",
+  "cat": "환경·에너지",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-17649083.xlsx"
+ },
+ "src": {
+  "cells": 53,
+  "merges": 53,
+  "hangul": 586,
+  "grid": 336,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   6,
+   12
+  ],
+  "snapErr": 0
+ }
+}

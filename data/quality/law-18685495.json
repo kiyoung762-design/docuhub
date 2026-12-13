@@ -1,0 +1,38 @@
+{
+ "id": "law-18685495",
+ "name": "의료기관 휴업·폐업 신고서",
+ "metrics": {
+  "cells": 50,
+  "merges": 57,
+  "hangul": 992,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9920,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18685495",
+  "name": "의료기관 휴업·폐업 신고서",
+  "cat": "보건·의료",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18685495.xlsx"
+ },
+ "src": {
+  "cells": 50,
+  "merges": 51,
+  "hangul": 992,
+  "grid": 576,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   18
+  ],
+  "snapErr": 0
+ }
+}

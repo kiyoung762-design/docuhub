@@ -1,0 +1,39 @@
+{
+ "id": "law-18194389",
+ "name": "디자인일부심사등록 이의신청서",
+ "metrics": {
+  "cells": 48,
+  "merges": 44,
+  "hangul": 3526,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 11563,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18194389",
+  "name": "디자인일부심사등록 이의신청서",
+  "cat": "특허·지식재산",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18194389.xlsx"
+ },
+ "src": {
+  "cells": 31,
+  "merges": 26,
+  "hangul": 3526,
+  "grid": 105,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   3,
+   9
+  ],
+  "snapErr": 0
+ }
+}

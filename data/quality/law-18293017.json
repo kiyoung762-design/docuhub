@@ -1,0 +1,38 @@
+{
+ "id": "law-18293017",
+ "name": "교습비등 영수증 원부",
+ "metrics": {
+  "cells": 32,
+  "merges": 46,
+  "hangul": 254,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7293,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18293017",
+  "name": "교습비등 영수증 원부",
+  "cat": "교육·학교",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18293017.xlsx"
+ },
+ "src": {
+  "cells": 32,
+  "merges": 46,
+  "hangul": 254,
+  "grid": 224,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   16
+  ],
+  "snapErr": 0
+ }
+}

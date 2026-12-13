@@ -1,0 +1,38 @@
+{
+ "id": "law-18685553",
+ "name": "의료법인 정관변경 허가신청서",
+ "metrics": {
+  "cells": 25,
+  "merges": 34,
+  "hangul": 295,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 7519,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18685553",
+  "name": "의료법인 정관변경 허가신청서",
+  "cat": "보건·의료",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18685553.xlsx"
+ },
+ "src": {
+  "cells": 25,
+  "merges": 31,
+  "hangul": 295,
+  "grid": 238,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   14
+  ],
+  "snapErr": 0
+ }
+}

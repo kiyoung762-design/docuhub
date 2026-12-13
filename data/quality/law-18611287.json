@@ -1,0 +1,38 @@
+{
+ "id": "law-18611287",
+ "name": "어린이집 변경인가신청서",
+ "metrics": {
+  "cells": 59,
+  "merges": 76,
+  "hangul": 885,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9568,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18611287",
+  "name": "어린이집 변경인가신청서",
+  "cat": "교육·학교",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18611287.xlsx"
+ },
+ "src": {
+  "cells": 59,
+  "merges": 76,
+  "hangul": 885,
+  "grid": 546,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   14
+  ],
+  "snapErr": 0
+ }
+}

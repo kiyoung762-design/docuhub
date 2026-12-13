@@ -1,0 +1,41 @@
+{
+ "id": "law-18131225",
+ "name": "중국 원산지증명서 서식",
+ "metrics": {
+  "cells": 27,
+  "merges": 23,
+  "hangul": 1035,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9042,
+  "risks": [
+   "중첩표 5줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18131225",
+  "name": "중국 원산지증명서 서식",
+  "cat": "관세·무역",
+  "nestedTables": 5,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18131225.xlsx"
+ },
+ "src": {
+  "cells": 23,
+  "merges": 16,
+  "hangul": 1035,
+  "grid": 88,
+  "tables": 2,
+  "nested": 5,
+  "vertical": 0,
+  "colset": [
+   2,
+   8
+  ],
+  "snapErr": 0
+ }
+}

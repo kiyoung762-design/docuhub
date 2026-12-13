@@ -1,0 +1,38 @@
+{
+ "id": "law-18687649",
+ "name": "경쟁입찰참가통지서",
+ "metrics": {
+  "cells": 28,
+  "merges": 22,
+  "hangul": 185,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 6801,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18687649",
+  "name": "경쟁입찰참가통지서",
+  "cat": "조달·국가계약",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18687649.xlsx"
+ },
+ "src": {
+  "cells": 28,
+  "merges": 22,
+  "hangul": 185,
+  "grid": 126,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   9
+  ],
+  "snapErr": 0
+ }
+}

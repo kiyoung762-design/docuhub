@@ -1,0 +1,38 @@
+{
+ "id": "work-rules",
+ "name": "취업규칙 신고서",
+ "metrics": {
+  "cells": 43,
+  "merges": 45,
+  "hangul": 419,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8248,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "work-rules",
+  "name": "취업규칙 신고서",
+  "cat": "인사·노무",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/work-rules.xlsx"
+ },
+ "src": {
+  "cells": 43,
+  "merges": 45,
+  "hangul": 419,
+  "grid": 384,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   16
+  ],
+  "snapErr": 0
+ }
+}

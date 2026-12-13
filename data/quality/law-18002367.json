@@ -1,0 +1,40 @@
+{
+ "id": "law-18002367",
+ "name": "고등학교 졸업학력 검정고시 합격증명서",
+ "metrics": {
+  "cells": 3,
+  "merges": 2,
+  "hangul": 107,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 5867,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18002367",
+  "name": "고등학교 졸업학력 검정고시 합격증명서",
+  "cat": "교육·학교",
+  "nestedTables": 1,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18002367.xlsx"
+ },
+ "src": {
+  "cells": 3,
+  "merges": 2,
+  "hangul": 107,
+  "grid": 6,
+  "tables": 1,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   2
+  ],
+  "snapErr": 0
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "law-18437947",
+ "name": "소형주택 임대사업자 세액감면신청서",
+ "metrics": {
+  "cells": 112,
+  "merges": 141,
+  "hangul": 2562,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 13635,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18437947",
+  "name": "소형주택 임대사업자 세액감면신청서",
+  "cat": "세무·사업자",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18437947.xlsx"
+ },
+ "src": {
+  "cells": 104,
+  "merges": 129,
+  "hangul": 2562,
+  "grid": 1004,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   1,
+   25
+  ],
+  "snapErr": 0
+ }
+}

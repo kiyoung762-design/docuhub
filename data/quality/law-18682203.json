@@ -1,0 +1,47 @@
+{
+ "id": "law-18682203",
+ "name": "소방시설등 자체점검 실시결과 보고서",
+ "metrics": {
+  "cells": 315,
+  "merges": 370,
+  "hangul": 7028,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 26673,
+  "risks": [
+   "중첩표 15줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18682203",
+  "name": "소방시설등 자체점검 실시결과 보고서",
+  "cat": "건설·설비·안전",
+  "nestedTables": 15,
+  "tableCount": 10,
+  "file": "forms/xlsx/law-18682203.xlsx"
+ },
+ "src": {
+  "cells": 308,
+  "merges": 257,
+  "hangul": 7028,
+  "grid": 1244,
+  "tables": 10,
+  "nested": 15,
+  "vertical": 0,
+  "colset": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   9,
+   10,
+   12
+  ],
+  "snapErr": 0
+ }
+}

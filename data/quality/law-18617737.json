@@ -1,0 +1,40 @@
+{
+ "id": "law-18617737",
+ "name": "약국·의약품판매업 폐업·휴업 신고서",
+ "metrics": {
+  "cells": 47,
+  "merges": 63,
+  "hangul": 700,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 9694,
+  "risks": [
+   "중첩표 1줄"
+  ],
+  "tier": "rough",
+  "tables": 1,
+  "id": "law-18617737",
+  "name": "약국·의약품판매업 폐업·휴업 신고서",
+  "cat": "보건·의료",
+  "nestedTables": 1,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18617737.xlsx"
+ },
+ "src": {
+  "cells": 47,
+  "merges": 58,
+  "hangul": 700,
+  "grid": 608,
+  "tables": 1,
+  "nested": 1,
+  "vertical": 0,
+  "colset": [
+   19
+  ],
+  "snapErr": 0
+ }
+}

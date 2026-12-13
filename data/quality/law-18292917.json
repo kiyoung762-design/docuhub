@@ -1,0 +1,39 @@
+{
+ "id": "law-18292917",
+ "name": "학원설립·운영등록신청서",
+ "metrics": {
+  "cells": 62,
+  "merges": 113,
+  "hangul": 662,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 11348,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18292917",
+  "name": "학원설립·운영등록신청서",
+  "cat": "교육·학교",
+  "nestedTables": 0,
+  "tableCount": 2,
+  "file": "forms/xlsx/law-18292917.xlsx"
+ },
+ "src": {
+  "cells": 62,
+  "merges": 106,
+  "hangul": 662,
+  "grid": 850,
+  "tables": 2,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   10,
+   20
+  ],
+  "snapErr": 0
+ }
+}

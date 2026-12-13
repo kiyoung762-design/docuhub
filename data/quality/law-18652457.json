@@ -1,0 +1,38 @@
+{
+ "id": "law-18652457",
+ "name": "국제공인예방접종증명서 발급신청서",
+ "metrics": {
+  "cells": 28,
+  "merges": 42,
+  "hangul": 181,
+  "bad": 0,
+  "cellRate": 1.0,
+  "mergeRate": 1.0,
+  "hangulRate": 1.0,
+  "fillRate": 1.0,
+  "recall": 1.0,
+  "size": 8087,
+  "risks": [],
+  "tier": "clean",
+  "tables": 1,
+  "id": "law-18652457",
+  "name": "국제공인예방접종증명서 발급신청서",
+  "cat": "보건·의료",
+  "nestedTables": 0,
+  "tableCount": 1,
+  "file": "forms/xlsx/law-18652457.xlsx"
+ },
+ "src": {
+  "cells": 28,
+  "merges": 42,
+  "hangul": 181,
+  "grid": 312,
+  "tables": 1,
+  "nested": 0,
+  "vertical": 0,
+  "colset": [
+   13
+  ],
+  "snapErr": 0
+ }
+}
