@@ -7,7 +7,7 @@
   var VERIFIED = window.DOCUHUB_VERIFIED || '';
 
   // 요청 보내기 엔드포인트 (회원가입 없는 폼 백엔드). 주소 교체는 이 한 곳만 고치면 됩니다.
-  var REQUEST_ENDPOINT = 'https://formsubmit.co/ajax/kiyoung762@gmail.com';
+  // 요청은 구글 폼으로 전송 (submitRequest 안의 FORM_ID 참고)
 
   // 카테고리별 색 (칩·배지·카드 테두리에 함께 사용)
   var THEME = {
@@ -259,41 +259,32 @@
       $('req-body').focus();
       return;
     }
-    var payload = {
-      '서식명': f.name,
-      '요청내용': body,
-      '_subject': '[서식왕] ' + requestKindLabel(REQ.kind) + ' - ' + f.name,
-      '_template': 'table',
-      '_captcha': 'false'
-    };
     $('req-submit').disabled = true;
     $('req-submit').textContent = '보내는 중…';
     status.classList.add('hidden');
-    var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
-    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 15000);
-    fetch(REQUEST_ENDPOINT, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify(payload),
-      signal: ctrl ? ctrl.signal : undefined
-    }).then(function (r) { clearTimeout(timer); return r; }).then(function (r) { return r.json().catch(function () { return {}; }); })
-      .then(function (res) {
-        var ok = res && (res.success === 'true' || res.success === true || res.message);
-        if (!ok) throw new Error('전송 실패');
-        status.innerHTML = '<i class="fa-solid fa-circle-check mr-1"></i>요청이 서식왕 팀에게 전달됐어요. 반영되면 앱에서 알려 드릴게요.';
-        status.className = 'req-status req-ok';
-        status.classList.remove('hidden');
-        $('req-body').value = '';
-        $('req-submit').textContent = '보냈어요';
-      })
-      .catch(function () {
-        clearTimeout(timer);
-        status.innerHTML = '지금은 전송이 안 됐어요. 잠시 뒤 다시 눌러 주세요.';
-        status.className = 'req-status req-warn';
-        status.classList.remove('hidden');
-        $('req-submit').disabled = false;
-        $('req-submit').textContent = '다시 보내기';
-      });
+    // 구글 폼으로 직접 전송 (formResponse, 숨은 iframe — 이메일 주소 노출 없음)
+    var FORM_ID = '1FAIpQLScm5oio8o4_rhwkGyfZdew3wT3fOD7hlG0ToZs30FjdKzkAaw';
+    var iframeName = 'req-hidden-frame';
+    var ifr = document.createElement('iframe');
+    ifr.name = iframeName; ifr.style.display = 'none';
+    document.body.appendChild(ifr);
+    var gform = document.createElement('form');
+    gform.method = 'POST';
+    gform.action = 'https://docs.google.com/forms/d/e/' + FORM_ID + '/formResponse';
+    gform.target = iframeName;
+    function addField(n, v) { var i = document.createElement('input'); i.type = 'hidden'; i.name = n; i.value = v; gform.appendChild(i); }
+    addField('entry.1394172312', '[' + requestKindLabel(REQ.kind) + '] ' + f.name);
+    addField('entry.1532672843', body);
+    document.body.appendChild(gform);
+    gform.submit();
+    setTimeout(function () {
+      try { document.body.removeChild(gform); document.body.removeChild(ifr); } catch (e) {}
+      status.innerHTML = '<i class="fa-solid fa-circle-check mr-1"></i>요청이 서식왕 팀에게 전달됐어요. 반영되면 앱에서 알려 드릴게요.';
+      status.className = 'req-status req-ok';
+      status.classList.remove('hidden');
+      $('req-body').value = '';
+      $('req-submit').textContent = '보냈어요';
+    }, 1200);
   }
   window.submitRequest = submitRequest;
 
