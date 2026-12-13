@@ -570,7 +570,7 @@ def para(doc, text="", size=10.5, bold=False, color=None, align_="left",
 
 
 def doc_title(doc, text, sub=None):
-    p = para(doc, text, size=22, bold=True, align_="center", before=4, after=6)
+    p = para(doc, text, size=21, bold=True, align_="center", before=2, after=6)
     # 자간
     for r in p.runs:
         r._element.get_or_add_rPr().insert(0, OxmlElement("w:spacing"))
@@ -696,7 +696,7 @@ def write_lines(doc, n=2, indent=0.0, gap=None, spacing=None):
         cell.width = Cm(width)
         trPr = row._tr.get_or_add_trPr()
         tr_h = OxmlElement("w:trHeight")
-        tr_h.set(qn("w:val"), str(int(Cm(0.75).twips)))
+        tr_h.set(qn("w:val"), str(int(Cm(0.72).twips)))
         tr_h.set(qn("w:hRule"), "atLeast")
         trPr.append(tr_h)
         tcPr = cell._tc.get_or_add_tcPr()
@@ -730,7 +730,7 @@ def write_lines(doc, n=2, indent=0.0, gap=None, spacing=None):
 
 
 def heading(doc, text, size=11.5):
-    return para(doc, text, size=size, bold=True, before=12, after=4)
+    return para(doc, text, size=size, bold=True, before=10, after=3)
 
 
 def title_line(doc, gap=12):
@@ -787,7 +787,7 @@ def section_note(doc, lines):
 
 
 def sign_block(doc, left="20   .    .    .", right="(인)", who=""):
-    p = para(doc, left, size=10.5, align_="center", before=14, after=10)
+    p = para(doc, left, size=10.5, align_="center", before=12, after=8)
     p2 = para(doc, f"{who}                         {right}", size=10.5, align_="center", after=6)
     return p2
 
