@@ -674,8 +674,9 @@ def kv_table(doc, pairs, widths=(3.4, 12.4), label_fill="F3F5FA"):
         shd.set(qn("w:fill"), label_fill)
         cells[0]._tc.get_or_add_tcPr().append(shd)
         for c in cells:
-            c.paragraphs[0].paragraph_format.space_before = Pt(3)
-            c.paragraphs[0].paragraph_format.space_after = Pt(3)
+            c.paragraphs[0].paragraph_format.space_before = Pt(1)
+            c.paragraphs[0].paragraph_format.space_after = Pt(1)
+            c.paragraphs[0].paragraph_format.line_spacing = 1.15
     return table
 
 
@@ -730,7 +731,7 @@ def write_lines(doc, n=2, indent=0.0, gap=None, spacing=None):
 
 
 def heading(doc, text, size=11.5):
-    return para(doc, text, size=size, bold=True, before=10, after=3)
+    return para(doc, text, size=size, bold=True, before=8, after=3)
 
 
 def title_line(doc, gap=12):
@@ -806,7 +807,7 @@ def section_note(doc, lines, boxed=True):
 
 
 def sign_block(doc, left="20   .    .    .", right="(인)", who=""):
-    p = para(doc, left, size=10.5, align_="center", before=10, after=6)
+    p = para(doc, left, size=10.5, align_="center", before=8, after=5)
     p2 = para(doc, f"{who}                         {right}", size=10.5, align_="center", after=6)
     return p2
 
@@ -876,7 +877,7 @@ def build_attorney(path):
     sign_block(d, who="위임인")
 
     para(d, "첨부: 위임인 신분증 사본 1부, (필요한 경우) 인감증명서 1부", size=9.5,
-         color="4A5568", after=4)
+         color="4A5568", before=2, after=2)
 
     section_note(d, [
         "· 이 문서는 법정 서식이 아닌 통용 양식입니다. 제출처가 정한 서식이 있으면 그것을 쓰세요.",
