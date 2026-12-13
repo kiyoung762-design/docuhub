@@ -847,7 +847,7 @@
     var onlyBasics = sim.every(function (f) { return f.type === 'free'; }) && !count;
     $('similar-title').textContent = onlyBasics
       ? '이런 기본 양식은 바로 받으실 수 있어요'
-      : '‘' + q + '’와 비슷한 서식';
+      : '‘' + q + '’ — 이런 서식은 어떠세요';
     $('similar-list').innerHTML = sim.map(function (f) {
       var fm = (f.formats || []).slice().sort(function (a, b) {
         var order = { xlsx: 0, pdf: 1, hwp: 2, docx: 3 };
