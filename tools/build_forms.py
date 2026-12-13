@@ -679,24 +679,47 @@ def kv_table(doc, pairs, widths=(3.4, 12.4), label_fill="F3F5FA"):
     return table
 
 
-def write_lines(doc, n=2, indent=0.0, gap=10, spacing=1.3):
-    """손으로 적는 점선 줄."""
+def write_lines(doc, n=2, indent=0.0, gap=None, spacing=None):
+    """손으로 적는 점선 줄.
+
+    빈 문단에 밑줄 테두리를 주면 Word가 연속된 문단의 테두리를 합쳐 버려
+    줄이 하나로 보인다. 그래서 표의 각 줄에 밑변 테두리를 준다.
+    """
+    table = doc.add_table(rows=0, cols=1)
+    table.alignment = WD_TABLE_ALIGNMENT.CENTER
+    table.autofit = False
+    _no_borders(table)
+    width = 16.8 - indent
     for _ in range(n):
-        p = doc.add_paragraph()
-        p.paragraph_format.space_before = Pt(0)
-        p.paragraph_format.space_after = Pt(gap)
-        p.paragraph_format.line_spacing = spacing
-        if indent:
-            p.paragraph_format.left_indent = Cm(indent)
-        pPr = p._p.get_or_add_pPr()
-        bdr = OxmlElement("w:pBdr")
-        bottom = OxmlElement("w:bottom")
-        bottom.set(qn("w:val"), "dotted")
-        bottom.set(qn("w:sz"), "6")
-        bottom.set(qn("w:space"), "1")
-        bottom.set(qn("w:color"), "A9B1C4")
-        bdr.append(bottom)
-        pPr.append(bdr)
+        row = table.add_row()
+        cell = row.cells[0]
+        cell.width = Cm(width)
+        trPr = row._tr.get_or_add_trPr()
+        tr_h = OxmlElement("w:trHeight")
+        tr_h.set(qn("w:val"), str(int(Cm(0.92).twips)))
+        tr_h.set(qn("w:hRule"), "atLeast")
+        trPr.append(tr_h)
+        tcPr = cell._tc.get_or_add_tcPr()
+        mar = OxmlElement("w:tcMar")
+        for edge in ("left", "right"):
+            el = OxmlElement(f"w:{edge}")
+            el.set(qn("w:w"), "0")
+            el.set(qn("w:type"), "dxa")
+            mar.append(el)
+        tcPr.append(mar)
+        _border(cell, "bottom", sz=6, color="A9B1C4", val="dotted")
+        p = cell.paragraphs[0]
+        p.paragraph_format.space_before = Pt(4)
+        p.paragraph_format.space_after = Pt(0)
+        p.paragraph_format.line_spacing = 1.0
+    if indent:
+        tblPr = table._tbl.tblPr
+        ind = OxmlElement("w:tblInd")
+        ind.set(qn("w:w"), str(int(Cm(indent).twips)))
+        ind.set(qn("w:type"), "dxa")
+        tblPr.append(ind)
+    para(doc, "", size=3, after=2)
+    return table
 
 
 def heading(doc, text, size=11.5):
@@ -780,7 +803,7 @@ def build_content_cert(path):
     heading(d, "내  용")
     for i in range(1, 4):
         para(d, f"{i}. ", size=10.5, before=8, after=2)
-        write_lines(d, 2, indent=0.6, gap=5, spacing=1.15)
+        write_lines(d, 2, indent=0.6)
 
     para(d, "본 내용증명은 위와 같은 사실을 상대방에게 통지하기 위하여 발송합니다.",
          size=10.5, before=10, after=4)
