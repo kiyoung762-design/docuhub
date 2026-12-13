@@ -1,0 +1,8 @@
+# 빌드·검증 중간 산출물 (다시 만들 수 있음)
+tmp/
+__pycache__/
+tools/__pycache__/
+data/verify-chunks/
+data/xlsx-chunks/
+data/cand-test.json
+data/cand2.json

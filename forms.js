@@ -1,1881 +1,7793 @@
 // 서식왕 서식 색인 (자유 양식은 tools/build_forms.py 가 만든 forms/ 파일을 가리킵니다)
 // 마지막 링크 확인: 2026-12-14 KST
 window.DOCUHUB_VERIFIED = "2026-12-14";
-window.DOCUHUB_CATEGORIES = ["전체", "조달·국가계약", "세무·사업자", "민원·증명", "인사·노무", "건설·설비·안전", "계약·하도급", "은행", "자유 양식"];
+window.DOCUHUB_CATEGORIES = ["전체", "부동산·임대차", "세무·사업자", "인사·노무", "4대보험", "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권", "민원·증명", "금융·은행", "자유 양식"];
 window.DOCUHUB_FORMS = [
- {
-  "id": "bid-apply",
-  "name": "입찰참가신청서",
-  "cat": "조달·국가계약",
-  "agency": "재정경제부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제3호서식]",
-  "kw": [
-   "입찰",
-   "나라장터",
-   "참가신청",
-   "공고",
-   "용역입찰"
-  ],
-  "note": "나라장터 전자입찰에서 제출하는 표준 서식",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687651&lsiSeq=292717",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421417",
-    "size": 15872,
-    "filename": "[별지 제3호서식] 입찰참가신청서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421419",
-    "size": 66310,
-    "filename": "[별지 제3호서식] 입찰참가신청서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "bid-reg-cert",
-  "name": "경쟁입찰참가자격등록증",
-  "cat": "조달·국가계약",
-  "agency": "재정경제부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제1호서식]",
-  "kw": [
-   "입찰",
-   "자격등록",
-   "등록증",
-   "나라장터"
-  ],
-  "note": "입찰참가자격 등록 후 발급되는 등록증 서식",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687647&lsiSeq=292717",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421405",
-    "size": 13824,
-    "filename": "[별지 제1호서식] 경쟁입찰참가자격등록증(국가를 당사자로 하는 계약에 관한 법률 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421407",
-    "size": 55438,
-    "filename": "[별지 제1호서식] 경쟁입찰참가자격등록증(국가를 당사자로 하는 계약에 관한 법률 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "constr-contract",
-  "name": "공사도급표준계약서",
-  "cat": "조달·국가계약",
-  "agency": "재정경제부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제7호서식]",
-  "kw": [
-   "공사",
-   "도급",
-   "계약서",
-   "표준계약"
-  ],
-  "note": "국가·공공기관 공사도급 계약의 표준 서식",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687659&lsiSeq=292717",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421441",
-    "size": 49664,
-    "filename": "[별지 제7호서식] 공사도급표준계약서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421443",
-    "size": 39494,
-    "filename": "[별지 제7호서식] 공사도급표준계약서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "goods-contract",
-  "name": "물품구매표준계약서",
-  "cat": "조달·국가계약",
-  "agency": "재정경제부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제8호서식]",
-  "kw": [
-   "물품",
-   "구매",
-   "납품",
-   "계약서",
-   "표준계약"
-  ],
-  "note": "물품 구매·납품 계약의 표준 서식",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687661&lsiSeq=292717",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421447",
-    "size": 48640,
-    "filename": "[별지 제8호서식] 물품구매표준계약서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421449",
-    "size": 42396,
-    "filename": "[별지 제8호서식] 물품구매표준계약서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "service-contract",
-  "name": "용역표준계약서",
-  "cat": "조달·국가계약",
-  "agency": "재정경제부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제9호서식]",
-  "kw": [
-   "용역",
-   "계약서",
-   "표준계약",
-   "유지보수"
-  ],
-  "note": "용역 계약의 표준 서식",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687663&lsiSeq=292717",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421453",
-    "size": 45056,
-    "filename": "[별지 제9호서식] 용역표준계약서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421455",
-    "size": 37850,
-    "filename": "[별지 제9호서식] 용역표준계약서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "contract-deposit",
-  "name": "계약보증금납부서",
-  "cat": "조달·국가계약",
-  "agency": "재정경제부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제10호서식]",
-  "kw": [
-   "보증금",
-   "계약보증",
-   "납부서"
-  ],
-  "note": "계약 체결 시 계약보증금 납부에 쓰는 서식",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687665&lsiSeq=292717",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421461",
-    "size": 12288,
-    "filename": "[별지 제10호서식] 계약보증금납부서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421463",
-    "size": 40202,
-    "filename": "[별지 제10호서식] 계약보증금납부서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "warranty-deposit",
-  "name": "하자보수보증금납부서",
-  "cat": "조달·국가계약",
-  "agency": "재정경제부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제12호서식]",
-  "kw": [
-   "하자",
-   "하자보수",
-   "보증금"
-  ],
-  "note": "공사·물품 납품 후 하자보수보증금 납부 서식",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687669&lsiSeq=292717",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421473",
-    "size": 13824,
-    "filename": "[별지 제12호서식] 하자보수보증금납부서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421475",
-    "size": 42513,
-    "filename": "[별지 제12호서식] 하자보수보증금납부서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "goods-receipt",
-  "name": "물품납품 및 영수증",
-  "cat": "조달·국가계약",
-  "agency": "조달청",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「조달사업에 관한 법률 시행규칙」 [별지 제3호서식]",
-  "kw": [
-   "납품",
-   "영수증",
-   "납품확인"
-  ],
-  "note": "조달 물품 납품·영수 확인 서식",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17913141&lsiSeq=282675",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160252659",
-    "size": 17408,
-    "filename": "[별지 제3호서식] 물품납품 및 영수증(조달사업에 관한 법률 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160252661",
-    "size": 39832,
-    "filename": "[별지 제3호서식] 물품납품 및 영수증(조달사업에 관한 법률 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "biz-reg",
-  "name": "사업자등록 신청서 (개인사업자)",
-  "cat": "세무·사업자",
-  "agency": "국세청",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「부가가치세법 시행규칙」 [별지 제4호서식]",
-  "kw": [
-   "사업자등록",
-   "개업",
-   "개인사업자",
-   "신규등록"
-  ],
-  "note": "개인사업자 사업자등록 신청 시 사용",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044583&lsiSeq=284995",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619635",
-    "size": 99840,
-    "filename": "[별지 제4호서식] 사업자등록 신청서(개인사업자용)(법인이 아닌 단체의 고유번호 신청서)¸ 공동사업자 명세¸ 서류를 송달받을 장소¸ 투자조합 세부명세¸ 사업자 단위 과세 사업자의 종된 사업장 명세서(개인사업자용¸ 법인사업자용)(부가가치세법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619637",
-    "size": 177955,
-    "filename": "[별지 제4호서식] 사업자등록 신청서(개인사업자용)(법인이 아닌 단체의 고유번호 신청서)¸ 공동사업자 명세¸ 서류를 송달받을 장소¸ 투자조합 세부명세¸ 사업자 단위 과세 사업자의 종된 사업장 명세서(개인사업자용¸ 법인사업자용)(부가가치세법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "biz-fix",
-  "name": "사업자등록 정정신고서",
-  "cat": "세무·사업자",
-  "agency": "국세청",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「부가가치세법 시행규칙」 [별지 제11호서식]",
-  "kw": [
-   "사업자등록",
-   "정정",
-   "변경",
-   "주소변경"
-  ],
-  "note": "상호·주소·업종 등 변경 시",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044599&lsiSeq=284995",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619699",
-    "size": 83968,
-    "filename": "[별지 제11호서식] 사업자등록 정정신고서¸ 법인이 아닌 단체의 고유번호 정정신고서¸ 사업자 단위 과세 사업자의 종된 사업장 정정신고서 (개인사업자용)¸ 사업자 단위 과세 사업자의 종된 사업장 정정신고서 (법인사업자용)(부가가치세법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619701",
-    "size": 110487,
-    "filename": "[별지 제11호서식] 사업자등록 정정신고서¸ 법인이 아닌 단체의 고유번호 정정신고서¸ 사업자 단위 과세 사업자의 종된 사업장 정정신고서 (개인사업자용)¸ 사업자 단위 과세 사업자의 종된 사업장 정정신고서 (법인사업자용)(부가가치세법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "biz-close",
-  "name": "휴업·폐업 신고서",
-  "cat": "세무·사업자",
-  "agency": "국세청",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「부가가치세법 시행규칙」 [별지 제9호서식]",
-  "kw": [
-   "휴업",
-   "폐업",
-   "폐업신고"
-  ],
-  "note": "사업을 쉬거나 그만둘 때 제출",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044595&lsiSeq=284995",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619687",
-    "size": 69632,
-    "filename": "[별지 제9호서식] (휴업¸ 폐업) 신고서(부가가치세법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619689",
-    "size": 62037,
-    "filename": "[별지 제9호서식] (휴업¸ 폐업) 신고서(부가가치세법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "tax-invoice",
-  "name": "세금계산서",
-  "cat": "세무·사업자",
-  "agency": "국세청",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「부가가치세법 시행규칙」 [별지 제14호서식]",
-  "kw": [
-   "세금계산서",
-   "계산서",
-   "부가세",
-   "매출"
-  ],
-  "note": "종이 세금계산서 서식 (전자세금계산서는 홈택스)",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044605&lsiSeq=284995",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619723",
-    "size": 66048,
-    "filename": "[별지 제14호서식] 세금계산서(부가가치세법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619725",
-    "size": 49653,
-    "filename": "[별지 제14호서식] 세금계산서(부가가치세법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "tax-invoice-self",
-  "name": "매입자발행세금계산서",
-  "cat": "세무·사업자",
-  "agency": "국세청",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「부가가치세법 시행규칙」 [별지 제14의3호서식]",
-  "kw": [
-   "매입자발행",
-   "세금계산서",
-   "거래사실"
-  ],
-  "note": "공급자가 발급하지 않을 때 매입자가 발행",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044609&lsiSeq=284995",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619737",
-    "size": 66560,
-    "filename": "[별지 제14호의3서식] 매입자발행세금계산서(부가가치세법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619739",
-    "size": 53565,
-    "filename": "[별지 제14호의3서식] 매입자발행세금계산서(부가가치세법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "vat-return",
-  "name": "일반과세자 부가가치세 신고서",
-  "cat": "세무·사업자",
-  "agency": "국세청",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「부가가치세법 시행규칙」 [별지 제21호서식]",
-  "kw": [
-   "부가가치세",
-   "부가세",
-   "신고서",
-   "확정신고",
-   "예정신고"
-  ],
-  "note": "일반과세자 부가세 예정·확정 신고",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044627&lsiSeq=284995",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619803",
-    "size": 99328,
-    "filename": "[별지 제21호서식] 일반과세자 부가가치세(예정¸ 확정¸ 기한후과세표준¸ 영세율 등 조기환급)신고서(부가가치세법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619805",
-    "size": 126151,
-    "filename": "[별지 제21호서식] 일반과세자 부가가치세(예정¸ 확정¸ 기한후과세표준¸ 영세율 등 조기환급)신고서(부가가치세법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "withholding-receipt",
-  "name": "근로소득 원천징수영수증",
-  "cat": "세무·사업자",
-  "agency": "국세청",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「소득세법 시행규칙」 [별지 제24호서식]",
-  "kw": [
-   "원천징수",
-   "근로소득",
-   "영수증",
-   "지급명세서"
-  ],
-  "note": "직원 급여 원천징수·지급명세서 서식",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161421&lsiSeq=286379",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443845",
-    "size": 266240,
-    "filename": "[별지 제24호서식] [근로소득 원천징수영수증¸ 근로소득 지급명세서(소득자 보관용¸ 발행자 보관용¸ 발행자 보고용)]¸ 퇴직소득원천징수영수증/지급명세서(소득자 보관용¸ 발행자 보관용¸ 발행자 보고용)¸ 기납부(또는 기과세이연)세액 명세서¸ [일용근로소득 지급명세서(원천징수영수증)(소득자보관용¸ 지급자 보관용)]¸ 일용근로소득 지급명세서(지급자제출용)¸[연금소득 원천징수영수증(연말정산용)¸ 연금소득 지급명세서(연말정산용)(소득자 보관용¸ 발행자 보관용¸.hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443847",
-    "size": 536551,
-    "filename": "[별지 제24호서식] [근로소득 원천징수영수증¸ 근로소득 지급명세서(소득자 보관용¸ 발행자 보관용¸ 발행자 보고용)]¸ 퇴직소득원천징수영수증/지급명세서(소득자 보관용¸ 발행자 보관용¸ 발행자 보고용)¸ 기납부(또는 기과세이연)세액 명세서¸ [일용근로소득 지급명세서(원천징수영수증)(소득자보관용¸ 지급자 보관용)]¸ 일용근로소득 지급명세서(지급자제출용)¸[연금소득 원천징수영수증(연말정산용)¸ 연금소득 지급명세서(연말정산용)(소득자 보관용¸ 발행자 보관용¸.pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "withholding-report",
-  "name": "원천징수이행상황신고서",
-  "cat": "세무·사업자",
-  "agency": "국세청",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「소득세법 시행규칙」 [별지 제21호서식]",
-  "kw": [
-   "원천징수",
-   "신고",
-   "급여",
-   "매월신고"
-  ],
-  "note": "매월(반기) 원천징수 신고",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161389&lsiSeq=286379",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443681",
-    "size": 142336,
-    "filename": "[별지 제21호서식] 원천징수이행상황신고서¸ 원천징수세액환급신청서(소득세법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443683",
-    "size": 196845,
-    "filename": "[별지 제21호서식] 원천징수이행상황신고서¸ 원천징수세액환급신청서(소득세법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "tax-clear",
-  "name": "국세 납세증명서",
-  "cat": "세무·사업자",
-  "agency": "국세청",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「국세징수법 시행규칙」 [별지 제94호서식]",
-  "kw": [
-   "납세증명",
-   "국세완납",
-   "증명서",
-   "입찰"
-  ],
-  "note": "입찰·관공서 제출용 국세 납세증명 신청",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18024269&lsiSeq=284983",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162512711",
-    "size": 51200,
-    "filename": "[별지 제94호서식] 납세증명서(국세징수법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162512713",
-    "size": 51537,
-    "filename": "[별지 제94호서식] 납세증명서(국세징수법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "local-tax-clear",
-  "name": "지방세 납세증명(신청)서",
-  "cat": "세무·사업자",
-  "agency": "행정안전부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「지방세징수법 시행규칙」 [별지 제1호서식]",
-  "kw": [
-   "지방세",
-   "납세증명",
-   "세목별과세증명"
-  ],
-  "note": "지방세 납세증명·세목별 과세증명 신청",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18502481&lsiSeq=291009",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169922345",
-    "size": 77312,
-    "filename": "[별지 제1호서식] 지방세 납세증명(신청)서(지방세징수법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169922347",
-    "size": 74936,
-    "filename": "[별지 제1호서식] 지방세 납세증명(신청)서(지방세징수법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "move-in",
-  "name": "전입신고서",
-  "cat": "민원·증명",
-  "agency": "행정안전부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「주민등록법 시행령」 [별지 제15호서식]",
-  "kw": [
-   "전입",
-   "이사",
-   "주소변경",
-   "전입신고"
-  ],
-  "note": "이사 후 전입신고 (정부24 온라인 신고 가능)",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105535&lsiSeq=285733",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702289",
-    "size": 152064,
-    "filename": "[별지 제15호서식] 전입신고서(세대 모두 이동)(주민등록법 시행령).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702291",
-    "size": 62654,
-    "filename": "[별지 제15호서식] 전입신고서(세대 모두 이동)(주민등록법 시행령).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "resident-copy",
-  "name": "주민등록표 등·초본 교부 신청서",
-  "cat": "민원·증명",
-  "agency": "행정안전부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「주민등록법 시행규칙」 [별지 제7호서식]",
-  "kw": [
-   "주민등록",
-   "등본",
-   "초본",
-   "교부신청"
-  ],
-  "note": "방문 접수용 신청서 (온라인은 정부24)",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18503993&lsiSeq=285757",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927575",
-    "size": 56320,
-    "filename": "[별지 제7호서식] 주민등록표 열람 또는 등ㆍ초본 교부 신청서(주민등록법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927577",
-    "size": 110330,
-    "filename": "[별지 제7호서식] 주민등록표 열람 또는 등ㆍ초본 교부 신청서(주민등록법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "seal-delegate",
-  "name": "인감증명서 발급 위임장",
-  "cat": "민원·증명",
-  "agency": "행정안전부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「인감증명법 시행령」 [별지 제13호서식]",
-  "kw": [
-   "인감",
-   "인감증명",
-   "위임장",
-   "대리발급"
-  ],
-  "note": "대리인이 인감증명서를 발급받을 때",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16765609&lsiSeq=266801",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805913",
-    "size": 19456,
-    "filename": "[별지 제13호서식] 인감증명서 발급 위임장 또는 미성년자의 법정대리인ㆍ한정후견인 및 성년후견인 동의서¸ 재외공관 및 수감기관 확인서¸ 세무서(세무서장) 확인서(인감증명법 시행령).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805915",
-    "size": 72007,
-    "filename": "[별지 제13호서식] 인감증명서 발급 위임장 또는 미성년자의 법정대리인ㆍ한정후견인 및 성년후견인 동의서¸ 재외공관 및 수감기관 확인서¸ 세무서(세무서장) 확인서(인감증명법 시행령).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "self-sign",
-  "name": "본인서명사실확인서",
-  "cat": "민원·증명",
-  "agency": "행정안전부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「본인서명사실 확인 등에 관한 법률 시행령」 [별지 제2호서식]",
-  "kw": [
-   "본인서명",
-   "확인서",
-   "인감대체"
-  ],
-  "note": "인감증명을 대신하는 본인서명 확인",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18471273&lsiSeq=266797",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169358773",
-    "size": 144896,
-    "filename": "[별지 제2호서식] 본인서명사실확인서(본인서명사실 확인 등에 관한 법률 시행령).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169358775",
-    "size": 55210,
-    "filename": "[별지 제2호서식] 본인서명사실확인서(본인서명사실 확인 등에 관한 법률 시행령).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "passport",
-  "name": "여권발급신청서",
-  "cat": "민원·증명",
-  "agency": "외교부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「여권법 시행규칙」 [별지 제1호서식]",
-  "kw": [
-   "여권",
-   "여권발급",
-   "신규발급",
-   "재발급"
-  ],
-  "note": "여권 신규·재발급 신청 (정부24 사전신청 가능)",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18173935&lsiSeq=286665",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628771",
-    "size": 96768,
-    "filename": "[별지 제1호서식] 여권발급신청서(여권법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628773",
-    "size": 98193,
-    "filename": "[별지 제1호서식] 여권발급신청서(여권법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "fixed-date-store",
-  "name": "확정일자 신청서 (상가건물 임대차)",
-  "cat": "민원·증명",
-  "agency": "법원·시군구",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「상가건물 임대차계약서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙」 [별지 제1호서식]",
-  "kw": [
-   "확정일자",
-   "상가",
-   "임대차",
-   "상가건물"
-  ],
-  "note": "상가 임대차계약서 확정일자 부여 신청",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18185205&lsiSeq=286881",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164835231",
-    "size": 19456,
-    "filename": "[별지 제1호서식] 확정일자 신청서(상가건물 임대차계약서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164835233",
-    "size": 110851,
-    "filename": "[별지 제1호서식] 확정일자 신청서(상가건물 임대차계약서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "fixed-date-house",
-  "name": "확정일자 (주택 임대차)",
-  "cat": "민원·증명",
-  "agency": "법원·시군구",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「주택임대차계약증서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙」 [별지 제1호서식]",
-  "kw": [
-   "확정일자",
-   "주택",
-   "전세",
-   "월세",
-   "임대차"
-  ],
-  "note": "주택 임대차계약증서 확정일자 부여",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=14234311&lsiSeq=240291",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=112678587",
-    "size": 13824,
-    "filename": "[별지 제1호서식] 확정일자(주택임대차계약증서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=112678589",
-    "size": 20106,
-    "filename": "[별지 제1호서식] 확정일자(주택임대차계약증서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "ecommerce-report",
-  "name": "통신판매업 신고서",
-  "cat": "민원·증명",
-  "agency": "공정거래위원회",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「전자상거래 등에서의 소비자보호에 관한 법률 시행규칙」 [별지 제1호서식]",
-  "kw": [
-   "통신판매",
-   "온라인판매",
-   "신고",
-   "쇼핑몰"
-  ],
-  "note": "온라인 판매(쇼핑몰) 시작 시 구청 신고",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687335&lsiSeq=292707",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172419723",
-    "size": 63488,
-    "filename": "[별지 제1호서식] 통신판매업 신고서(전자상거래 등에서의 소비자보호에 관한 법률 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172419725",
-    "size": 77356,
-    "filename": "[별지 제1호서식] 통신판매업 신고서(전자상거래 등에서의 소비자보호에 관한 법률 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "ecommerce-change",
-  "name": "통신판매업 변경신고서",
-  "cat": "민원·증명",
-  "agency": "공정거래위원회",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「전자상거래 등에서의 소비자보호에 관한 법률 시행규칙」 [별지 제4호서식]",
-  "kw": [
-   "통신판매",
-   "변경신고",
-   "휴업",
-   "폐업"
-  ],
-  "note": "통신판매업 내용 변경 시",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687345&lsiSeq=292707",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172419873",
-    "size": 54272,
-    "filename": "[별지 제4호서식] 통신판매업 변경신고서(전자상거래 등에서의 소비자보호에 관한 법률 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172419875",
-    "size": 69306,
-    "filename": "[별지 제4호서식] 통신판매업 변경신고서(전자상거래 등에서의 소비자보호에 관한 법률 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "work-rules",
-  "name": "취업규칙 신고서",
-  "cat": "인사·노무",
-  "agency": "고용노동부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「근로기준법 시행규칙」 [별지 제15호서식]",
-  "kw": [
-   "취업규칙",
-   "신고",
-   "변경신고",
-   "사규"
-  ],
-  "note": "상시 10명 이상 사업장은 취업규칙 신고 의무",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18680671&lsiSeq=292661",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351621",
-    "size": 47616,
-    "filename": "[별지 제15호서식] 취업규칙(신고서¸ 변경신고서)(근로기준법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351623",
-    "size": 50198,
-    "filename": "[별지 제15호서식] 취업규칙(신고서¸ 변경신고서)(근로기준법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "ei-subscribe",
-  "name": "고용보험 피보험자격 신고서",
-  "cat": "인사·노무",
-  "agency": "고용노동부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「고용보험법 시행규칙」 [별지 제10호서식]",
-  "kw": [
-   "고용보험",
-   "피보험자",
-   "취득",
-   "상실",
-   "신고"
-  ],
-  "note": "직원 채용·퇴사 시 고용보험 자격 신고",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18479149&lsiSeq=288723",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482131",
-    "size": 57856,
-    "filename": "[별지 제10호서식] (근로자¸ 예술인¸ 노무제공자) 고용보험 피보험자격 신고서(고용보험법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482133",
-    "size": 97185,
-    "filename": "[별지 제10호서식] (근로자¸ 예술인¸ 노무제공자) 고용보험 피보험자격 신고서(고용보험법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "four-insure-in",
-  "name": "4대보험 자격취득 신고서",
-  "cat": "인사·노무",
-  "agency": "국민연금공단·건강보험공단",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「국민연금법 시행규칙」 [별지 제6호서식]",
-  "kw": [
-   "4대보험",
-   "국민연금",
-   "건강보험",
-   "취득신고",
-   "입사"
-  ],
-  "note": "국민연금·건강보험·고용·산재 통합 취득신고",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17981095&lsiSeq=283561",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706541",
-    "size": 98816,
-    "filename": "[별지 제6호서식] 국민연금 사업장가입자 자격취득 신고서¸ 고용보험 근로자 피보험자격취득 신고서¸ 건강보험 직장가입자 자격취득 신고서¸ 산재보험 근로자 자격취득 신고서¸ 직장가입자 자격취득 신고서(피부양자가 있는 경우)(국민연금법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706543",
-    "size": 154593,
-    "filename": "[별지 제6호서식] 국민연금 사업장가입자 자격취득 신고서¸ 고용보험 근로자 피보험자격취득 신고서¸ 건강보험 직장가입자 자격취득 신고서¸ 산재보험 근로자 자격취득 신고서¸ 직장가입자 자격취득 신고서(피부양자가 있는 경우)(국민연금법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "four-insure-out",
-  "name": "4대보험 자격상실 신고서",
-  "cat": "인사·노무",
-  "agency": "국민연금공단·건강보험공단",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「국민연금법 시행규칙」 [별지 제7호서식]",
-  "kw": [
-   "4대보험",
-   "상실신고",
-   "퇴사",
-   "퇴직"
-  ],
-  "note": "직원 퇴사 시 4대보험 상실신고",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17981097&lsiSeq=283561",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706555",
-    "size": 68608,
-    "filename": "[별지 제7호서식] 국민연금 사업장가입자 자격상실 신고서¸ 고용보험 근로자 피보험자격상실 신고서¸ 건강보험 직장가입자 자격상실 신고서¸ 산재보험 근로자 자격상실 신고서(국민연금법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706557",
-    "size": 86268,
-    "filename": "[별지 제7호서식] 국민연금 사업장가입자 자격상실 신고서¸ 고용보험 근로자 피보험자격상실 신고서¸ 건강보험 직장가입자 자격상실 신고서¸ 산재보험 근로자 자격상실 신고서(국민연금법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "accident-report",
-  "name": "산업재해조사표",
-  "cat": "인사·노무",
-  "agency": "고용노동부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「산업안전보건법 시행규칙」 [별지 제30호서식]",
-  "kw": [
-   "산재",
-   "산업재해",
-   "재해조사",
-   "사고"
-  ],
-  "note": "산업재해 발생 시 지방고용노동관서 제출",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679713&lsiSeq=292611",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345077",
-    "size": 88576,
-    "filename": "[별지 제30호서식] 산업재해조사표(산업안전보건법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345079",
-    "size": 147636,
-    "filename": "[별지 제30호서식] 산업재해조사표(산업안전보건법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "safety-cost-plan",
-  "name": "산업안전보건관리비 사용계획서",
-  "cat": "건설·설비·안전",
-  "agency": "고용노동부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「산업안전보건법 시행규칙」 [별지 제102호서식]",
-  "kw": [
-   "안전관리비",
-   "산업안전보건관리비",
-   "건설",
-   "사용계획"
-  ],
-  "note": "건설공사 착공 시 안전관리비 사용계획 제출",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679861&lsiSeq=292611",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345559",
-    "size": 42496,
-    "filename": "[별지 제102호서식] 산업안전보건관리비 사용계획서(산업안전보건법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345561",
-    "size": 39957,
-    "filename": "[별지 제102호서식] 산업안전보건관리비 사용계획서(산업안전보건법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "safety-officer",
-  "name": "안전관리자 등 선임 보고서",
-  "cat": "건설·설비·안전",
-  "agency": "고용노동부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「산업안전보건법 시행규칙」 [별지 제2호서식]",
-  "kw": [
-   "안전관리자",
-   "보건관리자",
-   "선임",
-   "보고서"
-  ],
-  "note": "안전·보건관리자 선임 시 보고",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679649&lsiSeq=292611",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344879",
-    "size": 52224,
-    "filename": "[별지 제2호서식] 안전관리자ㆍ보건관리자ㆍ산업보건의 선임 등 보고서(산업안전보건법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344881",
-    "size": 41438,
-    "filename": "[별지 제2호서식] 안전관리자ㆍ보건관리자ㆍ산업보건의 선임 등 보고서(산업안전보건법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "safety-contract",
-  "name": "안전·보건관리 업무계약서",
-  "cat": "건설·설비·안전",
-  "agency": "고용노동부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「산업안전보건법 시행규칙」 [별지 제5호서식]",
-  "kw": [
-   "안전관리",
-   "업무위탁",
-   "계약서",
-   "대행"
-  ],
-  "note": "안전보건관리 업무를 전문기관에 맡길 때",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679657&lsiSeq=292611",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344903",
-    "size": 63488,
-    "filename": "[별지 제5호서식] 안전ㆍ보건관리 업무계약서(산업안전보건법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344905",
-    "size": 57756,
-    "filename": "[별지 제5호서식] 안전ㆍ보건관리 업무계약서(산업안전보건법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "subcontract-notice",
-  "name": "건설공사 하도급계약 통보서",
-  "cat": "계약·하도급",
-  "agency": "국토교통부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「건설산업기본법 시행규칙」 [별지 제23호서식]",
-  "kw": [
-   "하도급",
-   "건설",
-   "통보서",
-   "하도급계약"
-  ],
-  "note": "건설공사 하도급 계약 체결 후 발주자에게 통보",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17897269&lsiSeq=282375",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097297",
-    "size": 47616,
-    "filename": "[별지 제23호서식] 건설공사의 하도급계약 통보서(건설산업기본법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097299",
-    "size": 67475,
-    "filename": "[별지 제23호서식] 건설공사의 하도급계약 통보서(건설산업기본법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "subcontract-direct-pay",
-  "name": "하도급대금 직접지급 합의서",
-  "cat": "계약·하도급",
-  "agency": "국토교통부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「건설산업기본법 시행규칙」 [별지 제24의5호서식]",
-  "kw": [
-   "하도급",
-   "직접지급",
-   "합의서",
-   "노무비"
-  ],
-  "note": "발주자가 하도급업체에 대금을 직접 지급하는 합의",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17897283&lsiSeq=282375",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097341",
-    "size": 15872,
-    "filename": "[별지 제24호의5서식] 하도급대금 직접지급 합의서(건설산업기본법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097343",
-    "size": 46118,
-    "filename": "[별지 제24호의5서식] 하도급대금 직접지급 합의서(건설산업기본법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "elec-subcontract",
-  "name": "전기공사 하도급계약 통지서",
-  "cat": "계약·하도급",
-  "agency": "산업통상부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「전기공사업법 시행규칙」 [별지 제20호서식]",
-  "kw": [
-   "전기공사",
-   "하도급",
-   "통지서"
-  ],
-  "note": "전기공사 하도급 계약 체결 시 통지",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17653815&lsiSeq=278985",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752605",
-    "size": 14336,
-    "filename": "[별지 제20호서식] 전기공사 하도급계약 통지서(전기공사업법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752607",
-    "size": 34765,
-    "filename": "[별지 제20호서식] 전기공사 하도급계약 통지서(전기공사업법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "fire-subcontract",
-  "name": "소방시설공사 하도급통지서",
-  "cat": "계약·하도급",
-  "agency": "소방청",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「소방시설공사업법 시행규칙」 [별지 제31호서식]",
-  "kw": [
-   "소방",
-   "소방시설",
-   "하도급",
-   "통지서"
-  ],
-  "note": "소방시설공사 하도급 계약 통지",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18560485&lsiSeq=291417",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705507",
-    "size": 41472,
-    "filename": "[별지 제31호서식] 소방시설공사등의 하도급통지서(소방시설공사업법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705509",
-    "size": 47396,
-    "filename": "[별지 제31호서식] 소방시설공사등의 하도급통지서(소방시설공사업법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "use-approval",
-  "name": "사용승인 조사·검사조서",
-  "cat": "건설·설비·안전",
-  "agency": "국토교통부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「건축법 시행규칙」 [별지 제24호서식]",
-  "kw": [
-   "사용승인",
-   "건축",
-   "검사조서",
-   "준공"
-  ],
-  "note": "건축물 사용승인(준공) 검사 서식",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17995223&lsiSeq=283727",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991271",
-    "size": 71680,
-    "filename": "[별지 제24호서식] 사용승인조사 및 검사조서(건축법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991273",
-    "size": 62248,
-    "filename": "[별지 제24호서식] 사용승인조사 및 검사조서(건축법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "building-permit",
-  "name": "건축허가 조사·검사조서",
-  "cat": "건설·설비·안전",
-  "agency": "국토교통부",
-  "source": "법제처 국가법령정보센터",
-  "basis": "「건축법 시행규칙」 [별지 제23호서식]",
-  "kw": [
-   "건축허가",
-   "건축",
-   "조사",
-   "검사"
-  ],
-  "note": "건축허가 신청 시 현장조사·검사 서식",
-  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17995211&lsiSeq=283727",
-  "pageLabel": "법령 원문·서식 보기",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991235",
-    "size": 37888,
-    "filename": "[별지 제23호서식] 건축허가조사 및 검사조서(건축법 시행규칙).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991237",
-    "size": 50049,
-    "filename": "[별지 제23호서식] 건축허가조사 및 검사조서(건축법 시행규칙).pdf"
-   }
-  ],
-  "type": "law"
- },
- {
-  "id": "labor-contract",
-  "name": "표준근로계약서 (2025년 개정)",
-  "cat": "인사·노무",
-  "agency": "고용노동부",
-  "source": "고용노동부",
-  "basis": "고용노동부 정책자료실 배포 표준서식",
-  "kw": [
-   "근로계약서",
-   "근로계약",
-   "표준근로계약",
-   "계약직",
-   "단시간",
-   "건설일용"
-  ],
-  "note": "정규직·계약직·연소자·건설일용·단시간 5종이 한 파일에 들어 있습니다.",
-  "page": "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20250300356",
-  "pageLabel": "고용노동부 게시글",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20250800411&bbs_seq=20250300356&bbs_id=29&file_ext=hwp",
-    "size": 69120,
-    "filename": "개정 표준근로계약서(2025년, 배포).hwp"
-   }
-  ],
-  "type": "dept"
- },
- {
-  "id": "work-rules-standard",
-  "name": "표준취업규칙 (2025년 개정)",
-  "cat": "인사·노무",
-  "agency": "고용노동부",
-  "source": "고용노동부",
-  "basis": "고용노동부 정책자료실 배포 표준서식",
-  "kw": [
-   "취업규칙",
-   "표준취업규칙",
-   "사규"
-  ],
-  "note": "사업장 규모별 표준 취업규칙 예시 (법정 필수 기재사항 반영).",
-  "page": "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20250300356",
-  "pageLabel": "고용노동부 게시글",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20250800410&bbs_seq=20250300356&bbs_id=29&file_ext=hwp",
-    "size": 279040,
-    "filename": "개정 표준취업규칙(2025년, 배포).hwp"
-   }
-  ],
-  "type": "dept"
- },
- {
-  "id": "ftc-construction",
-  "name": "건설업종 표준하도급계약서",
-  "cat": "계약·하도급",
-  "agency": "공정거래위원회",
-  "source": "공정거래위원회",
-  "basis": "공정거래위원회 표준하도급계약서",
-  "kw": [
-   "하도급",
-   "표준하도급계약서",
-   "건설",
-   "도급"
-  ],
-  "note": "공정위가 보급하는 건설업종 표준 하도급계약서 (2024.12.24 개정).",
-  "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11224&pageIndex=1&pageUnit=10&searchCnd=all",
-  "pageLabel": "공정위 게시글",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=14930",
-    "size": 300032,
-    "filename": "건설업종(2024.12.24 개정).hwp"
-   }
-  ],
-  "type": "dept"
- },
- {
-  "id": "ftc-electric",
-  "name": "전기공사업종 표준하도급계약서",
-  "cat": "계약·하도급",
-  "agency": "공정거래위원회",
-  "source": "공정거래위원회",
-  "basis": "공정거래위원회 표준하도급계약서",
-  "kw": [
-   "하도급",
-   "전기공사",
-   "표준계약서"
-  ],
-  "note": "전기공사 하도급용 표준계약서.",
-  "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11211&pageIndex=1&pageUnit=10&searchCnd=all",
-  "pageLabel": "공정위 게시글",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=14893",
-    "size": 165888,
-    "filename": "전기공사업종(비밀유지계약서 통합 및 안전등 추가).hwp"
-   }
-  ],
-  "type": "dept"
- },
- {
-  "id": "ftc-fire",
-  "name": "소방시설공사업종 표준하도급계약서",
-  "cat": "계약·하도급",
-  "agency": "공정거래위원회",
-  "source": "공정거래위원회",
-  "basis": "공정거래위원회 표준하도급계약서",
-  "kw": [
-   "하도급",
-   "소방",
-   "소방시설공사",
-   "표준계약서"
-  ],
-  "note": "소방시설공사 하도급용 표준계약서.",
-  "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11229&pageIndex=1&pageUnit=10&searchCnd=all",
-  "pageLabel": "공정위 게시글",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=14944",
-    "size": 160768,
-    "filename": "소방시설공사업종(25.11.21 개정).hwp"
-   }
-  ],
-  "type": "dept"
- },
- {
-  "id": "ftc-machine",
-  "name": "기계(기타 기계장비)업종 표준하도급계약서",
-  "cat": "계약·하도급",
-  "agency": "공정거래위원회",
-  "source": "공정거래위원회",
-  "basis": "공정거래위원회 표준하도급계약서",
-  "kw": [
-   "하도급",
-   "기계",
-   "설비",
-   "표준계약서"
-  ],
-  "note": "기계·설비 제조·설치 하도급용 표준계약서.",
-  "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11227&pageIndex=1&pageUnit=10&searchCnd=all",
-  "pageLabel": "공정위 게시글",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=14938",
-    "size": 148992,
-    "filename": "기계업종(비밀유지계약서 통합 및 안전등 추가).hwp"
-   }
-  ],
-  "type": "dept"
- },
- {
-  "id": "ftc-service",
-  "name": "용역(역무)업 표준하도급계약서",
-  "cat": "계약·하도급",
-  "agency": "공정거래위원회",
-  "source": "공정거래위원회",
-  "basis": "공정거래위원회 표준하도급계약서",
-  "kw": [
-   "하도급",
-   "용역",
-   "표준계약서",
-   "청소",
-   "경비"
-  ],
-  "note": "용역(역무) 분야 표준 하도급계약서.",
-  "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11259&pageIndex=1&pageUnit=10&searchCnd=all",
-  "pageLabel": "공정위 게시글",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=52149",
-    "size": 171520,
-    "filename": "범용(용역(역무)업 분야) 표준하도급계약서(비밀유지계약서 통합 및 안전등 추가).hwp"
-   }
-  ],
-  "type": "dept"
- },
- {
-  "id": "ftc-it",
-  "name": "정보통신공사업종 표준하도급계약서",
-  "cat": "계약·하도급",
-  "agency": "공정거래위원회",
-  "source": "공정거래위원회",
-  "basis": "공정거래위원회 표준하도급계약서",
-  "kw": [
-   "하도급",
-   "정보통신",
-   "통신공사",
-   "표준계약서"
-  ],
-  "note": "정보통신공사 하도급용 표준계약서.",
-  "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11214&pageIndex=1&pageUnit=10&searchCnd=all",
-  "pageLabel": "공정위 게시글",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=14900",
-    "size": 166400,
-    "filename": "정보통신공사업종(비밀유지계약서 통합 및 안전등 추가).hwp"
-   }
-  ],
-  "type": "dept"
- },
- {
-  "id": "bank-kb",
-  "name": "KB국민은행 서식·약관·설명서",
-  "cat": "은행",
-  "agency": "KB국민은행",
-  "source": "KB국민은행",
-  "basis": "은행 자체 서식 (창구·인터넷뱅킹용)",
-  "kw": [
-   "국민은행",
-   "KB",
-   "위임장",
-   "은행서식",
-   "약관",
-   "민원서식"
-  ],
-  "note": "예금·대출·외환·전자금융 서식 모음. '기타' 코너에 민원서식·위임장이 있습니다.",
-  "page": "https://obank.kbstar.com/quics?page=C040226",
-  "pageLabel": "은행 서식함 열기",
-  "formats": [],
-  "type": "bank"
- },
- {
-  "id": "bank-shinhan",
-  "name": "신한은행 업무양식 자료실",
-  "cat": "은행",
-  "agency": "신한은행",
-  "source": "신한은행",
-  "basis": "은행 자체 서식 (창구·인터넷뱅킹용)",
-  "kw": [
-   "신한은행",
-   "신한",
-   "위임장",
-   "은행서식",
-   "업무양식"
-  ],
-  "note": "고객센터 > 자료실 > 업무양식. 3,400여 종을 서식명으로 검색해 PDF로 바로 봅니다.",
-  "page": "https://www.shinhan.com/hpe/index.jsp#050505010000",
-  "pageLabel": "은행 서식함 열기",
-  "formats": [],
-  "type": "bank"
- },
- {
-  "id": "bank-woori",
-  "name": "우리은행 필요서류·민원서식",
-  "cat": "은행",
-  "agency": "우리은행",
-  "source": "우리은행",
-  "basis": "은행 자체 서식 (창구·인터넷뱅킹용)",
-  "kw": [
-   "우리은행",
-   "위임장",
-   "필요서류",
-   "은행서식"
-  ],
-  "note": "예금·대출·외환 거래별 필요서류와 민원신청서·위임장을 내려받을 수 있습니다.",
-  "page": "https://spot.wooribank.com/pot/Dream?withyou=CQFNT0046",
-  "pageLabel": "은행 서식함 열기",
-  "formats": [],
-  "type": "bank"
- },
- {
-  "id": "bank-hana",
-  "name": "하나은행 서식자료실",
-  "cat": "은행",
-  "agency": "하나은행",
-  "source": "하나은행",
-  "basis": "은행 자체 서식 (창구·인터넷뱅킹용)",
-  "kw": [
-   "하나은행",
-   "하나",
-   "위임장",
-   "은행서식",
-   "서식자료실"
-  ],
-  "note": "예금·대출·외환·카드·전자금융 서식을 카테고리별로 제공합니다.",
-  "page": "https://www.kebhana.com/cont/customer/customer07/customer0701/index.jsp",
-  "pageLabel": "은행 서식함 열기",
-  "formats": [],
-  "type": "bank"
- },
- {
-  "id": "bank-ibk",
-  "name": "IBK기업은행 서식·약관·설명서",
-  "cat": "은행",
-  "agency": "IBK기업은행",
-  "source": "IBK기업은행",
-  "basis": "은행 자체 서식 (창구·인터넷뱅킹용)",
-  "kw": [
-   "기업은행",
-   "IBK",
-   "위임장",
-   "은행서식",
-   "사업자"
-  ],
-  "note": "'서식' 분류로 필터하면 기업·개인 거래 서식을 받을 수 있습니다.",
-  "page": "https://www.ibk.co.kr/agree/listAgree.ibk?category=ALL&clsfcd=A&pageId=CM01030100",
-  "pageLabel": "은행 서식함 열기",
-  "formats": [],
-  "type": "bank"
- },
- {
-  "id": "shinhan-pdf-close",
-  "name": "신한은행 계좌해지·잔고이전 위임장",
-  "cat": "은행",
-  "agency": "신한은행",
-  "source": "신한은행",
-  "basis": "은행 자체 서식 (창구·인터넷뱅킹용)",
-  "kw": [
-   "신한은행",
-   "계좌해지",
-   "잔고이전",
-   "위임장"
-  ],
-  "note": "계좌해지·잔고이전을 대리인에게 맡길 때 쓰는 위임장 (PDF).",
-  "page": "https://www.shinhan.com/index.jsp",
-  "pageLabel": "은행 서식함 열기",
-  "formats": [
-   {
-    "type": "pdf",
-    "url": "https://img.shinhan.com/sbank2016/form/20250523000001010001WF00003000000002.PDF",
-    "size": 44201,
-    "filename": ""
-   }
-  ],
-  "type": "bank"
- },
- {
-  "id": "free-quote",
-  "name": "견적서",
-  "cat": "자유 양식",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작)",
-  "basis": "법정 서식 아님 · 통용 양식",
-  "kw": [
-   "견적서",
-   "견적",
-   "공사견적",
-   "설비견적",
-   "자재비",
-   "노무비",
-   "견적서양식",
-   "quotation"
-  ],
-  "note": "기본형과 상세형(자재비·노무비·경비 구분) 중에서 고르세요. 수량×단가와 합계가 수식으로 자동 계산됩니다.",
-  "formats": [
-   {
-    "type": "xlsx",
-    "url": "forms/견적서-기본형.xlsx",
-    "size": 7905,
-    "filename": "견적서-기본형.xlsx",
-    "label": "기본형"
-   },
-   {
-    "type": "xlsx",
-    "url": "forms/견적서-상세형.xlsx",
-    "size": 8408,
-    "filename": "견적서-상세형.xlsx",
-    "label": "상세형"
-   }
-  ],
-  "type": "free"
- },
- {
-  "id": "free-statement",
-  "name": "거래명세표",
-  "cat": "자유 양식",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작)",
-  "basis": "법정 서식 아님 · 통용 양식",
-  "kw": [
-   "거래명세표",
-   "거래명세서",
-   "명세표",
-   "명세서",
-   "거래내역",
-   "품목명세",
-   "납품명세"
-  ],
-  "note": "품목별 수량·단가·세액과 합계금액을 자동 계산합니다. 인수자·영수란 포함.",
-  "formats": [
-   {
-    "type": "xlsx",
-    "url": "forms/거래명세표.xlsx",
-    "size": 7442,
-    "filename": "거래명세표.xlsx",
-    "label": "XLSX"
-   }
-  ],
-  "type": "free"
- },
- {
-  "id": "free-content-cert",
-  "name": "내용증명",
-  "cat": "자유 양식",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작)",
-  "basis": "법정 서식 아님 · 통용 양식",
-  "kw": [
-   "내용증명",
-   "내용증명서",
-   "증명우편",
-   "최고서",
-   "통지서",
-   "내용증명우편"
-  ],
-  "note": "수신인·발신인·제목·내용·발신일 구성. 우체국 내용증명 우편 요령을 함께 적었습니다.",
-  "formats": [
-   {
-    "type": "docx",
-    "url": "forms/내용증명.docx",
-    "size": 38684,
-    "filename": "내용증명.docx",
-    "label": "DOCX"
-   }
-  ],
-  "type": "free"
- },
- {
-  "id": "free-attorney",
-  "name": "위임장",
-  "cat": "자유 양식",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작)",
-  "basis": "법정 서식 아님 · 통용 양식",
-  "kw": [
-   "위임장",
-   "위임",
-   "대리인",
-   "수임인",
-   "위임인",
-   "대리권",
-   "위임사항"
-  ],
-  "note": "위임인·수임인·위임사항·위임기간. 금융기관·관공서는 자체 서식을 요구할 수 있습니다.",
-  "formats": [
-   {
-    "type": "docx",
-    "url": "forms/위임장.docx",
-    "size": 38854,
-    "filename": "위임장.docx",
-    "label": "DOCX"
-   }
-  ],
-  "type": "free"
- },
- {
-  "id": "free-employment-cert",
-  "name": "재직증명서",
-  "cat": "자유 양식",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작)",
-  "basis": "법정 서식 아님 · 통용 양식",
-  "kw": [
-   "재직증명서",
-   "재직증명",
-   "재직확인",
-   "경력증명",
-   "직장증명",
-   "재직증명원"
-  ],
-  "note": "성명·소속·직위·입사일·담당업무·용도. 회사 직인과 대표자 서명란 포함.",
-  "formats": [
-   {
-    "type": "docx",
-    "url": "forms/재직증명서.docx",
-    "size": 38639,
-    "filename": "재직증명서.docx",
-    "label": "DOCX"
-   }
-  ],
-  "type": "free"
- },
- {
-  "id": "free-resignation",
-  "name": "사직서",
-  "cat": "자유 양식",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작)",
-  "basis": "법정 서식 아님 · 통용 양식",
-  "kw": [
-   "사직서",
-   "사직",
-   "사표",
-   "퇴사",
-   "퇴직",
-   "의원서",
-   "사직원"
-  ],
-  "note": "소속·직위·사직예정일·사유. 인수인계 문구를 기본으로 넣었습니다.",
-  "formats": [
-   {
-    "type": "docx",
-    "url": "forms/사직서.docx",
-    "size": 38804,
-    "filename": "사직서.docx",
-    "label": "DOCX"
-   }
-  ],
-  "type": "free"
- },
- {
-  "id": "free-biz-plan",
-  "name": "사업계획서 개요",
-  "cat": "자유 양식",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작)",
-  "basis": "법정 서식 아님 · 통용 양식",
-  "kw": [
-   "사업계획서",
-   "사업계획",
-   "창업계획서",
-   "사업개요",
-   "계획서",
-   "사업계획서양식",
-   "창업"
-  ],
-  "note": "사업개요부터 위험요인까지 9개 목차와 자금계획·추진일정 표. 지원사업·대출 심사는 기관 서식을 따로 확인하세요.",
-  "formats": [
-   {
-    "type": "docx",
-    "url": "forms/사업계획서-개요.docx",
-    "size": 39816,
-    "filename": "사업계획서-개요.docx",
-    "label": "DOCX"
-   }
-  ],
-  "type": "free"
- },
- {
-  "id": "free-loan",
-  "name": "차용증",
-  "cat": "자유 양식",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작)",
-  "basis": "법정 서식 아님 · 통용 양식",
-  "kw": [
-   "차용증",
-   "차용증서",
-   "금전소비대차",
-   "차입",
-   "대여",
-   "돈빌리기",
-   "보증인"
-  ],
-  "note": "금액·변제기일·이자·특약과 보증인란. 금액이 크면 공증을 함께 알아보세요.",
-  "formats": [
-   {
-    "type": "docx",
-    "url": "forms/차용증.docx",
-    "size": 38840,
-    "filename": "차용증.docx",
-    "label": "DOCX"
-   }
-  ],
-  "type": "free"
- }
+{
+ "id": "bid-apply",
+ "name": "입찰참가신청서",
+ "cat": "조달·국가계약",
+ "agency": "재정경제부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제3호서식]",
+ "kw": [
+  "입찰",
+  "나라장터",
+  "참가신청",
+  "공고",
+  "용역입찰"
+ ],
+ "note": "나라장터 전자입찰에서 제출하는 표준 서식",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687651&lsiSeq=292717",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421417",
+   "size": 15872,
+   "filename": "[ë³ì§ ì 3í¸ìì] ìì°°ì°¸ê°ì ì²­ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421419",
+   "size": 66310,
+   "filename": "[ë³ì§ ì 3í¸ìì] ìì°°ì°¸ê°ì ì²­ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/bid-apply.xlsx",
+   "size": 6847,
+   "filename": "bid-apply.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "bid-reg-cert",
+ "name": "경쟁입찰참가자격등록증",
+ "cat": "조달·국가계약",
+ "agency": "재정경제부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제1호서식]",
+ "kw": [
+  "입찰",
+  "자격등록",
+  "등록증",
+  "나라장터"
+ ],
+ "note": "입찰참가자격 등록 후 발급되는 등록증 서식",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687647&lsiSeq=292717",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421405",
+   "size": 13824,
+   "filename": "[ë³ì§ ì 1í¸ìì] ê²½ììì°°ì°¸ê°ìê²©ë±ë¡ì¦(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421407",
+   "size": 55438,
+   "filename": "[ë³ì§ ì 1í¸ìì] ê²½ììì°°ì°¸ê°ìê²©ë±ë¡ì¦(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/bid-reg-cert.xlsx",
+   "size": 6672,
+   "filename": "bid-reg-cert.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "constr-contract",
+ "name": "공사도급표준계약서",
+ "cat": "조달·국가계약",
+ "agency": "재정경제부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제7호서식]",
+ "kw": [
+  "공사",
+  "도급",
+  "계약서",
+  "표준계약"
+ ],
+ "note": "국가·공공기관 공사도급 계약의 표준 서식",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687659&lsiSeq=292717",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421441",
+   "size": 49664,
+   "filename": "[ë³ì§ ì 7í¸ìì] ê³µì¬ëê¸íì¤ê³ì½ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421443",
+   "size": 39494,
+   "filename": "[ë³ì§ ì 7í¸ìì] ê³µì¬ëê¸íì¤ê³ì½ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/constr-contract.xlsx",
+   "size": 7517,
+   "filename": "constr-contract.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "goods-contract",
+ "name": "물품구매표준계약서",
+ "cat": "조달·국가계약",
+ "agency": "재정경제부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제8호서식]",
+ "kw": [
+  "물품",
+  "구매",
+  "납품",
+  "계약서",
+  "표준계약"
+ ],
+ "note": "물품 구매·납품 계약의 표준 서식",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687661&lsiSeq=292717",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421447",
+   "size": 48640,
+   "filename": "[ë³ì§ ì 8í¸ìì] ë¬¼íêµ¬ë§¤íì¤ê³ì½ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421449",
+   "size": 42396,
+   "filename": "[ë³ì§ ì 8í¸ìì] ë¬¼íêµ¬ë§¤íì¤ê³ì½ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/goods-contract.xlsx",
+   "size": 7597,
+   "filename": "goods-contract.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "service-contract",
+ "name": "용역표준계약서",
+ "cat": "조달·국가계약",
+ "agency": "재정경제부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제9호서식]",
+ "kw": [
+  "용역",
+  "계약서",
+  "표준계약",
+  "유지보수"
+ ],
+ "note": "용역 계약의 표준 서식",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687663&lsiSeq=292717",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421453",
+   "size": 45056,
+   "filename": "[ë³ì§ ì 9í¸ìì] ì©ì­íì¤ê³ì½ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421455",
+   "size": 37850,
+   "filename": "[ë³ì§ ì 9í¸ìì] ì©ì­íì¤ê³ì½ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/service-contract.xlsx",
+   "size": 7701,
+   "filename": "service-contract.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "contract-deposit",
+ "name": "계약보증금납부서",
+ "cat": "조달·국가계약",
+ "agency": "재정경제부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제10호서식]",
+ "kw": [
+  "보증금",
+  "계약보증",
+  "납부서"
+ ],
+ "note": "계약 체결 시 계약보증금 납부에 쓰는 서식",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687665&lsiSeq=292717",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421461",
+   "size": 12288,
+   "filename": "[ë³ì§ ì 10í¸ìì] ê³ì½ë³´ì¦ê¸ë©ë¶ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421463",
+   "size": 40202,
+   "filename": "[ë³ì§ ì 10í¸ìì] ê³ì½ë³´ì¦ê¸ë©ë¶ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/contract-deposit.xlsx",
+   "size": 6115,
+   "filename": "contract-deposit.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "warranty-deposit",
+ "name": "하자보수보증금납부서",
+ "cat": "조달·국가계약",
+ "agency": "재정경제부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제12호서식]",
+ "kw": [
+  "하자",
+  "하자보수",
+  "보증금"
+ ],
+ "note": "공사·물품 납품 후 하자보수보증금 납부 서식",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687669&lsiSeq=292717",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421473",
+   "size": 13824,
+   "filename": "[ë³ì§ ì 12í¸ìì] íìë³´ìë³´ì¦ê¸ë©ë¶ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421475",
+   "size": 42513,
+   "filename": "[ë³ì§ ì 12í¸ìì] íìë³´ìë³´ì¦ê¸ë©ë¶ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/warranty-deposit.xlsx",
+   "size": 6476,
+   "filename": "warranty-deposit.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "goods-receipt",
+ "name": "물품납품 및 영수증",
+ "cat": "조달·국가계약",
+ "agency": "조달청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「조달사업에 관한 법률 시행규칙」 [별지 제3호서식]",
+ "kw": [
+  "납품",
+  "영수증",
+  "납품확인"
+ ],
+ "note": "조달 물품 납품·영수 확인 서식",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17913141&lsiSeq=282675",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160252659",
+   "size": 17408,
+   "filename": "[ë³ì§ ì 3í¸ìì] ë¬¼íë©í ë° ììì¦(ì¡°ë¬ì¬ìì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160252661",
+   "size": 39832,
+   "filename": "[ë³ì§ ì 3í¸ìì] ë¬¼íë©í ë° ììì¦(ì¡°ë¬ì¬ìì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/goods-receipt.xlsx",
+   "size": 7761,
+   "filename": "goods-receipt.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "biz-reg",
+ "name": "사업자등록 신청서 (개인사업자)",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부가가치세법 시행규칙」 [별지 제4호서식]",
+ "kw": [
+  "사업자등록",
+  "개업",
+  "개인사업자",
+  "신규등록"
+ ],
+ "note": "개인사업자 사업자등록 신청 시 사용",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044583&lsiSeq=284995",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619635",
+   "size": 99840,
+   "filename": "[ë³ì§ ì 4í¸ìì] ì¬ììë±ë¡ ì ì²­ì(ê°ì¸ì¬ììì©)(ë²ì¸ì´ ìë ë¨ì²´ì ê³ ì ë²í¸ ì ì²­ì)Â¸ ê³µëì¬ìì ëªì¸Â¸ ìë¥ë¥¼ ì¡ë¬ë°ì ì¥ìÂ¸ í¬ìì¡°í© ì¸ë¶ëªì¸Â¸ ì¬ìì ë¨ì ê³¼ì¸ ì¬ììì ì¢ë ì¬ìì¥ ëªì¸ì(ê°ì¸ì¬ììì©Â¸ ë²ì¸ì¬ììì©)(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619637",
+   "size": 177955,
+   "filename": "[ë³ì§ ì 4í¸ìì] ì¬ììë±ë¡ ì ì²­ì(ê°ì¸ì¬ììì©)(ë²ì¸ì´ ìë ë¨ì²´ì ê³ ì ë²í¸ ì ì²­ì)Â¸ ê³µëì¬ìì ëªì¸Â¸ ìë¥ë¥¼ ì¡ë¬ë°ì ì¥ìÂ¸ í¬ìì¡°í© ì¸ë¶ëªì¸Â¸ ì¬ìì ë¨ì ê³¼ì¸ ì¬ììì ì¢ë ì¬ìì¥ ëªì¸ì(ê°ì¸ì¬ììì©Â¸ ë²ì¸ì¬ììì©)(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/biz-reg.xlsx",
+   "size": 31156,
+   "filename": "biz-reg.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "biz-fix",
+ "name": "사업자등록 정정신고서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부가가치세법 시행규칙」 [별지 제11호서식]",
+ "kw": [
+  "사업자등록",
+  "정정",
+  "변경",
+  "주소변경"
+ ],
+ "note": "상호·주소·업종 등 변경 시",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044599&lsiSeq=284995",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619699",
+   "size": 83968,
+   "filename": "[ë³ì§ ì 11í¸ìì] ì¬ììë±ë¡ ì ì ì ê³ ìÂ¸ ë²ì¸ì´ ìë ë¨ì²´ì ê³ ì ë²í¸ ì ì ì ê³ ìÂ¸ ì¬ìì ë¨ì ê³¼ì¸ ì¬ììì ì¢ë ì¬ìì¥ ì ì ì ê³ ì (ê°ì¸ì¬ììì©)Â¸ ì¬ìì ë¨ì ê³¼ì¸ ì¬ììì ì¢ë ì¬ìì¥ ì ì ì ê³ ì (ë²ì¸ì¬ììì©)(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619701",
+   "size": 110487,
+   "filename": "[ë³ì§ ì 11í¸ìì] ì¬ììë±ë¡ ì ì ì ê³ ìÂ¸ ë²ì¸ì´ ìë ë¨ì²´ì ê³ ì ë²í¸ ì ì ì ê³ ìÂ¸ ì¬ìì ë¨ì ê³¼ì¸ ì¬ììì ì¢ë ì¬ìì¥ ì ì ì ê³ ì (ê°ì¸ì¬ììì©)Â¸ ì¬ìì ë¨ì ê³¼ì¸ ì¬ììì ì¢ë ì¬ìì¥ ì ì ì ê³ ì (ë²ì¸ì¬ììì©)(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/biz-fix.xlsx",
+   "size": 26328,
+   "filename": "biz-fix.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "biz-close",
+ "name": "휴업·폐업 신고서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부가가치세법 시행규칙」 [별지 제9호서식]",
+ "kw": [
+  "휴업",
+  "폐업",
+  "폐업신고"
+ ],
+ "note": "사업을 쉬거나 그만둘 때 제출",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044595&lsiSeq=284995",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619687",
+   "size": 69632,
+   "filename": "[ë³ì§ ì 9í¸ìì] (í´ìÂ¸ íì) ì ê³ ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619689",
+   "size": 62037,
+   "filename": "[ë³ì§ ì 9í¸ìì] (í´ìÂ¸ íì) ì ê³ ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/biz-close.xlsx",
+   "size": 11979,
+   "filename": "biz-close.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "tax-invoice",
+ "name": "세금계산서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부가가치세법 시행규칙」 [별지 제14호서식]",
+ "kw": [
+  "세금계산서",
+  "계산서",
+  "부가세",
+  "매출"
+ ],
+ "note": "종이 세금계산서 서식 (전자세금계산서는 홈택스)",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044605&lsiSeq=284995",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619723",
+   "size": 66048,
+   "filename": "[ë³ì§ ì 14í¸ìì] ì¸ê¸ê³ì°ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619725",
+   "size": 49653,
+   "filename": "[ë³ì§ ì 14í¸ìì] ì¸ê¸ê³ì°ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/tax-invoice.xlsx",
+   "size": 18321,
+   "filename": "tax-invoice.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "tax-invoice-self",
+ "name": "매입자발행세금계산서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부가가치세법 시행규칙」 [별지 제14의3호서식]",
+ "kw": [
+  "매입자발행",
+  "세금계산서",
+  "거래사실"
+ ],
+ "note": "공급자가 발급하지 않을 때 매입자가 발행",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044609&lsiSeq=284995",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619737",
+   "size": 66560,
+   "filename": "[ë³ì§ ì 14í¸ì3ìì] ë§¤ììë°íì¸ê¸ê³ì°ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619739",
+   "size": 53565,
+   "filename": "[ë³ì§ ì 14í¸ì3ìì] ë§¤ììë°íì¸ê¸ê³ì°ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/tax-invoice-self.xlsx",
+   "size": 18232,
+   "filename": "tax-invoice-self.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "vat-return",
+ "name": "일반과세자 부가가치세 신고서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부가가치세법 시행규칙」 [별지 제21호서식]",
+ "kw": [
+  "부가가치세",
+  "부가세",
+  "신고서",
+  "확정신고",
+  "예정신고"
+ ],
+ "note": "일반과세자 부가세 예정·확정 신고",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044627&lsiSeq=284995",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619803",
+   "size": 99328,
+   "filename": "[ë³ì§ ì 21í¸ìì] ì¼ë°ê³¼ì¸ì ë¶ê°ê°ì¹ì¸(ìì Â¸ íì Â¸ ê¸°ííê³¼ì¸íì¤Â¸ ìì¸ì¨ ë± ì¡°ê¸°íê¸)ì ê³ ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619805",
+   "size": 126151,
+   "filename": "[ë³ì§ ì 21í¸ìì] ì¼ë°ê³¼ì¸ì ë¶ê°ê°ì¹ì¸(ìì Â¸ íì Â¸ ê¸°ííê³¼ì¸íì¤Â¸ ìì¸ì¨ ë± ì¡°ê¸°íê¸)ì ê³ ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/vat-return.xlsx",
+   "size": 35247,
+   "filename": "vat-return.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "withholding-receipt",
+ "name": "근로소득 원천징수영수증",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소득세법 시행규칙」 [별지 제24호서식]",
+ "kw": [
+  "원천징수",
+  "근로소득",
+  "영수증",
+  "지급명세서"
+ ],
+ "note": "직원 급여 원천징수·지급명세서 서식",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161421&lsiSeq=286379",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443845",
+   "size": 266240,
+   "filename": "[ë³ì§ ì 24í¸ìì] [ê·¼ë¡ìë ìì²ì§ìììì¦Â¸ ê·¼ë¡ìë ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ í´ì§ìëìì²ì§ìììì¦/ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)Â¸ ê¸°ë©ë¶(ëë ê¸°ê³¼ì¸ì´ì°)ì¸ì¡ ëªì¸ìÂ¸ [ì¼ì©ê·¼ë¡ìë ì§ê¸ëªì¸ì(ìì²ì§ìììì¦)(ìëìë³´ê´ì©Â¸ ì§ê¸ì ë³´ê´ì©)]Â¸ ì¼ì©ê·¼ë¡ìë ì§ê¸ëªì¸ì(ì§ê¸ìì ì¶ì©)Â¸[ì°ê¸ìë ìì²ì§ìììì¦(ì°ë§ì ì°ì©)Â¸ ì°ê¸ìë ì§ê¸ëªì¸ì(ì°ë§ì ì°ì©)(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443847",
+   "size": 536551,
+   "filename": "[ë³ì§ ì 24í¸ìì] [ê·¼ë¡ìë ìì²ì§ìììì¦Â¸ ê·¼ë¡ìë ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ í´ì§ìëìì²ì§ìììì¦/ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)Â¸ ê¸°ë©ë¶(ëë ê¸°ê³¼ì¸ì´ì°)ì¸ì¡ ëªì¸ìÂ¸ [ì¼ì©ê·¼ë¡ìë ì§ê¸ëªì¸ì(ìì²ì§ìììì¦)(ìëìë³´ê´ì©Â¸ ì§ê¸ì ë³´ê´ì©)]Â¸ ì¼ì©ê·¼ë¡ìë ì§ê¸ëªì¸ì(ì§ê¸ìì ì¶ì©)Â¸[ì°ê¸ìë ìì²ì§ìììì¦(ì°ë§ì ì°ì©)Â¸ ì°ê¸ìë ì§ê¸ëªì¸ì(ì°ë§ì ì°ì©)(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/withholding-receipt.xlsx",
+   "size": 146105,
+   "filename": "withholding-receipt.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "withholding-report",
+ "name": "원천징수이행상황신고서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소득세법 시행규칙」 [별지 제21호서식]",
+ "kw": [
+  "원천징수",
+  "신고",
+  "급여",
+  "매월신고"
+ ],
+ "note": "매월(반기) 원천징수 신고",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161389&lsiSeq=286379",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443681",
+   "size": 142336,
+   "filename": "[ë³ì§ ì 21í¸ìì] ìì²ì§ìì´íìí©ì ê³ ìÂ¸ ìì²ì§ìì¸ì¡íê¸ì ì²­ì(ìëì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443683",
+   "size": 196845,
+   "filename": "[ë³ì§ ì 21í¸ìì] ìì²ì§ìì´íìí©ì ê³ ìÂ¸ ìì²ì§ìì¸ì¡íê¸ì ì²­ì(ìëì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/withholding-report.xlsx",
+   "size": 50760,
+   "filename": "withholding-report.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "tax-clear",
+ "name": "국세 납세증명서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국세징수법 시행규칙」 [별지 제94호서식]",
+ "kw": [
+  "납세증명",
+  "국세완납",
+  "증명서",
+  "입찰"
+ ],
+ "note": "입찰·관공서 제출용 국세 납세증명 신청",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18024269&lsiSeq=284983",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162512711",
+   "size": 51200,
+   "filename": "[ë³ì§ ì 94í¸ìì] ë©ì¸ì¦ëªì(êµ­ì¸ì§ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162512713",
+   "size": 51537,
+   "filename": "[ë³ì§ ì 94í¸ìì] ë©ì¸ì¦ëªì(êµ­ì¸ì§ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/tax-clear.xlsx",
+   "size": 7768,
+   "filename": "tax-clear.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "local-tax-clear",
+ "name": "지방세 납세증명(신청)서",
+ "cat": "세무·사업자",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「지방세징수법 시행규칙」 [별지 제1호서식]",
+ "kw": [
+  "지방세",
+  "납세증명",
+  "세목별과세증명"
+ ],
+ "note": "지방세 납세증명·세목별 과세증명 신청",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18502481&lsiSeq=291009",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169922345",
+   "size": 77312,
+   "filename": "[ë³ì§ ì 1í¸ìì] ì§ë°©ì¸ ë©ì¸ì¦ëª(ì ì²­)ì(ì§ë°©ì¸ì§ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169922347",
+   "size": 74936,
+   "filename": "[ë³ì§ ì 1í¸ìì] ì§ë°©ì¸ ë©ì¸ì¦ëª(ì ì²­)ì(ì§ë°©ì¸ì§ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/local-tax-clear.xlsx",
+   "size": 10953,
+   "filename": "local-tax-clear.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "move-in",
+ "name": "전입신고서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주민등록법 시행령」 [별지 제15호서식]",
+ "kw": [
+  "전입",
+  "이사",
+  "주소변경",
+  "전입신고"
+ ],
+ "note": "이사 후 전입신고 (정부24 온라인 신고 가능)",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105535&lsiSeq=285733",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702289",
+   "size": 152064,
+   "filename": "[ë³ì§ ì 15í¸ìì] ì ìì ê³ ì(ì¸ë ëª¨ë ì´ë)(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702291",
+   "size": 62654,
+   "filename": "[ë³ì§ ì 15í¸ìì] ì ìì ê³ ì(ì¸ë ëª¨ë ì´ë)(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/move-in.xlsx",
+   "size": 8745,
+   "filename": "move-in.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "resident-copy",
+ "name": "주민등록표 등·초본 교부 신청서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주민등록법 시행규칙」 [별지 제7호서식]",
+ "kw": [
+  "주민등록",
+  "등본",
+  "초본",
+  "교부신청"
+ ],
+ "note": "방문 접수용 신청서 (온라인은 정부24)",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18503993&lsiSeq=285757",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927575",
+   "size": 56320,
+   "filename": "[ë³ì§ ì 7í¸ìì] ì£¼ë¯¼ë±ë¡í ì´ë ëë ë±ãì´ë³¸ êµë¶ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927577",
+   "size": 110330,
+   "filename": "[ë³ì§ ì 7í¸ìì] ì£¼ë¯¼ë±ë¡í ì´ë ëë ë±ãì´ë³¸ êµë¶ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).pdf"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": false
+},
+{
+ "id": "seal-delegate",
+ "name": "인감증명서 발급 위임장",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「인감증명법 시행령」 [별지 제13호서식]",
+ "kw": [
+  "인감",
+  "인감증명",
+  "위임장",
+  "대리발급"
+ ],
+ "note": "대리인이 인감증명서를 발급받을 때",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16765609&lsiSeq=266801",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805913",
+   "size": 19456,
+   "filename": "[ë³ì§ ì 13í¸ìì] ì¸ê°ì¦ëªì ë°ê¸ ììì¥ ëë ë¯¸ì±ëìì ë²ì ëë¦¬ì¸ãíì íê²¬ì¸ ë° ì±ëíê²¬ì¸ ëììÂ¸ ì¬ì¸ê³µê´ ë° ìê°ê¸°ê´ íì¸ìÂ¸ ì¸ë¬´ì(ì¸ë¬´ìì¥) íì¸ì(ì¸ê°ì¦ëªë² ìíë ¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805915",
+   "size": 72007,
+   "filename": "[ë³ì§ ì 13í¸ìì] ì¸ê°ì¦ëªì ë°ê¸ ììì¥ ëë ë¯¸ì±ëìì ë²ì ëë¦¬ì¸ãíì íê²¬ì¸ ë° ì±ëíê²¬ì¸ ëììÂ¸ ì¬ì¸ê³µê´ ë° ìê°ê¸°ê´ íì¸ìÂ¸ ì¸ë¬´ì(ì¸ë¬´ìì¥) íì¸ì(ì¸ê°ì¦ëªë² ìíë ¹).pdf"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": false
+},
+{
+ "id": "self-sign",
+ "name": "본인서명사실확인서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「본인서명사실 확인 등에 관한 법률 시행령」 [별지 제2호서식]",
+ "kw": [
+  "본인서명",
+  "확인서",
+  "인감대체"
+ ],
+ "note": "인감증명을 대신하는 본인서명 확인",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18471273&lsiSeq=266797",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169358773",
+   "size": 144896,
+   "filename": "[ë³ì§ ì 2í¸ìì] ë³¸ì¸ìëªì¬ì¤íì¸ì(ë³¸ì¸ìëªì¬ì¤ íì¸ ë±ì ê´í ë²ë¥  ìíë ¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169358775",
+   "size": 55210,
+   "filename": "[ë³ì§ ì 2í¸ìì] ë³¸ì¸ìëªì¬ì¤íì¸ì(ë³¸ì¸ìëªì¬ì¤ íì¸ ë±ì ê´í ë²ë¥  ìíë ¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/self-sign.xlsx",
+   "size": 8432,
+   "filename": "self-sign.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "passport",
+ "name": "여권발급신청서",
+ "cat": "민원·증명",
+ "agency": "외교부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「여권법 시행규칙」 [별지 제1호서식]",
+ "kw": [
+  "여권",
+  "여권발급",
+  "신규발급",
+  "재발급"
+ ],
+ "note": "여권 신규·재발급 신청 (정부24 사전신청 가능)",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18173935&lsiSeq=286665",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628771",
+   "size": 96768,
+   "filename": "[ë³ì§ ì 1í¸ìì] ì¬ê¶ë°ê¸ì ì²­ì(ì¬ê¶ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628773",
+   "size": 98193,
+   "filename": "[ë³ì§ ì 1í¸ìì] ì¬ê¶ë°ê¸ì ì²­ì(ì¬ê¶ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/passport.xlsx",
+   "size": 12239,
+   "filename": "passport.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "fixed-date-store",
+ "name": "확정일자 신청서 (상가건물 임대차)",
+ "cat": "민원·증명",
+ "agency": "법원·시군구",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「상가건물 임대차계약서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙」 [별지 제1호서식]",
+ "kw": [
+  "확정일자",
+  "상가",
+  "임대차",
+  "상가건물"
+ ],
+ "note": "상가 임대차계약서 확정일자 부여 신청",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18185205&lsiSeq=286881",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164835231",
+   "size": 19456,
+   "filename": "[ë³ì§ ì 1í¸ìì] íì ì¼ì ì ì²­ì(ìê°ê±´ë¬¼ ìëì°¨ê³ì½ììì íì ì¼ì ë¶ì¬ ë° ìëì°¨ ì ë³´ì ê³µì ê´í ê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164835233",
+   "size": 110851,
+   "filename": "[ë³ì§ ì 1í¸ìì] íì ì¼ì ì ì²­ì(ìê°ê±´ë¬¼ ìëì°¨ê³ì½ììì íì ì¼ì ë¶ì¬ ë° ìëì°¨ ì ë³´ì ê³µì ê´í ê·ì¹).pdf"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": false
+},
+{
+ "id": "fixed-date-house",
+ "name": "확정일자 (주택 임대차)",
+ "cat": "민원·증명",
+ "agency": "법원·시군구",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주택임대차계약증서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙」 [별지 제1호서식]",
+ "kw": [
+  "확정일자",
+  "주택",
+  "전세",
+  "월세",
+  "임대차"
+ ],
+ "note": "주택 임대차계약증서 확정일자 부여",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=14234311&lsiSeq=240291",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=112678587",
+   "size": 13824,
+   "filename": "[ë³ì§ ì 1í¸ìì] íì ì¼ì(ì£¼íìëì°¨ê³ì½ì¦ììì íì ì¼ì ë¶ì¬ ë° ìëì°¨ ì ë³´ì ê³µì ê´í ê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=112678589",
+   "size": 20106,
+   "filename": "[ë³ì§ ì 1í¸ìì] íì ì¼ì(ì£¼íìëì°¨ê³ì½ì¦ììì íì ì¼ì ë¶ì¬ ë° ìëì°¨ ì ë³´ì ê³µì ê´í ê·ì¹).pdf"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": false
+},
+{
+ "id": "ecommerce-report",
+ "name": "통신판매업 신고서",
+ "cat": "민원·증명",
+ "agency": "공정거래위원회",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「전자상거래 등에서의 소비자보호에 관한 법률 시행규칙」 [별지 제1호서식]",
+ "kw": [
+  "통신판매",
+  "온라인판매",
+  "신고",
+  "쇼핑몰"
+ ],
+ "note": "온라인 판매(쇼핑몰) 시작 시 구청 신고",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687335&lsiSeq=292707",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172419723",
+   "size": 63488,
+   "filename": "[ë³ì§ ì 1í¸ìì] íµì íë§¤ì ì ê³ ì(ì ììê±°ë ë±ììì ìë¹ìë³´í¸ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172419725",
+   "size": 77356,
+   "filename": "[ë³ì§ ì 1í¸ìì] íµì íë§¤ì ì ê³ ì(ì ììê±°ë ë±ììì ìë¹ìë³´í¸ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/ecommerce-report.xlsx",
+   "size": 8575,
+   "filename": "ecommerce-report.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "ecommerce-change",
+ "name": "통신판매업 변경신고서",
+ "cat": "민원·증명",
+ "agency": "공정거래위원회",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「전자상거래 등에서의 소비자보호에 관한 법률 시행규칙」 [별지 제4호서식]",
+ "kw": [
+  "통신판매",
+  "변경신고",
+  "휴업",
+  "폐업"
+ ],
+ "note": "통신판매업 내용 변경 시",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687345&lsiSeq=292707",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172419873",
+   "size": 54272,
+   "filename": "[ë³ì§ ì 4í¸ìì] íµì íë§¤ì ë³ê²½ì ê³ ì(ì ììê±°ë ë±ììì ìë¹ìë³´í¸ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172419875",
+   "size": 69306,
+   "filename": "[ë³ì§ ì 4í¸ìì] íµì íë§¤ì ë³ê²½ì ê³ ì(ì ììê±°ë ë±ììì ìë¹ìë³´í¸ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/ecommerce-change.xlsx",
+   "size": 8390,
+   "filename": "ecommerce-change.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "work-rules",
+ "name": "취업규칙 신고서",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「근로기준법 시행규칙」 [별지 제15호서식]",
+ "kw": [
+  "취업규칙",
+  "신고",
+  "변경신고",
+  "사규"
+ ],
+ "note": "상시 10명 이상 사업장은 취업규칙 신고 의무",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18680671&lsiSeq=292661",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351621",
+   "size": 47616,
+   "filename": "[ë³ì§ ì 15í¸ìì] ì·¨ìê·ì¹(ì ê³ ìÂ¸ ë³ê²½ì ê³ ì)(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351623",
+   "size": 50198,
+   "filename": "[ë³ì§ ì 15í¸ìì] ì·¨ìê·ì¹(ì ê³ ìÂ¸ ë³ê²½ì ê³ ì)(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/work-rules.xlsx",
+   "size": 7790,
+   "filename": "work-rules.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "ei-subscribe",
+ "name": "고용보험 피보험자격 신고서",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「고용보험법 시행규칙」 [별지 제10호서식]",
+ "kw": [
+  "고용보험",
+  "피보험자",
+  "취득",
+  "상실",
+  "신고"
+ ],
+ "note": "직원 채용·퇴사 시 고용보험 자격 신고",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18479149&lsiSeq=288723",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482131",
+   "size": 57856,
+   "filename": "[ë³ì§ ì 10í¸ìì] (ê·¼ë¡ìÂ¸ ìì ì¸Â¸ ë¸ë¬´ì ê³µì) ê³ ì©ë³´í í¼ë³´íìê²© ì ê³ ì(ê³ ì©ë³´íë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482133",
+   "size": 97185,
+   "filename": "[ë³ì§ ì 10í¸ìì] (ê·¼ë¡ìÂ¸ ìì ì¸Â¸ ë¸ë¬´ì ê³µì) ê³ ì©ë³´í í¼ë³´íìê²© ì ê³ ì(ê³ ì©ë³´íë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/ei-subscribe.xlsx",
+   "size": 15691,
+   "filename": "ei-subscribe.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "four-insure-in",
+ "name": "4대보험 자격취득 신고서",
+ "cat": "인사·노무",
+ "agency": "국민연금공단·건강보험공단",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민연금법 시행규칙」 [별지 제6호서식]",
+ "kw": [
+  "4대보험",
+  "국민연금",
+  "건강보험",
+  "취득신고",
+  "입사"
+ ],
+ "note": "국민연금·건강보험·고용·산재 통합 취득신고",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17981095&lsiSeq=283561",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706541",
+   "size": 98816,
+   "filename": "[ë³ì§ ì 6í¸ìì] êµ­ë¯¼ì°ê¸ ì¬ìì¥ê°ìì ìê²©ì·¨ë ì ê³ ìÂ¸ ê³ ì©ë³´í ê·¼ë¡ì í¼ë³´íìê²©ì·¨ë ì ê³ ìÂ¸ ê±´ê°ë³´í ì§ì¥ê°ìì ìê²©ì·¨ë ì ê³ ìÂ¸ ì°ì¬ë³´í ê·¼ë¡ì ìê²©ì·¨ë ì ê³ ìÂ¸ ì§ì¥ê°ìì ìê²©ì·¨ë ì ê³ ì(í¼ë¶ììê° ìë ê²½ì°)(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706543",
+   "size": 154593,
+   "filename": "[ë³ì§ ì 6í¸ìì] êµ­ë¯¼ì°ê¸ ì¬ìì¥ê°ìì ìê²©ì·¨ë ì ê³ ìÂ¸ ê³ ì©ë³´í ê·¼ë¡ì í¼ë³´íìê²©ì·¨ë ì ê³ ìÂ¸ ê±´ê°ë³´í ì§ì¥ê°ìì ìê²©ì·¨ë ì ê³ ìÂ¸ ì°ì¬ë³´í ê·¼ë¡ì ìê²©ì·¨ë ì ê³ ìÂ¸ ì§ì¥ê°ìì ìê²©ì·¨ë ì ê³ ì(í¼ë¶ììê° ìë ê²½ì°)(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/four-insure-in.xlsx",
+   "size": 27827,
+   "filename": "four-insure-in.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "four-insure-out",
+ "name": "4대보험 자격상실 신고서",
+ "cat": "인사·노무",
+ "agency": "국민연금공단·건강보험공단",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민연금법 시행규칙」 [별지 제7호서식]",
+ "kw": [
+  "4대보험",
+  "상실신고",
+  "퇴사",
+  "퇴직"
+ ],
+ "note": "직원 퇴사 시 4대보험 상실신고",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17981097&lsiSeq=283561",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706555",
+   "size": 68608,
+   "filename": "[ë³ì§ ì 7í¸ìì] êµ­ë¯¼ì°ê¸ ì¬ìì¥ê°ìì ìê²©ìì¤ ì ê³ ìÂ¸ ê³ ì©ë³´í ê·¼ë¡ì í¼ë³´íìê²©ìì¤ ì ê³ ìÂ¸ ê±´ê°ë³´í ì§ì¥ê°ìì ìê²©ìì¤ ì ê³ ìÂ¸ ì°ì¬ë³´í ê·¼ë¡ì ìê²©ìì¤ ì ê³ ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706557",
+   "size": 86268,
+   "filename": "[ë³ì§ ì 7í¸ìì] êµ­ë¯¼ì°ê¸ ì¬ìì¥ê°ìì ìê²©ìì¤ ì ê³ ìÂ¸ ê³ ì©ë³´í ê·¼ë¡ì í¼ë³´íìê²©ìì¤ ì ê³ ìÂ¸ ê±´ê°ë³´í ì§ì¥ê°ìì ìê²©ìì¤ ì ê³ ìÂ¸ ì°ì¬ë³´í ê·¼ë¡ì ìê²©ìì¤ ì ê³ ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/four-insure-out.xlsx",
+   "size": 14886,
+   "filename": "four-insure-out.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "accident-report",
+ "name": "산업재해조사표",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업안전보건법 시행규칙」 [별지 제30호서식]",
+ "kw": [
+  "산재",
+  "산업재해",
+  "재해조사",
+  "사고"
+ ],
+ "note": "산업재해 발생 시 지방고용노동관서 제출",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679713&lsiSeq=292611",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345077",
+   "size": 88576,
+   "filename": "[ë³ì§ ì 30í¸ìì] ì°ìì¬í´ì¡°ì¬í(ì°ììì ë³´ê±´ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345079",
+   "size": 147636,
+   "filename": "[ë³ì§ ì 30í¸ìì] ì°ìì¬í´ì¡°ì¬í(ì°ììì ë³´ê±´ë² ìíê·ì¹).pdf"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": false
+},
+{
+ "id": "safety-cost-plan",
+ "name": "산업안전보건관리비 사용계획서",
+ "cat": "건설·설비·안전",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업안전보건법 시행규칙」 [별지 제102호서식]",
+ "kw": [
+  "안전관리비",
+  "산업안전보건관리비",
+  "건설",
+  "사용계획"
+ ],
+ "note": "건설공사 착공 시 안전관리비 사용계획 제출",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679861&lsiSeq=292611",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345559",
+   "size": 42496,
+   "filename": "[ë³ì§ ì 102í¸ìì] ì°ììì ë³´ê±´ê´ë¦¬ë¹ ì¬ì©ê³íì(ì°ììì ë³´ê±´ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345561",
+   "size": 39957,
+   "filename": "[ë³ì§ ì 102í¸ìì] ì°ììì ë³´ê±´ê´ë¦¬ë¹ ì¬ì©ê³íì(ì°ììì ë³´ê±´ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/safety-cost-plan.xlsx",
+   "size": 8715,
+   "filename": "safety-cost-plan.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "safety-officer",
+ "name": "안전관리자 등 선임 보고서",
+ "cat": "건설·설비·안전",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업안전보건법 시행규칙」 [별지 제2호서식]",
+ "kw": [
+  "안전관리자",
+  "보건관리자",
+  "선임",
+  "보고서"
+ ],
+ "note": "안전·보건관리자 선임 시 보고",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679649&lsiSeq=292611",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344879",
+   "size": 52224,
+   "filename": "[ë³ì§ ì 2í¸ìì] ìì ê´ë¦¬ìãë³´ê±´ê´ë¦¬ìãì°ìë³´ê±´ì ì ì ë± ë³´ê³ ì(ì°ììì ë³´ê±´ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344881",
+   "size": 41438,
+   "filename": "[ë³ì§ ì 2í¸ìì] ìì ê´ë¦¬ìãë³´ê±´ê´ë¦¬ìãì°ìë³´ê±´ì ì ì ë± ë³´ê³ ì(ì°ììì ë³´ê±´ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/safety-officer.xlsx",
+   "size": 8626,
+   "filename": "safety-officer.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "safety-contract",
+ "name": "안전·보건관리 업무계약서",
+ "cat": "건설·설비·안전",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업안전보건법 시행규칙」 [별지 제5호서식]",
+ "kw": [
+  "안전관리",
+  "업무위탁",
+  "계약서",
+  "대행"
+ ],
+ "note": "안전보건관리 업무를 전문기관에 맡길 때",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679657&lsiSeq=292611",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344903",
+   "size": 63488,
+   "filename": "[ë³ì§ ì 5í¸ìì] ìì ãë³´ê±´ê´ë¦¬ ìë¬´ê³ì½ì(ì°ììì ë³´ê±´ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344905",
+   "size": 57756,
+   "filename": "[ë³ì§ ì 5í¸ìì] ìì ãë³´ê±´ê´ë¦¬ ìë¬´ê³ì½ì(ì°ììì ë³´ê±´ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/safety-contract.xlsx",
+   "size": 8696,
+   "filename": "safety-contract.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "subcontract-notice",
+ "name": "건설공사 하도급계약 통보서",
+ "cat": "계약·하도급",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설산업기본법 시행규칙」 [별지 제23호서식]",
+ "kw": [
+  "하도급",
+  "건설",
+  "통보서",
+  "하도급계약"
+ ],
+ "note": "건설공사 하도급 계약 체결 후 발주자에게 통보",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17897269&lsiSeq=282375",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097297",
+   "size": 47616,
+   "filename": "[ë³ì§ ì 23í¸ìì] ê±´ì¤ê³µì¬ì íëê¸ê³ì½ íµë³´ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097299",
+   "size": 67475,
+   "filename": "[ë³ì§ ì 23í¸ìì] ê±´ì¤ê³µì¬ì íëê¸ê³ì½ íµë³´ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/subcontract-notice.xlsx",
+   "size": 10001,
+   "filename": "subcontract-notice.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "subcontract-direct-pay",
+ "name": "하도급대금 직접지급 합의서",
+ "cat": "계약·하도급",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설산업기본법 시행규칙」 [별지 제24의5호서식]",
+ "kw": [
+  "하도급",
+  "직접지급",
+  "합의서",
+  "노무비"
+ ],
+ "note": "발주자가 하도급업체에 대금을 직접 지급하는 합의",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17897283&lsiSeq=282375",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097341",
+   "size": 15872,
+   "filename": "[ë³ì§ ì 24í¸ì5ìì] íëê¸ëê¸ ì§ì ì§ê¸ í©ìì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097343",
+   "size": 46118,
+   "filename": "[ë³ì§ ì 24í¸ì5ìì] íëê¸ëê¸ ì§ì ì§ê¸ í©ìì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": false
+},
+{
+ "id": "elec-subcontract",
+ "name": "전기공사 하도급계약 통지서",
+ "cat": "계약·하도급",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「전기공사업법 시행규칙」 [별지 제20호서식]",
+ "kw": [
+  "전기공사",
+  "하도급",
+  "통지서"
+ ],
+ "note": "전기공사 하도급 계약 체결 시 통지",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17653815&lsiSeq=278985",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752605",
+   "size": 14336,
+   "filename": "[ë³ì§ ì 20í¸ìì] ì ê¸°ê³µì¬ íëê¸ê³ì½ íµì§ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752607",
+   "size": 34765,
+   "filename": "[ë³ì§ ì 20í¸ìì] ì ê¸°ê³µì¬ íëê¸ê³ì½ íµì§ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/elec-subcontract.xlsx",
+   "size": 7192,
+   "filename": "elec-subcontract.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "fire-subcontract",
+ "name": "소방시설공사 하도급통지서",
+ "cat": "계약·하도급",
+ "agency": "소방청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소방시설공사업법 시행규칙」 [별지 제31호서식]",
+ "kw": [
+  "소방",
+  "소방시설",
+  "하도급",
+  "통지서"
+ ],
+ "note": "소방시설공사 하도급 계약 통지",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18560485&lsiSeq=291417",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705507",
+   "size": 41472,
+   "filename": "[ë³ì§ ì 31í¸ìì] ìë°©ìì¤ê³µì¬ë±ì íëê¸íµì§ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705509",
+   "size": 47396,
+   "filename": "[ë³ì§ ì 31í¸ìì] ìë°©ìì¤ê³µì¬ë±ì íëê¸íµì§ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/fire-subcontract.xlsx",
+   "size": 7253,
+   "filename": "fire-subcontract.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "use-approval",
+ "name": "사용승인 조사·검사조서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건축법 시행규칙」 [별지 제24호서식]",
+ "kw": [
+  "사용승인",
+  "건축",
+  "검사조서",
+  "준공"
+ ],
+ "note": "건축물 사용승인(준공) 검사 서식",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17995223&lsiSeq=283727",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991271",
+   "size": 71680,
+   "filename": "[ë³ì§ ì 24í¸ìì] ì¬ì©ì¹ì¸ì¡°ì¬ ë° ê²ì¬ì¡°ì(ê±´ì¶ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991273",
+   "size": 62248,
+   "filename": "[ë³ì§ ì 24í¸ìì] ì¬ì©ì¹ì¸ì¡°ì¬ ë° ê²ì¬ì¡°ì(ê±´ì¶ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/use-approval.xlsx",
+   "size": 11265,
+   "filename": "use-approval.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "building-permit",
+ "name": "건축허가 조사·검사조서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건축법 시행규칙」 [별지 제23호서식]",
+ "kw": [
+  "건축허가",
+  "건축",
+  "조사",
+  "검사"
+ ],
+ "note": "건축허가 신청 시 현장조사·검사 서식",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17995211&lsiSeq=283727",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991235",
+   "size": 37888,
+   "filename": "[ë³ì§ ì 23í¸ìì] ê±´ì¶íê°ì¡°ì¬ ë° ê²ì¬ì¡°ì(ê±´ì¶ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991237",
+   "size": 50049,
+   "filename": "[ë³ì§ ì 23í¸ìì] ê±´ì¶íê°ì¡°ì¬ ë° ê²ì¬ì¡°ì(ê±´ì¶ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/building-permit.xlsx",
+   "size": 6936,
+   "filename": "building-permit.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "labor-contract",
+ "name": "표준근로계약서 (2025년 개정)",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "고용노동부",
+ "basis": "고용노동부 정책자료실 배포 표준서식",
+ "kw": [
+  "근로계약서",
+  "근로계약",
+  "표준근로계약",
+  "계약직",
+  "단시간",
+  "건설일용"
+ ],
+ "note": "정규직·계약직·연소자·건설일용·단시간 5종이 한 파일에 들어 있습니다.",
+ "page": "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20250300356",
+ "pageLabel": "고용노동부 게시글",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20250800411&bbs_seq=20250300356&bbs_id=29&file_ext=hwp",
+   "size": 69120,
+   "filename": "개정 표준근로계약서(2025년, 배포).hwp"
+  }
+ ],
+ "type": "dept",
+ "xlsxOk": false
+},
+{
+ "id": "work-rules-standard",
+ "name": "표준취업규칙 (2025년 개정)",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "고용노동부",
+ "basis": "고용노동부 정책자료실 배포 표준서식",
+ "kw": [
+  "취업규칙",
+  "표준취업규칙",
+  "사규"
+ ],
+ "note": "사업장 규모별 표준 취업규칙 예시 (법정 필수 기재사항 반영).",
+ "page": "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20250300356",
+ "pageLabel": "고용노동부 게시글",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20250800410&bbs_seq=20250300356&bbs_id=29&file_ext=hwp",
+   "size": 279040,
+   "filename": "개정 표준취업규칙(2025년, 배포).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/work-rules-standard.xlsx",
+   "size": 112634,
+   "filename": "work-rules-standard.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "dept",
+ "xlsxOk": true
+},
+{
+ "id": "ftc-construction",
+ "name": "건설업종 표준하도급계약서",
+ "cat": "계약·하도급",
+ "agency": "공정거래위원회",
+ "source": "공정거래위원회",
+ "basis": "공정거래위원회 표준하도급계약서",
+ "kw": [
+  "하도급",
+  "표준하도급계약서",
+  "건설",
+  "도급"
+ ],
+ "note": "공정위가 보급하는 건설업종 표준 하도급계약서 (2024.12.24 개정).",
+ "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11224&pageIndex=1&pageUnit=10&searchCnd=all",
+ "pageLabel": "공정위 게시글",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=14930",
+   "size": 300032,
+   "filename": "건설업종(2024.12.24 개정).hwp"
+  }
+ ],
+ "type": "dept",
+ "xlsxOk": false
+},
+{
+ "id": "ftc-electric",
+ "name": "전기공사업종 표준하도급계약서",
+ "cat": "계약·하도급",
+ "agency": "공정거래위원회",
+ "source": "공정거래위원회",
+ "basis": "공정거래위원회 표준하도급계약서",
+ "kw": [
+  "하도급",
+  "전기공사",
+  "표준계약서"
+ ],
+ "note": "전기공사 하도급용 표준계약서.",
+ "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11211&pageIndex=1&pageUnit=10&searchCnd=all",
+ "pageLabel": "공정위 게시글",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=14893",
+   "size": 165888,
+   "filename": "전기공사업종(비밀유지계약서 통합 및 안전등 추가).hwp"
+  }
+ ],
+ "type": "dept",
+ "xlsxOk": false
+},
+{
+ "id": "ftc-fire",
+ "name": "소방시설공사업종 표준하도급계약서",
+ "cat": "계약·하도급",
+ "agency": "공정거래위원회",
+ "source": "공정거래위원회",
+ "basis": "공정거래위원회 표준하도급계약서",
+ "kw": [
+  "하도급",
+  "소방",
+  "소방시설공사",
+  "표준계약서"
+ ],
+ "note": "소방시설공사 하도급용 표준계약서.",
+ "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11229&pageIndex=1&pageUnit=10&searchCnd=all",
+ "pageLabel": "공정위 게시글",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=14944",
+   "size": 160768,
+   "filename": "소방시설공사업종(25.11.21 개정).hwp"
+  }
+ ],
+ "type": "dept",
+ "xlsxOk": false
+},
+{
+ "id": "ftc-machine",
+ "name": "기계(기타 기계장비)업종 표준하도급계약서",
+ "cat": "계약·하도급",
+ "agency": "공정거래위원회",
+ "source": "공정거래위원회",
+ "basis": "공정거래위원회 표준하도급계약서",
+ "kw": [
+  "하도급",
+  "기계",
+  "설비",
+  "표준계약서"
+ ],
+ "note": "기계·설비 제조·설치 하도급용 표준계약서.",
+ "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11227&pageIndex=1&pageUnit=10&searchCnd=all",
+ "pageLabel": "공정위 게시글",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=14938",
+   "size": 148992,
+   "filename": "기계업종(비밀유지계약서 통합 및 안전등 추가).hwp"
+  }
+ ],
+ "type": "dept",
+ "xlsxOk": false
+},
+{
+ "id": "ftc-service",
+ "name": "용역(역무)업 표준하도급계약서",
+ "cat": "계약·하도급",
+ "agency": "공정거래위원회",
+ "source": "공정거래위원회",
+ "basis": "공정거래위원회 표준하도급계약서",
+ "kw": [
+  "하도급",
+  "용역",
+  "표준계약서",
+  "청소",
+  "경비"
+ ],
+ "note": "용역(역무) 분야 표준 하도급계약서.",
+ "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11259&pageIndex=1&pageUnit=10&searchCnd=all",
+ "pageLabel": "공정위 게시글",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=52149",
+   "size": 171520,
+   "filename": "범용(용역(역무)업 분야) 표준하도급계약서(비밀유지계약서 통합 및 안전등 추가).hwp"
+  }
+ ],
+ "type": "dept",
+ "xlsxOk": false
+},
+{
+ "id": "ftc-it",
+ "name": "정보통신공사업종 표준하도급계약서",
+ "cat": "계약·하도급",
+ "agency": "공정거래위원회",
+ "source": "공정거래위원회",
+ "basis": "공정거래위원회 표준하도급계약서",
+ "kw": [
+  "하도급",
+  "정보통신",
+  "통신공사",
+  "표준계약서"
+ ],
+ "note": "정보통신공사 하도급용 표준계약서.",
+ "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11214&pageIndex=1&pageUnit=10&searchCnd=all",
+ "pageLabel": "공정위 게시글",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=14900",
+   "size": 166400,
+   "filename": "정보통신공사업종(비밀유지계약서 통합 및 안전등 추가).hwp"
+  }
+ ],
+ "type": "dept",
+ "xlsxOk": false
+},
+{
+ "id": "bank-kb",
+ "name": "KB국민은행 서식·약관·설명서",
+ "cat": "금융·은행",
+ "agency": "KB국민은행",
+ "source": "KB국민은행",
+ "basis": "은행 자체 서식 (창구·인터넷뱅킹용)",
+ "kw": [
+  "국민은행",
+  "KB",
+  "위임장",
+  "은행서식",
+  "약관",
+  "민원서식"
+ ],
+ "note": "예금·대출·외환·전자금융 서식 모음. '기타' 코너에 민원서식·위임장이 있습니다.",
+ "page": "https://obank.kbstar.com/quics?page=C040226",
+ "pageLabel": "은행 서식함 열기",
+ "formats": [],
+ "type": "bank"
+},
+{
+ "id": "bank-shinhan",
+ "name": "신한은행 업무양식 자료실",
+ "cat": "금융·은행",
+ "agency": "신한은행",
+ "source": "신한은행",
+ "basis": "은행 자체 서식 (창구·인터넷뱅킹용)",
+ "kw": [
+  "신한은행",
+  "신한",
+  "위임장",
+  "은행서식",
+  "업무양식"
+ ],
+ "note": "고객센터 > 자료실 > 업무양식. 3,400여 종을 서식명으로 검색해 PDF로 바로 봅니다.",
+ "page": "https://www.shinhan.com/hpe/index.jsp#050505010000",
+ "pageLabel": "은행 서식함 열기",
+ "formats": [],
+ "type": "bank"
+},
+{
+ "id": "bank-woori",
+ "name": "우리은행 필요서류·민원서식",
+ "cat": "금융·은행",
+ "agency": "우리은행",
+ "source": "우리은행",
+ "basis": "은행 자체 서식 (창구·인터넷뱅킹용)",
+ "kw": [
+  "우리은행",
+  "위임장",
+  "필요서류",
+  "은행서식"
+ ],
+ "note": "예금·대출·외환 거래별 필요서류와 민원신청서·위임장을 내려받을 수 있습니다.",
+ "page": "https://spot.wooribank.com/pot/Dream?withyou=CQFNT0046",
+ "pageLabel": "은행 서식함 열기",
+ "formats": [],
+ "type": "bank"
+},
+{
+ "id": "bank-hana",
+ "name": "하나은행 서식자료실",
+ "cat": "금융·은행",
+ "agency": "하나은행",
+ "source": "하나은행",
+ "basis": "은행 자체 서식 (창구·인터넷뱅킹용)",
+ "kw": [
+  "하나은행",
+  "하나",
+  "위임장",
+  "은행서식",
+  "서식자료실"
+ ],
+ "note": "예금·대출·외환·카드·전자금융 서식을 카테고리별로 제공합니다.",
+ "page": "https://www.kebhana.com/cont/customer/customer07/customer0701/index.jsp",
+ "pageLabel": "은행 서식함 열기",
+ "formats": [],
+ "type": "bank"
+},
+{
+ "id": "bank-ibk",
+ "name": "IBK기업은행 서식·약관·설명서",
+ "cat": "금융·은행",
+ "agency": "IBK기업은행",
+ "source": "IBK기업은행",
+ "basis": "은행 자체 서식 (창구·인터넷뱅킹용)",
+ "kw": [
+  "기업은행",
+  "IBK",
+  "위임장",
+  "은행서식",
+  "사업자"
+ ],
+ "note": "'서식' 분류로 필터하면 기업·개인 거래 서식을 받을 수 있습니다.",
+ "page": "https://www.ibk.co.kr/agree/listAgree.ibk?category=ALL&clsfcd=A&pageId=CM01030100",
+ "pageLabel": "은행 서식함 열기",
+ "formats": [],
+ "type": "bank"
+},
+{
+ "id": "shinhan-pdf-close",
+ "name": "신한은행 계좌해지·잔고이전 위임장",
+ "cat": "금융·은행",
+ "agency": "신한은행",
+ "source": "신한은행",
+ "basis": "은행 자체 서식 (창구·인터넷뱅킹용)",
+ "kw": [
+  "신한은행",
+  "계좌해지",
+  "잔고이전",
+  "위임장"
+ ],
+ "note": "계좌해지·잔고이전을 대리인에게 맡길 때 쓰는 위임장 (PDF).",
+ "page": "https://www.shinhan.com/index.jsp",
+ "pageLabel": "은행 서식함 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://img.shinhan.com/sbank2016/form/20250523000001010001WF00003000000002.PDF",
+   "size": 44201,
+   "filename": ""
+  }
+ ],
+ "type": "bank"
+},
+{
+ "id": "law-17973315",
+ "name": "주택 임대차 계약 신고서",
+ "cat": "부동산·임대차",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부동산 거래신고 등에 관한 법률 시행규칙」 [서식 5의2]",
+ "kw": [
+  "주택",
+  "임대차",
+  "계약",
+  "신고서",
+  "전세",
+  "월세",
+  "임대"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17973315&lsiSeq=283339",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498991",
+   "filename": "[ë³ì§ ì 5í¸ì2ìì] ì£¼í ìëì°¨ ê³ì½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498989",
+   "filename": "[ë³ì§ ì 5í¸ì2ìì] ì£¼í ìëì°¨ ê³ì½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17973315.xlsx",
+   "size": 11739,
+   "filename": "law-17973315.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "임대차 신고제로 보증금·월세 계약을 30일 안에 신고할 때 씁니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-17973319",
+ "name": "주택 임대차 계약 변경 신고서",
+ "cat": "부동산·임대차",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부동산 거래신고 등에 관한 법률 시행규칙」 [서식 5의4]",
+ "kw": [
+  "주택",
+  "임대차",
+  "계약",
+  "변경",
+  "신고서",
+  "전세",
+  "월세",
+  "임대"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17973319&lsiSeq=283339",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161499005",
+   "filename": "[ë³ì§ ì 5í¸ì4ìì] ì£¼í ìëì°¨ ê³ì½ ë³ê²½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161499003",
+   "filename": "[ë³ì§ ì 5í¸ì4ìì] ì£¼í ìëì°¨ ê³ì½ ë³ê²½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17973319.xlsx",
+   "size": 10777,
+   "filename": "law-17973319.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17973321",
+ "name": "주택 임대차 계약 해제 신고서",
+ "cat": "부동산·임대차",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부동산 거래신고 등에 관한 법률 시행규칙」 [서식 5의5]",
+ "kw": [
+  "주택",
+  "임대차",
+  "계약",
+  "해제",
+  "신고서",
+  "전세",
+  "월세",
+  "임대"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17973321&lsiSeq=283339",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161499013",
+   "filename": "[ë³ì§ ì 5í¸ì5ìì] ì£¼í ìëì°¨ ê³ì½ í´ì  ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161499011",
+   "filename": "[ë³ì§ ì 5í¸ì5ìì] ì£¼í ìëì°¨ ê³ì½ í´ì  ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17973321.xlsx",
+   "size": 10395,
+   "filename": "law-17973321.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17973299",
+ "name": "부동산거래계약 신고서",
+ "cat": "부동산·임대차",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부동산 거래신고 등에 관한 법률 시행규칙」 [서식 1]",
+ "kw": [
+  "부동산거래계약",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17973299&lsiSeq=283339",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498893",
+   "filename": "[ë³ì§ ì 1í¸ìì] ë¶ëì°ê±°ëê³ì½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498891",
+   "filename": "[ë³ì§ ì 1í¸ìì] ë¶ëì°ê±°ëê³ì½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17973299.xlsx",
+   "size": 13885,
+   "filename": "law-17973299.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "집·땅을 사고팔 때 30일 안에 거래 신고할 때 씁니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-17973309",
+ "name": "부동산거래계약 변경 신고서",
+ "cat": "부동산·임대차",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부동산 거래신고 등에 관한 법률 시행규칙」 [서식 3]",
+ "kw": [
+  "부동산거래계약",
+  "변경",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17973309&lsiSeq=283339",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498969",
+   "filename": "[ë³ì§ ì 3í¸ìì] ë¶ëì°ê±°ëê³ì½ ë³ê²½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498967",
+   "filename": "[ë³ì§ ì 3í¸ìì] ë¶ëì°ê±°ëê³ì½ ë³ê²½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17973309.xlsx",
+   "size": 11555,
+   "filename": "law-17973309.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17973303",
+ "name": "주택취득자금 조달 및 입주계획서",
+ "cat": "부동산·임대차",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부동산 거래신고 등에 관한 법률 시행규칙」 [서식 1의3]",
+ "kw": [
+  "주택취득자금",
+  "조달",
+  "입주계획서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17973303&lsiSeq=283339",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498947",
+   "filename": "[ë³ì§ ì 1í¸ì3ìì] ì£¼íì·¨ëìê¸ ì¡°ë¬ ë° ìì£¼ê³íì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498945",
+   "filename": "[ë³ì§ ì 1í¸ì3ìì] ì£¼íì·¨ëìê¸ ì¡°ë¬ ë° ìì£¼ê³íì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17973303.xlsx",
+   "size": 12291,
+   "filename": "law-17973303.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "투기과열지구 등에서 집을 살 때 자금 출처를 함께 내는 서류입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18568069",
+ "name": "표준임대차계약서 (민간임대주택)",
+ "cat": "부동산·임대차",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「민간임대주택에 관한 특별법 시행규칙」 [서식 24]",
+ "kw": [
+  "표준임대차계약서",
+  "민간임대주택",
+  "전세",
+  "월세",
+  "임대"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18568069&lsiSeq=291515",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889805",
+   "filename": "[ë³ì§ ì 24í¸ìì] íì¤ìëì°¨ê³ì½ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889803",
+   "filename": "[ë³ì§ ì 24í¸ìì] íì¤ìëì°¨ê³ì½ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
+  }
+ ],
+ "type": "law",
+ "note": "등록임대사업자가 임대차계약을 맺을 때 쓰는 법정 표준 양식입니다.",
+ "xlsxOk": false
+},
+{
+ "id": "law-18568061",
+ "name": "임대차계약 신고서",
+ "cat": "부동산·임대차",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「민간임대주택에 관한 특별법 시행규칙」 [서식 21]",
+ "kw": [
+  "임대차계약",
+  "신고서",
+  "전세",
+  "월세",
+  "임대"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18568061&lsiSeq=291515",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889779",
+   "filename": "[ë³ì§ ì 21í¸ìì] ìëì°¨ê³ì½[ì ê³ ì(ì ê³ ì¦ëªì)Â¸ë³ê²½ì ê³ ì(ë³ê²½ì ê³ ì¦ëªì)](ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889777",
+   "filename": "[ë³ì§ ì 21í¸ìì] ìëì°¨ê³ì½[ì ê³ ì(ì ê³ ì¦ëªì)Â¸ë³ê²½ì ê³ ì(ë³ê²½ì ê³ ì¦ëªì)](ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18568061.xlsx",
+   "size": 12430,
+   "filename": "law-18568061.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18567631",
+ "name": "임대사업자 등록신청서",
+ "cat": "부동산·임대차",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「민간임대주택에 관한 특별법 시행규칙」 [서식 1]",
+ "kw": [
+  "임대사업자",
+  "등록신청서",
+  "임대사업",
+  "주택임대"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18567631&lsiSeq=291515",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889495",
+   "filename": "[ë³ì§ ì 1í¸ìì] ìëì¬ìì ë±ë¡ì ì²­ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889493",
+   "filename": "[ë³ì§ ì 1í¸ìì] ìëì¬ìì ë±ë¡ì ì²­ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18567631.xlsx",
+   "size": 20475,
+   "filename": "law-18567631.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "주택 임대사업자로 등록해 세제 혜택을 받을 때 냅니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18567637",
+ "name": "임대사업자 등록사항 변경신고서",
+ "cat": "부동산·임대차",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「민간임대주택에 관한 특별법 시행규칙」 [서식 4]",
+ "kw": [
+  "임대사업자",
+  "등록사항",
+  "변경신고서",
+  "임대사업",
+  "주택임대"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18567637&lsiSeq=291515",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889563",
+   "filename": "[ë³ì§ ì 4í¸ìì] ìëì¬ìì ë±ë¡ì¬í­ ë³ê²½ì ê³ ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889561",
+   "filename": "[ë³ì§ ì 4í¸ìì] ìëì¬ìì ë±ë¡ì¬í­ ë³ê²½ì ê³ ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18567637.xlsx",
+   "size": 12078,
+   "filename": "law-18567637.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18568013",
+ "name": "임대사업자 등록 말소 신청서",
+ "cat": "부동산·임대차",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「민간임대주택에 관한 특별법 시행규칙」 [서식 6의7]",
+ "kw": [
+  "임대사업자",
+  "등록",
+  "말소",
+  "신청서",
+  "임대사업",
+  "주택임대"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18568013&lsiSeq=291515",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889613",
+   "filename": "[ë³ì§ ì 6í¸ì7ìì] ìëì¬ìì ë±ë¡(ì ë¶Â¸ ì¼ë¶)ë§ì ì ì²­ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889611",
+   "filename": "[ë³ì§ ì 6í¸ì7ìì] ìëì¬ìì ë±ë¡(ì ë¶Â¸ ì¼ë¶)ë§ì ì ì²­ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18568013.xlsx",
+   "size": 15748,
+   "filename": "law-18568013.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18568071",
+ "name": "임대보증금 일부보증에 대한 임차인 동의서",
+ "cat": "부동산·임대차",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「민간임대주택에 관한 특별법 시행규칙」 [서식 25]",
+ "kw": [
+  "임대보증금",
+  "일부보증에",
+  "대한",
+  "임차인",
+  "동의서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18568071&lsiSeq=291515",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889821",
+   "filename": "[ë³ì§ ì 25í¸ìì] ìëë³´ì¦ê¸ ì¼ë¶ë³´ì¦ì ëí ìì°¨ì¸ ëìì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889819",
+   "filename": "[ë³ì§ ì 25í¸ìì] ìëë³´ì¦ê¸ ì¼ë¶ë³´ì¦ì ëí ìì°¨ì¸ ëìì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18568071.xlsx",
+   "size": 8058,
+   "filename": "law-18568071.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18024271",
+ "name": "미납국세 등 열람신청서 (주택·상가 임차)",
+ "cat": "부동산·임대차",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국세징수법 시행규칙」 [서식 95]",
+ "kw": [
+  "미납국세",
+  "열람신청서",
+  "주택",
+  "상가",
+  "임차"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18024271&lsiSeq=284983",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162512719",
+   "filename": "[ë³ì§ ì 95í¸ìì] ë¯¸ë©êµ­ì¸ ë± ì´ëì ì²­ì(ì£¼íìì°¨Â¸ ìê°ìì°¨)(êµ­ì¸ì§ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162512717",
+   "filename": "[ë³ì§ ì 95í¸ìì] ë¯¸ë©êµ­ì¸ ë± ì´ëì ì²­ì(ì£¼íìì°¨Â¸ ìê°ìì°¨)(êµ­ì¸ì§ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18024271.xlsx",
+   "size": 10300,
+   "filename": "law-18024271.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "전세·상가 계약 전에 집주인 세금 체납을 확인할 때 씁니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18185215",
+ "name": "상가건물 임대차 현황서",
+ "cat": "부동산·임대차",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「상가건물 임대차계약서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙」 [서식 6]",
+ "kw": [
+  "상가건물",
+  "임대차",
+  "현황서",
+  "전세",
+  "월세",
+  "임대"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18185215&lsiSeq=286881",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164835309",
+   "filename": "[ë³ì§ ì 6í¸ìì] ìê°ê±´ë¬¼ ìëì°¨ íí©ì(ìê°ê±´ë¬¼ ìëì°¨ê³ì½ììì íì ì¼ì ë¶ì¬ ë° ìëì°¨ ì ë³´ì ê³µì ê´í ê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164835307",
+   "filename": "[ë³ì§ ì 6í¸ìì] ìê°ê±´ë¬¼ ìëì°¨ íí©ì(ìê°ê±´ë¬¼ ìëì°¨ê³ì½ììì íì ì¼ì ë¶ì¬ ë° ìëì°¨ ì ë³´ì ê³µì ê´í ê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18185215.xlsx",
+   "size": 7042,
+   "filename": "law-18185215.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17484909",
+ "name": "건축물소유자 변경·정정 신청서",
+ "cat": "부동산·임대차",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건축물대장의 기재 및 관리 등에 관한 규칙」 [서식 16]",
+ "kw": [
+  "건축물소유자",
+  "변경",
+  "정정",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17484909&lsiSeq=273103",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201453",
+   "filename": "[ë³ì§ ì 16í¸ìì] ê±´ì¶ë¬¼ìì ì (ë³ê²½Â¸ ì ì ) ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201451",
+   "filename": "[ë³ì§ ì 16í¸ìì] ê±´ì¶ë¬¼ìì ì (ë³ê²½Â¸ ì ì ) ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17484909.xlsx",
+   "size": 8805,
+   "filename": "law-17484909.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17484907",
+ "name": "건축물표시 변경·정정 신청서",
+ "cat": "부동산·임대차",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건축물대장의 기재 및 관리 등에 관한 규칙」 [서식 15]",
+ "kw": [
+  "건축물표시",
+  "변경",
+  "정정",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17484907&lsiSeq=273103",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201447",
+   "filename": "[ë³ì§ ì 15í¸ìì] ê±´ì¶ë¬¼íì (ë³ê²½Â¸ ì ì ) ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201445",
+   "filename": "[ë³ì§ ì 15í¸ìì] ê±´ì¶ë¬¼íì (ë³ê²½Â¸ ì ì ) ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17484907.xlsx",
+   "size": 7340,
+   "filename": "law-17484907.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17484895",
+ "name": "건축물현황도 열람·발급 신청서",
+ "cat": "부동산·임대차",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건축물대장의 기재 및 관리 등에 관한 규칙」 [서식 9의3]",
+ "kw": [
+  "건축물현황도",
+  "열람",
+  "발급",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17484895&lsiSeq=273103",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201399",
+   "filename": "[ë³ì§ ì 9í¸ì3ìì] ê±´ì¶ë¬¼íí©ë ì´ëãë°ê¸ ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201397",
+   "filename": "[ë³ì§ ì 9í¸ì3ìì] ê±´ì¶ë¬¼íí©ë ì´ëãë°ê¸ ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17484895.xlsx",
+   "size": 8530,
+   "filename": "law-17484895.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17484923",
+ "name": "건축물부존재증명 발급신청서",
+ "cat": "부동산·임대차",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건축물대장의 기재 및 관리 등에 관한 규칙」 [서식 22]",
+ "kw": [
+  "건축물부존재증명",
+  "발급신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17484923&lsiSeq=273103",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201495",
+   "filename": "[ë³ì§ ì 22í¸ìì] ê±´ì¶ë¬¼ë¶ì¡´ì¬ì¦ëª ë°ê¸ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201493",
+   "filename": "[ë³ì§ ì 22í¸ìì] ê±´ì¶ë¬¼ë¶ì¡´ì¬ì¦ëª ë°ê¸ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17484923.xlsx",
+   "size": 7791,
+   "filename": "law-17484923.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18161421",
+ "name": "근로소득 원천징수영수증·지급명세서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소득세법 시행규칙」 [서식 24]",
+ "kw": [
+  "근로소득",
+  "원천징수영수증",
+  "지급명세서",
+  "원천세",
+  "연말정산"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161421&lsiSeq=286379",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443847",
+   "filename": "[ë³ì§ ì 24í¸ìì] [ê·¼ë¡ìë ìì²ì§ìììì¦Â¸ ê·¼ë¡ìë ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ í´ì§ìëìì²ì§ìììì¦/ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)Â¸ ê¸°ë©ë¶(ëë ê¸°ê³¼ì¸ì´ì°)ì¸ì¡ ëªì¸ìÂ¸ [ì¼ì©ê·¼ë¡ìë ì§ê¸ëªì¸ì(ìì²ì§ìììì¦)(ìëìë³´ê´ì©Â¸ ì§ê¸ì ë³´ê´ì©)]Â¸ ì¼ì©ê·¼ë¡ìë ì§ê¸ëªì¸ì(ì§ê¸ìì ì¶ì©)Â¸[ì°ê¸ìë ìì²ì§ìììì¦(ì°ë§ì ì°ì©)Â¸ ì°ê¸ìë ì§ê¸ëªì¸ì(ì°ë§ì ì°ì©)(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸.pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443845",
+   "filename": "[ë³ì§ ì 24í¸ìì] [ê·¼ë¡ìë ìì²ì§ìììì¦Â¸ ê·¼ë¡ìë ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ í´ì§ìëìì²ì§ìììì¦/ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)Â¸ ê¸°ë©ë¶(ëë ê¸°ê³¼ì¸ì´ì°)ì¸ì¡ ëªì¸ìÂ¸ [ì¼ì©ê·¼ë¡ìë ì§ê¸ëªì¸ì(ìì²ì§ìììì¦)(ìëìë³´ê´ì©Â¸ ì§ê¸ì ë³´ê´ì©)]Â¸ ì¼ì©ê·¼ë¡ìë ì§ê¸ëªì¸ì(ì§ê¸ìì ì¶ì©)Â¸[ì°ê¸ìë ìì²ì§ìììì¦(ì°ë§ì ì°ì©)Â¸ ì°ê¸ìë ì§ê¸ëªì¸ì(ì°ë§ì ì°ì©)(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸.hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18161421.xlsx",
+   "size": 146104,
+   "filename": "law-18161421.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "직원 급여를 줬을 때 원천징수 내역을 남기는 서식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18161411",
+ "name": "이자·배당소득 원천징수영수증",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소득세법 시행규칙」 [서식 23]",
+ "kw": [
+  "이자",
+  "배당소득",
+  "원천징수영수증",
+  "원천세"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161411&lsiSeq=286379",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443773",
+   "filename": "[ë³ì§ ì 23í¸ìì] [ì´ìãë°°ë¹ìë ìì²ì§ìììì¦Â¸ ì´ìãë°°ë¹ìë ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ ê±°ì£¼ìì ì¬ììë ì§ê¸ëªì¸ì(ë°íì ë³´ê³ ì©)Â¸ [ì¬ììë ìì²ì§ìììì¦(ì°ë§ì ì°ì©)Â¸ ì¬ììë ì§ê¸ëªì¸ì(ì°ë§ì ì°ì©)(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ ê±°ì£¼ìì ê¸°íìë ì§ê¸ëªì¸ì(ë°íì ë³´ê³ ì©)Â¸ ë¹ê±°ì£¼ìì ì¬ìÂ·ì ë°ë± ìëÂ·ì¬ì©ë£Â·ì¸ì ì©ì­Â·ê¸°íìë ì§ê¸ëªì¸ì(ë°íìë³´ê³ ì©)Â¸ [ì¢êµì¸ìë ìì²ì§ìììì¦(ì°.pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443771",
+   "filename": "[ë³ì§ ì 23í¸ìì] [ì´ìãë°°ë¹ìë ìì²ì§ìììì¦Â¸ ì´ìãë°°ë¹ìë ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ ê±°ì£¼ìì ì¬ììë ì§ê¸ëªì¸ì(ë°íì ë³´ê³ ì©)Â¸ [ì¬ììë ìì²ì§ìììì¦(ì°ë§ì ì°ì©)Â¸ ì¬ììë ì§ê¸ëªì¸ì(ì°ë§ì ì°ì©)(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ ê±°ì£¼ìì ê¸°íìë ì§ê¸ëªì¸ì(ë°íì ë³´ê³ ì©)Â¸ ë¹ê±°ì£¼ìì ì¬ìÂ·ì ë°ë± ìëÂ·ì¬ì©ë£Â·ì¸ì ì©ì­Â·ê¸°íìë ì§ê¸ëªì¸ì(ë°íìë³´ê³ ì©)Â¸ [ì¢êµì¸ìë ìì²ì§ìììì¦(ì°.hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18161411.xlsx",
+   "size": 165532,
+   "filename": "law-18161411.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18161431",
+ "name": "소득자별 근로소득 원천징수부",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소득세법 시행규칙」 [서식 25]",
+ "kw": [
+  "소득자별",
+  "근로소득",
+  "원천징수부",
+  "원천세",
+  "연말정산"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161431&lsiSeq=286379",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443953",
+   "filename": "[ë³ì§ ì 25í¸ìì] ìëìë³ ê·¼ë¡ìë ìì²ì§ìë¶Â¸ ìëìë³ ì¬ììë ìì²ì§ìë¶Â¸ ìëìë³ ì°ê¸ìë ìì²ì§ìë¶Â¸ ìëìë³ ì¢êµì¸ìë ìì²ì§ìë¶(ìëì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443951",
+   "filename": "[ë³ì§ ì 25í¸ìì] ìëìë³ ê·¼ë¡ìë ìì²ì§ìë¶Â¸ ìëìë³ ì¬ììë ìì²ì§ìë¶Â¸ ìëìë³ ì°ê¸ìë ìì²ì§ìë¶Â¸ ìëìë³ ì¢êµì¸ìë ìì²ì§ìë¶(ìëì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18161431.xlsx",
+   "size": 37645,
+   "filename": "law-18161431.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "직원별 원천징수 내역을 사업장에서 기록해 두는 장부입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18161531",
+ "name": "종합소득세 과세표준확정신고 및 납부계산서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소득세법 시행규칙」 [서식 40]",
+ "kw": [
+  "종합소득세",
+  "과세표준확정신고",
+  "납부계산서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161531&lsiSeq=286379",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444381",
+   "filename": "[ë³ì§ ì 40í¸ìì] ì¢í©ìëì¸ãëì´ì´í¹ë³ì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ìÂ¸ ì¢í©ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ì (ë¨ì¼ìë-ë¨ìê²½ë¹ì¨ì ì©ëììì©)(ì°ê¸ãê¸°íìë í¨ê» ìë ê²½ì° í¬í¨)Â¸ ì¢í©ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ì(ë¨ì¼ìë-ì¢êµì¸ìëìì©)Â¸ ì¢í©ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ì(ë¶ë¦¬ê³¼ì¸ ìëìì©)(ìëì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444379",
+   "filename": "[ë³ì§ ì 40í¸ìì] ì¢í©ìëì¸ãëì´ì´í¹ë³ì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ìÂ¸ ì¢í©ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ì (ë¨ì¼ìë-ë¨ìê²½ë¹ì¨ì ì©ëììì©)(ì°ê¸ãê¸°íìë í¨ê» ìë ê²½ì° í¬í¨)Â¸ ì¢í©ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ì(ë¨ì¼ìë-ì¢êµì¸ìëìì©)Â¸ ì¢í©ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ì(ë¶ë¦¬ê³¼ì¸ ìëìì©)(ìëì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18161531.xlsx",
+   "size": 212595,
+   "filename": "law-18161531.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "매년 5월 종합소득세 신고할 때 쓰는 주 서식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18161515",
+ "name": "소득·세액 공제신고서 (연말정산)",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소득세법 시행규칙」 [서식 37]",
+ "kw": [
+  "소득",
+  "세액",
+  "공제신고서",
+  "연말정산"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161515&lsiSeq=286379",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444299",
+   "filename": "[ë³ì§ ì 37í¸ìì] ìëãì¸ì¡ ê³µì ì ê³ ì/ê·¼ë¡ìëì ìëãì¸ì¡ ê³µì ì ê³ ì(ìëì ëí ì°ë§ì ì°ì©)Â¸ ìëãì¸ì¡ ê³µì ì ê³ ì(ì¢êµì¸ìëì ëí ì°ë§ì ì°ì©)(ìëì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444297",
+   "filename": "[ë³ì§ ì 37í¸ìì] ìëãì¸ì¡ ê³µì ì ê³ ì/ê·¼ë¡ìëì ìëãì¸ì¡ ê³µì ì ê³ ì(ìëì ëí ì°ë§ì ì°ì©)Â¸ ìëãì¸ì¡ ê³µì ì ê³ ì(ì¢êµì¸ìëì ëí ì°ë§ì ì°ì©)(ìëì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18161515.xlsx",
+   "size": 94267,
+   "filename": "law-18161515.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "직원이 연말정산 때 회사에 내는 공제 신고서입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18161533",
+ "name": "퇴직소득세 과세표준확정신고 및 정산계산서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소득세법 시행규칙」 [서식 40의2]",
+ "kw": [
+  "퇴직소득세",
+  "과세표준확정신고",
+  "정산계산서",
+  "퇴직금",
+  "퇴사"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161533&lsiSeq=286379",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444483",
+   "filename": "[ë³ì§ ì 40í¸ì2ìì] í´ì§ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ì ì°ê³ì°ì(ìëì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444481",
+   "filename": "[ë³ì§ ì 40í¸ì2ìì] í´ì§ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ì ì°ê³ì°ì(ìëì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18161533.xlsx",
+   "size": 22445,
+   "filename": "law-18161533.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18161427",
+ "name": "간이지급명세서 (근로소득)",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소득세법 시행규칙」 [서식 24의4]",
+ "kw": [
+  "간이지급명세서",
+  "근로소득",
+  "연말정산"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161427&lsiSeq=286379",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443921",
+   "filename": "[ë³ì§ ì 24í¸ì4ìì] ê°ì´ì§ê¸ëªì¸ì(ê·¼ë¡ìë)(ì§ê¸ì ë³´ê´ì©Â¸ì§ê¸ì ì ì¶ì©)Â¸ ê°ì´ì§ê¸ëªì¸ì(ê±°ì£¼ìì ì¬ììë)(ì§ê¸ì ë³´ê´ì©Â¸ì§ê¸ì ì ì¶ì©)Â¸ ê°ì´ì§ê¸ëªì¸ì(ê±°ì£¼ìì ê¸°íìë)(ì§ê¸ì ë³´ê´ì©Â¸ì§ê¸ì ì ì¶ì©)(ìëì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443919",
+   "filename": "[ë³ì§ ì 24í¸ì4ìì] ê°ì´ì§ê¸ëªì¸ì(ê·¼ë¡ìë)(ì§ê¸ì ë³´ê´ì©Â¸ì§ê¸ì ì ì¶ì©)Â¸ ê°ì´ì§ê¸ëªì¸ì(ê±°ì£¼ìì ì¬ììë)(ì§ê¸ì ë³´ê´ì©Â¸ì§ê¸ì ì ì¶ì©)Â¸ ê°ì´ì§ê¸ëªì¸ì(ê±°ì£¼ìì ê¸°íìë)(ì§ê¸ì ë³´ê´ì©Â¸ì§ê¸ì ì ì¶ì©)(ìëì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18161427.xlsx",
+   "size": 33267,
+   "filename": "law-18161427.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18161573",
+ "name": "기부금영수증",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소득세법 시행규칙」 [서식 45의2]",
+ "kw": [
+  "기부금영수증"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161573&lsiSeq=286379",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444637",
+   "filename": "[ë³ì§ ì 45í¸ì2ìì] ê¸°ë¶ê¸ììì¦(ìëì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444635",
+   "filename": "[ë³ì§ ì 45í¸ì2ìì] ê¸°ë¶ê¸ììì¦(ìëì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18161573.xlsx",
+   "size": 15375,
+   "filename": "law-18161573.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "기부금을 받은 단체가 기부자에게 발급하는 영수증 서식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18044671",
+ "name": "매출처별 세금계산서합계표",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부가가치세법 시행규칙」 [서식 38]",
+ "kw": [
+  "매출처별",
+  "세금계산서합계표",
+  "세금계산"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044671&lsiSeq=284995",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619955",
+   "filename": "[ë³ì§ ì 38í¸ìì] ë§¤ì¶ì²ë³ ì¸ê¸ê³ì°ìí©ê³í(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619953",
+   "filename": "[ë³ì§ ì 38í¸ìì] ë§¤ì¶ì²ë³ ì¸ê¸ê³ì°ìí©ê³í(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
+  }
+ ],
+ "type": "law",
+ "note": "부가세 신고 때 매출 세금계산서를 모아 적는 표입니다.",
+ "xlsxOk": false
+},
+{
+ "id": "law-18044673",
+ "name": "매입처별 세금계산서합계표",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부가가치세법 시행규칙」 [서식 39]",
+ "kw": [
+  "매입처별",
+  "세금계산서합계표",
+  "세금계산"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044673&lsiSeq=284995",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619965",
+   "filename": "[ë³ì§ ì 39í¸ìì] ë§¤ìì²ë³ ì¸ê¸ê³ì°ìí©ê³í(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619963",
+   "filename": "[ë³ì§ ì 39í¸ìì] ë§¤ìì²ë³ ì¸ê¸ê³ì°ìí©ê³í(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
+  }
+ ],
+ "type": "law",
+ "note": "부가세 신고 때 매입 세금계산서를 모아 적는 표입니다.",
+ "xlsxOk": false
+},
+{
+ "id": "law-18044683",
+ "name": "간이과세자 부가가치세 신고서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부가가치세법 시행규칙」 [서식 44]",
+ "kw": [
+  "간이과세자",
+  "부가가치세",
+  "신고서",
+  "부가세",
+  "vat"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044683&lsiSeq=284995",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162620005",
+   "filename": "[ë³ì§ ì 44í¸ìì] ê°ì´ê³¼ì¸ì ë¶ê°ê°ì¹ì¸ (ìì ì ê³ ìÂ¸ ì ê³ ìÂ¸ ê¸°ííê³¼ì¸íì¤ì ê³ ì)(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162620003",
+   "filename": "[ë³ì§ ì 44í¸ìì] ê°ì´ê³¼ì¸ì ë¶ê°ê°ì¹ì¸ (ìì ì ê³ ìÂ¸ ì ê³ ìÂ¸ ê¸°ííê³¼ì¸íì¤ì ê³ ì)(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18044683.xlsx",
+   "size": 31228,
+   "filename": "law-18044683.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18044613",
+ "name": "수정수입세금계산서 발급신청서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부가가치세법 시행규칙」 [서식 14의5]",
+ "kw": [
+  "수정수입세금계산서",
+  "발급신청서",
+  "세금계산"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044613&lsiSeq=284995",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619753",
+   "filename": "[ë³ì§ ì 14í¸ì5ìì] ìì ììì¸ê¸ê³ì°ì ë°ê¸ì ì²­ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619751",
+   "filename": "[ë³ì§ ì 14í¸ì5ìì] ìì ììì¸ê¸ê³ì°ì ë°ê¸ì ì²­ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18044613.xlsx",
+   "size": 8584,
+   "filename": "law-18044613.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18044607",
+ "name": "거래사실 확인신청서 (매입자발행세금계산서)",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부가가치세법 시행규칙」 [서식 14의2]",
+ "kw": [
+  "거래사실",
+  "확인신청서",
+  "매입자발행세금계산서",
+  "세금계산"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044607&lsiSeq=284995",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619731",
+   "filename": "[ë³ì§ ì 14í¸ì2ìì] ê±°ëì¬ì¤ íì¸ì ì²­ì(ë§¤ììë°íì¸ê¸ê³ì°ì ë°ê¸ì©)(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619729",
+   "filename": "[ë³ì§ ì 14í¸ì2ìì] ê±°ëì¬ì¤ íì¸ì ì²­ì(ë§¤ììë°íì¸ê¸ê³ì°ì ë°ê¸ì©)(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
+  }
+ ],
+ "type": "law",
+ "note": "거래처가 세금계산서를 안 끊어 줄 때 매입자가 발행하기 위해 냅니다.",
+ "xlsxOk": false
+},
+{
+ "id": "law-18044635",
+ "name": "부동산임대공급가액명세서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「부가가치세법 시행규칙」 [서식 25]",
+ "kw": [
+  "부동산임대공급가액명세서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044635&lsiSeq=284995",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619841",
+   "filename": "[ë³ì§ ì 25í¸ìì] ë¶ëì°ìëê³µê¸ê°ì¡ëªì¸ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619839",
+   "filename": "[ë³ì§ ì 25í¸ìì] ë¶ëì°ìëê³µê¸ê°ì¡ëªì¸ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
+  }
+ ],
+ "type": "law",
+ "note": "건물 임대료를 받는 사업자가 부가세 신고 때 함께 내는 서식입니다.",
+ "xlsxOk": false
+},
+{
+ "id": "law-18410577",
+ "name": "법인세 과세표준 및 세액신고서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「법인세법 시행규칙」 [서식 1]",
+ "kw": [
+  "법인세",
+  "과세표준",
+  "세액신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18410577&lsiSeq=287787",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168517235",
+   "filename": "[ë³ì§ ì 1í¸ìì] ë²ì¸ì¸ ê³¼ì¸íì¤ ë° ì¸ì¡ì ê³ ì(ë²ì¸ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168517233",
+   "filename": "[ë³ì§ ì 1í¸ìì] ë²ì¸ì¸ ê³¼ì¸íì¤ ë° ì¸ì¡ì ê³ ì(ë²ì¸ì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18410577.xlsx",
+   "size": 19467,
+   "filename": "law-18410577.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18410845",
+ "name": "법인설립신고 및 사업자등록신청서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「법인세법 시행규칙」 [서식 73]",
+ "kw": [
+  "법인설립신고",
+  "사업자등록신청서",
+  "사업자"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18410845&lsiSeq=287787",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168518425",
+   "filename": "[ë³ì§ ì 73í¸ìì] ë²ì¸ì¤ë¦½ì ê³  ë° ì¬ììë±ë¡ì ì²­ìÂ¸ êµ­ë´ì¬ìì¥ì¤ì¹ì ê³ ì(ì¸êµ­ë²ì¸)(ë²ì¸ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168518423",
+   "filename": "[ë³ì§ ì 73í¸ìì] ë²ì¸ì¤ë¦½ì ê³  ë° ì¬ììë±ë¡ì ì²­ìÂ¸ êµ­ë´ì¬ìì¥ì¤ì¹ì ê³ ì(ì¸êµ­ë²ì¸)(ë²ì¸ì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18410845.xlsx",
+   "size": 24024,
+   "filename": "law-18410845.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "법인을 새로 만들고 사업자등록까지 한 번에 할 때 씁니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18410719",
+ "name": "법인세 중간예납 신고납부계산서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「법인세법 시행규칙」 [서식 58]",
+ "kw": [
+  "법인세",
+  "중간예납",
+  "신고납부계산서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18410719&lsiSeq=287787",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168517971",
+   "filename": "[ë³ì§ ì 58í¸ìì] ë²ì¸ì¸ ì¤ê°ìë© ì ê³ ë©ë¶ê³ì°ì(ë²ì¸ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168517969",
+   "filename": "[ë³ì§ ì 58í¸ìì] ë²ì¸ì¸ ì¤ê°ìë© ì ê³ ë©ë¶ê³ì°ì(ë²ì¸ì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18410719.xlsx",
+   "size": 13098,
+   "filename": "law-18410719.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18045797",
+ "name": "상속세 과세표준신고 및 자진납부계산서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「상속세 및 증여세법 시행규칙」 [서식 9]",
+ "kw": [
+  "상속세",
+  "과세표준신고",
+  "자진납부계산서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18045797&lsiSeq=284609",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162625975",
+   "filename": "[ë³ì§ ì 9í¸ìì] ììì¸ê³¼ì¸íì¤ì ê³  ë° ìì§ë©ë¶ê³ì°ìÂ¸ ììì¸ê³¼ì¸ê°ì¡ê³ì°ëªì¸ìÂ¸ ììì¸ë³ ììì¬ì° ë° íê°ëªì¸ìÂ¸ ì±ë¬´ãê³µê³¼ê¸ãì¥ë¡ë¹ì© ë° ììê³µì ëªì¸ìÂ¸ ë°°ì°ì ììê³µì  ëªì¸ìÂ¸ ììê°ìì  1(2)ë ì´ë´ ì²ë¶ì¬ì°ãì±ë¬´ë¶ë´ë´ì­ ë° ì¬ì©ì²ìëªëªì¸ì (ê°)Â¸ ììê°ìì  1(2)ë ì´ë´ ì²ë¶ì¬ì°ãì±ë¬´ë¶ë´ë´ì­ ë° ì¬ì©ì²ìëªëªì¸ì (ì)Â¸ ìë¦¬ë²ì¸ ììì¸ ë©´ì  ë° ë©ë¶ ëªì¸ìÂ¸ ê°ì(ìë)ììê³µì  ì¬íê´ë¦¬ì¶ì§ì¬ì  ì ê³  ë° ìì§ë©ë¶ ê³ì°ìÂ¸ ê°ììì ë©ë¶ì ì.pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162625973",
+   "filename": "[ë³ì§ ì 9í¸ìì] ììì¸ê³¼ì¸íì¤ì ê³  ë° ìì§ë©ë¶ê³ì°ìÂ¸ ììì¸ê³¼ì¸ê°ì¡ê³ì°ëªì¸ìÂ¸ ììì¸ë³ ììì¬ì° ë° íê°ëªì¸ìÂ¸ ì±ë¬´ãê³µê³¼ê¸ãì¥ë¡ë¹ì© ë° ììê³µì ëªì¸ìÂ¸ ë°°ì°ì ììê³µì  ëªì¸ìÂ¸ ììê°ìì  1(2)ë ì´ë´ ì²ë¶ì¬ì°ãì±ë¬´ë¶ë´ë´ì­ ë° ì¬ì©ì²ìëªëªì¸ì (ê°)Â¸ ììê°ìì  1(2)ë ì´ë´ ì²ë¶ì¬ì°ãì±ë¬´ë¶ë´ë´ì­ ë° ì¬ì©ì²ìëªëªì¸ì (ì)Â¸ ìë¦¬ë²ì¸ ììì¸ ë©´ì  ë° ë©ë¶ ëªì¸ìÂ¸ ê°ì(ìë)ììê³µì  ì¬íê´ë¦¬ì¶ì§ì¬ì  ì ê³  ë° ìì§ë©ë¶ ê³ì°ìÂ¸ ê°ììì ë©ë¶ì ì.hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18045797.xlsx",
+   "size": 72788,
+   "filename": "law-18045797.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18045799",
+ "name": "증여세 과세표준신고 및 자진납부계산서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「상속세 및 증여세법 시행규칙」 [서식 10]",
+ "kw": [
+  "증여세",
+  "과세표준신고",
+  "자진납부계산서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18045799&lsiSeq=284609",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162626013",
+   "filename": "[ë³ì§ ì 10í¸ìì] ì¦ì¬ì¸ê³¼ì¸íì¤ì ê³  ë° ìì§ë©ë¶ê³ì°ì(ê¸°ë³¸ì¸ì¨ ì ì© ì¦ì¬ì¬ì° ì ê³ ì©)Â¸ ì¦ì¬ì¬ì° ë° íê°ëªì¸ìÂ¸ ê°ìì¹ê³ ì¦ì¬ì¸ ë©ë¶ì ì ì¦ì¬ì¬ì°íê° ë° ë©ë¶ì ì ì¸ì¡ ê³ì°ëªì¸ìÂ¸ í¼ì¸ ë° ì¶ì° ì¦ì¬ì¬ì° ê³µì  ëªì¸ìÂ¸ í¼ì¸ ì¦ì¬ì¬ì° ê³µì  ì¶ì§ì¬ì  ì ê³  ë° ìì§ë©ë¶ ê³ì°ìÂ¸ ìíãê³¨ëí ë± ì¦ì¬ì¬ì° ëªì¸ìÂ¸ ê³µìµë²ì¸ ë± ê´ë ¨ ê°ì°ì¸ ëªì¸ì(ììì¸ ë° ì¦ì¬ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162626011",
+   "filename": "[ë³ì§ ì 10í¸ìì] ì¦ì¬ì¸ê³¼ì¸íì¤ì ê³  ë° ìì§ë©ë¶ê³ì°ì(ê¸°ë³¸ì¸ì¨ ì ì© ì¦ì¬ì¬ì° ì ê³ ì©)Â¸ ì¦ì¬ì¬ì° ë° íê°ëªì¸ìÂ¸ ê°ìì¹ê³ ì¦ì¬ì¸ ë©ë¶ì ì ì¦ì¬ì¬ì°íê° ë° ë©ë¶ì ì ì¸ì¡ ê³ì°ëªì¸ìÂ¸ í¼ì¸ ë° ì¶ì° ì¦ì¬ì¬ì° ê³µì  ëªì¸ìÂ¸ í¼ì¸ ì¦ì¬ì¬ì° ê³µì  ì¶ì§ì¬ì  ì ê³  ë° ìì§ë©ë¶ ê³ì°ìÂ¸ ìíãê³¨ëí ë± ì¦ì¬ì¬ì° ëªì¸ìÂ¸ ê³µìµë²ì¸ ë± ê´ë ¨ ê°ì°ì¸ ëªì¸ì(ììì¸ ë° ì¦ì¬ì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18045799.xlsx",
+   "size": 53304,
+   "filename": "law-18045799.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18045811",
+ "name": "상속세·증여세 연부연납허가 신청서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「상속세 및 증여세법 시행규칙」 [서식 11]",
+ "kw": [
+  "상속세",
+  "증여세",
+  "연부연납허가",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18045811&lsiSeq=284609",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162626135",
+   "filename": "[ë³ì§ ì 11í¸ìì] ììì¸(ì¦ì¬ì¸) ì°ë¶ì°ë©íê°(ë³ê²½Â¸ ì² í) ì ì²­ìÂ¸ ì°ë¶ì°ë©ì¸ì¡ ê³ì°ëªì¸(ììì¸ ë° ì¦ì¬ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162626133",
+   "filename": "[ë³ì§ ì 11í¸ìì] ììì¸(ì¦ì¬ì¸) ì°ë¶ì°ë©íê°(ë³ê²½Â¸ ì² í) ì ì²­ìÂ¸ ì°ë¶ì°ë©ì¸ì¡ ê³ì°ëªì¸(ììì¸ ë° ì¦ì¬ì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18045811.xlsx",
+   "size": 16758,
+   "filename": "law-18045811.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "세금을 여러 해에 나눠 낼 수 있게 해 달라고 신청할 때 씁니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18068001",
+ "name": "과세표준 및 세액의 결정(경정)청구서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국세기본법 시행규칙」 [서식 16의2]",
+ "kw": [
+  "과세표준",
+  "세액의",
+  "결정",
+  "경정",
+  "청구서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18068001&lsiSeq=284607",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782047",
+   "filename": "[ë³ì§ ì 16í¸ì2ìì] ê³¼ì¸íì¤ ë° ì¸ì¡ì ê²°ì (ê²½ì )ì²­êµ¬ì[ãêµ­ì¸ê¸°ë³¸ë²ã ì 45ì¡°ì2 ëë ãìëì¸ë²ã ì 118ì¡°ì15ì ë°ë¥¸ ê²°ì (ê²½ì ) ì²­êµ¬]Â¸ ê³¼ì¸íì¤ ë° ì¸ì¡ì ê²½ì ì²­êµ¬ì(ãêµ­ì ì¡°ì¸ì¡°ì ì ê´í ë²ë¥ ã ì 6ì¡°ì ë°ë¥¸ ê²½ì ì²­êµ¬)(êµ­ì¸ê¸°ë³¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782045",
+   "filename": "[ë³ì§ ì 16í¸ì2ìì] ê³¼ì¸íì¤ ë° ì¸ì¡ì ê²°ì (ê²½ì )ì²­êµ¬ì[ãêµ­ì¸ê¸°ë³¸ë²ã ì 45ì¡°ì2 ëë ãìëì¸ë²ã ì 118ì¡°ì15ì ë°ë¥¸ ê²°ì (ê²½ì ) ì²­êµ¬]Â¸ ê³¼ì¸íì¤ ë° ì¸ì¡ì ê²½ì ì²­êµ¬ì(ãêµ­ì ì¡°ì¸ì¡°ì ì ê´í ë²ë¥ ã ì 6ì¡°ì ë°ë¥¸ ê²½ì ì²­êµ¬)(êµ­ì¸ê¸°ë³¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18068001.xlsx",
+   "size": 16969,
+   "filename": "law-18068001.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "세금이 과하게 나왔을 때 돌려 달라고 청구하는 서식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18068011",
+ "name": "국세환급금신청서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국세기본법 시행규칙」 [서식 20]",
+ "kw": [
+  "국세환급금신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18068011&lsiSeq=284607",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782083",
+   "filename": "[ë³ì§ ì 20í¸ìì] êµ­ì¸íê¸ê¸ì ì²­ì(êµ­ì¸ê¸°ë³¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782081",
+   "filename": "[ë³ì§ ì 20í¸ìì] êµ­ì¸íê¸ê¸ì ì²­ì(êµ­ì¸ê¸°ë³¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18068011.xlsx",
+   "size": 6947,
+   "filename": "law-18068011.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18068141",
+ "name": "과세전적부심사청구서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국세기본법 시행규칙」 [서식 56의4]",
+ "kw": [
+  "과세전적부심사청구서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18068141&lsiSeq=284607",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782501",
+   "filename": "[ë³ì§ ì 56í¸ì4ìì] ê³¼ì¸ì ì ë¶ì¬ì¬ì²­êµ¬ì(êµ­ì¸ì²­ì©)(êµ­ì¸ê¸°ë³¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782499",
+   "filename": "[ë³ì§ ì 56í¸ì4ìì] ê³¼ì¸ì ì ë¶ì¬ì¬ì²­êµ¬ì(êµ­ì¸ì²­ì©)(êµ­ì¸ê¸°ë³¸ë² ìíê·ì¹).hwp"
+  }
+ ],
+ "type": "law",
+ "note": "세무조사 결과에 이의가 있을 때 과세 전에 다투는 절차 서식입니다.",
+ "xlsxOk": false
+},
+{
+ "id": "law-18191291",
+ "name": "취득세 신고서 (기한 내·기한 후)",
+ "cat": "세무·사업자",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「지방세법 시행규칙」 [서식 3]",
+ "kw": [
+  "취득세",
+  "신고서",
+  "기한",
+  "집살때",
+  "부동산취득"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18191291&lsiSeq=287031",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164920471",
+   "filename": "[ë³ì§ ì 3í¸ìì] ì·¨ëì¸(ê¸°í ë´Â¸ ê¸°í í)ì ê³ ìÂ¸ ì£¼í (ë¬´ìÂ¸ ì ìê±°ë) ì·¨ë ìì¸ ëªì¸ì(ì§ë°©ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164920469",
+   "filename": "[ë³ì§ ì 3í¸ìì] ì·¨ëì¸(ê¸°í ë´Â¸ ê¸°í í)ì ê³ ìÂ¸ ì£¼í (ë¬´ìÂ¸ ì ìê±°ë) ì·¨ë ìì¸ ëªì¸ì(ì§ë°©ì¸ë² ìíê·ì¹).hwp"
+  }
+ ],
+ "type": "law",
+ "note": "집·차를 사고 60일 안에 취득세를 신고할 때 씁니다.",
+ "xlsxOk": false
+},
+{
+ "id": "law-18191309",
+ "name": "등록에 대한 등록면허세 신고서",
+ "cat": "세무·사업자",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「지방세법 시행규칙」 [서식 9]",
+ "kw": [
+  "등록에",
+  "대한",
+  "등록면허세",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18191309&lsiSeq=287031",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164920535",
+   "filename": "[ë³ì§ ì 9í¸ìì] ë±ë¡ì ëí ë±ë¡ë©´íì¸ ì ê³ ì(ê¸°í ë´ ì ê³ Â¸ ê¸°í í ì ê³ )(ì§ë°©ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164920533",
+   "filename": "[ë³ì§ ì 9í¸ìì] ë±ë¡ì ëí ë±ë¡ë©´íì¸ ì ê³ ì(ê¸°í ë´ ì ê³ Â¸ ê¸°í í ì ê³ )(ì§ë°©ì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18191309.xlsx",
+   "size": 12575,
+   "filename": "law-18191309.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18191545",
+ "name": "주택 재산세 납부유예 신청서",
+ "cat": "세무·사업자",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「지방세법 시행규칙」 [서식 63의5]",
+ "kw": [
+  "주택",
+  "재산세",
+  "납부유예",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18191545&lsiSeq=287031",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164921457",
+   "filename": "[ë³ì§ ì 63í¸ì5ìì] ì£¼í ì¬ì°ì¸ ë©ë¶ì ì ì ì²­ì(ì§ë°©ì¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164921455",
+   "filename": "[ë³ì§ ì 63í¸ì5ìì] ì£¼í ì¬ì°ì¸ ë©ë¶ì ì ì ì²­ì(ì§ë°©ì¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18191545.xlsx",
+   "size": 7561,
+   "filename": "law-18191545.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18502899",
+ "name": "지방세 환급금 지급청구서",
+ "cat": "세무·사업자",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「지방세기본법 시행규칙」 [서식 22]",
+ "kw": [
+  "지방세",
+  "환급금",
+  "지급청구서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18502899&lsiSeq=291007",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924085",
+   "filename": "[ë³ì§ ì 22í¸ìì] ì§ë°©ì¸ íê¸ì²­êµ¬ìÂ¸ ì§ë°©ì¸íê¸ê¸ ì§ê¸ì²­êµ¬ì(ì§ë°©ì¸ê¸°ë³¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924083",
+   "filename": "[ë³ì§ ì 22í¸ìì] ì§ë°©ì¸ íê¸ì²­êµ¬ìÂ¸ ì§ë°©ì¸íê¸ê¸ ì§ê¸ì²­êµ¬ì(ì§ë°©ì¸ê¸°ë³¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18502899.xlsx",
+   "size": 15683,
+   "filename": "law-18502899.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18502531",
+ "name": "취득세·등록면허세 납부확인서",
+ "cat": "세무·사업자",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「지방세징수법 시행규칙」 [서식 20]",
+ "kw": [
+  "취득세",
+  "등록면허세",
+  "납부확인서",
+  "집살때",
+  "부동산취득"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18502531&lsiSeq=291009",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169922521",
+   "filename": "[ë³ì§ ì 20í¸ìì] ì·¨ëì¸(ë±ë¡ë©´íì¸) ë©ë¶íì¸ì(ì§ë°©ì¸ì§ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169922519",
+   "filename": "[ë³ì§ ì 20í¸ìì] ì·¨ëì¸(ë±ë¡ë©´íì¸) ë©ë¶íì¸ì(ì§ë°©ì¸ì§ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18502531.xlsx",
+   "size": 8361,
+   "filename": "law-18502531.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18438063",
+ "name": "근로·자녀장려금 신청서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「조세특례제한법 시행규칙」 [서식 64의2]",
+ "kw": [
+  "근로",
+  "자녀장려금",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18438063&lsiSeq=289267",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824501",
+   "filename": "[ë³ì§ ì 64í¸ì2ìì] ê·ì ê·¼ë¡ì¥ë ¤ê¸ãìëì¥ë ¤ê¸(ì ê¸°Â¸ ê¸°í í) ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824499",
+   "filename": "[ë³ì§ ì 64í¸ì2ìì] ê·ì ê·¼ë¡ì¥ë ¤ê¸ãìëì¥ë ¤ê¸(ì ê¸°Â¸ ê¸°í í) ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18438063.xlsx",
+   "size": 30587,
+   "filename": "law-18438063.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "일하는 저소득 가구가 장려금을 받기 위해 신청하는 서식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18437691",
+ "name": "중소기업 취업자 소득세 감면신청서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「조세특례제한법 시행규칙」 [서식 11]",
+ "kw": [
+  "중소기업",
+  "취업자",
+  "소득세",
+  "감면신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18437691&lsiSeq=289267",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168823235",
+   "filename": "[ë³ì§ ì 11í¸ìì] ì¤ìê¸°ì ì·¨ìì ìëì¸ ê°ë©´ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168823233",
+   "filename": "[ë³ì§ ì 11í¸ìì] ì¤ìê¸°ì ì·¨ìì ìëì¸ ê°ë©´ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18437691.xlsx",
+   "size": 8408,
+   "filename": "law-18437691.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "중소기업에 취업한 청년·경력단절자 등이 감면을 받을 때 냅니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18438173",
+ "name": "소규모 개인사업자 부가가치세 감면신청서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「조세특례제한법 시행규칙」 [서식 69의10]",
+ "kw": [
+  "소규모",
+  "개인사업자",
+  "부가가치세",
+  "감면신청서",
+  "부가세",
+  "vat"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18438173&lsiSeq=289267",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824933",
+   "filename": "[ë³ì§ ì 69í¸ì10ìì] ìê·ëª¨ ê°ì¸ì¬ìì ë¶ê°ê°ì¹ì¸ ê°ë©´ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824931",
+   "filename": "[ë³ì§ ì 69í¸ì10ìì] ìê·ëª¨ ê°ì¸ì¬ìì ë¶ê°ê°ì¹ì¸ ê°ë©´ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18438173.xlsx",
+   "size": 13398,
+   "filename": "law-18438173.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18437947",
+ "name": "소형주택 임대사업자 세액감면신청서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「조세특례제한법 시행규칙」 [서식 60의16]",
+ "kw": [
+  "소형주택",
+  "임대사업자",
+  "세액감면신청서",
+  "임대사업",
+  "주택임대"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18437947&lsiSeq=289267",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824099",
+   "filename": "[ë³ì§ ì 60í¸ì16ìì] ìíì£¼í ìëì¬ììì ëí ì¸ì¡ê°ë©´ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824097",
+   "filename": "[ë³ì§ ì 60í¸ì16ìì] ìíì£¼í ìëì¬ììì ëí ì¸ì¡ê°ë©´ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18437947.xlsx",
+   "size": 13495,
+   "filename": "law-18437947.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18437889",
+ "name": "양도소득세 분할납부 신청서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「조세특례제한법 시행규칙」 [서식 56]",
+ "kw": [
+  "양도소득세",
+  "분할납부",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18437889&lsiSeq=289267",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168823911",
+   "filename": "[ë³ì§ ì 56í¸ìì] ìëìëì¸ ë¶í ë©ë¶ ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168823909",
+   "filename": "[ë³ì§ ì 56í¸ìì] ìëìëì¸ ë¶í ë©ë¶ ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": false
+},
+{
+ "id": "law-18438239",
+ "name": "신용카드등 소득공제신청서",
+ "cat": "세무·사업자",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「조세특례제한법 시행규칙」 [서식 74의6]",
+ "kw": [
+  "신용카드등",
+  "소득공제신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18438239&lsiSeq=289267",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168825161",
+   "filename": "[ë³ì§ ì 74í¸ì6ìì] ì ì©ì¹´ëë±ìëê³µì ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168825159",
+   "filename": "[ë³ì§ ì 74í¸ì6ìì] ì ì©ì¹´ëë±ìëê³µì ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": false
+},
+{
+ "id": "law-17288035",
+ "name": "표준근로계약서 (외국인근로자)",
+ "cat": "인사·노무",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「외국인근로자의 고용 등에 관한 법률 시행규칙」 [서식 6]",
+ "kw": [
+  "표준근로계약서",
+  "외국인근로자",
+  "알바",
+  "아르바이트",
+  "근로계약서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17288035&lsiSeq=271599",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152583453",
+   "filename": "[ë³ì§ ì 6í¸ìì] íì¤ê·¼ë¡ê³ì½ì(Standard Labor Contract)(ì¸êµ­ì¸ê·¼ë¡ìì ê³ ì© ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152583451",
+   "filename": "[ë³ì§ ì 6í¸ìì] íì¤ê·¼ë¡ê³ì½ì(Standard Labor Contract)(ì¸êµ­ì¸ê·¼ë¡ìì ê³ ì© ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17288035.xlsx",
+   "size": 11318,
+   "filename": "law-17288035.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "외국인 근로자를 고용할 때 쓰는 고용노동부 표준 양식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18680679",
+ "name": "근로계약 해지서",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「근로기준법 시행규칙」 [서식 19]",
+ "kw": [
+  "근로계약",
+  "해지서",
+  "알바",
+  "아르바이트",
+  "근로계약서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18680679&lsiSeq=292661",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351647",
+   "filename": "[ë³ì§ ì 19í¸ìì] ê·¼ë¡ê³ì½ í´ì§ì(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351645",
+   "filename": "[ë³ì§ ì 19í¸ìì] ê·¼ë¡ê³ì½ í´ì§ì(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18680679.xlsx",
+   "size": 5912,
+   "filename": "law-18680679.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18680643",
+ "name": "경영상 이유에 의한 해고계획 신고서",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「근로기준법 시행규칙」 [서식 2]",
+ "kw": [
+  "경영상",
+  "이유에",
+  "의한",
+  "해고계획",
+  "신고서",
+  "부당해고"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18680643&lsiSeq=292661",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351531",
+   "filename": "[ë³ì§ ì 2í¸ìì] ê²½ìì ì´ì ì ìí í´ê³ ê³í ì ê³ ì(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351529",
+   "filename": "[ë³ì§ ì 2í¸ìì] ê²½ìì ì´ì ì ìí í´ê³ ê³í ì ê³ ì(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18680643.xlsx",
+   "size": 12217,
+   "filename": "law-18680643.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "정리해고를 하려면 노동청에 미리 신고할 때 쓰는 서식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18680645",
+ "name": "부당해고등의 구제 신청서",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「근로기준법 시행규칙」 [서식 3]",
+ "kw": [
+  "부당해고등의",
+  "구제",
+  "신청서",
+  "부당해고"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18680645&lsiSeq=292661",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351539",
+   "filename": "[ë³ì§ ì 3í¸ìì] ë¶ë¹í´ê³ ë±ì êµ¬ì  ì ì²­ì(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351537",
+   "filename": "[ë³ì§ ì 3í¸ìì] ë¶ë¹í´ê³ ë±ì êµ¬ì  ì ì²­ì(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18680645.xlsx",
+   "size": 7944,
+   "filename": "law-18680645.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "부당하게 해고됐을 때 노동위원회에 구제를 신청하는 서식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-14674039",
+ "name": "퇴직연금규약 신고서",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「근로자퇴직급여 보장법 시행규칙」 [서식 1]",
+ "kw": [
+  "퇴직연금규약",
+  "신고서",
+  "퇴직금",
+  "퇴사"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=14674039&lsiSeq=243903",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=117038145",
+   "filename": "[ë³ì§ ì 1í¸ìì] (íì ê¸ì¬íÂ¸ íì ê¸°ì¬íÂ¸ í¼í©í) í´ì§ì°ê¸ê·ì½ ì ê³ ì(ê·¼ë¡ìí´ì§ê¸ì¬ ë³´ì¥ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=117038143",
+   "filename": "[ë³ì§ ì 1í¸ìì] (íì ê¸ì¬íÂ¸ íì ê¸°ì¬íÂ¸ í¼í©í) í´ì§ì°ê¸ê·ì½ ì ê³ ì(ê·¼ë¡ìí´ì§ê¸ì¬ ë³´ì¥ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-14674039.xlsx",
+   "size": 10042,
+   "filename": "law-14674039.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "직원 퇴직연금 제도를 도입할 때 관할청에 신고하는 서식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-14674041",
+ "name": "퇴직연금제도 폐지신고서",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「근로자퇴직급여 보장법 시행규칙」 [서식 2]",
+ "kw": [
+  "퇴직연금제도",
+  "폐지신고서",
+  "퇴직금",
+  "퇴사"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=14674041&lsiSeq=243903",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=117038193",
+   "filename": "[ë³ì§ ì 2í¸ìì] (íì ê¸ì¬íÂ¸ íì ê¸°ì¬íÂ¸ í¼í©í) í´ì§ì°ê¸ì ë íì§ì ê³ ì(ê·¼ë¡ìí´ì§ê¸ì¬ ë³´ì¥ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=117038191",
+   "filename": "[ë³ì§ ì 2í¸ìì] (íì ê¸ì¬íÂ¸ íì ê¸°ì¬íÂ¸ í¼í©í) í´ì§ì°ê¸ì ë íì§ì ê³ ì(ê·¼ë¡ìí´ì§ê¸ì¬ ë³´ì¥ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-14674041.xlsx",
+   "size": 11192,
+   "filename": "law-14674041.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18001627",
+ "name": "노동조합 설립·변경 신고서",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「노동조합 및 노동관계조정법 시행규칙」 [서식 1]",
+ "kw": [
+  "노동조합",
+  "설립",
+  "변경",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18001627&lsiSeq=284021",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162122931",
+   "filename": "[ë³ì§ ì 1í¸ìì] ë¸ëì¡°í©(ì¤ë¦½Â¸ ì¤ë¦½ì ê³ ì¬í­ ë³ê²½)ì ê³ ì(ë¸ëì¡°í© ë° ë¸ëê´ê³ì¡°ì ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162122929",
+   "filename": "[ë³ì§ ì 1í¸ìì] ë¸ëì¡°í©(ì¤ë¦½Â¸ ì¤ë¦½ì ê³ ì¬í­ ë³ê²½)ì ê³ ì(ë¸ëì¡°í© ë° ë¸ëê´ê³ì¡°ì ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18001627.xlsx",
+   "size": 13104,
+   "filename": "law-18001627.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18001661",
+ "name": "단체협약신고서",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「노동조합 및 노동관계조정법 시행규칙」 [서식 8]",
+ "kw": [
+  "단체협약신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18001661&lsiSeq=284021",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123069",
+   "filename": "[ë³ì§ ì 8í¸ìì] ë¨ì²´íì½ì ê³ ì(ë¸ëì¡°í© ë° ë¸ëê´ê³ì¡°ì ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123067",
+   "filename": "[ë³ì§ ì 8í¸ìì] ë¨ì²´íì½ì ê³ ì(ë¸ëì¡°í© ë° ë¸ëê´ê³ì¡°ì ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18001661.xlsx",
+   "size": 9949,
+   "filename": "law-18001661.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18001667",
+ "name": "노동쟁의조정신청서",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「노동조합 및 노동관계조정법 시행규칙」 [서식 10]",
+ "kw": [
+  "노동쟁의조정신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18001667&lsiSeq=284021",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123091",
+   "filename": "[ë³ì§ ì 10í¸ìì] ë¸ëììì¡°ì ì ì²­ì(ë¸ëì¡°í© ë° ë¸ëê´ê³ì¡°ì ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123089",
+   "filename": "[ë³ì§ ì 10í¸ìì] ë¸ëììì¡°ì ì ì²­ì(ë¸ëì¡°í© ë° ë¸ëê´ê³ì¡°ì ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18001667.xlsx",
+   "size": 10109,
+   "filename": "law-18001667.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18679875",
+ "name": "간이대지급금 지급청구서",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「임금채권보장법 시행규칙」 [서식 3의2]",
+ "kw": [
+  "간이대지급금",
+  "지급청구서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679875&lsiSeq=292613",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172346921",
+   "filename": "[ë³ì§ ì 3í¸ì2ìì] ê°ì´ëì§ê¸ê¸ ì§ê¸ì²­êµ¬ì(ìê¸ì±ê¶ë³´ì¥ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172346919",
+   "filename": "[ë³ì§ ì 3í¸ì2ìì] ê°ì´ëì§ê¸ê¸ ì§ê¸ì²­êµ¬ì(ìê¸ì±ê¶ë³´ì¥ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18679875.xlsx",
+   "size": 13333,
+   "filename": "law-18679875.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "회사가 임금을 못 주고 문을 닫았을 때 근로자가 대신 받는 청구서입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18680675",
+ "name": "임금대장",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「근로기준법 시행규칙」 [서식 17]",
+ "kw": [
+  "임금대장"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18680675&lsiSeq=292661",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351635",
+   "filename": "[별지 제17호서식] 임금대장(근로기준법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351633",
+   "filename": "[별지 제17호서식] 임금대장(근로기준법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18680675.xlsx",
+   "size": 8535,
+   "filename": "law-18680675.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "직원별 임금을 적어 두는 법정 장부입니다. 3년간 보관해야 합니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-16618221",
+ "name": "건설근로자 경력증명서",
+ "cat": "인사·노무",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설근로자의 고용개선 등에 관한 법률 시행규칙」 [서식 3]",
+ "kw": [
+  "건설근로자",
+  "경력증명서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16618221&lsiSeq=265105",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=143772909",
+   "filename": "[별지 제3호서식] 건설근로자 경력증명서(직종별 근무이력)(건설근로자의 고용개선 등에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=143772907",
+   "filename": "[별지 제3호서식] 건설근로자 경력증명서(직종별 근무이력)(건설근로자의 고용개선 등에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-16618221.xlsx",
+   "size": 6910,
+   "filename": "law-16618221.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "건설 일용직 근로자가 직종별 근무 이력을 증명받을 때 씁니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-16618229",
+ "name": "건설근로자 퇴직공제 가입 신청서",
+ "cat": "4대보험",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설근로자의 고용개선 등에 관한 법률 시행규칙」 [서식 7]",
+ "kw": [
+  "건설근로자",
+  "퇴직공제",
+  "가입",
+  "신청서",
+  "퇴직금",
+  "퇴사"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16618229&lsiSeq=265105",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=143772933",
+   "filename": "[별지 제7호서식] 건설근로자 퇴직공제 가입 신청서(건설근로자의 고용개선 등에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=143772931",
+   "filename": "[별지 제7호서식] 건설근로자 퇴직공제 가입 신청서(건설근로자의 고용개선 등에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-16618229.xlsx",
+   "size": 8802,
+   "filename": "law-16618229.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "건설현장 일용근로자를 퇴직공제에 가입시킬 때 냅니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18275193",
+ "name": "4대보험 사업장 성립신고서",
+ "cat": "4대보험",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 시행규칙」 [서식 2]",
+ "kw": [
+  "4대보험",
+  "사업장",
+  "성립신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18275193&lsiSeq=287859",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166730957",
+   "filename": "[ë³ì§ ì 2í¸ìì] êµ­ë¯¼ì°ê¸ ë¹ì°ì ì©ì¬ìì¥ í´ë¹ì ê³ ìÂ¸ ê±´ê°ë³´í ì¬ìì¥(ê¸°ê´) ì ì©ì ê³ ìÂ¸ ê³ ì©ë³´í(ë³´íê´ê³ ì±ë¦½ì ê³ ìÂ¸ ë³´íê°ìì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))Â¸ ì°ì¬ë³´í(ë³´íê´ê³ ì±ë¦½ì ê³ ìÂ¸ ë³´íê°ìì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166730955",
+   "filename": "[ë³ì§ ì 2í¸ìì] êµ­ë¯¼ì°ê¸ ë¹ì°ì ì©ì¬ìì¥ í´ë¹ì ê³ ìÂ¸ ê±´ê°ë³´í ì¬ìì¥(ê¸°ê´) ì ì©ì ê³ ìÂ¸ ê³ ì©ë³´í(ë³´íê´ê³ ì±ë¦½ì ê³ ìÂ¸ ë³´íê°ìì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))Â¸ ì°ì¬ë³´í(ë³´íê´ê³ ì±ë¦½ì ê³ ìÂ¸ ë³´íê°ìì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18275193.xlsx",
+   "size": 27012,
+   "filename": "law-18275193.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "직원을 처음 채용해 사업장을 4대보험에 가입할 때 내는 서식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18275199",
+ "name": "4대보험 사업장 탈퇴·소멸신고서",
+ "cat": "4대보험",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 시행규칙」 [서식 4]",
+ "kw": [
+  "4대보험",
+  "사업장",
+  "탈퇴",
+  "소멸신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18275199&lsiSeq=287859",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166730985",
+   "filename": "[ë³ì§ ì 4í¸ìì] êµ­ë¯¼ì°ê¸ ì¬ìì¥ íí´ì ê³ ìÂ¸ ê±´ê°ë³´í ì¬ìì¥ íí´ì ê³ ìÂ¸ ê³ ì©ë³´í ë³´íê´ê³(ìë©¸ì ê³ ìÂ¸ í´ì§ì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))Â¸ ì°ì¬ë³´í ë³´íê´ê³(ìë©¸ì ê³ ìÂ¸ í´ì§ì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166730983",
+   "filename": "[ë³ì§ ì 4í¸ìì] êµ­ë¯¼ì°ê¸ ì¬ìì¥ íí´ì ê³ ìÂ¸ ê±´ê°ë³´í ì¬ìì¥ íí´ì ê³ ìÂ¸ ê³ ì©ë³´í ë³´íê´ê³(ìë©¸ì ê³ ìÂ¸ í´ì§ì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))Â¸ ì°ì¬ë³´í ë³´íê´ê³(ìë©¸ì ê³ ìÂ¸ í´ì§ì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18275199.xlsx",
+   "size": 12987,
+   "filename": "law-18275199.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "사업을 접거나 직원이 없어 보험관계를 끝낼 때 냅니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18275297",
+ "name": "고용·산재보험 보험료신고서 (보수총액)",
+ "cat": "4대보험",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 시행규칙」 [서식 23]",
+ "kw": [
+  "고용",
+  "산재보험",
+  "보험료신고서",
+  "보수총액"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18275297&lsiSeq=287859",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166731361",
+   "filename": "[ë³ì§ ì 23í¸ìì] ê³ ì©ãì°ì¬ë³´í(ìê¸ì±ê¶ë¶ë´ê¸ ë±) ë³´íë£ì ê³ ì(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166731359",
+   "filename": "[ë³ì§ ì 23í¸ìì] ê³ ì©ãì°ì¬ë³´í(ìê¸ì±ê¶ë¶ë´ê¸ ë±) ë³´íë£ì ê³ ì(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18275297.xlsx",
+   "size": 16638,
+   "filename": "law-18275297.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "해마다 직원 보수 총액을 신고해 보험료를 정산할 때 씁니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18275413",
+ "name": "자영업자 고용보험가입신청서",
+ "cat": "4대보험",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 시행규칙」 [서식 59]",
+ "kw": [
+  "자영업자",
+  "고용보험가입신청서",
+  "실업급여",
+  "고용보험료"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18275413&lsiSeq=287859",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166731745",
+   "filename": "[ë³ì§ ì 59í¸ìì] ìììì ê³ ì©ë³´íê°ìì ì²­ì(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166731743",
+   "filename": "[ë³ì§ ì 59í¸ìì] ìììì ê³ ì©ë³´íê°ìì ì²­ì(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18275413.xlsx",
+   "size": 11837,
+   "filename": "law-18275413.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "직원 없이 혼자 일하는 사업자가 실업급여를 대비해 가입할 때 냅니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18479369",
+ "name": "육아휴직·육아기 근로시간단축 급여 신청서",
+ "cat": "4대보험",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「고용보험법 시행규칙」 [서식 100]",
+ "kw": [
+  "육아휴직",
+  "육아기",
+  "근로시간단축",
+  "급여",
+  "신청서",
+  "육아휴직급여"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18479369&lsiSeq=288723",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482859",
+   "filename": "[ë³ì§ ì 100í¸ìì] (ì¡ìí´ì§ ê¸ì¬Â¸ ì¡ìê¸° ê·¼ë¡ìê° ë¨ì¶ ê¸ì¬)ì ì²­ì(ê³ ì©ë³´íë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482857",
+   "filename": "[ë³ì§ ì 100í¸ìì] (ì¡ìí´ì§ ê¸ì¬Â¸ ì¡ìê¸° ê·¼ë¡ìê° ë¨ì¶ ê¸ì¬)ì ì²­ì(ê³ ì©ë³´íë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18479369.xlsx",
+   "size": 16880,
+   "filename": "law-18479369.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18479379",
+ "name": "출산전후휴가 급여등 신청서",
+ "cat": "4대보험",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「고용보험법 시행규칙」 [서식 105]",
+ "kw": [
+  "출산전후휴가",
+  "급여등",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18479379&lsiSeq=288723",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482895",
+   "filename": "[ë³ì§ ì 105í¸ìì] ì¶ì°ì íí´ê° ê¸ì¬ë± ì ì²­ì(ì¶ì°ì íí´ê°Â¸ ì ì°ãì¬ì°í´ê°Â¸ ë°°ì°ì ì¶ì°ì íí´ê°Â¸ ëìì¹ë£í´ê°Â¸ ë°°ì°ì ì ì°ãì¬ì°í´ê°)(ê³ ì©ë³´íë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482893",
+   "filename": "[ë³ì§ ì 105í¸ìì] ì¶ì°ì íí´ê° ê¸ì¬ë± ì ì²­ì(ì¶ì°ì íí´ê°Â¸ ì ì°ãì¬ì°í´ê°Â¸ ë°°ì°ì ì¶ì°ì íí´ê°Â¸ ëìì¹ë£í´ê°Â¸ ë°°ì°ì ì ì°ãì¬ì°í´ê°)(ê³ ì©ë³´íë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18479379.xlsx",
+   "size": 14503,
+   "filename": "law-18479379.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17981109",
+ "name": "국민연금가입자 증명서",
+ "cat": "4대보험",
+ "agency": "국민연금공단",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민연금법 시행규칙」 [서식 11]",
+ "kw": [
+  "국민연금가입자",
+  "증명서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17981109&lsiSeq=283561",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706599",
+   "filename": "[ë³ì§ ì 11í¸ìì] êµ­ë¯¼ì°ê¸ê°ìì ì¦ëªì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706597",
+   "filename": "[ë³ì§ ì 11í¸ìì] êµ­ë¯¼ì°ê¸ê°ìì ì¦ëªì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17981109.xlsx",
+   "size": 5948,
+   "filename": "law-17981109.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17981107",
+ "name": "국민연금가입자 증명서 발급 신청서",
+ "cat": "4대보험",
+ "agency": "국민연금공단",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민연금법 시행규칙」 [서식 10]",
+ "kw": [
+  "국민연금가입자",
+  "증명서",
+  "발급",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17981107&lsiSeq=283561",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706593",
+   "filename": "[ë³ì§ ì 10í¸ìì] êµ­ë¯¼ì°ê¸ê°ìì ì¦ëªì ë°ê¸ ì ì²­ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706591",
+   "filename": "[ë³ì§ ì 10í¸ìì] êµ­ë¯¼ì°ê¸ê°ìì ì¦ëªì ë°ê¸ ì ì²­ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17981107.xlsx",
+   "size": 9005,
+   "filename": "law-17981107.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17981267",
+ "name": "국민연금 반환일시금·사망일시금 지급 청구서",
+ "cat": "4대보험",
+ "agency": "국민연금공단",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민연금법 시행규칙」 [서식 23]",
+ "kw": [
+  "국민연금",
+  "반환일시금",
+  "사망일시금",
+  "지급",
+  "청구서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17981267&lsiSeq=283561",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706747",
+   "filename": "[ë³ì§ ì 23í¸ìì] (ë°íì¼ìê¸Â¸ ì¬ë§ì¼ìê¸) ì§ê¸ ì²­êµ¬ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706745",
+   "filename": "[ë³ì§ ì 23í¸ìì] (ë°íì¼ìê¸Â¸ ì¬ë§ì¼ìê¸) ì§ê¸ ì²­êµ¬ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17981267.xlsx",
+   "size": 17512,
+   "filename": "law-17981267.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18482129",
+ "name": "건강보험 체납보험료 분할납부 신청서",
+ "cat": "4대보험",
+ "agency": "국민건강보험공단",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민건강보험법 시행규칙」 [서식 31]",
+ "kw": [
+  "건강보험",
+  "체납보험료",
+  "분할납부",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18482129&lsiSeq=290599",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566643",
+   "filename": "[ë³ì§ ì 31í¸ìì] ê±´ê°ë³´í ì²´ë©ë³´íë£ ë¶í ë©ë¶ ì ì²­ì(êµ­ë¯¼ê±´ê°ë³´íë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566641",
+   "filename": "[ë³ì§ ì 31í¸ìì] ê±´ê°ë³´í ì²´ë©ë³´íë£ ë¶í ë©ë¶ ì ì²­ì(êµ­ë¯¼ê±´ê°ë³´íë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18482129.xlsx",
+   "size": 12400,
+   "filename": "law-18482129.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18482059",
+ "name": "건강보험증 발급·변경 신청서",
+ "cat": "4대보험",
+ "agency": "국민건강보험공단",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민건강보험법 시행규칙」 [서식 10]",
+ "kw": [
+  "건강보험증",
+  "발급",
+  "변경",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18482059&lsiSeq=290599",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566377",
+   "filename": "[ë³ì§ ì 10í¸ìì] ê±´ê°ë³´íì¦(ë°ê¸Â¸ ê¸°ì¬ì¬í­ ë³ê²½)ì ì²­ì(êµ­ë¯¼ê±´ê°ë³´íë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566375",
+   "filename": "[ë³ì§ ì 10í¸ìì] ê±´ê°ë³´íì¦(ë°ê¸Â¸ ê¸°ì¬ì¬í­ ë³ê²½)ì ì²­ì(êµ­ë¯¼ê±´ê°ë³´íë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18482059.xlsx",
+   "size": 10214,
+   "filename": "law-18482059.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17981103",
+ "name": "건강보험 지역가입자 자격취득·변동 신고서",
+ "cat": "4대보험",
+ "agency": "국민연금공단",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민연금법 시행규칙」 [서식 8]",
+ "kw": [
+  "건강보험",
+  "지역가입자",
+  "자격취득",
+  "변동",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17981103&lsiSeq=283561",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706577",
+   "filename": "[ë³ì§ ì 8í¸ìì] êµ­ë¯¼ì°ê¸ ì§ì­ê°ìì ìê²©ì·¨ëì ê³ ìÂ¸ ê±´ê°ë³´í ì§ì­ê°ìì ìê²©ì·¨ëãë³ëì ê³ ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706575",
+   "filename": "[ë³ì§ ì 8í¸ìì] êµ­ë¯¼ì°ê¸ ì§ì­ê°ìì ìê²©ì·¨ëì ê³ ìÂ¸ ê±´ê°ë³´í ì§ì­ê°ìì ìê²©ì·¨ëãë³ëì ê³ ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).hwp"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": false
+},
+{
+ "id": "law-17995153",
+ "name": "건축·대수선·용도변경 허가 신청서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건축법 시행규칙」 [서식 1의4]",
+ "kw": [
+  "건축",
+  "대수선",
+  "용도변경",
+  "허가",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17995153&lsiSeq=283727",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991007",
+   "filename": "[ë³ì§ ì 1í¸ì4ìì] ê±´ì¶ãëìì ãì©ëë³ê²½ (ë³ê²½)íê° ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991005",
+   "filename": "[ë³ì§ ì 1í¸ì4ìì] ê±´ì¶ãëìì ãì©ëë³ê²½ (ë³ê²½)íê° ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17995153.xlsx",
+   "size": 32589,
+   "filename": "law-17995153.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "건물을 새로 짓거나 크게 고칠 때 구청에 내는 주 서식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-17995167",
+ "name": "건축·대수선·용도변경 신고서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건축법 시행규칙」 [서식 6]",
+ "kw": [
+  "건축",
+  "대수선",
+  "용도변경",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17995167&lsiSeq=283727",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991063",
+   "filename": "[ë³ì§ ì 6í¸ìì] ê±´ì¶ãëìì ãì©ëë³ê²½ (ë³ê²½)ì ê³ ì(ê±´ì¶ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991061",
+   "filename": "[ë³ì§ ì 6í¸ìì] ê±´ì¶ãëìì ãì©ëë³ê²½ (ë³ê²½)ì ê³ ì(ê±´ì¶ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17995167.xlsx",
+   "size": 29906,
+   "filename": "law-17995167.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17995171",
+ "name": "가설건축물 축조신고서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건축법 시행규칙」 [서식 8]",
+ "kw": [
+  "가설건축물",
+  "축조신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17995171&lsiSeq=283727",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991087",
+   "filename": "[ë³ì§ ì 8í¸ìì] ê°ì¤ê±´ì¶ë¬¼ ì¶ì¡°ì ê³ ì(ê±´ì¶ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991085",
+   "filename": "[ë³ì§ ì 8í¸ìì] ê°ì¤ê±´ì¶ë¬¼ ì¶ì¡°ì ê³ ì(ê±´ì¶ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17995171.xlsx",
+   "size": 12092,
+   "filename": "law-17995171.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "공사용 임시 건물(가설 사무소·창고)을 세울 때 신고합니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-17995183",
+ "name": "착공신고서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건축법 시행규칙」 [서식 13]",
+ "kw": [
+  "착공신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17995183&lsiSeq=283727",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991125",
+   "filename": "[ë³ì§ ì 13í¸ìì] ì°©ê³µì ê³ ì(ê±´ì¶ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991123",
+   "filename": "[ë³ì§ ì 13í¸ìì] ì°©ê³µì ê³ ì(ê±´ì¶ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17995183.xlsx",
+   "size": 12680,
+   "filename": "law-17995183.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "허가받은 건물 공사를 시작할 때 구청에 내는 서식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-17995185",
+ "name": "착공연기신청서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건축법 시행규칙」 [서식 14]",
+ "kw": [
+  "착공연기신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17995185&lsiSeq=283727",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991133",
+   "filename": "[ë³ì§ ì 14í¸ìì] ì°©ê³µì°ê¸°ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991131",
+   "filename": "[ë³ì§ ì 14í¸ìì] ì°©ê³µì°ê¸°ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17995185.xlsx",
+   "size": 8833,
+   "filename": "law-17995185.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17995191",
+ "name": "사용승인 신청서 (임시 포함)",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건축법 시행규칙」 [서식 17]",
+ "kw": [
+  "사용승인",
+  "신청서",
+  "임시",
+  "포함"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17995191&lsiSeq=283727",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991151",
+   "filename": "[ë³ì§ ì 17í¸ìì] (ìì)ì¬ì©ì¹ì¸ ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991149",
+   "filename": "[ë³ì§ ì 17í¸ìì] (ìì)ì¬ì©ì¹ì¸ ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17995191.xlsx",
+   "size": 36789,
+   "filename": "law-17995191.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "공사를 마치고 건물을 쓸 수 있게 승인을 받을 때 냅니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-17995201",
+ "name": "감리보고서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건축법 시행규칙」 [서식 22]",
+ "kw": [
+  "감리보고서",
+  "공사감리"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17995201&lsiSeq=283727",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991195",
+   "filename": "[ë³ì§ ì 22í¸ìì] ê°ë¦¬ë³´ê³ ì(ê±´ì¶ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991193",
+   "filename": "[ë³ì§ ì 22í¸ìì] ê°ë¦¬ë³´ê³ ì(ê±´ì¶ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17995201.xlsx",
+   "size": 15843,
+   "filename": "law-17995201.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17995205",
+ "name": "공사 감리자 지정 신청서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건축법 시행규칙」 [서식 22의3]",
+ "kw": [
+  "공사",
+  "감리자",
+  "지정",
+  "신청서",
+  "공사감리"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17995205&lsiSeq=283727",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991215",
+   "filename": "[ë³ì§ ì 22í¸ì3ìì] ê³µì¬ ê°ë¦¬ì ì§ì  ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991213",
+   "filename": "[ë³ì§ ì 22í¸ì3ìì] ê³µì¬ ê°ë¦¬ì ì§ì  ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17995205.xlsx",
+   "size": 10238,
+   "filename": "law-17995205.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17897249",
+ "name": "건설공사 기성실적증명 신청서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설산업기본법 시행규칙」 [서식 19]",
+ "kw": [
+  "건설공사",
+  "기성실적증명",
+  "신청서",
+  "공사",
+  "실적증명"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17897249&lsiSeq=282375",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097223",
+   "filename": "[ë³ì§ ì 19í¸ìì] ê±´ì¤ê³µì¬ê¸°ì±ì¤ì ì¦ëª(ì ì²­)ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097221",
+   "filename": "[ë³ì§ ì 19í¸ìì] ê±´ì¤ê³µì¬ê¸°ì±ì¤ì ì¦ëª(ì ì²­)ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17897249.xlsx",
+   "size": 16614,
+   "filename": "law-17897249.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "건설업 등록·면허에 필요한 공사 실적을 증명받을 때 냅니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-17897243",
+ "name": "건설공사대장",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설산업기본법 시행규칙」 [서식 17]",
+ "kw": [
+  "건설공사대장",
+  "공사"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17897243&lsiSeq=282375",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097191",
+   "filename": "[ë³ì§ ì 17í¸ìì] ê±´ì¤ê³µì¬ëì¥(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097189",
+   "filename": "[ë³ì§ ì 17í¸ìì] ê±´ì¤ê³µì¬ëì¥(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17897243.xlsx",
+   "size": 22315,
+   "filename": "law-17897243.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "공사 현장마다 도급·하도급 내역을 기록하는 법정 장부입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-17897239",
+ "name": "건설업 폐업신고서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설산업기본법 시행규칙」 [서식 16의2]",
+ "kw": [
+  "건설업",
+  "폐업신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17897239&lsiSeq=282375",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097179",
+   "filename": "[ë³ì§ ì 16í¸ì2ìì] ê±´ì¤ìíìì ê³ ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097177",
+   "filename": "[ë³ì§ ì 16í¸ì2ìì] ê±´ì¤ìíìì ê³ ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17897239.xlsx",
+   "size": 7556,
+   "filename": "law-17897239.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17897297",
+ "name": "건설분쟁조정신청서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설산업기본법 시행규칙」 [서식 27]",
+ "kw": [
+  "건설분쟁조정신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17897297&lsiSeq=282375",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097385",
+   "filename": "[ë³ì§ ì 27í¸ìì] ê±´ì¤ë¶ìì¡°ì ì ì²­ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097383",
+   "filename": "[ë³ì§ ì 27í¸ìì] ê±´ì¤ë¶ìì¡°ì ì ì²­ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17897297.xlsx",
+   "size": 8416,
+   "filename": "law-17897297.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17653783",
+ "name": "전기공사업 등록신청서",
+ "cat": "건설·설비·안전",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「전기공사업법 시행규칙」 [서식 8]",
+ "kw": [
+  "전기공사업",
+  "등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17653783&lsiSeq=278985",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752471",
+   "filename": "[ë³ì§ ì 8í¸ìì] ì ê¸°ê³µì¬ì ë±ë¡ì ì²­ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752469",
+   "filename": "[ë³ì§ ì 8í¸ìì] ì ê¸°ê³µì¬ì ë±ë¡ì ì²­ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17653783.xlsx",
+   "size": 12021,
+   "filename": "law-17653783.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "전기공사업을 하려면 시·도에 등록할 때 내는 서식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-17653805",
+ "name": "전기공사업 등록사항 변경신고서",
+ "cat": "건설·설비·안전",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「전기공사업법 시행규칙」 [서식 15]",
+ "kw": [
+  "전기공사업",
+  "등록사항",
+  "변경신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17653805&lsiSeq=278985",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752573",
+   "filename": "[ë³ì§ ì 15í¸ìì] ì ê¸°ê³µì¬ì ë±ë¡ì¬í­ ë³ê²½ì ê³ ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752571",
+   "filename": "[ë³ì§ ì 15í¸ìì] ì ê¸°ê³µì¬ì ë±ë¡ì¬í­ ë³ê²½ì ê³ ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17653805.xlsx",
+   "size": 11179,
+   "filename": "law-17653805.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17653811",
+ "name": "전기공사업 폐업신고서",
+ "cat": "건설·설비·안전",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「전기공사업법 시행규칙」 [서식 18]",
+ "kw": [
+  "전기공사업",
+  "폐업신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17653811&lsiSeq=278985",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752593",
+   "filename": "[ë³ì§ ì 18í¸ìì] ì ê¸°ê³µì¬ì íìì ê³ ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752591",
+   "filename": "[ë³ì§ ì 18í¸ìì] ì ê¸°ê³µì¬ì íìì ê³ ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17653811.xlsx",
+   "size": 7563,
+   "filename": "law-17653811.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17653849",
+ "name": "전기공사 실적증명서",
+ "cat": "건설·설비·안전",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「전기공사업법 시행규칙」 [서식 27]",
+ "kw": [
+  "전기공사",
+  "실적증명서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17653849&lsiSeq=278985",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752723",
+   "filename": "[ë³ì§ ì 27í¸ìì] ì ê¸°ê³µì¬ ì¤ì ì¦ëªì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752721",
+   "filename": "[ë³ì§ ì 27í¸ìì] ì ê¸°ê³µì¬ ì¤ì ì¦ëªì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17653849.xlsx",
+   "size": 12896,
+   "filename": "law-17653849.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18430041",
+ "name": "전기설비 공사계획 신고서",
+ "cat": "건설·설비·안전",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「전기안전관리법 시행규칙」 [서식 2]",
+ "kw": [
+  "전기설비",
+  "공사계획",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18430041&lsiSeq=289265",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168747509",
+   "filename": "[ë³ì§ ì 2í¸ìì] ê³µì¬ê³í(ì ê³ ìÂ¸ ë³ê²½ì ê³ ì)(ì ê¸°ìì ê´ë¦¬ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168747507",
+   "filename": "[ë³ì§ ì 2í¸ìì] ê³µì¬ê³í(ì ê³ ìÂ¸ ë³ê²½ì ê³ ì)(ì ê¸°ìì ê´ë¦¬ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18430041.xlsx",
+   "size": 8027,
+   "filename": "law-18430041.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "전기설비를 새로 설치·변경할 때 한국전기안전공사에 내는 신고서입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18430039",
+ "name": "전기설비 공사계획 인가 신청서",
+ "cat": "건설·설비·안전",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「전기안전관리법 시행규칙」 [서식 1]",
+ "kw": [
+  "전기설비",
+  "공사계획",
+  "인가",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18430039&lsiSeq=289265",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168747503",
+   "filename": "[ë³ì§ ì 1í¸ìì] ê³µì¬ê³í(ì¸ê°Â¸ ë³ê²½ì¸ê°)ì ì²­ì(ì ê¸°ìì ê´ë¦¬ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168747501",
+   "filename": "[ë³ì§ ì 1í¸ìì] ê³µì¬ê³í(ì¸ê°Â¸ ë³ê²½ì¸ê°)ì ì²­ì(ì ê¸°ìì ê´ë¦¬ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18430039.xlsx",
+   "size": 8290,
+   "filename": "law-18430039.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18560409",
+ "name": "소방시설업 등록신청서",
+ "cat": "건설·설비·안전",
+ "agency": "소방청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소방시설공사업법 시행규칙」 [서식 1]",
+ "kw": [
+  "소방시설업",
+  "등록신청서",
+  "소방시설"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18560409&lsiSeq=291417",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705035",
+   "filename": "[ë³ì§ ì 1í¸ìì] ìë°©ìì¤ì ë±ë¡ì ì²­ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705033",
+   "filename": "[ë³ì§ ì 1í¸ìì] ìë°©ìì¤ì ë±ë¡ì ì²­ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18560409.xlsx",
+   "size": 12439,
+   "filename": "law-18560409.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "소방시설 공사업을 하려면 소방청에 등록할 때 내는 서식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18560425",
+ "name": "소방시설업 등록사항 변경신고서",
+ "cat": "건설·설비·안전",
+ "agency": "소방청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소방시설공사업법 시행규칙」 [서식 7]",
+ "kw": [
+  "소방시설업",
+  "등록사항",
+  "변경신고서",
+  "소방시설"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18560425&lsiSeq=291417",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705113",
+   "filename": "[ë³ì§ ì 7í¸ìì] ìë°©ìì¤ì ë±ë¡ì¬í­ ë³ê²½ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705111",
+   "filename": "[ë³ì§ ì 7í¸ìì] ìë°©ìì¤ì ë±ë¡ì¬í­ ë³ê²½ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18560425.xlsx",
+   "size": 11795,
+   "filename": "law-18560425.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18560429",
+ "name": "소방시설업 휴업·폐업·재개업 신고서",
+ "cat": "건설·설비·안전",
+ "agency": "소방청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소방시설공사업법 시행규칙」 [서식 7의3]",
+ "kw": [
+  "소방시설업",
+  "휴업",
+  "폐업",
+  "재개업",
+  "신고서",
+  "소방시설"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18560429&lsiSeq=291417",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705129",
+   "filename": "[ë³ì§ ì 7í¸ì3ìì] ìë°©ìì¤ì í´ìãíìãì¬ê°ì ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705127",
+   "filename": "[ë³ì§ ì 7í¸ì3ìì] ìë°©ìì¤ì í´ìãíìãì¬ê°ì ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18560429.xlsx",
+   "size": 10657,
+   "filename": "law-18560429.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18560443",
+ "name": "소방시설공사 착공 신고서",
+ "cat": "건설·설비·안전",
+ "agency": "소방청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소방시설공사업법 시행규칙」 [서식 14]",
+ "kw": [
+  "소방시설공사",
+  "착공",
+  "신고서",
+  "소방시설"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18560443&lsiSeq=291417",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705335",
+   "filename": "[ë³ì§ ì 14í¸ìì] ìë°©ìì¤ê³µì¬ ì°©ê³µ(ë³ê²½)ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705331",
+   "filename": "[ë³ì§ ì 14í¸ìì] ìë°©ìì¤ê³µì¬ ì°©ê³µ(ë³ê²½)ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18560443.xlsx",
+   "size": 13120,
+   "filename": "law-18560443.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "소방시설 공사를 시작할 때 소방서에 내는 신고서입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18560457",
+ "name": "소방공사감리자 지정신고서",
+ "cat": "건설·설비·안전",
+ "agency": "소방청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소방시설공사업법 시행규칙」 [서식 21]",
+ "kw": [
+  "소방공사감리자",
+  "지정신고서",
+  "소방시설",
+  "공사감리"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18560457&lsiSeq=291417",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705407",
+   "filename": "[ë³ì§ ì 21í¸ìì] ìë°©ê³µì¬ê°ë¦¬ì ì§ì ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705405",
+   "filename": "[ë³ì§ ì 21í¸ìì] ìë°©ê³µì¬ê°ë¦¬ì ì§ì ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18560457.xlsx",
+   "size": 10723,
+   "filename": "law-18560457.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18560489",
+ "name": "소방시설공사 실적증명서",
+ "cat": "건설·설비·안전",
+ "agency": "소방청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소방시설공사업법 시행규칙」 [서식 33]",
+ "kw": [
+  "소방시설공사",
+  "실적증명서",
+  "소방시설"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18560489&lsiSeq=291417",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705523",
+   "filename": "[ë³ì§ ì 33í¸ìì] ìë°©ìì¤ê³µì¬ ì¤ì ì¦ëªì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705521",
+   "filename": "[ë³ì§ ì 33í¸ìì] ìë°©ìì¤ê³µì¬ ì¤ì ì¦ëªì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18560489.xlsx",
+   "size": 8020,
+   "filename": "law-18560489.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18682203",
+ "name": "소방시설등 자체점검 실시결과 보고서",
+ "cat": "건설·설비·안전",
+ "agency": "소방청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소방시설 설치 및 관리에 관한 법률 시행규칙」 [서식 9]",
+ "kw": [
+  "소방시설등",
+  "자체점검",
+  "실시결과",
+  "보고서",
+  "소방시설"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18682203&lsiSeq=292557",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362057",
+   "filename": "[ë³ì§ ì 9í¸ìì] [ìëì ê²Â¸ ì¢í©ì ê²(ìµì´ì ê²Â¸ ê·¸ ë°ì ì¢í©ì ê²)] ìë°©ìì¤ë± ìì²´ì ê² ì¤ìê²°ê³¼ ë³´ê³ ì(ìë°©ìì¤ ì¤ì¹ ë° ê´ë¦¬ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362055",
+   "filename": "[ë³ì§ ì 9í¸ìì] [ìëì ê²Â¸ ì¢í©ì ê²(ìµì´ì ê²Â¸ ê·¸ ë°ì ì¢í©ì ê²)] ìë°©ìì¤ë± ìì²´ì ê² ì¤ìê²°ê³¼ ë³´ê³ ì(ìë°©ìì¤ ì¤ì¹ ë° ê´ë¦¬ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18682203.xlsx",
+   "size": 29517,
+   "filename": "law-18682203.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "건물 소방시설을 스스로 점검하고 결과를 소방서에 보고할 때 씁니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18682205",
+ "name": "소방시설등 자체점검 결과 이행계획서",
+ "cat": "건설·설비·안전",
+ "agency": "소방청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소방시설 설치 및 관리에 관한 법률 시행규칙」 [서식 10]",
+ "kw": [
+  "소방시설등",
+  "자체점검",
+  "결과",
+  "이행계획서",
+  "소방시설"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18682205&lsiSeq=292557",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362081",
+   "filename": "[ë³ì§ ì 10í¸ìì] ìë°©ìì¤ë±ì ìì²´ì ê² ê²°ê³¼ ì´íê³íì(ìë°©ìì¤ ì¤ì¹ ë° ê´ë¦¬ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362079",
+   "filename": "[ë³ì§ ì 10í¸ìì] ìë°©ìì¤ë±ì ìì²´ì ê² ê²°ê³¼ ì´íê³íì(ìë°©ìì¤ ì¤ì¹ ë° ê´ë¦¬ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18682205.xlsx",
+   "size": 6906,
+   "filename": "law-18682205.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18682199",
+ "name": "소방시설등 자체점검 면제·연기 신청서",
+ "cat": "건설·설비·안전",
+ "agency": "소방청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소방시설 설치 및 관리에 관한 법률 시행규칙」 [서식 7]",
+ "kw": [
+  "소방시설등",
+  "자체점검",
+  "면제",
+  "연기",
+  "신청서",
+  "소방시설"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18682199&lsiSeq=292557",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362045",
+   "filename": "[ë³ì§ ì 7í¸ìì] ìë°©ìì¤ë±ì ìì²´ì ê²(ë©´ì Â¸ ì°ê¸°) ì ì²­ì(ìë°©ìì¤ ì¤ì¹ ë° ê´ë¦¬ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362043",
+   "filename": "[ë³ì§ ì 7í¸ìì] ìë°©ìì¤ë±ì ìì²´ì ê²(ë©´ì Â¸ ì°ê¸°) ì ì²­ì(ìë°©ìì¤ ì¤ì¹ ë° ê´ë¦¬ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18682199.xlsx",
+   "size": 8358,
+   "filename": "law-18682199.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18646233",
+ "name": "도시가스 공사계획 신고서",
+ "cat": "건설·설비·안전",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「도시가스사업법 시행규칙」 [서식 14]",
+ "kw": [
+  "도시가스",
+  "공사계획",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646233&lsiSeq=292389",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024585",
+   "filename": "[ë³ì§ ì 14í¸ìì] ê³µì¬ê³í(ì ê³ ìÂ¸ ë³ê²½ì ê³ ì)(ëìê°ì¤ì¬ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024583",
+   "filename": "[ë³ì§ ì 14í¸ìì] ê³µì¬ê³í(ì ê³ ìÂ¸ ë³ê²½ì ê³ ì)(ëìê°ì¤ì¬ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646233.xlsx",
+   "size": 8258,
+   "filename": "law-18646233.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "가스설비 공사를 하기 전에 구청·가스공사에 내는 신고서입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18646231",
+ "name": "도시가스 공사계획 승인신청서",
+ "cat": "건설·설비·안전",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「도시가스사업법 시행규칙」 [서식 13]",
+ "kw": [
+  "도시가스",
+  "공사계획",
+  "승인신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646231&lsiSeq=292389",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024579",
+   "filename": "[ë³ì§ ì 13í¸ìì] ê³µì¬ê³í(ì¹ì¸Â¸ ë³ê²½ì¹ì¸)ì ì²­ì(ëìê°ì¤ì¬ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024577",
+   "filename": "[ë³ì§ ì 13í¸ìì] ê³µì¬ê³í(ì¹ì¸Â¸ ë³ê²½ì¹ì¸)ì ì²­ì(ëìê°ì¤ì¬ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646231.xlsx",
+   "size": 9800,
+   "filename": "law-18646231.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18646243",
+ "name": "도시가스 시공감리 신청서",
+ "cat": "건설·설비·안전",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「도시가스사업법 시행규칙」 [서식 19]",
+ "kw": [
+  "도시가스",
+  "시공감리",
+  "신청서",
+  "공사감리"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646243&lsiSeq=292389",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024615",
+   "filename": "[ë³ì§ ì 19í¸ìì] ìê³µê°ë¦¬ ì ì²­ì(ëìê°ì¤ì¬ìë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024613",
+   "filename": "[ë³ì§ ì 19í¸ìì] ìê³µê°ë¦¬ ì ì²­ì(ëìê°ì¤ì¬ìë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646243.xlsx",
+   "size": 8638,
+   "filename": "law-18646243.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18098205",
+ "name": "기계설비공사 착공 전 확인신청서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「기계설비법 시행규칙」 [서식 4]",
+ "kw": [
+  "기계설비공사",
+  "착공",
+  "확인신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18098205&lsiSeq=285589",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555103",
+   "filename": "[ë³ì§ ì 4í¸ìì] ê¸°ê³ì¤ë¹ê³µì¬ ì°©ê³µ ì  íì¸ì ì²­ì(ê¸°ê³ì¤ë¹ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555101",
+   "filename": "[ë³ì§ ì 4í¸ìì] ê¸°ê³ì¤ë¹ê³µì¬ ì°©ê³µ ì  íì¸ì ì²­ì(ê¸°ê³ì¤ë¹ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18098205.xlsx",
+   "size": 11511,
+   "filename": "law-18098205.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "냉난방·급배수 같은 기계설비 공사를 시작하기 전에 확인을 받을 때 냅니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18098217",
+ "name": "기계설비유지관리자 선임·해임 신고서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「기계설비법 시행규칙」 [서식 9의2]",
+ "kw": [
+  "기계설비유지관리자",
+  "선임",
+  "해임",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18098217&lsiSeq=285589",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555143",
+   "filename": "[ë³ì§ ì 9í¸ì2ìì] ê¸°ê³ì¤ë¹ì ì§ê´ë¦¬ì ì ìãí´ì ì ê³ ì(ê¸°ê³ì¤ë¹ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555141",
+   "filename": "[ë³ì§ ì 9í¸ì2ìì] ê¸°ê³ì¤ë¹ì ì§ê´ë¦¬ì ì ìãí´ì ì ê³ ì(ê¸°ê³ì¤ë¹ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18098217.xlsx",
+   "size": 9724,
+   "filename": "law-18098217.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "건물 기계설비 관리자를 선임하거나 바꿀 때 신고합니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18098243",
+ "name": "기계설비성능점검업 등록신청서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「기계설비법 시행규칙」 [서식 13]",
+ "kw": [
+  "기계설비성능점검업",
+  "등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18098243&lsiSeq=285589",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555233",
+   "filename": "[ë³ì§ ì 13í¸ìì] ê¸°ê³ì¤ë¹ì±ë¥ì ê²ì(ë±ë¡Â¸ ë³ê²½ë±ë¡)ì ì²­ì(ê¸°ê³ì¤ë¹ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555231",
+   "filename": "[ë³ì§ ì 13í¸ìì] ê¸°ê³ì¤ë¹ì±ë¥ì ê²ì(ë±ë¡Â¸ ë³ê²½ë±ë¡)ì ì²­ì(ê¸°ê³ì¤ë¹ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18098243.xlsx",
+   "size": 11249,
+   "filename": "law-18098243.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18344295",
+ "name": "승강기 설치신고서",
+ "cat": "건설·설비·안전",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「승강기 안전관리법 시행규칙」 [서식 22]",
+ "kw": [
+  "승강기",
+  "설치신고서",
+  "엘리베이터"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18344295&lsiSeq=288485",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625747",
+   "filename": "[ë³ì§ ì 22í¸ìì] ì¹ê°ê¸° ì¤ì¹ì ê³ ì(ì¹ê°ê¸° ìì ê´ë¦¬ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625745",
+   "filename": "[ë³ì§ ì 22í¸ìì] ì¹ê°ê¸° ì¤ì¹ì ê³ ì(ì¹ê°ê¸° ìì ê´ë¦¬ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18344295.xlsx",
+   "size": 10620,
+   "filename": "law-18344295.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "엘리베이터를 설치할 때 구청에 내는 신고서입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18344299",
+ "name": "승강기 안전관리자 선임·변경 통보서",
+ "cat": "건설·설비·안전",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「승강기 안전관리법 시행규칙」 [서식 24]",
+ "kw": [
+  "승강기",
+  "안전관리자",
+  "선임",
+  "변경",
+  "통보서",
+  "엘리베이터"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18344299&lsiSeq=288485",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625759",
+   "filename": "[ë³ì§ ì 24í¸ìì] ì¹ê°ê¸° ìì ê´ë¦¬ì(ì ìÂ¸ë³ê²½)íµë³´ì(ì¹ê°ê¸° ìì ê´ë¦¬ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625757",
+   "filename": "[ë³ì§ ì 24í¸ìì] ì¹ê°ê¸° ìì ê´ë¦¬ì(ì ìÂ¸ë³ê²½)íµë³´ì(ì¹ê°ê¸° ìì ê´ë¦¬ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18344299.xlsx",
+   "size": 9541,
+   "filename": "law-18344299.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18344315",
+ "name": "승강기 유지관리업 등록신청서",
+ "cat": "건설·설비·안전",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「승강기 안전관리법 시행규칙」 [서식 32]",
+ "kw": [
+  "승강기",
+  "유지관리업",
+  "등록신청서",
+  "엘리베이터"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18344315&lsiSeq=288485",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625807",
+   "filename": "[ë³ì§ ì 32í¸ìì] ì¹ê°ê¸° ì ì§ê´ë¦¬ì ë±ë¡ì ì²­ì(ì¹ê°ê¸° ìì ê´ë¦¬ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625805",
+   "filename": "[ë³ì§ ì 32í¸ìì] ì¹ê°ê¸° ì ì§ê´ë¦¬ì ë±ë¡ì ì²­ì(ì¹ê°ê¸° ìì ê´ë¦¬ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18344315.xlsx",
+   "size": 10458,
+   "filename": "law-18344315.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17280171",
+ "name": "건축물 해체 허가신청서·해체 신고서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건축물관리법 시행규칙」 [서식 5]",
+ "kw": [
+  "건축물",
+  "해체",
+  "허가신청서",
+  "신고서",
+  "철거"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17280171&lsiSeq=271531",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152513325",
+   "filename": "[ë³ì§ ì 5í¸ìì] ê±´ì¶ë¬¼(í´ì²´ íê°ì ì²­ìÂ¸ í´ì²´ ì ê³ ì)(ê±´ì¶ë¬¼ê´ë¦¬ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152513323",
+   "filename": "[ë³ì§ ì 5í¸ìì] ê±´ì¶ë¬¼(í´ì²´ íê°ì ì²­ìÂ¸ í´ì²´ ì ê³ ì)(ê±´ì¶ë¬¼ê´ë¦¬ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17280171.xlsx",
+   "size": 12811,
+   "filename": "law-17280171.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "건물을 철거하기 전에 구청 허가나 신고를 할 때 씁니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-17280177",
+ "name": "건축물 해체공사 착공신고서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건축물관리법 시행규칙」 [서식 6의3]",
+ "kw": [
+  "건축물",
+  "해체공사",
+  "착공신고서",
+  "철거"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17280177&lsiSeq=271531",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152513345",
+   "filename": "[ë³ì§ ì 6í¸ì3ìì] ê±´ì¶ë¬¼ í´ì²´ê³µì¬ ì°©ê³µì ê³ ì(ê±´ì¶ë¬¼ê´ë¦¬ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152513343",
+   "filename": "[ë³ì§ ì 6í¸ì3ìì] ê±´ì¶ë¬¼ í´ì²´ê³µì¬ ì°©ê³µì ê³ ì(ê±´ì¶ë¬¼ê´ë¦¬ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17280177.xlsx",
+   "size": 11434,
+   "filename": "law-17280177.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18339283",
+ "name": "하자담보책임 종료 확인서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「공동주택관리법 시행규칙」 [서식 13]",
+ "kw": [
+  "하자담보책임",
+  "종료",
+  "확인서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18339283&lsiSeq=288369",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546575",
+   "filename": "[ë³ì§ ì 13í¸ìì] (ì ì ë¶ë¶Â¸ ê³µì©ë¶ë¶) íìë´ë³´ì±ì ì¢ë£ íì¸ì(ê³µëì£¼íê´ë¦¬ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546573",
+   "filename": "[ë³ì§ ì 13í¸ìì] (ì ì ë¶ë¶Â¸ ê³µì©ë¶ë¶) íìë´ë³´ì±ì ì¢ë£ íì¸ì(ê³µëì£¼íê´ë¦¬ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18339283.xlsx",
+   "size": 7242,
+   "filename": "law-18339283.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "아파트·건물 하자 보증기간이 끝났음을 확인하는 서식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18339289",
+ "name": "집합건물 하자심사 신청서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「공동주택관리법 시행규칙」 [서식 15]",
+ "kw": [
+  "집합건물",
+  "하자심사",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18339289&lsiSeq=288369",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546595",
+   "filename": "[ë³ì§ ì 15í¸ìì] íìì¬ì¬ ì ì²­ì(ê³µëì£¼íê´ë¦¬ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546593",
+   "filename": "[ë³ì§ ì 15í¸ìì] íìì¬ì¬ ì ì²­ì(ê³µëì£¼íê´ë¦¬ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18339289.xlsx",
+   "size": 13138,
+   "filename": "law-18339289.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "새로 산 집·건물 하자 분쟁을 하자심사분리위원회에 신청할 때 냅니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18339291",
+ "name": "하자분쟁조정 신청서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「공동주택관리법 시행규칙」 [서식 16]",
+ "kw": [
+  "하자분쟁조정",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18339291&lsiSeq=288369",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546603",
+   "filename": "[ë³ì§ ì 16í¸ìì] íìë¶ìì¡°ì  ì ì²­ì(ê³µëì£¼íê´ë¦¬ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546601",
+   "filename": "[ë³ì§ ì 16í¸ìì] íìë¶ìì¡°ì  ì ì²­ì(ê³µëì£¼íê´ë¦¬ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18339291.xlsx",
+   "size": 13225,
+   "filename": "law-18339291.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18679687",
+ "name": "건설공사 유해위험방지계획서",
+ "cat": "건설·설비·안전",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업안전보건법 시행규칙」 [서식 17]",
+ "kw": [
+  "건설공사",
+  "유해위험방지계획서",
+  "공사"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679687&lsiSeq=292611",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344999",
+   "filename": "[ë³ì§ ì 17í¸ìì] ê±´ì¤ê³µì¬ ì í´ìíë°©ì§ê³íì(ì°ììì ë³´ê±´ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344997",
+   "filename": "[ë³ì§ ì 17í¸ìì] ê±´ì¤ê³µì¬ ì í´ìíë°©ì§ê³íì(ì°ììì ë³´ê±´ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18679687.xlsx",
+   "size": 10996,
+   "filename": "law-18679687.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "일정 규모 이상 공사 전에 안전 계획을 노동청에 내는 서류입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18679719",
+ "name": "유해·위험작업 도급승인 신청서",
+ "cat": "건설·설비·안전",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업안전보건법 시행규칙」 [서식 33]",
+ "kw": [
+  "유해",
+  "위험작업",
+  "도급승인",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679719&lsiSeq=292611",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345099",
+   "filename": "[ë³ì§ ì 33í¸ìì] ì í´ãìíìì ëê¸ì¹ì¸ ë³ê²½ì ì²­ì(ì°ììì ë³´ê±´ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345097",
+   "filename": "[ë³ì§ ì 33í¸ìì] ì í´ãìíìì ëê¸ì¹ì¸ ë³ê²½ì ì²­ì(ì°ììì ë³´ê±´ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18679719.xlsx",
+   "size": 10025,
+   "filename": "law-18679719.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "위험한 작업을 하도급할 때 노동청 승인을 받는 서식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18679859",
+ "name": "공사 개요서",
+ "cat": "건설·설비·안전",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업안전보건법 시행규칙」 [서식 101]",
+ "kw": [
+  "공사",
+  "개요서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679859&lsiSeq=292611",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345555",
+   "filename": "[ë³ì§ ì 101í¸ìì] ê³µì¬ ê°ìì(ì°ììì ë³´ê±´ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345553",
+   "filename": "[ë³ì§ ì 101í¸ìì] ê³µì¬ ê°ìì(ì°ììì ë³´ê±´ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18679859.xlsx",
+   "size": 7039,
+   "filename": "law-18679859.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "산업안전보건관리비 사용계획과 함께 내는 공사 개요 서식입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-17897271",
+ "name": "재하도급 승낙통보서",
+ "cat": "계약·하도급",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설산업기본법 시행규칙」 [서식 23의2]",
+ "kw": [
+  "재하도급",
+  "승낙통보서",
+  "하도급계약"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17897271&lsiSeq=282375",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097307",
+   "filename": "[ë³ì§ ì 23í¸ì2ìì] ì¬íëê¸ ì¹ëíµë³´ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097305",
+   "filename": "[ë³ì§ ì 23í¸ì2ìì] ì¬íëê¸ ì¹ëíµë³´ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17897271.xlsx",
+   "size": 6358,
+   "filename": "law-17897271.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-17897273",
+ "name": "재하도급 계약통보서",
+ "cat": "계약·하도급",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설산업기본법 시행규칙」 [서식 23의3]",
+ "kw": [
+  "재하도급",
+  "계약통보서",
+  "하도급계약"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17897273&lsiSeq=282375",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097313",
+   "filename": "[ë³ì§ ì 23í¸ì3ìì] ê±´ì¤ê³µì¬ì ì¬íëê¸ ê³ì½íµë³´ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097311",
+   "filename": "[ë³ì§ ì 23í¸ì3ìì] ê±´ì¤ê³µì¬ì ì¬íëê¸ ê³ì½íµë³´ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": false
+},
+{
+ "id": "law-17897281",
+ "name": "하도급계획서 (입찰 시)",
+ "cat": "계약·하도급",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설산업기본법 시행규칙」 [서식 24의4]",
+ "kw": [
+  "하도급계획서",
+  "입찰",
+  "하도급계약"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17897281&lsiSeq=282375",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097337",
+   "filename": "[ë³ì§ ì 24í¸ì4ìì] íëê¸ê³íì(ìì°°ì)(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097335",
+   "filename": "[ë³ì§ ì 24í¸ì4ìì] íëê¸ê³íì(ìì°°ì)(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17897281.xlsx",
+   "size": 6889,
+   "filename": "law-17897281.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18687649",
+ "name": "경쟁입찰참가통지서",
+ "cat": "조달·국가계약",
+ "agency": "재정경제부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [서식 2]",
+ "kw": [
+  "경쟁입찰참가통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687649&lsiSeq=292717",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421413",
+   "filename": "[ë³ì§ ì 2í¸ìì] (ì¼ë°Â¸ ì íÂ¸ ì§ëª)ê²½ììì°°ì°¸ê°íµì§ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421411",
+   "filename": "[ë³ì§ ì 2í¸ìì] (ì¼ë°Â¸ ì íÂ¸ ì§ëª)ê²½ììì°°ì°¸ê°íµì§ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18687649.xlsx",
+   "size": 6464,
+   "filename": "law-18687649.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18687653",
+ "name": "입찰참가신청증",
+ "cat": "조달·국가계약",
+ "agency": "재정경제부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [서식 4]",
+ "kw": [
+  "입찰참가신청증"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687653&lsiSeq=292717",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421425",
+   "filename": "[ë³ì§ ì 4í¸ìì] ìì°°ì°¸ê°ì ì²­ì¦(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421423",
+   "filename": "[ë³ì§ ì 4í¸ìì] ìì°°ì°¸ê°ì ì²­ì¦(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18687653.xlsx",
+   "size": 6316,
+   "filename": "law-18687653.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18687667",
+ "name": "입찰보증금의 계약보증금 대체납부 신청서",
+ "cat": "조달·국가계약",
+ "agency": "재정경제부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [서식 11]",
+ "kw": [
+  "입찰보증금의",
+  "계약보증금",
+  "대체납부",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687667&lsiSeq=292717",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421469",
+   "filename": "[ë³ì§ ì 11í¸ìì] ìì°°ë³´ì¦ê¸ìê³ì½ë³´ì¦ê¸ëì²´ë©ë¶ì ì²­ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421467",
+   "filename": "[ë³ì§ ì 11í¸ìì] ìì°°ë³´ì¦ê¸ìê³ì½ë³´ì¦ê¸ëì²´ë©ë¶ì ì²­ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18687667.xlsx",
+   "size": 6136,
+   "filename": "law-18687667.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "court-1670305572723-144612-hwp",
+ "name": "지급명령신청서 (일반)",
+ "cat": "법원·채권",
+ "agency": "대법원",
+ "source": "대법원 전자민원센터 양식모음",
+ "basis": "대법원 전자민원센터 양식모음 · 민사",
+ "kw": [
+  "지급명령신청서",
+  "일반",
+  "독촉",
+  "독촉장",
+  "지급명령신청"
+ ],
+ "page": "https://www.scourt.go.kr/nm/minwon/doc/ProDocList.work",
+ "pageLabel": "법원 양식모음 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670305572735_144612.pdf&downFile=1670305572735_144612.pdf&seqnum=",
+   "size": 39987,
+   "filename": "1670305572735_144612.pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670305572723_144612.hwp&downFile=1670305572723_144612.hwp&seqnum=",
+   "size": 13824,
+   "filename": "1670305572723_144612.hwp"
+  }
+ ],
+ "type": "court",
+ "note": "빌려준 돈·공사대금을 소송 없이 법원 독촉절차로 받을 때 씁니다.",
+ "xlsxOk": false
+},
+{
+ "id": "court-1670304988643-143628-hwp",
+ "name": "지급명령신청서 표준양식 (대여금)",
+ "cat": "법원·채권",
+ "agency": "대법원",
+ "source": "대법원 전자민원센터 양식모음",
+ "basis": "대법원 전자민원센터 양식모음 · 민사",
+ "kw": [
+  "지급명령신청서",
+  "표준양식",
+  "대여금",
+  "독촉",
+  "독촉장",
+  "지급명령신청"
+ ],
+ "page": "https://www.scourt.go.kr/nm/minwon/doc/ProDocList.work",
+ "pageLabel": "법원 양식모음 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670304988652_143628.pdf&downFile=1670304988652_143628.pdf&seqnum=",
+   "size": 57436,
+   "filename": "1670304988652_143628.pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670304988643_143628.hwp&downFile=1670304988643_143628.hwp&seqnum=",
+   "size": 17408,
+   "filename": "1670304988643_143628.hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/court-1670304988643-143628-hwp.xlsx",
+   "size": 8581,
+   "filename": "court-1670304988643-143628-hwp.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "court",
+ "xlsxOk": true
+},
+{
+ "id": "court-1670305126539-143846-hwp",
+ "name": "지급명령신청서 표준양식 (보증금)",
+ "cat": "법원·채권",
+ "agency": "대법원",
+ "source": "대법원 전자민원센터 양식모음",
+ "basis": "대법원 전자민원센터 양식모음 · 민사",
+ "kw": [
+  "지급명령신청서",
+  "표준양식",
+  "보증금",
+  "독촉",
+  "독촉장",
+  "지급명령신청"
+ ],
+ "page": "https://www.scourt.go.kr/nm/minwon/doc/ProDocList.work",
+ "pageLabel": "법원 양식모음 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670305126546_143846.pdf&downFile=1670305126546_143846.pdf&seqnum=",
+   "size": 57111,
+   "filename": "1670305126546_143846.pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670305126539_143846.hwp&downFile=1670305126539_143846.hwp&seqnum=",
+   "size": 16896,
+   "filename": "1670305126539_143846.hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/court-1670305126539-143846-hwp.xlsx",
+   "size": 8551,
+   "filename": "court-1670305126539-143846-hwp.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "court",
+ "xlsxOk": true
+},
+{
+ "id": "court-1670304837871-143357-hwp",
+ "name": "지급명령신청서 표준양식 (구상금)",
+ "cat": "법원·채권",
+ "agency": "대법원",
+ "source": "대법원 전자민원센터 양식모음",
+ "basis": "대법원 전자민원센터 양식모음 · 민사",
+ "kw": [
+  "지급명령신청서",
+  "표준양식",
+  "구상금",
+  "독촉",
+  "독촉장",
+  "지급명령신청"
+ ],
+ "page": "https://www.scourt.go.kr/nm/minwon/doc/ProDocList.work",
+ "pageLabel": "법원 양식모음 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670304837878_143357.pdf&downFile=1670304837878_143357.pdf&seqnum=",
+   "size": 55966,
+   "filename": "1670304837878_143357.pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670304837871_143357.hwp&downFile=1670304837871_143357.hwp&seqnum=",
+   "size": 16896,
+   "filename": "1670304837871_143357.hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/court-1670304837871-143357-hwp.xlsx",
+   "size": 8414,
+   "filename": "court-1670304837871-143357-hwp.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "court",
+ "xlsxOk": true
+},
+{
+ "id": "court-1791192466379-182746-hwp",
+ "name": "민사 소장",
+ "cat": "법원·채권",
+ "agency": "대법원",
+ "source": "대법원 전자민원센터 양식모음",
+ "basis": "대법원 전자민원센터 양식모음 · 민사",
+ "kw": [
+  "민사",
+  "소장",
+  "민사소송",
+  "소송"
+ ],
+ "page": "https://www.scourt.go.kr/nm/minwon/doc/ProDocList.work",
+ "pageLabel": "법원 양식모음 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791192466391_182746.pdf&downFile=1791192466391_182746.pdf&seqnum=",
+   "size": 90436,
+   "filename": "1791192466391_182746.pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791192466379_182746.hwp&downFile=1791192466379_182746.hwp&seqnum=",
+   "size": 17408,
+   "filename": "1791192466379_182746.hwp"
+  }
+ ],
+ "type": "court",
+ "note": "민사소송을 시작할 때 법원에 내는 기본 서류입니다.",
+ "xlsxOk": false
+},
+{
+ "id": "court-1759283292109-104812-hwp",
+ "name": "주택임차권등기명령 신청서",
+ "cat": "법원·채권",
+ "agency": "대법원",
+ "source": "대법원 전자민원센터 양식모음",
+ "basis": "대법원 전자민원센터 양식모음 · 신청",
+ "kw": [
+  "주택임차권등기명령",
+  "신청서"
+ ],
+ "page": "https://www.scourt.go.kr/nm/minwon/doc/ProDocList.work",
+ "pageLabel": "법원 양식모음 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1759283292133_104812.pdf&downFile=1759283292133_104812.pdf&seqnum=",
+   "size": 100903,
+   "filename": "1759283292133_104812.pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1759283292109_104812.hwp&downFile=1759283292109_104812.hwp&seqnum=",
+   "size": 17408,
+   "filename": "1759283292109_104812.hwp"
+  }
+ ],
+ "type": "court",
+ "note": "보증금을 못 받고 이사해야 할 때 임차권을 등기로 남기는 신청서입니다.",
+ "xlsxOk": false
+},
+{
+ "id": "court-1791192544149-182904-hwp",
+ "name": "민사 조정신청서",
+ "cat": "법원·채권",
+ "agency": "대법원",
+ "source": "대법원 전자민원센터 양식모음",
+ "basis": "대법원 전자민원센터 양식모음 · 민사",
+ "kw": [
+  "민사",
+  "조정신청서"
+ ],
+ "page": "https://www.scourt.go.kr/nm/minwon/doc/ProDocList.work",
+ "pageLabel": "법원 양식모음 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791192544166_182904.pdf&downFile=1791192544166_182904.pdf&seqnum=",
+   "size": 74738,
+   "filename": "1791192544166_182904.pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791192544149_182904.hwp&downFile=1791192544149_182904.hwp&seqnum=",
+   "size": 15872,
+   "filename": "1791192544149_182904.hwp"
+  }
+ ],
+ "type": "court",
+ "note": "소송 전에 조정으로 합의를 시도할 때 냅니다(인지대 부담이 적습니다).",
+ "xlsxOk": false
+},
+{
+ "id": "court-1670407132199-185852-hwp",
+ "name": "제소전 화해신청서",
+ "cat": "법원·채권",
+ "agency": "대법원",
+ "source": "대법원 전자민원센터 양식모음",
+ "basis": "대법원 전자민원센터 양식모음 · 민사",
+ "kw": [
+  "제소전",
+  "화해신청서"
+ ],
+ "page": "https://www.scourt.go.kr/nm/minwon/doc/ProDocList.work",
+ "pageLabel": "법원 양식모음 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670407132199_185852.hwp&downFile=1670407132199_185852.hwp&seqnum=",
+   "size": 16384,
+   "filename": "1670407132199_185852.hwp"
+  }
+ ],
+ "type": "court",
+ "xlsxOk": false
+},
+{
+ "id": "court-1769937396096-181636-hwp",
+ "name": "채권압류 및 추심명령 신청서",
+ "cat": "법원·채권",
+ "agency": "대법원",
+ "source": "대법원 전자민원센터 양식모음",
+ "basis": "대법원 전자민원센터 양식모음 · 민사집행",
+ "kw": [
+  "채권압류",
+  "추심명령",
+  "신청서"
+ ],
+ "page": "https://www.scourt.go.kr/nm/minwon/doc/ProDocList.work",
+ "pageLabel": "법원 양식모음 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1769937396096_181636.hwp&downFile=1769937396096_181636.hwp&seqnum=",
+   "size": 25088,
+   "filename": "1769937396096_181636.hwp"
+  }
+ ],
+ "type": "court",
+ "note": "판결·지급명령을 받은 뒤 상대 계좌·급여를 압류할 때 씁니다.",
+ "xlsxOk": false
+},
+{
+ "id": "court-1733727123493-155203-hwp",
+ "name": "부동산가압류 신청서",
+ "cat": "법원·채권",
+ "agency": "대법원",
+ "source": "대법원 전자민원센터 양식모음",
+ "basis": "대법원 전자민원센터 양식모음 · 신청",
+ "kw": [
+  "부동산가압류",
+  "신청서"
+ ],
+ "page": "https://www.scourt.go.kr/nm/minwon/doc/ProDocList.work",
+ "pageLabel": "법원 양식모음 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1733727123493_155203.hwp&downFile=1733727123493_155203.hwp&seqnum=",
+   "size": 14848,
+   "filename": "1733727123493_155203.hwp"
+  }
+ ],
+ "type": "court",
+ "note": "상대가 재산을 처분하기 전에 묶어 두고 싶을 때 냅니다.",
+ "xlsxOk": false
+},
+{
+ "id": "court-1670395686734-154806-hwp",
+ "name": "권리신고 및 배당요구 신청서 (주택임대차)",
+ "cat": "법원·채권",
+ "agency": "대법원",
+ "source": "대법원 전자민원센터 양식모음",
+ "basis": "대법원 전자민원센터 양식모음 · 민사집행",
+ "kw": [
+  "권리신고",
+  "배당요구",
+  "신청서",
+  "주택임대차",
+  "전세",
+  "월세",
+  "임대"
+ ],
+ "page": "https://www.scourt.go.kr/nm/minwon/doc/ProDocList.work",
+ "pageLabel": "법원 양식모음 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670395686734_154806.hwp&downFile=1670395686734_154806.hwp&seqnum=",
+   "size": 15360,
+   "filename": "1670395686734_154806.hwp"
+  }
+ ],
+ "type": "court",
+ "note": "집이 경매로 넘어갔을 때 보증금을 배당받기 위해 냅니다.",
+ "xlsxOk": false
+},
+{
+ "id": "court-1671438179522-172259-hwp",
+ "name": "집행문부여·송달증명·확정증명 신청서",
+ "cat": "법원·채권",
+ "agency": "대법원",
+ "source": "대법원 전자민원센터 양식모음",
+ "basis": "대법원 전자민원센터 양식모음 · 민사",
+ "kw": [
+  "집행문부여",
+  "송달증명",
+  "확정증명",
+  "신청서"
+ ],
+ "page": "https://www.scourt.go.kr/nm/minwon/doc/ProDocList.work",
+ "pageLabel": "법원 양식모음 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1671438179522_172259.hwp&downFile=1671438179522_172259.hwp&seqnum=",
+   "size": 15360,
+   "filename": "1671438179522_172259.hwp"
+  }
+ ],
+ "type": "court",
+ "xlsxOk": false
+},
+{
+ "id": "law-18105537",
+ "name": "전입신고서 (세대 일부 이동·위임용)",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주민등록법 시행령」 [서식 15의2]",
+ "kw": [
+  "전입신고서",
+  "세대",
+  "일부",
+  "이동",
+  "위임용",
+  "전입신고"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105537&lsiSeq=285733",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702297",
+   "filename": "[ë³ì§ ì 15í¸ì2ìì] ì ì(ì¸ë ì¼ë¶ ì´ëÂ¸ í¸ìÂ¸ í©ê°Â¸ ììì©)Â¸ ì¬ë±ë¡ì ê³ ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702295",
+   "filename": "[ë³ì§ ì 15í¸ì2ìì] ì ì(ì¸ë ì¼ë¶ ì´ëÂ¸ í¸ìÂ¸ í©ê°Â¸ ììì©)Â¸ ì¬ë±ë¡ì ê³ ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18105537.xlsx",
+   "size": 14150,
+   "filename": "law-18105537.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18105519",
+ "name": "주민등록신고서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주민등록법 시행령」 [서식 10]",
+ "kw": [
+  "주민등록신고서",
+  "등본",
+  "초본"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105519&lsiSeq=285733",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702229",
+   "filename": "[ë³ì§ ì 10í¸ìì] ì£¼ë¯¼ë±ë¡ì ê³ ì(ê±°ì£¼ìì© ë° ìì£¼ê·êµ­ìì©)(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702227",
+   "filename": "[ë³ì§ ì 10í¸ìì] ì£¼ë¯¼ë±ë¡ì ê³ ì(ê±°ì£¼ìì© ë° ìì£¼ê·êµ­ìì©)(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": false
+},
+{
+ "id": "law-18105587",
+ "name": "주민등록증 발급 신청서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주민등록법 시행령」 [서식 30]",
+ "kw": [
+  "주민등록증",
+  "발급",
+  "신청서",
+  "등본",
+  "초본"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105587&lsiSeq=285733",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702457",
+   "filename": "[ë³ì§ ì 30í¸ìì] ì£¼ë¯¼ë±ë¡ì¦ ë°ê¸ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702455",
+   "filename": "[ë³ì§ ì 30í¸ìì] ì£¼ë¯¼ë±ë¡ì¦ ë°ê¸ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18105587.xlsx",
+   "size": 13503,
+   "filename": "law-18105587.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18105593",
+ "name": "주민등록증 재발급 신청서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주민등록법 시행령」 [서식 32]",
+ "kw": [
+  "주민등록증",
+  "재발급",
+  "신청서",
+  "등본",
+  "초본"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105593&lsiSeq=285733",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702477",
+   "filename": "[ë³ì§ ì 32í¸ìì] ì£¼ë¯¼ë±ë¡ì¦ ì¬ë°ê¸ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702475",
+   "filename": "[ë³ì§ ì 32í¸ìì] ì£¼ë¯¼ë±ë¡ì¦ ì¬ë°ê¸ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18105593.xlsx",
+   "size": 12795,
+   "filename": "law-18105593.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18105599",
+ "name": "주민등록증 분실신고서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주민등록법 시행령」 [서식 34]",
+ "kw": [
+  "주민등록증",
+  "분실신고서",
+  "등본",
+  "초본"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105599&lsiSeq=285733",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702497",
+   "filename": "[ë³ì§ ì 34í¸ìì] [(ì£¼ë¯¼ë±ë¡ì¦Â¸ ëª¨ë°ì¼ ì£¼ë¯¼ë±ë¡ì¦)ë¶ì¤ì ê³ ìÂ¸ ë¶ì¤ì ê³  ì² í ì ì²­ì](ì£¼ë¯¼ë±ë¡ë² ìíë ¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702495",
+   "filename": "[ë³ì§ ì 34í¸ìì] [(ì£¼ë¯¼ë±ë¡ì¦Â¸ ëª¨ë°ì¼ ì£¼ë¯¼ë±ë¡ì¦)ë¶ì¤ì ê³ ìÂ¸ ë¶ì¤ì ê³  ì² í ì ì²­ì](ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18105599.xlsx",
+   "size": 7620,
+   "filename": "law-18105599.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18105591",
+ "name": "모바일 주민등록증 발급·재발급 신청서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주민등록법 시행령」 [서식 31의2]",
+ "kw": [
+  "모바일",
+  "주민등록증",
+  "발급",
+  "재발급",
+  "신청서",
+  "등본",
+  "초본"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105591&lsiSeq=285733",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702471",
+   "filename": "[ë³ì§ ì 31í¸ì2ìì] ëª¨ë°ì¼ ì£¼ë¯¼ë±ë¡ì¦ (ë°ê¸Â¸ ì¬ë°ê¸) ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702469",
+   "filename": "[ë³ì§ ì 31í¸ì2ìì] ëª¨ë°ì¼ ì£¼ë¯¼ë±ë¡ì¦ (ë°ê¸Â¸ ì¬ë°ê¸) ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18105591.xlsx",
+   "size": 9244,
+   "filename": "law-18105591.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18503949",
+ "name": "주민등록번호 변경신청서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주민등록법 시행규칙」 [서식 1의2]",
+ "kw": [
+  "주민등록번호",
+  "변경신청서",
+  "등본",
+  "초본"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18503949&lsiSeq=285757",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927439",
+   "filename": "[ë³ì§ ì 1í¸ì2ìì] ì£¼ë¯¼ë±ë¡ë²í¸ ë³ê²½ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927437",
+   "filename": "[ë³ì§ ì 1í¸ì2ìì] ì£¼ë¯¼ë±ë¡ë²í¸ ë³ê²½ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18503949.xlsx",
+   "size": 11756,
+   "filename": "law-18503949.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18504019",
+ "name": "전입세대확인서 열람·교부 신청서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주민등록법 시행규칙」 [서식 15]",
+ "kw": [
+  "전입세대확인서",
+  "열람",
+  "교부",
+  "신청서",
+  "전입신고"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18504019&lsiSeq=285757",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927673",
+   "filename": "[ë³ì§ ì 15í¸ìì] ì ìì¸ëíì¸ì ì´ë ëë êµë¶ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927671",
+   "filename": "[ë³ì§ ì 15í¸ìì] ì ìì¸ëíì¸ì ì´ë ëë êµë¶ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18504019.xlsx",
+   "size": 11858,
+   "filename": "law-18504019.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18503999",
+ "name": "주민등록표 등·초본 교부 신청서 (위임용)",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주민등록법 시행규칙」 [서식 9]",
+ "kw": [
+  "주민등록표",
+  "초본",
+  "교부",
+  "신청서",
+  "위임용",
+  "등본"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18503999&lsiSeq=285757",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927603",
+   "filename": "[ë³ì§ ì 9í¸ìì] ì£¼ë¯¼ë±ë¡í ì´ë ëë ë±ãì´ë³¸ êµë¶ ì ì²­ì (ììì©)(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927601",
+   "filename": "[ë³ì§ ì 9í¸ìì] ì£¼ë¯¼ë±ë¡í ì´ë ëë ë±ãì´ë³¸ êµë¶ ì ì²­ì (ììì©)(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18503999.xlsx",
+   "size": 13023,
+   "filename": "law-18503999.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "가족·직원 대신 등본을 떼러 갈 때 쓰는 위임용 신청서입니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-18504003",
+ "name": "채권·채무 관계자의 주민등록표 초본 열람 신청서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주민등록법 시행규칙」 [서식 11]",
+ "kw": [
+  "채권",
+  "채무",
+  "관계자의",
+  "주민등록표",
+  "초본",
+  "열람",
+  "신청서",
+  "등본"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18504003&lsiSeq=285757",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927619",
+   "filename": "[ë³ì§ ì 11í¸ìì] ì±ê¶ãì±ë¬´ ê´ê³ìì ì£¼ë¯¼ë±ë¡í ì´ë³¸ ì´ë ëë êµë¶ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927617",
+   "filename": "[ë³ì§ ì 11í¸ìì] ì±ê¶ãì±ë¬´ ê´ê³ìì ì£¼ë¯¼ë±ë¡í ì´ë³¸ ì´ë ëë êµë¶ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18504003.xlsx",
+   "size": 10926,
+   "filename": "law-18504003.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-16765597",
+ "name": "인감(변경)신고서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「인감증명법 시행령」 [서식 9]",
+ "kw": [
+  "인감",
+  "변경",
+  "신고서",
+  "인감증명",
+  "인감도장"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16765597&lsiSeq=266801",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805871",
+   "filename": "[ë³ì§ ì 9í¸ìì] ì¸ê°(ë³ê²½)ì ê³ ì(ìë©´ì ê³ ì©)(ì¸ê°ì¦ëªë² ìíë ¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805869",
+   "filename": "[ë³ì§ ì 9í¸ìì] ì¸ê°(ë³ê²½)ì ê³ ì(ìë©´ì ê³ ì©)(ì¸ê°ì¦ëªë² ìíë ¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-16765597.xlsx",
+   "size": 10910,
+   "filename": "law-16765597.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "note": "인감도장을 새로 신고하거나 바꿀 때 주민센터에 냅니다.",
+ "xlsxOk": true
+},
+{
+ "id": "law-16765615",
+ "name": "인감증명서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「인감증명법 시행령」 [서식 14]",
+ "kw": [
+  "인감증명서",
+  "인감증명",
+  "인감도장"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16765615&lsiSeq=266801",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805939",
+   "filename": "[ë³ì§ ì 14í¸ìì] ì¸ê°ì¦ëªì(ì¸ê°ì¦ëªë² ìíë ¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805937",
+   "filename": "[ë³ì§ ì 14í¸ìì] ì¸ê°ì¦ëªì(ì¸ê°ì¦ëªë² ìíë ¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-16765615.xlsx",
+   "size": 8782,
+   "filename": "law-16765615.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-16765623",
+ "name": "인감보호 신청·해지신청서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「인감증명법 시행령」 [서식 15의3]",
+ "kw": [
+  "인감보호",
+  "신청",
+  "해지신청서",
+  "인감증명",
+  "인감도장"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16765623&lsiSeq=266801",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805963",
+   "filename": "[ë³ì§ ì 15í¸ì3ìì] ì¸ê°ë³´í¸ ì ì²­Â¸ ì¸ê°ë³´í¸ í´ì§ì ì²­(ì¸ê°ì¦ëªë² ìíë ¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805961",
+   "filename": "[ë³ì§ ì 15í¸ì3ìì] ì¸ê°ë³´í¸ ì ì²­Â¸ ì¸ê°ë³´í¸ í´ì§ì ì²­(ì¸ê°ì¦ëªë² ìíë ¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-16765623.xlsx",
+   "size": 10418,
+   "filename": "law-16765623.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18173943",
+ "name": "여권 분실 신고서",
+ "cat": "민원·증명",
+ "agency": "외교부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「여권법 시행규칙」 [서식 2]",
+ "kw": [
+  "여권",
+  "분실",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18173943&lsiSeq=286665",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628879",
+   "filename": "[ë³ì§ ì 2í¸ìì] ì¬ê¶ ë¶ì¤ ì ê³ ì(ì¬ê¶ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628877",
+   "filename": "[ë³ì§ ì 2í¸ìì] ì¬ê¶ ë¶ì¤ ì ê³ ì(ì¬ê¶ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18173943.xlsx",
+   "size": 11487,
+   "filename": "law-18173943.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18173951",
+ "name": "여권 기재사항변경 신청서",
+ "cat": "민원·증명",
+ "agency": "외교부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「여권법 시행규칙」 [서식 5]",
+ "kw": [
+  "여권",
+  "기재사항변경",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18173951&lsiSeq=286665",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628905",
+   "filename": "[ë³ì§ ì 5í¸ìì] ì¬ê¶ ê¸°ì¬ì¬í­ë³ê²½ ì ì²­ì(ì¬ê¶ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628903",
+   "filename": "[ë³ì§ ì 5í¸ìì] ì¬ê¶ ê¸°ì¬ì¬í­ë³ê²½ ì ì²­ì(ì¬ê¶ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18173951.xlsx",
+   "size": 7678,
+   "filename": "law-18173951.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "law-18173947",
+ "name": "여권 사실증명 신청서",
+ "cat": "민원·증명",
+ "agency": "외교부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「여권법 시행규칙」 [서식 4]",
+ "kw": [
+  "여권",
+  "사실증명",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18173947&lsiSeq=286665",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628893",
+   "filename": "[ë³ì§ ì 4í¸ìì] ì¬ê¶ ì¬ì¤ì¦ëª ì ì²­ì(ì¬ê¶ë² ìíê·ì¹).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628891",
+   "filename": "[ë³ì§ ì 4í¸ìì] ì¬ê¶ ì¬ì¤ì¦ëª ì ì²­ì(ì¬ê¶ë² ìíê·ì¹).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18173947.xlsx",
+   "size": 6769,
+   "filename": "law-18173947.xlsx",
+   "label": "XLSX(참고)"
+  }
+ ],
+ "type": "law",
+ "xlsxOk": true
+},
+{
+ "id": "free-quote",
+ "name": "견적서",
+ "cat": "자유 양식",
+ "agency": "서식왕 자체 양식",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 통용 양식",
+ "kw": [
+  "견적서",
+  "견적",
+  "공사견적",
+  "설비견적",
+  "자재비",
+  "노무비",
+  "견적서양식",
+  "quotation"
+ ],
+ "note": "기본형과 상세형(자재비·노무비·경비 구분) 중에서 고르세요. 수량×단가와 합계가 수식으로 자동 계산됩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/견적서-기본형.xlsx",
+   "size": 7905,
+   "filename": "견적서-기본형.xlsx",
+   "label": "기본형"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/견적서-상세형.xlsx",
+   "size": 8408,
+   "filename": "견적서-상세형.xlsx",
+   "label": "상세형"
+  }
+ ],
+ "type": "free"
+},
+{
+ "id": "free-statement",
+ "name": "거래명세표",
+ "cat": "자유 양식",
+ "agency": "서식왕 자체 양식",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 통용 양식",
+ "kw": [
+  "거래명세표",
+  "거래명세서",
+  "명세표",
+  "명세서",
+  "거래내역",
+  "품목명세",
+  "납품명세"
+ ],
+ "note": "품목별 수량·단가·세액과 합계금액을 자동 계산합니다. 인수자·영수란 포함.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/거래명세표.xlsx",
+   "size": 7442,
+   "filename": "거래명세표.xlsx",
+   "label": "XLSX"
+  }
+ ],
+ "type": "free"
+},
+{
+ "id": "free-content-cert",
+ "name": "내용증명",
+ "cat": "자유 양식",
+ "agency": "서식왕 자체 양식",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 통용 양식",
+ "kw": [
+  "내용증명",
+  "내용증명서",
+  "증명우편",
+  "최고서",
+  "통지서",
+  "내용증명우편"
+ ],
+ "note": "수신인·발신인·제목·내용·발신일 구성. 우체국 내용증명 우편 요령을 함께 적었습니다.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/내용증명.docx",
+   "size": 38684,
+   "filename": "내용증명.docx",
+   "label": "DOCX"
+  }
+ ],
+ "type": "free"
+},
+{
+ "id": "free-attorney",
+ "name": "위임장",
+ "cat": "자유 양식",
+ "agency": "서식왕 자체 양식",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 통용 양식",
+ "kw": [
+  "위임장",
+  "위임",
+  "대리인",
+  "수임인",
+  "위임인",
+  "대리권",
+  "위임사항"
+ ],
+ "note": "위임인·수임인·위임사항·위임기간. 금융기관·관공서는 자체 서식을 요구할 수 있습니다.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/위임장.docx",
+   "size": 38854,
+   "filename": "위임장.docx",
+   "label": "DOCX"
+  }
+ ],
+ "type": "free"
+},
+{
+ "id": "free-employment-cert",
+ "name": "재직증명서",
+ "cat": "자유 양식",
+ "agency": "서식왕 자체 양식",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 통용 양식",
+ "kw": [
+  "재직증명서",
+  "재직증명",
+  "재직확인",
+  "경력증명",
+  "직장증명",
+  "재직증명원"
+ ],
+ "note": "성명·소속·직위·입사일·담당업무·용도. 회사 직인과 대표자 서명란 포함.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/재직증명서.docx",
+   "size": 38639,
+   "filename": "재직증명서.docx",
+   "label": "DOCX"
+  }
+ ],
+ "type": "free"
+},
+{
+ "id": "free-resignation",
+ "name": "사직서",
+ "cat": "자유 양식",
+ "agency": "서식왕 자체 양식",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 통용 양식",
+ "kw": [
+  "사직서",
+  "사직",
+  "사표",
+  "퇴사",
+  "퇴직",
+  "의원서",
+  "사직원"
+ ],
+ "note": "소속·직위·사직예정일·사유. 인수인계 문구를 기본으로 넣었습니다.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/사직서.docx",
+   "size": 38804,
+   "filename": "사직서.docx",
+   "label": "DOCX"
+  }
+ ],
+ "type": "free"
+},
+{
+ "id": "free-biz-plan",
+ "name": "사업계획서 개요",
+ "cat": "자유 양식",
+ "agency": "서식왕 자체 양식",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 통용 양식",
+ "kw": [
+  "사업계획서",
+  "사업계획",
+  "창업계획서",
+  "사업개요",
+  "계획서",
+  "사업계획서양식",
+  "창업"
+ ],
+ "note": "사업개요부터 위험요인까지 9개 목차와 자금계획·추진일정 표. 지원사업·대출 심사는 기관 서식을 따로 확인하세요.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/사업계획서-개요.docx",
+   "size": 39816,
+   "filename": "사업계획서-개요.docx",
+   "label": "DOCX"
+  }
+ ],
+ "type": "free"
+},
+{
+ "id": "free-loan",
+ "name": "차용증",
+ "cat": "자유 양식",
+ "agency": "서식왕 자체 양식",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 통용 양식",
+ "kw": [
+  "차용증",
+  "차용증서",
+  "금전소비대차",
+  "차입",
+  "대여",
+  "돈빌리기",
+  "보증인"
+ ],
+ "note": "금액·변제기일·이자·특약과 보증인란. 금액이 크면 공증을 함께 알아보세요.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/차용증.docx",
+   "size": 38840,
+   "filename": "차용증.docx",
+   "label": "DOCX"
+  }
+ ],
+ "type": "free"
+}
 ];
