@@ -6,6 +6,9 @@
   var CATS = window.DOCUHUB_CATEGORIES || ['전체'];
   var VERIFIED = window.DOCUHUB_VERIFIED || '';
 
+  // 요청 보내기 엔드포인트 (회원가입 없는 폼 백엔드). 주소 교체는 이 한 곳만 고치면 됩니다.
+  var REQUEST_ENDPOINT = 'https://formsubmit.co/ajax/kiyoung762@gmail.com';
+
   // 카테고리별 색 (칩·배지·카드 테두리에 함께 사용)
   var THEME = {
     '전체':            { fg: '#7a4d00', bg: '#fff1cf', bd: '#ffd37a', solid: '#ffb200' },
@@ -211,44 +214,95 @@
       (fmt.size ? '<span style="opacity:.72" class="font-bold">' + kb(fmt.size) + '</span>' : '') + '</a>';
   }
 
-  var REQUEST_MAIL = 'kiyoung762@gmail.com';
+  // ---------- 수정·엑셀판 요청 시트 (앱 안에서 바로 보냅니다) ----------
+  var REQ = { open: false, form: null, kind: 'free' };
 
-  function mailtoLink(subject, bodyLines, label, icon, tone) {
-    var body = bodyLines.join('\n');
-    var style = tone === 'excel'
+  function requestKindLabel(kind) {
+    return kind === 'excel' ? '엑셀판 요청' : '양식 수정 요청';
+  }
+
+  function openRequest(id, kind) {
+    var f = idOf(id);
+    if (!f) return;
+    REQ.open = true;
+    REQ.form = f;
+    REQ.kind = kind || (f.type === 'free' ? 'free' : 'excel');
+    $('req-title').textContent = requestKindLabel(REQ.kind);
+    $('req-name').value = f.name;
+    $('req-basis').textContent = f.basis || '';
+    $('req-body').value = '';
+    $('req-status').classList.add('hidden');
+    $('req-submit').disabled = false;
+    $('req-submit').textContent = '보내기';
+    $('request-modal').classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+    setTimeout(function () { $('req-body').focus(); }, 60);
+  }
+  window.openRequest = openRequest;
+
+  function closeRequest() {
+    REQ.open = false;
+    $('request-modal').classList.add('hidden');
+    document.body.style.overflow = '';
+  }
+  window.closeRequest = closeRequest;
+
+  function submitRequest() {
+    var f = REQ.form;
+    var body = $('req-body').value.trim();
+    var status = $('req-status');
+    if (!f) return;
+    if (body.length < 2) {
+      status.textContent = '어떤 부분을 바꾸고 싶은지 한 줄만 적어 주세요.';
+      status.className = 'req-status req-warn';
+      status.classList.remove('hidden');
+      $('req-body').focus();
+      return;
+    }
+    var payload = {
+      '서식명': f.name,
+      '요청내용': body,
+      '_subject': '[서식왕] ' + requestKindLabel(REQ.kind) + ' - ' + f.name,
+      '_template': 'table',
+      '_captcha': 'false'
+    };
+    $('req-submit').disabled = true;
+    $('req-submit').textContent = '보내는 중…';
+    status.classList.add('hidden');
+    fetch(REQUEST_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(payload)
+    }).then(function (r) { return r.json().catch(function () { return {}; }); })
+      .then(function (res) {
+        var ok = res && (res.success === 'true' || res.success === true || res.message);
+        if (!ok) throw new Error('전송 실패');
+        status.innerHTML = '<i class="fa-solid fa-circle-check mr-1"></i>요청이 서식왕 팀에게 전달됐어요. 반영되면 앱에서 알려 드릴게요.';
+        status.className = 'req-status req-ok';
+        status.classList.remove('hidden');
+        $('req-body').value = '';
+        $('req-submit').textContent = '보냈어요';
+      })
+      .catch(function () {
+        status.innerHTML = '지금은 전송이 안 됐어요. 잠시 뒤 다시 눌러 주세요.';
+        status.className = 'req-status req-warn';
+        status.classList.remove('hidden');
+        $('req-submit').disabled = false;
+        $('req-submit').textContent = '다시 보내기';
+      });
+  }
+  window.submitRequest = submitRequest;
+
+  function requestBtn(f, kind) {
+    var excel = kind === 'excel';
+    var label = excel ? '엑셀판 요청' : '이 양식 다시 만들기 요청';
+    var icon = excel ? 'fa-file-excel' : 'fa-pen-to-square';
+    var style = excel
       ? 'background:#fff7e3;border-color:#ffd37a;color:#8a5a00'
       : 'background:#fff5ee;border-color:#ffc0ad;color:#b3401c';
-    return '<a href="mailto:' + REQUEST_MAIL +
-      '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body) + '"' +
-      ' style="' + style + '" class="w-full inline-flex items-center justify-center gap-1.5 px-2.5 py-2 rounded-xl border-2 text-[11px] font-extrabold transition hover:brightness-[.98]"' +
-      ' title="메일로 적어 보내면 다음 업데이트에 반영합니다">' +
-      '<i class="fa-solid ' + icon + ' text-[10px]"></i>' + escapeHtml(label) + '</a>';
-  }
-
-  function excelRequestBtn(f) {
-    return mailtoLink('[서식왕] 엑셀판 요청 - ' + f.name, [
-      '이 서식을 엑셀(XLSX)로도 쓸 수 있게 해 주세요.',
-      '',
-      '· 서식명: ' + f.name,
-      '· 근거: ' + (f.basis || ''),
-      '· 원본 페이지: ' + (f.page || ''),
-      '· 쓰려는 상황:',
-      '  - '
-    ], '엑셀판 요청', 'fa-file-excel', 'excel');
-  }
-
-  function freeRequestBtn(f) {
-    var files = (f.formats || []).map(function (x) { return x.filename || x.url; }).join(', ');
-    return mailtoLink('[서식왕] 양식 수정 요청 - ' + f.name, [
-      '어떤 부분을 어떻게 바꾸면 좋을지 적어 주세요.',
-      '',
-      '· 서식명: ' + f.name,
-      '· 받은 파일: ' + files,
-      '· 바꾸고 싶은 점:',
-      '  - ',
-      '· 새로 필요한 칸이나 항목:',
-      '  - '
-    ], '이 양식 다시 만들기 요청', 'fa-pen-to-square', 'free');
+    return '<button type="button" onclick="openRequest(\'' + escapeHtml(f.id) + '\', \'' + (excel ? 'excel' : 'free') + '\')"' +
+      ' style="' + style + '" class="w-full inline-flex items-center justify-center gap-1.5 px-2.5 py-2 rounded-xl border-2 text-[11px] font-extrabold transition hover:brightness-[.98] active:scale-[.99]">' +
+      '<i class="fa-solid ' + icon + ' text-[10px]"></i>' + label + '</button>';
   }
 
   function card(f) {
@@ -282,9 +336,9 @@
       (f.note ? '<p class="text-[11.5px] text-[#6b5a45] leading-snug clamp-2">' + escapeHtml(f.note) + '</p>' : '') +
       '<div class="mt-auto pt-2 flex flex-wrap items-center gap-1.5">' + (formats + pageBtn) + '</div>' +
       (hasHwp && !hasXlsx ? '<p class="text-[10.5px] text-[#a6926f]">엑셀판은 아직 없어요 · 필요하면 요청해 주세요</p>' : '') +
-      (hasHwp && !hasXlsx ? '<div>' + excelRequestBtn(f) + '</div>' : '') +
+      (hasHwp && !hasXlsx ? '<div>' + requestBtn(f, 'excel') + '</div>' : '') +
       (hasXlsx && !isFree ? '<p class="text-[10.5px] text-[#a6926f]">엑셀판은 편집 편의용 참고본이에요 (제출은 HWP·PDF)</p>' : '') +
-      (isFree ? '<div class="pt-1">' + freeRequestBtn(f) + '</div>' : '') +
+      (isFree ? '<div class="pt-1">' + requestBtn(f, 'free') + '</div>' : '') +
       '</article>';
   }
 
@@ -450,7 +504,7 @@
       if (e.key === 'Escape') window.clearSearch();
     });
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') closeInfo();
+      if (e.key === 'Escape') { closeInfo(); closeRequest(); }
     });
   }
 

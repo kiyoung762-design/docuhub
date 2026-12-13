@@ -105,6 +105,9 @@
     .badge-cat { letter-spacing: -.01em; }
     a { -webkit-tap-highlight-color: transparent; }
     .gold-rule { background: linear-gradient(90deg, #ffd37a, #ffb200 40%, #ffe7b3); }
+    .req-status { font-size: 12px; font-weight: 800; border-radius: 14px; padding: 10px 12px; line-height: 1.45; }
+    .req-ok { background: #e8faf6; color: #0b7a6e; border: 1.5px solid #a9e8dc; }
+    .req-warn { background: #fff5ee; color: #b3401c; border: 1.5px solid #ffc0ad; }
     @media print {
       header, .no-print { display: none !important; }
       body { background: #fff; }
@@ -308,7 +311,7 @@
         <div class="rounded-2xl bg-[#fff5ee] border-2 border-[#ffc0ad] p-3.5">
           <p class="font-black text-[#b3401c] text-[13px]">자유 양식 8종(파일 9개)은 서식왕이 직접 만들었습니다.</p>
           <p class="mt-1 text-[#a3452a]">견적서(기본형·상세형)·거래명세표·내용증명·위임장·재직증명서·사직서·사업계획서 개요·차용증 — 엑셀·워드로 열어 바로 고칠 수 있는 <strong>참고용 통용 양식</strong>입니다. 법정 서식이 아니므로, 제출처가 정한 서식이 있으면 그것을 먼저 쓰세요.</p>
-          <p class="mt-1.5 text-[#a3452a]/85 text-[12px]">양식을 고쳐야 하면 카드의 <strong>‘이 양식 다시 만들기 요청’</strong> 버튼으로 메일을 보내 주세요. 다음 업데이트에 반영합니다.</p>
+          <p class="mt-1.5 text-[#a3452a]/85 text-[12px]">양식을 고쳐야 하면 카드의 <strong>‘이 양식 다시 만들기 요청’</strong> 버튼을 눌러 요청을 남겨 주세요. 다음 업데이트에 반영합니다.</p>
         </div>
         <div>
           <p class="font-bold text-[#241c14] mb-1.5">쓰는 방법</p>
@@ -338,6 +341,32 @@
       </div>
       <div class="px-5 py-3 border-t border-[#ffe9c7] bg-[#fffdf8] shrink-0">
         <button type="button" onclick="closeInfo()" class="w-full py-2.5 rounded-full btn-gold text-xs font-black">확인</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ===================== 요청 시트 (수정·엑셀판) ===================== -->
+  <div id="request-modal" class="hidden fixed inset-0 z-50 bg-[#2a2118]/55 modal-backdrop flex items-end sm:items-center justify-center p-0 sm:p-4" onclick="if(event.target===this)closeRequest()">
+    <div class="bg-white w-full sm:max-w-md rounded-t-[26px] sm:rounded-[26px] shadow-2xl border-2 border-[#ffd37a] flex flex-col overflow-hidden">
+      <div class="px-5 py-3.5 border-b border-[#ffe9c7] flex items-center justify-between bg-[#fffdf8]">
+        <h3 class="text-sm font-black text-[#241c14] flex items-center gap-2"><i class="fa-solid fa-crown text-[#ffb200] text-xs"></i><span id="req-title">양식 수정 요청</span></h3>
+        <button type="button" onclick="closeRequest()" class="p-1.5 rounded-full text-[#a6926f] hover:text-[#5a4a35] hover:bg-[#fff3d9]" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="p-5 space-y-3">
+        <div class="rounded-2xl bg-[#fff8ea] border-2 border-[#ffe0a8] p-3">
+          <p class="text-[11px] font-bold text-[#a6926f]">서식명</p>
+          <input id="req-name" type="text" readonly class="mt-0.5 w-full bg-transparent text-[13.5px] font-black text-[#241c14] outline-none" />
+          <p id="req-basis" class="mt-0.5 text-[10.5px] text-[#8a7860] leading-snug"></p>
+        </div>
+        <div>
+          <label for="req-body" class="block text-[11.5px] font-black text-[#5a4a35] mb-1">어떻게 바꾸면 좋을까요?</label>
+          <textarea id="req-body" rows="4" placeholder="예: 엑셀판으로 받고 싶어요 / 칸을 하나 더 넣어 주세요"
+            class="w-full rounded-2xl border-2 border-[#f0e3ca] focus:border-[#ffb200] outline-none p-3 text-[13px] leading-relaxed text-[#241c14] placeholder:text-[#c0ac8a] resize-none"></textarea>
+        </div>
+        <p id="req-status" class="req-status hidden"></p>
+        <button type="button" id="req-submit" onclick="submitRequest()" class="w-full py-3 rounded-full btn-coral text-[13px] font-black transition active:scale-95">보내기</button>
+        <p class="text-[10.5px] text-[#a6926f] leading-relaxed">보낸 내용은 서식왕 팀 메일로 바로 전달됩니다. 회신이 필요하면 연락처를 함께 적어 주세요.</p>
       </div>
     </div>
   </div>
