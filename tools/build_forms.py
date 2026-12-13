@@ -755,9 +755,9 @@ def section_note(doc, lines):
     """문서 맨 아래 회색 안내 상자 (한 문단에 테두리·음영)."""
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.LEFT
-    p.paragraph_format.space_before = Pt(10)
+    p.paragraph_format.space_before = Pt(6)
     p.paragraph_format.space_after = Pt(0)
-    p.paragraph_format.line_spacing = 1.3
+    p.paragraph_format.line_spacing = 1.25
     pPr = p._p.get_or_add_pPr()
     bdr = OxmlElement("w:pBdr")
     for edge in ("top", "left", "bottom", "right"):
@@ -776,7 +776,7 @@ def section_note(doc, lines):
     for i, line in enumerate(lines):
         r = p.add_run(line)
         r.font.name = FONT
-        r.font.size = Pt(8.5)
+        r.font.size = Pt(8)
         r.font.color.rgb = RGBColor(0x6B, 0x74, 0x88)
         rPr = r._element.get_or_add_rPr()
         rf = OxmlElement("w:rFonts")
