@@ -679,13 +679,13 @@ def kv_table(doc, pairs, widths=(3.4, 12.4), label_fill="F3F5FA"):
     return table
 
 
-def write_lines(doc, n=2, indent=0.0):
+def write_lines(doc, n=2, indent=0.0, gap=10, spacing=1.3):
     """손으로 적는 점선 줄."""
     for _ in range(n):
         p = doc.add_paragraph()
         p.paragraph_format.space_before = Pt(0)
-        p.paragraph_format.space_after = Pt(10)
-        p.paragraph_format.line_spacing = 1.3
+        p.paragraph_format.space_after = Pt(gap)
+        p.paragraph_format.line_spacing = spacing
         if indent:
             p.paragraph_format.left_indent = Cm(indent)
         pPr = p._p.get_or_add_pPr()
@@ -701,6 +701,24 @@ def write_lines(doc, n=2, indent=0.0):
 
 def heading(doc, text, size=11.5):
     return para(doc, text, size=size, bold=True, before=12, after=4)
+
+
+def title_line(doc, gap=12):
+    """제목을 적는 실선 한 줄 (폭 전체)."""
+    p = doc.add_paragraph()
+    p.paragraph_format.space_before = Pt(2)
+    p.paragraph_format.space_after = Pt(gap)
+    p.paragraph_format.line_spacing = 1.4
+    pPr = p._p.get_or_add_pPr()
+    bdr = OxmlElement("w:pBdr")
+    bottom = OxmlElement("w:bottom")
+    bottom.set(qn("w:val"), "single")
+    bottom.set(qn("w:sz"), "6")
+    bottom.set(qn("w:space"), "1")
+    bottom.set(qn("w:color"), "8C96AA")
+    bdr.append(bottom)
+    pPr.append(bdr)
+    return p
 
 
 def section_note(doc, lines):
@@ -751,18 +769,18 @@ def build_content_cert(path):
     doc_title(d, "내 용 증 명 서", "CONTENT CERTIFIED MAIL")
 
     kv_table(d, [
-        ("수신인", "성명(상호)                                         (주소)"),
-        ("발신인", "성명(상호)                                         (주소)"),
-        ("연락처", "전화                              이메일"),
-    ], widths=(3.0, 12.8))
+        ("수신인", "성명(상호) :\n주소 :"),
+        ("발신인", "성명(상호) :\n주소 :"),
+        ("연락처", "전화 :                    이메일 :"),
+    ], widths=(2.6, 13.6))
 
     heading(d, "제  목")
-    para(d, "________________________________________________________________", size=10.5, after=6)
+    title_line(d, gap=10)
 
     heading(d, "내  용")
     for i in range(1, 4):
-        para(d, f"{i}. ", size=10.5, before=4, after=2)
-        write_lines(d, 2, indent=0.6)
+        para(d, f"{i}. ", size=10.5, before=8, after=2)
+        write_lines(d, 2, indent=0.6, gap=5, spacing=1.15)
 
     para(d, "본 내용증명은 위와 같은 사실을 상대방에게 통지하기 위하여 발송합니다.",
          size=10.5, before=10, after=4)

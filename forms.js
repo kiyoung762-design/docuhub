@@ -1732,7 +1732,7 @@ window.DOCUHUB_FORMS = [
    {
     "type": "docx",
     "url": "forms/내용증명.docx",
-    "size": 37954,
+    "size": 37976,
     "filename": "내용증명.docx",
     "label": "DOCX"
    }
