@@ -512,8 +512,8 @@ def new_doc():
     sec.orientation = WD_ORIENT.PORTRAIT
     sec.page_width = Cm(21.0)
     sec.page_height = Cm(29.7)
-    sec.top_margin = Cm(1.7)
-    sec.bottom_margin = Cm(1.6)
+    sec.top_margin = Cm(1.6)
+    sec.bottom_margin = Cm(1.5)
     sec.left_margin = Cm(2.1)
     sec.right_margin = Cm(2.1)
 
@@ -570,7 +570,7 @@ def para(doc, text="", size=10.5, bold=False, color=None, align_="left",
 
 
 def doc_title(doc, text, sub=None):
-    p = para(doc, text, size=21, bold=True, align_="center", before=2, after=6)
+    p = para(doc, text, size=20, bold=True, align_="center", before=2, after=4)
     # 자간
     for r in p.runs:
         r._element.get_or_add_rPr().insert(0, OxmlElement("w:spacing"))
@@ -696,7 +696,7 @@ def write_lines(doc, n=2, indent=0.0, gap=None, spacing=None):
         cell.width = Cm(width)
         trPr = row._tr.get_or_add_trPr()
         tr_h = OxmlElement("w:trHeight")
-        tr_h.set(qn("w:val"), str(int(Cm(0.72).twips)))
+        tr_h.set(qn("w:val"), str(int(Cm(0.68).twips)))
         tr_h.set(qn("w:hRule"), "atLeast")
         trPr.append(tr_h)
         tcPr = cell._tc.get_or_add_tcPr()
@@ -806,7 +806,7 @@ def section_note(doc, lines, boxed=True):
 
 
 def sign_block(doc, left="20   .    .    .", right="(인)", who=""):
-    p = para(doc, left, size=10.5, align_="center", before=12, after=8)
+    p = para(doc, left, size=10.5, align_="center", before=10, after=6)
     p2 = para(doc, f"{who}                         {right}", size=10.5, align_="center", after=6)
     return p2
 
@@ -831,7 +831,7 @@ def build_content_cert(path):
         write_lines(d, 2, indent=0.6)
 
     para(d, "본 내용증명은 위와 같은 사실을 상대방에게 통지하기 위하여 발송합니다.",
-         size=10.5, before=10, after=4)
+         size=10.5, before=8, after=2)
 
     sign_block(d, who="발신인")
 
