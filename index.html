@@ -53,7 +53,16 @@
       -webkit-mask-image: radial-gradient(ellipse at 50% 0%, #000 10%, transparent 72%);
     }
     .logo-shadow { filter: drop-shadow(0 10px 18px rgba(184, 121, 26, .28)); }
-    .float { animation: float 4.5s ease-in-out infinite; }
+
+    /* 앱 설치 안내 (급똥·산타박스와 같은 문구) */
+    .ig-row { display: flex; gap: 8px; align-items: flex-start; padding: 8px 10px; border: 1px solid #f0e3ca; border-radius: 12px; background: #fffdf8; }
+    .ig-row.is-now { border-color: #ffd0bd; background: #fff7f3; }
+    .ig-ico { font-size: 14px; line-height: 1.2; }
+    .ig-os { font-size: 11.5px; font-weight: 900; color: #5a4a35; letter-spacing: -.2px; }
+    .ig-row.is-now .ig-os { color: #b3401c; }
+    .ig-now { margin-left: 4px; padding: 1px 6px; border-radius: 999px; background: #ff6b4a; color: #fff; font-size: 9.5px; font-weight: 800; vertical-align: 1px; }
+    .ig-text { margin-top: 1px; font-size: 11.5px; font-weight: 700; color: #a6926f; line-height: 1.5; }
+    .ig-row.is-now .ig-text { color: #7a3a24; }    .float { animation: float 4.5s ease-in-out infinite; }
     @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
 
     .search-shell {
@@ -281,6 +290,32 @@
         <div id="source-list" class="mt-3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2"></div>
       </div>
     </section>
+    <!-- ===================== 앱 설치 안내 ===================== -->
+    <!-- 문구는 급똥·산타박스와 똑같이: 안드로이드는 플레이 스토어, 아이폰은 사파리 홈 화면 추가 -->
+    <section id="install-guide" class="border-t border-[#ffe9c7] bg-[#fffdf8]">
+      <div class="max-w-6xl mx-auto px-3 sm:px-6 py-6 sm:py-8">
+        <div class="relative rounded-2xl border-2 border-[#ffe0a8] bg-white p-4 sm:p-5 shadow-sm max-w-xl">
+          <p class="text-sm font-black text-[#241c14]">📲 서식왕 앱으로 설치</p>
+          <ul id="install-guide-rows" class="mt-2.5 space-y-2">
+            <li class="ig-row" data-os="android">
+              <span class="ig-ico" aria-hidden="true">🤖</span>
+              <div class="min-w-0 flex-1">
+                <p class="ig-os">안드로이드</p>
+                <p class="ig-text">플레이 스토어에서 '서식왕' (출시 준비 중 — 그 전까지 크롬에서 '홈 화면에 추가')</p>
+              </div>
+            </li>
+            <li class="ig-row" data-os="ios">
+              <span class="ig-ico" aria-hidden="true">🍎</span>
+              <div class="min-w-0 flex-1">
+                <p class="ig-os">아이폰</p>
+                <p class="ig-text">사파리로 열기 → 공유 버튼 → '홈 화면에 추가'</p>
+              </div>
+            </li>
+          </ul>
+          <p id="install-guide-note" hidden class="mt-2.5 rounded-xl bg-[#fff4e2] px-3 py-2 text-[11px] leading-relaxed text-[#8a5a2a]"></p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- ===================== 푸터 ===================== -->
@@ -290,7 +325,7 @@
         ※ 서식 안내는 참고용입니다. 제출 전 해당 기관의 최신 고시·창구 양식을 확인하세요.<br class="hidden sm:block" />
         자유 양식(견적서·사직서 등)은 서식왕이 직접 만든 통용 양식이며 법정 서식이 아닙니다. 원본 저작권은 각 기관에 있습니다.
       </p>
-      <span class="shrink-0 text-[#b09a76] font-bold">서식왕 · <span id="footer-verified">-</span> 확인</span>
+      <span class="shrink-0 text-[#b09a76] font-bold"><a href="#install-guide" class="underline-offset-2 hover:underline">📲 앱으로 설치</a> · 서식왕 · <span id="footer-verified">-</span> 확인</span>
     </div>
   </footer>
 
@@ -371,7 +406,48 @@
     </div>
   </div>
 
-  <script src="forms.js?v=20261214"></script>
-  <script src="app.js?v=20261214"></script>
+  <script src="forms.js?v=20261214b"></script>
+  <script src="app.js?v=20261214b"></script>
+  <script>
+    // 앱 설치 안내 — 급똥·산타박스와 같은 문구. 지금 기기의 줄을 위로 올려 강조한다(아이폰은 사파리 먼저).
+    (function () {
+      var ua = navigator.userAgent || '';
+      var isIOS = /iPad|iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && (navigator.maxTouchPoints || 0) > 1);
+      var isAndroid = /Android/.test(ua);
+      var inApp = '';
+      if (/KAKAOTALK/i.test(ua)) inApp = '카카오톡';
+      else if (/NAVER\(inapp/i.test(ua)) inApp = '네이버 앱';
+      else if (/Instagram/i.test(ua)) inApp = '인스타그램';
+      else if (/FBAN|FBAV|FB_IAB/i.test(ua)) inApp = '페이스북';
+      else if (/Line\//i.test(ua)) inApp = '라인';
+
+      var rowsEl = document.getElementById('install-guide-rows');
+      var noteEl = document.getElementById('install-guide-note');
+      if (!rowsEl) return;
+
+      var nowKey = isIOS ? 'ios' : (isAndroid ? 'android' : '');
+      Array.prototype.forEach.call(rowsEl.querySelectorAll('.ig-row'), function (row) {
+        var isNow = row.getAttribute('data-os') === nowKey;
+        row.classList.toggle('is-now', isNow);
+        var osEl = row.querySelector('.ig-os');
+        var tag = row.querySelector('.ig-now');
+        if (isNow && !tag) {
+          tag = document.createElement('span');
+          tag.className = 'ig-now';
+          tag.textContent = '지금 이 기기';
+          osEl.appendChild(tag);
+        } else if (!isNow && tag) {
+          tag.parentNode.removeChild(tag);
+        }
+      });
+      if (nowKey === 'ios') rowsEl.insertBefore(rowsEl.querySelector('[data-os="ios"]'), rowsEl.firstChild);
+
+      var note = '';
+      if (inApp) note = '지금은 ' + inApp + ' 안이에요. 오른쪽 위(또는 아래) ⋮ → 다른 브라우저로 열기로 사파리/크롬에서 열면 설치할 수 있어요.';
+      else if (!isIOS && !isAndroid) note = 'PC에서는 주소창 오른쪽의 설치 아이콘(⊕)을 누르면 설치돼요.';
+      noteEl.textContent = note;
+      noteEl.hidden = !note;
+    })();
+  </script>
 </body>
 </html>
