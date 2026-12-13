@@ -432,6 +432,21 @@ def write_forms(entries):
     open(os.path.join(ROOT, "forms.js"), "w", encoding="utf-8").write(head + body + "\n];\n")
     json.dump(entries, open(os.path.join(ROOT, "data/entries.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
+    bump_asset_version()
+
+
+def bump_asset_version():
+    """forms.js 내용이 바뀌면 index.html 의 ?v= 를 올려 브라우저 캐시를 피합니다."""
+    import re
+    import time
+    path = os.path.join(ROOT, "index.html")
+    if not os.path.isfile(path):
+        return
+    html = open(path, encoding="utf-8").read()
+    stamp = time.strftime("%Y%m%d%H%M", time.localtime())
+    new = re.sub(r"forms\.js\?v=[0-9A-Za-z]+", "forms.js?v=" + stamp, html)
+    if new != html:
+        open(path, "w", encoding="utf-8").write(new)
 
 
 def main():
