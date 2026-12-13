@@ -1677,7 +1677,7 @@ window.DOCUHUB_FORMS = [
    {
     "type": "xlsx",
     "url": "forms/견적서-상세형.xlsx",
-    "size": 8391,
+    "size": 8403,
     "filename": "견적서-상세형.xlsx",
     "label": "상세형"
    }

@@ -378,8 +378,8 @@ def build_quote_detail(path):
     ]
     for r, label, guide, span in blocks:
         put(ws, f"A{r}", label, f=font(9.5, True, GRAY), a=align("center"), border=BORDER,
-            fill=FILL_BAND)
-        put(ws, f"B{r}", guide, f=font(9.5), a=align("left", "top"), border=BORDER,
+            fill=FILL_BAND, merge_to=f"B{r}")
+        put(ws, f"C{r}", guide, f=font(9.5), a=align("left", "top"), border=BORDER,
             merge_to=f"I{r + span - 1}")
         for k in range(r, r + span):
             ws.row_dimensions[k].height = 19
