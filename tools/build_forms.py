@@ -709,9 +709,16 @@ def write_lines(doc, n=2, indent=0.0, gap=None, spacing=None):
         tcPr.append(mar)
         _border(cell, "bottom", sz=6, color="A9B1C4", val="dotted")
         p = cell.paragraphs[0]
-        p.paragraph_format.space_before = Pt(4)
+        p.paragraph_format.space_before = Pt(0)
         p.paragraph_format.space_after = Pt(0)
         p.paragraph_format.line_spacing = 1.0
+        # 문단 표시 글자를 작게해 줄 높이를 trHeight 로만 결정되게 한다
+        pPr = p._p.get_or_add_pPr()
+        rPr = OxmlElement("w:rPr")
+        sz = OxmlElement("w:sz")
+        sz.set(qn("w:val"), "4")
+        rPr.append(sz)
+        pPr.append(rPr)
     if indent:
         tblPr = table._tbl.tblPr
         ind = OxmlElement("w:tblInd")
