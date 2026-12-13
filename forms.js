@@ -1670,14 +1670,14 @@ window.DOCUHUB_FORMS = [
    {
     "type": "xlsx",
     "url": "forms/견적서-기본형.xlsx",
-    "size": 7907,
+    "size": 7905,
     "filename": "견적서-기본형.xlsx",
     "label": "기본형"
    },
    {
     "type": "xlsx",
     "url": "forms/견적서-상세형.xlsx",
-    "size": 8404,
+    "size": 8402,
     "filename": "견적서-상세형.xlsx",
     "label": "상세형"
    }
@@ -1705,7 +1705,7 @@ window.DOCUHUB_FORMS = [
    {
     "type": "xlsx",
     "url": "forms/거래명세표.xlsx",
-    "size": 7444,
+    "size": 7442,
     "filename": "거래명세표.xlsx",
     "label": "XLSX"
    }
@@ -1732,7 +1732,7 @@ window.DOCUHUB_FORMS = [
    {
     "type": "docx",
     "url": "forms/내용증명.docx",
-    "size": 38092,
+    "size": 38034,
     "filename": "내용증명.docx",
     "label": "DOCX"
    }
@@ -1760,7 +1760,7 @@ window.DOCUHUB_FORMS = [
    {
     "type": "docx",
     "url": "forms/위임장.docx",
-    "size": 38115,
+    "size": 38116,
     "filename": "위임장.docx",
     "label": "DOCX"
    }
@@ -1787,7 +1787,7 @@ window.DOCUHUB_FORMS = [
    {
     "type": "docx",
     "url": "forms/재직증명서.docx",
-    "size": 38005,
+    "size": 38009,
     "filename": "재직증명서.docx",
     "label": "DOCX"
    }
@@ -1815,7 +1815,7 @@ window.DOCUHUB_FORMS = [
    {
     "type": "docx",
     "url": "forms/사직서.docx",
-    "size": 38103,
+    "size": 38108,
     "filename": "사직서.docx",
     "label": "DOCX"
    }
@@ -1843,7 +1843,7 @@ window.DOCUHUB_FORMS = [
    {
     "type": "docx",
     "url": "forms/사업계획서-개요.docx",
-    "size": 39036,
+    "size": 39042,
     "filename": "사업계획서-개요.docx",
     "label": "DOCX"
    }
@@ -1871,7 +1871,7 @@ window.DOCUHUB_FORMS = [
    {
     "type": "docx",
     "url": "forms/차용증.docx",
-    "size": 38272,
+    "size": 38276,
     "filename": "차용증.docx",
     "label": "DOCX"
    }
