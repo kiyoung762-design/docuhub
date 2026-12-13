@@ -21,10 +21,10 @@
 
   // 법정 별지서식이 없는(자유 양식) 검색어 → 대신 보여 줄 공식 서식
   var FREE_FORM_HINTS = [
-    { words: ['견적서', '견적', '명세서', '거래명세서', '청구서'], ids: ['goods-contract', 'tax-invoice', 'service-contract'],
-      tip: '견적서·거래명세서는 법정 양식이 없는 자유 서식이에요. 금액 산정의 근거로 쓸 수 있는 공식 계약서·세금계산서 서식을 함께 보여 드려요.' },
-    { words: ['이력서', '자기소개서', '사직서', '재직증명서', '경력증명서', '내용증명', '차용증', '각서', '합의서', '회의록', '보고서', '사업계획서', '위임'], ids: ['seal-delegate', 'labor-contract'],
-      tip: '이 문서는 법령에 정해진 별지서식이 없는 자유 양식이에요. 상황에 따라 공식 서식이 필요한 경우 아래 서식을 확인해 보세요.' },
+    { words: ['견적서', '견적', '명세서', '거래명세표', '청구서'], ids: ['goods-contract', 'tax-invoice', 'service-contract'],
+      tip: '견적서·거래명세표는 법정 양식이 없어 서식왕이 참고용 자유 양식을 만들어 두었습니다. 발주처가 정산 근거를 요구하면 아래 공식 계약서·세금계산서 서식을 함께 쓰세요.' },
+    { words: ['내용증명', '차용증', '사직서', '재직증명서', '위임장', '사업계획서', '이력서', '자기소개서', '각서', '합의서', '회의록', '보고서', '경력증명서'], ids: ['seal-delegate', 'labor-contract'],
+      tip: '법정 양식이 없는 문서는 위의 자유 양식 카드에서 내려받아 쓰세요. 제출처가 정한 서식이 있으면 그쪽을 먼저 확인하는 것이 안전합니다.' },
     { words: ['근로계약', '알바', '아르바이트', '직원 채용'], ids: ['labor-contract', 'four-insure-in', 'work-rules-standard'],
       tip: '근로계약은 고용노동부가 배포하는 표준근로계약서를 쓰면 근로기준법 제17조의 필수 기재사항이 빠지지 않아요.' }
   ];
@@ -125,12 +125,14 @@
   // ---------- 렌더 ----------
   function renderChips() {
     var chips = [
+      { label: '견적서', q: '견적서' },
       { label: '입찰참가신청서', q: '입찰참가신청서' },
       { label: '표준근로계약서', q: '근로계약서' },
       { label: '사업자등록', q: '사업자등록' },
       { label: '하도급계약', q: '하도급' },
       { label: '부가가치세', q: '부가가치세' },
       { label: '위임장', q: '위임장' },
+      { label: '사직서', q: '사직서' },
       { label: '은행 서식', q: '은행' }
     ];
     $('quick-chips').innerHTML = chips.map(function (c) {
@@ -170,22 +172,63 @@
       case '건설·설비·안전': return 'bg-amber-50 text-amber-700 border-amber-200';
       case '계약·하도급': return 'bg-indigo-50 text-indigo-700 border-indigo-200';
       case '은행': return 'bg-slate-100 text-slate-700 border-slate-300';
+      case '자유 양식': return 'bg-orange-50 text-orange-700 border-orange-300';
       default: return 'bg-slate-100 text-slate-700 border-slate-200';
     }
   }
 
+  var FILE_STYLE = {
+    pdf: { cls: 'bg-rose-600 hover:bg-rose-700 text-white', icon: 'fa-file-pdf', label: 'PDF' },
+    hwp: { cls: 'bg-emerald-600 hover:bg-emerald-700 text-white', icon: 'fa-file-lines', label: 'HWP' },
+    xlsx: { cls: 'bg-teal-600 hover:bg-teal-700 text-white', icon: 'fa-file-excel', label: 'XLSX' },
+    docx: { cls: 'bg-sky-600 hover:bg-sky-700 text-white', icon: 'fa-file-word', label: 'DOCX' }
+  };
+
   function fileBtn(fmt) {
-    var isPdf = fmt.type === 'pdf';
-    var cls = isPdf
-      ? 'bg-rose-600 hover:bg-rose-700 text-white'
-      : 'bg-emerald-600 hover:bg-emerald-700 text-white';
-    var icon = isPdf ? 'fa-file-pdf' : 'fa-file-lines';
-    return '<a href="' + escapeHtml(fmt.url) + '" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg ' + cls + ' text-[11px] sm:text-xs font-bold shadow-sm transition" title="' + escapeHtml((fmt.filename || '') + ' 원본 다운로드') + '">' +
-      '<i class="fa-solid ' + icon + ' text-[10px]"></i>' + (isPdf ? 'PDF' : 'HWP') +
+    var st = FILE_STYLE[fmt.type] || FILE_STYLE.hwp;
+    var url = String(fmt.url || '');
+    var isLocal = url.indexOf('http') !== 0; // 앱이 직접 만든 파일 = 같은 저장소 안
+    var attrs = isLocal
+      ? ' download="' + escapeHtml(fmt.filename || '') + '"'
+      : ' target="_blank" rel="noopener"';
+    var title = fmt.filename ? fmt.filename + ' 내려받기' : '원본 다운로드';
+    return '<a href="' + escapeHtml(url) + '"' + attrs +
+      ' class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg ' + st.cls + ' text-[11px] sm:text-xs font-bold shadow-sm transition" title="' + escapeHtml(title) + '">' +
+      '<i class="fa-solid ' + st.icon + ' text-[10px]"></i>' + escapeHtml(fmt.label || st.label) +
       (fmt.size ? '<span class="opacity-75 font-semibold">' + kb(fmt.size) + '</span>' : '') + '</a>';
   }
 
+  // 자유 양식 수정 요청 (메일)
+  var REQUEST_MAIL = 'kiyoung762@gmail.com';
+
+  function requestMailto(f) {
+    var files = (f.formats || []).map(function (x) { return x.filename || x.url; }).join(', ');
+    var body = [
+      '어떤 부분을 어떻게 바꾸면 좋을지 적어 주세요.',
+      '',
+      '· 서식명: ' + f.name,
+      '· 받은 파일: ' + files,
+      '· 바꾸고 싶은 점:',
+      '  - ',
+      '· 새로 필요한 칸이나 항목:',
+      '  - ',
+      '· 참고 자료(링크나 파일 이름):',
+      '  - '
+    ].join('\n');
+    return 'mailto:' + REQUEST_MAIL +
+      '?subject=' + encodeURIComponent('[서식왕] 양식 수정 요청 - ' + f.name) +
+      '&body=' + encodeURIComponent(body);
+  }
+
+  function requestBtn(f) {
+    return '<a href="' + escapeHtml(requestMailto(f)) + '"' +
+      ' class="w-full inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white border border-orange-300 text-orange-800 hover:bg-orange-50 text-[11px] font-bold transition"' +
+      ' title="메일로 바꿀 점을 적어 보내면 다음 업데이트에 반영합니다">' +
+      '<i class="fa-solid fa-pen-to-square text-[10px]"></i>이 양식 다시 만들기 요청</a>';
+  }
+
   function card(f) {
+    var isFree = f.type === 'free';
     var formats = (f.formats || []).map(fileBtn).join('');
     var pageLabel = f.pageLabel || (f.type === 'bank' ? '서식함 열기' : '원본 페이지');
     var pageBtn = f.page
@@ -193,17 +236,24 @@
         '<i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-slate-400"></i>' + escapeHtml(pageLabel) + '</a>'
       : '';
     var primary = formats || pageBtn;
-    return '<article class="card fade-in bg-white rounded-2xl border border-slate-200 p-3.5 sm:p-4 flex flex-col gap-2 shadow-sm">' +
-      '<div class="flex items-center justify-between gap-2">' +
-        '<span class="badge-cat inline-flex items-center px-2 py-0.5 rounded-md border text-[10px] font-bold ' + badgeClass(f.cat) + '">' + escapeHtml(f.cat) + '</span>' +
+    var head = isFree
+      ? '<span class="badge-cat inline-flex items-center gap-1 px-2 py-0.5 rounded-md border border-orange-300 bg-orange-50 text-orange-700 text-[10px] font-bold">' +
+        '<i class="fa-solid fa-pen-ruler text-[9px]"></i>자유 양식 · 참고용</span>'
+      : '<span class="badge-cat inline-flex items-center px-2 py-0.5 rounded-md border text-[10px] font-bold ' + badgeClass(f.cat) + '">' + escapeHtml(f.cat) + '</span>';
+    return '<article class="card fade-in bg-white rounded-2xl border p-3.5 sm:p-4 flex flex-col gap-2 shadow-sm ' +
+        (isFree ? 'border-orange-200 card-free' : 'border-slate-200') + '">' +
+      '<div class="flex items-center justify-between gap-2">' + head +
         '<span class="text-[10.5px] font-semibold text-slate-500 truncate max-w-[55%]" title="' + escapeHtml(f.agency) + '">' + escapeHtml(f.agency) + '</span>' +
       '</div>' +
       '<h3 class="text-[14.5px] sm:text-[15px] font-extrabold text-slate-900 leading-snug clamp-2">' + escapeHtml(f.name) + '</h3>' +
-      '<p class="text-[11px] text-slate-500 leading-snug clamp-2" title="' + escapeHtml(f.basis) + '"><i class="fa-solid fa-scale-balanced text-slate-300 mr-1"></i>' + escapeHtml(f.basis) + '</p>' +
+      (isFree
+        ? '<p class="text-[11px] font-semibold text-orange-700 leading-snug"><i class="fa-solid fa-triangle-exclamation text-orange-400 mr-1"></i>법정 양식이 아닌 통용 양식으로, 내용은 직접 확인하세요</p>'
+        : '<p class="text-[11px] text-slate-500 leading-snug clamp-2" title="' + escapeHtml(f.basis) + '"><i class="fa-solid fa-scale-balanced text-slate-300 mr-1"></i>' + escapeHtml(f.basis) + '</p>') +
       (f.note ? '<p class="text-[11px] text-slate-500 leading-snug clamp-2">' + escapeHtml(f.note) + '</p>' : '') +
       '<div class="mt-auto pt-2 flex flex-wrap items-center gap-1.5">' +
         (formats ? formats + pageBtn : pageBtn) +
       '</div>' +
+      (isFree ? '<div class="pt-1">' + requestBtn(f) + '</div>' : '') +
       '</article>';
   }
 
@@ -246,6 +296,7 @@
     var empty = list.length === 0;
     $('empty-state').classList.toggle('hidden', !empty);
     $('result-grid').classList.toggle('hidden', empty);
+    renderHint(q, list.length);
     if (empty) {
       $('empty-query').textContent = q || state.cat;
       var rel = q ? relatedFor(q) : null;
@@ -271,6 +322,26 @@
   function idOf(id) {
     for (var i = 0; i < FORMS.length; i++) if (FORMS[i].id === id) return FORMS[i];
     return null;
+  }
+
+  // 결과 아래에 붙는 보조 안내 (자유 양식 + 함께 쓸 공식 서식)
+  function renderHint(q, count) {
+    var wrap = $('free-hint');
+    var rel = q && count ? relatedFor(q) : null;
+    if (!rel) {
+      wrap.classList.add('hidden');
+      return;
+    }
+    $('free-hint-tip').textContent = rel.tip;
+    var relForms = rel.ids.map(idOf).filter(Boolean);
+    $('free-hint-links').innerHTML = relForms.map(function (f) {
+      var fm = (f.formats || [])[0];
+      var href = fm ? fm.url : f.page;
+      return '<a href="' + escapeHtml(href) + '" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white border border-indigo-200 text-[11px] font-semibold text-indigo-800 hover:bg-indigo-50 transition">' +
+        '<i class="fa-solid fa-file-arrow-down text-[10px] text-indigo-500"></i>' + escapeHtml(f.name) + '</a>';
+    }).join('');
+    $('free-hint-links').classList.toggle('hidden', !relForms.length);
+    wrap.classList.remove('hidden');
   }
 
   function renderSources() {
@@ -322,7 +393,13 @@
   window.closeInfo = function () { $('info-modal').classList.add('hidden'); document.body.style.overflow = ''; };
 
   function init() {
-    $('stat-count').textContent = FORMS.length;
+    var official = FORMS.filter(function (f) { return f.type !== 'free'; }).length;
+    var free = FORMS.length - official;
+    $('stat-count').textContent = official;
+    if (free) {
+      $('stat-free').textContent = free;
+      $('stat-free-wrap').classList.remove('hidden');
+    }
     $('stat-verified').textContent = VERIFIED || '-';
     $('footer-verified').textContent = VERIFIED || '-';
     $('info-verified').textContent = VERIFIED || '-';

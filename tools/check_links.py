@@ -7,10 +7,11 @@
 
 정부 사이트는 개편되면 주소가 바뀝니다. 배포 후 가끔 돌려 보세요.
 """
-import json, re, sys, time, urllib.request, argparse
+import json, os, re, sys, time, urllib.parse, urllib.request, argparse
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def load_forms(path="forms.js"):
@@ -31,9 +32,23 @@ def head(url, timeout=25):
         return 0, str(e), 0
 
 
+def local_file(url):
+    """앱이 직접 만든 파일(forms/…)은 저장소 안에서 실제로 있는지 본다."""
+    path = os.path.join(ROOT, urllib.parse.unquote(url))
+    if os.path.isfile(path) and os.path.getsize(path) > 0:
+        return 200, "local:" + os.path.splitext(path)[1].lstrip("."), os.path.getsize(path)
+    return 0, "저장소에 파일 없음", 0
+
+
+def check(url, kind):
+    if url.startswith("http"):
+        return head(url)
+    return local_file(url)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", choices=["hwp", "pdf", "page"], help="이 종류만 확인")
+    ap.add_argument("--only", choices=["hwp", "pdf", "xlsx", "docx", "page"], help="이 종류만 확인")
     ap.add_argument("--json", help="결과를 JSON 으로 저장할 경로")
     ap.add_argument("--quiet", action="store_true")
     args = ap.parse_args()
@@ -42,14 +57,14 @@ def main():
     rows, bad = [], 0
     targets = []
     for f in forms:
-        if args.only in (None, "page"):
+        if args.only in (None, "page") and f.get("page"):
             targets.append((f["id"], f["name"], "page", f["page"]))
         for fmt in f.get("formats", []):
             if args.only in (None, fmt["type"]):
                 targets.append((f["id"], f["name"], fmt["type"], fmt["url"]))
 
     for i, (fid, name, kind, url) in enumerate(targets, 1):
-        status, ctype, size = head(url)
+        status, ctype, size = check(url, kind)
         ok = status == 200
         if kind == "pdf":
             ok = ok and ("pdf" in ctype.lower() or "octet-stream" in ctype.lower())
