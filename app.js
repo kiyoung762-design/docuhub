@@ -269,11 +269,14 @@
     $('req-submit').disabled = true;
     $('req-submit').textContent = '보내는 중…';
     status.classList.add('hidden');
+    var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 15000);
     fetch(REQUEST_ENDPOINT, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify(payload)
-    }).then(function (r) { return r.json().catch(function () { return {}; }); })
+      body: JSON.stringify(payload),
+      signal: ctrl ? ctrl.signal : undefined
+    }).then(function (r) { clearTimeout(timer); return r; }).then(function (r) { return r.json().catch(function () { return {}; }); })
       .then(function (res) {
         var ok = res && (res.success === 'true' || res.success === true || res.message);
         if (!ok) throw new Error('전송 실패');
@@ -284,6 +287,7 @@
         $('req-submit').textContent = '보냈어요';
       })
       .catch(function () {
+        clearTimeout(timer);
         status.innerHTML = '지금은 전송이 안 됐어요. 잠시 뒤 다시 눌러 주세요.';
         status.className = 'req-status req-warn';
         status.classList.remove('hidden');
