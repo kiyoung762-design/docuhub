@@ -1,0 +1,83 @@
+[
+ {
+  "id": "bid-apply",
+  "name": "입찰참가신청서",
+  "cat": "조달·국가계약",
+  "tier": "clean",
+  "metrics": {
+   "cells": 29,
+   "merges": 18,
+   "hangul": 420,
+   "bad": 0,
+   "cellRate": 1.0,
+   "mergeRate": 1.0,
+   "hangulRate": 1.0,
+   "fillRate": 1.0,
+   "recall": 1.0,
+   "size": 7164,
+   "tier": "clean",
+   "tables": 1,
+   "id": "bid-apply",
+   "name": "입찰참가신청서",
+   "cat": "조달·국가계약",
+   "nestedTables": 0,
+   "tableCount": 1,
+   "file": "forms/xlsx/bid-apply.xlsx"
+  },
+  "file": "forms/xlsx/bid-apply.xlsx"
+ },
+ {
+  "id": "accident-report",
+  "name": "산업재해조사표",
+  "cat": "인사·노무",
+  "tier": "clean",
+  "metrics": {
+   "cells": 101,
+   "merges": 137,
+   "hangul": 3141,
+   "bad": 0,
+   "cellRate": 1.0,
+   "mergeRate": 1.0,
+   "hangulRate": 1.0,
+   "fillRate": 1.0,
+   "recall": 1.0,
+   "size": 18438,
+   "tier": "clean",
+   "tables": 1,
+   "id": "accident-report",
+   "name": "산업재해조사표",
+   "cat": "인사·노무",
+   "nestedTables": 6,
+   "tableCount": 2,
+   "file": "forms/xlsx/accident-report.xlsx"
+  },
+  "file": "forms/xlsx/accident-report.xlsx"
+ },
+ {
+  "id": "law-18569749",
+  "name": "저작권등록신청서",
+  "cat": "문화·관광·체육",
+  "tier": "clean",
+  "metrics": {
+   "cells": 57,
+   "merges": 67,
+   "hangul": 2122,
+   "bad": 0,
+   "cellRate": 1.0,
+   "mergeRate": 1.0,
+   "hangulRate": 1.0,
+   "fillRate": 1.0,
+   "recall": 1.0,
+   "size": 12007,
+   "tier": "clean",
+   "tables": 1,
+   "id": "law-18569749",
+   "name": "저작권등록신청서",
+   "cat": "문화·관광·체육",
+   "nestedTables": 13,
+   "tableCount": 2,
+   "file": "forms/xlsx/law-18569749.xlsx"
+  },
+  "file": "forms/xlsx/law-18569749.xlsx"
+ }
+]

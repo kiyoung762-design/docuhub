@@ -406,8 +406,8 @@
     </div>
   </div>
 
-  <script src="forms.js?v=20261214d"></script>
-  <script src="app.js?v=20261214d"></script>
+  <script src="forms.js?v=20261214e"></script>
+  <script src="app.js?v=20261214e"></script>
   <script>
     // 앱 설치 안내 — 급똥·산타박스와 같은 문구. 지금 기기의 줄을 위로 올려 강조한다(아이폰은 사파리 먼저).
     (function () {
@@ -449,5 +449,10 @@
       noteEl.hidden = !note;
     })();
   </script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('./sw.js').catch(function () {}); });
+}
+</script>
 </body>
 </html>
