@@ -1670,14 +1670,14 @@ window.DOCUHUB_FORMS = [
    {
     "type": "xlsx",
     "url": "forms/견적서-기본형.xlsx",
-    "size": 7905,
+    "size": 7906,
     "filename": "견적서-기본형.xlsx",
     "label": "기본형"
    },
    {
     "type": "xlsx",
     "url": "forms/견적서-상세형.xlsx",
-    "size": 8402,
+    "size": 8403,
     "filename": "견적서-상세형.xlsx",
     "label": "상세형"
    }
@@ -1705,7 +1705,7 @@ window.DOCUHUB_FORMS = [
    {
     "type": "xlsx",
     "url": "forms/거래명세표.xlsx",
-    "size": 7442,
+    "size": 7443,
     "filename": "거래명세표.xlsx",
     "label": "XLSX"
    }
@@ -1732,7 +1732,7 @@ window.DOCUHUB_FORMS = [
    {
     "type": "docx",
     "url": "forms/내용증명.docx",
-    "size": 38027,
+    "size": 37989,
     "filename": "내용증명.docx",
     "label": "DOCX"
    }

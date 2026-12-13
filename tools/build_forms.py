@@ -751,8 +751,26 @@ def title_line(doc, gap=12):
     return p
 
 
-def section_note(doc, lines):
-    """문서 맨 아래 회색 안내 상자 (한 문단에 테두리·음영)."""
+def section_note(doc, lines, boxed=True):
+    """문서 맨 아래 회색 안내문. boxed=False 면 테두리 없이 작은 글씨로만."""
+    if not boxed:
+        p = doc.add_paragraph()
+        p.paragraph_format.space_before = Pt(8)
+        p.paragraph_format.space_after = Pt(0)
+        p.paragraph_format.line_spacing = 1.2
+        for i, line in enumerate(lines):
+            r = p.add_run(line)
+            r.font.name = FONT
+            r.font.size = Pt(8)
+            r.font.color.rgb = RGBColor(0x6B, 0x74, 0x88)
+            rPr = r._element.get_or_add_rPr()
+            rf = OxmlElement("w:rFonts")
+            rf.set(qn("w:eastAsia"), FONT)
+            rPr.append(rf)
+            if i < len(lines) - 1:
+                r.add_break()
+        return p
+
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.LEFT
     p.paragraph_format.space_before = Pt(6)
@@ -820,7 +838,7 @@ def build_content_cert(path):
     section_note(d, [
         "· 이 문서는 법정 서식이 아닌 통용 양식입니다. 사실관계·금액·기한은 직접 확인해 채우세요.",
         "· 우체국 내용증명 우편은 같은 내용 2통을 제출합니다(1통 보관·1통 배달). 접수증은 따로 보관하세요.",
-    ])
+    ], boxed=False)
     d.save(path)
     return path
 
