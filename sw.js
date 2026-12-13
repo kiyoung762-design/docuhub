@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v1';
+const CACHE = 'seosikwang-v2'; // v2: 카톡 인앱에서 '사파리로 열기' 버튼(인앱 안내 바 · 설치 안내) 추가
 const SHELL = ['./', './index.html', './app.js', './forms.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {

@@ -125,6 +125,22 @@
 </head>
 <body class="min-h-screen flex flex-col page-bg">
 
+  <!-- ===================== 인앱(카톡) 안내 바 ===================== -->
+  <!-- 카톡으로 링크를 받은 사람이 처음 보는 것: 아이폰은 사파리, 안드로이드는 크롬으로 넘기는 버튼 -->
+  <div id="inapp-bar" class="hidden w-full bg-[#241c14] text-white no-print">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2.5">
+      <div class="flex items-start gap-2">
+        <span class="text-base leading-none mt-0.5" aria-hidden="true">📵</span>
+        <div class="min-w-0 flex-1">
+          <p class="text-[12.5px] font-black leading-snug">지금은 <span id="inapp-name">카카오톡</span> 안 브라우저예요</p>
+          <p id="inapp-guide" class="text-[11px] font-semibold text-white/70 leading-snug mt-0.5">아이폰은 사파리, 안드로이드는 크롬으로 열어 주세요</p>
+        </div>
+        <button type="button" onclick="dismissInAppBar()" aria-label="안내 닫기" class="shrink-0 w-6 h-6 rounded-full bg-white/15 text-white text-[11px] leading-none flex items-center justify-center active:scale-95">✕</button>
+      </div>
+      <button type="button" id="inapp-open" onclick="handleOpenBrowser()" class="mt-2 w-full rounded-xl bg-gradient-to-r from-[#ff8a4c] to-[#ef4b2f] text-white text-[13px] font-black py-2.5 shadow active:scale-95">사파리로 열기</button>
+    </div>
+  </div>
+
   <!-- ===================== 헤더 ===================== -->
   <header class="sticky top-0 z-40 bg-[#fffdf8]/92 backdrop-blur border-b-2 border-[#ffe4b0]">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
@@ -313,6 +329,7 @@
             </li>
           </ul>
           <p id="install-guide-note" hidden class="mt-2.5 rounded-xl bg-[#fff4e2] px-3 py-2 text-[11px] leading-relaxed text-[#8a5a2a]"></p>
+          <button type="button" id="install-guide-open" onclick="handleOpenBrowser()" hidden class="mt-2.5 w-full rounded-xl bg-gradient-to-r from-[#ff8a4c] to-[#ef4b2f] text-white text-[12.5px] font-black py-2.5 shadow active:scale-95">사파리로 열기</button>
         </div>
       </div>
     </section>
@@ -409,8 +426,8 @@
   <script src="forms.js?v=20261214e"></script>
   <script src="app.js?v=20261214e"></script>
   <script>
-    // 앱 설치 안내 — 급똥·산타박스와 같은 문구. 지금 기기의 줄을 위로 올려 강조한다(아이폰은 사파리 먼저).
-    (function () {
+    // 인앱(카톡·네이버·인스타) 브라우저 판정 — 세 앱(급똥·산타박스·서식왕)이 같은 규칙을 쓴다.
+    function getInAppEnv() {
       var ua = navigator.userAgent || '';
       var isIOS = /iPad|iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && (navigator.maxTouchPoints || 0) > 1);
       var isAndroid = /Android/.test(ua);
@@ -420,6 +437,58 @@
       else if (/Instagram/i.test(ua)) inApp = '인스타그램';
       else if (/FBAN|FBAV|FB_IAB/i.test(ua)) inApp = '페이스북';
       else if (/Line\//i.test(ua)) inApp = '라인';
+      return { isIOS: isIOS, isAndroid: isAndroid, isMobile: isIOS || isAndroid, inApp: inApp };
+    }
+    function isKakaoInApp() { return /KAKAOTALK/i.test(navigator.userAgent || ''); }
+
+    // 카톡 인앱 → 기본 브라우저(아이폰 사파리 / 안드로이드 크롬). 카톡 인텐트 스킴에 지금 주소를 싣는다.
+    function openInExternalBrowser() {
+      try {
+        location.href = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(location.href);
+      } catch (e) {
+        var g = document.getElementById('inapp-guide');
+        if (g) g.textContent = '오른쪽 위 ⋮ → 다른 브라우저로 열기를 눌러 주세요';
+      }
+    }
+    function handleOpenBrowser() {
+      if (isKakaoInApp()) { openInExternalBrowser(); return; }
+      var g = document.getElementById('inapp-guide');
+      if (g) { g.textContent = '오른쪽 위(또는 아래) ⋮ → 다른 브라우저로 열기(Safari/Chrome)를 눌러 주세요'; g.style.color = '#ffd37a'; }
+    }
+
+    // 카톡·네이버 등 인앱 브라우저로 들어왔으면 맨 위에 '사파리로 열기' 바를 띄운다
+    function renderInAppBar() {
+      var bar = document.getElementById('inapp-bar');
+      if (!bar) return;
+      var env = getInAppEnv();
+      var dismissed = false;
+      try { dismissed = sessionStorage.getItem('seosikwang_inapp_bar_dismissed') === '1'; } catch (e) {}
+      if (!env.inApp || dismissed) { bar.classList.add('hidden'); return; }
+      var nameEl = document.getElementById('inapp-name');
+      if (nameEl) nameEl.textContent = env.inApp;
+      var guideEl = document.getElementById('inapp-guide');
+      if (guideEl) {
+        guideEl.textContent = isKakaoInApp()
+          ? (env.isIOS ? '아이폰은 사파리로 열기 → 공유 버튼 → 홈 화면에 추가' : '크롬으로 열면 설치·서식 내려받기가 제대로 돼요')
+          : '오른쪽 위(또는 아래) ⋮ → 다른 브라우저로 열기';
+      }
+      var openEl = document.getElementById('inapp-open');
+      if (openEl) openEl.textContent = isKakaoInApp() ? (env.isIOS ? '사파리로 열기' : '크롬으로 열기') : '여는 방법';
+      bar.classList.remove('hidden');
+    }
+    function dismissInAppBar() {
+      try { sessionStorage.setItem('seosikwang_inapp_bar_dismissed', '1'); } catch (e) {}
+      renderInAppBar();
+    }
+    renderInAppBar();
+  </script>
+  <script>
+    // 앱 설치 안내 — 급똥·산타박스와 같은 문구. 지금 기기의 줄을 위로 올려 강조한다(아이폰은 사파리 먼저).
+    (function () {
+      var env = getInAppEnv();
+      var isIOS = env.isIOS;
+      var isAndroid = env.isAndroid;
+      var inApp = env.inApp;
 
       var rowsEl = document.getElementById('install-guide-rows');
       var noteEl = document.getElementById('install-guide-note');
@@ -443,10 +512,17 @@
       if (nowKey === 'ios') rowsEl.insertBefore(rowsEl.querySelector('[data-os="ios"]'), rowsEl.firstChild);
 
       var note = '';
-      if (inApp) note = '지금은 ' + inApp + ' 안이에요. 오른쪽 위(또는 아래) ⋮ → 다른 브라우저로 열기로 사파리/크롬에서 열면 설치할 수 있어요.';
+      if (inApp) note = '지금은 ' + inApp + ' 안이에요. 아래 버튼을 누르면 사파리/크롬에서 다시 열려요.';
       else if (!isIOS && !isAndroid) note = 'PC에서는 주소창 오른쪽의 설치 아이콘(⊕)을 누르면 설치돼요.';
       noteEl.textContent = note;
       noteEl.hidden = !note;
+
+      // 인앱이면 안내 문구 밑에 진짜 '사파리로 열기' 버튼을 둔다
+      var openBtn = document.getElementById('install-guide-open');
+      if (openBtn) {
+        openBtn.hidden = !inApp;
+        openBtn.textContent = isKakaoInApp() ? (isIOS ? '사파리로 열기' : '크롬으로 열기') : '여는 방법 보기';
+      }
     })();
   </script>
 <script>
