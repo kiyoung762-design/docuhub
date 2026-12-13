@@ -752,29 +752,28 @@ def title_line(doc, gap=12):
 
 
 def section_note(doc, lines):
-    """문서 맨 아래 회색 안내 상자."""
-    table = doc.add_table(rows=1, cols=1)
-    table.alignment = WD_TABLE_ALIGNMENT.CENTER
-    table.autofit = False
-    _no_borders(table)
-    cell = table.rows[0].cells[0]
-    cell.width = Cm(16.4)
-    for edge in ("top", "bottom", "left", "right"):
-        _border(cell, edge, sz=4, color="D8DEEA")
+    """문서 맨 아래 회색 안내 상자 (한 문단에 테두리·음영)."""
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.LEFT
+    p.paragraph_format.space_before = Pt(10)
+    p.paragraph_format.space_after = Pt(0)
+    p.paragraph_format.line_spacing = 1.3
+    pPr = p._p.get_or_add_pPr()
+    bdr = OxmlElement("w:pBdr")
+    for edge in ("top", "left", "bottom", "right"):
+        el = OxmlElement(f"w:{edge}")
+        el.set(qn("w:val"), "single")
+        el.set(qn("w:sz"), "4")
+        el.set(qn("w:space"), "4")
+        el.set(qn("w:color"), "D8DEEA")
+        bdr.append(el)
+    pPr.append(bdr)
     shd = OxmlElement("w:shd")
     shd.set(qn("w:val"), "clear")
     shd.set(qn("w:color"), "auto")
     shd.set(qn("w:fill"), "FAFBFD")
-    cell._tc.get_or_add_tcPr().append(shd)
-    cell.paragraphs[0].text = ""
-    first = True
-    for line in lines:
-        p = cell.paragraphs[0] if first else cell.add_paragraph()
-        first = False
-        p.alignment = WD_ALIGN_PARAGRAPH.LEFT
-        p.paragraph_format.space_before = Pt(1)
-        p.paragraph_format.space_after = Pt(1)
-        p.paragraph_format.line_spacing = 1.25
+    pPr.append(shd)
+    for i, line in enumerate(lines):
         r = p.add_run(line)
         r.font.name = FONT
         r.font.size = Pt(8.5)
@@ -783,7 +782,9 @@ def section_note(doc, lines):
         rf = OxmlElement("w:rFonts")
         rf.set(qn("w:eastAsia"), FONT)
         rPr.append(rf)
-    return table
+        if i < len(lines) - 1:
+            r.add_break()
+    return p
 
 
 def sign_block(doc, left="20   .    .    .", right="(인)", who=""):
