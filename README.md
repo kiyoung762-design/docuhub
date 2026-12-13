@@ -22,10 +22,19 @@ manifest.webmanifest    PWA 설치 정보 (name: 서식왕)
 icons/                  앱 아이콘 (32·180·192·512·maskable) — 네이비 + 문서 + 왕관
 data/verify-report.json 색인에 넣기 전 링크 검증 기록 (파일명·크기·응답)
 tools/build_forms.py    자유 양식 파일 생성 스크립트 (openpyxl · python-docx)
+tools/build_icons.py    앱 아이콘 생성 스크립트 (원본 PNG → 32·180·192·512·maskable)
 tools/verify_forms.py   만든 파일을 다시 읽어 구조·글자 확인
 tools/check_links.py    배포 후 링크·내부 파일 재확인 스크립트
 screens/                검증 캡처 (데스크톱·모바일·결과 없음)
 ```
+
+## 아이콘
+
+```bash
+python3 tools/build_icons.py --src path/to/icon-source.png
+```
+
+원본 그림의 흰 모서리를 배경 네이비로 메워 풀블리드 정사각으로 만든 뒤 `icons/` 다섯 규격을 다시 씁니다.
 
 ## 자유 양식 (8종 · 파일 9개)
 
