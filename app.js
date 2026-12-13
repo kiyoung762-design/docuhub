@@ -23,7 +23,7 @@
   var FREE_FORM_HINTS = [
     { words: ['견적서', '견적', '명세서', '거래명세표', '청구서'], ids: ['goods-contract', 'tax-invoice', 'service-contract'],
       tip: '견적서·거래명세표는 법정 양식이 없어 서식왕이 참고용 자유 양식을 만들어 두었습니다. 발주처가 정산 근거를 요구하면 아래 공식 계약서·세금계산서 서식을 함께 쓰세요.' },
-    { words: ['내용증명', '차용증', '사직서', '재직증명서', '위임장', '사업계획서', '이력서', '자기소개서', '각서', '합의서', '회의록', '보고서', '경력증명서'], ids: ['seal-delegate', 'labor-contract'],
+    { words: ['내용증명', '차용증', '사직서', '재직증명서', '위임장', '사업계획서', '경력증명서'], ids: ['seal-delegate', 'labor-contract'],
       tip: '법정 양식이 없는 문서는 위의 자유 양식 카드에서 내려받아 쓰세요. 제출처가 정한 서식이 있으면 그쪽을 먼저 확인하는 것이 안전합니다.' },
     { words: ['근로계약', '알바', '아르바이트', '직원 채용'], ids: ['labor-contract', 'four-insure-in', 'work-rules-standard'],
       tip: '근로계약은 고용노동부가 배포하는 표준근로계약서를 쓰면 근로기준법 제17조의 필수 기재사항이 빠지지 않아요.' }
@@ -289,8 +289,14 @@
     $('result-title').textContent = q
       ? (list.length ? '‘' + q + '’ 검색 결과' : '‘' + q + '’ 공식 서식 없음')
       : (state.cat === '전체' ? '전체 서식' : state.cat + ' 서식');
+    var anyFree = list.some(function (f) { return f.type === 'free'; });
+    var onlyFree = anyFree && list.every(function (f) { return f.type === 'free'; });
     $('result-sub').textContent = q
-      ? (list.length ? '소관 기관과 근거가 함께 표시됩니다. 파일은 기관 원본입니다.' : '아래 기관 사이트에서 직접 찾아보세요.')
+      ? (list.length
+        ? (onlyFree
+          ? '서식왕이 직접 만든 참고용 양식입니다. 법정 서식이 아니므로 제출 전에 내용을 확인하세요.'
+          : '소관 기관과 근거가 함께 표시됩니다. 파일은 기관 원본입니다.')
+        : '아래 기관 사이트에서 직접 찾아보세요.')
       : '이름을 치면 근거 법령과 원본 파일을 함께 보여 드립니다.';
 
     var empty = list.length === 0;
@@ -302,7 +308,7 @@
       var rel = q ? relatedFor(q) : null;
       var relForms = rel ? rel.ids.map(idOf).filter(Boolean) : [];
       $('empty-desc').innerHTML = escapeHtml(rel ? rel.tip :
-        '이 앱은 서식을 새로 만들지 않습니다. 색인에 없는 서식은 기관 사이트에서 직접 찾아보세요.');
+        '색인에 없는 서식입니다. 아래 기관 사이트에서 직접 찾아보세요.');
       if (relForms.length) {
         $('related-wrap').classList.remove('hidden');
         $('related-list').innerHTML = relForms.map(function (f) {
