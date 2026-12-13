@@ -1760,7 +1760,7 @@ window.DOCUHUB_FORMS = [
    {
     "type": "docx",
     "url": "forms/위임장.docx",
-    "size": 38146,
+    "size": 38137,
     "filename": "위임장.docx",
     "label": "DOCX"
    }
