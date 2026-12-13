@@ -25,7 +25,7 @@ tools/build_forms.py    자유 양식 파일 생성 스크립트 (openpyxl · py
 tools/build_icons.py    앱 아이콘 생성 스크립트 (원본 PNG → 32·180·192·512·maskable)
 tools/verify_forms.py   만든 파일을 다시 읽어 구조·글자 확인
 tools/check_links.py    배포 후 링크·내부 파일 재확인 스크립트
-screens/                검증 캡처 (데스크톱·모바일·결과 없음)
+screens/                검증 캡처 (01~04 기존 화면, 05~10 서식왕·자유 양식)
 ```
 
 ## 아이콘
