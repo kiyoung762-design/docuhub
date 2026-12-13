@@ -16450,7 +16450,22 @@ window.DOCUHUB_FORMS = [
   "quotation"
  ],
  "note": "기본형과 상세형(자재비·노무비·경비 구분) 중에서 고르세요. 수량×단가와 합계가 수식으로 자동 계산됩니다.",
- "formats": [],
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/견적서-기본형.xlsx",
+   "size": 7905,
+   "filename": "견적서-기본형.xlsx",
+   "label": "기본형"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/견적서-상세형.xlsx",
+   "size": 8408,
+   "filename": "견적서-상세형.xlsx",
+   "label": "상세형"
+  }
+ ],
  "type": "free",
  "xlsxTier": null
 },
@@ -16471,7 +16486,15 @@ window.DOCUHUB_FORMS = [
   "납품명세"
  ],
  "note": "품목별 수량·단가·세액과 합계금액을 자동 계산합니다. 인수자·영수란 포함.",
- "formats": [],
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/거래명세표.xlsx",
+   "size": 7442,
+   "filename": "거래명세표.xlsx",
+   "label": "XLSX"
+  }
+ ],
  "type": "free",
  "xlsxTier": null
 },

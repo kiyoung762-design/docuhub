@@ -630,7 +630,9 @@ def apply_results():
                 results[r["id"]] = r
     kept = {"clean": 0, "rough": 0, "reject": 0}
     for e in entries:
-        fmts = [f for f in e.get("formats", []) if f["type"] != "xlsx"]
+        # 이 도구가 만든 변환본(forms/xlsx/)만 걷어내고, 자유 양식 자체 xlsx 는 그대로 둔다
+        fmts = [f for f in e.get("formats", [])
+                if not (f["type"] == "xlsx" and str(f.get("url", "")).startswith("forms/xlsx/"))]
         r = results.get(e["id"])
         e.pop("xlsxOk", None)
         if r and r.get("tier") in ("clean", "rough"):
