@@ -32,7 +32,8 @@
   // 첫 화면·기본 목록에서 먼저 보여 줄 서식 (실무에서 자주 찾는 순)
   var POPULAR = ['bid-apply', 'labor-contract', 'biz-reg', 'seal-delegate', 'subcontract-notice',
     'tax-invoice', 'four-insure-in', 'goods-contract', 'bid-reg-cert', 'work-rules-standard',
-    'ftc-construction', 'fixed-date-house', 'vat-return', 'passport'];
+    'ftc-construction', 'fixed-date-house', 'vat-return', 'passport',
+    'free-quote', 'free-statement', 'free-content-cert', 'free-attorney', 'free-resignation'];
 
   var state = { q: '', cat: '전체' };
 
