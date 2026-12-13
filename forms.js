@@ -1871,7 +1871,7 @@ window.DOCUHUB_FORMS = [
    {
     "type": "docx",
     "url": "forms/차용증.docx",
-    "size": 38252,
+    "size": 38324,
     "filename": "차용증.docx",
     "label": "DOCX"
    }
