@@ -100,7 +100,7 @@ def page_setup(ws, orientation="portrait", fit_height=0):
     ws.page_margins = PageMargins(left=0.5, right=0.5, top=0.6, bottom=0.55,
                                   header=0.3, footer=0.3)
     ws.print_options.horizontalCentered = True
-    ws.oddFooter.right.text = "문서 허브 자유 양식 · 참고용"
+    ws.oddFooter.right.text = "서식왕 자유 양식 · 법정 서식 아님"
     ws.oddFooter.right.size = 8
     ws.oddFooter.right.color = GRAY
 
@@ -506,6 +506,15 @@ def build_statement(path):
 
 
 # ---------------------------------------------------------------- 공통 (docx)
+def _rfonts():
+    rf = OxmlElement("w:rFonts")
+    rf.set(qn("w:ascii"), FONT)
+    rf.set(qn("w:hAnsi"), FONT)
+    rf.set(qn("w:eastAsia"), FONT)
+    rf.set(qn("w:cs"), FONT)
+    return rf
+
+
 def new_doc():
     d = Document()
     sec = d.sections[0]
@@ -532,6 +541,17 @@ def new_doc():
         rpr.append(rfonts)
     for attr in ("w:ascii", "w:hAnsi", "w:eastAsia", "w:cs"):
         rfonts.set(qn(attr), FONT)
+
+    # 바닥글: 참고용 안내 (모든 페이지)
+    footer_p = sec.footer.paragraphs[0]
+    footer_p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    footer_p.paragraph_format.space_before = Pt(0)
+    footer_p.paragraph_format.space_after = Pt(0)
+    fr = footer_p.add_run("서식왕 자유 양식 · 법정 서식이 아닙니다 · 내용은 직접 확인해 주세요")
+    fr.font.name = FONT
+    fr.font.size = Pt(7.5)
+    fr.font.color.rgb = RGBColor(0xA0, 0xA8, 0xB8)
+    fr._element.get_or_add_rPr().append(_rfonts())
 
     # 맞춤법 검사 언어를 한국어로
     lang = OxmlElement("w:lang")
@@ -1189,11 +1209,6 @@ def build_loan(path):
     para(d, "연대보증 여부:   □ 연대보증       □ 일반보증       □ 없음", size=9.5,
          color="4A5568", align_="center", after=4)
 
-    section_note(d, [
-        "· 이 문서는 법정 서식이 아닌 통용 양식입니다. 금액이 크면 공증(공정증서)을 받아 두는 것이 안전합니다.",
-        "· 이자는 이자제한법상 최고이율을 넘을 수 없습니다.",
-        "· 실제로 돈이 오간 기록(계좌이체 내역)을 차용증과 함께 보관하세요.",
-    ])
     d.save(path)
     return path
 
