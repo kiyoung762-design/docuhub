@@ -32,13 +32,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421419",
    "size": 66310,
    "filename": "[ë³ì§ ì 3í¸ìì] ìì°°ì°¸ê°ì ì²­ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/bid-apply.xlsx",
-   "size": 6847,
-   "filename": "bid-apply.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -72,13 +65,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421407",
    "size": 55438,
    "filename": "[ë³ì§ ì 1í¸ìì] ê²½ììì°°ì°¸ê°ìê²©ë±ë¡ì¦(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/bid-reg-cert.xlsx",
-   "size": 6672,
-   "filename": "bid-reg-cert.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -112,13 +98,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421443",
    "size": 39494,
    "filename": "[ë³ì§ ì 7í¸ìì] ê³µì¬ëê¸íì¤ê³ì½ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/constr-contract.xlsx",
-   "size": 7517,
-   "filename": "constr-contract.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -153,13 +132,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421449",
    "size": 42396,
    "filename": "[ë³ì§ ì 8í¸ìì] ë¬¼íêµ¬ë§¤íì¤ê³ì½ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/goods-contract.xlsx",
-   "size": 7597,
-   "filename": "goods-contract.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -193,13 +165,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421455",
    "size": 37850,
    "filename": "[ë³ì§ ì 9í¸ìì] ì©ì­íì¤ê³ì½ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/service-contract.xlsx",
-   "size": 7701,
-   "filename": "service-contract.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -232,13 +197,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421463",
    "size": 40202,
    "filename": "[ë³ì§ ì 10í¸ìì] ê³ì½ë³´ì¦ê¸ë©ë¶ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/contract-deposit.xlsx",
-   "size": 6115,
-   "filename": "contract-deposit.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -271,13 +229,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421475",
    "size": 42513,
    "filename": "[ë³ì§ ì 12í¸ìì] íìë³´ìë³´ì¦ê¸ë©ë¶ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/warranty-deposit.xlsx",
-   "size": 6476,
-   "filename": "warranty-deposit.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -310,13 +261,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160252661",
    "size": 39832,
    "filename": "[ë³ì§ ì 3í¸ìì] ë¬¼íë©í ë° ììì¦(ì¡°ë¬ì¬ìì ê´í ë²ë¥  ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/goods-receipt.xlsx",
-   "size": 7761,
-   "filename": "goods-receipt.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -350,13 +294,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619637",
    "size": 177955,
    "filename": "[ë³ì§ ì 4í¸ìì] ì¬ììë±ë¡ ì ì²­ì(ê°ì¸ì¬ììì©)(ë²ì¸ì´ ìë ë¨ì²´ì ê³ ì ë²í¸ ì ì²­ì)Â¸ ê³µëì¬ìì ëªì¸Â¸ ìë¥ë¥¼ ì¡ë¬ë°ì ì¥ìÂ¸ í¬ìì¡°í© ì¸ë¶ëªì¸Â¸ ì¬ìì ë¨ì ê³¼ì¸ ì¬ììì ì¢ë ì¬ìì¥ ëªì¸ì(ê°ì¸ì¬ììì©Â¸ ë²ì¸ì¬ììì©)(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/biz-reg.xlsx",
-   "size": 31156,
-   "filename": "biz-reg.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -390,13 +327,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619701",
    "size": 110487,
    "filename": "[ë³ì§ ì 11í¸ìì] ì¬ììë±ë¡ ì ì ì ê³ ìÂ¸ ë²ì¸ì´ ìë ë¨ì²´ì ê³ ì ë²í¸ ì ì ì ê³ ìÂ¸ ì¬ìì ë¨ì ê³¼ì¸ ì¬ììì ì¢ë ì¬ìì¥ ì ì ì ê³ ì (ê°ì¸ì¬ììì©)Â¸ ì¬ìì ë¨ì ê³¼ì¸ ì¬ììì ì¢ë ì¬ìì¥ ì ì ì ê³ ì (ë²ì¸ì¬ììì©)(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/biz-fix.xlsx",
-   "size": 26328,
-   "filename": "biz-fix.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -429,13 +359,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619689",
    "size": 62037,
    "filename": "[ë³ì§ ì 9í¸ìì] (í´ìÂ¸ íì) ì ê³ ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/biz-close.xlsx",
-   "size": 11979,
-   "filename": "biz-close.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -469,13 +392,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619725",
    "size": 49653,
    "filename": "[ë³ì§ ì 14í¸ìì] ì¸ê¸ê³ì°ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/tax-invoice.xlsx",
-   "size": 18321,
-   "filename": "tax-invoice.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -508,13 +424,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619739",
    "size": 53565,
    "filename": "[ë³ì§ ì 14í¸ì3ìì] ë§¤ììë°íì¸ê¸ê³ì°ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/tax-invoice-self.xlsx",
-   "size": 18232,
-   "filename": "tax-invoice-self.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -549,13 +458,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619805",
    "size": 126151,
    "filename": "[ë³ì§ ì 21í¸ìì] ì¼ë°ê³¼ì¸ì ë¶ê°ê°ì¹ì¸(ìì Â¸ íì Â¸ ê¸°ííê³¼ì¸íì¤Â¸ ìì¸ì¨ ë± ì¡°ê¸°íê¸)ì ê³ ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/vat-return.xlsx",
-   "size": 35247,
-   "filename": "vat-return.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -589,13 +491,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443847",
    "size": 536551,
    "filename": "[ë³ì§ ì 24í¸ìì] [ê·¼ë¡ìë ìì²ì§ìììì¦Â¸ ê·¼ë¡ìë ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ í´ì§ìëìì²ì§ìììì¦/ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)Â¸ ê¸°ë©ë¶(ëë ê¸°ê³¼ì¸ì´ì°)ì¸ì¡ ëªì¸ìÂ¸ [ì¼ì©ê·¼ë¡ìë ì§ê¸ëªì¸ì(ìì²ì§ìììì¦)(ìëìë³´ê´ì©Â¸ ì§ê¸ì ë³´ê´ì©)]Â¸ ì¼ì©ê·¼ë¡ìë ì§ê¸ëªì¸ì(ì§ê¸ìì ì¶ì©)Â¸[ì°ê¸ìë ìì²ì§ìììì¦(ì°ë§ì ì°ì©)Â¸ ì°ê¸ìë ì§ê¸ëªì¸ì(ì°ë§ì ì°ì©)(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸.pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/withholding-receipt.xlsx",
-   "size": 146105,
-   "filename": "withholding-receipt.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -629,13 +524,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443683",
    "size": 196845,
    "filename": "[ë³ì§ ì 21í¸ìì] ìì²ì§ìì´íìí©ì ê³ ìÂ¸ ìì²ì§ìì¸ì¡íê¸ì ì²­ì(ìëì¸ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/withholding-report.xlsx",
-   "size": 50760,
-   "filename": "withholding-report.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -669,13 +557,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162512713",
    "size": 51537,
    "filename": "[ë³ì§ ì 94í¸ìì] ë©ì¸ì¦ëªì(êµ­ì¸ì§ìë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/tax-clear.xlsx",
-   "size": 7768,
-   "filename": "tax-clear.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -708,13 +589,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169922347",
    "size": 74936,
    "filename": "[ë³ì§ ì 1í¸ìì] ì§ë°©ì¸ ë©ì¸ì¦ëª(ì ì²­)ì(ì§ë°©ì¸ì§ìë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/local-tax-clear.xlsx",
-   "size": 10953,
-   "filename": "local-tax-clear.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -748,13 +622,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702291",
    "size": 62654,
    "filename": "[ë³ì§ ì 15í¸ìì] ì ìì ê³ ì(ì¸ë ëª¨ë ì´ë)(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/move-in.xlsx",
-   "size": 8745,
-   "filename": "move-in.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -853,13 +720,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169358775",
    "size": 55210,
    "filename": "[ë³ì§ ì 2í¸ìì] ë³¸ì¸ìëªì¬ì¤íì¸ì(ë³¸ì¸ìëªì¬ì¤ íì¸ ë±ì ê´í ë²ë¥  ìíë ¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/self-sign.xlsx",
-   "size": 8432,
-   "filename": "self-sign.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -893,13 +753,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628773",
    "size": 98193,
    "filename": "[ë³ì§ ì 1í¸ìì] ì¬ê¶ë°ê¸ì ì²­ì(ì¬ê¶ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/passport.xlsx",
-   "size": 12239,
-   "filename": "passport.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -1000,13 +853,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172419725",
    "size": 77356,
    "filename": "[ë³ì§ ì 1í¸ìì] íµì íë§¤ì ì ê³ ì(ì ììê±°ë ë±ììì ìë¹ìë³´í¸ì ê´í ë²ë¥  ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/ecommerce-report.xlsx",
-   "size": 8575,
-   "filename": "ecommerce-report.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -1040,13 +886,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172419875",
    "size": 69306,
    "filename": "[ë³ì§ ì 4í¸ìì] íµì íë§¤ì ë³ê²½ì ê³ ì(ì ììê±°ë ë±ììì ìë¹ìë³´í¸ì ê´í ë²ë¥  ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/ecommerce-change.xlsx",
-   "size": 8390,
-   "filename": "ecommerce-change.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -1080,13 +919,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351623",
    "size": 50198,
    "filename": "[ë³ì§ ì 15í¸ìì] ì·¨ìê·ì¹(ì ê³ ìÂ¸ ë³ê²½ì ê³ ì)(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/work-rules.xlsx",
-   "size": 7790,
-   "filename": "work-rules.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -1121,13 +953,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482133",
    "size": 97185,
    "filename": "[ë³ì§ ì 10í¸ìì] (ê·¼ë¡ìÂ¸ ìì ì¸Â¸ ë¸ë¬´ì ê³µì) ê³ ì©ë³´í í¼ë³´íìê²© ì ê³ ì(ê³ ì©ë³´íë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/ei-subscribe.xlsx",
-   "size": 15691,
-   "filename": "ei-subscribe.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -1162,13 +987,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706543",
    "size": 154593,
    "filename": "[ë³ì§ ì 6í¸ìì] êµ­ë¯¼ì°ê¸ ì¬ìì¥ê°ìì ìê²©ì·¨ë ì ê³ ìÂ¸ ê³ ì©ë³´í ê·¼ë¡ì í¼ë³´íìê²©ì·¨ë ì ê³ ìÂ¸ ê±´ê°ë³´í ì§ì¥ê°ìì ìê²©ì·¨ë ì ê³ ìÂ¸ ì°ì¬ë³´í ê·¼ë¡ì ìê²©ì·¨ë ì ê³ ìÂ¸ ì§ì¥ê°ìì ìê²©ì·¨ë ì ê³ ì(í¼ë¶ììê° ìë ê²½ì°)(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/four-insure-in.xlsx",
-   "size": 27827,
-   "filename": "four-insure-in.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -1202,13 +1020,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706557",
    "size": 86268,
    "filename": "[ë³ì§ ì 7í¸ìì] êµ­ë¯¼ì°ê¸ ì¬ìì¥ê°ìì ìê²©ìì¤ ì ê³ ìÂ¸ ê³ ì©ë³´í ê·¼ë¡ì í¼ë³´íìê²©ìì¤ ì ê³ ìÂ¸ ê±´ê°ë³´í ì§ì¥ê°ìì ìê²©ìì¤ ì ê³ ìÂ¸ ì°ì¬ë³´í ê·¼ë¡ì ìê²©ìì¤ ì ê³ ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/four-insure-out.xlsx",
-   "size": 14886,
-   "filename": "four-insure-out.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -1275,13 +1086,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345561",
    "size": 39957,
    "filename": "[ë³ì§ ì 102í¸ìì] ì°ììì ë³´ê±´ê´ë¦¬ë¹ ì¬ì©ê³íì(ì°ììì ë³´ê±´ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/safety-cost-plan.xlsx",
-   "size": 8715,
-   "filename": "safety-cost-plan.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -1315,13 +1119,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344881",
    "size": 41438,
    "filename": "[ë³ì§ ì 2í¸ìì] ìì ê´ë¦¬ìãë³´ê±´ê´ë¦¬ìãì°ìë³´ê±´ì ì ì ë± ë³´ê³ ì(ì°ììì ë³´ê±´ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/safety-officer.xlsx",
-   "size": 8626,
-   "filename": "safety-officer.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -1355,13 +1152,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344905",
    "size": 57756,
    "filename": "[ë³ì§ ì 5í¸ìì] ìì ãë³´ê±´ê´ë¦¬ ìë¬´ê³ì½ì(ì°ììì ë³´ê±´ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/safety-contract.xlsx",
-   "size": 8696,
-   "filename": "safety-contract.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -1395,13 +1185,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097299",
    "size": 67475,
    "filename": "[ë³ì§ ì 23í¸ìì] ê±´ì¤ê³µì¬ì íëê¸ê³ì½ íµë³´ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/subcontract-notice.xlsx",
-   "size": 10001,
-   "filename": "subcontract-notice.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -1467,13 +1250,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752607",
    "size": 34765,
    "filename": "[ë³ì§ ì 20í¸ìì] ì ê¸°ê³µì¬ íëê¸ê³ì½ íµì§ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/elec-subcontract.xlsx",
-   "size": 7192,
-   "filename": "elec-subcontract.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -1507,13 +1283,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705509",
    "size": 47396,
    "filename": "[ë³ì§ ì 31í¸ìì] ìë°©ìì¤ê³µì¬ë±ì íëê¸íµì§ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/fire-subcontract.xlsx",
-   "size": 7253,
-   "filename": "fire-subcontract.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -1547,13 +1316,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991273",
    "size": 62248,
    "filename": "[ë³ì§ ì 24í¸ìì] ì¬ì©ì¹ì¸ì¡°ì¬ ë° ê²ì¬ì¡°ì(ê±´ì¶ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/use-approval.xlsx",
-   "size": 11265,
-   "filename": "use-approval.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -1587,13 +1349,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991237",
    "size": 50049,
    "filename": "[ë³ì§ ì 23í¸ìì] ê±´ì¶íê°ì¡°ì¬ ë° ê²ì¬ì¡°ì(ê±´ì¶ë² ìíê·ì¹).pdf"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/building-permit.xlsx",
-   "size": 6936,
-   "filename": "building-permit.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
@@ -1649,13 +1404,6 @@ window.DOCUHUB_FORMS = [
    "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20250800410&bbs_seq=20250300356&bbs_id=29&file_ext=hwp",
    "size": 279040,
    "filename": "개정 표준취업규칙(2025년, 배포).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/work-rules-standard.xlsx",
-   "size": 112634,
-   "filename": "work-rules-standard.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "dept",
@@ -1977,18 +1725,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498989",
    "filename": "[ë³ì§ ì 5í¸ì2ìì] ì£¼í ìëì°¨ ê³ì½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17973315.xlsx",
-   "size": 11739,
-   "filename": "law-17973315.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "임대차 신고제로 보증금·월세 계약을 30일 안에 신고할 때 씁니다.",
- "xlsxOk": true
+ "note": "임대차 신고제로 보증금·월세 계약을 30일 안에 신고할 때 씁니다."
 },
 {
  "id": "law-17973319",
@@ -2019,17 +1759,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161499003",
    "filename": "[ë³ì§ ì 5í¸ì4ìì] ì£¼í ìëì°¨ ê³ì½ ë³ê²½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17973319.xlsx",
-   "size": 10777,
-   "filename": "law-17973319.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17973321",
@@ -2060,17 +1792,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161499011",
    "filename": "[ë³ì§ ì 5í¸ì5ìì] ì£¼í ìëì°¨ ê³ì½ í´ì  ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17973321.xlsx",
-   "size": 10395,
-   "filename": "law-17973321.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17973299",
@@ -2095,18 +1819,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498891",
    "filename": "[ë³ì§ ì 1í¸ìì] ë¶ëì°ê±°ëê³ì½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17973299.xlsx",
-   "size": 13885,
-   "filename": "law-17973299.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "집·땅을 사고팔 때 30일 안에 거래 신고할 때 씁니다.",
- "xlsxOk": true
+ "note": "집·땅을 사고팔 때 30일 안에 거래 신고할 때 씁니다."
 },
 {
  "id": "law-17973309",
@@ -2132,17 +1848,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498967",
    "filename": "[ë³ì§ ì 3í¸ìì] ë¶ëì°ê±°ëê³ì½ ë³ê²½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17973309.xlsx",
-   "size": 11555,
-   "filename": "law-17973309.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17973303",
@@ -2168,18 +1876,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498945",
    "filename": "[ë³ì§ ì 1í¸ì3ìì] ì£¼íì·¨ëìê¸ ì¡°ë¬ ë° ìì£¼ê³íì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17973303.xlsx",
-   "size": 12291,
-   "filename": "law-17973303.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "투기과열지구 등에서 집을 살 때 자금 출처를 함께 내는 서류입니다.",
- "xlsxOk": true
+ "note": "투기과열지구 등에서 집을 살 때 자금 출처를 함께 내는 서류입니다."
 },
 {
  "id": "law-18568069",
@@ -2210,8 +1910,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "note": "등록임대사업자가 임대차계약을 맺을 때 쓰는 법정 표준 양식입니다.",
- "xlsxOk": false
+ "note": "등록임대사업자가 임대차계약을 맺을 때 쓰는 법정 표준 양식입니다."
 },
 {
  "id": "law-18568061",
@@ -2239,17 +1938,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889777",
    "filename": "[ë³ì§ ì 21í¸ìì] ìëì°¨ê³ì½[ì ê³ ì(ì ê³ ì¦ëªì)Â¸ë³ê²½ì ê³ ì(ë³ê²½ì ê³ ì¦ëªì)](ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18568061.xlsx",
-   "size": 12430,
-   "filename": "law-18568061.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18567631",
@@ -2276,18 +1967,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889493",
    "filename": "[ë³ì§ ì 1í¸ìì] ìëì¬ìì ë±ë¡ì ì²­ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18567631.xlsx",
-   "size": 20475,
-   "filename": "law-18567631.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "주택 임대사업자로 등록해 세제 혜택을 받을 때 냅니다.",
- "xlsxOk": true
+ "note": "주택 임대사업자로 등록해 세제 혜택을 받을 때 냅니다."
 },
 {
  "id": "law-18567637",
@@ -2315,17 +1998,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889561",
    "filename": "[ë³ì§ ì 4í¸ìì] ìëì¬ìì ë±ë¡ì¬í­ ë³ê²½ì ê³ ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18567637.xlsx",
-   "size": 12078,
-   "filename": "law-18567637.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18568013",
@@ -2354,17 +2029,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889611",
    "filename": "[ë³ì§ ì 6í¸ì7ìì] ìëì¬ìì ë±ë¡(ì ë¶Â¸ ì¼ë¶)ë§ì ì ì²­ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18568013.xlsx",
-   "size": 15748,
-   "filename": "law-18568013.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18568071",
@@ -2392,17 +2059,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889819",
    "filename": "[ë³ì§ ì 25í¸ìì] ìëë³´ì¦ê¸ ì¼ë¶ë³´ì¦ì ëí ìì°¨ì¸ ëìì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18568071.xlsx",
-   "size": 8058,
-   "filename": "law-18568071.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18024271",
@@ -2430,24 +2089,16 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162512717",
    "filename": "[ë³ì§ ì 95í¸ìì] ë¯¸ë©êµ­ì¸ ë± ì´ëì ì²­ì(ì£¼íìì°¨Â¸ ìê°ìì°¨)(êµ­ì¸ì§ìë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18024271.xlsx",
-   "size": 10300,
-   "filename": "law-18024271.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "전세·상가 계약 전에 집주인 세금 체납을 확인할 때 씁니다.",
- "xlsxOk": true
+ "note": "전세·상가 계약 전에 집주인 세금 체납을 확인할 때 씁니다."
 },
 {
  "id": "law-18185215",
  "name": "상가건물 임대차 현황서",
  "cat": "부동산·임대차",
- "agency": "법제처",
+ "agency": "법무부",
  "source": "법제처 국가법령정보센터",
  "basis": "「상가건물 임대차계약서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙」 [서식 6]",
  "kw": [
@@ -2470,17 +2121,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164835307",
    "filename": "[ë³ì§ ì 6í¸ìì] ìê°ê±´ë¬¼ ìëì°¨ íí©ì(ìê°ê±´ë¬¼ ìëì°¨ê³ì½ììì íì ì¼ì ë¶ì¬ ë° ìëì°¨ ì ë³´ì ê³µì ê´í ê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18185215.xlsx",
-   "size": 7042,
-   "filename": "law-18185215.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17484909",
@@ -2507,17 +2150,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201451",
    "filename": "[ë³ì§ ì 16í¸ìì] ê±´ì¶ë¬¼ìì ì (ë³ê²½Â¸ ì ì ) ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17484909.xlsx",
-   "size": 8805,
-   "filename": "law-17484909.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17484907",
@@ -2544,17 +2179,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201445",
    "filename": "[ë³ì§ ì 15í¸ìì] ê±´ì¶ë¬¼íì (ë³ê²½Â¸ ì ì ) ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17484907.xlsx",
-   "size": 7340,
-   "filename": "law-17484907.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17484895",
@@ -2581,17 +2208,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201397",
    "filename": "[ë³ì§ ì 9í¸ì3ìì] ê±´ì¶ë¬¼íí©ë ì´ëãë°ê¸ ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17484895.xlsx",
-   "size": 8530,
-   "filename": "law-17484895.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17484923",
@@ -2616,56 +2235,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201493",
    "filename": "[ë³ì§ ì 22í¸ìì] ê±´ì¶ë¬¼ë¶ì¡´ì¬ì¦ëª ë°ê¸ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17484923.xlsx",
-   "size": 7791,
-   "filename": "law-17484923.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
-},
-{
- "id": "law-18161421",
- "name": "근로소득 원천징수영수증·지급명세서",
- "cat": "세무·사업자",
- "agency": "국세청",
- "source": "법제처 국가법령정보센터",
- "basis": "「소득세법 시행규칙」 [서식 24]",
- "kw": [
-  "근로소득",
-  "원천징수영수증",
-  "지급명세서",
-  "원천세",
-  "연말정산"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161421&lsiSeq=286379",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443847",
-   "filename": "[ë³ì§ ì 24í¸ìì] [ê·¼ë¡ìë ìì²ì§ìììì¦Â¸ ê·¼ë¡ìë ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ í´ì§ìëìì²ì§ìììì¦/ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)Â¸ ê¸°ë©ë¶(ëë ê¸°ê³¼ì¸ì´ì°)ì¸ì¡ ëªì¸ìÂ¸ [ì¼ì©ê·¼ë¡ìë ì§ê¸ëªì¸ì(ìì²ì§ìììì¦)(ìëìë³´ê´ì©Â¸ ì§ê¸ì ë³´ê´ì©)]Â¸ ì¼ì©ê·¼ë¡ìë ì§ê¸ëªì¸ì(ì§ê¸ìì ì¶ì©)Â¸[ì°ê¸ìë ìì²ì§ìììì¦(ì°ë§ì ì°ì©)Â¸ ì°ê¸ìë ì§ê¸ëªì¸ì(ì°ë§ì ì°ì©)(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸.pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443845",
-   "filename": "[ë³ì§ ì 24í¸ìì] [ê·¼ë¡ìë ìì²ì§ìììì¦Â¸ ê·¼ë¡ìë ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ í´ì§ìëìì²ì§ìììì¦/ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)Â¸ ê¸°ë©ë¶(ëë ê¸°ê³¼ì¸ì´ì°)ì¸ì¡ ëªì¸ìÂ¸ [ì¼ì©ê·¼ë¡ìë ì§ê¸ëªì¸ì(ìì²ì§ìììì¦)(ìëìë³´ê´ì©Â¸ ì§ê¸ì ë³´ê´ì©)]Â¸ ì¼ì©ê·¼ë¡ìë ì§ê¸ëªì¸ì(ì§ê¸ìì ì¶ì©)Â¸[ì°ê¸ìë ìì²ì§ìììì¦(ì°ë§ì ì°ì©)Â¸ ì°ê¸ìë ì§ê¸ëªì¸ì(ì°ë§ì ì°ì©)(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸.hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18161421.xlsx",
-   "size": 146104,
-   "filename": "law-18161421.xlsx",
-   "label": "XLSX(참고)"
-  }
- ],
- "type": "law",
- "note": "직원 급여를 줬을 때 원천징수 내역을 남기는 서식입니다.",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18161411",
@@ -2692,17 +2264,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443771",
    "filename": "[ë³ì§ ì 23í¸ìì] [ì´ìãë°°ë¹ìë ìì²ì§ìììì¦Â¸ ì´ìãë°°ë¹ìë ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ ê±°ì£¼ìì ì¬ììë ì§ê¸ëªì¸ì(ë°íì ë³´ê³ ì©)Â¸ [ì¬ììë ìì²ì§ìììì¦(ì°ë§ì ì°ì©)Â¸ ì¬ììë ì§ê¸ëªì¸ì(ì°ë§ì ì°ì©)(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ ê±°ì£¼ìì ê¸°íìë ì§ê¸ëªì¸ì(ë°íì ë³´ê³ ì©)Â¸ ë¹ê±°ì£¼ìì ì¬ìÂ·ì ë°ë± ìëÂ·ì¬ì©ë£Â·ì¸ì ì©ì­Â·ê¸°íìë ì§ê¸ëªì¸ì(ë°íìë³´ê³ ì©)Â¸ [ì¢êµì¸ìë ìì²ì§ìììì¦(ì°.hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18161411.xlsx",
-   "size": 165532,
-   "filename": "law-18161411.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18161431",
@@ -2730,18 +2294,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443951",
    "filename": "[ë³ì§ ì 25í¸ìì] ìëìë³ ê·¼ë¡ìë ìì²ì§ìë¶Â¸ ìëìë³ ì¬ììë ìì²ì§ìë¶Â¸ ìëìë³ ì°ê¸ìë ìì²ì§ìë¶Â¸ ìëìë³ ì¢êµì¸ìë ìì²ì§ìë¶(ìëì¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18161431.xlsx",
-   "size": 37645,
-   "filename": "law-18161431.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "직원별 원천징수 내역을 사업장에서 기록해 두는 장부입니다.",
- "xlsxOk": true
+ "note": "직원별 원천징수 내역을 사업장에서 기록해 두는 장부입니다."
 },
 {
  "id": "law-18161531",
@@ -2767,18 +2323,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444379",
    "filename": "[ë³ì§ ì 40í¸ìì] ì¢í©ìëì¸ãëì´ì´í¹ë³ì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ìÂ¸ ì¢í©ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ì (ë¨ì¼ìë-ë¨ìê²½ë¹ì¨ì ì©ëììì©)(ì°ê¸ãê¸°íìë í¨ê» ìë ê²½ì° í¬í¨)Â¸ ì¢í©ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ì(ë¨ì¼ìë-ì¢êµì¸ìëìì©)Â¸ ì¢í©ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ì(ë¶ë¦¬ê³¼ì¸ ìëìì©)(ìëì¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18161531.xlsx",
-   "size": 212595,
-   "filename": "law-18161531.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "매년 5월 종합소득세 신고할 때 쓰는 주 서식입니다.",
- "xlsxOk": true
+ "note": "매년 5월 종합소득세 신고할 때 쓰는 주 서식입니다."
 },
 {
  "id": "law-18161515",
@@ -2805,18 +2353,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444297",
    "filename": "[ë³ì§ ì 37í¸ìì] ìëãì¸ì¡ ê³µì ì ê³ ì/ê·¼ë¡ìëì ìëãì¸ì¡ ê³µì ì ê³ ì(ìëì ëí ì°ë§ì ì°ì©)Â¸ ìëãì¸ì¡ ê³µì ì ê³ ì(ì¢êµì¸ìëì ëí ì°ë§ì ì°ì©)(ìëì¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18161515.xlsx",
-   "size": 94267,
-   "filename": "law-18161515.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "직원이 연말정산 때 회사에 내는 공제 신고서입니다.",
- "xlsxOk": true
+ "note": "직원이 연말정산 때 회사에 내는 공제 신고서입니다."
 },
 {
  "id": "law-18161533",
@@ -2844,17 +2384,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444481",
    "filename": "[ë³ì§ ì 40í¸ì2ìì] í´ì§ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ì ì°ê³ì°ì(ìëì¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18161533.xlsx",
-   "size": 22445,
-   "filename": "law-18161533.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18161427",
@@ -2880,17 +2412,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443919",
    "filename": "[ë³ì§ ì 24í¸ì4ìì] ê°ì´ì§ê¸ëªì¸ì(ê·¼ë¡ìë)(ì§ê¸ì ë³´ê´ì©Â¸ì§ê¸ì ì ì¶ì©)Â¸ ê°ì´ì§ê¸ëªì¸ì(ê±°ì£¼ìì ì¬ììë)(ì§ê¸ì ë³´ê´ì©Â¸ì§ê¸ì ì ì¶ì©)Â¸ ê°ì´ì§ê¸ëªì¸ì(ê±°ì£¼ìì ê¸°íìë)(ì§ê¸ì ë³´ê´ì©Â¸ì§ê¸ì ì ì¶ì©)(ìëì¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18161427.xlsx",
-   "size": 33267,
-   "filename": "law-18161427.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18161573",
@@ -2914,18 +2438,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444635",
    "filename": "[ë³ì§ ì 45í¸ì2ìì] ê¸°ë¶ê¸ììì¦(ìëì¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18161573.xlsx",
-   "size": 15375,
-   "filename": "law-18161573.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "기부금을 받은 단체가 기부자에게 발급하는 영수증 서식입니다.",
- "xlsxOk": true
+ "note": "기부금을 받은 단체가 기부자에게 발급하는 영수증 서식입니다."
 },
 {
  "id": "law-18044671",
@@ -2954,8 +2470,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "note": "부가세 신고 때 매출 세금계산서를 모아 적는 표입니다.",
- "xlsxOk": false
+ "note": "부가세 신고 때 매출 세금계산서를 모아 적는 표입니다."
 },
 {
  "id": "law-18044673",
@@ -2984,8 +2499,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "note": "부가세 신고 때 매입 세금계산서를 모아 적는 표입니다.",
- "xlsxOk": false
+ "note": "부가세 신고 때 매입 세금계산서를 모아 적는 표입니다."
 },
 {
  "id": "law-18044683",
@@ -3013,17 +2527,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162620003",
    "filename": "[ë³ì§ ì 44í¸ìì] ê°ì´ê³¼ì¸ì ë¶ê°ê°ì¹ì¸ (ìì ì ê³ ìÂ¸ ì ê³ ìÂ¸ ê¸°ííê³¼ì¸íì¤ì ê³ ì)(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18044683.xlsx",
-   "size": 31228,
-   "filename": "law-18044683.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18044613",
@@ -3049,17 +2555,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619751",
    "filename": "[ë³ì§ ì 14í¸ì5ìì] ìì ììì¸ê¸ê³ì°ì ë°ê¸ì ì²­ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18044613.xlsx",
-   "size": 8584,
-   "filename": "law-18044613.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18044607",
@@ -3089,8 +2587,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "note": "거래처가 세금계산서를 안 끊어 줄 때 매입자가 발행하기 위해 냅니다.",
- "xlsxOk": false
+ "note": "거래처가 세금계산서를 안 끊어 줄 때 매입자가 발행하기 위해 냅니다."
 },
 {
  "id": "law-18044635",
@@ -3117,8 +2614,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "note": "건물 임대료를 받는 사업자가 부가세 신고 때 함께 내는 서식입니다.",
- "xlsxOk": false
+ "note": "건물 임대료를 받는 사업자가 부가세 신고 때 함께 내는 서식입니다."
 },
 {
  "id": "law-18410577",
@@ -3144,17 +2640,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168517233",
    "filename": "[ë³ì§ ì 1í¸ìì] ë²ì¸ì¸ ê³¼ì¸íì¤ ë° ì¸ì¡ì ê³ ì(ë²ì¸ì¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18410577.xlsx",
-   "size": 19467,
-   "filename": "law-18410577.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18410845",
@@ -3180,18 +2668,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168518423",
    "filename": "[ë³ì§ ì 73í¸ìì] ë²ì¸ì¤ë¦½ì ê³  ë° ì¬ììë±ë¡ì ì²­ìÂ¸ êµ­ë´ì¬ìì¥ì¤ì¹ì ê³ ì(ì¸êµ­ë²ì¸)(ë²ì¸ì¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18410845.xlsx",
-   "size": 24024,
-   "filename": "law-18410845.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "법인을 새로 만들고 사업자등록까지 한 번에 할 때 씁니다.",
- "xlsxOk": true
+ "note": "법인을 새로 만들고 사업자등록까지 한 번에 할 때 씁니다."
 },
 {
  "id": "law-18410719",
@@ -3217,17 +2697,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168517969",
    "filename": "[ë³ì§ ì 58í¸ìì] ë²ì¸ì¸ ì¤ê°ìë© ì ê³ ë©ë¶ê³ì°ì(ë²ì¸ì¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18410719.xlsx",
-   "size": 13098,
-   "filename": "law-18410719.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18045797",
@@ -3253,17 +2725,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162625973",
    "filename": "[ë³ì§ ì 9í¸ìì] ììì¸ê³¼ì¸íì¤ì ê³  ë° ìì§ë©ë¶ê³ì°ìÂ¸ ììì¸ê³¼ì¸ê°ì¡ê³ì°ëªì¸ìÂ¸ ììì¸ë³ ììì¬ì° ë° íê°ëªì¸ìÂ¸ ì±ë¬´ãê³µê³¼ê¸ãì¥ë¡ë¹ì© ë° ììê³µì ëªì¸ìÂ¸ ë°°ì°ì ììê³µì  ëªì¸ìÂ¸ ììê°ìì  1(2)ë ì´ë´ ì²ë¶ì¬ì°ãì±ë¬´ë¶ë´ë´ì­ ë° ì¬ì©ì²ìëªëªì¸ì (ê°)Â¸ ììê°ìì  1(2)ë ì´ë´ ì²ë¶ì¬ì°ãì±ë¬´ë¶ë´ë´ì­ ë° ì¬ì©ì²ìëªëªì¸ì (ì)Â¸ ìë¦¬ë²ì¸ ììì¸ ë©´ì  ë° ë©ë¶ ëªì¸ìÂ¸ ê°ì(ìë)ììê³µì  ì¬íê´ë¦¬ì¶ì§ì¬ì  ì ê³  ë° ìì§ë©ë¶ ê³ì°ìÂ¸ ê°ììì ë©ë¶ì ì.hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18045797.xlsx",
-   "size": 72788,
-   "filename": "law-18045797.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18045799",
@@ -3289,17 +2753,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162626011",
    "filename": "[ë³ì§ ì 10í¸ìì] ì¦ì¬ì¸ê³¼ì¸íì¤ì ê³  ë° ìì§ë©ë¶ê³ì°ì(ê¸°ë³¸ì¸ì¨ ì ì© ì¦ì¬ì¬ì° ì ê³ ì©)Â¸ ì¦ì¬ì¬ì° ë° íê°ëªì¸ìÂ¸ ê°ìì¹ê³ ì¦ì¬ì¸ ë©ë¶ì ì ì¦ì¬ì¬ì°íê° ë° ë©ë¶ì ì ì¸ì¡ ê³ì°ëªì¸ìÂ¸ í¼ì¸ ë° ì¶ì° ì¦ì¬ì¬ì° ê³µì  ëªì¸ìÂ¸ í¼ì¸ ì¦ì¬ì¬ì° ê³µì  ì¶ì§ì¬ì  ì ê³  ë° ìì§ë©ë¶ ê³ì°ìÂ¸ ìíãê³¨ëí ë± ì¦ì¬ì¬ì° ëªì¸ìÂ¸ ê³µìµë²ì¸ ë± ê´ë ¨ ê°ì°ì¸ ëªì¸ì(ììì¸ ë° ì¦ì¬ì¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18045799.xlsx",
-   "size": 53304,
-   "filename": "law-18045799.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18045811",
@@ -3326,18 +2782,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162626133",
    "filename": "[ë³ì§ ì 11í¸ìì] ììì¸(ì¦ì¬ì¸) ì°ë¶ì°ë©íê°(ë³ê²½Â¸ ì² í) ì ì²­ìÂ¸ ì°ë¶ì°ë©ì¸ì¡ ê³ì°ëªì¸(ììì¸ ë° ì¦ì¬ì¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18045811.xlsx",
-   "size": 16758,
-   "filename": "law-18045811.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "세금을 여러 해에 나눠 낼 수 있게 해 달라고 신청할 때 씁니다.",
- "xlsxOk": true
+ "note": "세금을 여러 해에 나눠 낼 수 있게 해 달라고 신청할 때 씁니다."
 },
 {
  "id": "law-18068001",
@@ -3365,18 +2813,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782045",
    "filename": "[ë³ì§ ì 16í¸ì2ìì] ê³¼ì¸íì¤ ë° ì¸ì¡ì ê²°ì (ê²½ì )ì²­êµ¬ì[ãêµ­ì¸ê¸°ë³¸ë²ã ì 45ì¡°ì2 ëë ãìëì¸ë²ã ì 118ì¡°ì15ì ë°ë¥¸ ê²°ì (ê²½ì ) ì²­êµ¬]Â¸ ê³¼ì¸íì¤ ë° ì¸ì¡ì ê²½ì ì²­êµ¬ì(ãêµ­ì ì¡°ì¸ì¡°ì ì ê´í ë²ë¥ ã ì 6ì¡°ì ë°ë¥¸ ê²½ì ì²­êµ¬)(êµ­ì¸ê¸°ë³¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18068001.xlsx",
-   "size": 16969,
-   "filename": "law-18068001.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "세금이 과하게 나왔을 때 돌려 달라고 청구하는 서식입니다.",
- "xlsxOk": true
+ "note": "세금이 과하게 나왔을 때 돌려 달라고 청구하는 서식입니다."
 },
 {
  "id": "law-18068011",
@@ -3400,17 +2840,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782081",
    "filename": "[ë³ì§ ì 20í¸ìì] êµ­ì¸íê¸ê¸ì ì²­ì(êµ­ì¸ê¸°ë³¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18068011.xlsx",
-   "size": 6947,
-   "filename": "law-18068011.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18068141",
@@ -3437,8 +2869,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "note": "세무조사 결과에 이의가 있을 때 과세 전에 다투는 절차 서식입니다.",
- "xlsxOk": false
+ "note": "세무조사 결과에 이의가 있을 때 과세 전에 다투는 절차 서식입니다."
 },
 {
  "id": "law-18191291",
@@ -3469,8 +2900,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "note": "집·차를 사고 60일 안에 취득세를 신고할 때 씁니다.",
- "xlsxOk": false
+ "note": "집·차를 사고 60일 안에 취득세를 신고할 때 씁니다."
 },
 {
  "id": "law-18191309",
@@ -3497,17 +2927,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164920533",
    "filename": "[ë³ì§ ì 9í¸ìì] ë±ë¡ì ëí ë±ë¡ë©´íì¸ ì ê³ ì(ê¸°í ë´ ì ê³ Â¸ ê¸°í í ì ê³ )(ì§ë°©ì¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18191309.xlsx",
-   "size": 12575,
-   "filename": "law-18191309.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18191545",
@@ -3534,17 +2956,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164921455",
    "filename": "[ë³ì§ ì 63í¸ì5ìì] ì£¼í ì¬ì°ì¸ ë©ë¶ì ì ì ì²­ì(ì§ë°©ì¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18191545.xlsx",
-   "size": 7561,
-   "filename": "law-18191545.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18502899",
@@ -3570,17 +2984,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924083",
    "filename": "[ë³ì§ ì 22í¸ìì] ì§ë°©ì¸ íê¸ì²­êµ¬ìÂ¸ ì§ë°©ì¸íê¸ê¸ ì§ê¸ì²­êµ¬ì(ì§ë°©ì¸ê¸°ë³¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18502899.xlsx",
-   "size": 15683,
-   "filename": "law-18502899.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18502531",
@@ -3608,17 +3014,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169922519",
    "filename": "[ë³ì§ ì 20í¸ìì] ì·¨ëì¸(ë±ë¡ë©´íì¸) ë©ë¶íì¸ì(ì§ë°©ì¸ì§ìë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18502531.xlsx",
-   "size": 8361,
-   "filename": "law-18502531.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18438063",
@@ -3644,18 +3042,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824499",
    "filename": "[ë³ì§ ì 64í¸ì2ìì] ê·ì ê·¼ë¡ì¥ë ¤ê¸ãìëì¥ë ¤ê¸(ì ê¸°Â¸ ê¸°í í) ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18438063.xlsx",
-   "size": 30587,
-   "filename": "law-18438063.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "일하는 저소득 가구가 장려금을 받기 위해 신청하는 서식입니다.",
- "xlsxOk": true
+ "note": "일하는 저소득 가구가 장려금을 받기 위해 신청하는 서식입니다."
 },
 {
  "id": "law-18437691",
@@ -3682,18 +3072,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168823233",
    "filename": "[ë³ì§ ì 11í¸ìì] ì¤ìê¸°ì ì·¨ìì ìëì¸ ê°ë©´ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18437691.xlsx",
-   "size": 8408,
-   "filename": "law-18437691.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "중소기업에 취업한 청년·경력단절자 등이 감면을 받을 때 냅니다.",
- "xlsxOk": true
+ "note": "중소기업에 취업한 청년·경력단절자 등이 감면을 받을 때 냅니다."
 },
 {
  "id": "law-18438173",
@@ -3722,17 +3104,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824931",
    "filename": "[ë³ì§ ì 69í¸ì10ìì] ìê·ëª¨ ê°ì¸ì¬ìì ë¶ê°ê°ì¹ì¸ ê°ë©´ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18438173.xlsx",
-   "size": 13398,
-   "filename": "law-18438173.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18437947",
@@ -3760,17 +3134,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824097",
    "filename": "[ë³ì§ ì 60í¸ì16ìì] ìíì£¼í ìëì¬ììì ëí ì¸ì¡ê°ë©´ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18437947.xlsx",
-   "size": 13495,
-   "filename": "law-18437947.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18437889",
@@ -3798,8 +3164,7 @@ window.DOCUHUB_FORMS = [
    "filename": "[ë³ì§ ì 56í¸ìì] ìëìëì¸ ë¶í ë©ë¶ ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
   }
  ],
- "type": "law",
- "xlsxOk": false
+ "type": "law"
 },
 {
  "id": "law-18438239",
@@ -3826,14 +3191,13 @@ window.DOCUHUB_FORMS = [
    "filename": "[ë³ì§ ì 74í¸ì6ìì] ì ì©ì¹´ëë±ìëê³µì ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
   }
  ],
- "type": "law",
- "xlsxOk": false
+ "type": "law"
 },
 {
  "id": "law-17288035",
  "name": "표준근로계약서 (외국인근로자)",
  "cat": "인사·노무",
- "agency": "법제처",
+ "agency": "고용노동부",
  "source": "법제처 국가법령정보센터",
  "basis": "「외국인근로자의 고용 등에 관한 법률 시행규칙」 [서식 6]",
  "kw": [
@@ -3855,18 +3219,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152583451",
    "filename": "[ë³ì§ ì 6í¸ìì] íì¤ê·¼ë¡ê³ì½ì(Standard Labor Contract)(ì¸êµ­ì¸ê·¼ë¡ìì ê³ ì© ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17288035.xlsx",
-   "size": 11318,
-   "filename": "law-17288035.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "외국인 근로자를 고용할 때 쓰는 고용노동부 표준 양식입니다.",
- "xlsxOk": true
+ "note": "외국인 근로자를 고용할 때 쓰는 고용노동부 표준 양식입니다."
 },
 {
  "id": "law-18680679",
@@ -3894,17 +3250,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351645",
    "filename": "[ë³ì§ ì 19í¸ìì] ê·¼ë¡ê³ì½ í´ì§ì(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18680679.xlsx",
-   "size": 5912,
-   "filename": "law-18680679.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18680643",
@@ -3933,18 +3281,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351529",
    "filename": "[ë³ì§ ì 2í¸ìì] ê²½ìì ì´ì ì ìí í´ê³ ê³í ì ê³ ì(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18680643.xlsx",
-   "size": 12217,
-   "filename": "law-18680643.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "정리해고를 하려면 노동청에 미리 신고할 때 쓰는 서식입니다.",
- "xlsxOk": true
+ "note": "정리해고를 하려면 노동청에 미리 신고할 때 쓰는 서식입니다."
 },
 {
  "id": "law-18680645",
@@ -3971,18 +3311,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351537",
    "filename": "[ë³ì§ ì 3í¸ìì] ë¶ë¹í´ê³ ë±ì êµ¬ì  ì ì²­ì(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18680645.xlsx",
-   "size": 7944,
-   "filename": "law-18680645.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "부당하게 해고됐을 때 노동위원회에 구제를 신청하는 서식입니다.",
- "xlsxOk": true
+ "note": "부당하게 해고됐을 때 노동위원회에 구제를 신청하는 서식입니다."
 },
 {
  "id": "law-14674039",
@@ -4009,18 +3341,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=117038143",
    "filename": "[ë³ì§ ì 1í¸ìì] (íì ê¸ì¬íÂ¸ íì ê¸°ì¬íÂ¸ í¼í©í) í´ì§ì°ê¸ê·ì½ ì ê³ ì(ê·¼ë¡ìí´ì§ê¸ì¬ ë³´ì¥ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-14674039.xlsx",
-   "size": 10042,
-   "filename": "law-14674039.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "직원 퇴직연금 제도를 도입할 때 관할청에 신고하는 서식입니다.",
- "xlsxOk": true
+ "note": "직원 퇴직연금 제도를 도입할 때 관할청에 신고하는 서식입니다."
 },
 {
  "id": "law-14674041",
@@ -4047,17 +3371,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=117038191",
    "filename": "[ë³ì§ ì 2í¸ìì] (íì ê¸ì¬íÂ¸ íì ê¸°ì¬íÂ¸ í¼í©í) í´ì§ì°ê¸ì ë íì§ì ê³ ì(ê·¼ë¡ìí´ì§ê¸ì¬ ë³´ì¥ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-14674041.xlsx",
-   "size": 11192,
-   "filename": "law-14674041.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18001627",
@@ -4084,17 +3400,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162122929",
    "filename": "[ë³ì§ ì 1í¸ìì] ë¸ëì¡°í©(ì¤ë¦½Â¸ ì¤ë¦½ì ê³ ì¬í­ ë³ê²½)ì ê³ ì(ë¸ëì¡°í© ë° ë¸ëê´ê³ì¡°ì ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18001627.xlsx",
-   "size": 13104,
-   "filename": "law-18001627.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18001661",
@@ -4118,17 +3426,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123067",
    "filename": "[ë³ì§ ì 8í¸ìì] ë¨ì²´íì½ì ê³ ì(ë¸ëì¡°í© ë° ë¸ëê´ê³ì¡°ì ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18001661.xlsx",
-   "size": 9949,
-   "filename": "law-18001661.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18001667",
@@ -4152,17 +3452,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123089",
    "filename": "[ë³ì§ ì 10í¸ìì] ë¸ëììì¡°ì ì ì²­ì(ë¸ëì¡°í© ë° ë¸ëê´ê³ì¡°ì ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18001667.xlsx",
-   "size": 10109,
-   "filename": "law-18001667.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18679875",
@@ -4187,18 +3479,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172346919",
    "filename": "[ë³ì§ ì 3í¸ì2ìì] ê°ì´ëì§ê¸ê¸ ì§ê¸ì²­êµ¬ì(ìê¸ì±ê¶ë³´ì¥ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18679875.xlsx",
-   "size": 13333,
-   "filename": "law-18679875.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "회사가 임금을 못 주고 문을 닫았을 때 근로자가 대신 받는 청구서입니다.",
- "xlsxOk": true
+ "note": "회사가 임금을 못 주고 문을 닫았을 때 근로자가 대신 받는 청구서입니다."
 },
 {
  "id": "law-18680675",
@@ -4222,24 +3506,16 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351633",
    "filename": "[별지 제17호서식] 임금대장(근로기준법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18680675.xlsx",
-   "size": 8535,
-   "filename": "law-18680675.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "직원별 임금을 적어 두는 법정 장부입니다. 3년간 보관해야 합니다.",
- "xlsxOk": true
+ "note": "직원별 임금을 적어 두는 법정 장부입니다. 3년간 보관해야 합니다."
 },
 {
  "id": "law-16618221",
  "name": "건설근로자 경력증명서",
  "cat": "인사·노무",
- "agency": "법제처",
+ "agency": "고용노동부",
  "source": "법제처 국가법령정보센터",
  "basis": "「건설근로자의 고용개선 등에 관한 법률 시행규칙」 [서식 3]",
  "kw": [
@@ -4258,24 +3534,16 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=143772907",
    "filename": "[별지 제3호서식] 건설근로자 경력증명서(직종별 근무이력)(건설근로자의 고용개선 등에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-16618221.xlsx",
-   "size": 6910,
-   "filename": "law-16618221.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "건설 일용직 근로자가 직종별 근무 이력을 증명받을 때 씁니다.",
- "xlsxOk": true
+ "note": "건설 일용직 근로자가 직종별 근무 이력을 증명받을 때 씁니다."
 },
 {
  "id": "law-16618229",
  "name": "건설근로자 퇴직공제 가입 신청서",
  "cat": "4대보험",
- "agency": "법제처",
+ "agency": "고용노동부",
  "source": "법제처 국가법령정보센터",
  "basis": "「건설근로자의 고용개선 등에 관한 법률 시행규칙」 [서식 7]",
  "kw": [
@@ -4298,18 +3566,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=143772931",
    "filename": "[별지 제7호서식] 건설근로자 퇴직공제 가입 신청서(건설근로자의 고용개선 등에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-16618229.xlsx",
-   "size": 8802,
-   "filename": "law-16618229.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "건설현장 일용근로자를 퇴직공제에 가입시킬 때 냅니다.",
- "xlsxOk": true
+ "note": "건설현장 일용근로자를 퇴직공제에 가입시킬 때 냅니다."
 },
 {
  "id": "law-18275193",
@@ -4335,18 +3595,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166730955",
    "filename": "[ë³ì§ ì 2í¸ìì] êµ­ë¯¼ì°ê¸ ë¹ì°ì ì©ì¬ìì¥ í´ë¹ì ê³ ìÂ¸ ê±´ê°ë³´í ì¬ìì¥(ê¸°ê´) ì ì©ì ê³ ìÂ¸ ê³ ì©ë³´í(ë³´íê´ê³ ì±ë¦½ì ê³ ìÂ¸ ë³´íê°ìì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))Â¸ ì°ì¬ë³´í(ë³´íê´ê³ ì±ë¦½ì ê³ ìÂ¸ ë³´íê°ìì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18275193.xlsx",
-   "size": 27012,
-   "filename": "law-18275193.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "직원을 처음 채용해 사업장을 4대보험에 가입할 때 내는 서식입니다.",
- "xlsxOk": true
+ "note": "직원을 처음 채용해 사업장을 4대보험에 가입할 때 내는 서식입니다."
 },
 {
  "id": "law-18275199",
@@ -4373,18 +3625,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166730983",
    "filename": "[ë³ì§ ì 4í¸ìì] êµ­ë¯¼ì°ê¸ ì¬ìì¥ íí´ì ê³ ìÂ¸ ê±´ê°ë³´í ì¬ìì¥ íí´ì ê³ ìÂ¸ ê³ ì©ë³´í ë³´íê´ê³(ìë©¸ì ê³ ìÂ¸ í´ì§ì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))Â¸ ì°ì¬ë³´í ë³´íê´ê³(ìë©¸ì ê³ ìÂ¸ í´ì§ì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18275199.xlsx",
-   "size": 12987,
-   "filename": "law-18275199.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "사업을 접거나 직원이 없어 보험관계를 끝낼 때 냅니다.",
- "xlsxOk": true
+ "note": "사업을 접거나 직원이 없어 보험관계를 끝낼 때 냅니다."
 },
 {
  "id": "law-18275297",
@@ -4411,18 +3655,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166731359",
    "filename": "[ë³ì§ ì 23í¸ìì] ê³ ì©ãì°ì¬ë³´í(ìê¸ì±ê¶ë¶ë´ê¸ ë±) ë³´íë£ì ê³ ì(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18275297.xlsx",
-   "size": 16638,
-   "filename": "law-18275297.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "해마다 직원 보수 총액을 신고해 보험료를 정산할 때 씁니다.",
- "xlsxOk": true
+ "note": "해마다 직원 보수 총액을 신고해 보험료를 정산할 때 씁니다."
 },
 {
  "id": "law-18275413",
@@ -4449,18 +3685,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166731743",
    "filename": "[ë³ì§ ì 59í¸ìì] ìììì ê³ ì©ë³´íê°ìì ì²­ì(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18275413.xlsx",
-   "size": 11837,
-   "filename": "law-18275413.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "직원 없이 혼자 일하는 사업자가 실업급여를 대비해 가입할 때 냅니다.",
- "xlsxOk": true
+ "note": "직원 없이 혼자 일하는 사업자가 실업급여를 대비해 가입할 때 냅니다."
 },
 {
  "id": "law-18479369",
@@ -4489,17 +3717,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482857",
    "filename": "[ë³ì§ ì 100í¸ìì] (ì¡ìí´ì§ ê¸ì¬Â¸ ì¡ìê¸° ê·¼ë¡ìê° ë¨ì¶ ê¸ì¬)ì ì²­ì(ê³ ì©ë³´íë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18479369.xlsx",
-   "size": 16880,
-   "filename": "law-18479369.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18479379",
@@ -4525,17 +3745,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482893",
    "filename": "[ë³ì§ ì 105í¸ìì] ì¶ì°ì íí´ê° ê¸ì¬ë± ì ì²­ì(ì¶ì°ì íí´ê°Â¸ ì ì°ãì¬ì°í´ê°Â¸ ë°°ì°ì ì¶ì°ì íí´ê°Â¸ ëìì¹ë£í´ê°Â¸ ë°°ì°ì ì ì°ãì¬ì°í´ê°)(ê³ ì©ë³´íë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18479379.xlsx",
-   "size": 14503,
-   "filename": "law-18479379.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17981109",
@@ -4560,17 +3772,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706597",
    "filename": "[ë³ì§ ì 11í¸ìì] êµ­ë¯¼ì°ê¸ê°ìì ì¦ëªì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17981109.xlsx",
-   "size": 5948,
-   "filename": "law-17981109.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17981107",
@@ -4597,17 +3801,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706591",
    "filename": "[ë³ì§ ì 10í¸ìì] êµ­ë¯¼ì°ê¸ê°ìì ì¦ëªì ë°ê¸ ì ì²­ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17981107.xlsx",
-   "size": 9005,
-   "filename": "law-17981107.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17981267",
@@ -4635,17 +3831,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706745",
    "filename": "[ë³ì§ ì 23í¸ìì] (ë°íì¼ìê¸Â¸ ì¬ë§ì¼ìê¸) ì§ê¸ ì²­êµ¬ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17981267.xlsx",
-   "size": 17512,
-   "filename": "law-17981267.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18482129",
@@ -4672,17 +3860,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566641",
    "filename": "[ë³ì§ ì 31í¸ìì] ê±´ê°ë³´í ì²´ë©ë³´íë£ ë¶í ë©ë¶ ì ì²­ì(êµ­ë¯¼ê±´ê°ë³´íë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18482129.xlsx",
-   "size": 12400,
-   "filename": "law-18482129.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18482059",
@@ -4709,17 +3889,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566375",
    "filename": "[ë³ì§ ì 10í¸ìì] ê±´ê°ë³´íì¦(ë°ê¸Â¸ ê¸°ì¬ì¬í­ ë³ê²½)ì ì²­ì(êµ­ë¯¼ê±´ê°ë³´íë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18482059.xlsx",
-   "size": 10214,
-   "filename": "law-18482059.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17981103",
@@ -4749,8 +3921,7 @@ window.DOCUHUB_FORMS = [
    "filename": "[ë³ì§ ì 8í¸ìì] êµ­ë¯¼ì°ê¸ ì§ì­ê°ìì ìê²©ì·¨ëì ê³ ìÂ¸ ê±´ê°ë³´í ì§ì­ê°ìì ìê²©ì·¨ëãë³ëì ê³ ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).hwp"
   }
  ],
- "type": "law",
- "xlsxOk": false
+ "type": "law"
 },
 {
  "id": "law-17995153",
@@ -4778,18 +3949,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991005",
    "filename": "[ë³ì§ ì 1í¸ì4ìì] ê±´ì¶ãëìì ãì©ëë³ê²½ (ë³ê²½)íê° ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17995153.xlsx",
-   "size": 32589,
-   "filename": "law-17995153.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "건물을 새로 짓거나 크게 고칠 때 구청에 내는 주 서식입니다.",
- "xlsxOk": true
+ "note": "건물을 새로 짓거나 크게 고칠 때 구청에 내는 주 서식입니다."
 },
 {
  "id": "law-17995167",
@@ -4816,17 +3979,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991061",
    "filename": "[ë³ì§ ì 6í¸ìì] ê±´ì¶ãëìì ãì©ëë³ê²½ (ë³ê²½)ì ê³ ì(ê±´ì¶ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17995167.xlsx",
-   "size": 29906,
-   "filename": "law-17995167.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17995171",
@@ -4851,18 +4006,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991085",
    "filename": "[ë³ì§ ì 8í¸ìì] ê°ì¤ê±´ì¶ë¬¼ ì¶ì¡°ì ê³ ì(ê±´ì¶ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17995171.xlsx",
-   "size": 12092,
-   "filename": "law-17995171.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "공사용 임시 건물(가설 사무소·창고)을 세울 때 신고합니다.",
- "xlsxOk": true
+ "note": "공사용 임시 건물(가설 사무소·창고)을 세울 때 신고합니다."
 },
 {
  "id": "law-17995183",
@@ -4886,18 +4033,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991123",
    "filename": "[ë³ì§ ì 13í¸ìì] ì°©ê³µì ê³ ì(ê±´ì¶ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17995183.xlsx",
-   "size": 12680,
-   "filename": "law-17995183.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "허가받은 건물 공사를 시작할 때 구청에 내는 서식입니다.",
- "xlsxOk": true
+ "note": "허가받은 건물 공사를 시작할 때 구청에 내는 서식입니다."
 },
 {
  "id": "law-17995185",
@@ -4921,17 +4060,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991131",
    "filename": "[ë³ì§ ì 14í¸ìì] ì°©ê³µì°ê¸°ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17995185.xlsx",
-   "size": 8833,
-   "filename": "law-17995185.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17995191",
@@ -4958,18 +4089,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991149",
    "filename": "[ë³ì§ ì 17í¸ìì] (ìì)ì¬ì©ì¹ì¸ ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17995191.xlsx",
-   "size": 36789,
-   "filename": "law-17995191.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "공사를 마치고 건물을 쓸 수 있게 승인을 받을 때 냅니다.",
- "xlsxOk": true
+ "note": "공사를 마치고 건물을 쓸 수 있게 승인을 받을 때 냅니다."
 },
 {
  "id": "law-17995201",
@@ -4994,17 +4117,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991193",
    "filename": "[ë³ì§ ì 22í¸ìì] ê°ë¦¬ë³´ê³ ì(ê±´ì¶ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17995201.xlsx",
-   "size": 15843,
-   "filename": "law-17995201.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17995205",
@@ -5032,17 +4147,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991213",
    "filename": "[ë³ì§ ì 22í¸ì3ìì] ê³µì¬ ê°ë¦¬ì ì§ì  ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17995205.xlsx",
-   "size": 10238,
-   "filename": "law-17995205.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17897249",
@@ -5070,18 +4177,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097221",
    "filename": "[ë³ì§ ì 19í¸ìì] ê±´ì¤ê³µì¬ê¸°ì±ì¤ì ì¦ëª(ì ì²­)ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17897249.xlsx",
-   "size": 16614,
-   "filename": "law-17897249.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "건설업 등록·면허에 필요한 공사 실적을 증명받을 때 냅니다.",
- "xlsxOk": true
+ "note": "건설업 등록·면허에 필요한 공사 실적을 증명받을 때 냅니다."
 },
 {
  "id": "law-17897243",
@@ -5106,18 +4205,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097189",
    "filename": "[ë³ì§ ì 17í¸ìì] ê±´ì¤ê³µì¬ëì¥(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17897243.xlsx",
-   "size": 22315,
-   "filename": "law-17897243.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "공사 현장마다 도급·하도급 내역을 기록하는 법정 장부입니다.",
- "xlsxOk": true
+ "note": "공사 현장마다 도급·하도급 내역을 기록하는 법정 장부입니다."
 },
 {
  "id": "law-17897239",
@@ -5142,17 +4233,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097177",
    "filename": "[ë³ì§ ì 16í¸ì2ìì] ê±´ì¤ìíìì ê³ ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17897239.xlsx",
-   "size": 7556,
-   "filename": "law-17897239.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17897297",
@@ -5176,17 +4259,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097383",
    "filename": "[ë³ì§ ì 27í¸ìì] ê±´ì¤ë¶ìì¡°ì ì ì²­ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17897297.xlsx",
-   "size": 8416,
-   "filename": "law-17897297.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17653783",
@@ -5211,18 +4286,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752469",
    "filename": "[ë³ì§ ì 8í¸ìì] ì ê¸°ê³µì¬ì ë±ë¡ì ì²­ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17653783.xlsx",
-   "size": 12021,
-   "filename": "law-17653783.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "전기공사업을 하려면 시·도에 등록할 때 내는 서식입니다.",
- "xlsxOk": true
+ "note": "전기공사업을 하려면 시·도에 등록할 때 내는 서식입니다."
 },
 {
  "id": "law-17653805",
@@ -5248,17 +4315,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752571",
    "filename": "[ë³ì§ ì 15í¸ìì] ì ê¸°ê³µì¬ì ë±ë¡ì¬í­ ë³ê²½ì ê³ ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17653805.xlsx",
-   "size": 11179,
-   "filename": "law-17653805.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17653811",
@@ -5283,17 +4342,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752591",
    "filename": "[ë³ì§ ì 18í¸ìì] ì ê¸°ê³µì¬ì íìì ê³ ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17653811.xlsx",
-   "size": 7563,
-   "filename": "law-17653811.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17653849",
@@ -5318,17 +4369,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752721",
    "filename": "[ë³ì§ ì 27í¸ìì] ì ê¸°ê³µì¬ ì¤ì ì¦ëªì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17653849.xlsx",
-   "size": 12896,
-   "filename": "law-17653849.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18430041",
@@ -5354,18 +4397,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168747507",
    "filename": "[ë³ì§ ì 2í¸ìì] ê³µì¬ê³í(ì ê³ ìÂ¸ ë³ê²½ì ê³ ì)(ì ê¸°ìì ê´ë¦¬ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18430041.xlsx",
-   "size": 8027,
-   "filename": "law-18430041.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "전기설비를 새로 설치·변경할 때 한국전기안전공사에 내는 신고서입니다.",
- "xlsxOk": true
+ "note": "전기설비를 새로 설치·변경할 때 한국전기안전공사에 내는 신고서입니다."
 },
 {
  "id": "law-18430039",
@@ -5392,17 +4427,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168747501",
    "filename": "[ë³ì§ ì 1í¸ìì] ê³µì¬ê³í(ì¸ê°Â¸ ë³ê²½ì¸ê°)ì ì²­ì(ì ê¸°ìì ê´ë¦¬ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18430039.xlsx",
-   "size": 8290,
-   "filename": "law-18430039.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18560409",
@@ -5428,18 +4455,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705033",
    "filename": "[ë³ì§ ì 1í¸ìì] ìë°©ìì¤ì ë±ë¡ì ì²­ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18560409.xlsx",
-   "size": 12439,
-   "filename": "law-18560409.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "소방시설 공사업을 하려면 소방청에 등록할 때 내는 서식입니다.",
- "xlsxOk": true
+ "note": "소방시설 공사업을 하려면 소방청에 등록할 때 내는 서식입니다."
 },
 {
  "id": "law-18560425",
@@ -5466,17 +4485,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705111",
    "filename": "[ë³ì§ ì 7í¸ìì] ìë°©ìì¤ì ë±ë¡ì¬í­ ë³ê²½ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18560425.xlsx",
-   "size": 11795,
-   "filename": "law-18560425.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18560429",
@@ -5505,17 +4516,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705127",
    "filename": "[ë³ì§ ì 7í¸ì3ìì] ìë°©ìì¤ì í´ìãíìãì¬ê°ì ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18560429.xlsx",
-   "size": 10657,
-   "filename": "law-18560429.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18560443",
@@ -5542,18 +4545,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705331",
    "filename": "[ë³ì§ ì 14í¸ìì] ìë°©ìì¤ê³µì¬ ì°©ê³µ(ë³ê²½)ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18560443.xlsx",
-   "size": 13120,
-   "filename": "law-18560443.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "소방시설 공사를 시작할 때 소방서에 내는 신고서입니다.",
- "xlsxOk": true
+ "note": "소방시설 공사를 시작할 때 소방서에 내는 신고서입니다."
 },
 {
  "id": "law-18560457",
@@ -5580,17 +4575,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705405",
    "filename": "[ë³ì§ ì 21í¸ìì] ìë°©ê³µì¬ê°ë¦¬ì ì§ì ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18560457.xlsx",
-   "size": 10723,
-   "filename": "law-18560457.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18560489",
@@ -5616,17 +4603,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705521",
    "filename": "[ë³ì§ ì 33í¸ìì] ìë°©ìì¤ê³µì¬ ì¤ì ì¦ëªì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18560489.xlsx",
-   "size": 8020,
-   "filename": "law-18560489.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18682203",
@@ -5654,18 +4633,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362055",
    "filename": "[ë³ì§ ì 9í¸ìì] [ìëì ê²Â¸ ì¢í©ì ê²(ìµì´ì ê²Â¸ ê·¸ ë°ì ì¢í©ì ê²)] ìë°©ìì¤ë± ìì²´ì ê² ì¤ìê²°ê³¼ ë³´ê³ ì(ìë°©ìì¤ ì¤ì¹ ë° ê´ë¦¬ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18682203.xlsx",
-   "size": 29517,
-   "filename": "law-18682203.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "건물 소방시설을 스스로 점검하고 결과를 소방서에 보고할 때 씁니다.",
- "xlsxOk": true
+ "note": "건물 소방시설을 스스로 점검하고 결과를 소방서에 보고할 때 씁니다."
 },
 {
  "id": "law-18682205",
@@ -5693,17 +4664,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362079",
    "filename": "[ë³ì§ ì 10í¸ìì] ìë°©ìì¤ë±ì ìì²´ì ê² ê²°ê³¼ ì´íê³íì(ìë°©ìì¤ ì¤ì¹ ë° ê´ë¦¬ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18682205.xlsx",
-   "size": 6906,
-   "filename": "law-18682205.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18682199",
@@ -5732,17 +4695,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362043",
    "filename": "[ë³ì§ ì 7í¸ìì] ìë°©ìì¤ë±ì ìì²´ì ê²(ë©´ì Â¸ ì°ê¸°) ì ì²­ì(ìë°©ìì¤ ì¤ì¹ ë° ê´ë¦¬ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18682199.xlsx",
-   "size": 8358,
-   "filename": "law-18682199.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18646233",
@@ -5768,18 +4723,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024583",
    "filename": "[ë³ì§ ì 14í¸ìì] ê³µì¬ê³í(ì ê³ ìÂ¸ ë³ê²½ì ê³ ì)(ëìê°ì¤ì¬ìë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646233.xlsx",
-   "size": 8258,
-   "filename": "law-18646233.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "가스설비 공사를 하기 전에 구청·가스공사에 내는 신고서입니다.",
- "xlsxOk": true
+ "note": "가스설비 공사를 하기 전에 구청·가스공사에 내는 신고서입니다."
 },
 {
  "id": "law-18646231",
@@ -5805,17 +4752,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024577",
    "filename": "[ë³ì§ ì 13í¸ìì] ê³µì¬ê³í(ì¹ì¸Â¸ ë³ê²½ì¹ì¸)ì ì²­ì(ëìê°ì¤ì¬ìë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646231.xlsx",
-   "size": 9800,
-   "filename": "law-18646231.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18646243",
@@ -5842,17 +4781,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024613",
    "filename": "[ë³ì§ ì 19í¸ìì] ìê³µê°ë¦¬ ì ì²­ì(ëìê°ì¤ì¬ìë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646243.xlsx",
-   "size": 8638,
-   "filename": "law-18646243.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18098205",
@@ -5878,18 +4809,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555101",
    "filename": "[ë³ì§ ì 4í¸ìì] ê¸°ê³ì¤ë¹ê³µì¬ ì°©ê³µ ì  íì¸ì ì²­ì(ê¸°ê³ì¤ë¹ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18098205.xlsx",
-   "size": 11511,
-   "filename": "law-18098205.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "냉난방·급배수 같은 기계설비 공사를 시작하기 전에 확인을 받을 때 냅니다.",
- "xlsxOk": true
+ "note": "냉난방·급배수 같은 기계설비 공사를 시작하기 전에 확인을 받을 때 냅니다."
 },
 {
  "id": "law-18098217",
@@ -5916,18 +4839,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555141",
    "filename": "[ë³ì§ ì 9í¸ì2ìì] ê¸°ê³ì¤ë¹ì ì§ê´ë¦¬ì ì ìãí´ì ì ê³ ì(ê¸°ê³ì¤ë¹ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18098217.xlsx",
-   "size": 9724,
-   "filename": "law-18098217.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "건물 기계설비 관리자를 선임하거나 바꿀 때 신고합니다.",
- "xlsxOk": true
+ "note": "건물 기계설비 관리자를 선임하거나 바꿀 때 신고합니다."
 },
 {
  "id": "law-18098243",
@@ -5952,17 +4867,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555231",
    "filename": "[ë³ì§ ì 13í¸ìì] ê¸°ê³ì¤ë¹ì±ë¥ì ê²ì(ë±ë¡Â¸ ë³ê²½ë±ë¡)ì ì²­ì(ê¸°ê³ì¤ë¹ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18098243.xlsx",
-   "size": 11249,
-   "filename": "law-18098243.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18344295",
@@ -5988,18 +4895,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625745",
    "filename": "[ë³ì§ ì 22í¸ìì] ì¹ê°ê¸° ì¤ì¹ì ê³ ì(ì¹ê°ê¸° ìì ê´ë¦¬ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18344295.xlsx",
-   "size": 10620,
-   "filename": "law-18344295.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "엘리베이터를 설치할 때 구청에 내는 신고서입니다.",
- "xlsxOk": true
+ "note": "엘리베이터를 설치할 때 구청에 내는 신고서입니다."
 },
 {
  "id": "law-18344299",
@@ -6028,17 +4927,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625757",
    "filename": "[ë³ì§ ì 24í¸ìì] ì¹ê°ê¸° ìì ê´ë¦¬ì(ì ìÂ¸ë³ê²½)íµë³´ì(ì¹ê°ê¸° ìì ê´ë¦¬ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18344299.xlsx",
-   "size": 9541,
-   "filename": "law-18344299.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18344315",
@@ -6065,17 +4956,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625805",
    "filename": "[ë³ì§ ì 32í¸ìì] ì¹ê°ê¸° ì ì§ê´ë¦¬ì ë±ë¡ì ì²­ì(ì¹ê°ê¸° ìì ê´ë¦¬ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18344315.xlsx",
-   "size": 10458,
-   "filename": "law-18344315.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17280171",
@@ -6103,18 +4986,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152513323",
    "filename": "[ë³ì§ ì 5í¸ìì] ê±´ì¶ë¬¼(í´ì²´ íê°ì ì²­ìÂ¸ í´ì²´ ì ê³ ì)(ê±´ì¶ë¬¼ê´ë¦¬ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17280171.xlsx",
-   "size": 12811,
-   "filename": "law-17280171.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "건물을 철거하기 전에 구청 허가나 신고를 할 때 씁니다.",
- "xlsxOk": true
+ "note": "건물을 철거하기 전에 구청 허가나 신고를 할 때 씁니다."
 },
 {
  "id": "law-17280177",
@@ -6141,17 +5016,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152513343",
    "filename": "[ë³ì§ ì 6í¸ì3ìì] ê±´ì¶ë¬¼ í´ì²´ê³µì¬ ì°©ê³µì ê³ ì(ê±´ì¶ë¬¼ê´ë¦¬ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17280177.xlsx",
-   "size": 11434,
-   "filename": "law-17280177.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18339283",
@@ -6177,18 +5044,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546573",
    "filename": "[ë³ì§ ì 13í¸ìì] (ì ì ë¶ë¶Â¸ ê³µì©ë¶ë¶) íìë´ë³´ì±ì ì¢ë£ íì¸ì(ê³µëì£¼íê´ë¦¬ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18339283.xlsx",
-   "size": 7242,
-   "filename": "law-18339283.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "아파트·건물 하자 보증기간이 끝났음을 확인하는 서식입니다.",
- "xlsxOk": true
+ "note": "아파트·건물 하자 보증기간이 끝났음을 확인하는 서식입니다."
 },
 {
  "id": "law-18339289",
@@ -6214,18 +5073,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546593",
    "filename": "[ë³ì§ ì 15í¸ìì] íìì¬ì¬ ì ì²­ì(ê³µëì£¼íê´ë¦¬ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18339289.xlsx",
-   "size": 13138,
-   "filename": "law-18339289.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "새로 산 집·건물 하자 분쟁을 하자심사분리위원회에 신청할 때 냅니다.",
- "xlsxOk": true
+ "note": "새로 산 집·건물 하자 분쟁을 하자심사분리위원회에 신청할 때 냅니다."
 },
 {
  "id": "law-18339291",
@@ -6250,17 +5101,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546601",
    "filename": "[ë³ì§ ì 16í¸ìì] íìë¶ìì¡°ì  ì ì²­ì(ê³µëì£¼íê´ë¦¬ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18339291.xlsx",
-   "size": 13225,
-   "filename": "law-18339291.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18679687",
@@ -6286,18 +5129,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344997",
    "filename": "[ë³ì§ ì 17í¸ìì] ê±´ì¤ê³µì¬ ì í´ìíë°©ì§ê³íì(ì°ììì ë³´ê±´ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18679687.xlsx",
-   "size": 10996,
-   "filename": "law-18679687.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "일정 규모 이상 공사 전에 안전 계획을 노동청에 내는 서류입니다.",
- "xlsxOk": true
+ "note": "일정 규모 이상 공사 전에 안전 계획을 노동청에 내는 서류입니다."
 },
 {
  "id": "law-18679719",
@@ -6324,18 +5159,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345097",
    "filename": "[ë³ì§ ì 33í¸ìì] ì í´ãìíìì ëê¸ì¹ì¸ ë³ê²½ì ì²­ì(ì°ììì ë³´ê±´ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18679719.xlsx",
-   "size": 10025,
-   "filename": "law-18679719.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "위험한 작업을 하도급할 때 노동청 승인을 받는 서식입니다.",
- "xlsxOk": true
+ "note": "위험한 작업을 하도급할 때 노동청 승인을 받는 서식입니다."
 },
 {
  "id": "law-18679859",
@@ -6360,18 +5187,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345553",
    "filename": "[ë³ì§ ì 101í¸ìì] ê³µì¬ ê°ìì(ì°ììì ë³´ê±´ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18679859.xlsx",
-   "size": 7039,
-   "filename": "law-18679859.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "산업안전보건관리비 사용계획과 함께 내는 공사 개요 서식입니다.",
- "xlsxOk": true
+ "note": "산업안전보건관리비 사용계획과 함께 내는 공사 개요 서식입니다."
 },
 {
  "id": "law-17897271",
@@ -6397,17 +5216,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097305",
    "filename": "[ë³ì§ ì 23í¸ì2ìì] ì¬íëê¸ ì¹ëíµë³´ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17897271.xlsx",
-   "size": 6358,
-   "filename": "law-17897271.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-17897273",
@@ -6435,8 +5246,7 @@ window.DOCUHUB_FORMS = [
    "filename": "[ë³ì§ ì 23í¸ì3ìì] ê±´ì¤ê³µì¬ì ì¬íëê¸ ê³ì½íµë³´ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
   }
  ],
- "type": "law",
- "xlsxOk": false
+ "type": "law"
 },
 {
  "id": "law-17897281",
@@ -6462,17 +5272,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097335",
    "filename": "[ë³ì§ ì 24í¸ì4ìì] íëê¸ê³íì(ìì°°ì)(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17897281.xlsx",
-   "size": 6889,
-   "filename": "law-17897281.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18687649",
@@ -6496,17 +5298,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421411",
    "filename": "[ë³ì§ ì 2í¸ìì] (ì¼ë°Â¸ ì íÂ¸ ì§ëª)ê²½ììì°°ì°¸ê°íµì§ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18687649.xlsx",
-   "size": 6464,
-   "filename": "law-18687649.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18687653",
@@ -6530,17 +5324,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421423",
    "filename": "[ë³ì§ ì 4í¸ìì] ìì°°ì°¸ê°ì ì²­ì¦(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18687653.xlsx",
-   "size": 6316,
-   "filename": "law-18687653.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18687667",
@@ -6567,17 +5353,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421467",
    "filename": "[ë³ì§ ì 11í¸ìì] ìì°°ë³´ì¦ê¸ìê³ì½ë³´ì¦ê¸ëì²´ë©ë¶ì ì²­ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18687667.xlsx",
-   "size": 6136,
-   "filename": "law-18687667.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "court-1670305572723-144612-hwp",
@@ -6610,8 +5388,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
- "note": "빌려준 돈·공사대금을 소송 없이 법원 독촉절차로 받을 때 씁니다.",
- "xlsxOk": false
+ "note": "빌려준 돈·공사대금을 소송 없이 법원 독촉절차로 받을 때 씁니다."
 },
 {
  "id": "court-1670304988643-143628-hwp",
@@ -6642,17 +5419,9 @@ window.DOCUHUB_FORMS = [
    "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670304988643_143628.hwp&downFile=1670304988643_143628.hwp&seqnum=",
    "size": 17408,
    "filename": "1670304988643_143628.hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/court-1670304988643-143628-hwp.xlsx",
-   "size": 8581,
-   "filename": "court-1670304988643-143628-hwp.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "court",
- "xlsxOk": true
+ "type": "court"
 },
 {
  "id": "court-1670305126539-143846-hwp",
@@ -6683,17 +5452,9 @@ window.DOCUHUB_FORMS = [
    "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670305126539_143846.hwp&downFile=1670305126539_143846.hwp&seqnum=",
    "size": 16896,
    "filename": "1670305126539_143846.hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/court-1670305126539-143846-hwp.xlsx",
-   "size": 8551,
-   "filename": "court-1670305126539-143846-hwp.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "court",
- "xlsxOk": true
+ "type": "court"
 },
 {
  "id": "court-1670304837871-143357-hwp",
@@ -6724,17 +5485,9 @@ window.DOCUHUB_FORMS = [
    "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670304837871_143357.hwp&downFile=1670304837871_143357.hwp&seqnum=",
    "size": 16896,
    "filename": "1670304837871_143357.hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/court-1670304837871-143357-hwp.xlsx",
-   "size": 8414,
-   "filename": "court-1670304837871-143357-hwp.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "court",
- "xlsxOk": true
+ "type": "court"
 },
 {
  "id": "court-1791192466379-182746-hwp",
@@ -6766,8 +5519,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
- "note": "민사소송을 시작할 때 법원에 내는 기본 서류입니다.",
- "xlsxOk": false
+ "note": "민사소송을 시작할 때 법원에 내는 기본 서류입니다."
 },
 {
  "id": "court-1759283292109-104812-hwp",
@@ -6797,8 +5549,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
- "note": "보증금을 못 받고 이사해야 할 때 임차권을 등기로 남기는 신청서입니다.",
- "xlsxOk": false
+ "note": "보증금을 못 받고 이사해야 할 때 임차권을 등기로 남기는 신청서입니다."
 },
 {
  "id": "court-1791192544149-182904-hwp",
@@ -6828,8 +5579,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
- "note": "소송 전에 조정으로 합의를 시도할 때 냅니다(인지대 부담이 적습니다).",
- "xlsxOk": false
+ "note": "소송 전에 조정으로 합의를 시도할 때 냅니다(인지대 부담이 적습니다)."
 },
 {
  "id": "court-1670407132199-185852-hwp",
@@ -6852,8 +5602,7 @@ window.DOCUHUB_FORMS = [
    "filename": "1670407132199_185852.hwp"
   }
  ],
- "type": "court",
- "xlsxOk": false
+ "type": "court"
 },
 {
  "id": "court-1769937396096-181636-hwp",
@@ -6878,8 +5627,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
- "note": "판결·지급명령을 받은 뒤 상대 계좌·급여를 압류할 때 씁니다.",
- "xlsxOk": false
+ "note": "판결·지급명령을 받은 뒤 상대 계좌·급여를 압류할 때 씁니다."
 },
 {
  "id": "court-1733727123493-155203-hwp",
@@ -6903,8 +5651,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
- "note": "상대가 재산을 처분하기 전에 묶어 두고 싶을 때 냅니다.",
- "xlsxOk": false
+ "note": "상대가 재산을 처분하기 전에 묶어 두고 싶을 때 냅니다."
 },
 {
  "id": "court-1670395686734-154806-hwp",
@@ -6933,8 +5680,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
- "note": "집이 경매로 넘어갔을 때 보증금을 배당받기 위해 냅니다.",
- "xlsxOk": false
+ "note": "집이 경매로 넘어갔을 때 보증금을 배당받기 위해 냅니다."
 },
 {
  "id": "court-1671438179522-172259-hwp",
@@ -6959,8 +5705,7 @@ window.DOCUHUB_FORMS = [
    "filename": "1671438179522_172259.hwp"
   }
  ],
- "type": "court",
- "xlsxOk": false
+ "type": "court"
 },
 {
  "id": "law-18105537",
@@ -6989,17 +5734,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702295",
    "filename": "[ë³ì§ ì 15í¸ì2ìì] ì ì(ì¸ë ì¼ë¶ ì´ëÂ¸ í¸ìÂ¸ í©ê°Â¸ ììì©)Â¸ ì¬ë±ë¡ì ê³ ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18105537.xlsx",
-   "size": 14150,
-   "filename": "law-18105537.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18105519",
@@ -7027,8 +5764,7 @@ window.DOCUHUB_FORMS = [
    "filename": "[ë³ì§ ì 10í¸ìì] ì£¼ë¯¼ë±ë¡ì ê³ ì(ê±°ì£¼ìì© ë° ìì£¼ê·êµ­ìì©)(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
   }
  ],
- "type": "law",
- "xlsxOk": false
+ "type": "law"
 },
 {
  "id": "law-18105587",
@@ -7056,17 +5792,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702455",
    "filename": "[ë³ì§ ì 30í¸ìì] ì£¼ë¯¼ë±ë¡ì¦ ë°ê¸ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18105587.xlsx",
-   "size": 13503,
-   "filename": "law-18105587.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18105593",
@@ -7094,17 +5822,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702475",
    "filename": "[ë³ì§ ì 32í¸ìì] ì£¼ë¯¼ë±ë¡ì¦ ì¬ë°ê¸ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18105593.xlsx",
-   "size": 12795,
-   "filename": "law-18105593.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18105599",
@@ -7131,17 +5851,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702495",
    "filename": "[ë³ì§ ì 34í¸ìì] [(ì£¼ë¯¼ë±ë¡ì¦Â¸ ëª¨ë°ì¼ ì£¼ë¯¼ë±ë¡ì¦)ë¶ì¤ì ê³ ìÂ¸ ë¶ì¤ì ê³  ì² í ì ì²­ì](ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18105599.xlsx",
-   "size": 7620,
-   "filename": "law-18105599.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18105591",
@@ -7171,17 +5883,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702469",
    "filename": "[ë³ì§ ì 31í¸ì2ìì] ëª¨ë°ì¼ ì£¼ë¯¼ë±ë¡ì¦ (ë°ê¸Â¸ ì¬ë°ê¸) ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18105591.xlsx",
-   "size": 9244,
-   "filename": "law-18105591.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18503949",
@@ -7208,17 +5912,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927437",
    "filename": "[ë³ì§ ì 1í¸ì2ìì] ì£¼ë¯¼ë±ë¡ë²í¸ ë³ê²½ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18503949.xlsx",
-   "size": 11756,
-   "filename": "law-18503949.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18504019",
@@ -7246,17 +5942,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927671",
    "filename": "[ë³ì§ ì 15í¸ìì] ì ìì¸ëíì¸ì ì´ë ëë êµë¶ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18504019.xlsx",
-   "size": 11858,
-   "filename": "law-18504019.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18503999",
@@ -7285,18 +5973,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927601",
    "filename": "[ë³ì§ ì 9í¸ìì] ì£¼ë¯¼ë±ë¡í ì´ë ëë ë±ãì´ë³¸ êµë¶ ì ì²­ì (ììì©)(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18503999.xlsx",
-   "size": 13023,
-   "filename": "law-18503999.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "가족·직원 대신 등본을 떼러 갈 때 쓰는 위임용 신청서입니다.",
- "xlsxOk": true
+ "note": "가족·직원 대신 등본을 떼러 갈 때 쓰는 위임용 신청서입니다."
 },
 {
  "id": "law-18504003",
@@ -7327,17 +6007,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927617",
    "filename": "[ë³ì§ ì 11í¸ìì] ì±ê¶ãì±ë¬´ ê´ê³ìì ì£¼ë¯¼ë±ë¡í ì´ë³¸ ì´ë ëë êµë¶ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18504003.xlsx",
-   "size": 10926,
-   "filename": "law-18504003.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-16765597",
@@ -7365,18 +6037,10 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805869",
    "filename": "[ë³ì§ ì 9í¸ìì] ì¸ê°(ë³ê²½)ì ê³ ì(ìë©´ì ê³ ì©)(ì¸ê°ì¦ëªë² ìíë ¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-16765597.xlsx",
-   "size": 10910,
-   "filename": "law-16765597.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
  "type": "law",
- "note": "인감도장을 새로 신고하거나 바꿀 때 주민센터에 냅니다.",
- "xlsxOk": true
+ "note": "인감도장을 새로 신고하거나 바꿀 때 주민센터에 냅니다."
 },
 {
  "id": "law-16765615",
@@ -7402,17 +6066,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805937",
    "filename": "[ë³ì§ ì 14í¸ìì] ì¸ê°ì¦ëªì(ì¸ê°ì¦ëªë² ìíë ¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-16765615.xlsx",
-   "size": 8782,
-   "filename": "law-16765615.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-16765623",
@@ -7440,17 +6096,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805961",
    "filename": "[ë³ì§ ì 15í¸ì3ìì] ì¸ê°ë³´í¸ ì ì²­Â¸ ì¸ê°ë³´í¸ í´ì§ì ì²­(ì¸ê°ì¦ëªë² ìíë ¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-16765623.xlsx",
-   "size": 10418,
-   "filename": "law-16765623.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18173943",
@@ -7476,17 +6124,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628877",
    "filename": "[ë³ì§ ì 2í¸ìì] ì¬ê¶ ë¶ì¤ ì ê³ ì(ì¬ê¶ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18173943.xlsx",
-   "size": 11487,
-   "filename": "law-18173943.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18173951",
@@ -7512,17 +6152,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628903",
    "filename": "[ë³ì§ ì 5í¸ìì] ì¬ê¶ ê¸°ì¬ì¬í­ë³ê²½ ì ì²­ì(ì¬ê¶ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18173951.xlsx",
-   "size": 7678,
-   "filename": "law-18173951.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "law-18173947",
@@ -7548,17 +6180,9 @@ window.DOCUHUB_FORMS = [
    "type": "hwp",
    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628891",
    "filename": "[ë³ì§ ì 4í¸ìì] ì¬ê¶ ì¬ì¤ì¦ëª ì ì²­ì(ì¬ê¶ë² ìíê·ì¹).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18173947.xlsx",
-   "size": 6769,
-   "filename": "law-18173947.xlsx",
-   "label": "XLSX(참고)"
   }
  ],
- "type": "law",
- "xlsxOk": true
+ "type": "law"
 },
 {
  "id": "free-quote",
