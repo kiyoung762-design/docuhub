@@ -630,6 +630,70 @@ def _cell_text(cell, text, size=10.5, bold=False, color=None, align_="left"):
         r.font.color.rgb = RGBColor.from_string(color)
 
 
+def configure_table(table, widths_cm, indent_cm=0.0):
+    """표 폭·격자·테두리를 Word가 좋아하는 순서로 다시 박는다.
+
+    python-docx 기본값은 tblW=auto + 격자 폭 불일치라, 페이지를 넘길 때
+    Word가 표를 통째로 다음 장으로 미는 일이 생긴다.
+    """
+    tbl = table._tbl
+    old = tbl.tblPr
+    tblPr = OxmlElement("w:tblPr")
+
+    tw = OxmlElement("w:tblW")
+    tw.set(qn("w:type"), "dxa")
+    tw.set(qn("w:w"), str(int(Cm(sum(widths_cm)).twips)))
+    tblPr.append(tw)
+
+    jc = OxmlElement("w:jc")
+    jc.set(qn("w:val"), "center")
+    tblPr.append(jc)
+
+    if indent_cm:
+        ind = OxmlElement("w:tblInd")
+        ind.set(qn("w:type"), "dxa")
+        ind.set(qn("w:w"), str(int(Cm(indent_cm).twips)))
+        tblPr.append(ind)
+
+    borders = OxmlElement("w:tblBorders")
+    for edge in ("top", "left", "bottom", "right", "insideH", "insideV"):
+        el = OxmlElement(f"w:{edge}")
+        el.set(qn("w:val"), "none")
+        el.set(qn("w:sz"), "0")
+        el.set(qn("w:space"), "0")
+        borders.append(el)
+    tblPr.append(borders)
+
+    layout = OxmlElement("w:tblLayout")
+    layout.set(qn("w:type"), "fixed")
+    tblPr.append(layout)
+
+    look = OxmlElement("w:tblLook")
+    look.set(qn("w:val"), "04A0")
+    look.set(qn("w:firstRow"), "1")
+    look.set(qn("w:lastRow"), "0")
+    look.set(qn("w:firstColumn"), "0")
+    look.set(qn("w:lastColumn"), "0")
+    look.set(qn("w:noHBand"), "0")
+    look.set(qn("w:noVBand"), "1")
+    tblPr.append(look)
+
+    tbl.replace(old, tblPr)
+
+    grid = tbl.find(qn("w:tblGrid"))
+    if grid is not None:
+        for col, width in zip(grid.findall(qn("w:gridCol")), widths_cm):
+            col.set(qn("w:w"), str(int(Cm(width).twips)))
+
+    table.autofit = False
+    for i, width in enumerate(widths_cm):
+        if i < len(table.columns):
+            table.columns[i].width = Cm(width)
+    for row in table.rows:
+        for cell, width in zip(row.cells, widths_cm):
+            cell.width = Cm(width)
+
+
 def field_table(doc, rows, label_w=3.2, value_w=4.6, label_color="4A5568"):
     """라벨 + 밑줄 입력칸 표. rows: [(라벨, 값), ...] 또는 [("row", [(라벨,값),(라벨,값)])]"""
     table = doc.add_table(rows=0, cols=4)
@@ -677,6 +741,7 @@ def kv_table(doc, pairs, widths=(3.4, 12.4), label_fill="F3F5FA"):
             c.paragraphs[0].paragraph_format.space_before = Pt(1)
             c.paragraphs[0].paragraph_format.space_after = Pt(1)
             c.paragraphs[0].paragraph_format.line_spacing = 1.15
+    configure_table(table, list(widths))
     return table
 
 
@@ -688,13 +753,10 @@ def write_lines(doc, n=2, indent=0.0, gap=None, spacing=None):
     """
     table = doc.add_table(rows=0, cols=1)
     table.alignment = WD_TABLE_ALIGNMENT.CENTER
-    table.autofit = False
-    _no_borders(table)
     width = 16.8 - indent
     for _ in range(n):
         row = table.add_row()
         cell = row.cells[0]
-        cell.width = Cm(width)
         trPr = row._tr.get_or_add_trPr()
         tr_h = OxmlElement("w:trHeight")
         tr_h.set(qn("w:val"), str(int(Cm(0.68).twips)))
@@ -720,12 +782,7 @@ def write_lines(doc, n=2, indent=0.0, gap=None, spacing=None):
         sz.set(qn("w:val"), "4")
         rPr.append(sz)
         pPr.append(rPr)
-    if indent:
-        tblPr = table._tbl.tblPr
-        ind = OxmlElement("w:tblInd")
-        ind.set(qn("w:w"), str(int(Cm(indent).twips)))
-        ind.set(qn("w:type"), "dxa")
-        tblPr.append(ind)
+    configure_table(table, [width], indent_cm=indent)
     para(doc, "", size=3, after=2)
     return table
 
@@ -759,15 +816,11 @@ def group_table(doc, groups, widths=(2.0, 3.4, 11.0)):
     """
     table = doc.add_table(rows=0, cols=3)
     table.alignment = WD_TABLE_ALIGNMENT.CENTER
-    table.autofit = False
-    _no_borders(table)
     spans = []
     for title, rows in groups:
         start = len(table.rows)
         for label, value in rows:
             cells = table.add_row().cells
-            for c, w in zip(cells, widths):
-                c.width = Cm(w)
             _cell_text(cells[1], label, size=9.5, bold=True, align_="center")
             _cell_text(cells[2], value, size=10.5)
             for idx in (1, 2):
@@ -800,6 +853,7 @@ def group_table(doc, groups, widths=(2.0, 3.4, 11.0)):
         cell.paragraphs[0].paragraph_format.space_after = Pt(1)
         for run in cell.paragraphs[0].runs:
             run.font.bold = True
+    configure_table(table, list(widths))
     return table
 
 
