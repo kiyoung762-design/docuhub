@@ -51,11 +51,21 @@
 
   // 법정 별지서식이 없는(자유 양식) 검색어 → 대신 보여 줄 공식 서식
   var FREE_FORM_HINTS = [
-    { words: ['견적서', '견적', '명세서', '거래명세표', '청구서'], ids: ['goods-contract', 'tax-invoice', 'service-contract'],
+    { words: ['견적서', '견적', '거래명세표', '거래명세', '청구서'], ids: ['free-quote', 'free-statement', 'goods-contract'],
       tip: '견적서·거래명세표는 법정 양식이 없어 서식왕이 참고용 자유 양식을 만들어 두었습니다. 발주처가 정산 근거를 요구하면 아래 공식 계약서·세금계산서 서식을 함께 쓰세요.' },
-    { words: ['내용증명', '차용증', '사직서', '재직증명서', '위임장', '사업계획서', '경력증명서'], ids: ['seal-delegate', 'labor-contract'],
-      tip: '법정 양식이 없는 문서는 위의 자유 양식 카드에서 내려받아 쓰세요. 제출처가 정한 서식이 있으면 그쪽을 먼저 확인하는 것이 안전합니다.' },
-    { words: ['근로계약', '알바', '아르바이트', '직원 채용'], ids: ['labor-contract', 'four-insure-in', 'work-rules-standard'],
+    { words: ['내용증명'], ids: ['free-content-cert'],
+      tip: '내용증명은 법정 양식이 없어 서식왕이 참고용 자유 양식을 만들어 두었습니다. 우체국 내용증명 우편 요령도 양식 안에 담았습니다.' },
+    { words: ['차용증', '차용', '금전소비대차'], ids: ['free-loan'],
+      tip: '차용증은 법정 양식이 없어 서식왕이 참고용 자유 양식을 만들어 두었습니다. 금액이 크면 공증을 함께 알아보세요.' },
+    { words: ['사직서', '사직', '퇴사'], ids: ['free-resignation', 'labor-contract'],
+      tip: '사직서는 법정 양식이 없어 서식왕이 참고용 자유 양식을 만들어 두었습니다. 회사 규정에 정한 서식이 있으면 그쪽을 먼저 쓰세요.' },
+    { words: ['재직증명서', '재직', '경력증명서'], ids: ['free-employment-cert'],
+      tip: '재직증명서는 회사가 발급하는 문서라 정해진 법정 서식이 없습니다. 서식왕 자유 양식에 회사 직인을 찍어 쓰세요.' },
+    { words: ['위임장', '위임'], ids: ['free-attorney', 'seal-delegate'],
+      tip: '위임장은 법정 양식이 없어 서식왕이 참고용 자유 양식을 만들어 두었습니다. 금융기관·관공서는 자체 서식을 요구하는 경우가 많아요.' },
+    { words: ['사업계획서'], ids: ['free-biz-plan'],
+      tip: '사업계획서는 정해진 법정 서식이 없습니다. 지원사업마다 요구 항목이 다르니 공고문의 양식을 함께 확인하세요.' },
+    { words: ['근로계약', '알바', '아르바이트', '직원 채용'], ids: ['labor-contract', 'free-resignation', 'four-insure-in', 'work-rules-standard'],
       tip: '근로계약은 고용노동부가 배포하는 표준근로계약서를 쓰면 근로기준법 제17조의 필수 기재사항이 빠지지 않아요.' }
   ];
 
@@ -67,6 +77,7 @@
     'free-quote', 'free-statement', 'free-content-cert', 'free-attorney', 'free-resignation'];
 
   var state = { q: '', cat: '전체' };
+  var LAST_PLAN = null;
 
   var $ = function (id) { return document.getElementById(id); };
 
@@ -96,6 +107,208 @@
 
   function tokens(q) {
     return String(q).trim().split(/\s+/).filter(Boolean).map(norm).filter(Boolean);
+  }
+
+  // ---------- 검색 보조: 조사 떼기 · 초성 · 동의어 · 비슷한 서식 ----------
+  // "사직서를" → "사직서", "근로계약은" → "근로계약" 처럼 흔한 조사만 떼어 냅니다.
+  var JOSA = ['으로서', '으로써', '에서는', '에게서', '이라고', '이라는', '에서', '에게',
+    '한테', '으로', '라고', '부터', '까지', '보다', '처럼', '만큼', '이나', '라도',
+    '이랑', '하고', '을', '를', '이', '가', '은', '는', '의', '에', '와', '과', '로', '도', '만', '요'];
+  function stripJosa(t) {
+    for (var i = 0; i < JOSA.length; i++) {
+      var j = JOSA[i];
+      if (t.length - j.length >= 2 && t.slice(-j.length) === j) {
+        // '신고' 처럼 조사가 아닌 말꼬리는 건드리지 않는다
+        if (j.length === 1 && '이가은는의에도만요'.indexOf(j) !== -1 && t.length <= 3) return t;
+        return t.slice(0, -j.length);
+      }
+    }
+    return t;
+  }
+
+  // 문서 종류를 가리키는 말 — 동의어로 펼치면 결과가 너무 넓어집니다
+  var GENERIC_WORDS = ['신청서', '신고서', '증명서', '계약서', '동의서', '확인서', '신청', '신고', '증명', '계약', '동의'];
+
+  // 자주 쓰는 다른 이름 → 색인에서 찾을 말
+  var SYN = {
+    '근로계약': ['근로계약서', '표준근로계약서', '근로계약'],
+    '알바': ['근로계약서', '근로계약', '아르바이트'],
+    '아르바이트': ['근로계약서', '근로계약'],
+    '사직': ['사직서', '사직원', '퇴직'],
+    '퇴사': ['사직서', '퇴직'],
+    '퇴직': ['퇴직금', '사직서', '퇴직'],
+    '해고': ['해고', '부당해고', '근로'],
+    '임금': ['임금', '체불', '급여'],
+    '체불': ['체불', '임금체불'],
+    '폐업': ['폐업', '휴업', '폐업신고'],
+    '개업': ['개업', '사업자등록'],
+    '사업자': ['사업자등록', '사업자'],
+    '부가세': ['부가가치세', '부가세'],
+    '부가가치세': ['부가가치세', '부가세'],
+    '연말정산': ['연말정산', '소득세', '근로소득'],
+    '종소세': ['종합소득세', '소득세'],
+    '전세': ['임대차', '전세', '주택임대차'],
+    '월세': ['임대차', '월세', '주택임대차'],
+    '보증금': ['임대차', '보증금', '전세'],
+    '확정일자': ['확정일자', '임대차'],
+    '등기': ['등기', '등기부', '부동산'],
+    '집': ['주택', '임대차', '부동산'],
+    '이혼': ['이혼', '협의이혼', '가사'],
+    '양육': ['양육', '친권', '후견'],
+    '상속': ['상속', '유언', '상속재산'],
+    '가족관계': ['가족관계', '증명서', '등록'],
+    '주민등록': ['주민등록', '초본', '등본'],
+    '등본': ['등본', '주민등록', '초본'],
+    '초본': ['초본', '주민등록'],
+    '인감': ['인감', '인감증명', '직인'],
+    '도장': ['인감', '직인', '인감증명'],
+    '여권': ['여권', '여권발급'],
+    '운전면허': ['운전면허', '면허'],
+    '차량': ['자동차', '차량', '이전등록', '말소'],
+    '자동차': ['자동차', '차량', '이전등록'],
+    '상표': ['상표', '상표등록'],
+    '특허': ['특허', '실용신안', '디자인'],
+    '실업급여': ['실업급여', '고용보험', '수급'],
+    '고용보험': ['고용보험', '실업급여', '4대보험'],
+    '건강보험': ['건강보험', '국민건강보험', '4대보험'],
+    '출산': ['출산', '육아', '출산급여'],
+    '육아': ['육아', '출산', '보육'],
+    '장애': ['장애인', '장애', '복지'],
+    '기초생활': ['기초생활', '수급', '복지'],
+    '계약서': ['계약서', '계약'],
+    '동의서': ['동의서', '동의'],
+    '신고서': ['신고서', '신고'],
+    '증명서': ['증명서', '증명'],
+    '신청서': ['신청서', '신청'],
+    '위임': ['위임장', '위임'],
+    '내용증명': ['내용증명', '증명내용'],
+    '차용': ['차용증', '차용'],
+    '견적': ['견적서', '견적'],
+    '거래명세': ['거래명세표', '거래명세서'],
+    '세금계산서': ['세금계산서', '계산서'],
+    '법인': ['법인', '법인설립', '법인등기'],
+    '전입': ['전입', '전입신고', '주민등록'],
+    '출입국': ['출입국', '체류', '외국인']
+  };
+
+  var CHO = ['ㄱ', 'ㄲ', 'ㄴ', 'ㄷ', 'ㄸ', 'ㄹ', 'ㅁ', 'ㅂ', 'ㅃ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅉ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ'];
+  function choseong(s) {
+    var out = '';
+    for (var i = 0; i < s.length; i++) {
+      var code = s.charCodeAt(i);
+      if (code >= 0xAC00 && code <= 0xD7A3) out += CHO[Math.floor((code - 0xAC00) / 588)];
+      else if (/[a-z0-9]/.test(s.charAt(i))) out += s.charAt(i);
+    }
+    return out;
+  }
+
+  function bigrams(s) {
+    var out = {};
+    for (var i = 0; i < s.length - 1; i++) out[s.slice(i, i + 2)] = 1;
+    return out;
+  }
+  // 문서 종류만 겹치는 것은 '비슷하다'고 보지 않습니다
+  var STOP_BI = { '서식': 1, '양식': 1, '신청': 1, '청서': 1, '신고': 1, '증명': 1, '계약': 1, '서류': 1, '동의': 1, '확인': 1, '발급': 1 };
+
+  // 질의의 두 글자 묶음이 상대 이름 안에 얼마나 들어 있는지 (0~1), 흔한 꼬리는 빼고
+  function cover(a, b) {
+    if (!a || !b) return 0;
+    if (a === b) return 1;
+    if (a.length < 2 || b.length < 2) return (a.indexOf(b) !== -1 || b.indexOf(a) !== -1) ? 0.8 : 0;
+    var A = bigrams(a), B = bigrams(b), hit = 0, nA = 0;
+    for (var k in A) { nA++; if (B[k] && !STOP_BI[k]) hit++; }
+    return nA ? hit / nA : 0;
+  }
+
+  // 두 글자 묶음이 얼마나 겹치는지 (0~1) — 이름이 조금 달라도 비슷한 서식을 찾습니다
+  function dice(a, b) {
+    if (!a || !b) return 0;
+    if (a === b) return 1;
+    if (a.length < 2 || b.length < 2) return (a.indexOf(b) !== -1 || b.indexOf(a) !== -1) ? 0.8 : 0;
+    var A = bigrams(a), B = bigrams(b), hit = 0, n = 0;
+    for (var k in A) { n++; if (B[k]) hit++; }
+    for (var k2 in B) if (!A[k2]) n++;
+    return n ? (2 * hit) / n : 0;
+  }
+
+  function queryPlan(q) {
+    var raw = String(q || '').trim();
+    var compact = raw.replace(/\s+/g, '');
+    var toks = tokens(raw).map(stripJosa).filter(Boolean);
+    var nq = norm(raw);
+    var nqS = stripJosa(nq);
+    var isCho = /^[ㄱ-ㅎ]+$/.test(compact);
+    var syn = {};
+    toks.concat([nq, nqS]).forEach(function (t) {
+      (SYN[t] || []).forEach(function (w) { syn[norm(w)] = 1; });
+      // '전세보증금'처럼 동의어가 질의에 붙어 있으면 그 말도 함께 찾습니다
+      // (신청서·증명서 같은 문서 종류 말은 넣지 않습니다 — 결과가 너무 넓어져요)
+      Object.keys(SYN).forEach(function (k) {
+        if (GENERIC_WORDS.indexOf(k) !== -1) return;
+        if (k.length >= 2 && t.length > k.length && t.indexOf(k) !== -1) {
+          (SYN[k] || []).forEach(function (w) { syn[norm(w)] = 1; });
+        }
+      });
+    });
+    var hint = null, hintWord = '';
+    for (var i = 0; i < FREE_FORM_HINTS.length; i++) {
+      for (var j = 0; j < FREE_FORM_HINTS[i].words.length; j++) {
+        var w = norm(FREE_FORM_HINTS[i].words[j]);
+        if (w && (nq.indexOf(w) !== -1 || nqS.indexOf(w) !== -1)) { hint = FREE_FORM_HINTS[i]; hintWord = w; break; }
+      }
+      if (hint) break;
+    }
+    return { raw: raw, toks: toks, nq: nq, nqS: nqS, cho: compact, isCho: isCho,
+      syn: Object.keys(syn), hint: hint, hintWord: hintWord, freeBias: !!hint };
+  }
+
+  function scoreFormPlan(f, plan) {
+    var name = norm(f.name);
+    var hay = haystack(f);
+    var score = 0;
+    var nq = plan.nqS || plan.nq;
+
+    if (name === nq) score += 1000;
+    else if (name.indexOf(plan.nq) === 0 || name.indexOf(nq) === 0) score += 700;
+    else if (name.indexOf(plan.nq) !== -1 || name.indexOf(nq) !== -1) score += 500;
+
+    (f.kw || []).forEach(function (k) {
+      var nk = norm(k);
+      if (!nk) return;
+      var nkMin = Math.max(3, Math.ceil((plan.nq || '').length * 0.6));
+      if (nk === plan.nq) score += 320;
+      else if (plan.nq && nk.indexOf(plan.nq) !== -1) score += 220;
+      else if (plan.nq && plan.nq.indexOf(nk) !== -1 && nk.length >= nkMin) score += 160;
+    });
+
+    // 동의어 — '근로계약'으로 '표준근로계약서'를, '사직'으로 '사직서'를 찾습니다
+    plan.syn.forEach(function (w) {
+      if (!w || w.length < 2) return;
+      if (name.indexOf(w) !== -1) score += w.length >= 3 ? 150 : 90;
+      else if (hay.indexOf(w) !== -1 && w.length >= 3) score += 70;
+    });
+
+    // 초성 — 'ㅅㅈㅅ' → 사직서
+    if (plan.isCho) {
+      var cn = choseong(name);
+      if (cn.indexOf(plan.cho) === 0) score += 340;
+      else if (cn.indexOf(plan.cho) !== -1) score += 260;
+    }
+
+    if (!score && plan.nq) {
+      if (norm(f.basis).indexOf(plan.nq) !== -1) score += 120;
+      if (norm(f.agency).indexOf(plan.nq) !== -1) score += 110;
+    }
+
+    if (plan.toks.length > 1) {
+      var all = plan.toks.every(function (t) { return hay.indexOf(t) !== -1 || (SYN[t] || []).some(function (w) { return hay.indexOf(norm(w)) !== -1; }); });
+      if (!all) return -1;
+      score += 60;
+    } else if (plan.nq && score === 0) {
+      return -1;
+    }
+    if (plan.freeBias && f.type === 'free') score += 40;
+    return score;
   }
 
   function scoreForm(f, toks, q) {
@@ -145,9 +358,10 @@
         return (rk(a) - rk(b)) || (order[a.cat] - order[b.cat]) || a.name.localeCompare(b.name, 'ko');
       });
     }
-    var toks = tokens(q);
+    var plan = queryPlan(q);
+    LAST_PLAN = plan;
     return pool
-      .map(function (f) { return { f: f, s: scoreForm(f, toks, q) }; })
+      .map(function (f) { return { f: f, s: scoreFormPlan(f, plan) }; })
       .filter(function (x) { return x.s >= 0; })
       .sort(function (a, b) { return b.s - a.s || a.f.name.localeCompare(b.f.name, 'ko'); })
       .map(function (x) { return x.f; });
@@ -233,7 +447,9 @@
   var REQ = { open: false, form: null, kind: 'free' };
 
   function requestKindLabel(kind) {
-    return kind === 'excel' ? '엑셀판 요청' : '양식 수정 요청';
+    if (kind === 'excel') return '엑셀판 요청';
+    if (kind === 'new') return '새 서식 요청';
+    return '양식 수정 요청';
   }
 
   function openRequest(id, kind) {
@@ -243,6 +459,9 @@
     REQ.form = f;
     REQ.kind = kind || (f.type === 'free' ? 'free' : 'excel');
     $('req-title').textContent = requestKindLabel(REQ.kind);
+    $('req-name').readOnly = true;
+    $('req-name-label').textContent = '서식명';
+    $('req-body-label').textContent = REQ.kind === 'excel' ? '어떤 점이 아쉬웠나요?' : '어떻게 바꾸면 좋을까요?';
     $('req-name').value = f.name;
     $('req-basis').textContent = f.basis || '';
     $('req-body').value = '';
@@ -262,12 +481,46 @@
   }
   window.closeRequest = closeRequest;
 
+  // 검색 결과가 없을 때 — 검색어를 그대로 요청서에 채워 한 번에 보냅니다.
+  function openNewRequest(query) {
+    var q = String(query == null ? (state.q || state.cat) : query).trim();
+    REQ.open = true;
+    REQ.form = null;
+    REQ.kind = 'new';
+    REQ.query = q;
+    $('req-title').textContent = '새 서식 요청';
+    $('req-name-label').textContent = '어떤 서식인가요?';
+    $('req-name').readOnly = false;
+    $('req-name').value = q;
+    $('req-basis').textContent = '찾는 서식이 없으면 서식왕 팀이 직접 찾아 올려 드려요 (보통 하루 안에).';
+    $('req-body-label').textContent = '어디에 쓰시나요? (선택)';
+    $('req-body').value = '';
+    $('req-status').classList.add('hidden');
+    $('req-submit').disabled = false;
+    $('req-submit').textContent = '요청 보내기';
+    $('request-modal').classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+    setTimeout(function () { $('req-name').focus(); }, 60);
+  }
+  window.openNewRequest = openNewRequest;
+
   function submitRequest() {
     var f = REQ.form;
+    var isNew = REQ.kind === 'new';
     var body = $('req-body').value.trim();
     var status = $('req-status');
-    if (!f) return;
-    if (body.length < 2) {
+    var name = ($('req-name').value || '').trim();
+    if (isNew) {
+      if (name.length < 2) {
+        status.textContent = '찾는 서식 이름을 한 줄만 적어 주세요.';
+        status.className = 'req-status req-warn';
+        status.classList.remove('hidden');
+        $('req-name').focus();
+        return;
+      }
+    } else if (!f) {
+      return;
+    } else if (body.length < 2) {
       status.textContent = '어떤 부분을 바꾸고 싶은지 한 줄만 적어 주세요.';
       status.className = 'req-status req-warn';
       status.classList.remove('hidden');
@@ -288,17 +541,19 @@
     gform.action = 'https://docs.google.com/forms/d/e/' + FORM_ID + '/formResponse';
     gform.target = iframeName;
     function addField(n, v) { var i = document.createElement('input'); i.type = 'hidden'; i.name = n; i.value = v; gform.appendChild(i); }
-    addField('entry.1394172312', '[' + requestKindLabel(REQ.kind) + '] ' + f.name);
-    addField('entry.1532672843', body);
+    addField('entry.1394172312', '[' + requestKindLabel(REQ.kind) + '] ' + (isNew ? name : f.name));
+    addField('entry.1532672843', body || (isNew ? ('검색어: ' + (REQ.query || name) + ' — 색인에 없던 서식이에요') : ''));
     document.body.appendChild(gform);
     gform.submit();
     setTimeout(function () {
       try { document.body.removeChild(gform); document.body.removeChild(ifr); } catch (e) {}
-      status.innerHTML = '<i class="fa-solid fa-circle-check mr-1"></i>요청이 서식왕 팀에게 전달됐어요. 반영되면 앱에서 알려 드릴게요.';
+      status.innerHTML = '<i class="fa-solid fa-circle-check mr-1"></i>요청이 서식왕 팀에게 전달됐어요. ' +
+        (isNew ? '찾아서 올리면 앱에서 알려 드릴게요.' : '반영되면 앱에서 알려 드릴게요.');
       status.className = 'req-status req-ok';
       status.classList.remove('hidden');
       $('req-body').value = '';
       $('req-submit').textContent = '보냈어요';
+      if (isNew) $('req-submit').disabled = true;
     }, 1200);
   }
   window.submitRequest = submitRequest;
@@ -544,6 +799,74 @@
     }).join('');
   }
 
+
+  // 이름이 달라도 비슷한 서식 — 결과가 적을 때 위에 모아 보여 줍니다.
+  function similarForms(plan, list, limit, strict) {
+    var shown = {};
+    list.forEach(function (f) { shown[f.id] = 1; });
+    var q = plan.nqS || plan.nq;
+    var scored = [];
+    FORMS.forEach(function (f) {
+      if (shown[f.id]) return;
+      var name = norm(f.name);
+      var hay = haystack(f);
+      var sc = 0;
+      sc += 2.2 * Math.max(cover(q, name), 0.5 * dice(q, name));
+      sc += 0.7 * dice(q, hay);
+      plan.syn.forEach(function (w) {
+        if (name.indexOf(w) !== -1) sc += 0.7;
+        else if (hay.indexOf(w) !== -1) sc += 0.3;
+      });
+      if (plan.isCho) { if (choseong(name).indexOf(plan.cho) !== -1) sc += 1.0; }
+      var hintHit = false;
+      if (plan.hint) {
+        // 같은 계열 자유 양식 — 이름이 가까울 때만 크게 올립니다
+        if (plan.hintWord && dice(plan.hintWord, name) >= 0.3) sc += 0.8;
+        var hi = plan.hint.ids.indexOf(f.id);
+        if (hi !== -1) { sc += 0.78 - hi * 0.12; hintHit = true; }
+      }
+      // 자유 양식 성격(견적서·계약서 등)이면 자유 양식을 조금 더 앞에
+      if (f.type === 'free') sc += (plan.freeBias && dice(plan.hintWord || q, name) >= 0.25) ? 0.45 : 0.08;
+      if (sc > (strict ? 0.62 : 0.42) && (!strict || hintHit || cover(q, name) >= 0.3)) {
+        scored.push({ f: f, s: sc });
+      }
+    });
+    scored.sort(function (a, b) { return b.s - a.s || a.f.name.localeCompare(b.f.name, 'ko'); });
+    if (!scored.length && !list.length) {
+      // 아무것도 못 찾았을 때도 손에 쥘 수 있는 건 보여 줍니다 (법정 서식이 아닌 자유 양식)
+      var basics = ['free-quote', 'free-statement', 'free-content-cert', 'free-attorney', 'free-resignation'];
+      return basics.map(function (id) { return FORMS.filter(function (f) { return f.id === id; })[0]; })
+        .filter(Boolean).slice(0, limit || 6);
+    }
+    return scored.slice(0, limit || 6).map(function (x) { return x.f; });
+  }
+
+  function renderSimilar(q, sim, count) {
+    var wrap = $('similar-wrap');
+    if (!q || !sim.length) { wrap.classList.add('hidden'); return; }
+    var onlyBasics = sim.every(function (f) { return f.type === 'free'; }) && !count;
+    $('similar-title').textContent = onlyBasics
+      ? '이런 기본 양식은 바로 받으실 수 있어요'
+      : '‘' + q + '’와 비슷한 서식';
+    $('similar-list').innerHTML = sim.map(function (f) {
+      var fm = (f.formats || []).slice().sort(function (a, b) {
+        var order = { xlsx: 0, pdf: 1, hwp: 2, docx: 3 };
+        return (order[a.type] == null ? 9 : order[a.type]) - (order[b.type] == null ? 9 : order[b.type]);
+      });
+      var first = fm[0];
+      var href = first ? first.url : f.page;
+      var label = first ? (first.type === 'xlsx' ? '엑셀' : first.type.toUpperCase()) : '원본 페이지';
+      var dl = first && String(first.url).indexOf('http') !== 0
+        ? ' download="' + escapeHtml(first.filename || '') + '"'
+        : ' target="_blank" rel="noopener"';
+      return '<a href="' + escapeHtml(href) + '"' + dl + ' class="flex items-center justify-between gap-2 px-3 py-2 rounded-2xl bg-white hover:bg-[#f3ecff] border-2 border-[#e2d8ff] transition">' +
+        '<span class="min-w-0"><span class="block text-[12px] font-black text-[#241c14] truncate">' + escapeHtml(f.name) + '</span>' +
+        '<span class="block text-[10.5px] text-[#8a7860] truncate">' + escapeHtml(f.agency) + (f.basis ? ' · ' + escapeHtml(f.basis) : '') + '</span></span>' +
+        '<span class="shrink-0 inline-flex items-center gap-1 px-2 py-1 rounded-xl bg-[#f0e9ff] text-[10.5px] font-extrabold text-[#4b31b8]"><i class="fa-solid fa-download text-[9px]"></i>' + escapeHtml(label) + '</span></a>';
+    }).join('');
+    wrap.classList.remove('hidden');
+  }
+
   function render() {
     var list = filtered();
     var q = state.q.trim();
@@ -564,6 +887,10 @@
       : '이름을 치면 근거 법령과 원본 파일을 함께 보여 드립니다.';
 
     var empty = list.length === 0;
+    var plan = q ? (LAST_PLAN && LAST_PLAN.raw === q ? LAST_PLAN : queryPlan(q)) : null;
+    var sim = plan ? similarForms(plan, list.slice(0, 40), 6, list.length > 0) : [];
+    if (q && list.length < 6) renderSimilar(q, sim, list.length);
+    else $('similar-wrap').classList.add('hidden');
     $('empty-state').classList.toggle('hidden', !empty);
     $('result-grid').classList.toggle('hidden', empty);
     renderHint(q, list.length);
@@ -572,7 +899,11 @@
       var rel = q ? relatedFor(q) : null;
       var relForms = rel ? rel.ids.map(idOf).filter(Boolean) : [];
       $('empty-desc').innerHTML = escapeHtml(rel ? rel.tip :
-        '색인에 없는 서식입니다. 아래 기관 사이트에서 직접 찾아보세요.');
+        (sim.length
+          ? '이름이 꼭 같은 서식은 없지만, 위의 비슷한 서식으로 대부분 해결됩니다. 그래도 없으면 아래에서 한 번에 요청해 주세요.'
+          : '색인에 없는 서식입니다. 아래에서 바로 요청하시면 서식왕 팀이 찾아 올려 드리고, 기관 사이트에서도 찾아보실 수 있어요.'));
+      $('empty-req-label').textContent = q ? ('‘' + q + '’ 서식 추가 요청하기') : (state.cat + ' 서식 추가 요청하기');
+      renderEmptyCats(q);
       if (relForms.length) {
         $('related-wrap').classList.remove('hidden');
         $('related-list').innerHTML = relForms.map(function (f) {
@@ -588,6 +919,45 @@
       fallbackLinks(q);
     }
   }
+
+  // 0건 화면 — 이 검색어와 가까운 분류를 골라 보여 줍니다.
+  var EMPTY_FALLBACK_CATS = ['민원·증명', '세무·사업자', '부동산·임대차', '인사·노무'];
+  function renderEmptyCats(q) {
+    var nq = norm(q);
+    var toks = nq ? tokens(nq) : [];
+    var scored = CATS.filter(function (c) { return c !== '전체'; }).map(function (c) {
+      var nc = norm(c), hit = 0;
+      if (nq && nc && (nc.indexOf(nq) !== -1 || (nq.length >= 2 && nq.indexOf(nc) !== -1))) hit += 5;
+      toks.forEach(function (t) { if (t.length >= 2 && nc.indexOf(t) !== -1) hit += 2; });
+      return { c: c, hit: hit };
+    }).filter(function (x) { return x.hit > 0; })
+      .sort(function (a, b) { return b.hit - a.hit; })
+      .slice(0, 4).map(function (x) { return x.c; });
+    var cats = scored.length ? scored : EMPTY_FALLBACK_CATS.filter(function (c) { return CATS.indexOf(c) !== -1; });
+    var wrap = $('empty-cats-wrap');
+    if (!cats.length) { wrap.classList.add('hidden'); return; }
+    $('empty-cats').innerHTML = cats.map(function (c) {
+      var t = theme(c);
+      return '<button type="button" onclick="pickCat(\'' + escapeHtml(c).replace(/'/g, "\\'") + '\')" class="px-3 py-1.5 rounded-full text-[11.5px] font-extrabold border-2 transition active:scale-95" style="background:' + t.bg +
+        ';color:' + t.fg + ';border-color:' + t.bd + '">' + escapeHtml(c) + '</button>';
+    }).join('');
+    wrap.classList.remove('hidden');
+  }
+
+  function pickCat(c) {
+    state.q = '';
+    state.cat = c;
+    var input = $('search-input');
+    if (input) input.value = '';
+    var clear = $('clear-btn');
+    if (clear) clear.classList.add('hidden');
+    renderTabs();
+    render();
+    window.scrollTo({ top: Math.max(0, document.querySelector('#category-tabs').getBoundingClientRect().top + window.scrollY - 130), behavior: 'smooth' });
+  }
+  window.pickCat = pickCat;
+
+
 
   function idOf(id) {
     for (var i = 0; i < FORMS.length; i++) if (FORMS[i].id === id) return FORMS[i];

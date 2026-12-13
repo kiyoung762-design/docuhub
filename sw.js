@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v3'; // v3: 카톡 공유(서식 링크 ?id= · 앱) 버튼 + 공유 링크로 들어오면 그 카드를 펴기
+const CACHE = 'seosikwang-v4'; // v4: 법정 서식 엑셀판(검증 통과분) + 비슷한 서식·원탭 요청
 const SHELL = ['./', './index.html', './app.js', './forms.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
