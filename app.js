@@ -313,6 +313,169 @@
       '<i class="fa-solid ' + icon + ' text-[10px]"></i>' + label + '</button>';
   }
 
+  // ---------- 카톡 공유 (서식 링크 · 앱) ----------
+  // 급똥·산타박스와 같은 카카오 앱 키/웹 도메인(kiyoung762-design.github.io)을 쓴다.
+  // 1) Kakao.Share 피드 카드 → 2) OS 공유 시트(navigator.share) → 3) 클립보드 복사 순으로 내려간다.
+  var KAKAO_KEY = '560058eeac56bf51018986bbd66d431c';
+  var KAKAO_SDK = 'https://t1.kakaocdn.net/kakao_js_sdk/2.7.4/kakao.min.js';
+  var IOS_HINT = '아이폰은 사파리로 열어 주세요';
+
+  // 앱 폴더 주소(끝에 /) — 공유 링크의 기준
+  function appUrl() {
+    try { return location.href.split('#')[0].split('?')[0].replace(/[^/]*$/, ''); }
+    catch (e) { return './'; }
+  }
+
+  var kakaoSdkPromise = null;
+  function initKakaoShare() {
+    try {
+      if (!window.Kakao || typeof window.Kakao.init !== 'function') return false;
+      if (!window.Kakao.Share) { try { window.Kakao.init(KAKAO_KEY); } catch (e) {} }
+      return !!(window.Kakao.Share && window.Kakao.isInitialized && window.Kakao.isInitialized());
+    } catch (e) {
+      return false;
+    }
+  }
+  function ensureKakaoSdk() {
+    if (initKakaoShare()) return Promise.resolve(true);
+    if (kakaoSdkPromise) return kakaoSdkPromise;
+    kakaoSdkPromise = new Promise(function (resolve) {
+      var s = document.createElement('script');
+      s.src = KAKAO_SDK;
+      s.async = true;
+      s.onload = function () { resolve(initKakaoShare()); };
+      s.onerror = function () { resolve(false); };
+      document.head.appendChild(s);
+    });
+    return kakaoSdkPromise;
+  }
+
+  function copyText(text) {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(text); return true; }
+    } catch (e) {}
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  var shareToastTimer = null;
+  function shareToast(msg) {
+    var t = $('share-toast');
+    if (t) {
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(shareToastTimer);
+      shareToastTimer = setTimeout(function () { t.classList.add('hidden'); }, 2200);
+      return;
+    }
+    console.log('[서식왕] ' + msg);
+  }
+
+  function copyFallbackShare(payload) {
+    if (copyText(payload.text)) { shareToast('공유 문구를 복사했어요. 카카오톡에 붙여넣어 보내세요.'); return true; }
+    shareToast('공유 링크: ' + payload.url);
+    return false;
+  }
+
+  // 3단 폴백으로 보낸다. true 면 '보낼 길을 찾았다'는 뜻.
+  function sendShare(payload) {
+    return ensureKakaoSdk().then(function (ready) {
+      if (ready) {
+        try {
+          window.Kakao.Share.sendDefault({
+            objectType: 'feed',
+            content: {
+              title: payload.title,
+              description: payload.description,
+              imageUrl: payload.imageUrl,
+              link: payload.link
+            },
+            buttons: [{ title: payload.buttonText, link: payload.link }]
+          });
+          shareToast('카카오톡으로 보냅니다.');
+          return true;
+        } catch (e) {}
+      }
+      if (navigator.share) {
+        return navigator.share({ title: payload.title, text: payload.text, url: payload.url })
+          .then(function () { return true; })
+          .catch(function (e) {
+            if (e && e.name === 'AbortError') return true; // 사용자가 공유를 닫음
+            return copyFallbackShare(payload);
+          });
+      }
+      return copyFallbackShare(payload);
+    });
+  }
+
+  function clip(s, n) {
+    var v = String(s == null ? '' : s).trim();
+    return v.length > n ? v.slice(0, n - 1) + '…' : v;
+  }
+
+  // 카드의 서식 하나를 친구에게 보낸다 — 받는 사람은 그 서식이 바로 보이는 서식왕으로 들어온다
+  function shareForm(id) {
+    var f = idOf(id);
+    if (!f) return false;
+    var url = appUrl() + '?id=' + encodeURIComponent(f.id);
+    var title = clip('📄 [서식왕] ' + f.name, 90);
+    var bits = [];
+    if (f.type === 'free') bits.push('자유 양식 · 참고용');
+    if (f.basis) bits.push(f.basis);
+    if (f.agency) bits.push(f.agency);
+    bits.push(IOS_HINT);
+    var description = clip(bits.filter(Boolean).join(' · '), 160);
+    var first = (f.formats || [])[0];
+    var text = [title, description, url]
+      .concat(first && first.url ? ['파일: ' + first.url] : [])
+      .join('\n');
+    return sendShare({
+      title: title,
+      description: description,
+      imageUrl: appUrl() + 'icons/icon-512.png',
+      link: { mobileWebUrl: url, webUrl: url },
+      url: url,
+      buttonText: '서식왕에서 열기',
+      text: text
+    });
+  }
+  window.shareForm = shareForm;
+
+  // 앱 자체를 알린다 — 아이폰 설치 동선(카톡 공유 → 카톡에서 열기 → 사파리로 열기)의 첫 단추
+  function shareApp() {
+    var url = appUrl();
+    var title = '📄 서식왕 — 정부·은행 공식 서식, 이름만 치면 바로';
+    var description = '법정 서식은 기관이 배포한 원본 그대로 연결해 드려요. ' + IOS_HINT;
+    return sendShare({
+      title: title,
+      description: description,
+      imageUrl: appUrl() + 'icons/icon-512.png',
+      link: { mobileWebUrl: url, webUrl: url },
+      url: url,
+      buttonText: '서식왕 열기',
+      text: [title, description, url].join('\n')
+    });
+  }
+  window.shareApp = shareApp;
+
+  function shareBtn(f) {
+    return '<button type="button" onclick="shareForm(\'' + escapeHtml(f.id) + '\')" title="이 서식을 카카오톡으로 공유" ' +
+      'class="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl bg-[#fff8ea] hover:bg-[#fff1cf] text-[#8a5a00] border-2 border-[#ffe0a8] text-[11px] font-extrabold transition active:scale-95">' +
+      '<i class="fa-solid fa-share-nodes text-[10px]"></i>공유</button>';
+  }
+
   function card(f) {
     var isFree = f.type === 'free';
     var t = theme(f.cat);
@@ -332,7 +495,7 @@
         '<i class="fa-solid fa-pen-ruler text-[9px]"></i>자유 양식 · 참고용</span>'
       : '<span class="badge-cat inline-flex items-center px-2.5 py-1 rounded-full text-[10px] font-extrabold" style="background:' + t.bg + ';color:' + t.fg + ';border:1.5px solid ' + t.bd + '">' +
         escapeHtml(f.cat) + '</span>';
-    return '<article class="card fade-in p-3.5 sm:p-4 flex flex-col gap-2 ' + (isFree ? 'card-free' : '') + '"' +
+    return '<article id="form-' + escapeHtml(f.id) + '" class="card fade-in p-3.5 sm:p-4 flex flex-col gap-2 ' + (isFree ? 'card-free' : '') + '"' +
         (isFree ? '' : ' style="border-color:' + t.bd + '"') + '>' +
       '<div class="flex items-center justify-between gap-2">' + head +
         '<span class="text-[10.5px] font-bold text-[#a6926f] truncate max-w-[55%]" title="' + escapeHtml(f.agency) + '">' + escapeHtml(f.agency) + '</span>' +
@@ -342,7 +505,7 @@
         ? '<p class="text-[11px] font-bold text-[#b3401c] leading-snug"><i class="fa-solid fa-triangle-exclamation text-[#ff9c7a] mr-1"></i>법정 양식이 아닌 통용 양식으로, 내용은 직접 확인하세요</p>'
         : '<p class="text-[11px] text-[#8a7860] leading-snug clamp-2" title="' + escapeHtml(f.basis) + '"><i class="fa-solid fa-scale-balanced text-[#d8c6a4] mr-1"></i>' + escapeHtml(f.basis) + '</p>') +
       (f.note ? '<p class="text-[11.5px] text-[#6b5a45] leading-snug clamp-2">' + escapeHtml(f.note) + '</p>' : '') +
-      '<div class="mt-auto pt-2 flex flex-wrap items-center gap-1.5">' + (formats + pageBtn) + '</div>' +
+      '<div class="mt-auto pt-2 flex flex-wrap items-center gap-1.5">' + (formats + pageBtn + shareBtn(f)) + '</div>' +
       (hasHwp && !hasXlsx ? '<p class="text-[10.5px] text-[#a6926f]">엑셀판은 아직 없어요 · 필요하면 요청해 주세요</p>' : '') +
       (hasHwp && !hasXlsx ? '<div>' + requestBtn(f, 'excel') + '</div>' : '') +
 
@@ -491,6 +654,31 @@
   window.openInfo = function () { $('info-modal').classList.remove('hidden'); document.body.style.overflow = 'hidden'; };
   window.closeInfo = function () { $('info-modal').classList.add('hidden'); document.body.style.overflow = ''; };
 
+  // 공유받은 링크(?id=서식id)로 들어왔으면 그 서식을 화면에 펴고 잠깐 강조한다
+  function readSharedLink() {
+    var out = { id: '', q: '' };
+    try {
+      var p = new URLSearchParams(location.search);
+      out.id = String(p.get('id') || '').trim();
+      out.q = String(p.get('q') || '').trim();
+      if (out.id && !out.q) {
+        var f = idOf(out.id);
+        if (f) out.q = f.name;
+      }
+    } catch (e) {}
+    return out;
+  }
+
+  function revealSharedForm(id) {
+    var el = $('form-' + id);
+    if (!el) return;
+    el.classList.add('is-shared');
+    try { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+    catch (e) { el.scrollIntoView(); }
+    shareToast('공유받은 서식을 열었어요.');
+    setTimeout(function () { el.classList.remove('is-shared'); }, 5000);
+  }
+
   function init() {
     var official = FORMS.filter(function (f) { return f.type !== 'free'; }).length;
     var free = FORMS.length - official;
@@ -505,7 +693,17 @@
     renderChips();
     renderTabs();
     renderSources();
+
+    // 공유 링크로 들어왔으면 그 서식명으로 검색해 목록 앞에 두고, 카드로 내려간다
+    var shared = readSharedLink();
+    if (shared.q) {
+      state.q = shared.q;
+      $('search-input').value = shared.q;
+      $('clear-btn').classList.remove('hidden');
+    }
     render();
+    if (shared.id) setTimeout(function () { revealSharedForm(shared.id); }, 60);
+
     $('search-input').addEventListener('input', onInput);
     $('search-input').addEventListener('keydown', function (e) {
       if (e.key === 'Enter') { e.preventDefault(); window.runSearchNow(); this.blur(); }

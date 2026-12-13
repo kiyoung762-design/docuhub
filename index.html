@@ -104,6 +104,8 @@
     }
     .card:hover { transform: translateY(-3px); box-shadow: 0 20px 34px -24px rgba(84, 60, 20, .55); }
     .card:focus-within { box-shadow: 0 0 0 4px rgba(255, 178, 0, .25); border-color: var(--gold); }
+    /* 공유 링크로 들어와 펴 준 카드 */
+    .is-shared { box-shadow: 0 0 0 4px rgba(255, 178, 0, .45); border-color: #ffb200; }
     .card-free { background: linear-gradient(180deg, #fffdf4 0%, #ffffff 60%); border-color: #ffd9a3; }
 
     .clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
@@ -164,6 +166,10 @@
           <a href="#sources" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-bold text-[#7a6448] hover:bg-[#fff3d9] transition">
             <i class="fa-solid fa-link text-[11px] text-[#d0a860]"></i> 출처
           </a>
+          <button type="button" onclick="shareApp()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border-2 border-[#ffe0a8] text-[#8a5a00] text-xs font-extrabold transition active:scale-95" aria-label="서식왕을 카카오톡으로 공유" title="카톡으로 서식왕 보내기">
+            <i class="fa-solid fa-share-nodes text-[11px]"></i>
+            <span class="hidden sm:inline">공유</span>
+          </button>
           <button type="button" onclick="openInfo()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full btn-gold text-xs font-extrabold transition active:scale-95">
             <i class="fa-solid fa-circle-info text-[11px]"></i>
             <span>이용 안내</span>
@@ -330,6 +336,7 @@
           </ul>
           <p id="install-guide-note" hidden class="mt-2.5 rounded-xl bg-[#fff4e2] px-3 py-2 text-[11px] leading-relaxed text-[#8a5a2a]"></p>
           <button type="button" id="install-guide-open" onclick="handleOpenBrowser()" hidden class="mt-2.5 w-full rounded-xl bg-gradient-to-r from-[#ff8a4c] to-[#ef4b2f] text-white text-[12.5px] font-black py-2.5 shadow active:scale-95">사파리로 열기</button>
+          <button type="button" onclick="shareApp()" class="mt-2.5 w-full rounded-xl bg-[#fff8ea] border-2 border-[#ffe0a8] text-[#8a5a00] text-[12.5px] font-black py-2.5 active:scale-95"><i class="fa-solid fa-share-nodes mr-1 text-[11px]"></i>카톡으로 서식왕 보내기 (나에게 보내기 가능)</button>
         </div>
       </div>
     </section>
@@ -423,8 +430,11 @@
     </div>
   </div>
 
+  <!-- 공유 결과 알림 (짧게 떠 있다 사라짐) -->
+  <div id="share-toast" class="hidden fixed left-1/2 -translate-x-1/2 bottom-24 z-[60] max-w-[86vw] px-4 py-2.5 rounded-full text-white text-[12px] font-bold shadow-lg text-center" style="background:rgba(36,28,20,.92)"></div>
+
   <script src="forms.js?v=20261214e"></script>
-  <script src="app.js?v=20261214e"></script>
+  <script src="app.js?v=20261214f"></script>
   <script>
     // 인앱(카톡·네이버·인스타) 브라우저 판정 — 세 앱(급똥·산타박스·서식왕)이 같은 규칙을 쓴다.
     function getInAppEnv() {
