@@ -16,6 +16,15 @@
     '세무·사업자':      { fg: '#0a7f4f', bg: '#e9fbf2', bd: '#a6ecc8', solid: '#12b981' },
     '인사·노무':        { fg: '#5b3ecf', bg: '#f2edff', bd: '#cfc1ff', solid: '#7c5cff' },
     '4대보험':          { fg: '#1b5fd0', bg: '#ecf3ff', bd: '#bcd6ff', solid: '#2f80ff' },
+    '복지·사회서비스':  { fg: '#7e22ce', bg: '#faf5ff', bd: '#e9d5ff', solid: '#a855f7' },
+    '보건·의료':        { fg: '#be185d', bg: '#fff1f6', bd: '#fbcfe8', solid: '#ec4899' },
+    '교육·학교':        { fg: '#0369a1', bg: '#eff9ff', bd: '#bae6fd', solid: '#0ea5e9' },
+    '환경·에너지':      { fg: '#15803d', bg: '#f0fdf4', bd: '#bbf7d0', solid: '#22c55e' },
+    '농림·수산·식품':   { fg: '#4d7c0f', bg: '#f7fee7', bd: '#d9f99d', solid: '#84cc16' },
+    '교통·자동차·물류': { fg: '#57534e', bg: '#fafaf9', bd: '#e7e5e4', solid: '#78716c' },
+    '관세·무역':        { fg: '#92400e', bg: '#fffbeb', bd: '#fde68a', solid: '#b45309' },
+    '특허·지식재산':    { fg: '#4338ca', bg: '#eef2ff', bd: '#c7d2fe', solid: '#6366f1' },
+    '문화·관광·체육':   { fg: '#9f1239', bg: '#fff1f2', bd: '#fecdd3', solid: '#be123c' },
     '건설·설비·안전':   { fg: '#b35100', bg: '#fff2e4', bd: '#ffd0a1', solid: '#f97316' },
     '계약·하도급':      { fg: '#3b39b8', bg: '#eeedff', bd: '#c6c4fb', solid: '#4f46e5' },
     '조달·국가계약':    { fg: '#1d4ed8', bg: '#ebf1ff', bd: '#b9cbff', solid: '#2563eb' },
@@ -155,6 +164,10 @@
       { label: '부가가치세', q: '부가가치세', color: '#0a7f4f' },
       { label: '4대보험', q: '4대보험', color: '#2f80ff' },
       { label: '하도급', q: '하도급', color: '#4f46e5' },
+      { label: '장애인 등록', q: '장애인 등록', color: '#a855f7' },
+      { label: '예방접종증명', q: '예방접종', color: '#ec4899' },
+      { label: '검정고시', q: '검정고시', color: '#0ea5e9' },
+      { label: '상표출원', q: '상표등록출원', color: '#6366f1' },
       { label: '견적서', q: '견적서', color: '#ff6b4a' }
     ];
     $('quick-chips').innerHTML = chips.map(function (c) {
