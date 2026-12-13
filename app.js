@@ -433,10 +433,10 @@
     var title = clip('📄 [서식왕] ' + f.name, 90);
     var bits = [];
     if (f.type === 'free') bits.push('자유 양식 · 참고용');
-    if (f.basis) bits.push(f.basis);
-    if (f.agency) bits.push(f.agency);
+    if (f.basis) bits.push(clip(f.basis, 60));
+    if (f.agency) bits.push(clip(f.agency, 30));
     bits.push(IOS_HINT);
-    var description = clip(bits.filter(Boolean).join(' · '), 160);
+    var description = bits.filter(Boolean).join(' · ');
     var first = (f.formats || [])[0];
     var text = [title, description, url]
       .concat(first && first.url ? ['파일: ' + first.url] : [])
