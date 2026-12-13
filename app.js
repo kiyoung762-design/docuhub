@@ -713,7 +713,7 @@
   // 앱 자체를 알린다 — 아이폰 설치 동선(카톡 공유 → 카톡에서 열기 → 사파리로 열기)의 첫 단추
   function shareApp() {
     var url = appUrl();
-    var title = '📄 서식왕 — 정부·은행 공식 서식, 이름만 치면 바로';
+    var title = '📄 서식왕 — 원서식을 한 곳에서';
     var description = '법정 서식은 기관이 배포한 원본 그대로 연결해 드려요. ' + IOS_HINT;
     return sendShare({
       title: title,
