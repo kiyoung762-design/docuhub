@@ -1,0 +1,1619 @@
+{
+ "checked_at": "2026-12-14 01:51 KST",
+ "items": [
+  {
+   "key": "bid-apply",
+   "name": "입찰참가신청서",
+   "law": "국가를 당사자로 하는 계약에 관한 법률 시행규칙",
+   "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제3호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687651&lsiSeq=292717",
+   "files": [
+    {
+     "label": "bid-apply.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421417",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제3호서식] 입찰참가신청서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).hwp",
+     "bytes": 15872,
+     "ok": true
+    },
+    {
+     "label": "bid-apply.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421419",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제3호서식] 입찰참가신청서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).pdf",
+     "bytes": 66310,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "bid-apply page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687651&lsiSeq=292717",
+    "status": 200,
+    "bytes": 14562,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "bid-reg-cert",
+   "name": "경쟁입찰참가자격등록증",
+   "law": "국가를 당사자로 하는 계약에 관한 법률 시행규칙",
+   "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제1호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687647&lsiSeq=292717",
+   "files": [
+    {
+     "label": "bid-reg-cert.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421405",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제1호서식] 경쟁입찰참가자격등록증(국가를 당사자로 하는 계약에 관한 법률 시행규칙).hwp",
+     "bytes": 13824,
+     "ok": true
+    },
+    {
+     "label": "bid-reg-cert.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421407",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제1호서식] 경쟁입찰참가자격등록증(국가를 당사자로 하는 계약에 관한 법률 시행규칙).pdf",
+     "bytes": 55438,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "bid-reg-cert page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687647&lsiSeq=292717",
+    "status": 200,
+    "bytes": 14574,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "constr-contract",
+   "name": "공사도급표준계약서",
+   "law": "국가를 당사자로 하는 계약에 관한 법률 시행규칙",
+   "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제7호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687659&lsiSeq=292717",
+   "files": [
+    {
+     "label": "constr-contract.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421441",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제7호서식] 공사도급표준계약서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).hwp",
+     "bytes": 49664,
+     "ok": true
+    },
+    {
+     "label": "constr-contract.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421443",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제7호서식] 공사도급표준계약서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).pdf",
+     "bytes": 39494,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "constr-contract page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687659&lsiSeq=292717",
+    "status": 200,
+    "bytes": 14568,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "goods-contract",
+   "name": "물품구매표준계약서",
+   "law": "국가를 당사자로 하는 계약에 관한 법률 시행규칙",
+   "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제8호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687661&lsiSeq=292717",
+   "files": [
+    {
+     "label": "goods-contract.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421447",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제8호서식] 물품구매표준계약서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).hwp",
+     "bytes": 48640,
+     "ok": true
+    },
+    {
+     "label": "goods-contract.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421449",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제8호서식] 물품구매표준계약서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).pdf",
+     "bytes": 42396,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "goods-contract page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687661&lsiSeq=292717",
+    "status": 200,
+    "bytes": 14568,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "service-contract",
+   "name": "용역표준계약서",
+   "law": "국가를 당사자로 하는 계약에 관한 법률 시행규칙",
+   "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제9호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687663&lsiSeq=292717",
+   "files": [
+    {
+     "label": "service-contract.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421453",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제9호서식] 용역표준계약서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).hwp",
+     "bytes": 45056,
+     "ok": true
+    },
+    {
+     "label": "service-contract.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421455",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제9호서식] 용역표준계약서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).pdf",
+     "bytes": 37850,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "service-contract page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687663&lsiSeq=292717",
+    "status": 200,
+    "bytes": 14562,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "contract-deposit",
+   "name": "계약보증금납부서",
+   "law": "국가를 당사자로 하는 계약에 관한 법률 시행규칙",
+   "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제10호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687665&lsiSeq=292717",
+   "files": [
+    {
+     "label": "contract-deposit.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421461",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제10호서식] 계약보증금납부서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).hwp",
+     "bytes": 12288,
+     "ok": true
+    },
+    {
+     "label": "contract-deposit.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421463",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제10호서식] 계약보증금납부서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).pdf",
+     "bytes": 40202,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "contract-deposit page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687665&lsiSeq=292717",
+    "status": 200,
+    "bytes": 14565,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "warranty-deposit",
+   "name": "하자보수보증금납부서",
+   "law": "국가를 당사자로 하는 계약에 관한 법률 시행규칙",
+   "basis": "「국가를 당사자로 하는 계약에 관한 법률 시행규칙」 [별지 제12호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687669&lsiSeq=292717",
+   "files": [
+    {
+     "label": "warranty-deposit.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421473",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제12호서식] 하자보수보증금납부서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).hwp",
+     "bytes": 13824,
+     "ok": true
+    },
+    {
+     "label": "warranty-deposit.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421475",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제12호서식] 하자보수보증금납부서(국가를 당사자로 하는 계약에 관한 법률 시행규칙).pdf",
+     "bytes": 42513,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "warranty-deposit page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687669&lsiSeq=292717",
+    "status": 200,
+    "bytes": 14571,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "goods-receipt",
+   "name": "물품납품 및 영수증",
+   "law": "조달사업에 관한 법률 시행규칙",
+   "basis": "「조달사업에 관한 법률 시행규칙」 [별지 제3호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17913141&lsiSeq=282675",
+   "files": [
+    {
+     "label": "goods-receipt.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160252659",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제3호서식] 물품납품 및 영수증(조달사업에 관한 법률 시행규칙).hwp",
+     "bytes": 17408,
+     "ok": true
+    },
+    {
+     "label": "goods-receipt.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160252661",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제3호서식] 물품납품 및 영수증(조달사업에 관한 법률 시행규칙).pdf",
+     "bytes": 39832,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "goods-receipt page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17913141&lsiSeq=282675",
+    "status": 200,
+    "bytes": 14567,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "biz-reg",
+   "name": "사업자등록 신청서 (개인사업자)",
+   "law": "부가가치세법 시행규칙",
+   "basis": "「부가가치세법 시행규칙」 [별지 제4호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044583&lsiSeq=284995",
+   "files": [
+    {
+     "label": "biz-reg.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619635",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제4호서식] 사업자등록 신청서(개인사업자용)(법인이 아닌 단체의 고유번호 신청서)¸ 공동사업자 명세¸ 서류를 송달받을 장소¸ 투자조합 세부명세¸ 사업자 단위 과세 사업자의 종된 사업장 명세서(개인사업자용¸ 법인사업자용)(부가가치세법 시행규칙).hwp",
+     "bytes": 99840,
+     "ok": true
+    },
+    {
+     "label": "biz-reg.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619637",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제4호서식] 사업자등록 신청서(개인사업자용)(법인이 아닌 단체의 고유번호 신청서)¸ 공동사업자 명세¸ 서류를 송달받을 장소¸ 투자조합 세부명세¸ 사업자 단위 과세 사업자의 종된 사업장 명세서(개인사업자용¸ 법인사업자용)(부가가치세법 시행규칙).pdf",
+     "bytes": 177955,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "biz-reg page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044583&lsiSeq=284995",
+    "status": 200,
+    "bytes": 14824,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "biz-fix",
+   "name": "사업자등록 정정신고서",
+   "law": "부가가치세법 시행규칙",
+   "basis": "「부가가치세법 시행규칙」 [별지 제11호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044599&lsiSeq=284995",
+   "files": [
+    {
+     "label": "biz-fix.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619699",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제11호서식] 사업자등록 정정신고서¸ 법인이 아닌 단체의 고유번호 정정신고서¸ 사업자 단위 과세 사업자의 종된 사업장 정정신고서 (개인사업자용)¸ 사업자 단위 과세 사업자의 종된 사업장 정정신고서 (법인사업자용)(부가가치세법 시행규칙).hwp",
+     "bytes": 83968,
+     "ok": true
+    },
+    {
+     "label": "biz-fix.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619701",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제11호서식] 사업자등록 정정신고서¸ 법인이 아닌 단체의 고유번호 정정신고서¸ 사업자 단위 과세 사업자의 종된 사업장 정정신고서 (개인사업자용)¸ 사업자 단위 과세 사업자의 종된 사업장 정정신고서 (법인사업자용)(부가가치세법 시행규칙).pdf",
+     "bytes": 110487,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "biz-fix page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044599&lsiSeq=284995",
+    "status": 200,
+    "bytes": 14813,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "biz-close",
+   "name": "휴업·폐업 신고서",
+   "law": "부가가치세법 시행규칙",
+   "basis": "「부가가치세법 시행규칙」 [별지 제9호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044595&lsiSeq=284995",
+   "files": [
+    {
+     "label": "biz-close.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619687",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제9호서식] (휴업¸ 폐업) 신고서(부가가치세법 시행규칙).hwp",
+     "bytes": 69632,
+     "ok": true
+    },
+    {
+     "label": "biz-close.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619689",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제9호서식] (휴업¸ 폐업) 신고서(부가가치세법 시행규칙).pdf",
+     "bytes": 62037,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "biz-close page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044595&lsiSeq=284995",
+    "status": 200,
+    "bytes": 14567,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "tax-invoice",
+   "name": "세금계산서",
+   "law": "부가가치세법 시행규칙",
+   "basis": "「부가가치세법 시행규칙」 [별지 제14호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044605&lsiSeq=284995",
+   "files": [
+    {
+     "label": "tax-invoice.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619723",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제14호서식] 세금계산서(부가가치세법 시행규칙).hwp",
+     "bytes": 66048,
+     "ok": true
+    },
+    {
+     "label": "tax-invoice.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619725",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제14호서식] 세금계산서(부가가치세법 시행규칙).pdf",
+     "bytes": 49653,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "tax-invoice page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044605&lsiSeq=284995",
+    "status": 200,
+    "bytes": 14556,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "tax-invoice-self",
+   "name": "매입자발행세금계산서",
+   "law": "부가가치세법 시행규칙",
+   "basis": "「부가가치세법 시행규칙」 [별지 제14의3호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044609&lsiSeq=284995",
+   "files": [
+    {
+     "label": "tax-invoice-self.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619737",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제14호의3서식] 매입자발행세금계산서(부가가치세법 시행규칙).hwp",
+     "bytes": 66560,
+     "ok": true
+    },
+    {
+     "label": "tax-invoice-self.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619739",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제14호의3서식] 매입자발행세금계산서(부가가치세법 시행규칙).pdf",
+     "bytes": 53565,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "tax-invoice-self page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044609&lsiSeq=284995",
+    "status": 200,
+    "bytes": 14571,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "vat-return",
+   "name": "일반과세자 부가가치세 신고서",
+   "law": "부가가치세법 시행규칙",
+   "basis": "「부가가치세법 시행규칙」 [별지 제21호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044627&lsiSeq=284995",
+   "files": [
+    {
+     "label": "vat-return.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619803",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제21호서식] 일반과세자 부가가치세(예정¸ 확정¸ 기한후과세표준¸ 영세율 등 조기환급)신고서(부가가치세법 시행규칙).hwp",
+     "bytes": 99328,
+     "ok": true
+    },
+    {
+     "label": "vat-return.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619805",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제21호서식] 일반과세자 부가가치세(예정¸ 확정¸ 기한후과세표준¸ 영세율 등 조기환급)신고서(부가가치세법 시행규칙).pdf",
+     "bytes": 126151,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "vat-return page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18044627&lsiSeq=284995",
+    "status": 200,
+    "bytes": 14648,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "withholding-receipt",
+   "name": "근로소득 원천징수영수증",
+   "law": "소득세법 시행규칙",
+   "basis": "「소득세법 시행규칙」 [별지 제24호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161421&lsiSeq=286379",
+   "files": [
+    {
+     "label": "withholding-receipt.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443845",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제24호서식] [근로소득 원천징수영수증¸ 근로소득 지급명세서(소득자 보관용¸ 발행자 보관용¸ 발행자 보고용)]¸ 퇴직소득원천징수영수증/지급명세서(소득자 보관용¸ 발행자 보관용¸ 발행자 보고용)¸ 기납부(또는 기과세이연)세액 명세서¸ [일용근로소득 지급명세서(원천징수영수증)(소득자보관용¸ 지급자 보관용)]¸ 일용근로소득 지급명세서(지급자제출용)¸[연금소득 원천징수영수증(연말정산용)¸ 연금소득 지급명세서(연말정산용)(소득자 보관용¸ 발행자 보관용¸.hwp",
+     "bytes": 266240,
+     "ok": true
+    },
+    {
+     "label": "withholding-receipt.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443847",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제24호서식] [근로소득 원천징수영수증¸ 근로소득 지급명세서(소득자 보관용¸ 발행자 보관용¸ 발행자 보고용)]¸ 퇴직소득원천징수영수증/지급명세서(소득자 보관용¸ 발행자 보관용¸ 발행자 보고용)¸ 기납부(또는 기과세이연)세액 명세서¸ [일용근로소득 지급명세서(원천징수영수증)(소득자보관용¸ 지급자 보관용)]¸ 일용근로소득 지급명세서(지급자제출용)¸[연금소득 원천징수영수증(연말정산용)¸ 연금소득 지급명세서(연말정산용)(소득자 보관용¸ 발행자 보관용¸.pdf",
+     "bytes": 536551,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "withholding-receipt page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161421&lsiSeq=286379",
+    "status": 200,
+    "bytes": 15615,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "withholding-report",
+   "name": "원천징수이행상황신고서",
+   "law": "소득세법 시행규칙",
+   "basis": "「소득세법 시행규칙」 [별지 제21호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161389&lsiSeq=286379",
+   "files": [
+    {
+     "label": "withholding-report.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443681",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제21호서식] 원천징수이행상황신고서¸ 원천징수세액환급신청서(소득세법 시행규칙).hwp",
+     "bytes": 142336,
+     "ok": true
+    },
+    {
+     "label": "withholding-report.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443683",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제21호서식] 원천징수이행상황신고서¸ 원천징수세액환급신청서(소득세법 시행규칙).pdf",
+     "bytes": 196845,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "withholding-report page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18161389&lsiSeq=286379",
+    "status": 200,
+    "bytes": 14609,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "tax-clear",
+   "name": "국세 납세증명서",
+   "law": "국세징수법 시행규칙",
+   "basis": "「국세징수법 시행규칙」 [별지 제94호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18024269&lsiSeq=284983",
+   "files": [
+    {
+     "label": "tax-clear.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162512711",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제94호서식] 납세증명서(국세징수법 시행규칙).hwp",
+     "bytes": 51200,
+     "ok": true
+    },
+    {
+     "label": "tax-clear.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162512713",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제94호서식] 납세증명서(국세징수법 시행규칙).pdf",
+     "bytes": 51537,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "tax-clear page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18024269&lsiSeq=284983",
+    "status": 200,
+    "bytes": 14556,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "local-tax-clear",
+   "name": "지방세 납세증명(신청)서",
+   "law": "지방세징수법 시행규칙",
+   "basis": "「지방세징수법 시행규칙」 [별지 제1호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18502481&lsiSeq=291009",
+   "files": [
+    {
+     "label": "local-tax-clear.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169922345",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제1호서식] 지방세 납세증명(신청)서(지방세징수법 시행규칙).hwp",
+     "bytes": 77312,
+     "ok": true
+    },
+    {
+     "label": "local-tax-clear.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169922347",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제1호서식] 지방세 납세증명(신청)서(지방세징수법 시행규칙).pdf",
+     "bytes": 74936,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "local-tax-clear page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18502481&lsiSeq=291009",
+    "status": 200,
+    "bytes": 14574,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "move-in",
+   "name": "전입신고서",
+   "law": "주민등록법 시행령",
+   "basis": "「주민등록법 시행령」 [별지 제15호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105535&lsiSeq=285733",
+   "files": [
+    {
+     "label": "move-in.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702289",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제15호서식] 전입신고서(세대 모두 이동)(주민등록법 시행령).hwp",
+     "bytes": 152064,
+     "ok": true
+    },
+    {
+     "label": "move-in.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702291",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제15호서식] 전입신고서(세대 모두 이동)(주민등록법 시행령).pdf",
+     "bytes": 62654,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "move-in page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105535&lsiSeq=285733",
+    "status": 200,
+    "bytes": 14578,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "resident-copy",
+   "name": "주민등록표 등·초본 교부 신청서",
+   "law": "주민등록법 시행규칙",
+   "basis": "「주민등록법 시행규칙」 [별지 제7호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18503993&lsiSeq=285757",
+   "files": [
+    {
+     "label": "resident-copy.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927575",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제7호서식] 주민등록표 열람 또는 등ㆍ초본 교부 신청서(주민등록법 시행규칙).hwp",
+     "bytes": 56320,
+     "ok": true
+    },
+    {
+     "label": "resident-copy.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927577",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제7호서식] 주민등록표 열람 또는 등ㆍ초본 교부 신청서(주민등록법 시행규칙).pdf",
+     "bytes": 110330,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "resident-copy page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18503993&lsiSeq=285757",
+    "status": 200,
+    "bytes": 14600,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "seal-delegate",
+   "name": "인감증명서 발급 위임장",
+   "law": "인감증명법 시행령",
+   "basis": "「인감증명법 시행령」 [별지 제13호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16765609&lsiSeq=266801",
+   "files": [
+    {
+     "label": "seal-delegate.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805913",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제13호서식] 인감증명서 발급 위임장 또는 미성년자의 법정대리인ㆍ한정후견인 및 성년후견인 동의서¸ 재외공관 및 수감기관 확인서¸ 세무서(세무서장) 확인서(인감증명법 시행령).hwp",
+     "bytes": 19456,
+     "ok": true
+    },
+    {
+     "label": "seal-delegate.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805915",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제13호서식] 인감증명서 발급 위임장 또는 미성년자의 법정대리인ㆍ한정후견인 및 성년후견인 동의서¸ 재외공관 및 수감기관 확인서¸ 세무서(세무서장) 확인서(인감증명법 시행령).pdf",
+     "bytes": 72007,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "seal-delegate page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16765609&lsiSeq=266801",
+    "status": 200,
+    "bytes": 14736,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "self-sign",
+   "name": "본인서명사실확인서",
+   "law": "본인서명사실 확인 등에 관한 법률 시행령",
+   "basis": "「본인서명사실 확인 등에 관한 법률 시행령」 [별지 제2호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18471273&lsiSeq=266797",
+   "files": [
+    {
+     "label": "self-sign.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169358773",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제2호서식] 본인서명사실확인서(본인서명사실 확인 등에 관한 법률 시행령).hwp",
+     "bytes": 144896,
+     "ok": true
+    },
+    {
+     "label": "self-sign.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169358775",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제2호서식] 본인서명사실확인서(본인서명사실 확인 등에 관한 법률 시행령).pdf",
+     "bytes": 55210,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "self-sign page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18471273&lsiSeq=266797",
+    "status": 200,
+    "bytes": 14568,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "passport",
+   "name": "여권발급신청서",
+   "law": "여권법 시행규칙",
+   "basis": "「여권법 시행규칙」 [별지 제1호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18173935&lsiSeq=286665",
+   "files": [
+    {
+     "label": "passport.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628771",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제1호서식] 여권발급신청서(여권법 시행규칙).hwp",
+     "bytes": 96768,
+     "ok": true
+    },
+    {
+     "label": "passport.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628773",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제1호서식] 여권발급신청서(여권법 시행규칙).pdf",
+     "bytes": 98193,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "passport page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18173935&lsiSeq=286665",
+    "status": 200,
+    "bytes": 14562,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "fixed-date-store",
+   "name": "확정일자 신청서 (상가건물 임대차)",
+   "law": "상가건물 임대차계약서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙",
+   "basis": "「상가건물 임대차계약서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙」 [별지 제1호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18185205&lsiSeq=286881",
+   "files": [
+    {
+     "label": "fixed-date-store.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164835231",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제1호서식] 확정일자 신청서(상가건물 임대차계약서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙).hwp",
+     "bytes": 19456,
+     "ok": true
+    },
+    {
+     "label": "fixed-date-store.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164835233",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제1호서식] 확정일자 신청서(상가건물 임대차계약서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙).pdf",
+     "bytes": 110851,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "fixed-date-store page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18185205&lsiSeq=286881",
+    "status": 200,
+    "bytes": 14563,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "fixed-date-house",
+   "name": "확정일자 (주택 임대차)",
+   "law": "주택임대차계약증서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙",
+   "basis": "「주택임대차계약증서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙」 [별지 제1호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=14234311&lsiSeq=240291",
+   "files": [
+    {
+     "label": "fixed-date-house.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=112678587",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제1호서식] 확정일자(주택임대차계약증서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙).hwp",
+     "bytes": 13824,
+     "ok": true
+    },
+    {
+     "label": "fixed-date-house.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=112678589",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제1호서식] 확정일자(주택임대차계약증서상의 확정일자 부여 및 임대차 정보제공에 관한 규칙).pdf",
+     "bytes": 20106,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "fixed-date-house page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=14234311&lsiSeq=240291",
+    "status": 200,
+    "bytes": 14553,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "ecommerce-report",
+   "name": "통신판매업 신고서",
+   "law": "전자상거래 등에서의 소비자보호에 관한 법률 시행규칙",
+   "basis": "「전자상거래 등에서의 소비자보호에 관한 법률 시행규칙」 [별지 제1호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687335&lsiSeq=292707",
+   "files": [
+    {
+     "label": "ecommerce-report.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172419723",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제1호서식] 통신판매업 신고서(전자상거래 등에서의 소비자보호에 관한 법률 시행규칙).hwp",
+     "bytes": 63488,
+     "ok": true
+    },
+    {
+     "label": "ecommerce-report.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172419725",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제1호서식] 통신판매업 신고서(전자상거래 등에서의 소비자보호에 관한 법률 시행규칙).pdf",
+     "bytes": 77356,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "ecommerce-report page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687335&lsiSeq=292707",
+    "status": 200,
+    "bytes": 14566,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "ecommerce-change",
+   "name": "통신판매업 변경신고서",
+   "law": "전자상거래 등에서의 소비자보호에 관한 법률 시행규칙",
+   "basis": "「전자상거래 등에서의 소비자보호에 관한 법률 시행규칙」 [별지 제4호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687345&lsiSeq=292707",
+   "files": [
+    {
+     "label": "ecommerce-change.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172419873",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제4호서식] 통신판매업 변경신고서(전자상거래 등에서의 소비자보호에 관한 법률 시행규칙).hwp",
+     "bytes": 54272,
+     "ok": true
+    },
+    {
+     "label": "ecommerce-change.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172419875",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제4호서식] 통신판매업 변경신고서(전자상거래 등에서의 소비자보호에 관한 법률 시행규칙).pdf",
+     "bytes": 69306,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "ecommerce-change page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687345&lsiSeq=292707",
+    "status": 200,
+    "bytes": 14572,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "work-rules",
+   "name": "취업규칙 신고서",
+   "law": "근로기준법 시행규칙",
+   "basis": "「근로기준법 시행규칙」 [별지 제15호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18680671&lsiSeq=292661",
+   "files": [
+    {
+     "label": "work-rules.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351621",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제15호서식] 취업규칙(신고서¸ 변경신고서)(근로기준법 시행규칙).hwp",
+     "bytes": 47616,
+     "ok": true
+    },
+    {
+     "label": "work-rules.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351623",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제15호서식] 취업규칙(신고서¸ 변경신고서)(근로기준법 시행규칙).pdf",
+     "bytes": 50198,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "work-rules page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18680671&lsiSeq=292661",
+    "status": 200,
+    "bytes": 14581,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "ei-subscribe",
+   "name": "고용보험 피보험자격 신고서",
+   "law": "고용보험법 시행규칙",
+   "basis": "「고용보험법 시행규칙」 [별지 제10호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18479149&lsiSeq=288723",
+   "files": [
+    {
+     "label": "ei-subscribe.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482131",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제10호서식] (근로자¸ 예술인¸ 노무제공자) 고용보험 피보험자격 신고서(고용보험법 시행규칙).hwp",
+     "bytes": 57856,
+     "ok": true
+    },
+    {
+     "label": "ei-subscribe.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482133",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제10호서식] (근로자¸ 예술인¸ 노무제공자) 고용보험 피보험자격 신고서(고용보험법 시행규칙).pdf",
+     "bytes": 97185,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "ei-subscribe page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18479149&lsiSeq=288723",
+    "status": 200,
+    "bytes": 14619,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "four-insure-in",
+   "name": "4대보험 자격취득 신고서",
+   "law": "국민연금법 시행규칙",
+   "basis": "「국민연금법 시행규칙」 [별지 제6호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17981095&lsiSeq=283561",
+   "files": [
+    {
+     "label": "four-insure-in.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706541",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제6호서식] 국민연금 사업장가입자 자격취득 신고서¸ 고용보험 근로자 피보험자격취득 신고서¸ 건강보험 직장가입자 자격취득 신고서¸ 산재보험 근로자 자격취득 신고서¸ 직장가입자 자격취득 신고서(피부양자가 있는 경우)(국민연금법 시행규칙).hwp",
+     "bytes": 98816,
+     "ok": true
+    },
+    {
+     "label": "four-insure-in.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706543",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제6호서식] 국민연금 사업장가입자 자격취득 신고서¸ 고용보험 근로자 피보험자격취득 신고서¸ 건강보험 직장가입자 자격취득 신고서¸ 산재보험 근로자 자격취득 신고서¸ 직장가입자 자격취득 신고서(피부양자가 있는 경우)(국민연금법 시행규칙).pdf",
+     "bytes": 154593,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "four-insure-in page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17981095&lsiSeq=283561",
+    "status": 200,
+    "bytes": 14822,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "four-insure-out",
+   "name": "4대보험 자격상실 신고서",
+   "law": "국민연금법 시행규칙",
+   "basis": "「국민연금법 시행규칙」 [별지 제7호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17981097&lsiSeq=283561",
+   "files": [
+    {
+     "label": "four-insure-out.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706555",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제7호서식] 국민연금 사업장가입자 자격상실 신고서¸ 고용보험 근로자 피보험자격상실 신고서¸ 건강보험 직장가입자 자격상실 신고서¸ 산재보험 근로자 자격상실 신고서(국민연금법 시행규칙).hwp",
+     "bytes": 68608,
+     "ok": true
+    },
+    {
+     "label": "four-insure-out.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706557",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제7호서식] 국민연금 사업장가입자 자격상실 신고서¸ 고용보험 근로자 피보험자격상실 신고서¸ 건강보험 직장가입자 자격상실 신고서¸ 산재보험 근로자 자격상실 신고서(국민연금법 시행규칙).pdf",
+     "bytes": 86268,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "four-insure-out page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17981097&lsiSeq=283561",
+    "status": 200,
+    "bytes": 14751,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "accident-report",
+   "name": "산업재해조사표",
+   "law": "산업안전보건법 시행규칙",
+   "basis": "「산업안전보건법 시행규칙」 [별지 제30호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679713&lsiSeq=292611",
+   "files": [
+    {
+     "label": "accident-report.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345077",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제30호서식] 산업재해조사표(산업안전보건법 시행규칙).hwp",
+     "bytes": 88576,
+     "ok": true
+    },
+    {
+     "label": "accident-report.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345079",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제30호서식] 산업재해조사표(산업안전보건법 시행규칙).pdf",
+     "bytes": 147636,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "accident-report page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679713&lsiSeq=292611",
+    "status": 200,
+    "bytes": 14562,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "safety-cost-plan",
+   "name": "산업안전보건관리비 사용계획서",
+   "law": "산업안전보건법 시행규칙",
+   "basis": "「산업안전보건법 시행규칙」 [별지 제102호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679861&lsiSeq=292611",
+   "files": [
+    {
+     "label": "safety-cost-plan.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345559",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제102호서식] 산업안전보건관리비 사용계획서(산업안전보건법 시행규칙).hwp",
+     "bytes": 42496,
+     "ok": true
+    },
+    {
+     "label": "safety-cost-plan.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345561",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제102호서식] 산업안전보건관리비 사용계획서(산업안전보건법 시행규칙).pdf",
+     "bytes": 39957,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "safety-cost-plan page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679861&lsiSeq=292611",
+    "status": 200,
+    "bytes": 14584,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "safety-officer",
+   "name": "안전관리자 등 선임 보고서",
+   "law": "산업안전보건법 시행규칙",
+   "basis": "「산업안전보건법 시행규칙」 [별지 제2호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679649&lsiSeq=292611",
+   "files": [
+    {
+     "label": "safety-officer.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344879",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제2호서식] 안전관리자ㆍ보건관리자ㆍ산업보건의 선임 등 보고서(산업안전보건법 시행규칙).hwp",
+     "bytes": 52224,
+     "ok": true
+    },
+    {
+     "label": "safety-officer.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344881",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제2호서식] 안전관리자ㆍ보건관리자ㆍ산업보건의 선임 등 보고서(산업안전보건법 시행규칙).pdf",
+     "bytes": 41438,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "safety-officer page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679649&lsiSeq=292611",
+    "status": 200,
+    "bytes": 14613,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "safety-contract",
+   "name": "안전·보건관리 업무계약서",
+   "law": "산업안전보건법 시행규칙",
+   "basis": "「산업안전보건법 시행규칙」 [별지 제5호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679657&lsiSeq=292611",
+   "files": [
+    {
+     "label": "safety-contract.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344903",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제5호서식] 안전ㆍ보건관리 업무계약서(산업안전보건법 시행규칙).hwp",
+     "bytes": 63488,
+     "ok": true
+    },
+    {
+     "label": "safety-contract.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344905",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제5호서식] 안전ㆍ보건관리 업무계약서(산업안전보건법 시행규칙).pdf",
+     "bytes": 57756,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "safety-contract page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679657&lsiSeq=292611",
+    "status": 200,
+    "bytes": 14578,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "subcontract-notice",
+   "name": "건설공사 하도급계약 통보서",
+   "law": "건설산업기본법 시행규칙",
+   "basis": "「건설산업기본법 시행규칙」 [별지 제23호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17897269&lsiSeq=282375",
+   "files": [
+    {
+     "label": "subcontract-notice.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097297",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제23호서식] 건설공사의 하도급계약 통보서(건설산업기본법 시행규칙).hwp",
+     "bytes": 47616,
+     "ok": true
+    },
+    {
+     "label": "subcontract-notice.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097299",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제23호서식] 건설공사의 하도급계약 통보서(건설산업기본법 시행규칙).pdf",
+     "bytes": 67475,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "subcontract-notice page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17897269&lsiSeq=282375",
+    "status": 200,
+    "bytes": 14582,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "subcontract-direct-pay",
+   "name": "하도급대금 직접지급 합의서",
+   "law": "건설산업기본법 시행규칙",
+   "basis": "「건설산업기본법 시행규칙」 [별지 제24의5호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17897283&lsiSeq=282375",
+   "files": [
+    {
+     "label": "subcontract-direct-pay.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097341",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제24호의5서식] 하도급대금 직접지급 합의서(건설산업기본법 시행규칙).hwp",
+     "bytes": 15872,
+     "ok": true
+    },
+    {
+     "label": "subcontract-direct-pay.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097343",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제24호의5서식] 하도급대금 직접지급 합의서(건설산업기본법 시행규칙).pdf",
+     "bytes": 46118,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "subcontract-direct-pay page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17897283&lsiSeq=282375",
+    "status": 200,
+    "bytes": 14579,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "elec-subcontract",
+   "name": "전기공사 하도급계약 통지서",
+   "law": "전기공사업법 시행규칙",
+   "basis": "「전기공사업법 시행규칙」 [별지 제20호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17653815&lsiSeq=278985",
+   "files": [
+    {
+     "label": "elec-subcontract.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752605",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제20호서식] 전기공사 하도급계약 통지서(전기공사업법 시행규칙).hwp",
+     "bytes": 14336,
+     "ok": true
+    },
+    {
+     "label": "elec-subcontract.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752607",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제20호서식] 전기공사 하도급계약 통지서(전기공사업법 시행규칙).pdf",
+     "bytes": 34765,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "elec-subcontract page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17653815&lsiSeq=278985",
+    "status": 200,
+    "bytes": 14579,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "fire-subcontract",
+   "name": "소방시설공사 하도급통지서",
+   "law": "소방시설공사업법 시행규칙",
+   "basis": "「소방시설공사업법 시행규칙」 [별지 제31호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18560485&lsiSeq=291417",
+   "files": [
+    {
+     "label": "fire-subcontract.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705507",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제31호서식] 소방시설공사등의 하도급통지서(소방시설공사업법 시행규칙).hwp",
+     "bytes": 41472,
+     "ok": true
+    },
+    {
+     "label": "fire-subcontract.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705509",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제31호서식] 소방시설공사등의 하도급통지서(소방시설공사업법 시행규칙).pdf",
+     "bytes": 47396,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "fire-subcontract page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18560485&lsiSeq=291417",
+    "status": 200,
+    "bytes": 14584,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "use-approval",
+   "name": "사용승인 조사·검사조서",
+   "law": "건축법 시행규칙",
+   "basis": "「건축법 시행규칙」 [별지 제24호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17995223&lsiSeq=283727",
+   "files": [
+    {
+     "label": "use-approval.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991271",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제24호서식] 사용승인조사 및 검사조서(건축법 시행규칙).hwp",
+     "bytes": 71680,
+     "ok": true
+    },
+    {
+     "label": "use-approval.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991273",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제24호서식] 사용승인조사 및 검사조서(건축법 시행규칙).pdf",
+     "bytes": 62248,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "use-approval page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17995223&lsiSeq=283727",
+    "status": 200,
+    "bytes": 14576,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "building-permit",
+   "name": "건축허가 조사·검사조서",
+   "law": "건축법 시행규칙",
+   "basis": "「건축법 시행규칙」 [별지 제23호서식]",
+   "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17995211&lsiSeq=283727",
+   "files": [
+    {
+     "label": "building-permit.hwp",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991235",
+     "status": 200,
+     "ctype": "application/hwp;;charset=UTF-8",
+     "filename": "[별지 제23호서식] 건축허가조사 및 검사조서(건축법 시행규칙).hwp",
+     "bytes": 37888,
+     "ok": true
+    },
+    {
+     "label": "building-permit.pdf",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991237",
+     "status": 200,
+     "ctype": "application/pdf;;charset=UTF-8",
+     "filename": "[별지 제23호서식] 건축허가조사 및 검사조서(건축법 시행규칙).pdf",
+     "bytes": 50049,
+     "ok": true
+    }
+   ],
+   "page_check": {
+    "label": "building-permit page",
+    "url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17995211&lsiSeq=283727",
+    "status": 200,
+    "bytes": 14576,
+    "ok": true
+   },
+   "ok": true
+  },
+  {
+   "key": "labor-contract",
+   "ok": true,
+   "page": "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20250300356",
+   "files": [
+    {
+     "label": "labor-contract.hwp",
+     "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20250800411&bbs_seq=20250300356&bbs_id=29&file_ext=hwp",
+     "status": 200,
+     "ctype": "application/octet-stream;charset=UTF-8",
+     "filename": "개정 표준근로계약서(2025년, 배포).hwp",
+     "bytes": 69120,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "key": "work-rules-standard",
+   "ok": true,
+   "page": "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20250300356",
+   "files": [
+    {
+     "label": "work-rules-standard.hwp",
+     "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20250800410&bbs_seq=20250300356&bbs_id=29&file_ext=hwp",
+     "status": 200,
+     "ctype": "application/octet-stream;charset=UTF-8",
+     "filename": "개정 표준취업규칙(2025년, 배포).hwp",
+     "bytes": 279040,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "key": "ftc-construction",
+   "ok": true,
+   "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11224&pageIndex=1&pageUnit=10&searchCnd=all",
+   "files": [
+    {
+     "label": "ftc-construction.hwp",
+     "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=14930",
+     "status": 200,
+     "ctype": "application/x-msdownload",
+     "filename": "건설업종(2024.12.24 개정).hwp",
+     "bytes": 300032,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "key": "ftc-electric",
+   "ok": true,
+   "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11211&pageIndex=1&pageUnit=10&searchCnd=all",
+   "files": [
+    {
+     "label": "ftc-electric.hwp",
+     "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=14893",
+     "status": 200,
+     "ctype": "application/x-msdownload",
+     "filename": "전기공사업종(비밀유지계약서 통합 및 안전등 추가).hwp",
+     "bytes": 165888,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "key": "ftc-fire",
+   "ok": true,
+   "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11229&pageIndex=1&pageUnit=10&searchCnd=all",
+   "files": [
+    {
+     "label": "ftc-fire.hwp",
+     "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=14944",
+     "status": 200,
+     "ctype": "application/x-msdownload",
+     "filename": "소방시설공사업종(25.11.21 개정).hwp",
+     "bytes": 160768,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "key": "ftc-machine",
+   "ok": true,
+   "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11227&pageIndex=1&pageUnit=10&searchCnd=all",
+   "files": [
+    {
+     "label": "ftc-machine.hwp",
+     "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=14938",
+     "status": 200,
+     "ctype": "application/x-msdownload",
+     "filename": "기계업종(비밀유지계약서 통합 및 안전등 추가).hwp",
+     "bytes": 148992,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "key": "ftc-service",
+   "ok": true,
+   "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11259&pageIndex=1&pageUnit=10&searchCnd=all",
+   "files": [
+    {
+     "label": "ftc-service.hwp",
+     "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=52149",
+     "status": 200,
+     "ctype": "application/x-msdownload",
+     "filename": "범용(용역(역무)업 분야) 표준하도급계약서(비밀유지계약서 통합 및 안전등 추가).hwp",
+     "bytes": 171520,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "key": "ftc-it",
+   "ok": true,
+   "page": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=202&key=203&nttSn=11214&pageIndex=1&pageUnit=10&searchCnd=all",
+   "files": [
+    {
+     "label": "ftc-it.hwp",
+     "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=14900",
+     "status": 200,
+     "ctype": "application/x-msdownload",
+     "filename": "정보통신공사업종(비밀유지계약서 통합 및 안전등 추가).hwp",
+     "bytes": 166400,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "key": "bank-kb",
+   "ok": true,
+   "page": "https://obank.kbstar.com/quics?page=C040226",
+   "files": []
+  },
+  {
+   "key": "bank-shinhan",
+   "ok": true,
+   "page": "https://www.shinhan.com/hpe/index.jsp#050505010000",
+   "files": []
+  },
+  {
+   "key": "bank-woori",
+   "ok": true,
+   "page": "https://spot.wooribank.com/pot/Dream?withyou=CQFNT0046",
+   "files": []
+  },
+  {
+   "key": "bank-hana",
+   "ok": true,
+   "page": "https://www.kebhana.com/cont/customer/customer07/customer0701/index.jsp",
+   "files": []
+  },
+  {
+   "key": "bank-ibk",
+   "ok": true,
+   "page": "https://www.ibk.co.kr/agree/listAgree.ibk?category=ALL&clsfcd=A&pageId=CM01030100",
+   "files": []
+  },
+  {
+   "key": "shinhan-pdf-close",
+   "ok": true,
+   "page": "https://www.shinhan.com/index.jsp",
+   "files": [
+    {
+     "label": "shinhan-pdf-close.pdf",
+     "url": "https://img.shinhan.com/sbank2016/form/20250523000001010001WF00003000000002.PDF",
+     "status": 200,
+     "ctype": "application/pdf",
+     "filename": "",
+     "bytes": 44201,
+     "ok": true
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "entries": 55,
+  "verified_ok": 55,
+  "attempted": 55
+ }
+}

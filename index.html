@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>문서 허브 — 정부·은행 공식 서식 원본 찾기</title>
+  <meta name="description" content="입찰참가신청서, 표준근로계약서, 사업자등록 신청서처럼 법령에 정해진 공식 서식을 찾아 원본 HWP·PDF로 내려받습니다. 서식을 새로 만들지 않습니다." />
+  <meta name="theme-color" content="#4f46e5" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans KR"', 'Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: #f6f7fb;
+      color: #0f172a;
+      font-family: 'Noto Sans KR', 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    ::selection { background: #c7d2fe; color: #1e1b4b; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    .hero {
+      background:
+        radial-gradient(1200px 380px at 8% -10%, #e0e7ff 0%, rgba(224, 231, 255, 0) 62%),
+        radial-gradient(900px 320px at 96% 0%, #d1fae5 0%, rgba(209, 250, 229, 0) 58%),
+        #ffffff;
+    }
+    .grid-fade {
+      background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+      background-size: 22px 22px;
+      opacity: .35;
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,.5), transparent 70%);
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,.5), transparent 70%);
+    }
+    .card {
+      transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px -16px rgba(15, 23, 42, .35);
+      border-color: #c7d2fe;
+    }
+    .card:focus-within { border-color: #818cf8; box-shadow: 0 0 0 3px #e0e7ff; }
+    .clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .clamp-1 { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+    .search-input:focus { outline: none; }
+    .search-input::-webkit-search-cancel-button, .search-input::-webkit-search-decoration { -webkit-appearance: none; display: none; }
+    .search-shell:focus-within {
+      box-shadow: 0 0 0 4px rgba(99, 102, 241, .18), 0 12px 28px -18px rgba(49, 46, 129, .55);
+      border-color: #818cf8;
+    }
+    .tab-active { background: #4f46e5; color: #fff; box-shadow: 0 6px 16px -10px rgba(79, 70, 229, .9); }
+    .modal-backdrop { backdrop-filter: blur(3px); }
+    .fade-in { animation: fade .18s ease-out both; }
+    @keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+    .badge-cat { letter-spacing: -.01em; }
+    a { -webkit-tap-highlight-color: transparent; }
+    @media print {
+      header, .no-print { display: none !important; }
+      body { background: #fff; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- ===================== 헤더 ===================== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6">
+      <div class="h-14 sm:h-16 flex items-center justify-between gap-2">
+        <a href="./" class="flex items-center gap-2.5 min-w-0 group" aria-label="문서 허브 홈">
+          <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-indigo-800 text-white flex items-center justify-center shadow-sm shrink-0">
+            <i class="fa-solid fa-file-shield text-[15px]"></i>
+          </span>
+          <span class="min-w-0">
+            <span class="flex items-baseline gap-1.5">
+              <strong class="text-[17px] sm:text-lg font-extrabold tracking-tight text-slate-900">문서 허브</strong>
+              <span class="hidden sm:inline text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-md px-1.5 py-0.5">원본만</span>
+            </span>
+            <span class="block text-[11px] text-slate-500 truncate">정부·공공기관·은행 공식 서식 찾기</span>
+          </span>
+        </a>
+
+        <div class="flex items-center gap-1.5 shrink-0">
+          <a href="#sources" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100 transition">
+            <i class="fa-solid fa-link text-[11px] text-slate-400"></i> 출처
+          </a>
+          <button type="button" onclick="openInfo()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold shadow-sm transition">
+            <i class="fa-solid fa-circle-info text-[11px]"></i>
+            <span>이용 안내</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- ===================== 검색 히어로 ===================== -->
+    <section class="hero border-b border-slate-200 relative overflow-hidden">
+      <div class="absolute inset-0 grid-fade pointer-events-none" aria-hidden="true"></div>
+      <div class="relative max-w-6xl mx-auto px-3 sm:px-6 pt-8 sm:pt-12 pb-7 sm:pb-10">
+        <div class="max-w-3xl">
+          <p class="inline-flex items-center gap-1.5 text-[11px] sm:text-xs font-bold text-indigo-700 bg-white/80 border border-indigo-200 rounded-full px-2.5 py-1 shadow-sm">
+            <i class="fa-solid fa-stamp text-[10px]"></i>
+            법령 별지서식 · 부처 표준서식 · 은행 서식
+          </p>
+          <h1 class="mt-3 text-[26px] leading-[1.25] sm:text-4xl sm:leading-tight font-extrabold tracking-tight text-slate-900">
+            서식은 <span class="text-indigo-700">만들지 않고</span>,<br class="sm:hidden" />
+            <span class="text-indigo-700">원본</span>을 찾아 드립니다.
+          </h1>
+          <p class="mt-2.5 text-[13px] sm:text-[15px] text-slate-600 leading-relaxed">
+            법령에 양식이 정해진 서식은 기관이 배포한 파일 그대로여야 반려되지 않습니다.
+            이름을 치면 <strong class="text-slate-800">소관 기관·근거·원본 HWP·PDF</strong>를 보여 드립니다.
+          </p>
+        </div>
+
+        <div class="mt-5 sm:mt-6 max-w-3xl">
+          <div class="search-shell flex items-center gap-2 bg-white border border-slate-300 rounded-2xl px-3 sm:px-4 py-2 sm:py-2.5 shadow-sm transition">
+            <i class="fa-solid fa-magnifying-glass text-slate-400 text-sm shrink-0"></i>
+            <label for="search-input" class="sr-only">서식명 검색</label>
+            <input id="search-input" type="search" autocomplete="off" enterkeyhint="search"
+              placeholder="서식명을 입력하세요 (예: 입찰참가신청서, 표준근로계약서, 사업자등록, 하도급)"
+              class="search-input flex-1 min-w-0 bg-transparent text-[14px] sm:text-base text-slate-900 placeholder:text-slate-400 py-1.5" />
+            <button id="clear-btn" type="button" onclick="clearSearch()" class="hidden shrink-0 w-8 h-8 rounded-full text-slate-400 hover:text-slate-700 hover:bg-slate-100" aria-label="검색어 지우기">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+            <button type="button" onclick="runSearchNow()" class="hidden sm:inline-flex shrink-0 items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
+              찾기
+            </button>
+          </div>
+
+          <div class="mt-3 flex flex-wrap items-center gap-1.5" id="quick-chips" aria-label="많이 찾는 서식"></div>
+        </div>
+
+        <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[11px] sm:text-xs text-slate-500">
+          <span class="inline-flex items-center gap-1.5"><i class="fa-solid fa-database text-slate-400"></i>공식 서식 <strong class="text-slate-800" id="stat-count">0</strong>종</span>
+          <span class="inline-flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-emerald-600"></i>링크 <strong class="text-slate-800" id="stat-verified">-</strong> 확인</span>
+          <span class="inline-flex items-center gap-1.5"><i class="fa-solid fa-file-arrow-down text-slate-400"></i>HWP·PDF 원본</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 카테고리 ===================== -->
+    <section class="bg-white border-b border-slate-200 sticky top-14 sm:top-16 z-30">
+      <div class="max-w-6xl mx-auto px-3 sm:px-6">
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-2.5" id="category-tabs" role="tablist" aria-label="분야"></div>
+      </div>
+    </section>
+
+    <!-- ===================== 결과 ===================== -->
+    <section class="max-w-6xl w-full mx-auto px-3 sm:px-6 py-5 sm:py-7">
+      <div class="flex flex-wrap items-end justify-between gap-2 mb-3">
+        <div class="min-w-0">
+          <h2 class="text-sm sm:text-base font-extrabold text-slate-900" id="result-title">전체 서식</h2>
+          <p class="text-[11px] sm:text-xs text-slate-500 mt-0.5" id="result-sub">이름을 치면 근거 법령과 원본 파일을 함께 보여 드립니다.</p>
+        </div>
+        <p class="text-xs text-slate-500 shrink-0"><strong class="text-slate-900 font-extrabold" id="visible-count">0</strong>건</p>
+      </div>
+
+      <div id="result-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-3.5"></div>
+
+      <!-- 찾지 못했을 때 -->
+      <div id="empty-state" class="hidden">
+        <div class="bg-white rounded-2xl border border-slate-200 p-7 sm:p-10 text-center shadow-sm">
+          <div class="w-14 h-14 rounded-2xl bg-amber-50 text-amber-600 border border-amber-200 flex items-center justify-center mx-auto">
+            <i class="fa-solid fa-magnifying-glass-minus text-xl"></i>
+          </div>
+          <h3 class="mt-3.5 text-base sm:text-lg font-extrabold text-slate-900">‘<span id="empty-query" class="text-indigo-700"></span>’ 공식 서식을 찾지 못했어요</h3>
+          <p class="mt-1.5 text-[12.5px] sm:text-sm text-slate-600 leading-relaxed max-w-xl mx-auto" id="empty-desc">
+            이 앱은 서식을 새로 만들지 않습니다. 색인에 없는 서식은 기관 사이트에서 직접 찾아보세요.
+          </p>
+
+          <div id="related-wrap" class="hidden mt-5 text-left max-w-2xl mx-auto">
+            <p class="text-xs font-bold text-slate-700 mb-2"><i class="fa-solid fa-lightbulb text-amber-500 mr-1"></i>대신 이런 공식 서식이 있어요</p>
+            <div id="related-list" class="space-y-1.5"></div>
+          </div>
+
+          <div class="mt-5">
+            <p class="text-xs font-bold text-slate-700 mb-2">기관 사이트에서 직접 찾기</p>
+            <div id="fallback-links" class="flex flex-wrap justify-center gap-1.5"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 안내 스트립 -->
+      <div class="mt-6 rounded-2xl border border-slate-200 bg-white/70 p-3.5 sm:p-4 flex items-start gap-2.5">
+        <i class="fa-solid fa-shield-halved text-emerald-600 text-sm mt-0.5"></i>
+        <p class="text-[11.5px] sm:text-xs text-slate-600 leading-relaxed">
+          <strong class="text-slate-800">표시되는 파일은 각 기관이 배포한 원본 그대로입니다.</strong>
+          앱이 문구나 서식을 고치지 않습니다. 다만 법령·기관 개편으로 링크가 바뀔 수 있으니, 제출 전에는 ‘원본 페이지’에서 최신본인지 한 번 확인하세요.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== 출처 ===================== -->
+    <section id="sources" class="border-t border-slate-200 bg-white">
+      <div class="max-w-6xl mx-auto px-3 sm:px-6 py-6 sm:py-8">
+        <h2 class="text-sm font-extrabold text-slate-900">서식 원본 배포처</h2>
+        <p class="text-[11.5px] sm:text-xs text-slate-500 mt-1">아래 기관이 배포하는 파일만 색인에 담았습니다.</p>
+        <div id="source-list" class="mt-3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== 푸터 ===================== -->
+  <footer class="bg-slate-50 border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-5 text-[11px] sm:text-xs text-slate-500 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5">
+      <p class="leading-relaxed">
+        ※ 서식 안내는 참고용입니다. 제출 전 해당 기관의 최신 고시·창구 양식을 확인하세요.<br class="hidden sm:block" />
+        원본 저작권은 각 기관에 있습니다.
+      </p>
+      <span class="shrink-0 text-slate-400 font-medium">문서 허브 · <span id="footer-verified">-</span> 확인</span>
+    </div>
+  </footer>
+
+  <!-- ===================== 이용 안내 모달 ===================== -->
+  <div id="info-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 modal-backdrop flex items-end sm:items-center justify-center p-0 sm:p-4" onclick="if(event.target===this)closeInfo()">
+    <div class="bg-white w-full sm:max-w-lg rounded-t-2xl sm:rounded-2xl shadow-2xl border border-slate-200 max-h-[88vh] flex flex-col overflow-hidden">
+      <div class="px-5 py-3.5 border-b border-slate-200 flex items-center justify-between shrink-0">
+        <h3 class="text-sm font-extrabold text-slate-900">문서 허브 이용 안내</h3>
+        <button type="button" onclick="closeInfo()" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100" aria-label="닫기">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="p-5 overflow-y-auto space-y-4 text-[12.5px] sm:text-sm text-slate-700 leading-relaxed">
+        <div class="rounded-xl bg-indigo-50 border border-indigo-100 p-3.5">
+          <p class="font-extrabold text-indigo-900 text-[13px]">이 앱은 서식을 생성하지 않습니다.</p>
+          <p class="mt-1 text-indigo-800/90">법정 서식은 법령에 양식이 정해져 있어, 비슷하게 만든 문서는 창구에서 반려됩니다. 그래서 원본을 찾아 연결만 합니다.</p>
+        </div>
+        <div>
+          <p class="font-bold text-slate-900 mb-1.5">쓰는 방법</p>
+          <ol class="space-y-1.5 list-none">
+            <li class="flex gap-2"><span class="shrink-0 w-5 h-5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-bold flex items-center justify-center">1</span>서식명을 검색합니다 (예: 입찰참가신청서).</li>
+            <li class="flex gap-2"><span class="shrink-0 w-5 h-5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-bold flex items-center justify-center">2</span>카드에서 소관 기관과 근거(법령·별지 번호)를 확인합니다.</li>
+            <li class="flex gap-2"><span class="shrink-0 w-5 h-5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-bold flex items-center justify-center">3</span>HWP·PDF 원본을 내려받고, 필요하면 ‘원본 페이지’에서 내용을 확인합니다.</li>
+          </ol>
+        </div>
+        <div>
+          <p class="font-bold text-slate-900 mb-1.5">파일 형식</p>
+          <p>HWP는 한글(한컴오피스)에서 작성·수정할 때, PDF는 내용 확인·인쇄할 때 쓰세요. 한글이 없으면 PDF로 확인하고 인쇄하면 됩니다.</p>
+        </div>
+        <div>
+          <p class="font-bold text-slate-900 mb-1.5">출처</p>
+          <p>법제처 국가법령정보센터(법령 별지서식), 고용노동부(표준근로계약서·표준취업규칙), 공정거래위원회(업종별 표준하도급계약서), KB국민·신한·우리·하나·IBK기업은행 서식함.</p>
+        </div>
+        <div>
+          <p class="font-bold text-slate-900 mb-1.5">알아 두세요</p>
+          <ul class="space-y-1 list-disc pl-4">
+            <li>색인에 있는 링크는 실제로 열어 확인한 것만 넣었습니다(<span class="font-semibold" id="info-verified">-</span> 기준).</li>
+            <li>기관 사이트 개편으로 링크가 끊기면 ‘원본 페이지’에서 검색해 주세요.</li>
+            <li>견적서·사업계획서처럼 법정 양식이 없는 문서는 안내하지 않습니다.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="px-5 py-3 border-t border-slate-200 bg-slate-50 shrink-0">
+        <button type="button" onclick="closeInfo()" class="w-full py-2.5 rounded-xl bg-slate-900 text-white text-xs font-bold hover:bg-slate-800">확인</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="forms.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
