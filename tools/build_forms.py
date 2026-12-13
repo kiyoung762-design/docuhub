@@ -576,7 +576,7 @@ def doc_title(doc, text, sub=None):
         r._element.get_or_add_rPr().insert(0, OxmlElement("w:spacing"))
         r._element.rPr.find(qn("w:spacing")).set(qn("w:val"), "80")
     if sub:
-        para(doc, sub, size=9, color="7A8397", align_="center", after=14)
+        para(doc, sub, size=9, color="7A8397", align_="center", after=10)
     else:
         para(doc, "", size=6, after=8)
     return p
@@ -696,7 +696,7 @@ def write_lines(doc, n=2, indent=0.0, gap=None, spacing=None):
         cell.width = Cm(width)
         trPr = row._tr.get_or_add_trPr()
         tr_h = OxmlElement("w:trHeight")
-        tr_h.set(qn("w:val"), str(int(Cm(0.92).twips)))
+        tr_h.set(qn("w:val"), str(int(Cm(0.82).twips)))
         tr_h.set(qn("w:hRule"), "atLeast")
         trPr.append(tr_h)
         tcPr = cell._tc.get_or_add_tcPr()
@@ -802,7 +802,7 @@ def build_content_cert(path):
 
     heading(d, "내  용")
     for i in range(1, 4):
-        para(d, f"{i}. ", size=10.5, before=8, after=2)
+        para(d, f"{i}. ", size=10.5, before=6, after=0)
         write_lines(d, 2, indent=0.6)
 
     para(d, "본 내용증명은 위와 같은 사실을 상대방에게 통지하기 위하여 발송합니다.",
