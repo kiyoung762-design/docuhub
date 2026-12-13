@@ -752,6 +752,57 @@ def title_line(doc, gap=12):
     return p
 
 
+def group_table(doc, groups, widths=(2.0, 3.4, 11.0)):
+    """왼쪽에 묶음 제목(세로 병합) + 항목 + 빈칸 구조의 표.
+
+    groups: [("위임인", [("성명", ""), ...]), ("수임인", [...])]
+    """
+    table = doc.add_table(rows=0, cols=3)
+    table.alignment = WD_TABLE_ALIGNMENT.CENTER
+    table.autofit = False
+    _no_borders(table)
+    spans = []
+    for title, rows in groups:
+        start = len(table.rows)
+        for label, value in rows:
+            cells = table.add_row().cells
+            for c, w in zip(cells, widths):
+                c.width = Cm(w)
+            _cell_text(cells[1], label, size=9.5, bold=True, align_="center")
+            _cell_text(cells[2], value, size=10.5)
+            for idx in (1, 2):
+                for edge in ("top", "bottom", "left", "right"):
+                    _border(cells[idx], edge, sz=4, color="C8CEDC")
+            shd = OxmlElement("w:shd")
+            shd.set(qn("w:val"), "clear")
+            shd.set(qn("w:color"), "auto")
+            shd.set(qn("w:fill"), "F3F5FA")
+            cells[1]._tc.get_or_add_tcPr().append(shd)
+            for c in cells:
+                c.paragraphs[0].paragraph_format.space_before = Pt(1)
+                c.paragraphs[0].paragraph_format.space_after = Pt(1)
+                c.paragraphs[0].paragraph_format.line_spacing = 1.15
+        spans.append((start, len(table.rows) - 1, title))
+
+    for start, end, title in spans:
+        cell = table.cell(start, 0)
+        if end > start:
+            cell = cell.merge(table.cell(end, 0))
+        _cell_text(cell, title, size=9.5, bold=True, align_="center")
+        for edge in ("top", "bottom", "left", "right"):
+            _border(cell, edge, sz=4, color="C8CEDC")
+        shd = OxmlElement("w:shd")
+        shd.set(qn("w:val"), "clear")
+        shd.set(qn("w:color"), "auto")
+        shd.set(qn("w:fill"), "EDF1F8")
+        cell._tc.get_or_add_tcPr().append(shd)
+        cell.paragraphs[0].paragraph_format.space_before = Pt(1)
+        cell.paragraphs[0].paragraph_format.space_after = Pt(1)
+        for run in cell.paragraphs[0].runs:
+            run.font.bold = True
+    return table
+
+
 def section_note(doc, lines, boxed=True):
     """문서 맨 아래 회색 안내문. boxed=False 면 테두리 없이 작은 글씨로만."""
     if not boxed:
@@ -849,20 +900,10 @@ def build_attorney(path):
     d = new_doc()
     doc_title(d, "위 임 장")
 
-    heading(d, "위임인")
-    kv_table(d, [
-        ("성명", ""),
-        ("주민등록번호", ""),
-        ("주소", ""),
-        ("연락처", ""),
-    ])
-    heading(d, "수임인")
-    kv_table(d, [
-        ("성명", ""),
-        ("생년월일", ""),
-        ("주소", ""),
-        ("위임인과의 관계", ""),
-    ])
+    group_table(d, [
+        ("위임인", [("성명", ""), ("주민등록번호", ""), ("주소", ""), ("연락처", "")]),
+        ("수임인", [("성명", ""), ("생년월일", ""), ("주소", ""), ("위임인과의 관계", "")]),
+    ], widths=(2.0, 3.4, 11.4))
 
     heading(d, "위임 사항")
     para(d, "본인은 위 수임인에게 아래 사항을 위임합니다.", size=10.5, after=4)
