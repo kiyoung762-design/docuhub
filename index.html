@@ -216,7 +216,7 @@
           <span class="inline-flex items-center gap-1.5 font-bold bg-white border border-[#ffe0a8] text-[#8a5a00] rounded-full px-3 py-1.5 shadow-sm"><i class="fa-solid fa-database text-[#12b8a6]"></i>공식 서식 <strong class="text-[#241c14]" id="stat-count">0</strong>종</span>
           <span id="stat-free-wrap" class="hidden"><span class="inline-flex items-center gap-1.5 font-bold bg-white border border-[#ffc0ad] text-[#b3401c] rounded-full px-3 py-1.5 shadow-sm"><i class="fa-solid fa-pen-ruler text-[#ff6b4a]"></i>자유 양식 <strong class="text-[#241c14]" id="stat-free">0</strong>종</span></span>
           <span class="inline-flex items-center gap-1.5 font-bold bg-white border border-[#c8f0e8] text-[#0b7a6e] rounded-full px-3 py-1.5 shadow-sm"><i class="fa-solid fa-circle-check text-[#12b8a6]"></i>링크 <strong class="text-[#241c14]" id="stat-verified">-</strong> 확인</span>
-          <span class="inline-flex items-center gap-1.5 font-bold bg-white border border-[#e5d6ff] text-[#5b3ecf] rounded-full px-3 py-1.5 shadow-sm"><i class="fa-solid fa-file-arrow-down text-[#7c5cff]"></i>HWP · PDF · 엑셀</span>
+          <span class="inline-flex items-center gap-1.5 font-bold bg-white border border-[#e5d6ff] text-[#5b3ecf] rounded-full px-3 py-1.5 shadow-sm"><i class="fa-solid fa-file-arrow-down text-[#7c5cff]"></i>HWP · PDF</span>
         </div>
       </div>
       <div class="gold-rule h-1 w-full" aria-hidden="true"></div>
@@ -277,7 +277,7 @@
         <i class="fa-solid fa-shield-halved text-[#12b8a6] text-sm mt-0.5"></i>
         <p class="text-[11.5px] sm:text-xs text-[#3f6159] leading-relaxed">
           <strong class="text-[#1f4a42]">공식 서식은 각 기관이 배포한 원본 그대로입니다.</strong>
-          앱이 문구나 서식을 고치지 않습니다. 엑셀(XLSX) 판은 직접 채워 넣기 편하도록 표만 옮긴 <strong>참고본</strong>이니, 제출용은 꼭 HWP·PDF 원본을 쓰세요.
+          앱이 문구나 서식을 고치지 않습니다. 엑셀판이 필요하면 카드의 「엑셀판 요청」을 눌러 주세요 — 서식왕이 깨짐 없이 직접 만들어 올립니다.
         </p>
       </div>
     </section>
@@ -358,7 +358,7 @@
         </div>
         <div>
           <p class="font-bold text-[#241c14] mb-1.5">파일 형식</p>
-          <p><strong>PDF</strong>는 인증·뷰어 없이 브라우저에서 바로 열리고 인쇄도 됩니다. <strong>HWP</strong>는 한글(한컴오피스)에서 작성·수정할 때 쓰지만, 폰에서는 뷰어 앱이 필요할 수 있어요. <strong>엑셀(XLSX)</strong>은 서식왕이 표만 옮겨 만든 편집용 참고본입니다.</p>
+          <p><strong>PDF</strong>는 인증·뷰어 없이 브라우저에서 바로 열리고 인쇄도 됩니다. <strong>HWP</strong>는 한글(한컴오피스)에서 작성·수정할 때 쓰지만, 폰에서는 뷰어 앱이 필요할 수 있어요. <strong>엑셀(XLSX)</strong>은 자유 양식(서식왕 직접 제작)에서 바로 받거나, 법정 서식은 「엑셀판 요청」으로 받을 수 있어요.</p>
         </div>
         <div>
           <p class="font-bold text-[#241c14] mb-1.5">출처</p>
@@ -369,7 +369,7 @@
           <ul class="space-y-1 list-disc pl-4">
             <li>공식 서식 링크는 실제로 열어 파일 형식까지 확인한 것만 넣었습니다(<span class="font-bold" id="info-verified">-</span> 기준).</li>
             <li>기관 사이트 개편으로 링크가 끊기면 ‘원본 페이지’에서 검색해 주세요.</li>
-            <li>엑셀 참고본은 표 구조만 옮긴 것이라 서체·여백이 원본과 다릅니다. 제출용은 HWP·PDF 원본을 쓰세요.</li>
+            <li>법정 서식의 제출용은 HWP·PDF 원본을 쓰세요. 엑셀판은 요청해 주시면 검증 후 올립니다.</li>
             <li>자유 양식은 법정 서식이 아닌 참고용입니다. 금액·기한·권리관계가 걸린 문서는 공증·전문가 확인을 함께 받으세요.</li>
           </ul>
         </div>
@@ -406,8 +406,8 @@
     </div>
   </div>
 
-  <script src="forms.js?v=20261214c"></script>
-  <script src="app.js?v=20261214c"></script>
+  <script src="forms.js?v=20261214d"></script>
+  <script src="app.js?v=20261214d"></script>
   <script>
     // 앱 설치 안내 — 급똥·산타박스와 같은 문구. 지금 기기의 줄을 위로 올려 강조한다(아이폰은 사파리 먼저).
     (function () {

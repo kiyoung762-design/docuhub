@@ -303,7 +303,7 @@
   function card(f) {
     var isFree = f.type === 'free';
     var t = theme(f.cat);
-    var formats = (f.formats || []).slice().sort(function (a, b) {
+    var formats = (f.formats || []).filter(function (x) { return isFree || x.type !== 'xlsx'; }).slice().sort(function (a, b) {
       var order = { pdf: 0, hwp: 1, xlsx: 2, docx: 3 };
       return (order[a.type] == null ? 9 : order[a.type]) - (order[b.type] == null ? 9 : order[b.type]);
     }).map(fileBtn).join('');
@@ -313,7 +313,7 @@
         '<i class="fa-solid fa-arrow-up-right-from-square text-[9px] text-[#c0ac8a]"></i>' + escapeHtml(pageLabel) + '</a>'
       : '';
     var hasHwp = (f.formats || []).some(function (x) { return x.type === 'hwp'; });
-    var hasXlsx = (f.formats || []).some(function (x) { return x.type === 'xlsx'; });
+    var hasXlsx = isFree ? (f.formats || []).some(function (x) { return x.type === 'xlsx'; }) : false;
     var head = isFree
       ? '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-extrabold" style="background:#fff0ea;color:#b3401c;border:1.5px solid #ffc0ad">' +
         '<i class="fa-solid fa-pen-ruler text-[9px]"></i>자유 양식 · 참고용</span>'
@@ -332,7 +332,7 @@
       '<div class="mt-auto pt-2 flex flex-wrap items-center gap-1.5">' + (formats + pageBtn) + '</div>' +
       (hasHwp && !hasXlsx ? '<p class="text-[10.5px] text-[#a6926f]">엑셀판은 아직 없어요 · 필요하면 요청해 주세요</p>' : '') +
       (hasHwp && !hasXlsx ? '<div>' + requestBtn(f, 'excel') + '</div>' : '') +
-      (hasXlsx && !isFree ? '<p class="text-[10.5px] text-[#a6926f]">엑셀판은 편집 편의용 참고본이에요 (제출은 HWP·PDF)</p>' : '') +
+
       (isFree ? '<div class="pt-1">' + requestBtn(f, 'free') + '</div>' : '') +
       '</article>';
   }
