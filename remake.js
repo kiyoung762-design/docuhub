@@ -57,8 +57,10 @@
   // ---------- 문서 조각 ----------
   function row(label, content, opt) {
     opt = opt || {};
+    // 값 안의 줄바꿈(\n)은 화면에서 그대로 접혀 버리므로 <br>로 바꾼다(인쇄·워드 내려받기 공통)
+    var val = (content == null || content === '') ? '&nbsp;' : String(content).replace(/\r?\n/g, '<br>');
     return '<tr>' + (label === null ? '' : '<th' + (opt.w ? ' style="width:' + opt.w + '"' : '') + '>' + lab(label) + '</th>') +
-      '<td' + (opt.cls ? ' class="' + opt.cls + '"' : '') + (opt.colspan ? ' colspan="' + opt.colspan + '"' : '') + '>' + (content || '&nbsp;') + '</td></tr>';
+      '<td' + (opt.cls ? ' class="' + opt.cls + '"' : '') + (opt.colspan ? ' colspan="' + opt.colspan + '"' : '') + '>' + val + '</td></tr>';
   }
   function lab(s) { return esc(s).replace(/\n/g, '<br>'); }
   function tbl(inner) { return '<table class="d-tbl">' + inner + '</table>'; }
