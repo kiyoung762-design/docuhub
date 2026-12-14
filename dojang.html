@@ -569,33 +569,47 @@
       p: p
     };
   }
+  function strokeWidth(s, p) {
+    return Math.max(0.8, s.width * sigScale() * (0.5 + p.p * 1.05));
+  }
   function strokePath(g, s) {
-    var pts = s.pts, k = sigScale();
+    var pts = s.pts;
     if (!pts.length) return;
     g.strokeStyle = s.color;
     g.lineJoin = 'round';
     g.lineCap = 'round';
     if (pts.length === 1) {
       g.beginPath();
-      g.arc(pts[0].x, pts[0].y, Math.max(0.6, s.width * k * 0.45), 0, TAU);
+      g.arc(pts[0].x, pts[0].y, Math.max(0.6, strokeWidth(s, pts[0]) * 0.5), 0, TAU);
       g.fillStyle = s.color;
       g.fill();
       return;
     }
-    for (var i = 1; i < pts.length; i++) {
-      var a = pts[i - 1], b = pts[i];
-      var mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
-      g.lineWidth = Math.max(0.8, s.width * k * (0.5 + ((a.p + b.p) / 2) * 1.05));
+    function mid(a, b) { return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, p: (a.p + b.p) / 2 }; }
+    // 1) 시작점 → 첫 중간점
+    var m0 = mid(pts[0], pts[1]);
+    g.lineWidth = strokeWidth(s, pts[0]);
+    g.beginPath();
+    g.moveTo(pts[0].x, pts[0].y);
+    g.lineTo(m0.x, m0.y);
+    g.stroke();
+    // 2) 중간점끼리 잇는 곡선 (점 사이가 벌어져도 끊기지 않게)
+    for (var i = 1; i < pts.length - 1; i++) {
+      var a = mid(pts[i - 1], pts[i]);
+      var b = mid(pts[i], pts[i + 1]);
+      g.lineWidth = strokeWidth(s, pts[i]);
       g.beginPath();
       g.moveTo(a.x, a.y);
-      g.quadraticCurveTo(a.x, a.y, mx, my);
+      g.quadraticCurveTo(pts[i].x, pts[i].y, b.x, b.y);
       g.stroke();
     }
+    // 3) 마지막 중간점 → 끝점
     var last = pts[pts.length - 1];
+    var ml = mid(pts[pts.length - 2], last);
+    g.lineWidth = strokeWidth(s, last);
     g.beginPath();
-    g.moveTo(last.x, last.y);
-    g.lineTo(last.x + 0.01, last.y + 0.01);
-    g.lineWidth = Math.max(0.8, s.width * k * (0.5 + last.p * 1.05));
+    g.moveTo(ml.x, ml.y);
+    g.lineTo(last.x, last.y);
     g.stroke();
   }
   function redrawSig() {
