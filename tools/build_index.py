@@ -21,7 +21,7 @@ CATEGORIES = ["전체", "부동산·임대차", "세무·사업자", "인사·�
               "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권",
               "민원·증명", "환경·에너지", "농림·수산·식품",
               "교통·자동차·물류", "관세·무역", "특허·지식재산", "문화·관광·체육",
-              "금융·은행", "자유 양식"]
+              "금융·은행", "민간·회사", "자유 양식"]
 
 # 기존 항목의 카테고리만 새 이름으로 옮깁니다 (id 는 그대로 두어 POPULAR·안내 문구가 계속 동작)
 CAT_REMAP = {"은행": "금융·은행"}
@@ -125,7 +125,7 @@ SYNONYMS = [
 ]
 
 # 색인에서 빼기로 한 항목(같은 서식이 이미 다른 이름으로 들어 있음)
-REMOVE = {"law-18161421"}
+REMOVE = {"law-18161421", "ordin-1945817"}
 
 # (출처, 키, 카테고리, 이름, 설명)  출처: law = 법제처 별지서식(후보 번호), court = 대법원 양식모음
 SELECTION = [
@@ -305,6 +305,8 @@ SELECTION = [
 SERVICE_PAGE = ("https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq={bylSeq}&lsiSeq={lsiSeq}")
 FORM_URL = "https://www.law.go.kr/LSW/flDownload.do?flSeq={fl}"
 COURT_LIST = "https://www.scourt.go.kr/nm/minwon/doc/ProDocList.work"
+ORDIN_PAGE = "https://www.law.go.kr/LSW/ordinBylInfoPLinkR.do?ordinSeq={ordinSeq}&bylSeq={bylSeq}"
+ORDIN_FORM = "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq={fl}"
 
 
 def clean_title(title):
@@ -334,6 +336,59 @@ def short_name(name, limit=34):
     return name[:limit].rstrip(" ·-") + "…"
 
 
+def _unwrap_groups(text):
+    """괄호 묶음을 안쪽부터 풀어 냅니다. 선택지 나열은 통째로 버립니다."""
+    openers = "([（"
+    closers = ")]）"
+    out = []
+    stack = []
+    for ch in text:
+        if ch in openers:
+            stack.append([ch, []])
+        elif ch in closers and stack:
+            op, buf = stack.pop()
+            inner = "".join(buf)
+            if inner.count(",") + inner.count("·") + inner.count("ㆍ") >= 2:
+                piece = " "
+            else:
+                piece = inner
+            if stack:
+                stack[-1][1].append(piece)
+            else:
+                out.append(piece)
+        else:
+            if stack:
+                stack[-1][1].append(ch)
+            else:
+                out.append(ch)
+    while stack:  # 닫히지 않은 괄호는 내용만 남깁니다
+        op, buf = stack.pop()
+        (stack[-1][1] if stack else out).append("".join(buf))
+    return "".join(out)
+
+
+def form_name(title, limit=46):
+    """별지 제목에서 사람이 읽기 좋은 이름을 만듭니다."""
+    title = clean_title(title)
+    m = re.match(r"^\[(서식[^\]]*|별지[^\]]*|별표[^\]]*|별도[^\]]*)\]\s*", title)
+    if m:
+        title = title[m.end():]
+    title = title.replace("□", "")
+    first_group = re.search(r"[\(\[（]([^\)\]）]*)[\)\]）]", title)
+    title = _unwrap_groups(title)
+    title = re.sub(r"\s+", " ", title).strip(" ·-,]")
+    if len(title) < 8 and first_group:
+        head = re.split(r"[,·ㆍ]", first_group.group(1))[0].strip()
+        if head:
+            title = head + " 등 " + title
+    if len(title) > limit:
+        cut = title[:limit]
+        if " " in cut:
+            cut = cut[:cut.rfind(" ")]
+        title = cut.rstrip(" ·-,") + "…"
+    return title
+
+
 def keywords(name, extra=()):
     out = []
     for tok in re.split(r"[^0-9A-Za-z가-힣]+", name):
@@ -361,7 +416,7 @@ def agency_for(law):
 
 def entry_from_law(row, cat, name_override, note):
     prefix, rest = split_prefix(row["title"])
-    name = name_override or short_name(rest)
+    name = name_override or form_name(row["title"])
     basis = f"「{row['law']}」" + (f" [{prefix}]" if prefix else "")
     formats = []
     if row.get("pdfFl"):
@@ -387,7 +442,7 @@ def entry_from_law(row, cat, name_override, note):
 
 
 def entry_from_court(row, cat, name_override, note):
-    name = name_override or short_name(re.sub(r"^\[[^\]]*\]\s*", "", row["title"]))
+    name = name_override or form_name(re.sub(r"^\[[^\]]*\]\s*", "", row["title"]))
     tag = re.match(r"^\[([^\]]*)\]", row["title"])
     tag = tag.group(1) if tag else "민사"
     if tag.startswith("강제집행"):
@@ -412,6 +467,46 @@ def entry_from_court(row, cat, name_override, note):
     }
     if note:
         e["note"] = note
+    return e
+
+
+def region_of(ordin):
+    """조례명에서 지자체 이름만 뽑습니다 (부산광역시연제구… → 부산광역시 연제구)."""
+    text = clean_title(ordin)
+    m = re.match(r"^([가-힣]+?(?:특별시|광역시|특별자치시|특별자치도|도))\s*([가-힣]+?[시군구])?", text)
+    if not m:
+        return "지방자치단체"
+    region = m.group(1)
+    if m.group(2) and not re.match(r"^(조례|규칙|관리|운영|설치|지원)", m.group(2)):
+        region += " " + m.group(2)
+    return region
+
+
+def entry_from_ordin(row, cat, name, note):
+    prefix, rest = split_prefix(row["title"])
+    nm = name or form_name(row["title"])
+    formats = []
+    if row.get("hwpFl"):
+        formats.append({"type": "hwp", "url": ORDIN_FORM.format(fl=row["hwpFl"])})
+    if row.get("pdfFl"):
+        formats.append({"type": "pdf", "url": ORDIN_FORM.format(fl=row["pdfFl"])})
+    e = {
+        "id": "ordin-" + row["bylSeq"],
+        "name": nm,
+        "cat": cat,
+        "agency": region_of(row["ordin"]),
+        "source": "법제처 국가법령정보센터 자치법규 별표·서식",
+        "basis": f"「{clean_title(row['ordin'])}」" + (f" [{prefix}]" if prefix else ""),
+        "kw": keywords(nm),
+        "page": ORDIN_PAGE.format(ordinSeq=row["ordinSeq"], bylSeq=row["bylSeq"]),
+        "pageLabel": "조례 원문·서식 보기",
+        "formats": formats,
+        "type": "ordin",
+    }
+    if note:
+        e["note"] = note
+    if region_of(row["ordin"]):
+        e["region"] = region_of(row["ordin"])
     return e
 
 
@@ -458,11 +553,13 @@ def main():
     court = {r["title"]: r for r in json.load(open(os.path.join(ROOT, "data/court.json"), encoding="utf-8"))}
     old = load_js_entries()
 
-    free = []
-    for e in old:
-        if e.get("type") == "free":
-            free.append(e)
-    old_official = {e["id"]: e for e in old if e.get("type") != "free"}
+    free = [e for e in old if e.get("type") == "free"]
+    civil_path = os.path.join(ROOT, "data/civil.json")
+    if os.path.isfile(civil_path):
+        civil = json.load(open(civil_path, encoding="utf-8"))
+    else:
+        civil = [e for e in old if e.get("type") == "civil"]
+    old_official = {e["id"]: e for e in old if e.get("type") not in ("free", "civil")}
 
     selection = list(SELECTION)
     ext = os.path.join(ROOT, "data/selection_ext2.json")
@@ -470,6 +567,21 @@ def main():
         # 파일 형식: [카테고리, 후보번호, 이름, 설명] — 출처는 모두 법제처 별지서식
         selection += [("law", r[1], r[0], r[2], r[3] if len(r) > 3 else None)
                       for r in json.load(open(ext, encoding="utf-8"))]
+    ext3 = os.path.join(ROOT, "data/selection_ext3.json")
+    if os.path.isfile(ext3):
+        selection += [("law", r[1], r[0], r[2], r[3] if len(r) > 3 else None)
+                      for r in json.load(open(ext3, encoding="utf-8"))]
+    court3 = os.path.join(ROOT, "data/selection_court3.json")
+    if os.path.isfile(court3):
+        selection += [("court", r["title"], r["cat"], r.get("name"), r.get("note"))
+                      for r in json.load(open(court3, encoding="utf-8"))]
+    ordin_sel = os.path.join(ROOT, "data/selection_ordin.json")
+    ordin_rows = {}
+    if os.path.isfile(ordin_sel):
+        ordin_rows = {r["bylSeq"]: r for r in
+                      json.load(open(os.path.join(ROOT, "data/candidates3.json"), encoding="utf-8"))}
+        selection += [("ordin", r["bylSeq"], r["cat"], r.get("name"), r.get("note"))
+                      for r in json.load(open(ordin_sel, encoding="utf-8"))]
 
     new, missing = [], []
     for src, key, cat, name, note in selection:
@@ -479,6 +591,12 @@ def main():
                 missing.append(f"law {key} {name}")
                 continue
             new.append(entry_from_law(row, cat, name, note))
+        elif src == "ordin":
+            row = ordin_rows.get(key)
+            if not row:
+                missing.append(f"ordin {key} {name}")
+                continue
+            new.append(entry_from_ordin(row, cat, name, note))
         else:
             row = court.get(key)
             if not row:
@@ -509,14 +627,15 @@ def main():
             print("   ", m)
         return 1
 
-    ids = [e["id"] for e in kept + new + free]
+    ids = [e["id"] for e in kept + new + free + civil]
     dup = {i for i in ids if ids.count(i) > 1}
     if dup:
         print("!! id 중복:", dup)
         return 1
 
-    entries = kept + new + free
-    print(f"기존 공식 {len(kept)} · 새 공식 {len(new)} · 자유 {len(free)} = {len(entries)}종")
+    entries = kept + new + free + civil
+    print(f"기존 공식 {len(kept)} · 새 공식 {len(new)} · 자유 {len(free)} · 민간 {len(civil)} "
+          f"= {len(entries)}종")
     if args.dry:
         for e in new:
             print(f"  {e['cat']:12s} {e['name'][:34]:34s} | {e['basis'][:50]}")

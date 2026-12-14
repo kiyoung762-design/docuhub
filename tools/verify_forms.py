@@ -143,7 +143,9 @@ def main():
     ap.add_argument("--json")
     args = ap.parse_args()
 
-    files = sorted(glob.glob(os.path.join(FORMS, "*.xlsx")) + glob.glob(os.path.join(FORMS, "*.docx")))
+    files = sorted(glob.glob(os.path.join(FORMS, "*.xlsx")) + glob.glob(os.path.join(FORMS, "*.docx"))
+                   + glob.glob(os.path.join(FORMS, "civil", "*.xlsx"))
+                   + glob.glob(os.path.join(FORMS, "civil", "*.docx")))
     if not files:
         print("forms/ 에 파일이 없습니다. tools/build_forms.py 를 먼저 실행하세요.")
         return 1

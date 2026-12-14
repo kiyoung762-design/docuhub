@@ -1,0 +1,1578 @@
+[
+ {
+  "id": "civil-leave-request",
+  "name": "휴가신청서",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "휴가신청서",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "연차·반차·병가를 신청할 때 씁니다. 일수를 자동 계산하고 연차 잔여일을 함께 적을 수 있습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/leave-request.xlsx",
+    "size": 6799,
+    "filename": "leave-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-annual-leave-status",
+  "name": "연차 사용현황표",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "연차",
+   "사용현황표",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "직원별 연차 발생·사용·잔여 일수를 한 장에 정리합니다. 잔여는 수식으로 자동 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/annual-leave-status.xlsx",
+    "size": 7235,
+    "filename": "annual-leave-status.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-leave-of-absence",
+  "name": "휴직신청서",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "휴직신청서",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "육아·질병·개인 사정으로 휴직할 때 냅니다. 휴직 기간과 복직 예정일을 함께 적습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/civil/leave-of-absence.docx",
+    "size": 38791,
+    "filename": "leave-of-absence.docx",
+    "label": "워드"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-early-leave-request",
+  "name": "조퇴·외출 신청서",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "조퇴",
+   "외출",
+   "신청서",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "근무 중 병원·관공서 방문 등으로 조퇴·외출할 때 냅니다. 시간과 사유를 적고 승인을 받습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/early-leave-request.xlsx",
+    "size": 6779,
+    "filename": "early-leave-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-business-trip-request",
+  "name": "출장신청서",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "출장신청서",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "국내·해외 출장을 신청할 때 씁니다. 교통비·숙박비·일비를 적어 출장비 합계를 자동 계산합니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/business-trip-request.xlsx",
+    "size": 6934,
+    "filename": "business-trip-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-business-trip-report",
+  "name": "출장보고서",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "출장보고서",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "출장을 다녀온 뒤 결과·비용을 보고할 때 씁니다. 방문처와 후속 조치를 함께 적습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/civil/business-trip-report.docx",
+    "size": 38737,
+    "filename": "business-trip-report.docx",
+    "label": "워드"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-overtime-request",
+  "name": "초과근무 신청서",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "초과근무",
+   "신청서",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "연장·휴일 근무를 미리 신청할 때 씁니다. 시간과 시급을 넣으면 수당이 자동 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/overtime-request.xlsx",
+    "size": 7061,
+    "filename": "overtime-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-remote-work-request",
+  "name": "재택근무 신청서",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "재택근무",
+   "신청서",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "재택·원격근무를 신청할 때 씁니다. 근무 장소와 연락 가능한 번호를 적습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/remote-work-request.xlsx",
+    "size": 6658,
+    "filename": "remote-work-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-family-event-allowance",
+  "name": "경조사비 지급신청서",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "경조사비",
+   "지급신청서",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "결혼·상·출산 등 경조사 때 회사 지원금을 신청합니다. 구분을 고르면 기준 금액이 자동으로 들어갑니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/family-event-allowance.xlsx",
+    "size": 6991,
+    "filename": "family-event-allowance.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-certificate-request",
+  "name": "사내 증명서 발급신청서",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "사내",
+   "증명서",
+   "발급신청서",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "재직·경력·소득 증명서를 회사에 요청할 때 씁니다. 용도와 제출처를 적으면 발급이 빠릅니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/certificate-request.xlsx",
+    "size": 6806,
+    "filename": "certificate-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-id-card-request",
+  "name": "사원증 발급신청서",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "사원증",
+   "발급신청서",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "신규 발급·재발급·훼손 교체를 신청할 때 씁니다. 사진과 서명은 회사 규정에 따라 첨부합니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/id-card-request.xlsx",
+    "size": 6613,
+    "filename": "id-card-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-handover-note",
+  "name": "업무인수인계서",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "업무인수인계서",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "퇴사·휴직·부서 이동 때 맡은 일을 넘길 때 씁니다. 진행 중인 일과 담당자·기한을 표로 정리합니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/civil/handover-note.docx",
+    "size": 39314,
+    "filename": "handover-note.docx",
+    "label": "워드"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-incident-statement",
+  "name": "시말서",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "시말서",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "업무상 실수·규정 위반의 경위와 재발 방지책을 적는 문서입니다. 사실만 간결하게 씁니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/civil/incident-statement.docx",
+    "size": 38907,
+    "filename": "incident-statement.docx",
+    "label": "워드"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-reason-letter",
+  "name": "사유서",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "사유서",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "지각·결근·규정 위반 등 사유를 소명할 때 쓰는 간단한 문서입니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/civil/reason-letter.docx",
+    "size": 38569,
+    "filename": "reason-letter.docx",
+    "label": "워드"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-performance-review",
+  "name": "인사고과표",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "인사고과표",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "업무 성과·역량을 항목별로 평가합니다. 점수와 가중치로 총점·등급이 자동 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/performance-review.xlsx",
+    "size": 7085,
+    "filename": "performance-review.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-interview-evaluation",
+  "name": "면접평가표",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "면접평가표",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "채용 면접에서 지원자의 역량을 항목별로 평가합니다. 점수 합계와 종합 의견을 정리합니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/interview-evaluation.xlsx",
+    "size": 6766,
+    "filename": "interview-evaluation.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-exit-interview",
+  "name": "퇴직면담 기록지",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "퇴직면담",
+   "기록지",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "퇴사자 면담 내용을 기록합니다. 퇴사 사유와 인수인계·불만 사항을 정리해 조직 개선에 씁니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/civil/exit-interview.docx",
+    "size": 38718,
+    "filename": "exit-interview.docx",
+    "label": "워드"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-expense-voucher",
+  "name": "지출결의서",
+  "cat": "민간·회사",
+  "subcat": "회계·경리",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "지출결의서",
+   "회계",
+   "경리",
+   "정산"
+  ],
+  "note": "돈을 쓸 때 품의·결의를 남기는 서식입니다. 계정과목별 금액과 합계가 자동 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/expense-voucher.xlsx",
+    "size": 6871,
+    "filename": "expense-voucher.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-purchase-approval",
+  "name": "품의서",
+  "cat": "민간·회사",
+  "subcat": "회계·경리",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "품의서",
+   "회계",
+   "경리",
+   "정산"
+  ],
+  "note": "물품·용역을 사기 전에 승인을 받을 때 씁니다. 견적 비교와 예산 확인란을 함께 둡니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/purchase-approval.xlsx",
+    "size": 6865,
+    "filename": "purchase-approval.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-purchase-order",
+  "name": "발주서",
+  "cat": "민간·회사",
+  "subcat": "회계·경리",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "발주서",
+   "회계",
+   "경리",
+   "정산"
+  ],
+  "note": "거래처에 물품을 주문할 때 보내는 서식입니다. 품목·수량·납기·결제조건을 적습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/purchase-order.xlsx",
+    "size": 7088,
+    "filename": "purchase-order.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-purchase-request",
+  "name": "구매요청서",
+  "cat": "민간·회사",
+  "subcat": "회계·경리",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "구매요청서",
+   "회계",
+   "경리",
+   "정산"
+  ],
+  "note": "현장·부서에서 필요한 물품을 구매팀에 요청할 때 씁니다. 희망일과 우선순위를 적습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/purchase-request.xlsx",
+    "size": 6996,
+    "filename": "purchase-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-goods-receipt",
+  "name": "입고검수서",
+  "cat": "민간·회사",
+  "subcat": "회계·경리",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "입고검수서",
+   "회계",
+   "경리",
+   "정산"
+  ],
+  "note": "물품이 도착했을 때 수량·상태를 확인해 기록합니다. 발주서와 대조해 정산 근거로 씁니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/goods-receipt.xlsx",
+    "size": 7021,
+    "filename": "goods-receipt.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-stock-ledger",
+  "name": "재고관리대장",
+  "cat": "민간·회사",
+  "subcat": "회계·경리",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "재고관리대장",
+   "회계",
+   "경리",
+   "정산"
+  ],
+  "note": "품목별 입고·출고·재고를 기록합니다. 재고 수량과 금액이 수식으로 자동 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/stock-ledger.xlsx",
+    "size": 7682,
+    "filename": "stock-ledger.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-fixed-asset-ledger",
+  "name": "자산관리대장",
+  "cat": "민간·회사",
+  "subcat": "회계·경리",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "자산관리대장",
+   "회계",
+   "경리",
+   "정산"
+  ],
+  "note": "비품·장비·차량 등 회사 자산을 관리합니다. 취득가액과 내용연수로 감가상각비를 계산합니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/fixed-asset-ledger.xlsx",
+    "size": 7573,
+    "filename": "fixed-asset-ledger.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-payroll-statement",
+  "name": "급여명세서",
+  "cat": "민간·회사",
+  "subcat": "회계·경리",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "급여명세서",
+   "회계",
+   "경리",
+   "정산"
+  ],
+  "note": "직원 한 명의 월 급여 내역을 알려 주는 명세서입니다. 지급·공제 합계와 실지급액이 자동 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/payroll-statement.xlsx",
+    "size": 6788,
+    "filename": "payroll-statement.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-payroll-ledger",
+  "name": "급여대장",
+  "cat": "민간·회사",
+  "subcat": "회계·경리",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "급여대장",
+   "회계",
+   "경리",
+   "정산"
+  ],
+  "note": "직원 전체의 월 급여를 한 표에 정리합니다. 지급·공제·실지급 합계가 자동 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/payroll-ledger.xlsx",
+    "size": 7703,
+    "filename": "payroll-ledger.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-severance-calc",
+  "name": "퇴직금 계산표",
+  "cat": "민간·회사",
+  "subcat": "회계·경리",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "퇴직금",
+   "계산표",
+   "회계",
+   "경리",
+   "정산"
+  ],
+  "note": "퇴직금을 간이 계산합니다. 3개월 급여와 재직일수를 넣으면 평균임금·퇴직금이 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/severance-calc.xlsx",
+    "size": 6652,
+    "filename": "severance-calc.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-corporate-card-usage",
+  "name": "법인카드 사용내역서",
+  "cat": "민간·회사",
+  "subcat": "회계·경리",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "법인카드",
+   "사용내역서",
+   "회계",
+   "경리",
+   "정산"
+  ],
+  "note": "법인카드 사용 건을 정리해 정산할 때 씁니다. 사용처·목적·계정과목을 적고 합계를 냅니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/corporate-card-usage.xlsx",
+    "size": 7007,
+    "filename": "corporate-card-usage.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-budget-execution",
+  "name": "예산집행현황",
+  "cat": "민간·회사",
+  "subcat": "회계·경리",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "예산집행현황",
+   "회계",
+   "경리",
+   "정산"
+  ],
+  "note": "부서·항목별 예산과 집행액을 비교합니다. 집행률과 잔액이 수식으로 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/budget-execution.xlsx",
+    "size": 6962,
+    "filename": "budget-execution.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-sales-ledger",
+  "name": "매출장부",
+  "cat": "민간·회사",
+  "subcat": "회계·경리",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "매출장부",
+   "회계",
+   "경리",
+   "정산"
+  ],
+  "note": "일별·거래처별 매출을 기록합니다. 공급가액과 부가세, 합계가 자동 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/sales-ledger.xlsx",
+    "size": 7430,
+    "filename": "sales-ledger.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-cash-book",
+  "name": "현금출납부",
+  "cat": "민간·회사",
+  "subcat": "회계·경리",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "현금출납부",
+   "회계",
+   "경리",
+   "정산"
+  ],
+  "note": "현금이 들어오고 나간 내역을 날짜 순서로 기록합니다. 잔액이 자동으로 이어집니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/cash-book.xlsx",
+    "size": 7258,
+    "filename": "cash-book.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-tax-invoice-ledger",
+  "name": "세금계산서 발행대장",
+  "cat": "민간·회사",
+  "subcat": "회계·경리",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "세금계산서",
+   "발행대장",
+   "회계",
+   "경리",
+   "정산"
+  ],
+  "note": "발행한 세금계산서를 기록합니다. 공급가액·세액 합계와 발행 건수를 확인할 수 있습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/tax-invoice-ledger.xlsx",
+    "size": 7388,
+    "filename": "tax-invoice-ledger.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-petty-cash",
+  "name": "일일자금현황",
+  "cat": "민간·회사",
+  "subcat": "회계·경리",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "일일자금현황",
+   "회계",
+   "경리",
+   "정산"
+  ],
+  "note": "하루의 입금·출금·잔액을 계좌별로 정리합니다. 다음 날 이월 잔액을 바로 볼 수 있습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/petty-cash.xlsx",
+    "size": 6600,
+    "filename": "petty-cash.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-household-budget",
+  "name": "가계부",
+  "cat": "민간·회사",
+  "subcat": "생활",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "가계부",
+   "생활",
+   "가계"
+  ],
+  "note": "한 달 수입·지출을 항목별로 기록합니다. 남은 금액과 지출 비중이 자동 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/household-budget.xlsx",
+    "size": 7402,
+    "filename": "household-budget.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-daily-work-log",
+  "name": "업무일지",
+  "cat": "민간·회사",
+  "subcat": "영업·업무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "업무일지",
+   "영업",
+   "업무",
+   "보고"
+  ],
+  "note": "하루 업무와 다음 할 일을 정리합니다. 진행률을 적어 두면 주간보고로 바로 이어집니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/daily-work-log.xlsx",
+    "size": 6584,
+    "filename": "daily-work-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-weekly-report",
+  "name": "주간업무보고서",
+  "cat": "민간·회사",
+  "subcat": "영업·업무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "주간업무보고서",
+   "영업",
+   "업무",
+   "보고"
+  ],
+  "note": "한 주의 실적·진행 상황·다음 주 계획을 정리합니다. 팀 공유용으로 쓰기 좋습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/weekly-report.xlsx",
+    "size": 6795,
+    "filename": "weekly-report.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-meeting-minutes",
+  "name": "회의록",
+  "cat": "민간·회사",
+  "subcat": "영업·업무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "회의록",
+   "영업",
+   "업무",
+   "보고"
+  ],
+  "note": "회의에서 정한 내용을 남깁니다. 안건·결정 사항·담당자·기한을 구분해 적습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/civil/meeting-minutes.docx",
+    "size": 39006,
+    "filename": "meeting-minutes.docx",
+    "label": "워드"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-meeting-room-request",
+  "name": "회의실 사용신청서",
+  "cat": "민간·회사",
+  "subcat": "영업·업무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "회의실",
+   "사용신청서",
+   "영업",
+   "업무",
+   "보고"
+  ],
+  "note": "회의실을 예약할 때 씁니다. 사용 시간과 인원, 필요한 장비를 적습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/meeting-room-request.xlsx",
+    "size": 6684,
+    "filename": "meeting-room-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-customer-consult-log",
+  "name": "고객상담일지",
+  "cat": "민간·회사",
+  "subcat": "영업·업무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "고객상담일지",
+   "영업",
+   "업무",
+   "보고"
+  ],
+  "note": "고객 상담 내용과 후속 조치를 기록합니다. 담당자·재연락일을 남겨 누락을 줄입니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/customer-consult-log.xlsx",
+    "size": 6683,
+    "filename": "customer-consult-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-client-visit-log",
+  "name": "거래처 방문일지",
+  "cat": "민간·회사",
+  "subcat": "영업·업무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "거래처",
+   "방문일지",
+   "영업",
+   "업무",
+   "보고"
+  ],
+  "note": "거래처 방문 결과를 기록합니다. 방문 목적과 논의 사항, 다음 약속을 정리합니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/client-visit-log.xlsx",
+    "size": 6492,
+    "filename": "client-visit-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-quote-request",
+  "name": "견적요청서",
+  "cat": "민간·회사",
+  "subcat": "영업·업무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "견적요청서",
+   "영업",
+   "업무",
+   "보고"
+  ],
+  "note": "거래처에 견적을 요청할 때 보냅니다. 필요한 품목·수량·납기·조건을 분명히 적습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/quote-request.xlsx",
+    "size": 6721,
+    "filename": "quote-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-delivery-request",
+  "name": "납품요청서",
+  "cat": "민간·회사",
+  "subcat": "영업·업무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "납품요청서",
+   "영업",
+   "업무",
+   "보고"
+  ],
+  "note": "계약한 물품을 정해진 날짜에 납품해 달라고 요청할 때 씁니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/delivery-request.xlsx",
+    "size": 6571,
+    "filename": "delivery-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-delivery-confirmation",
+  "name": "납품확인서",
+  "cat": "민간·회사",
+  "subcat": "영업·업무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "납품확인서",
+   "영업",
+   "업무",
+   "보고"
+  ],
+  "note": "물품을 납품받았음을 확인하는 서식입니다. 수량·금액을 확인하고 서명합니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/delivery-confirmation.xlsx",
+    "size": 6873,
+    "filename": "delivery-confirmation.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-service-completion",
+  "name": "용역완료확인서",
+  "cat": "민간·회사",
+  "subcat": "영업·업무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "용역완료확인서",
+   "영업",
+   "업무",
+   "보고"
+  ],
+  "note": "용역·공사를 마치고 완료를 확인할 때 씁니다. 계약명·기간·금액과 완료 내용을 적습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/civil/service-completion.docx",
+    "size": 38728,
+    "filename": "service-completion.docx",
+    "label": "워드"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-defect-repair-request",
+  "name": "하자보수요청서",
+  "cat": "민간·회사",
+  "subcat": "영업·업무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "하자보수요청서",
+   "영업",
+   "업무",
+   "보고"
+  ],
+  "note": "시공·납품 후 하자가 생겼을 때 보수를 요청합니다. 하자 위치·내용·사진을 남깁니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/defect-repair-request.xlsx",
+    "size": 6730,
+    "filename": "defect-repair-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-as-log",
+  "name": "A/S 접수·처리대장",
+  "cat": "민간·회사",
+  "subcat": "영업·업무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "접수",
+   "처리대장",
+   "영업",
+   "업무",
+   "보고"
+  ],
+  "note": "수리·교환 요청을 접수 순서대로 기록합니다. 처리 상태와 비용을 함께 관리합니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/as-log.xlsx",
+    "size": 7164,
+    "filename": "as-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-claim-log",
+  "name": "클레임 처리대장",
+  "cat": "민간·회사",
+  "subcat": "영업·업무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "클레임",
+   "처리대장",
+   "영업",
+   "업무",
+   "보고"
+  ],
+  "note": "고객 불만·클레임을 접수해 처리 결과까지 기록합니다. 담당자와 기한을 정해 둡니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/claim-log.xlsx",
+    "size": 6875,
+    "filename": "claim-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-project-status",
+  "name": "프로젝트 진행현황표",
+  "cat": "민간·회사",
+  "subcat": "영업·업무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "프로젝트",
+   "진행현황표",
+   "영업",
+   "업무",
+   "보고"
+  ],
+  "note": "여러 프로젝트의 일정·진행률·이슈를 한눈에 봅니다. 진행률과 지연 여부가 자동 표시됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/project-status.xlsx",
+    "size": 6995,
+    "filename": "project-status.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-contract-review",
+  "name": "계약검토서",
+  "cat": "민간·회사",
+  "subcat": "영업·업무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "계약검토서",
+   "영업",
+   "업무",
+   "보고"
+  ],
+  "note": "계약서를 검토한 결과를 정리합니다. 위험 조항과 수정 요청을 한 장에 모읍니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/civil/contract-review.docx",
+    "size": 38801,
+    "filename": "contract-review.docx",
+    "label": "워드"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-education-log",
+  "name": "교육일지",
+  "cat": "민간·회사",
+  "subcat": "교육·안전",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "교육일지",
+   "교육",
+   "안전"
+  ],
+  "note": "사내 교육·안전교육을 실시하고 기록합니다. 참석자와 교육 내용, 이수 여부를 남깁니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/education-log.xlsx",
+    "size": 6923,
+    "filename": "education-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-lecture-evaluation",
+  "name": "강의평가서",
+  "cat": "민간·회사",
+  "subcat": "교육·안전",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "강의평가서",
+   "교육",
+   "안전"
+  ],
+  "note": "교육·강의 만족도를 평가합니다. 항목별 점수와 평균, 개선 의견을 받습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/lecture-evaluation.xlsx",
+    "size": 6529,
+    "filename": "lecture-evaluation.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-training-request",
+  "name": "교육신청서",
+  "cat": "민간·회사",
+  "subcat": "교육·안전",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "교육신청서",
+   "교육",
+   "안전"
+  ],
+  "note": "외부 교육·세미나·자격증 과정을 신청할 때 씁니다. 비용과 업무 공백을 함께 적습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/training-request.xlsx",
+    "size": 6503,
+    "filename": "training-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-visitor-log",
+  "name": "방명록",
+  "cat": "민간·회사",
+  "subcat": "총무·시설",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "방명록",
+   "총무",
+   "시설",
+   "관리"
+  ],
+  "note": "방문객을 기록하는 장부입니다. 방문 목적과 담당자, 출입·퇴실 시간을 남깁니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/visitor-log.xlsx",
+    "size": 6949,
+    "filename": "visitor-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-vehicle-log",
+  "name": "차량운행일지",
+  "cat": "민간·회사",
+  "subcat": "총무·시설",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "차량운행일지",
+   "총무",
+   "시설",
+   "관리"
+  ],
+  "note": "업무 차량의 운행 거리·주유·비용을 기록합니다. 주행거리와 연비가 자동 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/vehicle-log.xlsx",
+    "size": 7188,
+    "filename": "vehicle-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-supply-issue-log",
+  "name": "물품불출대장",
+  "cat": "민간·회사",
+  "subcat": "총무·시설",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "물품불출대장",
+   "총무",
+   "시설",
+   "관리"
+  ],
+  "note": "사무용품·소모품을 꺼내 줄 때 기록합니다. 누가 얼마나 쓰는지 확인할 수 있습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/supply-issue-log.xlsx",
+    "size": 7038,
+    "filename": "supply-issue-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-key-log",
+  "name": "열쇠수령대장",
+  "cat": "민간·회사",
+  "subcat": "총무·시설",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "열쇠수령대장",
+   "총무",
+   "시설",
+   "관리"
+  ],
+  "note": "사무실·창고 열쇠를 빌려주고 반납받은 기록을 남깁니다. 분실 시 책임 소재를 확인할 수 있습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/key-log.xlsx",
+    "size": 6605,
+    "filename": "key-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-safety-check-log",
+  "name": "사무실 안전점검일지",
+  "cat": "민간·회사",
+  "subcat": "총무·시설",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "사무실",
+   "안전점검일지",
+   "총무",
+   "시설",
+   "관리"
+  ],
+  "note": "매일·매주 사무실 안전 상태를 점검합니다. 위험 요소와 조치 결과를 남깁니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/safety-check-log.xlsx",
+    "size": 6938,
+    "filename": "safety-check-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-fire-check-log",
+  "name": "소방시설 점검일지",
+  "cat": "민간·회사",
+  "subcat": "총무·시설",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "소방시설",
+   "점검일지",
+   "총무",
+   "시설",
+   "관리"
+  ],
+  "note": "소화기·감지기 등 소방시설을 자체 점검한 기록입니다. 점검일과 이상 유무를 남깁니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/fire-check-log.xlsx",
+    "size": 6870,
+    "filename": "fire-check-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-supply-purchase-request",
+  "name": "비품관리대장",
+  "cat": "민간·회사",
+  "subcat": "총무·시설",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "비품관리대장",
+   "총무",
+   "시설",
+   "관리"
+  ],
+  "note": "책상·컴퓨터·프린터 등 비품의 구입·배치·폐기를 관리합니다. 담당자와 상태를 적습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/supply-purchase-request.xlsx",
+    "size": 7155,
+    "filename": "supply-purchase-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-external-work-request",
+  "name": "외근신청서",
+  "cat": "민간·회사",
+  "subcat": "총무·시설",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "외근신청서",
+   "총무",
+   "시설",
+   "관리"
+  ],
+  "note": "사무실 밖에서 업무를 볼 때 미리 신청합니다. 방문처와 연락 가능한 곳을 적습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/external-work-request.xlsx",
+    "size": 6608,
+    "filename": "external-work-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ }
+]

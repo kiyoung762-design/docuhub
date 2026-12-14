@@ -31,6 +31,7 @@
     '법원·채권':        { fg: '#b3134a', bg: '#ffeef3', bd: '#ffc2d3', solid: '#e11d48' },
     '민원·증명':        { fg: '#0b6b86', bg: '#e9f8fd', bd: '#aee2f2', solid: '#0891b2' },
     '금융·은행':        { fg: '#44536b', bg: '#f1f4f9', bd: '#cfd8e6', solid: '#64748b' },
+    '민간·회사':        { fg: '#b3401c', bg: '#fff0ea', bd: '#ffc0ad', solid: '#ff6b4a' },
     '자유 양식':        { fg: '#b3401c', bg: '#fff0ea', bd: '#ffc0ad', solid: '#ff6b4a' }
   };
   function theme(cat) { return THEME[cat] || THEME['전체']; }
@@ -63,6 +64,30 @@
       tip: '재직증명서는 회사가 발급하는 문서라 정해진 법정 서식이 없습니다. 서식왕 자유 양식에 회사 직인을 찍어 쓰세요.' },
     { words: ['위임장', '위임'], ids: ['free-attorney', 'seal-delegate'],
       tip: '위임장은 법정 양식이 없어 서식왕이 참고용 자유 양식을 만들어 두었습니다. 금융기관·관공서는 자체 서식을 요구하는 경우가 많아요.' },
+    { words: ['휴가신청서', '휴가', '연차', '반차', '병가'], ids: ['civil-leave-request', 'civil-annual-leave-status'],
+      tip: '휴가신청서는 법정 서식이 없어 서식왕이 회사 관용 양식을 직접 만들었습니다. 일수는 시작일·종료일을 넣으면 자동 계산됩니다.' },
+    { words: ['지출결의서', '지출', '결의서', '품의서'], ids: ['civil-expense-voucher', 'civil-purchase-approval'],
+      tip: '지출결의서·품의서는 회사마다 양식이 달라 정해진 법정 서식이 없습니다. 서식왕 민간·회사 양식을 회사 규정에 맞게 고쳐 쓰세요.' },
+    { words: ['회의록', '회의', '속기'], ids: ['civil-meeting-minutes'],
+      tip: '회의록은 정해진 법정 서식이 없습니다. 안건·결정 사항·담당자·기한을 남기는 서식왕 양식을 쓰세요.' },
+    { words: ['업무일지', '일지', '주간보고', '업무보고'], ids: ['civil-daily-work-log', 'civil-weekly-report'],
+      tip: '업무일지·주간보고서는 회사 관용 양식입니다. 진행률·다음 계획을 함께 적으면 보고가 쉬워집니다.' },
+    { words: ['급여명세서', '급여', '월급명세', '급여대장'], ids: ['civil-payroll-statement', 'civil-payroll-ledger'],
+      tip: '급여명세서는 근로기준법상 교부 의무가 있습니다. 서식왕 민간 양식으로 지급·공제 내역을 정리하세요.' },
+    { words: ['발주서', '발주', '구매요청'], ids: ['civil-purchase-order', 'civil-purchase-request'],
+      tip: '발주서·구매요청서는 회사 관용 양식입니다. 수량×단가와 부가세가 자동 계산됩니다.' },
+    { words: ['재고', '재고관리', '입출고'], ids: ['civil-stock-ledger', 'civil-goods-receipt'],
+      tip: '재고관리대장은 회사 관용 장부입니다. 전월 재고·입고·출고를 넣으면 재고가 자동 계산됩니다.' },
+    { words: ['방명록', '방문'], ids: ['civil-visitor-log'],
+      tip: '방명록은 회사·시설 관용 양식입니다. 방문객 개인정보는 목적 범위에서만 쓰고 파기하세요.' },
+    { words: ['시말서', '경위서', '사유서'], ids: ['civil-incident-statement', 'civil-reason-letter'],
+      tip: '시말서·사유서는 법정 서식이 아닙니다. 사실과 재발 방지 대책 중심으로 적으세요.' },
+    { words: ['업무인수인계', '인수인계'], ids: ['civil-handover-note'],
+      tip: '업무인수인계서는 회사 관용 양식입니다. 계정 비밀번호는 문서에 적지 마세요.' },
+    { words: ['퇴직금', '퇴직금계산'], ids: ['civil-severance-calc', 'law-18680675'],
+      tip: '퇴직금 계산표로 예상액을 확인하고, 실제 지급 전에는 노무사 확인을 권합니다.' },
+    { words: ['경조사비', '경조금', '경조'], ids: ['civil-family-event-allowance'],
+      tip: '경조사비 지급신청서는 회사 규정에 따라 금액이 다릅니다. 기준표는 예시이니 회사 규정으로 고쳐 쓰세요.' },
     { words: ['사업계획서'], ids: ['free-biz-plan'],
       tip: '사업계획서는 정해진 법정 서식이 없습니다. 지원사업마다 요구 항목이 다르니 공고문의 양식을 함께 확인하세요.' },
     { words: ['근로계약', '알바', '아르바이트', '직원 채용'], ids: ['labor-contract', 'free-resignation', 'four-insure-in', 'work-rules-standard'],
@@ -74,7 +99,8 @@
     'tax-invoice', 'four-insure-in', 'goods-contract', 'bid-reg-cert', 'work-rules-standard',
     'ftc-construction', 'fixed-date-house', 'vat-return', 'passport',
     'law-17973315', 'law-18161515', 'law-18044671', 'court-1670304988643-143628-hwp',
-    'free-quote', 'free-statement', 'free-content-cert', 'free-attorney', 'free-resignation'];
+    'free-quote', 'free-statement', 'free-content-cert', 'free-attorney', 'free-resignation',
+    'civil-leave-request', 'civil-expense-voucher', 'civil-meeting-minutes', 'civil-payroll-statement'];
 
   var state = { q: '', cat: '전체' };
   var LAST_PLAN = null;
@@ -690,6 +716,7 @@
     var title = clip('📄 [서식왕] ' + f.name, 90);
     var bits = [];
     if (f.type === 'free') bits.push('자유 양식 · 참고용');
+    if (f.type === 'civil') bits.push('민간·회사 양식 · 참고용');
     if (f.basis) bits.push(clip(f.basis, 60));
     if (f.agency) bits.push(clip(f.agency, 30));
     bits.push(IOS_HINT);
@@ -734,7 +761,7 @@
   }
 
   function card(f) {
-    var isFree = f.type === 'free';
+    var isFree = f.type === 'free' || f.type === 'civil';
     var t = theme(f.cat);
     var formats = (f.formats || []).slice().sort(function (a, b) {
       var order = { pdf: 0, hwp: 1, xlsx: 2, docx: 3 };
@@ -749,17 +776,17 @@
     var hasXlsx = (f.formats || []).some(function (x) { return x.type === 'xlsx'; });
     var head = isFree
       ? '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-extrabold" style="background:#fff0ea;color:#b3401c;border:1.5px solid #ffc0ad">' +
-        '<i class="fa-solid fa-pen-ruler text-[9px]"></i>자유 양식 · 참고용</span>'
+        '<i class="fa-solid fa-pen-ruler text-[9px]"></i>' + (f.type === 'civil' ? '민간·회사 · 참고용' : '자유 양식 · 참고용') + '</span>'
       : '<span class="badge-cat inline-flex items-center px-2.5 py-1 rounded-full text-[10px] font-extrabold" style="background:' + t.bg + ';color:' + t.fg + ';border:1.5px solid ' + t.bd + '">' +
         escapeHtml(f.cat) + '</span>';
     return '<article id="form-' + escapeHtml(f.id) + '" class="card fade-in p-3.5 sm:p-4 flex flex-col gap-2 ' + (isFree ? 'card-free' : '') + '"' +
         (isFree ? '' : ' style="border-color:' + t.bd + '"') + '>' +
       '<div class="flex items-center justify-between gap-2">' + head +
-        '<span class="text-[10.5px] font-bold text-[#a6926f] truncate max-w-[55%]" title="' + escapeHtml(f.agency) + '">' + escapeHtml(f.agency) + '</span>' +
+        '<span class="text-[10.5px] font-bold text-[#a6926f] truncate max-w-[55%]" title="' + escapeHtml(f.agency) + '">' + escapeHtml(f.agency) + (f.subcat ? ' · ' + escapeHtml(f.subcat) : '') + '</span>' +
       '</div>' +
       '<h3 class="text-[15px] sm:text-[15.5px] font-black text-[#241c14] leading-snug clamp-2">' + escapeHtml(f.name) + '</h3>' +
       (isFree
-        ? '<p class="text-[11px] font-bold text-[#b3401c] leading-snug"><i class="fa-solid fa-triangle-exclamation text-[#ff9c7a] mr-1"></i>법정 양식이 아닌 통용 양식으로, 내용은 직접 확인하세요</p>'
+        ? '<p class="text-[11px] font-bold text-[#b3401c] leading-snug"><i class="fa-solid fa-triangle-exclamation text-[#ff9c7a] mr-1"></i>' + (f.type === 'civil' ? '법정 양식이 아닌 회사·직장 관용 양식입니다' : '법정 양식이 아닌 통용 양식으로, 내용은 직접 확인하세요') + '</p>'
         : '<p class="text-[11px] text-[#8a7860] leading-snug clamp-2" title="' + escapeHtml(f.basis) + '"><i class="fa-solid fa-scale-balanced text-[#d8c6a4] mr-1"></i>' + escapeHtml(f.basis) + '</p>') +
       (f.note ? '<p class="text-[11.5px] text-[#6b5a45] leading-snug clamp-2">' + escapeHtml(f.note) + '</p>' : '') +
       '<div class="mt-auto pt-2 flex flex-wrap items-center gap-1.5">' + (formats + pageBtn + shareBtn(f)) + '</div>' +
@@ -1058,12 +1085,17 @@
   }
 
   function init() {
-    var official = FORMS.filter(function (f) { return f.type !== 'free'; }).length;
-    var free = FORMS.length - official;
+    var official = FORMS.filter(function (f) { return f.type !== 'free' && f.type !== 'civil'; }).length;
+    var free = FORMS.filter(function (f) { return f.type === 'free'; }).length;
+    var civil = FORMS.filter(function (f) { return f.type === 'civil'; }).length;
     $('stat-count').textContent = official;
     if (free) {
       $('stat-free').textContent = free;
       $('stat-free-wrap').classList.remove('hidden');
+    }
+    if (civil) {
+      $('stat-civil').textContent = civil;
+      $('stat-civil-wrap').classList.remove('hidden');
     }
     $('stat-verified').textContent = VERIFIED || '-';
     $('footer-verified').textContent = VERIFIED || '-';

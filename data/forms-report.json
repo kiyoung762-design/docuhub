@@ -1,0 +1,989 @@
+[
+ {
+  "file": "annual-leave-status.xlsx",
+  "kind": "xlsx",
+  "sheet": "연차현황",
+  "max_row": 27,
+  "max_col": 9,
+  "merged": 5,
+  "texts": 13,
+  "formulas": 23,
+  "print_area": "'연차현황'!$A$1:$I$28",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "as-log.xlsx",
+  "kind": "xlsx",
+  "sheet": "AS대장",
+  "max_row": 24,
+  "max_col": 9,
+  "merged": 9,
+  "texts": 17,
+  "formulas": 1,
+  "print_area": "'AS대장'!$A$1:$I$25",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "budget-execution.xlsx",
+  "kind": "xlsx",
+  "sheet": "예산집행",
+  "max_row": 25,
+  "max_col": 6,
+  "merged": 10,
+  "texts": 15,
+  "formulas": 28,
+  "print_area": "'예산집행'!$A$1:$F$26",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "business-trip-report.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.6
+  ],
+  "paragraphs": 16,
+  "tables": 5,
+  "texts": 19,
+  "font": "맑은 고딕",
+  "size_pt": 10.5,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "business-trip-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "출장신청",
+  "max_row": 20,
+  "max_col": 8,
+  "merged": 12,
+  "texts": 19,
+  "formulas": 8,
+  "print_area": "'출장신청'!$A$1:$H$21",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "cash-book.xlsx",
+  "kind": "xlsx",
+  "sheet": "현금출납",
+  "max_row": 33,
+  "max_col": 7,
+  "merged": 10,
+  "texts": 16,
+  "formulas": 22,
+  "print_area": "'현금출납'!$A$1:$G$34",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "certificate-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "증명서신청",
+  "max_row": 16,
+  "max_col": 6,
+  "merged": 10,
+  "texts": 15,
+  "formulas": 0,
+  "print_area": "'증명서신청'!$A$1:$F$17",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "claim-log.xlsx",
+  "kind": "xlsx",
+  "sheet": "클레임",
+  "max_row": 22,
+  "max_col": 8,
+  "merged": 8,
+  "texts": 15,
+  "formulas": 0,
+  "print_area": "'클레임'!$A$1:$H$23",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "client-visit-log.xlsx",
+  "kind": "xlsx",
+  "sheet": "방문일지",
+  "max_row": 20,
+  "max_col": 6,
+  "merged": 9,
+  "texts": 14,
+  "formulas": 1,
+  "print_area": "'방문일지'!$A$1:$F$21",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "contract-review.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.6
+  ],
+  "paragraphs": 16,
+  "tables": 5,
+  "texts": 20,
+  "font": "맑은 고딕",
+  "size_pt": 10.5,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "corporate-card-usage.xlsx",
+  "kind": "xlsx",
+  "sheet": "카드사용",
+  "max_row": 24,
+  "max_col": 7,
+  "merged": 10,
+  "texts": 16,
+  "formulas": 1,
+  "print_area": "'카드사용'!$A$1:$G$25",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "customer-consult-log.xlsx",
+  "kind": "xlsx",
+  "sheet": "상담일지",
+  "max_row": 19,
+  "max_col": 7,
+  "merged": 8,
+  "texts": 14,
+  "formulas": 0,
+  "print_area": "'상담일지'!$A$1:$G$20",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "daily-work-log.xlsx",
+  "kind": "xlsx",
+  "sheet": "업무일지",
+  "max_row": 23,
+  "max_col": 5,
+  "merged": 10,
+  "texts": 14,
+  "formulas": 1,
+  "print_area": "'업무일지'!$A$1:$E$24",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "defect-repair-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "하자보수",
+  "max_row": 20,
+  "max_col": 6,
+  "merged": 10,
+  "texts": 15,
+  "formulas": 0,
+  "print_area": "'하자보수'!$A$1:$F$21",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "delivery-confirmation.xlsx",
+  "kind": "xlsx",
+  "sheet": "납품확인",
+  "max_row": 22,
+  "max_col": 6,
+  "merged": 11,
+  "texts": 16,
+  "formulas": 8,
+  "print_area": "'납품확인'!$A$1:$F$23",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "delivery-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "납품요청",
+  "max_row": 21,
+  "max_col": 6,
+  "merged": 10,
+  "texts": 15,
+  "formulas": 0,
+  "print_area": "'납품요청'!$A$1:$F$22",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "early-leave-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "조퇴외출",
+  "max_row": 17,
+  "max_col": 7,
+  "merged": 10,
+  "texts": 16,
+  "formulas": 4,
+  "print_area": "'조퇴외출'!$A$1:$G$18",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "education-log.xlsx",
+  "kind": "xlsx",
+  "sheet": "교육일지",
+  "max_row": 25,
+  "max_col": 7,
+  "merged": 11,
+  "texts": 17,
+  "formulas": 1,
+  "print_area": "'교육일지'!$A$1:$G$26",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "exit-interview.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.6
+  ],
+  "paragraphs": 16,
+  "tables": 5,
+  "texts": 20,
+  "font": "맑은 고딕",
+  "size_pt": 10.5,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "expense-voucher.xlsx",
+  "kind": "xlsx",
+  "sheet": "지출결의",
+  "max_row": 23,
+  "max_col": 6,
+  "merged": 11,
+  "texts": 16,
+  "formulas": 1,
+  "print_area": "'지출결의'!$A$1:$F$24",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "external-work-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "외근신청",
+  "max_row": 16,
+  "max_col": 7,
+  "merged": 10,
+  "texts": 16,
+  "formulas": 1,
+  "print_area": "'외근신청'!$A$1:$G$17",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "family-event-allowance.xlsx",
+  "kind": "xlsx",
+  "sheet": "경조사비",
+  "max_row": 17,
+  "max_col": 6,
+  "merged": 11,
+  "texts": 16,
+  "formulas": 4,
+  "print_area": "'경조사비'!$A$1:$F$18",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "fire-check-log.xlsx",
+  "kind": "xlsx",
+  "sheet": "소방점검",
+  "max_row": 21,
+  "max_col": 6,
+  "merged": 9,
+  "texts": 22,
+  "formulas": 0,
+  "print_area": "'소방점검'!$A$1:$F$22",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "fixed-asset-ledger.xlsx",
+  "kind": "xlsx",
+  "sheet": "자산대장",
+  "max_row": 26,
+  "max_col": 10,
+  "merged": 10,
+  "texts": 19,
+  "formulas": 17,
+  "print_area": "'자산대장'!$A$1:$J$27",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "goods-receipt.xlsx",
+  "kind": "xlsx",
+  "sheet": "입고검수",
+  "max_row": 23,
+  "max_col": 7,
+  "merged": 11,
+  "texts": 17,
+  "formulas": 10,
+  "print_area": "'입고검수'!$A$1:$G$24",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "handover-note.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.6
+  ],
+  "paragraphs": 13,
+  "tables": 4,
+  "texts": 23,
+  "font": "맑은 고딕",
+  "size_pt": 10.5,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "household-budget.xlsx",
+  "kind": "xlsx",
+  "sheet": "가계부",
+  "max_row": 38,
+  "max_col": 7,
+  "merged": 11,
+  "texts": 17,
+  "formulas": 3,
+  "print_area": "'가계부'!$A$1:$G$39",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "id-card-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "사원증",
+  "max_row": 19,
+  "max_col": 5,
+  "merged": 13,
+  "texts": 17,
+  "formulas": 0,
+  "print_area": "'사원증'!$A$1:$E$20",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "incident-statement.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.6
+  ],
+  "paragraphs": 17,
+  "tables": 5,
+  "texts": 21,
+  "font": "맑은 고딕",
+  "size_pt": 10.5,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "interview-evaluation.xlsx",
+  "kind": "xlsx",
+  "sheet": "면접평가",
+  "max_row": 22,
+  "max_col": 5,
+  "merged": 11,
+  "texts": 15,
+  "formulas": 9,
+  "print_area": "'면접평가'!$A$1:$E$23",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "key-log.xlsx",
+  "kind": "xlsx",
+  "sheet": "열쇠대장",
+  "max_row": 23,
+  "max_col": 7,
+  "merged": 8,
+  "texts": 14,
+  "formulas": 0,
+  "print_area": "'열쇠대장'!$A$1:$G$24",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "leave-of-absence.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.6
+  ],
+  "paragraphs": 11,
+  "tables": 3,
+  "texts": 22,
+  "font": "맑은 고딕",
+  "size_pt": 10.5,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "leave-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "휴가신청서",
+  "max_row": 22,
+  "max_col": 5,
+  "merged": 14,
+  "texts": 18,
+  "formulas": 5,
+  "print_area": "'휴가신청서'!$A$1:$E$23",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "lecture-evaluation.xlsx",
+  "kind": "xlsx",
+  "sheet": "강의평가",
+  "max_row": 20,
+  "max_col": 4,
+  "merged": 10,
+  "texts": 18,
+  "formulas": 2,
+  "print_area": "'강의평가'!$A$1:$D$21",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "meeting-minutes.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.6
+  ],
+  "paragraphs": 11,
+  "tables": 4,
+  "texts": 21,
+  "font": "맑은 고딕",
+  "size_pt": 10.5,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "meeting-room-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "회의실",
+  "max_row": 14,
+  "max_col": 8,
+  "merged": 12,
+  "texts": 19,
+  "formulas": 0,
+  "print_area": "'회의실'!$A$1:$H$15",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "overtime-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "초과근무",
+  "max_row": 16,
+  "max_col": 8,
+  "merged": 10,
+  "texts": 17,
+  "formulas": 12,
+  "print_area": "'초과근무'!$A$1:$H$17",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "payroll-ledger.xlsx",
+  "kind": "xlsx",
+  "sheet": "급여대장",
+  "max_row": 28,
+  "max_col": 10,
+  "merged": 9,
+  "texts": 18,
+  "formulas": 61,
+  "print_area": "'급여대장'!$A$1:$J$29",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "payroll-statement.xlsx",
+  "kind": "xlsx",
+  "sheet": "급여명세서",
+  "max_row": 25,
+  "max_col": 4,
+  "merged": 14,
+  "texts": 24,
+  "formulas": 3,
+  "print_area": "'급여명세서'!$A$1:$D$26",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "performance-review.xlsx",
+  "kind": "xlsx",
+  "sheet": "인사고과",
+  "max_row": 23,
+  "max_col": 7,
+  "merged": 12,
+  "texts": 18,
+  "formulas": 18,
+  "print_area": "'인사고과'!$A$1:$G$24",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "petty-cash.xlsx",
+  "kind": "xlsx",
+  "sheet": "일일자금",
+  "max_row": 20,
+  "max_col": 6,
+  "merged": 10,
+  "texts": 15,
+  "formulas": 10,
+  "print_area": "'일일자금'!$A$1:$F$21",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "project-status.xlsx",
+  "kind": "xlsx",
+  "sheet": "프로젝트현황",
+  "max_row": 20,
+  "max_col": 8,
+  "merged": 9,
+  "texts": 16,
+  "formulas": 11,
+  "print_area": "'프로젝트현황'!$A$1:$H$21",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "purchase-approval.xlsx",
+  "kind": "xlsx",
+  "sheet": "품의서",
+  "max_row": 24,
+  "max_col": 6,
+  "merged": 13,
+  "texts": 18,
+  "formulas": 10,
+  "print_area": "'품의서'!$A$1:$F$25",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "purchase-order.xlsx",
+  "kind": "xlsx",
+  "sheet": "발주서",
+  "max_row": 24,
+  "max_col": 8,
+  "merged": 14,
+  "texts": 21,
+  "formulas": 11,
+  "print_area": "'발주서'!$A$1:$H$25",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "purchase-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "구매요청",
+  "max_row": 23,
+  "max_col": 7,
+  "merged": 11,
+  "texts": 17,
+  "formulas": 9,
+  "print_area": "'구매요청'!$A$1:$G$24",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "quote-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "견적요청",
+  "max_row": 23,
+  "max_col": 7,
+  "merged": 11,
+  "texts": 17,
+  "formulas": 0,
+  "print_area": "'견적요청'!$A$1:$G$24",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "reason-letter.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.6
+  ],
+  "paragraphs": 13,
+  "tables": 4,
+  "texts": 16,
+  "font": "맑은 고딕",
+  "size_pt": 10.5,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "remote-work-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "재택근무",
+  "max_row": 22,
+  "max_col": 5,
+  "merged": 13,
+  "texts": 17,
+  "formulas": 0,
+  "print_area": "'재택근무'!$A$1:$E$23",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "safety-check-log.xlsx",
+  "kind": "xlsx",
+  "sheet": "안전점검",
+  "max_row": 22,
+  "max_col": 5,
+  "merged": 9,
+  "texts": 22,
+  "formulas": 0,
+  "print_area": "'안전점검'!$A$1:$E$23",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "sales-ledger.xlsx",
+  "kind": "xlsx",
+  "sheet": "매출장부",
+  "max_row": 30,
+  "max_col": 8,
+  "merged": 9,
+  "texts": 16,
+  "formulas": 39,
+  "print_area": "'매출장부'!$A$1:$H$31",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "service-completion.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.6
+  ],
+  "paragraphs": 14,
+  "tables": 4,
+  "texts": 20,
+  "font": "맑은 고딕",
+  "size_pt": 10.5,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "severance-calc.xlsx",
+  "kind": "xlsx",
+  "sheet": "퇴직금",
+  "max_row": 26,
+  "max_col": 3,
+  "merged": 11,
+  "texts": 18,
+  "formulas": 3,
+  "print_area": "'퇴직금'!$A$1:$C$27",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "stock-ledger.xlsx",
+  "kind": "xlsx",
+  "sheet": "재고대장",
+  "max_row": 28,
+  "max_col": 10,
+  "merged": 9,
+  "texts": 18,
+  "formulas": 37,
+  "print_area": "'재고대장'!$A$1:$J$29",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "supply-issue-log.xlsx",
+  "kind": "xlsx",
+  "sheet": "물품불출",
+  "max_row": 24,
+  "max_col": 9,
+  "merged": 8,
+  "texts": 16,
+  "formulas": 14,
+  "print_area": "'물품불출'!$A$1:$I$25",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "supply-purchase-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "비품대장",
+  "max_row": 24,
+  "max_col": 9,
+  "merged": 9,
+  "texts": 17,
+  "formulas": 1,
+  "print_area": "'비품대장'!$A$1:$I$25",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "tax-invoice-ledger.xlsx",
+  "kind": "xlsx",
+  "sheet": "계산서대장",
+  "max_row": 28,
+  "max_col": 8,
+  "merged": 9,
+  "texts": 16,
+  "formulas": 35,
+  "print_area": "'계산서대장'!$A$1:$H$29",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "training-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "교육신청",
+  "max_row": 21,
+  "max_col": 5,
+  "merged": 14,
+  "texts": 18,
+  "formulas": 1,
+  "print_area": "'교육신청'!$A$1:$E$22",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "vehicle-log.xlsx",
+  "kind": "xlsx",
+  "sheet": "차량운행",
+  "max_row": 26,
+  "max_col": 9,
+  "merged": 11,
+  "texts": 19,
+  "formulas": 14,
+  "print_area": "'차량운행'!$A$1:$I$27",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "visitor-log.xlsx",
+  "kind": "xlsx",
+  "sheet": "방명록",
+  "max_row": 25,
+  "max_col": 9,
+  "merged": 8,
+  "texts": 16,
+  "formulas": 0,
+  "print_area": "'방명록'!$A$1:$I$26",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "weekly-report.xlsx",
+  "kind": "xlsx",
+  "sheet": "주간보고",
+  "max_row": 25,
+  "max_col": 5,
+  "merged": 11,
+  "texts": 15,
+  "formulas": 2,
+  "print_area": "'주간보고'!$A$1:$E$26",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "거래명세표.xlsx",
+  "kind": "xlsx",
+  "sheet": "거래명세표",
+  "max_row": 32,
+  "max_col": 8,
+  "merged": 28,
+  "texts": 28,
+  "formulas": 27,
+  "print_area": "'거래명세표'!$A$1:$H$32",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "견적서-기본형.xlsx",
+  "kind": "xlsx",
+  "sheet": "견적서",
+  "max_row": 39,
+  "max_col": 8,
+  "merged": 33,
+  "texts": 42,
+  "formulas": 17,
+  "print_area": "'견적서'!$A$1:$H$39",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "견적서-상세형.xlsx",
+  "kind": "xlsx",
+  "sheet": "견적서(상세)",
+  "max_row": 47,
+  "max_col": 9,
+  "merged": 42,
+  "texts": 47,
+  "formulas": 22,
+  "print_area": "'견적서(상세)'!$A$1:$I$47",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "내용증명.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.6
+  ],
+  "paragraphs": 15,
+  "tables": 4,
+  "texts": 17,
+  "font": "맑은 고딕",
+  "size_pt": 10.5,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "사업계획서-개요.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.6
+  ],
+  "paragraphs": 26,
+  "tables": 10,
+  "texts": 40,
+  "font": "맑은 고딕",
+  "size_pt": 10.5,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "사직서.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.6
+  ],
+  "paragraphs": 13,
+  "tables": 2,
+  "texts": 15,
+  "font": "맑은 고딕",
+  "size_pt": 10.5,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "위임장.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.6
+  ],
+  "paragraphs": 12,
+  "tables": 3,
+  "texts": 28,
+  "font": "맑은 고딕",
+  "size_pt": 10.5,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "재직증명서.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.6
+  ],
+  "paragraphs": 11,
+  "tables": 1,
+  "texts": 20,
+  "font": "맑은 고딕",
+  "size_pt": 10.5,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "차용증.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.6
+  ],
+  "paragraphs": 10,
+  "tables": 3,
+  "texts": 34,
+  "font": "맑은 고딕",
+  "size_pt": 10.5,
+  "problems": [],
+  "dump": []
+ }
+]

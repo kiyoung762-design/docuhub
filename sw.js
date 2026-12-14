@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v4'; // v4: 법정 서식 엑셀판(검증 통과분) + 비슷한 서식·원탭 요청
+const CACHE = 'seosikwang-v5'; // v5: 3차 확장(공식 625종) + 민간·회사 서식 60종
 const SHELL = ['./', './index.html', './app.js', './forms.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {

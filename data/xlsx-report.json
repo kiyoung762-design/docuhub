@@ -1,8 +1,8 @@
 {
- "attempted": 419,
- "clean": 267,
- "rough": 151,
- "reject": 1,
+ "attempted": 619,
+ "clean": 388,
+ "rough": 217,
+ "reject": 14,
  "noAttempt": 14,
  "removedOld": 0,
  "items": [
@@ -175,6 +175,62 @@
    "file": "forms/xlsx/law-18275297.xlsx"
   },
   {
+   "id": "law-18479163",
+   "name": "고용보험피보험자 전근 신고서, 근로자 전보 신고서, 산재보험피보험자 전근 신고서…",
+   "cat": "4대보험",
+   "tier": "clean",
+   "metrics": {
+    "cells": 58,
+    "merges": 92,
+    "hangul": 506,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9547,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18479163",
+    "name": "고용보험피보험자 전근 신고서, 근로자 전보 신고서, 산재보험피보험자 전근 신고서…",
+    "cat": "4대보험",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18479163.xlsx"
+   },
+   "file": "forms/xlsx/law-18479163.xlsx"
+  },
+  {
+   "id": "law-18479167",
+   "name": "국민연금 사업장가입자 내용 변경 신고서, 건강보험 직장가입자 내용 변경 신고서…",
+   "cat": "4대보험",
+   "tier": "clean",
+   "metrics": {
+    "cells": 56,
+    "merges": 76,
+    "hangul": 955,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10005,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18479167",
+    "name": "국민연금 사업장가입자 내용 변경 신고서, 건강보험 직장가입자 내용 변경 신고서…",
+    "cat": "4대보험",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18479167.xlsx"
+   },
+   "file": "forms/xlsx/law-18479167.xlsx"
+  },
+  {
    "id": "law-17981107",
    "name": "국민연금가입자 증명서 발급 신청서",
    "cat": "4대보험",
@@ -201,6 +257,34 @@
     "file": "forms/xlsx/law-17981107.xlsx"
    },
    "file": "forms/xlsx/law-17981107.xlsx"
+  },
+  {
+   "id": "law-18479325",
+   "name": "수급자격증 기재사항 변경ㆍ정정 신고서, 실업인정일 변경 신청서",
+   "cat": "4대보험",
+   "tier": "clean",
+   "metrics": {
+    "cells": 41,
+    "merges": 62,
+    "hangul": 729,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9768,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18479325",
+    "name": "수급자격증 기재사항 변경ㆍ정정 신고서, 실업인정일 변경 신청서",
+    "cat": "4대보험",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18479325.xlsx"
+   },
+   "file": "forms/xlsx/law-18479325.xlsx"
   },
   {
    "id": "law-18479369",
@@ -371,6 +455,34 @@
    "file": "forms/xlsx/law-17897239.xlsx"
   },
   {
+   "id": "law-18257837",
+   "name": "건설현장 소방안전관리자 선임신고서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 57,
+    "merges": 78,
+    "hangul": 491,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9321,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18257837",
+    "name": "건설현장 소방안전관리자 선임신고서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18257837.xlsx"
+   },
+   "file": "forms/xlsx/law-18257837.xlsx"
+  },
+  {
    "id": "building-permit",
    "name": "건축허가 조사·검사조서",
    "cat": "건설·설비·안전",
@@ -397,6 +509,34 @@
     "file": "forms/xlsx/building-permit.xlsx"
    },
    "file": "forms/xlsx/building-permit.xlsx"
+  },
+  {
+   "id": "law-18682223",
+   "name": "경력ㆍ재직증명서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 19,
+    "merges": 23,
+    "hangul": 317,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6964,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18682223",
+    "name": "경력ㆍ재직증명서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18682223.xlsx"
+   },
+   "file": "forms/xlsx/law-18682223.xlsx"
   },
   {
    "id": "law-17995205",
@@ -453,6 +593,62 @@
     "file": "forms/xlsx/law-18679859.xlsx"
    },
    "file": "forms/xlsx/law-18679859.xlsx"
+  },
+  {
+   "id": "ordin-2183359",
+   "name": "공유재산 대부계약서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 42,
+    "merges": 41,
+    "hangul": 1686,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8604,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-2183359",
+    "name": "공유재산 대부계약서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-2183359.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2183359.xlsx"
+  },
+  {
+   "id": "ordin-1894355",
+   "name": "공유재산 사용료·대부료 분할납부 신청서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 51,
+    "merges": 132,
+    "hangul": 349,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10783,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-1894355",
+    "name": "공유재산 사용료·대부료 분할납부 신청서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/ordin-1894355.xlsx"
+   },
+   "file": "forms/xlsx/ordin-1894355.xlsx"
   },
   {
    "id": "law-18098205",
@@ -595,6 +791,34 @@
    "file": "forms/xlsx/law-18646233.xlsx"
   },
   {
+   "id": "ordin-2042215",
+   "name": "도시계획사업 허가신청서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 18,
+    "merges": 26,
+    "hangul": 158,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6727,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-2042215",
+    "name": "도시계획사업 허가신청서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-2042215.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2042215.xlsx"
+  },
+  {
    "id": "use-approval",
    "name": "사용승인 조사·검사조서",
    "cat": "건설·설비·안전",
@@ -651,6 +875,34 @@
    "file": "forms/xlsx/safety-cost-plan.xlsx"
   },
   {
+   "id": "law-18560461",
+   "name": "소방공사감리자 변경신고서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 69,
+    "merges": 126,
+    "hangul": 567,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10755,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18560461",
+    "name": "소방공사감리자 변경신고서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18560461.xlsx"
+   },
+   "file": "forms/xlsx/law-18560461.xlsx"
+  },
+  {
    "id": "law-18560457",
    "name": "소방공사감리자 지정신고서",
    "cat": "건설·설비·안전",
@@ -677,6 +929,90 @@
     "file": "forms/xlsx/law-18560457.xlsx"
    },
    "file": "forms/xlsx/law-18560457.xlsx"
+  },
+  {
+   "id": "law-18682227",
+   "name": "소방기술인력대장",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 16,
+    "merges": 30,
+    "hangul": 142,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7028,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18682227",
+    "name": "소방기술인력대장",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18682227.xlsx"
+   },
+   "file": "forms/xlsx/law-18682227.xlsx"
+  },
+  {
+   "id": "law-18560451",
+   "name": "소방시설 부분완공검사신청서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 35,
+    "merges": 51,
+    "hangul": 349,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8357,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18560451",
+    "name": "소방시설 부분완공검사신청서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18560451.xlsx"
+   },
+   "file": "forms/xlsx/law-18560451.xlsx"
+  },
+  {
+   "id": "law-18560445",
+   "name": "소방시설 착공 및 완공대장",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 32,
+    "merges": 29,
+    "hangul": 142,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7603,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18560445",
+    "name": "소방시설 착공 및 완공대장",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18560445.xlsx"
+   },
+   "file": "forms/xlsx/law-18560445.xlsx"
   },
   {
    "id": "law-18560489",
@@ -707,6 +1043,62 @@
    "file": "forms/xlsx/law-18560489.xlsx"
   },
   {
+   "id": "law-18560449",
+   "name": "소방시설공사 완공검사신청서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 35,
+    "merges": 49,
+    "hangul": 328,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8268,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18560449",
+    "name": "소방시설공사 완공검사신청서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18560449.xlsx"
+   },
+   "file": "forms/xlsx/law-18560449.xlsx"
+  },
+  {
+   "id": "law-18560471",
+   "name": "소방시설공사 위반사항보고서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 37,
+    "merges": 56,
+    "hangul": 341,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8466,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18560471",
+    "name": "소방시설공사 위반사항보고서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18560471.xlsx"
+   },
+   "file": "forms/xlsx/law-18560471.xlsx"
+  },
+  {
    "id": "law-18560443",
    "name": "소방시설공사 착공 신고서",
    "cat": "건설·설비·안전",
@@ -733,6 +1125,202 @@
     "file": "forms/xlsx/law-18560443.xlsx"
    },
    "file": "forms/xlsx/law-18560443.xlsx"
+  },
+  {
+   "id": "law-18682215",
+   "name": "소방시설관리사증 발급대장",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 35,
+    "merges": 41,
+    "hangul": 116,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7063,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18682215",
+    "name": "소방시설관리사증 발급대장",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18682215.xlsx"
+   },
+   "file": "forms/xlsx/law-18682215.xlsx"
+  },
+  {
+   "id": "law-18682217",
+   "name": "소방시설관리사증 재발급 신청서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 36,
+    "merges": 46,
+    "hangul": 240,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8184,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18682217",
+    "name": "소방시설관리사증 재발급 신청서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18682217.xlsx"
+   },
+   "file": "forms/xlsx/law-18682217.xlsx"
+  },
+  {
+   "id": "law-18682233",
+   "name": "소방시설관리업 등록대장",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 33,
+    "merges": 82,
+    "hangul": 177,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7725,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18682233",
+    "name": "소방시설관리업 등록대장",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18682233.xlsx"
+   },
+   "file": "forms/xlsx/law-18682233.xlsx"
+  },
+  {
+   "id": "law-18682237",
+   "name": "소방시설관리업 등록사항 변경신고서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 57,
+    "merges": 119,
+    "hangul": 722,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10351,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18682237",
+    "name": "소방시설관리업 등록사항 변경신고서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18682237.xlsx"
+   },
+   "file": "forms/xlsx/law-18682237.xlsx"
+  },
+  {
+   "id": "law-18682225",
+   "name": "소방시설관리업 등록신청서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 47,
+    "merges": 94,
+    "hangul": 599,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9527,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18682225",
+    "name": "소방시설관리업 등록신청서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18682225.xlsx"
+   },
+   "file": "forms/xlsx/law-18682225.xlsx"
+  },
+  {
+   "id": "law-18682239",
+   "name": "소방시설관리업 지위승계 신고서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 59,
+    "merges": 146,
+    "hangul": 676,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10707,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18682239",
+    "name": "소방시설관리업 지위승계 신고서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18682239.xlsx"
+   },
+   "file": "forms/xlsx/law-18682239.xlsx"
+  },
+  {
+   "id": "law-18682241",
+   "name": "소방시설관리업 합병 신고서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 70,
+    "merges": 169,
+    "hangul": 696,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10907,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18682241",
+    "name": "소방시설관리업 합병 신고서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18682241.xlsx"
+   },
+   "file": "forms/xlsx/law-18682241.xlsx"
   },
   {
    "id": "law-18682205",
@@ -791,6 +1379,62 @@
    "file": "forms/xlsx/law-18682199.xlsx"
   },
   {
+   "id": "law-18682245",
+   "name": "소방시설등의 점검실적 증명서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 41,
+    "merges": 43,
+    "hangul": 471,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7786,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18682245",
+    "name": "소방시설등의 점검실적 증명서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18682245.xlsx"
+   },
+   "file": "forms/xlsx/law-18682245.xlsx"
+  },
+  {
+   "id": "law-18560421",
+   "name": "소방시설업 등록대장",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 47,
+    "merges": 89,
+    "hangul": 270,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8615,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18560421",
+    "name": "소방시설업 등록대장",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18560421.xlsx"
+   },
+   "file": "forms/xlsx/law-18560421.xlsx"
+  },
+  {
    "id": "law-18560425",
    "name": "소방시설업 등록사항 변경신고서",
    "cat": "건설·설비·안전",
@@ -847,6 +1491,62 @@
    "file": "forms/xlsx/law-18560409.xlsx"
   },
   {
+   "id": "law-18560431",
+   "name": "소방시설업 지위승계신고서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 59,
+    "merges": 168,
+    "hangul": 1009,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 12671,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18560431",
+    "name": "소방시설업 지위승계신고서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18560431.xlsx"
+   },
+   "file": "forms/xlsx/law-18560431.xlsx"
+  },
+  {
+   "id": "law-18560433",
+   "name": "소방시설업 합병신고서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 68,
+    "merges": 173,
+    "hangul": 694,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 12314,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18560433",
+    "name": "소방시설업 합병신고서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18560433.xlsx"
+   },
+   "file": "forms/xlsx/law-18560433.xlsx"
+  },
+  {
    "id": "law-18560429",
    "name": "소방시설업 휴업·폐업·재개업 신고서",
    "cat": "건설·설비·안전",
@@ -873,6 +1573,62 @@
     "file": "forms/xlsx/law-18560429.xlsx"
    },
    "file": "forms/xlsx/law-18560429.xlsx"
+  },
+  {
+   "id": "law-18257835",
+   "name": "소방안전관리보조자 선임신고서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 67,
+    "merges": 213,
+    "hangul": 666,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 11842,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18257835",
+    "name": "소방안전관리보조자 선임신고서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18257835.xlsx"
+   },
+   "file": "forms/xlsx/law-18257835.xlsx"
+  },
+  {
+   "id": "law-18257829",
+   "name": "소방안전관리자 선임신고서",
+   "cat": "건설·설비·안전",
+   "tier": "clean",
+   "metrics": {
+    "cells": 140,
+    "merges": 213,
+    "hangul": 1046,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 14247,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18257829",
+    "name": "소방안전관리자 선임신고서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18257829.xlsx"
+   },
+   "file": "forms/xlsx/law-18257829.xlsx"
   },
   {
    "id": "law-18344295",
@@ -1743,6 +2499,90 @@
    "file": "forms/xlsx/law-18131183.xlsx"
   },
   {
+   "id": "law-18131181",
+   "name": "원산지증명서 발급대장",
+   "cat": "관세·무역",
+   "tier": "clean",
+   "metrics": {
+    "cells": 40,
+    "merges": 30,
+    "hangul": 637,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7946,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18131181",
+    "name": "원산지증명서 발급대장",
+    "cat": "관세·무역",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18131181.xlsx"
+   },
+   "file": "forms/xlsx/law-18131181.xlsx"
+  },
+  {
+   "id": "law-18131263",
+   "name": "원산지증명서 수정통보서",
+   "cat": "관세·무역",
+   "tier": "clean",
+   "metrics": {
+    "cells": 26,
+    "merges": 29,
+    "hangul": 245,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7181,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18131263",
+    "name": "원산지증명서 수정통보서",
+    "cat": "관세·무역",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18131263.xlsx"
+   },
+   "file": "forms/xlsx/law-18131263.xlsx"
+  },
+  {
+   "id": "law-18131191",
+   "name": "원산지증명서 작성대장",
+   "cat": "관세·무역",
+   "tier": "clean",
+   "metrics": {
+    "cells": 40,
+    "merges": 30,
+    "hangul": 691,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8104,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18131191",
+    "name": "원산지증명서 작성대장",
+    "cat": "관세·무역",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18131191.xlsx"
+   },
+   "file": "forms/xlsx/law-18131191.xlsx"
+  },
+  {
    "id": "law-18343627",
    "name": "종교용품 등 관세 면제 신청 자료",
    "cat": "관세·무역",
@@ -1883,6 +2723,62 @@
    "file": "forms/xlsx/law-18293017.xlsx"
   },
   {
+   "id": "law-18679037",
+   "name": "사내대학 변경인가 신청서",
+   "cat": "교육·학교",
+   "tier": "clean",
+   "metrics": {
+    "cells": 40,
+    "merges": 45,
+    "hangul": 640,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8269,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18679037",
+    "name": "사내대학 변경인가 신청서",
+    "cat": "교육·학교",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18679037.xlsx"
+   },
+   "file": "forms/xlsx/law-18679037.xlsx"
+  },
+  {
+   "id": "law-18679035",
+   "name": "사내대학 설치계획서인가신청서",
+   "cat": "교육·학교",
+   "tier": "clean",
+   "metrics": {
+    "cells": 40,
+    "merges": 49,
+    "hangul": 771,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9048,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18679035",
+    "name": "사내대학 설치계획서인가신청서",
+    "cat": "교육·학교",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18679035.xlsx"
+   },
+   "file": "forms/xlsx/law-18679035.xlsx"
+  },
+  {
    "id": "law-18611287",
    "name": "어린이집 변경인가신청서",
    "cat": "교육·학교",
@@ -1995,6 +2891,90 @@
    "file": "forms/xlsx/law-18611317.xlsx"
   },
   {
+   "id": "ordin-1866795",
+   "name": "작은도서관 등록·변경등록 신청서",
+   "cat": "교육·학교",
+   "tier": "clean",
+   "metrics": {
+    "cells": 35,
+    "merges": 42,
+    "hangul": 279,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7817,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-1866795",
+    "name": "작은도서관 등록·변경등록 신청서",
+    "cat": "교육·학교",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-1866795.xlsx"
+   },
+   "file": "forms/xlsx/ordin-1866795.xlsx"
+  },
+  {
+   "id": "ordin-2177323",
+   "name": "작은도서관 등록신청서",
+   "cat": "교육·학교",
+   "tier": "clean",
+   "metrics": {
+    "cells": 16,
+    "merges": 13,
+    "hangul": 152,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6501,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-2177323",
+    "name": "작은도서관 등록신청서",
+    "cat": "교육·학교",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-2177323.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2177323.xlsx"
+  },
+  {
+   "id": "law-18679033",
+   "name": "전문대학 학력인정 평생교육시설 설치계획서변경인가 신청서",
+   "cat": "교육·학교",
+   "tier": "clean",
+   "metrics": {
+    "cells": 49,
+    "merges": 61,
+    "hangul": 639,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9106,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18679033",
+    "name": "전문대학 학력인정 평생교육시설 설치계획서변경인가 신청서",
+    "cat": "교육·학교",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18679033.xlsx"
+   },
+   "file": "forms/xlsx/law-18679033.xlsx"
+  },
+  {
    "id": "law-18002337",
    "name": "중학교 졸업학력 검정고시 응시원서",
    "cat": "교육·학교",
@@ -2049,6 +3029,34 @@
     "file": "forms/xlsx/law-17336899.xlsx"
    },
    "file": "forms/xlsx/law-17336899.xlsx"
+  },
+  {
+   "id": "law-18679019",
+   "name": "학교 부설 평생교육시설 설치보고서",
+   "cat": "교육·학교",
+   "tier": "clean",
+   "metrics": {
+    "cells": 27,
+    "merges": 29,
+    "hangul": 272,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6974,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18679019",
+    "name": "학교 부설 평생교육시설 설치보고서",
+    "cat": "교육·학교",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18679019.xlsx"
+   },
+   "file": "forms/xlsx/law-18679019.xlsx"
   },
   {
    "id": "law-13268565",
@@ -2191,6 +3199,34 @@
    "file": "forms/xlsx/law-18002331.xlsx"
   },
   {
+   "id": "law-18679027",
+   "name": "학교형태 평생교육시설 변경등록대장",
+   "cat": "교육·학교",
+   "tier": "clean",
+   "metrics": {
+    "cells": 28,
+    "merges": 15,
+    "hangul": 106,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6797,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18679027",
+    "name": "학교형태 평생교육시설 변경등록대장",
+    "cat": "교육·학교",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18679027.xlsx"
+   },
+   "file": "forms/xlsx/law-18679027.xlsx"
+  },
+  {
    "id": "law-18292981",
    "name": "학원 휴원·폐원 신고서",
    "cat": "교육·학교",
@@ -2245,6 +3281,34 @@
     "file": "forms/xlsx/law-18292917.xlsx"
    },
    "file": "forms/xlsx/law-18292917.xlsx"
+  },
+  {
+   "id": "ordin-1581257",
+   "name": "공유주차장 지원신청서",
+   "cat": "교통·자동차·물류",
+   "tier": "clean",
+   "metrics": {
+    "cells": 32,
+    "merges": 54,
+    "hangul": 296,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7695,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-1581257",
+    "name": "공유주차장 지원신청서",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-1581257.xlsx"
+   },
+   "file": "forms/xlsx/ordin-1581257.xlsx"
   },
   {
    "id": "law-18341379",
@@ -2415,6 +3479,34 @@
    "file": "forms/xlsx/law-18613015.xlsx"
   },
   {
+   "id": "law-18637903",
+   "name": "버스운전자격, 택시운전자격등록대장",
+   "cat": "교통·자동차·물류",
+   "tier": "clean",
+   "metrics": {
+    "cells": 11,
+    "merges": 30,
+    "hangul": 68,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6881,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18637903",
+    "name": "버스운전자격, 택시운전자격등록대장",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18637903.xlsx"
+   },
+   "file": "forms/xlsx/law-18637903.xlsx"
+  },
+  {
    "id": "law-18341277",
    "name": "부설주차장 설치의무 면제신청서",
    "cat": "교통·자동차·물류",
@@ -2469,6 +3561,34 @@
     "file": "forms/xlsx/law-18341365.xlsx"
    },
    "file": "forms/xlsx/law-18341365.xlsx"
+  },
+  {
+   "id": "law-18637985",
+   "name": "사업용자동차 차령조정 신청서",
+   "cat": "교통·자동차·물류",
+   "tier": "clean",
+   "metrics": {
+    "cells": 29,
+    "merges": 57,
+    "hangul": 307,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7876,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18637985",
+    "name": "사업용자동차 차령조정 신청서",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18637985.xlsx"
+   },
+   "file": "forms/xlsx/law-18637985.xlsx"
   },
   {
    "id": "law-17287439",
@@ -2527,6 +3647,34 @@
    "file": "forms/xlsx/law-17287411.xlsx"
   },
   {
+   "id": "law-18637829",
+   "name": "여객자동차운송사업 등록대장",
+   "cat": "교통·자동차·물류",
+   "tier": "clean",
+   "metrics": {
+    "cells": 39,
+    "merges": 214,
+    "hangul": 146,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10461,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18637829",
+    "name": "여객자동차운송사업 등록대장",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 0,
+    "tableCount": 3,
+    "file": "forms/xlsx/law-18637829.xlsx"
+   },
+   "file": "forms/xlsx/law-18637829.xlsx"
+  },
+  {
    "id": "law-18637847",
    "name": "여객자동차운송사업 등록신청서",
    "cat": "교통·자동차·물류",
@@ -2553,6 +3701,118 @@
     "file": "forms/xlsx/law-18637847.xlsx"
    },
    "file": "forms/xlsx/law-18637847.xlsx"
+  },
+  {
+   "id": "law-18637827",
+   "name": "여객자동차운송사업 면허대장",
+   "cat": "교통·자동차·물류",
+   "tier": "clean",
+   "metrics": {
+    "cells": 51,
+    "merges": 301,
+    "hangul": 204,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10591,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18637827",
+    "name": "여객자동차운송사업 면허대장",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 0,
+    "tableCount": 4,
+    "file": "forms/xlsx/law-18637827.xlsx"
+   },
+   "file": "forms/xlsx/law-18637827.xlsx"
+  },
+  {
+   "id": "law-18637925",
+   "name": "여객자동차터미널 공사계획 변경인가 신청서",
+   "cat": "교통·자동차·물류",
+   "tier": "clean",
+   "metrics": {
+    "cells": 36,
+    "merges": 68,
+    "hangul": 296,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8161,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18637925",
+    "name": "여객자동차터미널 공사계획 변경인가 신청서",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18637925.xlsx"
+   },
+   "file": "forms/xlsx/law-18637925.xlsx"
+  },
+  {
+   "id": "law-18637927",
+   "name": "여객자동차터미널 공사시행인가 신청기간 연장신청서",
+   "cat": "교통·자동차·물류",
+   "tier": "clean",
+   "metrics": {
+    "cells": 35,
+    "merges": 69,
+    "hangul": 225,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8049,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18637927",
+    "name": "여객자동차터미널 공사시행인가 신청기간 연장신청서",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18637927.xlsx"
+   },
+   "file": "forms/xlsx/law-18637927.xlsx"
+  },
+  {
+   "id": "law-18637923",
+   "name": "여객자동차터미널 공사시행인가 신청서",
+   "cat": "교통·자동차·물류",
+   "tier": "clean",
+   "metrics": {
+    "cells": 36,
+    "merges": 68,
+    "hangul": 309,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8174,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18637923",
+    "name": "여객자동차터미널 공사시행인가 신청서",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18637923.xlsx"
+   },
+   "file": "forms/xlsx/law-18637923.xlsx"
   },
   {
    "id": "law-18682021",
@@ -2723,6 +3983,34 @@
    "file": "forms/xlsx/law-18681977.xlsx"
   },
   {
+   "id": "ordin-2064709",
+   "name": "자전거 등록신청서·변경신고서",
+   "cat": "교통·자동차·물류",
+   "tier": "clean",
+   "metrics": {
+    "cells": 47,
+    "merges": 61,
+    "hangul": 342,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8861,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-2064709",
+    "name": "자전거 등록신청서·변경신고서",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/ordin-2064709.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2064709.xlsx"
+  },
+  {
    "id": "law-18681807",
    "name": "저속전기자동차 운행허가신청서",
    "cat": "교통·자동차·물류",
@@ -2835,6 +4123,34 @@
    "file": "forms/xlsx/law-18613005.xlsx"
   },
   {
+   "id": "ordin-1931085",
+   "name": "화물자동차 운수사업법 위반행위 신고서",
+   "cat": "교통·자동차·물류",
+   "tier": "clean",
+   "metrics": {
+    "cells": 24,
+    "merges": 32,
+    "hangul": 269,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7226,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-1931085",
+    "name": "화물자동차 운수사업법 위반행위 신고서",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-1931085.xlsx"
+   },
+   "file": "forms/xlsx/ordin-1931085.xlsx"
+  },
+  {
    "id": "law-18171193",
    "name": "화물자동차운수사업 분쟁조정신청서",
    "cat": "교통·자동차·물류",
@@ -2889,6 +4205,34 @@
     "file": "forms/xlsx/law-18390631.xlsx"
    },
    "file": "forms/xlsx/law-18390631.xlsx"
+  },
+  {
+   "id": "law-18390639",
+   "name": "가축거래상인 신고대장",
+   "cat": "농림·수산·식품",
+   "tier": "clean",
+   "metrics": {
+    "cells": 11,
+    "merges": 66,
+    "hangul": 83,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7391,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18390639",
+    "name": "가축거래상인 신고대장",
+    "cat": "농림·수산·식품",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18390639.xlsx"
+   },
+   "file": "forms/xlsx/law-18390639.xlsx"
   },
   {
    "id": "law-18390607",
@@ -2947,6 +4291,34 @@
    "file": "forms/xlsx/law-18390611.xlsx"
   },
   {
+   "id": "law-18390577",
+   "name": "가축사육업돼지 허가, 변경 허가 신청서",
+   "cat": "농림·수산·식품",
+   "tier": "clean",
+   "metrics": {
+    "cells": 68,
+    "merges": 135,
+    "hangul": 1649,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 12554,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18390577",
+    "name": "가축사육업돼지 허가, 변경 허가 신청서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18390577.xlsx"
+   },
+   "file": "forms/xlsx/law-18390577.xlsx"
+  },
+  {
    "id": "law-18390535",
    "name": "가축인공수정사 면허신청서",
    "cat": "농림·수산·식품",
@@ -2973,6 +4345,62 @@
     "file": "forms/xlsx/law-18390535.xlsx"
    },
    "file": "forms/xlsx/law-18390535.xlsx"
+  },
+  {
+   "id": "law-18390551",
+   "name": "가축인공수정소 신고서",
+   "cat": "농림·수산·식품",
+   "tier": "clean",
+   "metrics": {
+    "cells": 47,
+    "merges": 90,
+    "hangul": 743,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9984,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18390551",
+    "name": "가축인공수정소 신고서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18390551.xlsx"
+   },
+   "file": "forms/xlsx/law-18390551.xlsx"
+  },
+  {
+   "id": "ordin-1834015",
+   "name": "귀농·귀촌인 신고서",
+   "cat": "농림·수산·식품",
+   "tier": "clean",
+   "metrics": {
+    "cells": 40,
+    "merges": 45,
+    "hangul": 277,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7583,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-1834015",
+    "name": "귀농·귀촌인 신고서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-1834015.xlsx"
+   },
+   "file": "forms/xlsx/ordin-1834015.xlsx"
   },
   {
    "id": "law-18219717",
@@ -3143,6 +4571,34 @@
    "file": "forms/xlsx/law-18484125.xlsx"
   },
   {
+   "id": "law-18390569",
+   "name": "부화업 신청서, 신고서",
+   "cat": "농림·수산·식품",
+   "tier": "clean",
+   "metrics": {
+    "cells": 69,
+    "merges": 120,
+    "hangul": 1485,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 12266,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18390569",
+    "name": "부화업 신청서, 신고서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18390569.xlsx"
+   },
+   "file": "forms/xlsx/law-18390569.xlsx"
+  },
+  {
    "id": "law-18187703",
    "name": "수산물가공업 신고서",
    "cat": "농림·수산·식품",
@@ -3227,6 +4683,62 @@
    "file": "forms/xlsx/law-18698219.xlsx"
   },
   {
+   "id": "ordin-1894733",
+   "name": "시장 사용허가 신청서",
+   "cat": "농림·수산·식품",
+   "tier": "clean",
+   "metrics": {
+    "cells": 25,
+    "merges": 16,
+    "hangul": 190,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6690,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-1894733",
+    "name": "시장 사용허가 신청서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-1894733.xlsx"
+   },
+   "file": "forms/xlsx/ordin-1894733.xlsx"
+  },
+  {
+   "id": "law-18443293",
+   "name": "식품 또는 식품첨가물 오염사고보고서",
+   "cat": "농림·수산·식품",
+   "tier": "clean",
+   "metrics": {
+    "cells": 30,
+    "merges": 32,
+    "hangul": 311,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7214,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18443293",
+    "name": "식품 또는 식품첨가물 오염사고보고서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18443293.xlsx"
+   },
+   "file": "forms/xlsx/law-18443293.xlsx"
+  },
+  {
    "id": "law-18443255",
    "name": "식품 영업 신고서",
    "cat": "농림·수산·식품",
@@ -3283,6 +4795,90 @@
    "file": "forms/xlsx/law-18443271.xlsx"
   },
   {
+   "id": "law-18443269",
+   "name": "식품 영업등록사항 변경등록신청서, 신고서",
+   "cat": "농림·수산·식품",
+   "tier": "clean",
+   "metrics": {
+    "cells": 73,
+    "merges": 84,
+    "hangul": 1300,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 11090,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18443269",
+    "name": "식품 영업등록사항 변경등록신청서, 신고서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18443269.xlsx"
+   },
+   "file": "forms/xlsx/law-18443269.xlsx"
+  },
+  {
+   "id": "law-18443265",
+   "name": "식품 영업등록신청서",
+   "cat": "농림·수산·식품",
+   "tier": "clean",
+   "metrics": {
+    "cells": 60,
+    "merges": 65,
+    "hangul": 1241,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10795,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18443265",
+    "name": "식품 영업등록신청서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18443265.xlsx"
+   },
+   "file": "forms/xlsx/law-18443265.xlsx"
+  },
+  {
+   "id": "law-18443263",
+   "name": "식품 영업신고사항 변경신고서",
+   "cat": "농림·수산·식품",
+   "tier": "clean",
+   "metrics": {
+    "cells": 90,
+    "merges": 93,
+    "hangul": 2772,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 12451,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18443263",
+    "name": "식품 영업신고사항 변경신고서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18443263.xlsx"
+   },
+   "file": "forms/xlsx/law-18443263.xlsx"
+  },
+  {
    "id": "law-18443241",
    "name": "식품 영업허가 신청서",
    "cat": "농림·수산·식품",
@@ -3309,6 +4905,90 @@
     "file": "forms/xlsx/law-18443241.xlsx"
    },
    "file": "forms/xlsx/law-18443241.xlsx"
+  },
+  {
+   "id": "law-18443253",
+   "name": "식품 영업허가사항 변경허가신청서, 신고서",
+   "cat": "농림·수산·식품",
+   "tier": "clean",
+   "metrics": {
+    "cells": 89,
+    "merges": 116,
+    "hangul": 1494,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 12980,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18443253",
+    "name": "식품 영업허가사항 변경허가신청서, 신고서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18443253.xlsx"
+   },
+   "file": "forms/xlsx/law-18443253.xlsx"
+  },
+  {
+   "id": "law-18443277",
+   "name": "식품ㆍ식품첨가물 품목제조보고사항 변경보고서",
+   "cat": "농림·수산·식품",
+   "tier": "clean",
+   "metrics": {
+    "cells": 93,
+    "merges": 43,
+    "hangul": 423,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8333,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18443277",
+    "name": "식품ㆍ식품첨가물 품목제조보고사항 변경보고서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18443277.xlsx"
+   },
+   "file": "forms/xlsx/law-18443277.xlsx"
+  },
+  {
+   "id": "law-18443249",
+   "name": "식품접객업 영업허가신고 관리대장",
+   "cat": "농림·수산·식품",
+   "tier": "clean",
+   "metrics": {
+    "cells": 136,
+    "merges": 235,
+    "hangul": 606,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 13500,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18443249",
+    "name": "식품접객업 영업허가신고 관리대장",
+    "cat": "농림·수산·식품",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18443249.xlsx"
+   },
+   "file": "forms/xlsx/law-18443249.xlsx"
   },
   {
    "id": "law-18605485",
@@ -3339,6 +5019,34 @@
    "file": "forms/xlsx/law-18605485.xlsx"
   },
   {
+   "id": "law-18443247",
+   "name": "영업허가신고ㆍ등록 관리대장",
+   "cat": "농림·수산·식품",
+   "tier": "clean",
+   "metrics": {
+    "cells": 70,
+    "merges": 87,
+    "hangul": 377,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8629,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18443247",
+    "name": "영업허가신고ㆍ등록 관리대장",
+    "cat": "농림·수산·식품",
+    "nestedTables": 0,
+    "tableCount": 3,
+    "file": "forms/xlsx/law-18443247.xlsx"
+   },
+   "file": "forms/xlsx/law-18443247.xlsx"
+  },
+  {
    "id": "law-18484049",
    "name": "입국자 동물검역 신고서",
    "cat": "농림·수산·식품",
@@ -3365,6 +5073,34 @@
     "file": "forms/xlsx/law-18484049.xlsx"
    },
    "file": "forms/xlsx/law-18484049.xlsx"
+  },
+  {
+   "id": "law-18390571",
+   "name": "정액등처리업 신청서, 신고서",
+   "cat": "농림·수산·식품",
+   "tier": "clean",
+   "metrics": {
+    "cells": 61,
+    "merges": 106,
+    "hangul": 1537,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 12078,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18390571",
+    "name": "정액등처리업 신청서, 신고서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18390571.xlsx"
+   },
+   "file": "forms/xlsx/law-18390571.xlsx"
   },
   {
    "id": "law-18390643",
@@ -3449,6 +5185,34 @@
     "file": "forms/xlsx/law-18684427.xlsx"
    },
    "file": "forms/xlsx/law-18684427.xlsx"
+  },
+  {
+   "id": "law-18570837",
+   "name": "공사사업 진행상황 신고서",
+   "cat": "문화·관광·체육",
+   "tier": "clean",
+   "metrics": {
+    "cells": 45,
+    "merges": 53,
+    "hangul": 471,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9114,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18570837",
+    "name": "공사사업 진행상황 신고서",
+    "cat": "문화·관광·체육",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18570837.xlsx"
+   },
+   "file": "forms/xlsx/law-18570837.xlsx"
   },
   {
    "id": "law-18570767",
@@ -3675,6 +5439,90 @@
    "file": "forms/xlsx/law-18570783.xlsx"
   },
   {
+   "id": "ordin-2133101",
+   "name": "도서관 시설 사용허가 신청서",
+   "cat": "문화·관광·체육",
+   "tier": "clean",
+   "metrics": {
+    "cells": 17,
+    "merges": 13,
+    "hangul": 144,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6350,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-2133101",
+    "name": "도서관 시설 사용허가 신청서",
+    "cat": "문화·관광·체육",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-2133101.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2133101.xlsx"
+  },
+  {
+   "id": "law-18684391",
+   "name": "도서관법 적용대상 시설 인정신청서",
+   "cat": "문화·관광·체육",
+   "tier": "clean",
+   "metrics": {
+    "cells": 46,
+    "merges": 57,
+    "hangul": 397,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8985,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18684391",
+    "name": "도서관법 적용대상 시설 인정신청서",
+    "cat": "문화·관광·체육",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18684391.xlsx"
+   },
+   "file": "forms/xlsx/law-18684391.xlsx"
+  },
+  {
+   "id": "law-18570471",
+   "name": "신청 반려에 대한 이의신청서",
+   "cat": "문화·관광·체육",
+   "tier": "clean",
+   "metrics": {
+    "cells": 56,
+    "merges": 69,
+    "hangul": 818,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9729,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18570471",
+    "name": "신청 반려에 대한 이의신청서",
+    "cat": "문화·관광·체육",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18570471.xlsx"
+   },
+   "file": "forms/xlsx/law-18570471.xlsx"
+  },
+  {
    "id": "law-18570559",
    "name": "저작권대리중개업 신고서",
    "cat": "문화·관광·체육",
@@ -3701,6 +5549,90 @@
     "file": "forms/xlsx/law-18570559.xlsx"
    },
    "file": "forms/xlsx/law-18570559.xlsx"
+  },
+  {
+   "id": "ordin-2173445",
+   "name": "체육시설 사용허가 신청서",
+   "cat": "문화·관광·체육",
+   "tier": "clean",
+   "metrics": {
+    "cells": 20,
+    "merges": 19,
+    "hangul": 187,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6631,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-2173445",
+    "name": "체육시설 사용허가 신청서",
+    "cat": "문화·관광·체육",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-2173445.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2173445.xlsx"
+  },
+  {
+   "id": "law-18136479",
+   "name": "체육지도자 재교육 연기 신청서",
+   "cat": "문화·관광·체육",
+   "tier": "clean",
+   "metrics": {
+    "cells": 33,
+    "merges": 42,
+    "hangul": 230,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7945,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18136479",
+    "name": "체육지도자 재교육 연기 신청서",
+    "cat": "문화·관광·체육",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18136479.xlsx"
+   },
+   "file": "forms/xlsx/law-18136479.xlsx"
+  },
+  {
+   "id": "law-18570805",
+   "name": "카지노 영업 종류별 영업 방법 등 신고서, 변경신고서",
+   "cat": "문화·관광·체육",
+   "tier": "clean",
+   "metrics": {
+    "cells": 44,
+    "merges": 55,
+    "hangul": 299,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8525,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18570805",
+    "name": "카지노 영업 종류별 영업 방법 등 신고서, 변경신고서",
+    "cat": "문화·관광·체육",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18570805.xlsx"
+   },
+   "file": "forms/xlsx/law-18570805.xlsx"
   },
   {
    "id": "law-18570831",
@@ -3731,6 +5663,62 @@
    "file": "forms/xlsx/law-18570831.xlsx"
   },
   {
+   "id": "ordin-1712737",
+   "name": "도로 무단점용 과태료 부과·징수대장",
+   "cat": "민원·증명",
+   "tier": "clean",
+   "metrics": {
+    "cells": 20,
+    "merges": 10,
+    "hangul": 93,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6145,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-1712737",
+    "name": "도로 무단점용 과태료 부과·징수대장",
+    "cat": "민원·증명",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-1712737.xlsx"
+   },
+   "file": "forms/xlsx/ordin-1712737.xlsx"
+  },
+  {
+   "id": "law-18105515",
+   "name": "등록신고서거주자용 및 영주귀국자용",
+   "cat": "민원·증명",
+   "tier": "clean",
+   "metrics": {
+    "cells": 46,
+    "merges": 69,
+    "hangul": 1285,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10112,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18105515",
+    "name": "등록신고서거주자용 및 영주귀국자용",
+    "cat": "민원·증명",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18105515.xlsx"
+   },
+   "file": "forms/xlsx/law-18105515.xlsx"
+  },
+  {
    "id": "law-18173943",
    "name": "여권 분실 신고서",
    "cat": "민원·증명",
@@ -3757,6 +5745,34 @@
     "file": "forms/xlsx/law-18173943.xlsx"
    },
    "file": "forms/xlsx/law-18173943.xlsx"
+  },
+  {
+   "id": "ordin-2189571",
+   "name": "유료화장실 설치신고서",
+   "cat": "민원·증명",
+   "tier": "clean",
+   "metrics": {
+    "cells": 48,
+    "merges": 57,
+    "hangul": 258,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8379,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-2189571",
+    "name": "유료화장실 설치신고서",
+    "cat": "민원·증명",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-2189571.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2189571.xlsx"
   },
   {
    "id": "law-16765597",
@@ -3813,6 +5829,34 @@
     "file": "forms/xlsx/law-16765623.xlsx"
    },
    "file": "forms/xlsx/law-16765623.xlsx"
+  },
+  {
+   "id": "law-18504025",
+   "name": "전입세대확인서 열람 또는 교부 일괄신청서",
+   "cat": "민원·증명",
+   "tier": "clean",
+   "metrics": {
+    "cells": 15,
+    "merges": 16,
+    "hangul": 290,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6229,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18504025",
+    "name": "전입세대확인서 열람 또는 교부 일괄신청서",
+    "cat": "민원·증명",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18504025.xlsx"
+   },
+   "file": "forms/xlsx/law-18504025.xlsx"
   },
   {
    "id": "law-18504019",
@@ -3897,6 +5941,34 @@
     "file": "forms/xlsx/law-18105537.xlsx"
    },
    "file": "forms/xlsx/law-18105537.xlsx"
+  },
+  {
+   "id": "law-18105509",
+   "name": "주민등록번호 부여대장",
+   "cat": "민원·증명",
+   "tier": "clean",
+   "metrics": {
+    "cells": 11,
+    "merges": 5,
+    "hangul": 88,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6128,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18105509",
+    "name": "주민등록번호 부여대장",
+    "cat": "민원·증명",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18105509.xlsx"
+   },
+   "file": "forms/xlsx/law-18105509.xlsx"
   },
   {
    "id": "law-18105519",
@@ -4011,6 +6083,34 @@
    "file": "forms/xlsx/law-18105593.xlsx"
   },
   {
+   "id": "ordin-1786109",
+   "name": "주택 화재피해 신고서",
+   "cat": "민원·증명",
+   "tier": "clean",
+   "metrics": {
+    "cells": 40,
+    "merges": 51,
+    "hangul": 488,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8383,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-1786109",
+    "name": "주택 화재피해 신고서",
+    "cat": "민원·증명",
+    "nestedTables": 0,
+    "tableCount": 3,
+    "file": "forms/xlsx/ordin-1786109.xlsx"
+   },
+   "file": "forms/xlsx/ordin-1786109.xlsx"
+  },
+  {
    "id": "fixed-date-house",
    "name": "확정일자 (주택 임대차)",
    "cat": "민원·증명",
@@ -4065,6 +6165,62 @@
     "file": "forms/xlsx/fixed-date-store.xlsx"
    },
    "file": "forms/xlsx/fixed-date-store.xlsx"
+  },
+  {
+   "id": "court-1671435405816-163645-hwp",
+   "name": "가사조정 기초조사표 (신청인)",
+   "cat": "법원·채권",
+   "tier": "clean",
+   "metrics": {
+    "cells": 53,
+    "merges": 48,
+    "hangul": 2779,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 11639,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "court-1671435405816-163645-hwp",
+    "name": "가사조정 기초조사표 (신청인)",
+    "cat": "법원·채권",
+    "nestedTables": 0,
+    "tableCount": 7,
+    "file": "forms/xlsx/court-1671435405816-163645-hwp.xlsx"
+   },
+   "file": "forms/xlsx/court-1671435405816-163645-hwp.xlsx"
+  },
+  {
+   "id": "court-1793234490385-094130-hwp",
+   "name": "개인파산·면책 제증명 신청서",
+   "cat": "법원·채권",
+   "tier": "clean",
+   "metrics": {
+    "cells": 51,
+    "merges": 17,
+    "hangul": 308,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6749,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "court-1793234490385-094130-hwp",
+    "name": "개인파산·면책 제증명 신청서",
+    "cat": "법원·채권",
+    "nestedTables": 0,
+    "tableCount": 3,
+    "file": "forms/xlsx/court-1793234490385-094130-hwp.xlsx"
+   },
+   "file": "forms/xlsx/court-1793234490385-094130-hwp.xlsx"
   },
   {
    "id": "court-1670395686734-154806-hwp",
@@ -4151,6 +6307,34 @@
    "file": "forms/xlsx/court-1791192544149-182904-hwp.xlsx"
   },
   {
+   "id": "court-1791093433348-145713-hwp",
+   "name": "반소장",
+   "cat": "법원·채권",
+   "tier": "clean",
+   "metrics": {
+    "cells": 28,
+    "merges": 27,
+    "hangul": 727,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7234,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "court-1791093433348-145713-hwp",
+    "name": "반소장",
+    "cat": "법원·채권",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/court-1791093433348-145713-hwp.xlsx"
+   },
+   "file": "forms/xlsx/court-1791093433348-145713-hwp.xlsx"
+  },
+  {
    "id": "court-1733727123493-155203-hwp",
    "name": "부동산가압류 신청서",
    "cat": "법원·채권",
@@ -4177,6 +6361,90 @@
     "file": "forms/xlsx/court-1733727123493-155203-hwp.xlsx"
    },
    "file": "forms/xlsx/court-1733727123493-155203-hwp.xlsx"
+  },
+  {
+   "id": "court-1670306561325-150241-hwp",
+   "name": "소송비용액확정 신청서",
+   "cat": "법원·채권",
+   "tier": "clean",
+   "metrics": {
+    "cells": 71,
+    "merges": 31,
+    "hangul": 355,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7262,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "court-1670306561325-150241-hwp",
+    "name": "소송비용액확정 신청서",
+    "cat": "법원·채권",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/court-1670306561325-150241-hwp.xlsx"
+   },
+   "file": "forms/xlsx/court-1670306561325-150241-hwp.xlsx"
+  },
+  {
+   "id": "court-1671437580443-171300-hwp",
+   "name": "양육비 직접지급명령 신청서",
+   "cat": "법원·채권",
+   "tier": "clean",
+   "metrics": {
+    "cells": 54,
+    "merges": 48,
+    "hangul": 1067,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7918,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "court-1671437580443-171300-hwp",
+    "name": "양육비 직접지급명령 신청서",
+    "cat": "법원·채권",
+    "nestedTables": 0,
+    "tableCount": 3,
+    "file": "forms/xlsx/court-1671437580443-171300-hwp.xlsx"
+   },
+   "file": "forms/xlsx/court-1671437580443-171300-hwp.xlsx"
+  },
+  {
+   "id": "court-1792116373468-110613-hwp",
+   "name": "이혼소장 (갈등저감형)",
+   "cat": "법원·채권",
+   "tier": "clean",
+   "metrics": {
+    "cells": 47,
+    "merges": 44,
+    "hangul": 1629,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8976,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "court-1792116373468-110613-hwp",
+    "name": "이혼소장 (갈등저감형)",
+    "cat": "법원·채권",
+    "nestedTables": 0,
+    "tableCount": 3,
+    "file": "forms/xlsx/court-1792116373468-110613-hwp.xlsx"
+   },
+   "file": "forms/xlsx/court-1792116373468-110613-hwp.xlsx"
   },
   {
    "id": "court-1670407132199-185852-hwp",
@@ -4289,6 +6557,34 @@
     "file": "forms/xlsx/court-1769937396096-181636-hwp.xlsx"
    },
    "file": "forms/xlsx/court-1769937396096-181636-hwp.xlsx"
+  },
+  {
+   "id": "court-1791185924397-163844-hwp",
+   "name": "항소장",
+   "cat": "법원·채권",
+   "tier": "clean",
+   "metrics": {
+    "cells": 23,
+    "merges": 22,
+    "hangul": 668,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7066,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "court-1791185924397-163844-hwp",
+    "name": "항소장",
+    "cat": "법원·채권",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/court-1791185924397-163844-hwp.xlsx"
+   },
+   "file": "forms/xlsx/court-1791185924397-163844-hwp.xlsx"
   },
   {
    "id": "law-18652457",
@@ -4655,6 +6951,62 @@
    "file": "forms/xlsx/law-18685495.xlsx"
   },
   {
+   "id": "law-18698795",
+   "name": "의료기기 공급내역 보고서",
+   "cat": "보건·의료",
+   "tier": "clean",
+   "metrics": {
+    "cells": 58,
+    "merges": 121,
+    "hangul": 872,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 11018,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18698795",
+    "name": "의료기기 공급내역 보고서",
+    "cat": "보건·의료",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18698795.xlsx"
+   },
+   "file": "forms/xlsx/law-18698795.xlsx"
+  },
+  {
+   "id": "law-18698745",
+   "name": "의료기기 사전 검토 신청서",
+   "cat": "보건·의료",
+   "tier": "clean",
+   "metrics": {
+    "cells": 64,
+    "merges": 65,
+    "hangul": 889,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9129,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18698745",
+    "name": "의료기기 사전 검토 신청서",
+    "cat": "보건·의료",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18698745.xlsx"
+   },
+   "file": "forms/xlsx/law-18698745.xlsx"
+  },
+  {
    "id": "law-18685549",
    "name": "의료법인 설립허가신청서",
    "cat": "보건·의료",
@@ -4795,6 +7147,62 @@
    "file": "forms/xlsx/law-18105039.xlsx"
   },
   {
+   "id": "law-17830443",
+   "name": "6ㆍ25전몰군경자녀수당 분할 지급 신청서",
+   "cat": "복지·사회서비스",
+   "tier": "clean",
+   "metrics": {
+    "cells": 53,
+    "merges": 70,
+    "hangul": 518,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10158,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-17830443",
+    "name": "6ㆍ25전몰군경자녀수당 분할 지급 신청서",
+    "cat": "복지·사회서비스",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-17830443.xlsx"
+   },
+   "file": "forms/xlsx/law-17830443.xlsx"
+  },
+  {
+   "id": "law-17830445",
+   "name": "6ㆍ25전몰군경자녀수당 추가지원금 지급 신청서",
+   "cat": "복지·사회서비스",
+   "tier": "clean",
+   "metrics": {
+    "cells": 56,
+    "merges": 73,
+    "hangul": 575,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10530,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-17830445",
+    "name": "6ㆍ25전몰군경자녀수당 추가지원금 지급 신청서",
+    "cat": "복지·사회서비스",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-17830445.xlsx"
+   },
+   "file": "forms/xlsx/law-17830445.xlsx"
+  },
+  {
    "id": "law-17832001",
    "name": "가족요양비 지급 신청서",
    "cat": "복지·사회서비스",
@@ -4821,6 +7229,90 @@
     "file": "forms/xlsx/law-17832001.xlsx"
    },
    "file": "forms/xlsx/law-17832001.xlsx"
+  },
+  {
+   "id": "ordin-2100543",
+   "name": "갑질 행위 피해 신고서",
+   "cat": "복지·사회서비스",
+   "tier": "clean",
+   "metrics": {
+    "cells": 36,
+    "merges": 18,
+    "hangul": 183,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6801,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-2100543",
+    "name": "갑질 행위 피해 신고서",
+    "cat": "복지·사회서비스",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-2100543.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2100543.xlsx"
+  },
+  {
+   "id": "law-17830409",
+   "name": "국가유공자유족 등 등록신청서",
+   "cat": "복지·사회서비스",
+   "tier": "clean",
+   "metrics": {
+    "cells": 86,
+    "merges": 151,
+    "hangul": 1288,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 13213,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-17830409",
+    "name": "국가유공자유족 등 등록신청서",
+    "cat": "복지·사회서비스",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-17830409.xlsx"
+   },
+   "file": "forms/xlsx/law-17830409.xlsx"
+  },
+  {
+   "id": "ordin-1973445",
+   "name": "노인복지관 사용허가 신청서",
+   "cat": "복지·사회서비스",
+   "tier": "clean",
+   "metrics": {
+    "cells": 21,
+    "merges": 19,
+    "hangul": 165,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6437,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-1973445",
+    "name": "노인복지관 사용허가 신청서",
+    "cat": "복지·사회서비스",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-1973445.xlsx"
+   },
+   "file": "forms/xlsx/ordin-1973445.xlsx"
   },
   {
    "id": "law-18177011",
@@ -4851,6 +7343,34 @@
    "file": "forms/xlsx/law-18177011.xlsx"
   },
   {
+   "id": "law-17830461",
+   "name": "대학수업료등 보조금 지급 신청서",
+   "cat": "복지·사회서비스",
+   "tier": "clean",
+   "metrics": {
+    "cells": 54,
+    "merges": 68,
+    "hangul": 387,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9253,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-17830461",
+    "name": "대학수업료등 보조금 지급 신청서",
+    "cat": "복지·사회서비스",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-17830461.xlsx"
+   },
+   "file": "forms/xlsx/law-17830461.xlsx"
+  },
+  {
    "id": "law-18453497",
    "name": "미지급 아동수당 지급 청구서",
    "cat": "복지·사회서비스",
@@ -4877,6 +7397,34 @@
     "file": "forms/xlsx/law-18453497.xlsx"
    },
    "file": "forms/xlsx/law-18453497.xlsx"
+  },
+  {
+   "id": "law-17830447",
+   "name": "사망일시금, 미지급 보훈급여금 지급 신청서",
+   "cat": "복지·사회서비스",
+   "tier": "clean",
+   "metrics": {
+    "cells": 73,
+    "merges": 88,
+    "hangul": 1078,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10702,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-17830447",
+    "name": "사망일시금, 미지급 보훈급여금 지급 신청서",
+    "cat": "복지·사회서비스",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-17830447.xlsx"
+   },
+   "file": "forms/xlsx/law-17830447.xlsx"
   },
   {
    "id": "law-18421835",
@@ -5159,6 +7707,34 @@
    "file": "forms/xlsx/law-17831953.xlsx"
   },
   {
+   "id": "law-18190933",
+   "name": "장애인 건강 주치의 등록 신청서",
+   "cat": "복지·사회서비스",
+   "tier": "clean",
+   "metrics": {
+    "cells": 44,
+    "merges": 53,
+    "hangul": 490,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8658,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18190933",
+    "name": "장애인 건강 주치의 등록 신청서",
+    "cat": "복지·사회서비스",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18190933.xlsx"
+   },
+   "file": "forms/xlsx/law-18190933.xlsx"
+  },
+  {
    "id": "law-18497117",
    "name": "장애인 고용부담금 이의신청서",
    "cat": "복지·사회서비스",
@@ -5327,6 +7903,34 @@
    "file": "forms/xlsx/law-17902517.xlsx"
   },
   {
+   "id": "ordin-1490351",
+   "name": "청소년 유해환경 신고서",
+   "cat": "복지·사회서비스",
+   "tier": "clean",
+   "metrics": {
+    "cells": 21,
+    "merges": 17,
+    "hangul": 175,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6545,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-1490351",
+    "name": "청소년 유해환경 신고서",
+    "cat": "복지·사회서비스",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-1490351.xlsx"
+   },
+   "file": "forms/xlsx/ordin-1490351.xlsx"
+  },
+  {
    "id": "law-18687509",
    "name": "청소년 한부모 건강진단 신청서",
    "cat": "복지·사회서비스",
@@ -5353,6 +7957,34 @@
     "file": "forms/xlsx/law-18687509.xlsx"
    },
    "file": "forms/xlsx/law-18687509.xlsx"
+  },
+  {
+   "id": "ordin-2110461",
+   "name": "청소년수련시설 사용허가 신청서",
+   "cat": "복지·사회서비스",
+   "tier": "clean",
+   "metrics": {
+    "cells": 30,
+    "merges": 25,
+    "hangul": 221,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7079,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-2110461",
+    "name": "청소년수련시설 사용허가 신청서",
+    "cat": "복지·사회서비스",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-2110461.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2110461.xlsx"
   },
   {
    "id": "law-18687511",
@@ -5495,6 +8127,34 @@
    "file": "forms/xlsx/law-17484895.xlsx"
   },
   {
+   "id": "law-18568047",
+   "name": "공공지원민간임대주택 등 공급신청서",
+   "cat": "부동산·임대차",
+   "tier": "clean",
+   "metrics": {
+    "cells": 39,
+    "merges": 44,
+    "hangul": 546,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8205,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18568047",
+    "name": "공공지원민간임대주택 등 공급신청서",
+    "cat": "부동산·임대차",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18568047.xlsx"
+   },
+   "file": "forms/xlsx/law-18568047.xlsx"
+  },
+  {
    "id": "law-18024271",
    "name": "미납국세 등 열람신청서 (주택·상가 임차)",
    "cat": "부동산·임대차",
@@ -5521,6 +8181,34 @@
     "file": "forms/xlsx/law-18024271.xlsx"
    },
    "file": "forms/xlsx/law-18024271.xlsx"
+  },
+  {
+   "id": "law-18568057",
+   "name": "민간임대주택 양도신고서",
+   "cat": "부동산·임대차",
+   "tier": "clean",
+   "metrics": {
+    "cells": 72,
+    "merges": 140,
+    "hangul": 779,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 11400,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18568057",
+    "name": "민간임대주택 양도신고서",
+    "cat": "부동산·임대차",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18568057.xlsx"
+   },
+   "file": "forms/xlsx/law-18568057.xlsx"
   },
   {
    "id": "law-17973309",
@@ -5577,6 +8265,34 @@
     "file": "forms/xlsx/law-18185215.xlsx"
    },
    "file": "forms/xlsx/law-18185215.xlsx"
+  },
+  {
+   "id": "ordin-1716873",
+   "name": "영구임대주택 입주신청서",
+   "cat": "부동산·임대차",
+   "tier": "clean",
+   "metrics": {
+    "cells": 109,
+    "merges": 59,
+    "hangul": 2058,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10173,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-1716873",
+    "name": "영구임대주택 입주신청서",
+    "cat": "부동산·임대차",
+    "nestedTables": 0,
+    "tableCount": 5,
+    "file": "forms/xlsx/ordin-1716873.xlsx"
+   },
+   "file": "forms/xlsx/ordin-1716873.xlsx"
   },
   {
    "id": "law-18568013",
@@ -5661,6 +8377,90 @@
     "file": "forms/xlsx/law-18567631.xlsx"
    },
    "file": "forms/xlsx/law-18567631.xlsx"
+  },
+  {
+   "id": "ordin-2041817",
+   "name": "임대주택 입주신청서",
+   "cat": "부동산·임대차",
+   "tier": "clean",
+   "metrics": {
+    "cells": 18,
+    "merges": 15,
+    "hangul": 130,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6171,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-2041817",
+    "name": "임대주택 입주신청서",
+    "cat": "부동산·임대차",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-2041817.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2041817.xlsx"
+  },
+  {
+   "id": "law-18568063",
+   "name": "임대차계약 신고대장",
+   "cat": "부동산·임대차",
+   "tier": "clean",
+   "metrics": {
+    "cells": 16,
+    "merges": 9,
+    "hangul": 109,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6363,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18568063",
+    "name": "임대차계약 신고대장",
+    "cat": "부동산·임대차",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18568063.xlsx"
+   },
+   "file": "forms/xlsx/law-18568063.xlsx"
+  },
+  {
+   "id": "law-18568065",
+   "name": "임대차계약 신고이력 확인서 발급신청서",
+   "cat": "부동산·임대차",
+   "tier": "clean",
+   "metrics": {
+    "cells": 28,
+    "merges": 40,
+    "hangul": 261,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7378,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18568065",
+    "name": "임대차계약 신고이력 확인서 발급신청서",
+    "cat": "부동산·임대차",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18568065.xlsx"
+   },
+   "file": "forms/xlsx/law-18568065.xlsx"
   },
   {
    "id": "law-17973303",
@@ -5801,6 +8601,34 @@
     "file": "forms/xlsx/law-18068011.xlsx"
    },
    "file": "forms/xlsx/law-18068011.xlsx"
+  },
+  {
+   "id": "law-18503715",
+   "name": "납세관리인변경, 해임신고서",
+   "cat": "세무·사업자",
+   "tier": "clean",
+   "metrics": {
+    "cells": 48,
+    "merges": 70,
+    "hangul": 431,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9307,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18503715",
+    "name": "납세관리인변경, 해임신고서",
+    "cat": "세무·사업자",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18503715.xlsx"
+   },
+   "file": "forms/xlsx/law-18503715.xlsx"
   },
   {
    "id": "law-18191309",
@@ -6027,6 +8855,34 @@
    "file": "forms/xlsx/law-18044635.xlsx"
   },
   {
+   "id": "law-18502967",
+   "name": "비거주자 등의 지방소득세 납부내역 증명서 발급대장",
+   "cat": "세무·사업자",
+   "tier": "clean",
+   "metrics": {
+    "cells": 24,
+    "merges": 14,
+    "hangul": 123,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7176,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18502967",
+    "name": "비거주자 등의 지방소득세 납부내역 증명서 발급대장",
+    "cat": "세무·사업자",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18502967.xlsx"
+   },
+   "file": "forms/xlsx/law-18502967.xlsx"
+  },
+  {
    "id": "biz-fix",
    "name": "사업자등록 정정신고서",
    "cat": "세무·사업자",
@@ -6081,6 +8937,34 @@
     "file": "forms/xlsx/law-18045811.xlsx"
    },
    "file": "forms/xlsx/law-18045811.xlsx"
+  },
+  {
+   "id": "ordin-2074577",
+   "name": "상인회 등록신고서",
+   "cat": "세무·사업자",
+   "tier": "clean",
+   "metrics": {
+    "cells": 52,
+    "merges": 97,
+    "hangul": 406,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10058,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-2074577",
+    "name": "상인회 등록신고서",
+    "cat": "세무·사업자",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/ordin-2074577.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2074577.xlsx"
   },
   {
    "id": "tax-invoice",
@@ -6195,6 +9079,34 @@
    "file": "forms/xlsx/law-18437889.xlsx"
   },
   {
+   "id": "ordin-2060379",
+   "name": "전통시장·상점가 시장 신고서",
+   "cat": "세무·사업자",
+   "tier": "clean",
+   "metrics": {
+    "cells": 22,
+    "merges": 8,
+    "hangul": 179,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6380,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-2060379",
+    "name": "전통시장·상점가 시장 신고서",
+    "cat": "세무·사업자",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-2060379.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2060379.xlsx"
+  },
+  {
    "id": "law-18191545",
    "name": "주택 재산세 납부유예 신청서",
    "cat": "세무·사업자",
@@ -6251,6 +9163,34 @@
    "file": "forms/xlsx/law-18437691.xlsx"
   },
   {
+   "id": "law-18502879",
+   "name": "지방세 과세표준 수정신고서",
+   "cat": "세무·사업자",
+   "tier": "clean",
+   "metrics": {
+    "cells": 49,
+    "merges": 90,
+    "hangul": 482,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10492,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18502879",
+    "name": "지방세 과세표준 수정신고서",
+    "cat": "세무·사업자",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18502879.xlsx"
+   },
+   "file": "forms/xlsx/law-18502879.xlsx"
+  },
+  {
    "id": "local-tax-clear",
    "name": "지방세 납세증명(신청)서",
    "cat": "세무·사업자",
@@ -6277,6 +9217,34 @@
     "file": "forms/xlsx/local-tax-clear.xlsx"
    },
    "file": "forms/xlsx/local-tax-clear.xlsx"
+  },
+  {
+   "id": "law-18502475",
+   "name": "지방세 상속인대표자 신고서",
+   "cat": "세무·사업자",
+   "tier": "clean",
+   "metrics": {
+    "cells": 42,
+    "merges": 86,
+    "hangul": 414,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9629,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18502475",
+    "name": "지방세 상속인대표자 신고서",
+    "cat": "세무·사업자",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18502475.xlsx"
+   },
+   "file": "forms/xlsx/law-18502475.xlsx"
   },
   {
    "id": "law-18502899",
@@ -6419,6 +9387,34 @@
    "file": "forms/xlsx/ei-subscribe.xlsx"
   },
   {
+   "id": "law-18679865",
+   "name": "기술지도계약서",
+   "cat": "인사·노무",
+   "tier": "clean",
+   "metrics": {
+    "cells": 51,
+    "merges": 72,
+    "hangul": 424,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8643,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18679865",
+    "name": "기술지도계약서",
+    "cat": "인사·노무",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18679865.xlsx"
+   },
+   "file": "forms/xlsx/law-18679865.xlsx"
+  },
+  {
    "id": "law-18001667",
    "name": "노동쟁의조정신청서",
    "cat": "인사·노무",
@@ -6503,6 +9499,34 @@
    "file": "forms/xlsx/law-18001661.xlsx"
   },
   {
+   "id": "law-18679851",
+   "name": "보증보험가입 신고서",
+   "cat": "인사·노무",
+   "tier": "clean",
+   "metrics": {
+    "cells": 24,
+    "merges": 30,
+    "hangul": 174,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6944,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18679851",
+    "name": "보증보험가입 신고서",
+    "cat": "인사·노무",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18679851.xlsx"
+   },
+   "file": "forms/xlsx/law-18679851.xlsx"
+  },
+  {
    "id": "law-18680645",
    "name": "부당해고등의 구제 신청서",
    "cat": "인사·노무",
@@ -6531,6 +9555,62 @@
    "file": "forms/xlsx/law-18680645.xlsx"
   },
   {
+   "id": "law-18679649",
+   "name": "안전관리자ㆍ보건관리자ㆍ산업보건의 선임 등 보고서",
+   "cat": "인사·노무",
+   "tier": "clean",
+   "metrics": {
+    "cells": 59,
+    "merges": 91,
+    "hangul": 504,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9240,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18679649",
+    "name": "안전관리자ㆍ보건관리자ㆍ산업보건의 선임 등 보고서",
+    "cat": "인사·노무",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18679649.xlsx"
+   },
+   "file": "forms/xlsx/law-18679649.xlsx"
+  },
+  {
+   "id": "law-18679653",
+   "name": "안전관리자ㆍ보건관리자ㆍ산업보건의 해임 등 보고서",
+   "cat": "인사·노무",
+   "tier": "clean",
+   "metrics": {
+    "cells": 37,
+    "merges": 57,
+    "hangul": 454,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7905,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18679653",
+    "name": "안전관리자ㆍ보건관리자ㆍ산업보건의 해임 등 보고서",
+    "cat": "인사·노무",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18679653.xlsx"
+   },
+   "file": "forms/xlsx/law-18679653.xlsx"
+  },
+  {
    "id": "law-18680675",
    "name": "임금대장",
    "cat": "인사·노무",
@@ -6557,6 +9637,34 @@
     "file": "forms/xlsx/law-18680675.xlsx"
    },
    "file": "forms/xlsx/law-18680675.xlsx"
+  },
+  {
+   "id": "ordin-2137699",
+   "name": "직무발명 신고서",
+   "cat": "인사·노무",
+   "tier": "clean",
+   "metrics": {
+    "cells": 41,
+    "merges": 25,
+    "hangul": 241,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6776,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-2137699",
+    "name": "직무발명 신고서",
+    "cat": "인사·노무",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-2137699.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2137699.xlsx"
   },
   {
    "id": "work-rules",
@@ -7063,6 +10171,118 @@
    "file": "forms/xlsx/law-18137807.xlsx"
   },
   {
+   "id": "law-18596051",
+   "name": "계약금액 조정신청서",
+   "cat": "환경·에너지",
+   "tier": "clean",
+   "metrics": {
+    "cells": 35,
+    "merges": 34,
+    "hangul": 592,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7842,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18596051",
+    "name": "계약금액 조정신청서",
+    "cat": "환경·에너지",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18596051.xlsx"
+   },
+   "file": "forms/xlsx/law-18596051.xlsx"
+  },
+  {
+   "id": "law-18596175",
+   "name": "공동처리 사업장폐기물 관리대장",
+   "cat": "환경·에너지",
+   "tier": "clean",
+   "metrics": {
+    "cells": 30,
+    "merges": 33,
+    "hangul": 546,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8093,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18596175",
+    "name": "공동처리 사업장폐기물 관리대장",
+    "cat": "환경·에너지",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18596175.xlsx"
+   },
+   "file": "forms/xlsx/law-18596175.xlsx"
+  },
+  {
+   "id": "law-18596173",
+   "name": "공동처리 음식물류 폐기물 관리대장",
+   "cat": "환경·에너지",
+   "tier": "clean",
+   "metrics": {
+    "cells": 31,
+    "merges": 32,
+    "hangul": 420,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7679,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18596173",
+    "name": "공동처리 음식물류 폐기물 관리대장",
+    "cat": "환경·에너지",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18596173.xlsx"
+   },
+   "file": "forms/xlsx/law-18596173.xlsx"
+  },
+  {
+   "id": "ordin-2043853",
+   "name": "공사장 생활폐기물 배출신고서",
+   "cat": "환경·에너지",
+   "tier": "clean",
+   "metrics": {
+    "cells": 26,
+    "merges": 39,
+    "hangul": 273,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7416,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-2043853",
+    "name": "공사장 생활폐기물 배출신고서",
+    "cat": "환경·에너지",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-2043853.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2043853.xlsx"
+  },
+  {
    "id": "law-18201261",
    "name": "기타수질오염원 설치·관리 신고서",
    "cat": "환경·에너지",
@@ -7089,6 +10309,62 @@
     "file": "forms/xlsx/law-18201261.xlsx"
    },
    "file": "forms/xlsx/law-18201261.xlsx"
+  },
+  {
+   "id": "ordin-1548837",
+   "name": "대형폐기물 배출 수수료 환불신청서",
+   "cat": "환경·에너지",
+   "tier": "clean",
+   "metrics": {
+    "cells": 17,
+    "merges": 28,
+    "hangul": 177,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6757,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-1548837",
+    "name": "대형폐기물 배출 수수료 환불신청서",
+    "cat": "환경·에너지",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-1548837.xlsx"
+   },
+   "file": "forms/xlsx/ordin-1548837.xlsx"
+  },
+  {
+   "id": "ordin-1198053",
+   "name": "대형폐기물 배출신고 필증 신청서",
+   "cat": "환경·에너지",
+   "tier": "clean",
+   "metrics": {
+    "cells": 18,
+    "merges": 5,
+    "hangul": 117,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6080,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-1198053",
+    "name": "대형폐기물 배출신고 필증 신청서",
+    "cat": "환경·에너지",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-1198053.xlsx"
+   },
+   "file": "forms/xlsx/ordin-1198053.xlsx"
   },
   {
    "id": "law-18201239",
@@ -7173,6 +10449,90 @@
     "file": "forms/xlsx/law-18699685.xlsx"
    },
    "file": "forms/xlsx/law-18699685.xlsx"
+  },
+  {
+   "id": "ordin-2137797",
+   "name": "분뇨수집운반업 허가신청서·변경신고서",
+   "cat": "환경·에너지",
+   "tier": "clean",
+   "metrics": {
+    "cells": 30,
+    "merges": 40,
+    "hangul": 394,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8064,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-2137797",
+    "name": "분뇨수집운반업 허가신청서·변경신고서",
+    "cat": "환경·에너지",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-2137797.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2137797.xlsx"
+  },
+  {
+   "id": "law-18596169",
+   "name": "사업장폐기물 관리대장",
+   "cat": "환경·에너지",
+   "tier": "clean",
+   "metrics": {
+    "cells": 34,
+    "merges": 38,
+    "hangul": 686,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8504,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18596169",
+    "name": "사업장폐기물 관리대장",
+    "cat": "환경·에너지",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18596169.xlsx"
+   },
+   "file": "forms/xlsx/law-18596169.xlsx"
+  },
+  {
+   "id": "law-18596053",
+   "name": "생활폐기물 배출실적 신고서",
+   "cat": "환경·에너지",
+   "tier": "clean",
+   "metrics": {
+    "cells": 81,
+    "merges": 212,
+    "hangul": 664,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 12692,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "law-18596053",
+    "name": "생활폐기물 배출실적 신고서",
+    "cat": "환경·에너지",
+    "nestedTables": 0,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18596053.xlsx"
+   },
+   "file": "forms/xlsx/law-18596053.xlsx"
   },
   {
    "id": "law-18578279",
@@ -7313,6 +10673,34 @@
     "file": "forms/xlsx/law-17649087.xlsx"
    },
    "file": "forms/xlsx/law-17649087.xlsx"
+  },
+  {
+   "id": "ordin-2134675",
+   "name": "음식물류 폐기물 공동배출계획 신청서",
+   "cat": "환경·에너지",
+   "tier": "clean",
+   "metrics": {
+    "cells": 24,
+    "merges": 21,
+    "hangul": 235,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6957,
+    "risks": [],
+    "tier": "clean",
+    "tables": 1,
+    "id": "ordin-2134675",
+    "name": "음식물류 폐기물 공동배출계획 신청서",
+    "cat": "환경·에너지",
+    "nestedTables": 0,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-2134675.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2134675.xlsx"
   },
   {
    "id": "law-18578305",
@@ -7483,11 +10871,102 @@
    "file": "forms/xlsx/law-17796693.xlsx"
   },
   {
+   "id": "ordin-1330039",
+   "name": "공유재산 사용허가서",
+   "cat": "건설·설비·안전",
+   "tier": "reject",
+   "error": "표를 찾지 못함"
+  },
+  {
+   "id": "ordin-2129879",
+   "name": "옥외광고물 심의 신청서",
+   "cat": "건설·설비·안전",
+   "tier": "reject",
+   "error": "HWPX(압축) 형식 — 변환 미지원"
+  },
+  {
+   "id": "ordin-2107055",
+   "name": "산림휴양시설 사용허가 신청서",
+   "cat": "농림·수산·식품",
+   "tier": "reject",
+   "error": "HWPX(압축) 형식 — 변환 미지원"
+  },
+  {
+   "id": "ordin-2137261",
+   "name": "지역개발채권 사고신고서",
+   "cat": "민원·증명",
+   "tier": "reject",
+   "error": "HWPX(압축) 형식 — 변환 미지원"
+  },
+  {
+   "id": "court-1669866811974-125331-hwp",
+   "name": "가압류·가처분 집행 해제신청서",
+   "cat": "법원·채권",
+   "tier": "reject",
+   "error": "표를 찾지 못함"
+  },
+  {
+   "id": "court-1671352058970-172738-hwp",
+   "name": "개인회생 이의신청서",
+   "cat": "법원·채권",
+   "tier": "reject",
+   "error": "표를 찾지 못함"
+  },
+  {
+   "id": "court-1671411875276-100435-hwp",
+   "name": "개인회생 채권확정신고서",
+   "cat": "법원·채권",
+   "tier": "reject",
+   "error": "표를 찾지 못함"
+  },
+  {
+   "id": "court-1671498385953-100625-hwp",
+   "name": "이행권고결정 이의신청서",
+   "cat": "법원·채권",
+   "tier": "reject",
+   "error": "표를 찾지 못함"
+  },
+  {
+   "id": "court-1792399344520-174224-hwp",
+   "name": "이혼 조정신청서",
+   "cat": "법원·채권",
+   "tier": "reject",
+   "error": "표를 찾지 못함"
+  },
+  {
+   "id": "court-1671587585160-105305-hwp",
+   "name": "재산명시 신청서 (가사)",
+   "cat": "법원·채권",
+   "tier": "reject",
+   "error": "표를 찾지 못함"
+  },
+  {
+   "id": "court-1752631672024-110752-hwp",
+   "name": "조정대리허가 신청·위임장",
+   "cat": "법원·채권",
+   "tier": "reject",
+   "error": "표를 찾지 못함"
+  },
+  {
    "id": "court-1670305572723-144612-hwp",
    "name": "지급명령신청서 (일반)",
    "cat": "법원·채권",
    "tier": "reject",
    "error": "표를 찾지 못함"
+  },
+  {
+   "id": "ordin-2132547",
+   "name": "개인하수처리시설 비정상가동 신고서",
+   "cat": "환경·에너지",
+   "tier": "reject",
+   "error": "HWPX(압축) 형식 — 변환 미지원"
+  },
+  {
+   "id": "ordin-2072279",
+   "name": "공공하수도 사용신고서",
+   "cat": "환경·에너지",
+   "tier": "reject",
+   "error": "HWPX(압축) 형식 — 변환 미지원"
   },
   {
    "id": "law-18482059",
@@ -7520,6 +10999,36 @@
    "file": "forms/xlsx/law-18482059.xlsx"
   },
   {
+   "id": "law-18479141",
+   "name": "고용보험, 산재보험 근로내용 확인신고서일용근로자용",
+   "cat": "4대보험",
+   "tier": "rough",
+   "metrics": {
+    "cells": 322,
+    "merges": 410,
+    "hangul": 4213,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 32080,
+    "risks": [
+     "중첩표 9줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18479141",
+    "name": "고용보험, 산재보험 근로내용 확인신고서일용근로자용",
+    "cat": "4대보험",
+    "nestedTables": 9,
+    "tableCount": 3,
+    "file": "forms/xlsx/law-18479141.xlsx"
+   },
+   "file": "forms/xlsx/law-18479141.xlsx"
+  },
+  {
    "id": "law-17981267",
    "name": "국민연금 반환일시금·사망일시금 지급 청구서",
    "cat": "4대보험",
@@ -7550,6 +11059,66 @@
    "file": "forms/xlsx/law-17981267.xlsx"
   },
   {
+   "id": "law-18479135",
+   "name": "국민연금 사업장가입자 자격상실 신고서, 건강보험 직장가입자 자격상실 신고서…",
+   "cat": "4대보험",
+   "tier": "rough",
+   "metrics": {
+    "cells": 86,
+    "merges": 160,
+    "hangul": 2661,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 15507,
+    "risks": [
+     "중첩표 2줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18479135",
+    "name": "국민연금 사업장가입자 자격상실 신고서, 건강보험 직장가입자 자격상실 신고서…",
+    "cat": "4대보험",
+    "nestedTables": 2,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18479135.xlsx"
+   },
+   "file": "forms/xlsx/law-18479135.xlsx"
+  },
+  {
+   "id": "law-18479129",
+   "name": "국민연금 사업장가입자 자격취득 신고서, 건강보험 직장가입자 자격취득 신고서…",
+   "cat": "4대보험",
+   "tier": "rough",
+   "metrics": {
+    "cells": 229,
+    "merges": 337,
+    "hangul": 6090,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 31528,
+    "risks": [
+     "중첩표 8줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18479129",
+    "name": "국민연금 사업장가입자 자격취득 신고서, 건강보험 직장가입자 자격취득 신고서…",
+    "cat": "4대보험",
+    "nestedTables": 8,
+    "tableCount": 5,
+    "file": "forms/xlsx/law-18479129.xlsx"
+   },
+   "file": "forms/xlsx/law-18479129.xlsx"
+  },
+  {
    "id": "law-17981109",
    "name": "국민연금가입자 증명서",
    "cat": "4대보험",
@@ -7578,6 +11147,96 @@
     "file": "forms/xlsx/law-17981109.xlsx"
    },
    "file": "forms/xlsx/law-17981109.xlsx"
+  },
+  {
+   "id": "law-18479387",
+   "name": "기간제ㆍ파견근로자의 출산전후휴가 급여등에 상당하는 금액 지급 신청서",
+   "cat": "4대보험",
+   "tier": "rough",
+   "metrics": {
+    "cells": 58,
+    "merges": 74,
+    "hangul": 1986,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 11836,
+    "risks": [
+     "중첩표 14줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18479387",
+    "name": "기간제ㆍ파견근로자의 출산전후휴가 급여등에 상당하는 금액 지급 신청서",
+    "cat": "4대보험",
+    "nestedTables": 14,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18479387.xlsx"
+   },
+   "file": "forms/xlsx/law-18479387.xlsx"
+  },
+  {
+   "id": "law-18478913",
+   "name": "농업ㆍ임업ㆍ어업 근로자 고용보험가입, 가입탈퇴신청서",
+   "cat": "4대보험",
+   "tier": "rough",
+   "metrics": {
+    "cells": 60,
+    "merges": 65,
+    "hangul": 1459,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10733,
+    "risks": [
+     "중첩표 3줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18478913",
+    "name": "농업ㆍ임업ㆍ어업 근로자 고용보험가입, 가입탈퇴신청서",
+    "cat": "4대보험",
+    "nestedTables": 3,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18478913.xlsx"
+   },
+   "file": "forms/xlsx/law-18478913.xlsx"
+  },
+  {
+   "id": "law-18479247",
+   "name": "임금피크제 지원금 신청서",
+   "cat": "4대보험",
+   "tier": "rough",
+   "metrics": {
+    "cells": 101,
+    "merges": 130,
+    "hangul": 1239,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 13460,
+    "risks": [
+     "중첩표 4줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18479247",
+    "name": "임금피크제 지원금 신청서",
+    "cat": "4대보험",
+    "nestedTables": 4,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18479247.xlsx"
+   },
+   "file": "forms/xlsx/law-18479247.xlsx"
   },
   {
    "id": "law-18479379",
@@ -7820,6 +11479,36 @@
    "file": "forms/xlsx/law-17280177.xlsx"
   },
   {
+   "id": "law-18560499",
+   "name": "공사감리용역 수행현황확인서",
+   "cat": "건설·설비·안전",
+   "tier": "rough",
+   "metrics": {
+    "cells": 109,
+    "merges": 190,
+    "hangul": 575,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 11121,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18560499",
+    "name": "공사감리용역 수행현황확인서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 1,
+    "tableCount": 3,
+    "file": "forms/xlsx/law-18560499.xlsx"
+   },
+   "file": "forms/xlsx/law-18560499.xlsx"
+  },
+  {
    "id": "law-18646243",
    "name": "도시가스 시공감리 신청서",
    "cat": "건설·설비·안전",
@@ -7880,6 +11569,36 @@
    "file": "forms/xlsx/law-17995191.xlsx"
   },
   {
+   "id": "law-18560497",
+   "name": "설계용역 수행현황확인서",
+   "cat": "건설·설비·안전",
+   "tier": "rough",
+   "metrics": {
+    "cells": 98,
+    "merges": 142,
+    "hangul": 521,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10125,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18560497",
+    "name": "설계용역 수행현황확인서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 1,
+    "tableCount": 3,
+    "file": "forms/xlsx/law-18560497.xlsx"
+   },
+   "file": "forms/xlsx/law-18560497.xlsx"
+  },
+  {
    "id": "law-18682203",
    "name": "소방시설등 자체점검 실시결과 보고서",
    "cat": "건설·설비·안전",
@@ -7908,6 +11627,36 @@
     "file": "forms/xlsx/law-18682203.xlsx"
    },
    "file": "forms/xlsx/law-18682203.xlsx"
+  },
+  {
+   "id": "law-18257833",
+   "name": "소방안전관리자 등 선임 이력 확인서",
+   "cat": "건설·설비·안전",
+   "tier": "rough",
+   "metrics": {
+    "cells": 22,
+    "merges": 44,
+    "hangul": 244,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7409,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18257833",
+    "name": "소방안전관리자 등 선임 이력 확인서",
+    "cat": "건설·설비·안전",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18257833.xlsx"
+   },
+   "file": "forms/xlsx/law-18257833.xlsx"
   },
   {
    "id": "law-18679719",
@@ -8570,6 +12319,36 @@
    "file": "forms/xlsx/law-18679021.xlsx"
   },
   {
+   "id": "law-18679025",
+   "name": "학교형태의 평생교육시설 변경등록 신청서",
+   "cat": "교육·학교",
+   "tier": "rough",
+   "metrics": {
+    "cells": 47,
+    "merges": 55,
+    "hangul": 509,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9085,
+    "risks": [
+     "중첩표 2줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18679025",
+    "name": "학교형태의 평생교육시설 변경등록 신청서",
+    "cat": "교육·학교",
+    "nestedTables": 2,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18679025.xlsx"
+   },
+   "file": "forms/xlsx/law-18679025.xlsx"
+  },
+  {
    "id": "law-18292973",
    "name": "학원 변경등록신청서",
    "cat": "교육·학교",
@@ -8750,6 +12529,66 @@
    "file": "forms/xlsx/law-18637853.xlsx"
   },
   {
+   "id": "law-18637873",
+   "name": "여객자동차운송사업 개시 등 신고서",
+   "cat": "교통·자동차·물류",
+   "tier": "rough",
+   "metrics": {
+    "cells": 49,
+    "merges": 82,
+    "hangul": 520,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9068,
+    "risks": [
+     "중첩표 3줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18637873",
+    "name": "여객자동차운송사업 개시 등 신고서",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 3,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18637873.xlsx"
+   },
+   "file": "forms/xlsx/law-18637873.xlsx"
+  },
+  {
+   "id": "law-18637869",
+   "name": "여객자동차운송사업 등 상속신고서",
+   "cat": "교통·자동차·물류",
+   "tier": "rough",
+   "metrics": {
+    "cells": 36,
+    "merges": 83,
+    "hangul": 353,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9119,
+    "risks": [
+     "중첩표 5줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18637869",
+    "name": "여객자동차운송사업 등 상속신고서",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 5,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18637869.xlsx"
+   },
+   "file": "forms/xlsx/law-18637869.xlsx"
+  },
+  {
    "id": "law-18637841",
    "name": "여객자동차운송사업 면허신청서",
    "cat": "교통·자동차·물류",
@@ -8808,6 +12647,126 @@
     "file": "forms/xlsx/law-18637863.xlsx"
    },
    "file": "forms/xlsx/law-18637863.xlsx"
+  },
+  {
+   "id": "law-18637861",
+   "name": "여객자동차운송사업, 자동차대여사업 관리위탁 신고서, 허가신청서",
+   "cat": "교통·자동차·물류",
+   "tier": "rough",
+   "metrics": {
+    "cells": 45,
+    "merges": 54,
+    "hangul": 619,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8483,
+    "risks": [
+     "중첩표 3줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18637861",
+    "name": "여객자동차운송사업, 자동차대여사업 관리위탁 신고서, 허가신청서",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 3,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18637861.xlsx"
+   },
+   "file": "forms/xlsx/law-18637861.xlsx"
+  },
+  {
+   "id": "law-18637857",
+   "name": "여객자동차운송사업계획 변경 인가, 등록 신청서",
+   "cat": "교통·자동차·물류",
+   "tier": "rough",
+   "metrics": {
+    "cells": 39,
+    "merges": 73,
+    "hangul": 375,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8569,
+    "risks": [
+     "중첩표 7줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18637857",
+    "name": "여객자동차운송사업계획 변경 인가, 등록 신청서",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 7,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18637857.xlsx"
+   },
+   "file": "forms/xlsx/law-18637857.xlsx"
+  },
+  {
+   "id": "law-18637849",
+   "name": "여객자동차운송사업운송개시기일 연기운송개시기간 연장신청서",
+   "cat": "교통·자동차·물류",
+   "tier": "rough",
+   "metrics": {
+    "cells": 36,
+    "merges": 72,
+    "hangul": 253,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8161,
+    "risks": [
+     "중첩표 2줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18637849",
+    "name": "여객자동차운송사업운송개시기일 연기운송개시기간 연장신청서",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 2,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18637849.xlsx"
+   },
+   "file": "forms/xlsx/law-18637849.xlsx"
+  },
+  {
+   "id": "law-18637945",
+   "name": "여객자동차터미널사업휴업폐업 허가신청서",
+   "cat": "교통·자동차·물류",
+   "tier": "rough",
+   "metrics": {
+    "cells": 35,
+    "merges": 66,
+    "hangul": 252,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8102,
+    "risks": [
+     "중첩표 4줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18637945",
+    "name": "여객자동차터미널사업휴업폐업 허가신청서",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 4,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18637945.xlsx"
+   },
+   "file": "forms/xlsx/law-18637945.xlsx"
   },
   {
    "id": "law-18676703",
@@ -8900,6 +12859,36 @@
    "file": "forms/xlsx/law-18681929.xlsx"
   },
   {
+   "id": "law-18637871",
+   "name": "허가 신청서, 신고서",
+   "cat": "교통·자동차·물류",
+   "tier": "rough",
+   "metrics": {
+    "cells": 55,
+    "merges": 106,
+    "hangul": 630,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10021,
+    "risks": [
+     "중첩표 4줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18637871",
+    "name": "허가 신청서, 신고서",
+    "cat": "교통·자동차·물류",
+    "nestedTables": 4,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18637871.xlsx"
+   },
+   "file": "forms/xlsx/law-18637871.xlsx"
+  },
+  {
    "id": "law-18484059",
    "name": "가축방역위생관리업 신고서",
    "cat": "농림·수산·식품",
@@ -8928,6 +12917,36 @@
     "file": "forms/xlsx/law-18484059.xlsx"
    },
    "file": "forms/xlsx/law-18484059.xlsx"
+  },
+  {
+   "id": "ordin-1714241",
+   "name": "가축분뇨 배출시설 설치허가 신청서",
+   "cat": "농림·수산·식품",
+   "tier": "rough",
+   "metrics": {
+    "cells": 41,
+    "merges": 42,
+    "hangul": 1464,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10142,
+    "risks": [
+     "중첩표 16줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "ordin-1714241",
+    "name": "가축분뇨 배출시설 설치허가 신청서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 16,
+    "tableCount": 2,
+    "file": "forms/xlsx/ordin-1714241.xlsx"
+   },
+   "file": "forms/xlsx/ordin-1714241.xlsx"
   },
   {
    "id": "law-18181635",
@@ -9020,6 +13039,36 @@
    "file": "forms/xlsx/law-18139283.xlsx"
   },
   {
+   "id": "law-18443149",
+   "name": "국내식품 중 농약, 동물용 의약품 잔류허용기준 신청서",
+   "cat": "농림·수산·식품",
+   "tier": "rough",
+   "metrics": {
+    "cells": 49,
+    "merges": 99,
+    "hangul": 415,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10009,
+    "risks": [
+     "중첩표 2줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18443149",
+    "name": "국내식품 중 농약, 동물용 의약품 잔류허용기준 신청서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 2,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18443149.xlsx"
+   },
+   "file": "forms/xlsx/law-18443149.xlsx"
+  },
+  {
    "id": "law-18221489",
    "name": "농업경영체 증명서",
    "cat": "농림·수산·식품",
@@ -9048,6 +13097,36 @@
     "file": "forms/xlsx/law-18221489.xlsx"
    },
    "file": "forms/xlsx/law-18221489.xlsx"
+  },
+  {
+   "id": "ordin-1911229",
+   "name": "농지 타용도 일시사용 허가신청서",
+   "cat": "농림·수산·식품",
+   "tier": "rough",
+   "metrics": {
+    "cells": 50,
+    "merges": 116,
+    "hangul": 747,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10333,
+    "risks": [
+     "중첩표 7줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "ordin-1911229",
+    "name": "농지 타용도 일시사용 허가신청서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 7,
+    "tableCount": 2,
+    "file": "forms/xlsx/ordin-1911229.xlsx"
+   },
+   "file": "forms/xlsx/ordin-1911229.xlsx"
   },
   {
    "id": "law-18522877",
@@ -9230,6 +13309,66 @@
    "file": "forms/xlsx/law-18698155.xlsx"
   },
   {
+   "id": "law-18443285",
+   "name": "식품영업자 지위승계 신고서",
+   "cat": "농림·수산·식품",
+   "tier": "rough",
+   "metrics": {
+    "cells": 98,
+    "merges": 130,
+    "hangul": 1835,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 13535,
+    "risks": [
+     "중첩표 3줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18443285",
+    "name": "식품영업자 지위승계 신고서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 3,
+    "tableCount": 3,
+    "file": "forms/xlsx/law-18443285.xlsx"
+   },
+   "file": "forms/xlsx/law-18443285.xlsx"
+  },
+  {
+   "id": "law-18443299",
+   "name": "식품접객업소 위생등급 유효기간 연장신청서",
+   "cat": "농림·수산·식품",
+   "tier": "rough",
+   "metrics": {
+    "cells": 32,
+    "merges": 33,
+    "hangul": 356,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7653,
+    "risks": [
+     "중첩표 5줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18443299",
+    "name": "식품접객업소 위생등급 유효기간 연장신청서",
+    "cat": "농림·수산·식품",
+    "nestedTables": 5,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18443299.xlsx"
+   },
+   "file": "forms/xlsx/law-18443299.xlsx"
+  },
+  {
    "id": "law-18390567",
    "name": "종축업 허가신청서",
    "cat": "농림·수산·식품",
@@ -9258,6 +13397,36 @@
     "file": "forms/xlsx/law-18390567.xlsx"
    },
    "file": "forms/xlsx/law-18390567.xlsx"
+  },
+  {
+   "id": "ordin-2121843",
+   "name": "공공도서관 회원가입 신청서",
+   "cat": "문화·관광·체육",
+   "tier": "rough",
+   "metrics": {
+    "cells": 21,
+    "merges": 18,
+    "hangul": 633,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7473,
+    "risks": [
+     "중첩표 3줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "ordin-2121843",
+    "name": "공공도서관 회원가입 신청서",
+    "cat": "문화·관광·체육",
+    "nestedTables": 3,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-2121843.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2121843.xlsx"
   },
   {
    "id": "law-18570835",
@@ -9408,6 +13577,36 @@
     "file": "forms/xlsx/law-18570555.xlsx"
    },
    "file": "forms/xlsx/law-18570555.xlsx"
+  },
+  {
+   "id": "law-18136451",
+   "name": "체육지도자 배치, 운동경기부 설치면제신청서",
+   "cat": "문화·관광·체육",
+   "tier": "rough",
+   "metrics": {
+    "cells": 32,
+    "merges": 53,
+    "hangul": 212,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8215,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18136451",
+    "name": "체육지도자 배치, 운동경기부 설치면제신청서",
+    "cat": "문화·관광·체육",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18136451.xlsx"
+   },
+   "file": "forms/xlsx/law-18136451.xlsx"
   },
   {
    "id": "law-18136459",
@@ -9680,6 +13879,36 @@
    "file": "forms/xlsx/seal-delegate.xlsx"
   },
   {
+   "id": "law-18504023",
+   "name": "전입세대확인서",
+   "cat": "민원·증명",
+   "tier": "rough",
+   "metrics": {
+    "cells": 38,
+    "merges": 86,
+    "hangul": 462,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8979,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18504023",
+    "name": "전입세대확인서",
+    "cat": "민원·증명",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18504023.xlsx"
+   },
+   "file": "forms/xlsx/law-18504023.xlsx"
+  },
+  {
    "id": "law-18503949",
    "name": "주민등록번호 변경신청서",
    "cat": "민원·증명",
@@ -9800,6 +14029,36 @@
    "file": "forms/xlsx/law-18504003.xlsx"
   },
   {
+   "id": "ordin-2120453",
+   "name": "청소년수련시설 휴지·재개·폐지 신고서",
+   "cat": "민원·증명",
+   "tier": "rough",
+   "metrics": {
+    "cells": 42,
+    "merges": 57,
+    "hangul": 272,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8768,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "ordin-2120453",
+    "name": "청소년수련시설 휴지·재개·폐지 신고서",
+    "cat": "민원·증명",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/ordin-2120453.xlsx"
+   },
+   "file": "forms/xlsx/ordin-2120453.xlsx"
+  },
+  {
    "id": "ecommerce-change",
    "name": "통신판매업 변경신고서",
    "cat": "민원·증명",
@@ -9858,6 +14117,36 @@
     "file": "forms/xlsx/ecommerce-report.xlsx"
    },
    "file": "forms/xlsx/ecommerce-report.xlsx"
+  },
+  {
+   "id": "court-1792116458343-110738-hwp",
+   "name": "이혼·위자료·재산분할 소장",
+   "cat": "법원·채권",
+   "tier": "rough",
+   "metrics": {
+    "cells": 149,
+    "merges": 125,
+    "hangul": 4157,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 14416,
+    "risks": [
+     "중첩표 7줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "court-1792116458343-110738-hwp",
+    "name": "이혼·위자료·재산분할 소장",
+    "cat": "법원·채권",
+    "nestedTables": 7,
+    "tableCount": 6,
+    "file": "forms/xlsx/court-1792116458343-110738-hwp.xlsx"
+   },
+   "file": "forms/xlsx/court-1792116458343-110738-hwp.xlsx"
   },
   {
    "id": "court-1670304837871-143357-hwp",
@@ -10160,6 +14449,576 @@
    "file": "forms/xlsx/law-18685489.xlsx"
   },
   {
+   "id": "law-18698761",
+   "name": "의료기기 수리업 신고사항 변경신고서",
+   "cat": "보건·의료",
+   "tier": "rough",
+   "metrics": {
+    "cells": 59,
+    "merges": 115,
+    "hangul": 784,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 11239,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18698761",
+    "name": "의료기기 수리업 신고사항 변경신고서",
+    "cat": "보건·의료",
+    "nestedTables": 1,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18698761.xlsx"
+   },
+   "file": "forms/xlsx/law-18698761.xlsx"
+  },
+  {
+   "id": "law-18698757",
+   "name": "의료기기 수리업 신고서",
+   "cat": "보건·의료",
+   "tier": "rough",
+   "metrics": {
+    "cells": 38,
+    "merges": 59,
+    "hangul": 425,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8780,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18698757",
+    "name": "의료기기 수리업 신고서",
+    "cat": "보건·의료",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18698757.xlsx"
+   },
+   "file": "forms/xlsx/law-18698757.xlsx"
+  },
+  {
+   "id": "law-18698715",
+   "name": "의료기기 시판 후 조사 정기 보고서",
+   "cat": "보건·의료",
+   "tier": "rough",
+   "metrics": {
+    "cells": 48,
+    "merges": 64,
+    "hangul": 449,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9578,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18698715",
+    "name": "의료기기 시판 후 조사 정기 보고서",
+    "cat": "보건·의료",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18698715.xlsx"
+   },
+   "file": "forms/xlsx/law-18698715.xlsx"
+  },
+  {
+   "id": "law-18698753",
+   "name": "의료기기 인증사항 변경인증신청서",
+   "cat": "보건·의료",
+   "tier": "rough",
+   "metrics": {
+    "cells": 64,
+    "merges": 111,
+    "hangul": 1329,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 12681,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18698753",
+    "name": "의료기기 인증사항 변경인증신청서",
+    "cat": "보건·의료",
+    "nestedTables": 1,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18698753.xlsx"
+   },
+   "file": "forms/xlsx/law-18698753.xlsx"
+  },
+  {
+   "id": "law-18698823",
+   "name": "의료기기 재분류신청서",
+   "cat": "보건·의료",
+   "tier": "rough",
+   "metrics": {
+    "cells": 45,
+    "merges": 71,
+    "hangul": 335,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9715,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18698823",
+    "name": "의료기기 재분류신청서",
+    "cat": "보건·의료",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18698823.xlsx"
+   },
+   "file": "forms/xlsx/law-18698823.xlsx"
+  },
+  {
+   "id": "law-18698773",
+   "name": "의료기기 제조 및 품질관리체계적합성인정, 변경적합성인정신청서",
+   "cat": "보건·의료",
+   "tier": "rough",
+   "metrics": {
+    "cells": 60,
+    "merges": 91,
+    "hangul": 720,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10267,
+    "risks": [
+     "중첩표 2줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18698773",
+    "name": "의료기기 제조 및 품질관리체계적합성인정, 변경적합성인정신청서",
+    "cat": "보건·의료",
+    "nestedTables": 2,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18698773.xlsx"
+   },
+   "file": "forms/xlsx/law-18698773.xlsx"
+  },
+  {
+   "id": "law-18698681",
+   "name": "의료기기 제조수입 신고서",
+   "cat": "보건·의료",
+   "tier": "rough",
+   "metrics": {
+    "cells": 64,
+    "merges": 96,
+    "hangul": 637,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9760,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18698681",
+    "name": "의료기기 제조수입 신고서",
+    "cat": "보건·의료",
+    "nestedTables": 1,
+    "tableCount": 3,
+    "file": "forms/xlsx/law-18698681.xlsx"
+   },
+   "file": "forms/xlsx/law-18698681.xlsx"
+  },
+  {
+   "id": "law-18698117",
+   "name": "의료기기 제조수입 인증신청서",
+   "cat": "보건·의료",
+   "tier": "rough",
+   "metrics": {
+    "cells": 59,
+    "merges": 84,
+    "hangul": 966,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9652,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18698117",
+    "name": "의료기기 제조수입 인증신청서",
+    "cat": "보건·의료",
+    "nestedTables": 1,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18698117.xlsx"
+   },
+   "file": "forms/xlsx/law-18698117.xlsx"
+  },
+  {
+   "id": "law-18698113",
+   "name": "의료기기 제조수입 허가신청서",
+   "cat": "보건·의료",
+   "tier": "rough",
+   "metrics": {
+    "cells": 66,
+    "merges": 89,
+    "hangul": 1306,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10488,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18698113",
+    "name": "의료기기 제조수입 허가신청서",
+    "cat": "보건·의료",
+    "nestedTables": 1,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18698113.xlsx"
+   },
+   "file": "forms/xlsx/law-18698113.xlsx"
+  },
+  {
+   "id": "law-18698817",
+   "name": "의료기기 제조수입신고 갱신 신고서",
+   "cat": "보건·의료",
+   "tier": "rough",
+   "metrics": {
+    "cells": 44,
+    "merges": 54,
+    "hangul": 463,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8630,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18698817",
+    "name": "의료기기 제조수입신고 갱신 신고서",
+    "cat": "보건·의료",
+    "nestedTables": 1,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18698817.xlsx"
+   },
+   "file": "forms/xlsx/law-18698817.xlsx"
+  },
+  {
+   "id": "law-18698749",
+   "name": "의료기기 제조수입업 허가사항 변경허가신청서",
+   "cat": "보건·의료",
+   "tier": "rough",
+   "metrics": {
+    "cells": 66,
+    "merges": 118,
+    "hangul": 1206,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 13667,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18698749",
+    "name": "의료기기 제조수입업 허가사항 변경허가신청서",
+    "cat": "보건·의료",
+    "nestedTables": 1,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18698749.xlsx"
+   },
+   "file": "forms/xlsx/law-18698749.xlsx"
+  },
+  {
+   "id": "law-18698109",
+   "name": "의료기기 제조수입업 허가신청서",
+   "cat": "보건·의료",
+   "tier": "rough",
+   "metrics": {
+    "cells": 64,
+    "merges": 74,
+    "hangul": 1177,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9713,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18698109",
+    "name": "의료기기 제조수입업 허가신청서",
+    "cat": "보건·의료",
+    "nestedTables": 1,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18698109.xlsx"
+   },
+   "file": "forms/xlsx/law-18698109.xlsx"
+  },
+  {
+   "id": "law-18698815",
+   "name": "의료기기 제조수입인증 갱신 신청서",
+   "cat": "보건·의료",
+   "tier": "rough",
+   "metrics": {
+    "cells": 45,
+    "merges": 55,
+    "hangul": 482,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8713,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18698815",
+    "name": "의료기기 제조수입인증 갱신 신청서",
+    "cat": "보건·의료",
+    "nestedTables": 1,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18698815.xlsx"
+   },
+   "file": "forms/xlsx/law-18698815.xlsx"
+  },
+  {
+   "id": "law-18698755",
+   "name": "의료기기영업의 폐업ㆍ휴업 등 신고서",
+   "cat": "보건·의료",
+   "tier": "rough",
+   "metrics": {
+    "cells": 47,
+    "merges": 77,
+    "hangul": 636,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9567,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18698755",
+    "name": "의료기기영업의 폐업ㆍ휴업 등 신고서",
+    "cat": "보건·의료",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18698755.xlsx"
+   },
+   "file": "forms/xlsx/law-18698755.xlsx"
+  },
+  {
+   "id": "law-17830411",
+   "name": "국가유공자 요건 관련 사실 확인서1",
+   "cat": "복지·사회서비스",
+   "tier": "rough",
+   "metrics": {
+    "cells": 37,
+    "merges": 52,
+    "hangul": 277,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8386,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-17830411",
+    "name": "국가유공자 요건 관련 사실 확인서1",
+    "cat": "복지·사회서비스",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-17830411.xlsx"
+   },
+   "file": "forms/xlsx/law-17830411.xlsx"
+  },
+  {
+   "id": "law-17830549",
+   "name": "국가유공자에 준하는 군경 등유족 또는 가족 확인서",
+   "cat": "복지·사회서비스",
+   "tier": "rough",
+   "metrics": {
+    "cells": 35,
+    "merges": 37,
+    "hangul": 379,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7533,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-17830549",
+    "name": "국가유공자에 준하는 군경 등유족 또는 가족 확인서",
+    "cat": "복지·사회서비스",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-17830549.xlsx"
+   },
+   "file": "forms/xlsx/law-17830549.xlsx"
+  },
+  {
+   "id": "law-17830551",
+   "name": "국가유공자전공사상자 확인서",
+   "cat": "복지·사회서비스",
+   "tier": "rough",
+   "metrics": {
+    "cells": 37,
+    "merges": 43,
+    "hangul": 283,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7471,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-17830551",
+    "name": "국가유공자전공사상자 확인서",
+    "cat": "복지·사회서비스",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-17830551.xlsx"
+   },
+   "file": "forms/xlsx/law-17830551.xlsx"
+  },
+  {
+   "id": "law-17830459",
+   "name": "대학수업료등 면제대상자 증명서",
+   "cat": "복지·사회서비스",
+   "tier": "rough",
+   "metrics": {
+    "cells": 24,
+    "merges": 17,
+    "hangul": 480,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7236,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-17830459",
+    "name": "대학수업료등 면제대상자 증명서",
+    "cat": "복지·사회서비스",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-17830459.xlsx"
+   },
+   "file": "forms/xlsx/law-17830459.xlsx"
+  },
+  {
+   "id": "law-17830545",
+   "name": "독립유공자유족 또는 가족 확인서",
+   "cat": "복지·사회서비스",
+   "tier": "rough",
+   "metrics": {
+    "cells": 35,
+    "merges": 36,
+    "hangul": 316,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 7537,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-17830545",
+    "name": "독립유공자유족 또는 가족 확인서",
+    "cat": "복지·사회서비스",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-17830545.xlsx"
+   },
+   "file": "forms/xlsx/law-17830545.xlsx"
+  },
+  {
    "id": "law-18421811",
    "name": "사회복지사 자격증 발급 신청서",
    "cat": "복지·사회서비스",
@@ -10188,6 +15047,36 @@
     "file": "forms/xlsx/law-18421811.xlsx"
    },
    "file": "forms/xlsx/law-18421811.xlsx"
+  },
+  {
+   "id": "law-17830435",
+   "name": "생활조정수당 지급 신청서",
+   "cat": "복지·사회서비스",
+   "tier": "rough",
+   "metrics": {
+    "cells": 102,
+    "merges": 136,
+    "hangul": 1713,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 12240,
+    "risks": [
+     "중첩표 2줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-17830435",
+    "name": "생활조정수당 지급 신청서",
+    "cat": "복지·사회서비스",
+    "nestedTables": 2,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-17830435.xlsx"
+   },
+   "file": "forms/xlsx/law-17830435.xlsx"
   },
   {
    "id": "law-18497099",
@@ -10400,6 +15289,36 @@
    "file": "forms/xlsx/law-17484923.xlsx"
   },
   {
+   "id": "law-18568053",
+   "name": "민간임대주택 공급 신고서신고증명서",
+   "cat": "부동산·임대차",
+   "tier": "rough",
+   "metrics": {
+    "cells": 74,
+    "merges": 136,
+    "hangul": 1293,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 11935,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18568053",
+    "name": "민간임대주택 공급 신고서신고증명서",
+    "cat": "부동산·임대차",
+    "nestedTables": 1,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18568053.xlsx"
+   },
+   "file": "forms/xlsx/law-18568053.xlsx"
+  },
+  {
    "id": "law-17973299",
    "name": "부동산거래계약 신고서",
    "cat": "부동산·임대차",
@@ -10488,6 +15407,36 @@
     "file": "forms/xlsx/law-18568061.xlsx"
    },
    "file": "forms/xlsx/law-18568061.xlsx"
+  },
+  {
+   "id": "law-18568067",
+   "name": "임대차계약 신고이력 확인서",
+   "cat": "부동산·임대차",
+   "tier": "rough",
+   "metrics": {
+    "cells": 39,
+    "merges": 59,
+    "hangul": 363,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8124,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18568067",
+    "name": "임대차계약 신고이력 확인서",
+    "cat": "부동산·임대차",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18568067.xlsx"
+   },
+   "file": "forms/xlsx/law-18568067.xlsx"
   },
   {
    "id": "law-17973319",
@@ -10788,6 +15737,36 @@
     "file": "forms/xlsx/law-18161573.xlsx"
    },
    "file": "forms/xlsx/law-18161573.xlsx"
+  },
+  {
+   "id": "law-18502965",
+   "name": "비거주자 등의 지방소득세 납부내역 증명서",
+   "cat": "세무·사업자",
+   "tier": "rough",
+   "metrics": {
+    "cells": 31,
+    "merges": 41,
+    "hangul": 350,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8269,
+    "risks": [
+     "중첩표 2줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18502965",
+    "name": "비거주자 등의 지방소득세 납부내역 증명서",
+    "cat": "세무·사업자",
+    "nestedTables": 2,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18502965.xlsx"
+   },
+   "file": "forms/xlsx/law-18502965.xlsx"
   },
   {
    "id": "biz-reg",
@@ -11120,6 +16099,156 @@
    "file": "forms/xlsx/law-18045799.xlsx"
   },
   {
+   "id": "law-18502887",
+   "name": "지방세 가산세 감면 등 신청서",
+   "cat": "세무·사업자",
+   "tier": "rough",
+   "metrics": {
+    "cells": 44,
+    "merges": 64,
+    "hangul": 623,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9672,
+    "risks": [
+     "중첩표 2줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18502887",
+    "name": "지방세 가산세 감면 등 신청서",
+    "cat": "세무·사업자",
+    "nestedTables": 2,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18502887.xlsx"
+   },
+   "file": "forms/xlsx/law-18502887.xlsx"
+  },
+  {
+   "id": "law-18502881",
+   "name": "지방세 과세표준 및 세액 등의 결정 또는 경정 청구서",
+   "cat": "세무·사업자",
+   "tier": "rough",
+   "metrics": {
+    "cells": 59,
+    "merges": 100,
+    "hangul": 604,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10452,
+    "risks": [
+     "중첩표 2줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18502881",
+    "name": "지방세 과세표준 및 세액 등의 결정 또는 경정 청구서",
+    "cat": "세무·사업자",
+    "nestedTables": 2,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18502881.xlsx"
+   },
+   "file": "forms/xlsx/law-18502881.xlsx"
+  },
+  {
+   "id": "law-18502455",
+   "name": "지방세 기한연장 신청서",
+   "cat": "세무·사업자",
+   "tier": "rough",
+   "metrics": {
+    "cells": 43,
+    "merges": 62,
+    "hangul": 997,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10247,
+    "risks": [
+     "중첩표 2줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18502455",
+    "name": "지방세 기한연장 신청서",
+    "cat": "세무·사업자",
+    "nestedTables": 2,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18502455.xlsx"
+   },
+   "file": "forms/xlsx/law-18502455.xlsx"
+  },
+  {
+   "id": "law-18502457",
+   "name": "지방세 납부기한 연장 신청서",
+   "cat": "세무·사업자",
+   "tier": "rough",
+   "metrics": {
+    "cells": 57,
+    "merges": 100,
+    "hangul": 454,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10929,
+    "risks": [
+     "중첩표 2줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18502457",
+    "name": "지방세 납부기한 연장 신청서",
+    "cat": "세무·사업자",
+    "nestedTables": 2,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18502457.xlsx"
+   },
+   "file": "forms/xlsx/law-18502457.xlsx"
+  },
+  {
+   "id": "law-18502963",
+   "name": "지방세 세목별 과세증명서, 재산세토지 과세내역",
+   "cat": "세무·사업자",
+   "tier": "rough",
+   "metrics": {
+    "cells": 90,
+    "merges": 136,
+    "hangul": 536,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9608,
+    "risks": [
+     "중첩표 3줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18502963",
+    "name": "지방세 세목별 과세증명서, 재산세토지 과세내역",
+    "cat": "세무·사업자",
+    "nestedTables": 3,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18502963.xlsx"
+   },
+   "file": "forms/xlsx/law-18502963.xlsx"
+  },
+  {
    "id": "law-18502531",
    "name": "취득세·등록면허세 납부확인서",
    "cat": "세무·사업자",
@@ -11330,6 +16459,66 @@
    "file": "forms/xlsx/law-18680679.xlsx"
   },
   {
+   "id": "law-18679855",
+   "name": "보증보험금 지급사유 발생확인서",
+   "cat": "인사·노무",
+   "tier": "rough",
+   "metrics": {
+    "cells": 25,
+    "merges": 27,
+    "hangul": 182,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 6992,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18679855",
+    "name": "보증보험금 지급사유 발생확인서",
+    "cat": "인사·노무",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18679855.xlsx"
+   },
+   "file": "forms/xlsx/law-18679855.xlsx"
+  },
+  {
+   "id": "law-18679853",
+   "name": "보증보험금 지급사유 발생확인신청서",
+   "cat": "인사·노무",
+   "tier": "rough",
+   "metrics": {
+    "cells": 38,
+    "merges": 52,
+    "hangul": 303,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8931,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18679853",
+    "name": "보증보험금 지급사유 발생확인신청서",
+    "cat": "인사·노무",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18679853.xlsx"
+   },
+   "file": "forms/xlsx/law-18679853.xlsx"
+  },
+  {
    "id": "accident-report",
    "name": "산업재해조사표",
    "cat": "인사·노무",
@@ -11358,6 +16547,36 @@
     "file": "forms/xlsx/accident-report.xlsx"
    },
    "file": "forms/xlsx/accident-report.xlsx"
+  },
+  {
+   "id": "law-18679797",
+   "name": "제조, 사용허가신청서",
+   "cat": "인사·노무",
+   "tier": "rough",
+   "metrics": {
+    "cells": 39,
+    "merges": 58,
+    "hangul": 402,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 9351,
+    "risks": [
+     "중첩표 2줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18679797",
+    "name": "제조, 사용허가신청서",
+    "cat": "인사·노무",
+    "nestedTables": 2,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18679797.xlsx"
+   },
+   "file": "forms/xlsx/law-18679797.xlsx"
   },
   {
    "id": "labor-contract",
@@ -11781,6 +17000,96 @@
    "file": "forms/xlsx/law-18596067.xlsx"
   },
   {
+   "id": "law-18596073",
+   "name": "사업장폐기물배출자 신고증명서「폐기물관리법 시행규칙」 제18조제2항제1호 및…",
+   "cat": "환경·에너지",
+   "tier": "rough",
+   "metrics": {
+    "cells": 81,
+    "merges": 140,
+    "hangul": 373,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10204,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18596073",
+    "name": "사업장폐기물배출자 신고증명서「폐기물관리법 시행규칙」 제18조제2항제1호 및…",
+    "cat": "환경·에너지",
+    "nestedTables": 1,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18596073.xlsx"
+   },
+   "file": "forms/xlsx/law-18596073.xlsx"
+  },
+  {
+   "id": "law-18596069",
+   "name": "사업장폐기물배출자신고서, 변경신고서「폐기물관리법 시행규칙」 제18조제2항제2호 및…",
+   "cat": "환경·에너지",
+   "tier": "rough",
+   "metrics": {
+    "cells": 75,
+    "merges": 103,
+    "hangul": 1000,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 11531,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18596069",
+    "name": "사업장폐기물배출자신고서, 변경신고서「폐기물관리법 시행규칙」 제18조제2항제2호 및…",
+    "cat": "환경·에너지",
+    "nestedTables": 1,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18596069.xlsx"
+   },
+   "file": "forms/xlsx/law-18596069.xlsx"
+  },
+  {
+   "id": "law-18596147",
+   "name": "소각시설 등 검사신청서",
+   "cat": "환경·에너지",
+   "tier": "rough",
+   "metrics": {
+    "cells": 38,
+    "merges": 54,
+    "hangul": 469,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8820,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18596147",
+    "name": "소각시설 등 검사신청서",
+    "cat": "환경·에너지",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18596147.xlsx"
+   },
+   "file": "forms/xlsx/law-18596147.xlsx"
+  },
+  {
    "id": "law-18689571",
    "name": "야생생물 포획·채취 허가 신청서",
    "cat": "환경·에너지",
@@ -11811,6 +17120,66 @@
    "file": "forms/xlsx/law-18689571.xlsx"
   },
   {
+   "id": "law-18596161",
+   "name": "양수ㆍ인수 허가신청서",
+   "cat": "환경·에너지",
+   "tier": "rough",
+   "metrics": {
+    "cells": 60,
+    "merges": 83,
+    "hangul": 1201,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 11130,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18596161",
+    "name": "양수ㆍ인수 허가신청서",
+    "cat": "환경·에너지",
+    "nestedTables": 1,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18596161.xlsx"
+   },
+   "file": "forms/xlsx/law-18596161.xlsx"
+  },
+  {
+   "id": "ordin-1307471",
+   "name": "음식물류 폐기물 감량의무이행계획 신고서",
+   "cat": "환경·에너지",
+   "tier": "rough",
+   "metrics": {
+    "cells": 77,
+    "merges": 108,
+    "hangul": 1036,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10766,
+    "risks": [
+     "중첩표 6줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "ordin-1307471",
+    "name": "음식물류 폐기물 감량의무이행계획 신고서",
+    "cat": "환경·에너지",
+    "nestedTables": 6,
+    "tableCount": 2,
+    "file": "forms/xlsx/ordin-1307471.xlsx"
+   },
+   "file": "forms/xlsx/ordin-1307471.xlsx"
+  },
+  {
    "id": "law-18596055",
    "name": "음식물류 폐기물 발생 억제·처리 계획 신고서",
    "cat": "환경·에너지",
@@ -11839,6 +17208,36 @@
     "file": "forms/xlsx/law-18596055.xlsx"
    },
    "file": "forms/xlsx/law-18596055.xlsx"
+  },
+  {
+   "id": "law-18596207",
+   "name": "전용용기 제조업 신고서",
+   "cat": "환경·에너지",
+   "tier": "rough",
+   "metrics": {
+    "cells": 39,
+    "merges": 51,
+    "hangul": 283,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8345,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18596207",
+    "name": "전용용기 제조업 신고서",
+    "cat": "환경·에너지",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18596207.xlsx"
+   },
+   "file": "forms/xlsx/law-18596207.xlsx"
   },
   {
    "id": "law-18615349",
@@ -12019,6 +17418,66 @@
     "file": "forms/xlsx/law-18596079.xlsx"
    },
    "file": "forms/xlsx/law-18596079.xlsx"
+  },
+  {
+   "id": "law-18596257",
+   "name": "폐기물매립시설 사후관리이행보증금 반환청구서",
+   "cat": "환경·에너지",
+   "tier": "rough",
+   "metrics": {
+    "cells": 29,
+    "merges": 42,
+    "hangul": 306,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 8062,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18596257",
+    "name": "폐기물매립시설 사후관리이행보증금 반환청구서",
+    "cat": "환경·에너지",
+    "nestedTables": 1,
+    "tableCount": 1,
+    "file": "forms/xlsx/law-18596257.xlsx"
+   },
+   "file": "forms/xlsx/law-18596257.xlsx"
+  },
+  {
+   "id": "law-18596163",
+   "name": "합병ㆍ분할 허가신청서",
+   "cat": "환경·에너지",
+   "tier": "rough",
+   "metrics": {
+    "cells": 56,
+    "merges": 75,
+    "hangul": 1173,
+    "bad": 0,
+    "cellRate": 1.0,
+    "mergeRate": 1.0,
+    "hangulRate": 1.0,
+    "fillRate": 1.0,
+    "recall": 1.0,
+    "size": 10545,
+    "risks": [
+     "중첩표 1줄"
+    ],
+    "tier": "rough",
+    "tables": 1,
+    "id": "law-18596163",
+    "name": "합병ㆍ분할 허가신청서",
+    "cat": "환경·에너지",
+    "nestedTables": 1,
+    "tableCount": 2,
+    "file": "forms/xlsx/law-18596163.xlsx"
+   },
+   "file": "forms/xlsx/law-18596163.xlsx"
   }
  ]
 }
