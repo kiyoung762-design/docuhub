@@ -1,0 +1,1335 @@
+[
+ {
+  "id": "nhis-10805877-366174",
+  "name": "사업장 건강검진 대상자 추가 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "사업장",
+   "건강검진",
+   "대상자",
+   "추가",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금"
+  ],
+  "note": "사업장 건강(암)검진 대상자를 추가할 때 회사가 내는 서식입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10805877",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10805877&attachNo=366174",
+    "filename": "사업장 건강(암) 검진 대상자 변경(추가) 신청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10805877&attachNo=366175",
+    "filename": "사업장 건강(암) 검진 대상자 변경(추가) 신청서.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-11004579-368871",
+  "name": "건강보험 자격득실확인서 발급 신청서",
+  "cat": "민원·증명",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "건강보험",
+   "자격득실확인서",
+   "발급",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "공단"
+  ],
+  "note": "건강보험 자격을 얻고 잃은 이력을 확인받을 때 내는 서식입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=11004579",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11004579&attachNo=368871",
+    "filename": "자격득실확인서 발급 신청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11004579&attachNo=368872",
+    "filename": "자격득실확인서 발급 신청서.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-131363-354680",
+  "name": "조산아·저체중아 진료비 본인부담 경감신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "조산아",
+   "저체중아",
+   "진료비",
+   "본인부담",
+   "경감신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금"
+  ],
+  "note": "조산아·저체중 출생아의 외래진료비 본인부담을 줄여 달라고 신청합니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=131363",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=131363&attachNo=354680",
+    "filename": "조산아 및 저체중 출생아 외래진료비 본인부담률 경감 신청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=131363&attachNo=354681",
+    "filename": "조산아 및 저체중 출생아 외래진료비 본인부담률 경감 신청서.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-10805878-366176",
+  "name": "사업장 건강검진 대상자 제외 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "사업장",
+   "건강검진",
+   "대상자",
+   "제외",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금"
+  ],
+  "note": "사업장 건강(암)검진 대상자에서 빼 달라고 할 때 회사가 냅니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10805878",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10805878&attachNo=366176",
+    "filename": "사업장 건강(암) 검진 대상자 변경(제외) 신청서.pdf"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10805878&attachNo=366177",
+    "filename": "사업장 건강(암) 검진 대상자 변경(제외) 신청서.hwp"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-101678-314958",
+  "name": "의료급여 자격득실 확인서",
+  "cat": "민원·증명",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "의료급여",
+   "자격득실",
+   "확인서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험",
+   "공단"
+  ],
+  "note": "의료급여 수급 자격 변동 이력을 확인하는 서식입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=101678",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=101678&attachNo=314958",
+    "filename": "의료급여 자격득실 확인서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=101678&attachNo=340161",
+    "filename": "의료급여 자격득실 확인서.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-11004580-368869",
+  "name": "건강보험 자격확인서 발급 신청서",
+  "cat": "민원·증명",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "건강보험",
+   "자격확인서",
+   "발급",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "공단"
+  ],
+  "note": "지금 건강보험 자격이 있는지 확인서를 받을 때 내는 서식입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=11004580",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11004580&attachNo=368869",
+    "filename": "1. 자격확인서 발급 신청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11004580&attachNo=368870",
+    "filename": "1. 자격확인서 발급 신청서.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-130900-358480",
+  "name": "임신·출산 진료비 지급신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실 · 별지 제1호서식",
+  "kw": [
+   "임신",
+   "출산",
+   "진료비",
+   "지급신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험"
+  ],
+  "note": "임신·출산 진료비(국민행복카드)를 지원받을 때 내는 신청서입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=130900",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130900&attachNo=358480",
+    "filename": "[별지 제1호서식] 건강보험 임신·출산 진료비 지급신청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130900&attachNo=358481",
+    "filename": "[별지 제1호서식] 건강보험 임신·출산 진료비 지급신청서.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-130830-357880",
+  "name": "본인부담금 환급금 계좌 신규·변경 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "본인부담금",
+   "환급금",
+   "계좌",
+   "신규",
+   "변경",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료"
+  ],
+  "note": "진료비 환급금을 받을 계좌를 등록하거나 바꿀 때 냅니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=130830",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130830&attachNo=357880",
+    "filename": "본인부담 환급금 지급동의계좌 신규 변경 해지 신청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130830&attachNo=357881",
+    "filename": "본인부담 환급금 지급동의계좌 신규 변경 해지 신청서.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-135248-367194",
+  "name": "요양비 지급청구서 (당뇨병 관리기기)",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "요양비",
+   "지급청구서",
+   "당뇨병",
+   "관리기기",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험"
+  ],
+  "note": "인슐린펌프 등 당뇨병 관리기기 구입비를 청구할 때 씁니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=135248",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=135248&attachNo=367194",
+    "filename": "[별지 제19호의3서식] 요양비 지급청구서(당뇨병 관리기기).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=135248&attachNo=367195",
+    "filename": "[별지 제19호의3서식] 요양비 지급청구서(당뇨병 관리기기).pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-10805952-365625",
+  "name": "본인부담금 초과금 지급청구서 (의료급여)",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "본인부담금",
+   "초과금",
+   "지급청구서",
+   "의료급여",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험"
+  ],
+  "note": "의료급여 본인부담금이 기준을 넘었을 때 초과금을 청구하는 서식입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10805952",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10805952&attachNo=365625",
+    "filename": "본인부담금의 초과 금액 지급 청구서(hwp).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10805952&attachNo=365626",
+    "filename": "본인부담금의 초과 금액 지급 청구서(PDF).pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-10814582-324259",
+  "name": "차상위 본인부담경감 변경 신청서",
+  "cat": "민원·증명",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "차상위",
+   "본인부담경감",
+   "변경",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험"
+  ],
+  "note": "차상위계층 본인부담 경감 대상 내용이 바뀌었을 때 냅니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10814582",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10814582&attachNo=324259",
+    "filename": "차상위 본인부담경감 변경 신청서.hwp"
+   },
+   {
+    "type": "docx",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10814582&attachNo=324260",
+    "filename": "차상위 본인부담경감 변경 신청서.docx"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-130598-354292",
+  "name": "의료급여일수 연장승인 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "의료급여일수",
+   "연장승인",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험",
+   "공단"
+  ],
+  "note": "의료급여 입원 일수를 연장해야 할 때 병원이 내는 신청서입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=130598",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130598&attachNo=354292",
+    "filename": "의료급여일수_연장승인_신청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130598&attachNo=354293",
+    "filename": "의료급여일수_연장승인_신청서.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-101688-365621",
+  "name": "의료급여 임신·출산 진료비 지원 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "의료급여",
+   "임신",
+   "출산",
+   "진료비",
+   "지원",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료"
+  ],
+  "note": "의료급여 수급자가 임신·출산 진료비 지원을 신청할 때 씁니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=101688",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=101688&attachNo=365621",
+    "filename": "의료급여 임신출산 진료비 지원(변경)신청서(hwp).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=101688&attachNo=365622",
+    "filename": "의료급여 임신출산 진료비 지원(변경)신청서(PDF).pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-135947-370796",
+  "name": "당뇨병환자 변경·해지 신고서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실 · 별지 제4호서식",
+  "kw": [
+   "당뇨병환자",
+   "변경",
+   "해지",
+   "신고서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험"
+  ],
+  "note": "당뇨병 소모품 급여 대상자 정보를 바꾸거나 해지할 때 냅니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=135947",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=135947&attachNo=370796",
+    "filename": "[별지 제4호서식] 건강보험 당뇨병환자 변경 및 해지 신고(신청)서.pdf"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=135947&attachNo=370797",
+    "filename": "[별지 제4호서식] 건강보험 당뇨병환자 변경 및 해지 신고(신청)서.hwp"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-129956-351147",
+  "name": "양압기 처방전",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "양압기",
+   "처방전",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험",
+   "공단"
+  ],
+  "note": "수면무호흡 치료용 양압기를 건강보험으로 살 때 병원에서 받는 처방전입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=129956",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=129956&attachNo=351147",
+    "filename": "[별지 제2호의7서식] 건강보험 양압기 처방전.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=129956&attachNo=351148",
+    "filename": "[별지 제2호의7서식] 건강보험 양압기 처방전.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-130832-367188",
+  "name": "요양비 지급청구서 (출산비·복막투석·자가도뇨)",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실 · 별지 제18호서식",
+  "kw": [
+   "요양비",
+   "지급청구서",
+   "출산비",
+   "복막투석",
+   "자가도뇨",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금"
+  ],
+  "note": "병원을 거치지 않고 요양비를 공단에 직접 청구할 때 씁니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=130832",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130832&attachNo=367188",
+    "filename": "[별지 제18호서식] 요양비 지급청구서(출산비, 복막투석, 자가도뇨, 기타).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130832&attachNo=367189",
+    "filename": "[별지 제18호서식] 요양비 지급청구서(출산비, 복막투석, 자가도뇨, 기타).pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-129950-370776",
+  "name": "자가도뇨 소모성 재료 처방전",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실 · 별지 제1호서식",
+  "kw": [
+   "자가도뇨",
+   "소모성",
+   "재료",
+   "처방전",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험"
+  ],
+  "note": "자가도뇨 소모품을 건강보험으로 살 때 병원에서 받는 처방전입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=129950",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=129950&attachNo=370777",
+    "filename": "[별지 제1호서식] 자가도뇨 소모성 재료 처방전.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-10841877-370784",
+  "name": "당뇨병 관리기기 처방전 (인슐린 자동주입기)",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "당뇨병",
+   "관리기기",
+   "처방전",
+   "인슐린",
+   "자동주입기",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금"
+  ],
+  "note": "인슐린 자동주입기를 건강보험으로 살 때 받는 처방전입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10841877",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10841877&attachNo=370785",
+    "filename": "[별지 제2호의8서식] 당뇨병 관리기기 처방전(인슐린자동주입기).pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-130840-367199",
+  "name": "요양비 지급청구서 (양압기)",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "요양비",
+   "지급청구서",
+   "양압기",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험",
+   "공단"
+  ],
+  "note": "수면무호흡 치료용 양압기 비용을 청구할 때 씁니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=130840",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130840&attachNo=367199",
+    "filename": "[별지 제19호의5서식] 요양비 지급청구서(양압기).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130840&attachNo=367200",
+    "filename": "[별지 제19호의5서식] 요양비 지급청구서(양압기).pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-129966-343336",
+  "name": "양압기 급여대상자 등록 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "양압기",
+   "급여대상자",
+   "등록",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험"
+  ],
+  "note": "양압기 급여 대상자로 등록할 때 병원을 통해 내는 서식입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=129966",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=129966&attachNo=343336",
+    "filename": "[별지 제4호의4서식] 건강보험 양압기 급여대상자 등록 신청서.hwp"
+   },
+   {
+    "type": "docx",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=129966&attachNo=343337",
+    "filename": "[별지 제4호의4서식] 건강보험 양압기 급여대상자 등록 신청서.docx"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-129960-370788",
+  "name": "자가도뇨 소모성 재료 급여대상자 등록 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실 · 별지 제4호서식",
+  "kw": [
+   "자가도뇨",
+   "소모성",
+   "재료",
+   "급여대상자",
+   "등록",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료"
+  ],
+  "note": "자가도뇨 소모품 급여 대상자로 등록할 때 내는 서식입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=129960",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=129960&attachNo=370789",
+    "filename": "[별지 제4호서식] 자가도뇨 소모성 재료 급여대상자 등록 신청서.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-101694-354290",
+  "name": "의료급여 외래진료 본인부담 면제 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "의료급여",
+   "외래진료",
+   "본인부담",
+   "면제",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금"
+  ],
+  "note": "의료급여 수급자의 외래진료 본인부담을 면제받을 때 냅니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=101694",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=101694&attachNo=354290",
+    "filename": "의료급여기관_외래진료_본인부담면제_신청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=101694&attachNo=354291",
+    "filename": "의료급여기관_외래진료_본인부담면제_신청서.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-135956-338718",
+  "name": "양압기 급여대상자 변경·해지 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실 · 별지 제8호서식",
+  "kw": [
+   "양압기",
+   "급여대상자",
+   "변경",
+   "해지",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금"
+  ],
+  "note": "양압기 급여 대상자 정보를 바꾸거나 해지할 때 냅니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=135956",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=135956&attachNo=338718",
+    "filename": "[별지 제8호서식] 건강보험 양압기 급여대상자 변경해지 신청서.hwp"
+   },
+   {
+    "type": "docx",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=135956&attachNo=338719",
+    "filename": "[별지 제8호서식] 건강보험 양압기 급여대상자 변경해지 신청서.docx"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-10803137-342588",
+  "name": "만성신부전증 환자 등록 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "만성신부전증",
+   "환자",
+   "등록",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험"
+  ],
+  "note": "투석 등 만성신부전 치료를 위한 환자 등록 신청서입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10803137",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10803137&attachNo=342588",
+    "filename": "[별지_제4호의5서식]_건강보험_만성신부전증_환자_등록_신청서.docx"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10803137&attachNo=342599",
+    "filename": "[별지_제4호의5서식]_건강보험_만성신부전증_환자_등록_신청서.hwp"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-130838-367196",
+  "name": "요양비 지급청구서 (인공호흡기·기침유발기)",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "요양비",
+   "지급청구서",
+   "인공호흡기",
+   "기침유발기",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험"
+  ],
+  "note": "집에서 쓰는 인공호흡기·기침유발기 비용을 청구할 때 씁니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=130838",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130838&attachNo=367196",
+    "filename": "[별지 제19호의4서식] 요양비 지급청구서(인공호흡기, 기침유발기).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130838&attachNo=367197",
+    "filename": "[별지 제19호의4서식] 요양비 지급청구서(인공호흡기, 기침유발기).pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-10828707-338720",
+  "name": "산소치료 급여대상자 변경·해지 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실 · 별지 제9호서식",
+  "kw": [
+   "산소치료",
+   "급여대상자",
+   "변경",
+   "해지",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금"
+  ],
+  "note": "산소치료 급여 대상자 정보를 바꾸거나 해지할 때 냅니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10828707",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10828707&attachNo=338720",
+    "filename": "[별지 제9호서식] 건강보험 산소치료 급여대상자 변경해지 신청서.hwp"
+   },
+   {
+    "type": "docx",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10828707&attachNo=338721",
+    "filename": "[별지 제9호서식] 건강보험 산소치료 급여대상자 변경해지 신청서.docx"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-130853-346570",
+  "name": "기침유발기 처방전",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "기침유발기",
+   "처방전",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험",
+   "공단"
+  ],
+  "note": "기침유발기를 건강보험으로 살 때 병원에서 받는 처방전입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=130853",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130853&attachNo=346570",
+    "filename": "[별지 제2호의6서식] 건강보험 기침유발기 처방전.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130853&attachNo=346571",
+    "filename": "[별지 제2호의6서식] 건강보험 기침유발기 처방전.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-135950-338712",
+  "name": "인공호흡기 급여대상자 변경·해지 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실 · 별지 제6호서식",
+  "kw": [
+   "인공호흡기",
+   "급여대상자",
+   "변경",
+   "해지",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금"
+  ],
+  "note": "인공호흡기 급여 대상자 정보를 바꾸거나 해지할 때 냅니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=135950",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=135950&attachNo=338712",
+    "filename": "[별지 제6호서식] 건강보험 인공호흡기 급여대상자 변경해지 신청서.hwp"
+   },
+   {
+    "type": "docx",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=135950&attachNo=338713",
+    "filename": "[별지 제6호서식] 건강보험 인공호흡기 급여대상자 변경해지 신청서.docx"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-10847196-357174",
+  "name": "난임시술 급여대상자 재등록 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "난임시술",
+   "급여대상자",
+   "재등록",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험"
+  ],
+  "note": "난임시술 급여 대상자 등록을 다시 할 때 내는 서식입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10847196",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10847196&attachNo=357174",
+    "filename": "[별지3] 건강보험 난임시술 급여대상자 재등록 신청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10847196&attachNo=357175",
+    "filename": "[별지3] 건강보험 난임시술 급여대상자 재등록 신청서.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-11010865-367107",
+  "name": "산소포화도측정기 급여대상자 등록 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "산소포화도측정기",
+   "급여대상자",
+   "등록",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험"
+  ],
+  "note": "중증 소아·청소년 가정간호용 산소포화도측정기 급여 등록 서식입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=11010865",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11010865&attachNo=367108",
+    "filename": "[별지 제4호의7서식] 산소포화도측정기 급여대상자 등록신청서.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-11010867-367111",
+  "name": "경장영양주입펌프 급여대상자 등록 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "경장영양주입펌프",
+   "급여대상자",
+   "등록",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험"
+  ],
+  "note": "가정간호용 경장영양주입펌프 급여 등록 신청서입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=11010867",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11010867&attachNo=367112",
+    "filename": "[별지 제4호의9서식] 경장영양주입펌프 급여대상자 등록신청서.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-11010866-367109",
+  "name": "기도흡인기 급여대상자 등록 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "기도흡인기",
+   "급여대상자",
+   "등록",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험"
+  ],
+  "note": "가정간호용 기도흡인기 급여 등록 신청서입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=11010866",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11010866&attachNo=367110",
+    "filename": "[별지 제4호의8서식] 기도흡인기 급여대상자 등록신청서.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-11011957-368004",
+  "name": "요양비 지급내역 발급·열람 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실 · 별지 제25호서식",
+  "kw": [
+   "요양비",
+   "지급내역",
+   "발급",
+   "열람",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금"
+  ],
+  "note": "지금까지 받은 요양비 내역을 발급받을 때 내는 서식입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=11011957",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11011957&attachNo=368004",
+    "filename": "[별지 제25호서식] 요양비 지급내역 발급(열람) 신청서.pdf"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11011957&attachNo=368005",
+    "filename": "[별지 제25호서식] 요양비 지급내역 발급(열람) 신청서.hwp"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-11011958-368006",
+  "name": "요양비 지급내역 발급·열람 위임장",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실 · 별지 제26호서식",
+  "kw": [
+   "요양비",
+   "지급내역",
+   "발급",
+   "열람",
+   "위임장",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금"
+  ],
+  "note": "가족이 대신 요양비 내역을 발급받을 때 쓰는 위임장입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=11011958",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11011958&attachNo=368006",
+    "filename": "[별지 제26호서식] 요양비 지급내역 발급(열람) 위임장.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11011958&attachNo=368007",
+    "filename": "[별지 제26호서식] 요양비 지급내역 발급(열람) 위임장.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-130884-366347",
+  "name": "보조기기 급여 지급청구서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실 · 별지 제21호서식",
+  "kw": [
+   "보조기기",
+   "급여",
+   "지급청구서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험",
+   "공단"
+  ],
+  "note": "휠체어·보청기 등 보조기기를 사고 급여비를 청구할 때 씁니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=130884",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130884&attachNo=366347",
+    "filename": "[별지 제21호서식] 보조기기 급여 지급청구서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130884&attachNo=366348",
+    "filename": "[별지 제21호서식] 보조기기 급여 지급청구서.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-131900-366353",
+  "name": "보조기기 급여 사전 승인 신청서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실 · 별지 제24호서식",
+  "kw": [
+   "보조기기",
+   "급여",
+   "사전",
+   "승인",
+   "신청서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금"
+  ],
+  "note": "보조기기를 사기 전에 급여 대상인지 미리 승인받을 때 냅니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=131900",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=131900&attachNo=366353",
+    "filename": "[별지 제24호서식] 보조기기 급여 사전 승인 신청서.pdf"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=131900&attachNo=366354",
+    "filename": "[별지 제24호서식] 보조기기 급여 사전 승인 신청서.hwp"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-10809433-341957",
+  "name": "보조기기 급여 지급청구 위임장",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "보조기기",
+   "급여",
+   "지급청구",
+   "위임장",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금",
+   "건강보험"
+  ],
+  "note": "보조기기 급여 청구를 가족 등에게 맡길 때 쓰는 위임장입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10809433",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10809433&attachNo=341957",
+    "filename": "[별지 제21호의2서식] 보조기기 급여 지급청구 위임장.hwp"
+   },
+   {
+    "type": "docx",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10809433&attachNo=341958",
+    "filename": "[별지 제21호의2서식] 보조기기 급여 지급청구 위임장.docx"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-10847195-357170",
+  "name": "난임진료 급여대상자 등록 신청서 (무자격자)",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "난임진료",
+   "급여대상자",
+   "등록",
+   "신청서",
+   "무자격자",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금"
+  ],
+  "note": "건강보험 자격이 없을 때 난임시술 급여 대상자로 등록하는 서식입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10847195",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10847195&attachNo=357170",
+    "filename": "[별지1]건강보험 무자격자 난임시술 급여대상자 등록 신청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10847195&attachNo=357171",
+    "filename": "[별지1]건강보험 무자격자 난임시술 급여대상자 등록 신청서.pdf"
+   }
+  ],
+  "type": "nhis"
+ },
+ {
+  "id": "nhis-10847207-357172",
+  "name": "난임시술 급여대상자 내역 변경 신고서",
+  "cat": "병원·진료",
+  "agency": "국민건강보험공단",
+  "source": "국민건강보험공단 서식자료실",
+  "basis": "국민건강보험공단 서식자료실",
+  "kw": [
+   "난임시술",
+   "급여대상자",
+   "내역",
+   "변경",
+   "신고서",
+   "병원",
+   "병원서류",
+   "진료",
+   "보험금"
+  ],
+  "note": "난임시술 급여 대상자 정보가 바뀌었을 때 신고하는 서식입니다.",
+  "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10847207",
+  "pageLabel": "공단 서식 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10847207&attachNo=357172",
+    "filename": "[별지2] 건강보험 난임시술 급여대상자 내역 변경 신고서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10847207&attachNo=357173",
+    "filename": "[별지2] 건강보험 난임시술 급여대상자 내역 변경 신고서.pdf"
+   }
+  ],
+  "type": "nhis"
+ }
+]

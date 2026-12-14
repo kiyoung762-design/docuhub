@@ -1,0 +1,1254 @@
+[
+ {
+  "bylSeq": "17621765",
+  "lsiSeq": "273903",
+  "title": "[서식 4] 의료기관 등 직접 지급 및 재난적의료비 지원대상자 확인 신청서(기초생활 수급자, 차상위계층, 그 외 지원대상자)",
+  "law": "재난적의료비 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 9. 19.] [보건복지부령 제1125호, 2025. 9. 19., 타법개정]",
+  "hwpFl": "156417081",
+  "pdfFl": "156417083",
+  "queries": [
+   "의료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18499625",
+  "lsiSeq": "290955",
+  "title": "[서식 11] 의료비반환 신청서",
+  "law": "의사상자 등 예우 및 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [보건복지부령 제1203호, 2026. 10. 2., 타법개정]",
+  "hwpFl": "169901097",
+  "pdfFl": "169901099",
+  "queries": [
+   "의료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18161561",
+  "lsiSeq": "286379",
+  "title": "[서식 43의2] 의료비부담명세서",
+  "law": "소득세법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [재정경제부령 제33호, 2026. 5. 22., 일부개정]",
+  "hwpFl": "164444595",
+  "pdfFl": "164444597",
+  "queries": [
+   "의료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18161299",
+  "lsiSeq": "286379",
+  "title": "[서식 3의6] 의료비인출신청서",
+  "law": "소득세법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [재정경제부령 제33호, 2026. 5. 22., 일부개정]",
+  "hwpFl": "164443331",
+  "pdfFl": "164443333",
+  "queries": [
+   "의료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18161559",
+  "lsiSeq": "286379",
+  "title": "[서식 43] 의료비지급명세서",
+  "law": "소득세법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [재정경제부령 제33호, 2026. 5. 22., 일부개정]",
+  "hwpFl": "164444589",
+  "pdfFl": "164444591",
+  "queries": [
+   "의료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18133069",
+  "lsiSeq": "286023",
+  "title": "[서식 13] 입양아동 양육보조금 등 신청서(양육수당, 의료비, 그 밖의 양육보조금)",
+  "law": "국내입양에 관한 특별법 시행규칙",
+  "lawMeta": "[시행 2026. 5. 12.] [보건복지부령 제1174호, 2026. 5. 12., 타법개정]",
+  "hwpFl": "164097943",
+  "pdfFl": "164097945",
+  "queries": [
+   "의료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18133071",
+  "lsiSeq": "286023",
+  "title": "[서식 14] 입양아동 양육보조금 등 지급 결정 통지서(양육수당, 의료비, 그 밖의 양육보조금)",
+  "law": "국내입양에 관한 특별법 시행규칙",
+  "lawMeta": "[시행 2026. 5. 12.] [보건복지부령 제1174호, 2026. 5. 12., 타법개정]",
+  "hwpFl": "164097951",
+  "pdfFl": "164097953",
+  "queries": [
+   "의료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17621759",
+  "lsiSeq": "273903",
+  "title": "[서식 1] 재난적의료비 지급신청서(기초생활 수급자, 차상위계층, 그 외 지원대상자)",
+  "law": "재난적의료비 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 9. 19.] [보건복지부령 제1125호, 2025. 9. 19., 타법개정]",
+  "hwpFl": "156417061",
+  "pdfFl": "156417063",
+  "queries": [
+   "의료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17621773",
+  "lsiSeq": "273903",
+  "title": "[서식 6의3] 재난적의료비 직접 지급 결정 통보서(의료기관등 용)",
+  "law": "재난적의료비 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 9. 19.] [보건복지부령 제1125호, 2025. 9. 19., 타법개정]",
+  "hwpFl": "156417149",
+  "pdfFl": "156417151",
+  "queries": [
+   "의료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17621771",
+  "lsiSeq": "273903",
+  "title": "[서식 6의2] 재난적의료비 직접 지급 결정 통보서(환자용)",
+  "law": "재난적의료비 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 9. 19.] [보건복지부령 제1125호, 2025. 9. 19., 타법개정]",
+  "hwpFl": "156417143",
+  "pdfFl": "156417145",
+  "queries": [
+   "의료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17621769",
+  "lsiSeq": "273903",
+  "title": "[서식 6] 재난적의료비 직접 지급요청서",
+  "law": "재난적의료비 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 9. 19.] [보건복지부령 제1125호, 2025. 9. 19., 타법개정]",
+  "hwpFl": "156417095",
+  "pdfFl": "156417097",
+  "queries": [
+   "의료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17621763",
+  "lsiSeq": "273903",
+  "title": "[서식 3] 재난적의료비(지급, 부지급) 결정 통보서",
+  "law": "재난적의료비 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 9. 19.] [보건복지부령 제1125호, 2025. 9. 19., 타법개정]",
+  "hwpFl": "156417075",
+  "pdfFl": "156417077",
+  "queries": [
+   "의료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17621767",
+  "lsiSeq": "273903",
+  "title": "[서식 5] 재난적의료비(지원대상자, 지원비대상자) 결정 통보서",
+  "law": "재난적의료비 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 9. 19.] [보건복지부령 제1125호, 2025. 9. 19., 타법개정]",
+  "hwpFl": "156417089",
+  "pdfFl": "156417091",
+  "queries": [
+   "의료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18601591",
+  "lsiSeq": "291953",
+  "title": "[서식 6] [외래, 입원(퇴원, 중간)] 진료비 계산서ㆍ영수증",
+  "law": "국민건강보험 요양급여의 기준에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 13.] [보건복지부령 제1209호, 2026. 11. 13., 일부개정]",
+  "hwpFl": "171466911",
+  "pdfFl": "171466913",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18601593",
+  "lsiSeq": "291953",
+  "title": "[서식 7] [외래, 입원(퇴원, 중간)] 진료비 계산서ㆍ영수증",
+  "law": "국민건강보험 요양급여의 기준에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 13.] [보건복지부령 제1209호, 2026. 11. 13., 일부개정]",
+  "hwpFl": "171466917",
+  "pdfFl": "171466919",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18601597",
+  "lsiSeq": "291953",
+  "title": "[서식 9] [외래, 입원(퇴원, 중간)] 한방진료비 계산서ㆍ영수증",
+  "law": "국민건강보험 요양급여의 기준에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 13.] [보건복지부령 제1209호, 2026. 11. 13., 일부개정]",
+  "hwpFl": "171466929",
+  "pdfFl": "171466931",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18601595",
+  "lsiSeq": "291953",
+  "title": "[서식 8] [외래, 입원(퇴원, 중간)] 한방진료비 계산서ㆍ영수증",
+  "law": "국민건강보험 요양급여의 기준에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 13.] [보건복지부령 제1209호, 2026. 11. 13., 일부개정]",
+  "hwpFl": "171466923",
+  "pdfFl": "171466925",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18601603",
+  "lsiSeq": "291953",
+  "title": "[서식 12] 간이 외래 진료비 계산서ㆍ영수증",
+  "law": "국민건강보험 요양급여의 기준에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 13.] [보건복지부령 제1209호, 2026. 11. 13., 일부개정]",
+  "hwpFl": "171466947",
+  "pdfFl": "171466949",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18194345",
+  "lsiSeq": "286971",
+  "title": "[별표 1의2] 국가유공자의 유족 또는 가족등의 진료비용 감면비율(제6조제1항, 제9조의2 및 제9조의3 관련)",
+  "law": "국가보훈대상자 의료지원에 관한 규칙",
+  "lawMeta": "[시행 2026. 8. 20.] [국가보훈부령 제67호, 2026. 6. 17., 일부개정]",
+  "hwpFl": "164985351",
+  "pdfFl": "164985353",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17945361",
+  "lsiSeq": "282415",
+  "title": "[서식 12] 미지급 진료비 등 지급신청서(진료비, 장애일시보상금)",
+  "law": "의약품 부작용 피해구제에 관한 규정 시행규칙",
+  "lawMeta": "[시행 2025. 12. 31.] [총리령 제2081호, 2025. 12. 31., 일부개정]",
+  "hwpFl": "160859217",
+  "pdfFl": "160859219",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17414647",
+  "lsiSeq": "270337",
+  "title": "[서식 25] 사전검진 진료비 지급신청서",
+  "law": "장기등 이식에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 3. 26.] [보건복지부령 제1104호, 2025. 3. 25., 타법개정]",
+  "hwpFl": "154065419",
+  "pdfFl": "154065421",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18194343",
+  "lsiSeq": "286971",
+  "title": "[별표 1] 상이처 외의 질병에 대한 진료비용 중 전상군경등의 본인 부담 비용(제5조제1항 단서 및 제9조 단서 관련)",
+  "law": "국가보훈대상자 의료지원에 관한 규칙",
+  "lawMeta": "[시행 2026. 8. 20.] [국가보훈부령 제67호, 2026. 6. 17., 일부개정]",
+  "hwpFl": "164985345",
+  "pdfFl": "164985347",
+  "queries": [
+   "진료비",
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "15123423",
+  "lsiSeq": "246359",
+  "title": "[서식 11] 외래진료 진료비용 지급 청구서",
+  "law": "보호소년 등의 처우에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2022. 12. 19.] [법무부령 제1039호, 2022. 12. 19., 타법개정]",
+  "hwpFl": "122494241",
+  "pdfFl": "122494243",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18610987",
+  "lsiSeq": "292019",
+  "title": "[서식 22의3] 외래진료비용 지급 청구서",
+  "law": "치료감호 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 19.] [법무부령 제1175호, 2026. 11. 19., 일부개정]",
+  "hwpFl": "171590795",
+  "pdfFl": "171590797",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18618349",
+  "lsiSeq": "292067",
+  "title": "[서식 4] 응급환자진료비(이송처치료) 미수금 대지급 청구서",
+  "law": "응급의료에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 25.] [보건복지부령 제1214호, 2026. 11. 25., 일부개정]",
+  "hwpFl": "171745519",
+  "pdfFl": "171745521",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17414645",
+  "lsiSeq": "270337",
+  "title": "[서식 24] 정기검진 진료비 지급신청서",
+  "law": "장기등 이식에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 3. 26.] [보건복지부령 제1104호, 2025. 3. 25., 타법개정]",
+  "hwpFl": "154065413",
+  "pdfFl": "154065415",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18658803",
+  "lsiSeq": "292347",
+  "title": "[서식 32] 진료비 및 간병비 신청서",
+  "law": "감염병의 예방 및 관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 12. 10.] [보건복지부령 제1216호, 2026. 12. 3., 일부개정]",
+  "hwpFl": "172177951",
+  "pdfFl": "172177953",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17755221",
+  "lsiSeq": "279267",
+  "title": "[서식 1] 진료비 및 간병비 청구서",
+  "law": "코로나바이러스감염증-19 예방접종 피해보상 등에 관한 특별법 시행규칙",
+  "lawMeta": "[시행 2025. 10. 23.] [보건복지부령 제1130호, 2025. 10. 23., 제정]",
+  "hwpFl": "158058967",
+  "pdfFl": "158058969",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18601605",
+  "lsiSeq": "291953",
+  "title": "[서식 12의2] 진료비(약제비) 납입 확인서",
+  "law": "국민건강보험 요양급여의 기준에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 13.] [보건복지부령 제1209호, 2026. 11. 13., 일부개정]",
+  "hwpFl": "171466953",
+  "pdfFl": "171466955",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17945353",
+  "lsiSeq": "282415",
+  "title": "[서식 8] 피해구제급여 지급신청서(진료비, 장애일시보상금, 사망일시보상금, 장례비)",
+  "law": "의약품 부작용 피해구제에 관한 규정 시행규칙",
+  "lawMeta": "[시행 2025. 12. 31.] [총리령 제2081호, 2025. 12. 31., 일부개정]",
+  "hwpFl": "160859191",
+  "pdfFl": "160859193",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17647357",
+  "lsiSeq": "278933",
+  "title": "[서식 15] 미지급 요양급여등 지급청구서",
+  "law": "석면피해구제법 시행규칙",
+  "lawMeta": "[시행 2025. 10. 1.] [기후에너지환경부령 제1호, 2025. 10. 1., 타법개정]",
+  "hwpFl": "156719845",
+  "pdfFl": "156719847",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18482025",
+  "lsiSeq": "290599",
+  "title": "[별표 4] 약국 또는 한국희귀ㆍ필수의약품센터를 이용한 경우의 요양급여비용 총액에 관한 조건 및 본인부담액(제13조제2항 관련)",
+  "law": "국민건강보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 28.] [보건복지부령 제1202호, 2026. 9. 28., 일부개정]",
+  "hwpFl": "169566215",
+  "pdfFl": "169566217",
+  "queries": [
+   "요양급여",
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18623759",
+  "lsiSeq": "292081",
+  "title": "[별표 4의2] 약제의 상한금액의 감액, 요양급여의 적용 정지 및 과징금 부과 기준(제18조의2제4항 및 제70조의2제4항 관련)",
+  "law": "국민건강보험법 시행령",
+  "lawMeta": "[시행 2026. 12. 1.] [대통령령 제36867호, 2026. 11. 30., 일부개정]",
+  "hwpFl": "171851811",
+  "pdfFl": "171851813",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18482023",
+  "lsiSeq": "290599",
+  "title": "[별표 3] 외래진료 등의 요양급여비용 총액에 관한 조건 및 본인부담액(제13조제1항 관련)",
+  "law": "국민건강보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 28.] [보건복지부령 제1202호, 2026. 9. 28., 일부개정]",
+  "hwpFl": "169566205",
+  "pdfFl": "169566207",
+  "queries": [
+   "요양급여",
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18482077",
+  "lsiSeq": "290599",
+  "title": "[서식 17의2] 요양급여 대상 여부 확인 요청서",
+  "law": "국민건강보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 28.] [보건복지부령 제1202호, 2026. 9. 28., 일부개정]",
+  "hwpFl": "169566445",
+  "pdfFl": "169566447",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17857123",
+  "lsiSeq": "281195",
+  "title": "[별표 2] 요양급여 및 요양생활수당의 금액(제7조 관련)",
+  "law": "석면피해구제법 시행령",
+  "lawMeta": "[시행 2026. 1. 2.] [대통령령 제35947호, 2025. 12. 30., 타법개정]",
+  "hwpFl": "159621441",
+  "pdfFl": "159621443",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17647347",
+  "lsiSeq": "278933",
+  "title": "[서식 10] 요양급여 지급신청서",
+  "law": "석면피해구제법 시행규칙",
+  "lawMeta": "[시행 2025. 10. 1.] [기후에너지환경부령 제1호, 2025. 10. 1., 타법개정]",
+  "hwpFl": "156719805",
+  "pdfFl": "156719807",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18601609",
+  "lsiSeq": "291953",
+  "title": "[서식 13의2] 요양급여대상ㆍ비급여대상 여부 확인 신청서",
+  "law": "국민건강보험 요양급여의 기준에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 13.] [보건복지부령 제1209호, 2026. 11. 13., 일부개정]",
+  "hwpFl": "171466965",
+  "pdfFl": "171466967",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18482029",
+  "lsiSeq": "290599",
+  "title": "[별표 6] 요양급여비용의 본인부담 항목 및 부담률(제16조 관련)",
+  "law": "국민건강보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 28.] [보건복지부령 제1202호, 2026. 9. 28., 일부개정]",
+  "hwpFl": "169566231",
+  "pdfFl": "169566233",
+  "queries": [
+   "요양급여",
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18045339",
+  "lsiSeq": "284977",
+  "title": "[서식 71] 요양급여비용의 지급 및 사업비에 관한 자료",
+  "law": "과세자료의 제출 및 관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 3. 20.] [재정경제부령 제6호, 2026. 3. 20., 일부개정]",
+  "hwpFl": "162623585",
+  "pdfFl": "162623587",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17439523",
+  "lsiSeq": "272937",
+  "title": "[별표] 요양급여의 세부지급기준(제2조의2 관련)",
+  "law": "학교안전사고 예방 및 보상에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 7. 22.] [교육부령 제363호, 2025. 7. 22., 일부개정]",
+  "hwpFl": "154580203",
+  "pdfFl": "154580205",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18601575",
+  "lsiSeq": "291953",
+  "title": "[별표 1] 요양급여의 적용기준 및 방법(제5조제1항관련)",
+  "law": "국민건강보험 요양급여의 기준에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 13.] [보건복지부령 제1209호, 2026. 11. 13., 일부개정]",
+  "hwpFl": "171466723",
+  "pdfFl": "171466725",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18045343",
+  "lsiSeq": "284977",
+  "title": "[서식 73] 요양급여의 지급에 관한 자료",
+  "law": "과세자료의 제출 및 관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 3. 20.] [재정경제부령 제6호, 2026. 3. 20., 일부개정]",
+  "hwpFl": "162623599",
+  "pdfFl": "162623601",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18601587",
+  "lsiSeq": "291953",
+  "title": "[서식 4] 요양급여의뢰서",
+  "law": "국민건강보험 요양급여의 기준에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 13.] [보건복지부령 제1209호, 2026. 11. 13., 일부개정]",
+  "hwpFl": "171466895",
+  "pdfFl": "171466897",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18601585",
+  "lsiSeq": "291953",
+  "title": "[서식 3] 요양급여적용통보서",
+  "law": "국민건강보험 요양급여의 기준에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 13.] [보건복지부령 제1209호, 2026. 11. 13., 일부개정]",
+  "hwpFl": "171466889",
+  "pdfFl": "171466891",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18601611",
+  "lsiSeq": "291953",
+  "title": "[서식 14] 요양급여행위 평가 신청서",
+  "law": "국민건강보험 요양급여의 기준에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 13.] [보건복지부령 제1209호, 2026. 11. 13., 일부개정]",
+  "hwpFl": "171466973",
+  "pdfFl": "171466975",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18601589",
+  "lsiSeq": "291953",
+  "title": "[서식 5] 요양급여회송서",
+  "law": "국민건강보험 요양급여의 기준에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 13.] [보건복지부령 제1209호, 2026. 11. 13., 일부개정]",
+  "hwpFl": "171466903",
+  "pdfFl": "171466905",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17831981",
+  "lsiSeq": "280315",
+  "title": "[서식 11] 장기요양급여 계약통보서(방문요양, 방문목욕, 방문간호, 복지용구)",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159225925",
+  "pdfFl": "159225927",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17831983",
+  "lsiSeq": "280315",
+  "title": "[서식 11의2] 장기요양급여 계약통보서(시설급여, 주ㆍ야간보호, 단기보호)",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159225933",
+  "pdfFl": "159225935",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17831985",
+  "lsiSeq": "280315",
+  "title": "[서식 11의3] 장기요양급여 제공 계획서(방문요양, 방문목욕, 방문간호)",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159225941",
+  "pdfFl": "159225943",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17831987",
+  "lsiSeq": "280315",
+  "title": "[서식 11의4] 장기요양급여 제공 계획서(시설급여, 주ㆍ야간보호, 단기보호)",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159225949",
+  "pdfFl": "159225951",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17832035",
+  "lsiSeq": "280315",
+  "title": "[서식 28의4] 장기요양급여 제공 제한 처분 통보서",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159226137",
+  "pdfFl": "159226139",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17831993",
+  "lsiSeq": "280315",
+  "title": "[서식 14] 장기요양급여 제공기록지(방문간호)",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159225973",
+  "pdfFl": "159225975",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17831991",
+  "lsiSeq": "280315",
+  "title": "[서식 13] 장기요양급여 제공기록지(방문목욕)",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159225965",
+  "pdfFl": "159225967",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17831989",
+  "lsiSeq": "280315",
+  "title": "[서식 12] 장기요양급여 제공기록지(방문요양)",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159225957",
+  "pdfFl": "159225959",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17831999",
+  "lsiSeq": "280315",
+  "title": "[서식 16의2] 장기요양급여 제공기록지(복지용구)",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159225997",
+  "pdfFl": "159225999",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17831997",
+  "lsiSeq": "280315",
+  "title": "[서식 16] 장기요양급여 제공기록지(시설급여/단기보호)",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159225989",
+  "pdfFl": "159225991",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17831995",
+  "lsiSeq": "280315",
+  "title": "[서식 15] 장기요양급여 제공기록지(주ㆍ야간보호)",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159225981",
+  "pdfFl": "159225983",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17832003",
+  "lsiSeq": "280315",
+  "title": "[서식 18] 장기요양급여 제공시기 예외 적용 신청서",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159226015",
+  "pdfFl": "159226017",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18343717",
+  "lsiSeq": "288525",
+  "title": "[서식 49] 장기요양급여 제공에 관한 자료",
+  "law": "관세법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 31.] [재정경제부령 제42호, 2026. 7. 31., 일부개정]",
+  "hwpFl": "167613549",
+  "pdfFl": "167613551",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17832053",
+  "lsiSeq": "280315",
+  "title": "[서식 36] 장기요양급여 제공자료 (공단이관, 자체보관)신청서",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159226197",
+  "pdfFl": "159226199",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17832021",
+  "lsiSeq": "280315",
+  "title": "[서식 25] 장기요양급여비 납부확인서",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159226087",
+  "pdfFl": "159226089",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17832019",
+  "lsiSeq": "280315",
+  "title": "[서식 24] 장기요양급여비용 명세서",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159226081",
+  "pdfFl": "159226083",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17831939",
+  "lsiSeq": "280315",
+  "title": "[별표 1의2] 장기요양급여의 제한에 관한 세부기준(제22조의2 관련)",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159225749",
+  "pdfFl": "159225751",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17831953",
+  "lsiSeq": "280315",
+  "title": "[서식 1의2] 장기요양인정 신청서, 장기요양인정 갱신신청서, 장기요양등급 변경신청서, 장기요양 급여종류ㆍ내용 변경신청서",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159225811",
+  "pdfFl": "159225813",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18343749",
+  "lsiSeq": "288525",
+  "title": "[서식 65] 치료재료 요양급여대상 결정 및 요양급여비용 산정자료",
+  "law": "관세법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 31.] [재정경제부령 제42호, 2026. 7. 31., 일부개정]",
+  "hwpFl": "167613649",
+  "pdfFl": "167613651",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18343751",
+  "lsiSeq": "288525",
+  "title": "[서식 66] 치료재료 요양급여비용 청구와 지급 등에 관한 자료",
+  "law": "관세법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 31.] [재정경제부령 제42호, 2026. 7. 31., 일부개정]",
+  "hwpFl": "167613655",
+  "pdfFl": "167613657",
+  "queries": [
+   "요양급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18191523",
+  "lsiSeq": "287031",
+  "title": "[서식 58의3] 재산세 세율 특례 적용 시 주택 수 산정 제외 (변경)신청서(「지방세법 시행령」 제110조의2제1항 각 호에 따른 주택)",
+  "law": "지방세법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [행정안전부령 제624호, 2026. 6. 15., 일부개정]",
+  "hwpFl": "164921355",
+  "pdfFl": "164921357",
+  "queries": [
+   "산정특례"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%B0%EC%A0%95%ED%8A%B9%EB%A1%80"
+ },
+ {
+  "bylSeq": "17092271",
+  "lsiSeq": "270341",
+  "title": "[서식 19] 본인부담금 변경신청서",
+  "law": "장애인활동 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 3. 26.] [보건복지부령 제1104호, 2025. 3. 25., 타법개정]",
+  "hwpFl": "150362847",
+  "pdfFl": "150362849",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "18601607",
+  "lsiSeq": "291953",
+  "title": "[서식 13] 본인부담금 수납대장",
+  "law": "국민건강보험 요양급여의 기준에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 13.] [보건복지부령 제1209호, 2026. 11. 13., 일부개정]",
+  "hwpFl": "171466959",
+  "pdfFl": "171466961",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "17832049",
+  "lsiSeq": "280315",
+  "title": "[서식 34] 본인부담금수납대장",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159226183",
+  "pdfFl": "159226185",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "18284285",
+  "lsiSeq": "288079",
+  "title": "[서식 5] 본인부담금수납대장",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908265",
+  "pdfFl": "166908267",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "17092219",
+  "lsiSeq": "270341",
+  "title": "[별표 6] 본인부담금의 산정 방법(제37조 관련)",
+  "law": "장애인활동 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 3. 26.] [보건복지부령 제1104호, 2025. 3. 25., 타법개정]",
+  "hwpFl": "150362679",
+  "pdfFl": "150362681",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "18284301",
+  "lsiSeq": "288079",
+  "title": "[서식 11의3] 본인부담금의 초과 금액 지급 청구서",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908319",
+  "pdfFl": "166908321",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "18623755",
+  "lsiSeq": "292081",
+  "title": "[별표 3] 본인부담상한액의 산정방법(제19조제4항 관련)",
+  "law": "국민건강보험법 시행령",
+  "lawMeta": "[시행 2026. 12. 1.] [대통령령 제36867호, 2026. 11. 30., 일부개정]",
+  "hwpFl": "171851793",
+  "pdfFl": "171851795",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "18482027",
+  "lsiSeq": "290599",
+  "title": "[별표 5] 본인부담액 경감 대상자 기준(제15조 관련)",
+  "law": "국민건강보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 28.] [보건복지부령 제1202호, 2026. 9. 28., 일부개정]",
+  "hwpFl": "169566221",
+  "pdfFl": "169566223",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "18623753",
+  "lsiSeq": "292081",
+  "title": "[별표 2] 본인일부부담금의 부담률 및 부담액(제19조제1항 관련)",
+  "law": "국민건강보험법 시행령",
+  "lawMeta": "[시행 2026. 12. 1.] [대통령령 제36867호, 2026. 11. 30., 일부개정]",
+  "hwpFl": "171851755",
+  "pdfFl": "171851757",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "17344131",
+  "lsiSeq": "272553",
+  "title": "[서식 1] 건강검진 등 신고서",
+  "law": "지역보건법 시행규칙",
+  "lawMeta": "[시행 2025. 6. 21.] [보건복지부령 제1118호, 2025. 6. 20., 타법개정]",
+  "hwpFl": "153267361",
+  "pdfFl": "153267363",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "17344133",
+  "lsiSeq": "272553",
+  "title": "[서식 1의2] 건강검진 등 신고확인서",
+  "law": "지역보건법 시행규칙",
+  "lawMeta": "[시행 2025. 6. 21.] [보건복지부령 제1118호, 2025. 6. 20., 타법개정]",
+  "hwpFl": "153267367",
+  "pdfFl": "153267369",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "17008777",
+  "lsiSeq": "269791",
+  "title": "[별표 2] 건강검진 항목 및 방법(제5조제2항 관련)",
+  "law": "학교건강검사규칙",
+  "lawMeta": "[시행 2025. 3. 10.] [교육부령 제354호, 2025. 3. 10., 일부개정]",
+  "hwpFl": "149708795",
+  "pdfFl": "149708797",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18573793",
+  "lsiSeq": "291563",
+  "title": "[서식 2] 건강검진기관 지정서",
+  "law": "건강검진기본법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 30.] [보건복지부령 제1206호, 2026. 10. 30., 일부개정]",
+  "hwpFl": "171019281",
+  "pdfFl": "171019283",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18573791",
+  "lsiSeq": "291563",
+  "title": "[서식 1] 건강검진기관 지정신청서, 검진 인력ㆍ시설 및 장비 현황",
+  "law": "건강검진기본법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 30.] [보건복지부령 제1206호, 2026. 10. 30., 일부개정]",
+  "hwpFl": "171019265",
+  "pdfFl": "171019267",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18573797",
+  "lsiSeq": "291563",
+  "title": "[서식 3] 건강검진기관 지정취소 요청서",
+  "law": "건강검진기본법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 30.] [보건복지부령 제1206호, 2026. 10. 30., 일부개정]",
+  "hwpFl": "171019297",
+  "pdfFl": "171019299",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18573795",
+  "lsiSeq": "291563",
+  "title": "[서식 2의2] 건강검진기관 현황 등 변경신고서",
+  "law": "건강검진기본법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 30.] [보건복지부령 제1206호, 2026. 10. 30., 일부개정]",
+  "hwpFl": "171019287",
+  "pdfFl": "171019289",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18254755",
+  "lsiSeq": "287767",
+  "title": "[별표] 구조ㆍ구급대원의 정기건강검진 항목(제22조 관련)",
+  "law": "119구조ㆍ구급에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [행정안전부령 제628호, 2026. 7. 1., 타법개정]",
+  "hwpFl": "166445181",
+  "pdfFl": "166445183",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "17283035",
+  "lsiSeq": "271595",
+  "title": "[별표 2] 생식세포 기증자의 건강검진 항목(제23조제1항 관련)",
+  "law": "생명윤리 및 안전에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 12. 3.] [보건복지부령 제1115호, 2025. 6. 2., 일부개정]",
+  "hwpFl": "152528383",
+  "pdfFl": "152528385",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18190907",
+  "lsiSeq": "287021",
+  "title": "[서식 2] 장애인 건강검진 인력ㆍ시설 및 장비 현황",
+  "law": "장애인 건강권 및 의료접근성 보장에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 6. 12.] [보건복지부령 제1178호, 2026. 6. 12., 일부개정]",
+  "hwpFl": "164907777",
+  "pdfFl": "164907779",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18190913",
+  "lsiSeq": "287021",
+  "title": "[서식 5] 장애인 건강검진기관 시설 기준 적합성 확인서",
+  "law": "장애인 건강권 및 의료접근성 보장에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 6. 12.] [보건복지부령 제1178호, 2026. 6. 12., 일부개정]",
+  "hwpFl": "164907799",
+  "pdfFl": "164907801",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18190915",
+  "lsiSeq": "287021",
+  "title": "[서식 5의2] 장애인 건강검진기관 지정 기준 적용 완화 승인신청서",
+  "law": "장애인 건강권 및 의료접근성 보장에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 6. 12.] [보건복지부령 제1178호, 2026. 6. 12., 일부개정]",
+  "hwpFl": "164907805",
+  "pdfFl": "164907807",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18190917",
+  "lsiSeq": "287021",
+  "title": "[서식 6] 장애인 건강검진기관 지정 취소 요청서",
+  "law": "장애인 건강권 및 의료접근성 보장에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 6. 12.] [보건복지부령 제1178호, 2026. 6. 12., 일부개정]",
+  "hwpFl": "164907811",
+  "pdfFl": "164907813",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18190909",
+  "lsiSeq": "287021",
+  "title": "[서식 3] 장애인 건강검진기관 지정서",
+  "law": "장애인 건강권 및 의료접근성 보장에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 6. 12.] [보건복지부령 제1178호, 2026. 6. 12., 일부개정]",
+  "hwpFl": "164907785",
+  "pdfFl": "164907787",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18190905",
+  "lsiSeq": "287021",
+  "title": "[서식 1] 장애인 건강검진기관 지정신청서",
+  "law": "장애인 건강권 및 의료접근성 보장에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 6. 12.] [보건복지부령 제1178호, 2026. 6. 12., 일부개정]",
+  "hwpFl": "164907771",
+  "pdfFl": "164907773",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18190911",
+  "lsiSeq": "287021",
+  "title": "[서식 4] 장애인 건강검진기관 현황 등 변경신고서",
+  "law": "장애인 건강권 및 의료접근성 보장에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 6. 12.] [보건복지부령 제1178호, 2026. 6. 12., 일부개정]",
+  "hwpFl": "164907791",
+  "pdfFl": "164907793",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18190885",
+  "lsiSeq": "287021",
+  "title": "[별표 1] 장애인 건강검진기관의 지정 기준(제2조제1항 관련)",
+  "law": "장애인 건강권 및 의료접근성 보장에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 6. 12.] [보건복지부령 제1178호, 2026. 6. 12., 일부개정]",
+  "hwpFl": "164907641",
+  "pdfFl": "164907643",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "17898235",
+  "lsiSeq": "282379",
+  "title": "[서식 2] 도시철도채권 매입의무 일부면제자 기록부",
+  "law": "도시철도채권 매입사무 취급규칙",
+  "lawMeta": "[시행 2026. 1. 2.] [국토교통부령 제1553호, 2025. 12. 30., 타법개정]",
+  "hwpFl": "160103207",
+  "pdfFl": "160103209",
+  "queries": [
+   "의무기록"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%AC%B4%EA%B8%B0%EB%A1%9D"
+ },
+ {
+  "bylSeq": "18618345",
+  "lsiSeq": "292067",
+  "title": "[서식 2] 응급환자진료의뢰서",
+  "law": "응급의료에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 25.] [보건복지부령 제1214호, 2026. 11. 25., 일부개정]",
+  "hwpFl": "171745507",
+  "pdfFl": "171745509",
+  "queries": [
+   "진료의뢰"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EC%9D%98%EB%A2%B0"
+ }
+]

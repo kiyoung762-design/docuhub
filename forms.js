@@ -1,7 +1,7 @@
 // 서식왕 서식 색인 (자유 양식은 tools/build_forms.py 가 만든 forms/ 파일을 가리킵니다)
 // 마지막 링크 확인: 2026-12-14 KST
 window.DOCUHUB_VERIFIED = "2026-12-14";
-window.DOCUHUB_CATEGORIES = ["전체", "부동산·임대차", "세무·사업자", "인사·노무", "4대보험", "복지·사회서비스", "보건·의료", "교육·학교", "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권", "민원·증명", "환경·에너지", "농림·수산·식품", "교통·자동차·물류", "관세·무역", "특허·지식재산", "문화·관광·체육", "금융·은행", "민간·회사", "자유 양식"];
+window.DOCUHUB_CATEGORIES = ["전체", "부동산·임대차", "세무·사업자", "인사·노무", "4대보험", "복지·사회서비스", "보건·의료", "병원·진료", "교육·학교", "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권", "민원·증명", "환경·에너지", "농림·수산·식품", "교통·자동차·물류", "관세·무역", "특허·지식재산", "문화·관광·체육", "금융·은행", "보험금 청구", "민간·회사", "자유 양식"];
 window.DOCUHUB_FORMS = [
 {
  "id": "bid-apply",
@@ -2165,11 +2165,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498991"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498991",
+   "filename": "[ë³ì§ ì 5í¸ì2ìì] ì£¼í ìëì°¨ ê³ì½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498989"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498989",
+   "filename": "[ë³ì§ ì 5í¸ì2ìì] ì£¼í ìëì°¨ ê³ì½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2182,6 +2184,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "임대차 신고제로 보증금·월세 계약을 30일 안에 신고할 때 씁니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -2206,11 +2209,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161499005"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161499005",
+   "filename": "[ë³ì§ ì 5í¸ì4ìì] ì£¼í ìëì°¨ ê³ì½ ë³ê²½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161499003"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161499003",
+   "filename": "[ë³ì§ ì 5í¸ì4ìì] ì£¼í ìëì°¨ ê³ì½ ë³ê²½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2222,6 +2227,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -2246,11 +2252,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161499013"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161499013",
+   "filename": "[ë³ì§ ì 5í¸ì5ìì] ì£¼í ìëì°¨ ê³ì½ í´ì  ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161499011"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161499011",
+   "filename": "[ë³ì§ ì 5í¸ì5ìì] ì£¼í ìëì°¨ ê³ì½ í´ì  ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2262,6 +2270,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -2280,11 +2289,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498893"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498893",
+   "filename": "[ë³ì§ ì 1í¸ìì] ë¶ëì°ê±°ëê³ì½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498891"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498891",
+   "filename": "[ë³ì§ ì 1í¸ìì] ë¶ëì°ê±°ëê³ì½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2297,6 +2308,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "집·땅을 사고팔 때 30일 안에 거래 신고할 때 씁니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -2316,11 +2328,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498969"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498969",
+   "filename": "[ë³ì§ ì 3í¸ìì] ë¶ëì°ê±°ëê³ì½ ë³ê²½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498967"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498967",
+   "filename": "[ë³ì§ ì 3í¸ìì] ë¶ëì°ê±°ëê³ì½ ë³ê²½ ì ê³ ì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2332,6 +2346,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -2351,11 +2366,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498947"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498947",
+   "filename": "[ë³ì§ ì 1í¸ì3ìì] ì£¼íì·¨ëìê¸ ì¡°ë¬ ë° ìì£¼ê³íì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498945"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161498945",
+   "filename": "[ë³ì§ ì 1í¸ì3ìì] ì£¼íì·¨ëìê¸ ì¡°ë¬ ë° ìì£¼ê³íì(ë¶ëì° ê±°ëì ê³  ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2368,6 +2385,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "투기과열지구 등에서 집을 살 때 자금 출처를 함께 내는 서류입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -2389,11 +2407,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889805"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889805",
+   "filename": "[ë³ì§ ì 24í¸ìì] íì¤ìëì°¨ê³ì½ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889803"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889803",
+   "filename": "[ë³ì§ ì 24í¸ìì] íì¤ìëì°¨ê³ì½ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2406,6 +2426,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "등록임대사업자가 임대차계약을 맺을 때 쓰는 법정 표준 양식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -2427,11 +2448,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889779"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889779",
+   "filename": "[ë³ì§ ì 21í¸ìì] ìëì°¨ê³ì½[ì ê³ ì(ì ê³ ì¦ëªì)Â¸ë³ê²½ì ê³ ì(ë³ê²½ì ê³ ì¦ëªì)](ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889777"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889777",
+   "filename": "[ë³ì§ ì 21í¸ìì] ìëì°¨ê³ì½[ì ê³ ì(ì ê³ ì¦ëªì)Â¸ë³ê²½ì ê³ ì(ë³ê²½ì ê³ ì¦ëªì)](ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2443,6 +2466,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -2463,11 +2487,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889495"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889495",
+   "filename": "[ë³ì§ ì 1í¸ìì] ìëì¬ìì ë±ë¡ì ì²­ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889493"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889493",
+   "filename": "[ë³ì§ ì 1í¸ìì] ìëì¬ìì ë±ë¡ì ì²­ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2480,6 +2506,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "주택 임대사업자로 등록해 세제 혜택을 받을 때 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -2501,11 +2528,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889563"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889563",
+   "filename": "[ë³ì§ ì 4í¸ìì] ìëì¬ìì ë±ë¡ì¬í­ ë³ê²½ì ê³ ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889561"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889561",
+   "filename": "[ë³ì§ ì 4í¸ìì] ìëì¬ìì ë±ë¡ì¬í­ ë³ê²½ì ê³ ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2517,6 +2546,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -2539,11 +2569,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889613"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889613",
+   "filename": "[ë³ì§ ì 6í¸ì7ìì] ìëì¬ìì ë±ë¡(ì ë¶Â¸ ì¼ë¶)ë§ì ì ì²­ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889611"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889611",
+   "filename": "[ë³ì§ ì 6í¸ì7ìì] ìëì¬ìì ë±ë¡(ì ë¶Â¸ ì¼ë¶)ë§ì ì ì²­ì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2555,6 +2587,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -2576,11 +2609,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889821"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889821",
+   "filename": "[ë³ì§ ì 25í¸ìì] ìëë³´ì¦ê¸ ì¼ë¶ë³´ì¦ì ëí ìì°¨ì¸ ëìì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889819"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889819",
+   "filename": "[ë³ì§ ì 25í¸ìì] ìëë³´ì¦ê¸ ì¼ë¶ë³´ì¦ì ëí ìì°¨ì¸ ëìì(ë¯¼ê°ìëì£¼íì ê´í í¹ë³ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2592,6 +2627,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -2613,11 +2649,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162512719"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162512719",
+   "filename": "[ë³ì§ ì 95í¸ìì] ë¯¸ë©êµ­ì¸ ë± ì´ëì ì²­ì(ì£¼íìì°¨Â¸ ìê°ìì°¨)(êµ­ì¸ì§ìë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162512717"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162512717",
+   "filename": "[ë³ì§ ì 95í¸ìì] ë¯¸ë©êµ­ì¸ ë± ì´ëì ì²­ì(ì£¼íìì°¨Â¸ ìê°ìì°¨)(êµ­ì¸ì§ìë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2630,6 +2668,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "전세·상가 계약 전에 집주인 세금 체납을 확인할 때 씁니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -2652,11 +2691,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164835309"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164835309",
+   "filename": "[ë³ì§ ì 6í¸ìì] ìê°ê±´ë¬¼ ìëì°¨ íí©ì(ìê°ê±´ë¬¼ ìëì°¨ê³ì½ììì íì ì¼ì ë¶ì¬ ë° ìëì°¨ ì ë³´ì ê³µì ê´í ê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164835307"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164835307",
+   "filename": "[ë³ì§ ì 6í¸ìì] ìê°ê±´ë¬¼ ìëì°¨ íí©ì(ìê°ê±´ë¬¼ ìëì°¨ê³ì½ììì íì ì¼ì ë¶ì¬ ë° ìëì°¨ ì ë³´ì ê³µì ê´í ê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2668,6 +2709,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -2688,11 +2730,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201453"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201453",
+   "filename": "[ë³ì§ ì 16í¸ìì] ê±´ì¶ë¬¼ìì ì (ë³ê²½Â¸ ì ì ) ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201451"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201451",
+   "filename": "[ë³ì§ ì 16í¸ìì] ê±´ì¶ë¬¼ìì ì (ë³ê²½Â¸ ì ì ) ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2704,6 +2748,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -2724,11 +2769,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201447"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201447",
+   "filename": "[ë³ì§ ì 15í¸ìì] ê±´ì¶ë¬¼íì (ë³ê²½Â¸ ì ì ) ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201445"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201445",
+   "filename": "[ë³ì§ ì 15í¸ìì] ê±´ì¶ë¬¼íì (ë³ê²½Â¸ ì ì ) ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2740,6 +2787,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -2760,11 +2808,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201399"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201399",
+   "filename": "[ë³ì§ ì 9í¸ì3ìì] ê±´ì¶ë¬¼íí©ë ì´ëãë°ê¸ ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201397"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201397",
+   "filename": "[ë³ì§ ì 9í¸ì3ìì] ê±´ì¶ë¬¼íí©ë ì´ëãë°ê¸ ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2776,6 +2826,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -2794,11 +2845,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201495"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201495",
+   "filename": "[ë³ì§ ì 22í¸ìì] ê±´ì¶ë¬¼ë¶ì¡´ì¬ì¦ëª ë°ê¸ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201493"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155201493",
+   "filename": "[ë³ì§ ì 22í¸ìì] ê±´ì¶ë¬¼ë¶ì¡´ì¬ì¦ëª ë°ê¸ì ì²­ì(ê±´ì¶ë¬¼ëì¥ì ê¸°ì¬ ë° ê´ë¦¬ ë±ì ê´í ê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2810,6 +2863,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -2830,11 +2884,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443773"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443773",
+   "filename": "[ë³ì§ ì 23í¸ìì] [ì´ìãë°°ë¹ìë ìì²ì§ìììì¦Â¸ ì´ìãë°°ë¹ìë ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ ê±°ì£¼ìì ì¬ììë ì§ê¸ëªì¸ì(ë°íì ë³´ê³ ì©)Â¸ [ì¬ììë ìì²ì§ìììì¦(ì°ë§ì ì°ì©)Â¸ ì¬ììë ì§ê¸ëªì¸ì(ì°ë§ì ì°ì©)(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ ê±°ì£¼ìì ê¸°íìë ì§ê¸ëªì¸ì(ë°íì ë³´ê³ ì©)Â¸ ë¹ê±°ì£¼ìì ì¬ìÂ·ì ë°ë± ìëÂ·ì¬ì©ë£Â·ì¸ì ì©ì­Â·ê¸°íìë ì§ê¸ëªì¸ì(ë°íìë³´ê³ ì©)Â¸ [ì¢êµì¸ìë ìì²ì§ìììì¦(ì°.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443771"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443771",
+   "filename": "[ë³ì§ ì 23í¸ìì] [ì´ìãë°°ë¹ìë ìì²ì§ìììì¦Â¸ ì´ìãë°°ë¹ìë ì§ê¸ëªì¸ì(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ ê±°ì£¼ìì ì¬ììë ì§ê¸ëªì¸ì(ë°íì ë³´ê³ ì©)Â¸ [ì¬ììë ìì²ì§ìììì¦(ì°ë§ì ì°ì©)Â¸ ì¬ììë ì§ê¸ëªì¸ì(ì°ë§ì ì°ì©)(ìëì ë³´ê´ì©Â¸ ë°íì ë³´ê´ì©Â¸ ë°íì ë³´ê³ ì©)]Â¸ ê±°ì£¼ìì ê¸°íìë ì§ê¸ëªì¸ì(ë°íì ë³´ê³ ì©)Â¸ ë¹ê±°ì£¼ìì ì¬ìÂ·ì ë°ë± ìëÂ·ì¬ì©ë£Â·ì¸ì ì©ì­Â·ê¸°íìë ì§ê¸ëªì¸ì(ë°íìë³´ê³ ì©)Â¸ [ì¢êµì¸ìë ìì²ì§ìììì¦(ì°.hwp"
   },
   {
    "type": "xlsx",
@@ -2846,6 +2902,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -2867,11 +2924,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443953"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443953",
+   "filename": "[ë³ì§ ì 25í¸ìì] ìëìë³ ê·¼ë¡ìë ìì²ì§ìë¶Â¸ ìëìë³ ì¬ììë ìì²ì§ìë¶Â¸ ìëìë³ ì°ê¸ìë ìì²ì§ìë¶Â¸ ìëìë³ ì¢êµì¸ìë ìì²ì§ìë¶(ìëì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443951"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443951",
+   "filename": "[ë³ì§ ì 25í¸ìì] ìëìë³ ê·¼ë¡ìë ìì²ì§ìë¶Â¸ ìëìë³ ì¬ììë ìì²ì§ìë¶Â¸ ìëìë³ ì°ê¸ìë ìì²ì§ìë¶Â¸ ìëìë³ ì¢êµì¸ìë ìì²ì§ìë¶(ìëì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2884,6 +2943,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "직원별 원천징수 내역을 사업장에서 기록해 두는 장부입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -2903,11 +2963,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444381"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444381",
+   "filename": "[ë³ì§ ì 40í¸ìì] ì¢í©ìëì¸ãëì´ì´í¹ë³ì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ìÂ¸ ì¢í©ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ì (ë¨ì¼ìë-ë¨ìê²½ë¹ì¨ì ì©ëììì©)(ì°ê¸ãê¸°íìë í¨ê» ìë ê²½ì° í¬í¨)Â¸ ì¢í©ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ì(ë¨ì¼ìë-ì¢êµì¸ìëìì©)Â¸ ì¢í©ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ì(ë¶ë¦¬ê³¼ì¸ ìëìì©)(ìëì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444379"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444379",
+   "filename": "[ë³ì§ ì 40í¸ìì] ì¢í©ìëì¸ãëì´ì´í¹ë³ì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ìÂ¸ ì¢í©ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ì (ë¨ì¼ìë-ë¨ìê²½ë¹ì¨ì ì©ëììì©)(ì°ê¸ãê¸°íìë í¨ê» ìë ê²½ì° í¬í¨)Â¸ ì¢í©ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ì(ë¨ì¼ìë-ì¢êµì¸ìëìì©)Â¸ ì¢í©ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ë©ë¶ê³ì°ì(ë¶ë¦¬ê³¼ì¸ ìëìì©)(ìëì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2920,6 +2982,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "매년 5월 종합소득세 신고할 때 쓰는 주 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -2940,11 +3003,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444299"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444299",
+   "filename": "[ë³ì§ ì 37í¸ìì] ìëãì¸ì¡ ê³µì ì ê³ ì/ê·¼ë¡ìëì ìëãì¸ì¡ ê³µì ì ê³ ì(ìëì ëí ì°ë§ì ì°ì©)Â¸ ìëãì¸ì¡ ê³µì ì ê³ ì(ì¢êµì¸ìëì ëí ì°ë§ì ì°ì©)(ìëì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444297"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444297",
+   "filename": "[ë³ì§ ì 37í¸ìì] ìëãì¸ì¡ ê³µì ì ê³ ì/ê·¼ë¡ìëì ìëãì¸ì¡ ê³µì ì ê³ ì(ìëì ëí ì°ë§ì ì°ì©)Â¸ ìëãì¸ì¡ ê³µì ì ê³ ì(ì¢êµì¸ìëì ëí ì°ë§ì ì°ì©)(ìëì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2957,6 +3022,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "직원이 연말정산 때 회사에 내는 공제 신고서입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -2978,11 +3044,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444483"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444483",
+   "filename": "[ë³ì§ ì 40í¸ì2ìì] í´ì§ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ì ì°ê³ì°ì(ìëì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444481"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444481",
+   "filename": "[ë³ì§ ì 40í¸ì2ìì] í´ì§ìëì¸ ê³¼ì¸íì¤íì ì ê³  ë° ì ì°ê³ì°ì(ìëì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -2994,6 +3062,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -3013,11 +3082,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443921"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443921",
+   "filename": "[ë³ì§ ì 24í¸ì4ìì] ê°ì´ì§ê¸ëªì¸ì(ê·¼ë¡ìë)(ì§ê¸ì ë³´ê´ì©Â¸ì§ê¸ì ì ì¶ì©)Â¸ ê°ì´ì§ê¸ëªì¸ì(ê±°ì£¼ìì ì¬ììë)(ì§ê¸ì ë³´ê´ì©Â¸ì§ê¸ì ì ì¶ì©)Â¸ ê°ì´ì§ê¸ëªì¸ì(ê±°ì£¼ìì ê¸°íìë)(ì§ê¸ì ë³´ê´ì©Â¸ì§ê¸ì ì ì¶ì©)(ìëì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443919"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164443919",
+   "filename": "[ë³ì§ ì 24í¸ì4ìì] ê°ì´ì§ê¸ëªì¸ì(ê·¼ë¡ìë)(ì§ê¸ì ë³´ê´ì©Â¸ì§ê¸ì ì ì¶ì©)Â¸ ê°ì´ì§ê¸ëªì¸ì(ê±°ì£¼ìì ì¬ììë)(ì§ê¸ì ë³´ê´ì©Â¸ì§ê¸ì ì ì¶ì©)Â¸ ê°ì´ì§ê¸ëªì¸ì(ê±°ì£¼ìì ê¸°íìë)(ì§ê¸ì ë³´ê´ì©Â¸ì§ê¸ì ì ì¶ì©)(ìëì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3029,6 +3100,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -3046,11 +3118,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444637"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444637",
+   "filename": "[ë³ì§ ì 45í¸ì2ìì] ê¸°ë¶ê¸ììì¦(ìëì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444635"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164444635",
+   "filename": "[ë³ì§ ì 45í¸ì2ìì] ê¸°ë¶ê¸ììì¦(ìëì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3063,6 +3137,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "기부금을 받은 단체가 기부자에게 발급하는 영수증 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -3082,11 +3157,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619955"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619955",
+   "filename": "[ë³ì§ ì 38í¸ìì] ë§¤ì¶ì²ë³ ì¸ê¸ê³ì°ìí©ê³í(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619953"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619953",
+   "filename": "[ë³ì§ ì 38í¸ìì] ë§¤ì¶ì²ë³ ì¸ê¸ê³ì°ìí©ê³í(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3099,6 +3176,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "부가세 신고 때 매출 세금계산서를 모아 적는 표입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3118,11 +3196,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619965"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619965",
+   "filename": "[ë³ì§ ì 39í¸ìì] ë§¤ìì²ë³ ì¸ê¸ê³ì°ìí©ê³í(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619963"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619963",
+   "filename": "[ë³ì§ ì 39í¸ìì] ë§¤ìì²ë³ ì¸ê¸ê³ì°ìí©ê³í(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3135,6 +3215,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "부가세 신고 때 매입 세금계산서를 모아 적는 표입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3156,11 +3237,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162620005"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162620005",
+   "filename": "[ë³ì§ ì 44í¸ìì] ê°ì´ê³¼ì¸ì ë¶ê°ê°ì¹ì¸ (ìì ì ê³ ìÂ¸ ì ê³ ìÂ¸ ê¸°ííê³¼ì¸íì¤ì ê³ ì)(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162620003"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162620003",
+   "filename": "[ë³ì§ ì 44í¸ìì] ê°ì´ê³¼ì¸ì ë¶ê°ê°ì¹ì¸ (ìì ì ê³ ìÂ¸ ì ê³ ìÂ¸ ê¸°ííê³¼ì¸íì¤ì ê³ ì)(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3172,6 +3255,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3191,11 +3275,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619753"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619753",
+   "filename": "[ë³ì§ ì 14í¸ì5ìì] ìì ììì¸ê¸ê³ì°ì ë°ê¸ì ì²­ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619751"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619751",
+   "filename": "[ë³ì§ ì 14í¸ì5ìì] ìì ììì¸ê¸ê³ì°ì ë°ê¸ì ì²­ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3207,6 +3293,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -3227,11 +3314,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619731"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619731",
+   "filename": "[ë³ì§ ì 14í¸ì2ìì] ê±°ëì¬ì¤ íì¸ì ì²­ì(ë§¤ììë°íì¸ê¸ê³ì°ì ë°ê¸ì©)(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619729"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619729",
+   "filename": "[ë³ì§ ì 14í¸ì2ìì] ê±°ëì¬ì¤ íì¸ì ì²­ì(ë§¤ììë°íì¸ê¸ê³ì°ì ë°ê¸ì©)(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3244,6 +3333,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "거래처가 세금계산서를 안 끊어 줄 때 매입자가 발행하기 위해 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3261,11 +3351,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619841"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619841",
+   "filename": "[ë³ì§ ì 25í¸ìì] ë¶ëì°ìëê³µê¸ê°ì¡ëªì¸ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619839"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162619839",
+   "filename": "[ë³ì§ ì 25í¸ìì] ë¶ëì°ìëê³µê¸ê°ì¡ëªì¸ì(ë¶ê°ê°ì¹ì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3278,6 +3370,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건물 임대료를 받는 사업자가 부가세 신고 때 함께 내는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3297,11 +3390,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168517235"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168517235",
+   "filename": "[ë³ì§ ì 1í¸ìì] ë²ì¸ì¸ ê³¼ì¸íì¤ ë° ì¸ì¡ì ê³ ì(ë²ì¸ì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168517233"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168517233",
+   "filename": "[ë³ì§ ì 1í¸ìì] ë²ì¸ì¸ ê³¼ì¸íì¤ ë° ì¸ì¡ì ê³ ì(ë²ì¸ì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3313,6 +3408,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3332,11 +3428,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168518425"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168518425",
+   "filename": "[ë³ì§ ì 73í¸ìì] ë²ì¸ì¤ë¦½ì ê³  ë° ì¬ììë±ë¡ì ì²­ìÂ¸ êµ­ë´ì¬ìì¥ì¤ì¹ì ê³ ì(ì¸êµ­ë²ì¸)(ë²ì¸ì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168518423"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168518423",
+   "filename": "[ë³ì§ ì 73í¸ìì] ë²ì¸ì¤ë¦½ì ê³  ë° ì¬ììë±ë¡ì ì²­ìÂ¸ êµ­ë´ì¬ìì¥ì¤ì¹ì ê³ ì(ì¸êµ­ë²ì¸)(ë²ì¸ì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3349,6 +3447,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "법인을 새로 만들고 사업자등록까지 한 번에 할 때 씁니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3368,11 +3467,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168517971"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168517971",
+   "filename": "[ë³ì§ ì 58í¸ìì] ë²ì¸ì¸ ì¤ê°ìë© ì ê³ ë©ë¶ê³ì°ì(ë²ì¸ì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168517969"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168517969",
+   "filename": "[ë³ì§ ì 58í¸ìì] ë²ì¸ì¸ ì¤ê°ìë© ì ê³ ë©ë¶ê³ì°ì(ë²ì¸ì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3384,6 +3485,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3403,11 +3505,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162625975"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162625975",
+   "filename": "[ë³ì§ ì 9í¸ìì] ììì¸ê³¼ì¸íì¤ì ê³  ë° ìì§ë©ë¶ê³ì°ìÂ¸ ììì¸ê³¼ì¸ê°ì¡ê³ì°ëªì¸ìÂ¸ ììì¸ë³ ììì¬ì° ë° íê°ëªì¸ìÂ¸ ì±ë¬´ãê³µê³¼ê¸ãì¥ë¡ë¹ì© ë° ììê³µì ëªì¸ìÂ¸ ë°°ì°ì ììê³µì  ëªì¸ìÂ¸ ììê°ìì  1(2)ë ì´ë´ ì²ë¶ì¬ì°ãì±ë¬´ë¶ë´ë´ì­ ë° ì¬ì©ì²ìëªëªì¸ì (ê°)Â¸ ììê°ìì  1(2)ë ì´ë´ ì²ë¶ì¬ì°ãì±ë¬´ë¶ë´ë´ì­ ë° ì¬ì©ì²ìëªëªì¸ì (ì)Â¸ ìë¦¬ë²ì¸ ììì¸ ë©´ì  ë° ë©ë¶ ëªì¸ìÂ¸ ê°ì(ìë)ììê³µì  ì¬íê´ë¦¬ì¶ì§ì¬ì  ì ê³  ë° ìì§ë©ë¶ ê³ì°ìÂ¸ ê°ììì ë©ë¶ì ì.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162625973"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162625973",
+   "filename": "[ë³ì§ ì 9í¸ìì] ììì¸ê³¼ì¸íì¤ì ê³  ë° ìì§ë©ë¶ê³ì°ìÂ¸ ììì¸ê³¼ì¸ê°ì¡ê³ì°ëªì¸ìÂ¸ ììì¸ë³ ììì¬ì° ë° íê°ëªì¸ìÂ¸ ì±ë¬´ãê³µê³¼ê¸ãì¥ë¡ë¹ì© ë° ììê³µì ëªì¸ìÂ¸ ë°°ì°ì ììê³µì  ëªì¸ìÂ¸ ììê°ìì  1(2)ë ì´ë´ ì²ë¶ì¬ì°ãì±ë¬´ë¶ë´ë´ì­ ë° ì¬ì©ì²ìëªëªì¸ì (ê°)Â¸ ììê°ìì  1(2)ë ì´ë´ ì²ë¶ì¬ì°ãì±ë¬´ë¶ë´ë´ì­ ë° ì¬ì©ì²ìëªëªì¸ì (ì)Â¸ ìë¦¬ë²ì¸ ììì¸ ë©´ì  ë° ë©ë¶ ëªì¸ìÂ¸ ê°ì(ìë)ììê³µì  ì¬íê´ë¦¬ì¶ì§ì¬ì  ì ê³  ë° ìì§ë©ë¶ ê³ì°ìÂ¸ ê°ììì ë©ë¶ì ì.hwp"
   },
   {
    "type": "xlsx",
@@ -3419,6 +3523,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -3438,11 +3543,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162626013"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162626013",
+   "filename": "[ë³ì§ ì 10í¸ìì] ì¦ì¬ì¸ê³¼ì¸íì¤ì ê³  ë° ìì§ë©ë¶ê³ì°ì(ê¸°ë³¸ì¸ì¨ ì ì© ì¦ì¬ì¬ì° ì ê³ ì©)Â¸ ì¦ì¬ì¬ì° ë° íê°ëªì¸ìÂ¸ ê°ìì¹ê³ ì¦ì¬ì¸ ë©ë¶ì ì ì¦ì¬ì¬ì°íê° ë° ë©ë¶ì ì ì¸ì¡ ê³ì°ëªì¸ìÂ¸ í¼ì¸ ë° ì¶ì° ì¦ì¬ì¬ì° ê³µì  ëªì¸ìÂ¸ í¼ì¸ ì¦ì¬ì¬ì° ê³µì  ì¶ì§ì¬ì  ì ê³  ë° ìì§ë©ë¶ ê³ì°ìÂ¸ ìíãê³¨ëí ë± ì¦ì¬ì¬ì° ëªì¸ìÂ¸ ê³µìµë²ì¸ ë± ê´ë ¨ ê°ì°ì¸ ëªì¸ì(ììì¸ ë° ì¦ì¬ì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162626011"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162626011",
+   "filename": "[ë³ì§ ì 10í¸ìì] ì¦ì¬ì¸ê³¼ì¸íì¤ì ê³  ë° ìì§ë©ë¶ê³ì°ì(ê¸°ë³¸ì¸ì¨ ì ì© ì¦ì¬ì¬ì° ì ê³ ì©)Â¸ ì¦ì¬ì¬ì° ë° íê°ëªì¸ìÂ¸ ê°ìì¹ê³ ì¦ì¬ì¸ ë©ë¶ì ì ì¦ì¬ì¬ì°íê° ë° ë©ë¶ì ì ì¸ì¡ ê³ì°ëªì¸ìÂ¸ í¼ì¸ ë° ì¶ì° ì¦ì¬ì¬ì° ê³µì  ëªì¸ìÂ¸ í¼ì¸ ì¦ì¬ì¬ì° ê³µì  ì¶ì§ì¬ì  ì ê³  ë° ìì§ë©ë¶ ê³ì°ìÂ¸ ìíãê³¨ëí ë± ì¦ì¬ì¬ì° ëªì¸ìÂ¸ ê³µìµë²ì¸ ë± ê´ë ¨ ê°ì°ì¸ ëªì¸ì(ììì¸ ë° ì¦ì¬ì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3454,6 +3561,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -3474,11 +3582,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162626135"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162626135",
+   "filename": "[ë³ì§ ì 11í¸ìì] ììì¸(ì¦ì¬ì¸) ì°ë¶ì°ë©íê°(ë³ê²½Â¸ ì² í) ì ì²­ìÂ¸ ì°ë¶ì°ë©ì¸ì¡ ê³ì°ëªì¸(ììì¸ ë° ì¦ì¬ì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162626133"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162626133",
+   "filename": "[ë³ì§ ì 11í¸ìì] ììì¸(ì¦ì¬ì¸) ì°ë¶ì°ë©íê°(ë³ê²½Â¸ ì² í) ì ì²­ìÂ¸ ì°ë¶ì°ë©ì¸ì¡ ê³ì°ëªì¸(ììì¸ ë° ì¦ì¬ì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3491,6 +3601,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "세금을 여러 해에 나눠 낼 수 있게 해 달라고 신청할 때 씁니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3512,11 +3623,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782047"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782047",
+   "filename": "[ë³ì§ ì 16í¸ì2ìì] ê³¼ì¸íì¤ ë° ì¸ì¡ì ê²°ì (ê²½ì )ì²­êµ¬ì[ãêµ­ì¸ê¸°ë³¸ë²ã ì 45ì¡°ì2 ëë ãìëì¸ë²ã ì 118ì¡°ì15ì ë°ë¥¸ ê²°ì (ê²½ì ) ì²­êµ¬]Â¸ ê³¼ì¸íì¤ ë° ì¸ì¡ì ê²½ì ì²­êµ¬ì(ãêµ­ì ì¡°ì¸ì¡°ì ì ê´í ë²ë¥ ã ì 6ì¡°ì ë°ë¥¸ ê²½ì ì²­êµ¬)(êµ­ì¸ê¸°ë³¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782045"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782045",
+   "filename": "[ë³ì§ ì 16í¸ì2ìì] ê³¼ì¸íì¤ ë° ì¸ì¡ì ê²°ì (ê²½ì )ì²­êµ¬ì[ãêµ­ì¸ê¸°ë³¸ë²ã ì 45ì¡°ì2 ëë ãìëì¸ë²ã ì 118ì¡°ì15ì ë°ë¥¸ ê²°ì (ê²½ì ) ì²­êµ¬]Â¸ ê³¼ì¸íì¤ ë° ì¸ì¡ì ê²½ì ì²­êµ¬ì(ãêµ­ì ì¡°ì¸ì¡°ì ì ê´í ë²ë¥ ã ì 6ì¡°ì ë°ë¥¸ ê²½ì ì²­êµ¬)(êµ­ì¸ê¸°ë³¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3529,6 +3642,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "세금이 과하게 나왔을 때 돌려 달라고 청구하는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3546,11 +3660,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782083"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782083",
+   "filename": "[ë³ì§ ì 20í¸ìì] êµ­ì¸íê¸ê¸ì ì²­ì(êµ­ì¸ê¸°ë³¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782081"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782081",
+   "filename": "[ë³ì§ ì 20í¸ìì] êµ­ì¸íê¸ê¸ì ì²­ì(êµ­ì¸ê¸°ë³¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3562,6 +3678,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3579,11 +3696,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782501"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782501",
+   "filename": "[ë³ì§ ì 56í¸ì4ìì] ê³¼ì¸ì ì ë¶ì¬ì¬ì²­êµ¬ì(êµ­ì¸ì²­ì©)(êµ­ì¸ê¸°ë³¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782499"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162782499",
+   "filename": "[ë³ì§ ì 56í¸ì4ìì] ê³¼ì¸ì ì ë¶ì¬ì¬ì²­êµ¬ì(êµ­ì¸ì²­ì©)(êµ­ì¸ê¸°ë³¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3596,6 +3715,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "세무조사 결과에 이의가 있을 때 과세 전에 다투는 절차 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -3617,11 +3737,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164920471"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164920471",
+   "filename": "[ë³ì§ ì 3í¸ìì] ì·¨ëì¸(ê¸°í ë´Â¸ ê¸°í í)ì ê³ ìÂ¸ ì£¼í (ë¬´ìÂ¸ ì ìê±°ë) ì·¨ë ìì¸ ëªì¸ì(ì§ë°©ì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164920469"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164920469",
+   "filename": "[ë³ì§ ì 3í¸ìì] ì·¨ëì¸(ê¸°í ë´Â¸ ê¸°í í)ì ê³ ìÂ¸ ì£¼í (ë¬´ìÂ¸ ì ìê±°ë) ì·¨ë ìì¸ ëªì¸ì(ì§ë°©ì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3634,6 +3756,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "집·차를 사고 60일 안에 취득세를 신고할 때 씁니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3654,11 +3777,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164920535"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164920535",
+   "filename": "[ë³ì§ ì 9í¸ìì] ë±ë¡ì ëí ë±ë¡ë©´íì¸ ì ê³ ì(ê¸°í ë´ ì ê³ Â¸ ê¸°í í ì ê³ )(ì§ë°©ì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164920533"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164920533",
+   "filename": "[ë³ì§ ì 9í¸ìì] ë±ë¡ì ëí ë±ë¡ë©´íì¸ ì ê³ ì(ê¸°í ë´ ì ê³ Â¸ ê¸°í í ì ê³ )(ì§ë°©ì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3670,6 +3795,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3690,11 +3816,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164921457"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164921457",
+   "filename": "[ë³ì§ ì 63í¸ì5ìì] ì£¼í ì¬ì°ì¸ ë©ë¶ì ì ì ì²­ì(ì§ë°©ì¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164921455"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164921455",
+   "filename": "[ë³ì§ ì 63í¸ì5ìì] ì£¼í ì¬ì°ì¸ ë©ë¶ì ì ì ì²­ì(ì§ë°©ì¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3706,6 +3834,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3725,11 +3854,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924085"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924085",
+   "filename": "[ë³ì§ ì 22í¸ìì] ì§ë°©ì¸ íê¸ì²­êµ¬ìÂ¸ ì§ë°©ì¸íê¸ê¸ ì§ê¸ì²­êµ¬ì(ì§ë°©ì¸ê¸°ë³¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924083"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924083",
+   "filename": "[ë³ì§ ì 22í¸ìì] ì§ë°©ì¸ íê¸ì²­êµ¬ìÂ¸ ì§ë°©ì¸íê¸ê¸ ì§ê¸ì²­êµ¬ì(ì§ë°©ì¸ê¸°ë³¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3741,6 +3872,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3762,11 +3894,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169922521"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169922521",
+   "filename": "[ë³ì§ ì 20í¸ìì] ì·¨ëì¸(ë±ë¡ë©´íì¸) ë©ë¶íì¸ì(ì§ë°©ì¸ì§ìë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169922519"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169922519",
+   "filename": "[ë³ì§ ì 20í¸ìì] ì·¨ëì¸(ë±ë¡ë©´íì¸) ë©ë¶íì¸ì(ì§ë°©ì¸ì§ìë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3778,6 +3912,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -3797,11 +3932,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824501"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824501",
+   "filename": "[ë³ì§ ì 64í¸ì2ìì] ê·ì ê·¼ë¡ì¥ë ¤ê¸ãìëì¥ë ¤ê¸(ì ê¸°Â¸ ê¸°í í) ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824499"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824499",
+   "filename": "[ë³ì§ ì 64í¸ì2ìì] ê·ì ê·¼ë¡ì¥ë ¤ê¸ãìëì¥ë ¤ê¸(ì ê¸°Â¸ ê¸°í í) ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3814,6 +3951,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "일하는 저소득 가구가 장려금을 받기 위해 신청하는 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -3834,11 +3972,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168823235"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168823235",
+   "filename": "[ë³ì§ ì 11í¸ìì] ì¤ìê¸°ì ì·¨ìì ìëì¸ ê°ë©´ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168823233"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168823233",
+   "filename": "[ë³ì§ ì 11í¸ìì] ì¤ìê¸°ì ì·¨ìì ìëì¸ ê°ë©´ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3851,6 +3991,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "중소기업에 취업한 청년·경력단절자 등이 감면을 받을 때 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3873,11 +4014,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824933"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824933",
+   "filename": "[ë³ì§ ì 69í¸ì10ìì] ìê·ëª¨ ê°ì¸ì¬ìì ë¶ê°ê°ì¹ì¸ ê°ë©´ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824931"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824931",
+   "filename": "[ë³ì§ ì 69í¸ì10ìì] ìê·ëª¨ ê°ì¸ì¬ìì ë¶ê°ê°ì¹ì¸ ê°ë©´ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3889,6 +4032,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -3910,11 +4054,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824099"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824099",
+   "filename": "[ë³ì§ ì 60í¸ì16ìì] ìíì£¼í ìëì¬ììì ëí ì¸ì¡ê°ë©´ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824097"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168824097",
+   "filename": "[ë³ì§ ì 60í¸ì16ìì] ìíì£¼í ìëì¬ììì ëí ì¸ì¡ê°ë©´ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3926,6 +4072,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3945,11 +4092,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168823911"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168823911",
+   "filename": "[ë³ì§ ì 56í¸ìì] ìëìëì¸ ë¶í ë©ë¶ ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168823909"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168823909",
+   "filename": "[ë³ì§ ì 56í¸ìì] ìëìëì¸ ë¶í ë©ë¶ ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3961,6 +4110,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -3979,11 +4129,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168825161"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168825161",
+   "filename": "[ë³ì§ ì 74í¸ì6ìì] ì ì©ì¹´ëë±ìëê³µì ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168825159"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168825159",
+   "filename": "[ë³ì§ ì 74í¸ì6ìì] ì ì©ì¹´ëë±ìëê³µì ì ì²­ì(ì¡°ì¸í¹ë¡ì íë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -3995,6 +4147,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -4016,11 +4169,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152583453"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152583453",
+   "filename": "[ë³ì§ ì 6í¸ìì] íì¤ê·¼ë¡ê³ì½ì(Standard Labor Contract)(ì¸êµ­ì¸ê·¼ë¡ìì ê³ ì© ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152583451"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152583451",
+   "filename": "[ë³ì§ ì 6í¸ìì] íì¤ê·¼ë¡ê³ì½ì(Standard Labor Contract)(ì¸êµ­ì¸ê·¼ë¡ìì ê³ ì© ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4033,6 +4188,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "외국인 근로자를 고용할 때 쓰는 고용노동부 표준 양식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4054,11 +4210,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351647"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351647",
+   "filename": "[ë³ì§ ì 19í¸ìì] ê·¼ë¡ê³ì½ í´ì§ì(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351645"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351645",
+   "filename": "[ë³ì§ ì 19í¸ìì] ê·¼ë¡ê³ì½ í´ì§ì(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4070,6 +4228,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -4092,11 +4251,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351531"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351531",
+   "filename": "[ë³ì§ ì 2í¸ìì] ê²½ìì ì´ì ì ìí í´ê³ ê³í ì ê³ ì(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351529"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351529",
+   "filename": "[ë³ì§ ì 2í¸ìì] ê²½ìì ì´ì ì ìí í´ê³ ê³í ì ê³ ì(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4109,6 +4270,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "정리해고를 하려면 노동청에 미리 신고할 때 쓰는 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -4129,11 +4291,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351539"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351539",
+   "filename": "[ë³ì§ ì 3í¸ìì] ë¶ë¹í´ê³ ë±ì êµ¬ì  ì ì²­ì(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351537"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172351537",
+   "filename": "[ë³ì§ ì 3í¸ìì] ë¶ë¹í´ê³ ë±ì êµ¬ì  ì ì²­ì(ê·¼ë¡ê¸°ì¤ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4146,6 +4310,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "부당하게 해고됐을 때 노동위원회에 구제를 신청하는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4166,11 +4331,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=117038145"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=117038145",
+   "filename": "[ë³ì§ ì 1í¸ìì] (íì ê¸ì¬íÂ¸ íì ê¸°ì¬íÂ¸ í¼í©í) í´ì§ì°ê¸ê·ì½ ì ê³ ì(ê·¼ë¡ìí´ì§ê¸ì¬ ë³´ì¥ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=117038143"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=117038143",
+   "filename": "[ë³ì§ ì 1í¸ìì] (íì ê¸ì¬íÂ¸ íì ê¸°ì¬íÂ¸ í¼í©í) í´ì§ì°ê¸ê·ì½ ì ê³ ì(ê·¼ë¡ìí´ì§ê¸ì¬ ë³´ì¥ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4183,6 +4350,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "직원 퇴직연금 제도를 도입할 때 관할청에 신고하는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4203,11 +4371,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=117038193"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=117038193",
+   "filename": "[ë³ì§ ì 2í¸ìì] (íì ê¸ì¬íÂ¸ íì ê¸°ì¬íÂ¸ í¼í©í) í´ì§ì°ê¸ì ë íì§ì ê³ ì(ê·¼ë¡ìí´ì§ê¸ì¬ ë³´ì¥ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=117038191"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=117038191",
+   "filename": "[ë³ì§ ì 2í¸ìì] (íì ê¸ì¬íÂ¸ íì ê¸°ì¬íÂ¸ í¼í©í) í´ì§ì°ê¸ì ë íì§ì ê³ ì(ê·¼ë¡ìí´ì§ê¸ì¬ ë³´ì¥ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4219,6 +4389,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4239,11 +4410,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162122931"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162122931",
+   "filename": "[ë³ì§ ì 1í¸ìì] ë¸ëì¡°í©(ì¤ë¦½Â¸ ì¤ë¦½ì ê³ ì¬í­ ë³ê²½)ì ê³ ì(ë¸ëì¡°í© ë° ë¸ëê´ê³ì¡°ì ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162122929"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162122929",
+   "filename": "[ë³ì§ ì 1í¸ìì] ë¸ëì¡°í©(ì¤ë¦½Â¸ ì¤ë¦½ì ê³ ì¬í­ ë³ê²½)ì ê³ ì(ë¸ëì¡°í© ë° ë¸ëê´ê³ì¡°ì ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4255,6 +4428,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4272,11 +4446,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123069"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123069",
+   "filename": "[ë³ì§ ì 8í¸ìì] ë¨ì²´íì½ì ê³ ì(ë¸ëì¡°í© ë° ë¸ëê´ê³ì¡°ì ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123067"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123067",
+   "filename": "[ë³ì§ ì 8í¸ìì] ë¨ì²´íì½ì ê³ ì(ë¸ëì¡°í© ë° ë¸ëê´ê³ì¡°ì ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4288,6 +4464,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4305,11 +4482,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123091"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123091",
+   "filename": "[ë³ì§ ì 10í¸ìì] ë¸ëììì¡°ì ì ì²­ì(ë¸ëì¡°í© ë° ë¸ëê´ê³ì¡°ì ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123089"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123089",
+   "filename": "[ë³ì§ ì 10í¸ìì] ë¸ëììì¡°ì ì ì²­ì(ë¸ëì¡°í© ë° ë¸ëê´ê³ì¡°ì ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4321,6 +4500,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4339,11 +4519,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172346921"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172346921",
+   "filename": "[ë³ì§ ì 3í¸ì2ìì] ê°ì´ëì§ê¸ê¸ ì§ê¸ì²­êµ¬ì(ìê¸ì±ê¶ë³´ì¥ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172346919"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172346919",
+   "filename": "[ë³ì§ ì 3í¸ì2ìì] ê°ì´ëì§ê¸ê¸ ì§ê¸ì²­êµ¬ì(ìê¸ì±ê¶ë³´ì¥ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4356,6 +4538,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "회사가 임금을 못 주고 문을 닫았을 때 근로자가 대신 받는 청구서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4390,6 +4573,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "직원별 임금을 적어 두는 법정 장부입니다. 3년간 보관해야 합니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4425,6 +4609,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건설 일용직 근로자가 직종별 근무 이력을 증명받을 때 씁니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -4464,6 +4649,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건설현장 일용근로자를 퇴직공제에 가입시킬 때 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4483,11 +4669,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166730957"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166730957",
+   "filename": "[ë³ì§ ì 2í¸ìì] êµ­ë¯¼ì°ê¸ ë¹ì°ì ì©ì¬ìì¥ í´ë¹ì ê³ ìÂ¸ ê±´ê°ë³´í ì¬ìì¥(ê¸°ê´) ì ì©ì ê³ ìÂ¸ ê³ ì©ë³´í(ë³´íê´ê³ ì±ë¦½ì ê³ ìÂ¸ ë³´íê°ìì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))Â¸ ì°ì¬ë³´í(ë³´íê´ê³ ì±ë¦½ì ê³ ìÂ¸ ë³´íê°ìì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166730955"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166730955",
+   "filename": "[ë³ì§ ì 2í¸ìì] êµ­ë¯¼ì°ê¸ ë¹ì°ì ì©ì¬ìì¥ í´ë¹ì ê³ ìÂ¸ ê±´ê°ë³´í ì¬ìì¥(ê¸°ê´) ì ì©ì ê³ ìÂ¸ ê³ ì©ë³´í(ë³´íê´ê³ ì±ë¦½ì ê³ ìÂ¸ ë³´íê°ìì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))Â¸ ì°ì¬ë³´í(ë³´íê´ê³ ì±ë¦½ì ê³ ìÂ¸ ë³´íê°ìì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4500,6 +4688,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "직원을 처음 채용해 사업장을 4대보험에 가입할 때 내는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4520,11 +4709,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166730985"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166730985",
+   "filename": "[ë³ì§ ì 4í¸ìì] êµ­ë¯¼ì°ê¸ ì¬ìì¥ íí´ì ê³ ìÂ¸ ê±´ê°ë³´í ì¬ìì¥ íí´ì ê³ ìÂ¸ ê³ ì©ë³´í ë³´íê´ê³(ìë©¸ì ê³ ìÂ¸ í´ì§ì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))Â¸ ì°ì¬ë³´í ë³´íê´ê³(ìë©¸ì ê³ ìÂ¸ í´ì§ì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166730983"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166730983",
+   "filename": "[ë³ì§ ì 4í¸ìì] êµ­ë¯¼ì°ê¸ ì¬ìì¥ íí´ì ê³ ìÂ¸ ê±´ê°ë³´í ì¬ìì¥ íí´ì ê³ ìÂ¸ ê³ ì©ë³´í ë³´íê´ê³(ìë©¸ì ê³ ìÂ¸ í´ì§ì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))Â¸ ì°ì¬ë³´í ë³´íê´ê³(ìë©¸ì ê³ ìÂ¸ í´ì§ì ì²­ì(ê·¼ë¡ì ì¢ì¬ ì¬ìì¥))(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4537,6 +4728,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "사업을 접거나 직원이 없어 보험관계를 끝낼 때 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4557,11 +4749,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166731361"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166731361",
+   "filename": "[ë³ì§ ì 23í¸ìì] ê³ ì©ãì°ì¬ë³´í(ìê¸ì±ê¶ë¶ë´ê¸ ë±) ë³´íë£ì ê³ ì(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166731359"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166731359",
+   "filename": "[ë³ì§ ì 23í¸ìì] ê³ ì©ãì°ì¬ë³´í(ìê¸ì±ê¶ë¶ë´ê¸ ë±) ë³´íë£ì ê³ ì(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4574,6 +4768,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "해마다 직원 보수 총액을 신고해 보험료를 정산할 때 씁니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4594,11 +4789,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166731745"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166731745",
+   "filename": "[ë³ì§ ì 59í¸ìì] ìììì ê³ ì©ë³´íê°ìì ì²­ì(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166731743"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166731743",
+   "filename": "[ë³ì§ ì 59í¸ìì] ìììì ê³ ì©ë³´íê°ìì ì²­ì(ê³ ì©ë³´í ë° ì°ìì¬í´ë³´ìë³´íì ë³´íë£ì§ì ë±ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4611,6 +4808,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "직원 없이 혼자 일하는 사업자가 실업급여를 대비해 가입할 때 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4633,11 +4831,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482859"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482859",
+   "filename": "[ë³ì§ ì 100í¸ìì] (ì¡ìí´ì§ ê¸ì¬Â¸ ì¡ìê¸° ê·¼ë¡ìê° ë¨ì¶ ê¸ì¬)ì ì²­ì(ê³ ì©ë³´íë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482857"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482857",
+   "filename": "[ë³ì§ ì 100í¸ìì] (ì¡ìí´ì§ ê¸ì¬Â¸ ì¡ìê¸° ê·¼ë¡ìê° ë¨ì¶ ê¸ì¬)ì ì²­ì(ê³ ì©ë³´íë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4649,6 +4849,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4668,11 +4869,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482895"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482895",
+   "filename": "[ë³ì§ ì 105í¸ìì] ì¶ì°ì íí´ê° ê¸ì¬ë± ì ì²­ì(ì¶ì°ì íí´ê°Â¸ ì ì°ãì¬ì°í´ê°Â¸ ë°°ì°ì ì¶ì°ì íí´ê°Â¸ ëìì¹ë£í´ê°Â¸ ë°°ì°ì ì ì°ãì¬ì°í´ê°)(ê³ ì©ë³´íë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482893"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482893",
+   "filename": "[ë³ì§ ì 105í¸ìì] ì¶ì°ì íí´ê° ê¸ì¬ë± ì ì²­ì(ì¶ì°ì íí´ê°Â¸ ì ì°ãì¬ì°í´ê°Â¸ ë°°ì°ì ì¶ì°ì íí´ê°Â¸ ëìì¹ë£í´ê°Â¸ ë°°ì°ì ì ì°ãì¬ì°í´ê°)(ê³ ì©ë³´íë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4684,6 +4887,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -4702,11 +4906,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706599"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706599",
+   "filename": "[ë³ì§ ì 11í¸ìì] êµ­ë¯¼ì°ê¸ê°ìì ì¦ëªì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706597"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706597",
+   "filename": "[ë³ì§ ì 11í¸ìì] êµ­ë¯¼ì°ê¸ê°ìì ì¦ëªì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4718,6 +4924,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -4738,11 +4945,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706593"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706593",
+   "filename": "[ë³ì§ ì 10í¸ìì] êµ­ë¯¼ì°ê¸ê°ìì ì¦ëªì ë°ê¸ ì ì²­ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706591"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706591",
+   "filename": "[ë³ì§ ì 10í¸ìì] êµ­ë¯¼ì°ê¸ê°ìì ì¦ëªì ë°ê¸ ì ì²­ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4754,6 +4963,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4775,11 +4985,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706747"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706747",
+   "filename": "[ë³ì§ ì 23í¸ìì] (ë°íì¼ìê¸Â¸ ì¬ë§ì¼ìê¸) ì§ê¸ ì²­êµ¬ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706745"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706745",
+   "filename": "[ë³ì§ ì 23í¸ìì] (ë°íì¼ìê¸Â¸ ì¬ë§ì¼ìê¸) ì§ê¸ ì²­êµ¬ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4791,6 +5003,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -4811,11 +5024,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566643"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566643",
+   "filename": "[ë³ì§ ì 31í¸ìì] ê±´ê°ë³´í ì²´ë©ë³´íë£ ë¶í ë©ë¶ ì ì²­ì(êµ­ë¯¼ê±´ê°ë³´íë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566641"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566641",
+   "filename": "[ë³ì§ ì 31í¸ìì] ê±´ê°ë³´í ì²´ë©ë³´íë£ ë¶í ë©ë¶ ì ì²­ì(êµ­ë¯¼ê±´ê°ë³´íë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4827,6 +5042,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4847,11 +5063,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566377"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566377",
+   "filename": "[ë³ì§ ì 10í¸ìì] ê±´ê°ë³´íì¦(ë°ê¸Â¸ ê¸°ì¬ì¬í­ ë³ê²½)ì ì²­ì(êµ­ë¯¼ê±´ê°ë³´íë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566375"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566375",
+   "filename": "[ë³ì§ ì 10í¸ìì] ê±´ê°ë³´íì¦(ë°ê¸Â¸ ê¸°ì¬ì¬í­ ë³ê²½)ì ì²­ì(êµ­ë¯¼ê±´ê°ë³´íë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4863,6 +5081,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -4884,11 +5103,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706577"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706577",
+   "filename": "[ë³ì§ ì 8í¸ìì] êµ­ë¯¼ì°ê¸ ì§ì­ê°ìì ìê²©ì·¨ëì ê³ ìÂ¸ ê±´ê°ë³´í ì§ì­ê°ìì ìê²©ì·¨ëãë³ëì ê³ ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706575"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161706575",
+   "filename": "[ë³ì§ ì 8í¸ìì] êµ­ë¯¼ì°ê¸ ì§ì­ê°ìì ìê²©ì·¨ëì ê³ ìÂ¸ ê±´ê°ë³´í ì§ì­ê°ìì ìê²©ì·¨ëãë³ëì ê³ ì(êµ­ë¯¼ì°ê¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4900,6 +5121,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -4921,11 +5143,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991007"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991007",
+   "filename": "[ë³ì§ ì 1í¸ì4ìì] ê±´ì¶ãëìì ãì©ëë³ê²½ (ë³ê²½)íê° ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991005"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991005",
+   "filename": "[ë³ì§ ì 1í¸ì4ìì] ê±´ì¶ãëìì ãì©ëë³ê²½ (ë³ê²½)íê° ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4938,6 +5162,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건물을 새로 짓거나 크게 고칠 때 구청에 내는 주 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -4958,11 +5183,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991063"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991063",
+   "filename": "[ë³ì§ ì 6í¸ìì] ê±´ì¶ãëìì ãì©ëë³ê²½ (ë³ê²½)ì ê³ ì(ê±´ì¶ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991061"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991061",
+   "filename": "[ë³ì§ ì 6í¸ìì] ê±´ì¶ãëìì ãì©ëë³ê²½ (ë³ê²½)ì ê³ ì(ê±´ì¶ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -4974,6 +5201,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -4992,11 +5220,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991087"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991087",
+   "filename": "[ë³ì§ ì 8í¸ìì] ê°ì¤ê±´ì¶ë¬¼ ì¶ì¡°ì ê³ ì(ê±´ì¶ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991085"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991085",
+   "filename": "[ë³ì§ ì 8í¸ìì] ê°ì¤ê±´ì¶ë¬¼ ì¶ì¡°ì ê³ ì(ê±´ì¶ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5009,6 +5239,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "공사용 임시 건물(가설 사무소·창고)을 세울 때 신고합니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -5026,11 +5257,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991125"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991125",
+   "filename": "[ë³ì§ ì 13í¸ìì] ì°©ê³µì ê³ ì(ê±´ì¶ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991123"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991123",
+   "filename": "[ë³ì§ ì 13í¸ìì] ì°©ê³µì ê³ ì(ê±´ì¶ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5043,6 +5276,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "허가받은 건물 공사를 시작할 때 구청에 내는 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -5060,11 +5294,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991133"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991133",
+   "filename": "[ë³ì§ ì 14í¸ìì] ì°©ê³µì°ê¸°ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991131"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991131",
+   "filename": "[ë³ì§ ì 14í¸ìì] ì°©ê³µì°ê¸°ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5076,6 +5312,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -5096,11 +5333,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991151"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991151",
+   "filename": "[ë³ì§ ì 17í¸ìì] (ìì)ì¬ì©ì¹ì¸ ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991149"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991149",
+   "filename": "[ë³ì§ ì 17í¸ìì] (ìì)ì¬ì©ì¹ì¸ ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5113,6 +5352,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "공사를 마치고 건물을 쓸 수 있게 승인을 받을 때 냅니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -5131,11 +5371,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991195"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991195",
+   "filename": "[ë³ì§ ì 22í¸ìì] ê°ë¦¬ë³´ê³ ì(ê±´ì¶ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991193"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991193",
+   "filename": "[ë³ì§ ì 22í¸ìì] ê°ë¦¬ë³´ê³ ì(ê±´ì¶ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5147,6 +5389,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5168,11 +5411,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991215"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991215",
+   "filename": "[ë³ì§ ì 22í¸ì3ìì] ê³µì¬ ê°ë¦¬ì ì§ì  ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991213"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161991213",
+   "filename": "[ë³ì§ ì 22í¸ì3ìì] ê³µì¬ ê°ë¦¬ì ì§ì  ì ì²­ì(ê±´ì¶ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5184,6 +5429,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5205,11 +5451,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097223"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097223",
+   "filename": "[ë³ì§ ì 19í¸ìì] ê±´ì¤ê³µì¬ê¸°ì±ì¤ì ì¦ëª(ì ì²­)ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097221"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097221",
+   "filename": "[ë³ì§ ì 19í¸ìì] ê±´ì¤ê³µì¬ê¸°ì±ì¤ì ì¦ëª(ì ì²­)ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5222,6 +5470,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건설업 등록·면허에 필요한 공사 실적을 증명받을 때 냅니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -5240,11 +5489,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097191"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097191",
+   "filename": "[ë³ì§ ì 17í¸ìì] ê±´ì¤ê³µì¬ëì¥(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097189"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097189",
+   "filename": "[ë³ì§ ì 17í¸ìì] ê±´ì¤ê³µì¬ëì¥(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5257,6 +5508,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "공사 현장마다 도급·하도급 내역을 기록하는 법정 장부입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -5275,11 +5527,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097179"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097179",
+   "filename": "[ë³ì§ ì 16í¸ì2ìì] ê±´ì¤ìíìì ê³ ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097177"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097177",
+   "filename": "[ë³ì§ ì 16í¸ì2ìì] ê±´ì¤ìíìì ê³ ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5291,6 +5545,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5308,11 +5563,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097385"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097385",
+   "filename": "[ë³ì§ ì 27í¸ìì] ê±´ì¤ë¶ìì¡°ì ì ì²­ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097383"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097383",
+   "filename": "[ë³ì§ ì 27í¸ìì] ê±´ì¤ë¶ìì¡°ì ì ì²­ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5324,6 +5581,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5342,11 +5600,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752471"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752471",
+   "filename": "[ë³ì§ ì 8í¸ìì] ì ê¸°ê³µì¬ì ë±ë¡ì ì²­ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752469"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752469",
+   "filename": "[ë³ì§ ì 8í¸ìì] ì ê¸°ê³µì¬ì ë±ë¡ì ì²­ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5359,6 +5619,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "전기공사업을 하려면 시·도에 등록할 때 내는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5378,11 +5639,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752573"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752573",
+   "filename": "[ë³ì§ ì 15í¸ìì] ì ê¸°ê³µì¬ì ë±ë¡ì¬í­ ë³ê²½ì ê³ ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752571"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752571",
+   "filename": "[ë³ì§ ì 15í¸ìì] ì ê¸°ê³µì¬ì ë±ë¡ì¬í­ ë³ê²½ì ê³ ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5394,6 +5657,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5412,11 +5676,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752593"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752593",
+   "filename": "[ë³ì§ ì 18í¸ìì] ì ê¸°ê³µì¬ì íìì ê³ ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752591"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752591",
+   "filename": "[ë³ì§ ì 18í¸ìì] ì ê¸°ê³µì¬ì íìì ê³ ì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5428,6 +5694,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5446,11 +5713,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752723"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752723",
+   "filename": "[ë³ì§ ì 27í¸ìì] ì ê¸°ê³µì¬ ì¤ì ì¦ëªì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752721"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156752721",
+   "filename": "[ë³ì§ ì 27í¸ìì] ì ê¸°ê³µì¬ ì¤ì ì¦ëªì(ì ê¸°ê³µì¬ìë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5462,6 +5731,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5481,11 +5751,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168747509"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168747509",
+   "filename": "[ë³ì§ ì 2í¸ìì] ê³µì¬ê³í(ì ê³ ìÂ¸ ë³ê²½ì ê³ ì)(ì ê¸°ìì ê´ë¦¬ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168747507"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168747507",
+   "filename": "[ë³ì§ ì 2í¸ìì] ê³µì¬ê³í(ì ê³ ìÂ¸ ë³ê²½ì ê³ ì)(ì ê¸°ìì ê´ë¦¬ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5498,6 +5770,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "전기설비를 새로 설치·변경할 때 한국전기안전공사에 내는 신고서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5518,11 +5791,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168747503"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168747503",
+   "filename": "[ë³ì§ ì 1í¸ìì] ê³µì¬ê³í(ì¸ê°Â¸ ë³ê²½ì¸ê°)ì ì²­ì(ì ê¸°ìì ê´ë¦¬ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168747501"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168747501",
+   "filename": "[ë³ì§ ì 1í¸ìì] ê³µì¬ê³í(ì¸ê°Â¸ ë³ê²½ì¸ê°)ì ì²­ì(ì ê¸°ìì ê´ë¦¬ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5534,6 +5809,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5553,11 +5829,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705035"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705035",
+   "filename": "[ë³ì§ ì 1í¸ìì] ìë°©ìì¤ì ë±ë¡ì ì²­ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705033"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705033",
+   "filename": "[ë³ì§ ì 1í¸ìì] ìë°©ìì¤ì ë±ë¡ì ì²­ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5570,6 +5848,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "소방시설 공사업을 하려면 소방청에 등록할 때 내는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5590,11 +5869,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705113"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705113",
+   "filename": "[ë³ì§ ì 7í¸ìì] ìë°©ìì¤ì ë±ë¡ì¬í­ ë³ê²½ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705111"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705111",
+   "filename": "[ë³ì§ ì 7í¸ìì] ìë°©ìì¤ì ë±ë¡ì¬í­ ë³ê²½ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5606,6 +5887,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5628,11 +5910,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705129"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705129",
+   "filename": "[ë³ì§ ì 7í¸ì3ìì] ìë°©ìì¤ì í´ìãíìãì¬ê°ì ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705127"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705127",
+   "filename": "[ë³ì§ ì 7í¸ì3ìì] ìë°©ìì¤ì í´ìãíìãì¬ê°ì ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5644,6 +5928,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5664,11 +5949,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705335"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705335",
+   "filename": "[ë³ì§ ì 14í¸ìì] ìë°©ìì¤ê³µì¬ ì°©ê³µ(ë³ê²½)ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705331"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705331",
+   "filename": "[ë³ì§ ì 14í¸ìì] ìë°©ìì¤ê³µì¬ ì°©ê³µ(ë³ê²½)ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5681,6 +5968,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "소방시설 공사를 시작할 때 소방서에 내는 신고서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5701,11 +5989,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705407"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705407",
+   "filename": "[ë³ì§ ì 21í¸ìì] ìë°©ê³µì¬ê°ë¦¬ì ì§ì ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705405"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705405",
+   "filename": "[ë³ì§ ì 21í¸ìì] ìë°©ê³µì¬ê°ë¦¬ì ì§ì ì ê³ ì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5717,6 +6007,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5736,11 +6027,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705523"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705523",
+   "filename": "[ë³ì§ ì 33í¸ìì] ìë°©ìì¤ê³µì¬ ì¤ì ì¦ëªì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705521"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705521",
+   "filename": "[ë³ì§ ì 33í¸ìì] ìë°©ìì¤ê³µì¬ ì¤ì ì¦ëªì(ìë°©ìì¤ê³µì¬ìë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5752,6 +6045,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5773,11 +6067,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362057"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362057",
+   "filename": "[ë³ì§ ì 9í¸ìì] [ìëì ê²Â¸ ì¢í©ì ê²(ìµì´ì ê²Â¸ ê·¸ ë°ì ì¢í©ì ê²)] ìë°©ìì¤ë± ìì²´ì ê² ì¤ìê²°ê³¼ ë³´ê³ ì(ìë°©ìì¤ ì¤ì¹ ë° ê´ë¦¬ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362055"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362055",
+   "filename": "[ë³ì§ ì 9í¸ìì] [ìëì ê²Â¸ ì¢í©ì ê²(ìµì´ì ê²Â¸ ê·¸ ë°ì ì¢í©ì ê²)] ìë°©ìì¤ë± ìì²´ì ê² ì¤ìê²°ê³¼ ë³´ê³ ì(ìë°©ìì¤ ì¤ì¹ ë° ê´ë¦¬ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5790,6 +6086,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건물 소방시설을 스스로 점검하고 결과를 소방서에 보고할 때 씁니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -5811,11 +6108,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362081"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362081",
+   "filename": "[ë³ì§ ì 10í¸ìì] ìë°©ìì¤ë±ì ìì²´ì ê² ê²°ê³¼ ì´íê³íì(ìë°©ìì¤ ì¤ì¹ ë° ê´ë¦¬ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362079"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362079",
+   "filename": "[ë³ì§ ì 10í¸ìì] ìë°©ìì¤ë±ì ìì²´ì ê² ê²°ê³¼ ì´íê³íì(ìë°©ìì¤ ì¤ì¹ ë° ê´ë¦¬ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5827,6 +6126,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5849,11 +6149,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362045"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362045",
+   "filename": "[ë³ì§ ì 7í¸ìì] ìë°©ìì¤ë±ì ìì²´ì ê²(ë©´ì Â¸ ì°ê¸°) ì ì²­ì(ìë°©ìì¤ ì¤ì¹ ë° ê´ë¦¬ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362043"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362043",
+   "filename": "[ë³ì§ ì 7í¸ìì] ìë°©ìì¤ë±ì ìì²´ì ê²(ë©´ì Â¸ ì°ê¸°) ì ì²­ì(ìë°©ìì¤ ì¤ì¹ ë° ê´ë¦¬ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5865,6 +6167,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5884,11 +6187,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024585"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024585",
+   "filename": "[ë³ì§ ì 14í¸ìì] ê³µì¬ê³í(ì ê³ ìÂ¸ ë³ê²½ì ê³ ì)(ëìê°ì¤ì¬ìë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024583"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024583",
+   "filename": "[ë³ì§ ì 14í¸ìì] ê³µì¬ê³í(ì ê³ ìÂ¸ ë³ê²½ì ê³ ì)(ëìê°ì¤ì¬ìë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5901,6 +6206,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "가스설비 공사를 하기 전에 구청·가스공사에 내는 신고서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5920,11 +6226,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024579"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024579",
+   "filename": "[ë³ì§ ì 13í¸ìì] ê³µì¬ê³í(ì¹ì¸Â¸ ë³ê²½ì¹ì¸)ì ì²­ì(ëìê°ì¤ì¬ìë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024577"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024577",
+   "filename": "[ë³ì§ ì 13í¸ìì] ê³µì¬ê³í(ì¹ì¸Â¸ ë³ê²½ì¹ì¸)ì ì²­ì(ëìê°ì¤ì¬ìë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5936,6 +6244,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -5956,11 +6265,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024615"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024615",
+   "filename": "[ë³ì§ ì 19í¸ìì] ìê³µê°ë¦¬ ì ì²­ì(ëìê°ì¤ì¬ìë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024613"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172024613",
+   "filename": "[ë³ì§ ì 19í¸ìì] ìê³µê°ë¦¬ ì ì²­ì(ëìê°ì¤ì¬ìë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -5972,6 +6283,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -5991,11 +6303,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555103"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555103",
+   "filename": "[ë³ì§ ì 4í¸ìì] ê¸°ê³ì¤ë¹ê³µì¬ ì°©ê³µ ì  íì¸ì ì²­ì(ê¸°ê³ì¤ë¹ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555101"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555101",
+   "filename": "[ë³ì§ ì 4í¸ìì] ê¸°ê³ì¤ë¹ê³µì¬ ì°©ê³µ ì  íì¸ì ì²­ì(ê¸°ê³ì¤ë¹ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6008,6 +6322,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "냉난방·급배수 같은 기계설비 공사를 시작하기 전에 확인을 받을 때 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6028,11 +6343,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555143"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555143",
+   "filename": "[ë³ì§ ì 9í¸ì2ìì] ê¸°ê³ì¤ë¹ì ì§ê´ë¦¬ì ì ìãí´ì ì ê³ ì(ê¸°ê³ì¤ë¹ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555141"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555141",
+   "filename": "[ë³ì§ ì 9í¸ì2ìì] ê¸°ê³ì¤ë¹ì ì§ê´ë¦¬ì ì ìãí´ì ì ê³ ì(ê¸°ê³ì¤ë¹ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6045,6 +6362,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건물 기계설비 관리자를 선임하거나 바꿀 때 신고합니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6063,11 +6381,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555233"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555233",
+   "filename": "[ë³ì§ ì 13í¸ìì] ê¸°ê³ì¤ë¹ì±ë¥ì ê²ì(ë±ë¡Â¸ ë³ê²½ë±ë¡)ì ì²­ì(ê¸°ê³ì¤ë¹ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555231"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163555231",
+   "filename": "[ë³ì§ ì 13í¸ìì] ê¸°ê³ì¤ë¹ì±ë¥ì ê²ì(ë±ë¡Â¸ ë³ê²½ë±ë¡)ì ì²­ì(ê¸°ê³ì¤ë¹ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6079,6 +6399,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6098,11 +6419,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625747"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625747",
+   "filename": "[ë³ì§ ì 22í¸ìì] ì¹ê°ê¸° ì¤ì¹ì ê³ ì(ì¹ê°ê¸° ìì ê´ë¦¬ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625745"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625745",
+   "filename": "[ë³ì§ ì 22í¸ìì] ì¹ê°ê¸° ì¤ì¹ì ê³ ì(ì¹ê°ê¸° ìì ê´ë¦¬ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6115,6 +6438,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "엘리베이터를 설치할 때 구청에 내는 신고서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6137,11 +6461,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625759"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625759",
+   "filename": "[ë³ì§ ì 24í¸ìì] ì¹ê°ê¸° ìì ê´ë¦¬ì(ì ìÂ¸ë³ê²½)íµë³´ì(ì¹ê°ê¸° ìì ê´ë¦¬ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625757"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625757",
+   "filename": "[ë³ì§ ì 24í¸ìì] ì¹ê°ê¸° ìì ê´ë¦¬ì(ì ìÂ¸ë³ê²½)íµë³´ì(ì¹ê°ê¸° ìì ê´ë¦¬ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6153,6 +6479,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6173,11 +6500,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625807"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625807",
+   "filename": "[ë³ì§ ì 32í¸ìì] ì¹ê°ê¸° ì ì§ê´ë¦¬ì ë±ë¡ì ì²­ì(ì¹ê°ê¸° ìì ê´ë¦¬ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625805"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167625805",
+   "filename": "[ë³ì§ ì 32í¸ìì] ì¹ê°ê¸° ì ì§ê´ë¦¬ì ë±ë¡ì ì²­ì(ì¹ê°ê¸° ìì ê´ë¦¬ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6189,6 +6518,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6210,11 +6540,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152513325"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152513325",
+   "filename": "[ë³ì§ ì 5í¸ìì] ê±´ì¶ë¬¼(í´ì²´ íê°ì ì²­ìÂ¸ í´ì²´ ì ê³ ì)(ê±´ì¶ë¬¼ê´ë¦¬ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152513323"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152513323",
+   "filename": "[ë³ì§ ì 5í¸ìì] ê±´ì¶ë¬¼(í´ì²´ íê°ì ì²­ìÂ¸ í´ì²´ ì ê³ ì)(ê±´ì¶ë¬¼ê´ë¦¬ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6227,6 +6559,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건물을 철거하기 전에 구청 허가나 신고를 할 때 씁니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -6247,11 +6580,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152513345"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152513345",
+   "filename": "[ë³ì§ ì 6í¸ì3ìì] ê±´ì¶ë¬¼ í´ì²´ê³µì¬ ì°©ê³µì ê³ ì(ê±´ì¶ë¬¼ê´ë¦¬ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152513343"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152513343",
+   "filename": "[ë³ì§ ì 6í¸ì3ìì] ê±´ì¶ë¬¼ í´ì²´ê³µì¬ ì°©ê³µì ê³ ì(ê±´ì¶ë¬¼ê´ë¦¬ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6263,6 +6598,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -6282,11 +6618,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546575"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546575",
+   "filename": "[ë³ì§ ì 13í¸ìì] (ì ì ë¶ë¶Â¸ ê³µì©ë¶ë¶) íìë´ë³´ì±ì ì¢ë£ íì¸ì(ê³µëì£¼íê´ë¦¬ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546573"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546573",
+   "filename": "[ë³ì§ ì 13í¸ìì] (ì ì ë¶ë¶Â¸ ê³µì©ë¶ë¶) íìë´ë³´ì±ì ì¢ë£ íì¸ì(ê³µëì£¼íê´ë¦¬ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6299,6 +6637,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "아파트·건물 하자 보증기간이 끝났음을 확인하는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6318,11 +6657,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546595"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546595",
+   "filename": "[ë³ì§ ì 15í¸ìì] íìì¬ì¬ ì ì²­ì(ê³µëì£¼íê´ë¦¬ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546593"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546593",
+   "filename": "[ë³ì§ ì 15í¸ìì] íìì¬ì¬ ì ì²­ì(ê³µëì£¼íê´ë¦¬ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6335,6 +6676,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "새로 산 집·건물 하자 분쟁을 하자심사분리위원회에 신청할 때 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6353,11 +6695,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546603"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546603",
+   "filename": "[ë³ì§ ì 16í¸ìì] íìë¶ìì¡°ì  ì ì²­ì(ê³µëì£¼íê´ë¦¬ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546601"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546601",
+   "filename": "[ë³ì§ ì 16í¸ìì] íìë¶ìì¡°ì  ì ì²­ì(ê³µëì£¼íê´ë¦¬ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6369,6 +6713,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6388,11 +6733,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344999"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344999",
+   "filename": "[ë³ì§ ì 17í¸ìì] ê±´ì¤ê³µì¬ ì í´ìíë°©ì§ê³íì(ì°ììì ë³´ê±´ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344997"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344997",
+   "filename": "[ë³ì§ ì 17í¸ìì] ê±´ì¤ê³µì¬ ì í´ìíë°©ì§ê³íì(ì°ììì ë³´ê±´ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6405,6 +6752,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "일정 규모 이상 공사 전에 안전 계획을 노동청에 내는 서류입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6425,11 +6773,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345099"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345099",
+   "filename": "[ë³ì§ ì 33í¸ìì] ì í´ãìíìì ëê¸ì¹ì¸ ë³ê²½ì ì²­ì(ì°ììì ë³´ê±´ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345097"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345097",
+   "filename": "[ë³ì§ ì 33í¸ìì] ì í´ãìíìì ëê¸ì¹ì¸ ë³ê²½ì ì²­ì(ì°ììì ë³´ê±´ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6442,6 +6792,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "위험한 작업을 하도급할 때 노동청 승인을 받는 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -6460,11 +6811,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345555"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345555",
+   "filename": "[ë³ì§ ì 101í¸ìì] ê³µì¬ ê°ìì(ì°ììì ë³´ê±´ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345553"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345553",
+   "filename": "[ë³ì§ ì 101í¸ìì] ê³µì¬ ê°ìì(ì°ììì ë³´ê±´ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6477,6 +6830,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "산업안전보건관리비 사용계획과 함께 내는 공사 개요 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6496,11 +6850,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097307"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097307",
+   "filename": "[ë³ì§ ì 23í¸ì2ìì] ì¬íëê¸ ì¹ëíµë³´ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097305"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097305",
+   "filename": "[ë³ì§ ì 23í¸ì2ìì] ì¬íëê¸ ì¹ëíµë³´ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6512,6 +6868,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6531,11 +6888,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097313"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097313",
+   "filename": "[ë³ì§ ì 23í¸ì3ìì] ê±´ì¤ê³µì¬ì ì¬íëê¸ ê³ì½íµë³´ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097311"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097311",
+   "filename": "[ë³ì§ ì 23í¸ì3ìì] ê±´ì¤ê³µì¬ì ì¬íëê¸ ê³ì½íµë³´ì(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6547,6 +6906,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6566,11 +6926,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097337"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097337",
+   "filename": "[ë³ì§ ì 24í¸ì4ìì] íëê¸ê³íì(ìì°°ì)(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097335"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097335",
+   "filename": "[ë³ì§ ì 24í¸ì4ìì] íëê¸ê³íì(ìì°°ì)(ê±´ì¤ì°ìê¸°ë³¸ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6582,6 +6944,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6599,11 +6962,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421413"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421413",
+   "filename": "[ë³ì§ ì 2í¸ìì] (ì¼ë°Â¸ ì íÂ¸ ì§ëª)ê²½ììì°°ì°¸ê°íµì§ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421411"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421411",
+   "filename": "[ë³ì§ ì 2í¸ìì] (ì¼ë°Â¸ ì íÂ¸ ì§ëª)ê²½ììì°°ì°¸ê°íµì§ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6615,6 +6980,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6632,11 +6998,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421425"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421425",
+   "filename": "[ë³ì§ ì 4í¸ìì] ìì°°ì°¸ê°ì ì²­ì¦(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421423"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421423",
+   "filename": "[ë³ì§ ì 4í¸ìì] ìì°°ì°¸ê°ì ì²­ì¦(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6648,6 +7016,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6668,11 +7037,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421469"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421469",
+   "filename": "[ë³ì§ ì 11í¸ìì] ìì°°ë³´ì¦ê¸ìê³ì½ë³´ì¦ê¸ëì²´ë©ë¶ì ì²­ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421467"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172421467",
+   "filename": "[ë³ì§ ì 11í¸ìì] ìì°°ë³´ì¦ê¸ìê³ì½ë³´ì¦ê¸ëì²´ë©ë¶ì ì²­ì(êµ­ê°ë¥¼ ë¹ì¬ìë¡ íë ê³ì½ì ê´í ë²ë¥  ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -6684,6 +7055,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6705,15 +7077,20 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670305572735_144612.pdf&downFile=1670305572735_144612.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670305572735_144612.pdf&downFile=1670305572735_144612.pdf&seqnum=",
+   "size": 39987,
+   "filename": "1670305572735_144612.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670305572723_144612.hwp&downFile=1670305572723_144612.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670305572723_144612.hwp&downFile=1670305572723_144612.hwp&seqnum=",
+   "size": 13824,
+   "filename": "1670305572723_144612.hwp"
   }
  ],
  "type": "court",
- "note": "빌려준 돈·공사대금을 소송 없이 법원 독촉절차로 받을 때 씁니다."
+ "note": "빌려준 돈·공사대금을 소송 없이 법원 독촉절차로 받을 때 씁니다.",
+ "xlsxTier": null
 },
 {
  "id": "court-1670304988643-143628-hwp",
@@ -6735,11 +7112,15 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670304988652_143628.pdf&downFile=1670304988652_143628.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670304988652_143628.pdf&downFile=1670304988652_143628.pdf&seqnum=",
+   "size": 57436,
+   "filename": "1670304988652_143628.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670304988643_143628.hwp&downFile=1670304988643_143628.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670304988643_143628.hwp&downFile=1670304988643_143628.hwp&seqnum=",
+   "size": 17408,
+   "filename": "1670304988643_143628.hwp"
   },
   {
    "type": "xlsx",
@@ -6751,6 +7132,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -6773,11 +7155,15 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670305126546_143846.pdf&downFile=1670305126546_143846.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670305126546_143846.pdf&downFile=1670305126546_143846.pdf&seqnum=",
+   "size": 57111,
+   "filename": "1670305126546_143846.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670305126539_143846.hwp&downFile=1670305126539_143846.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670305126539_143846.hwp&downFile=1670305126539_143846.hwp&seqnum=",
+   "size": 16896,
+   "filename": "1670305126539_143846.hwp"
   },
   {
    "type": "xlsx",
@@ -6789,6 +7175,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -6811,11 +7198,15 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670304837878_143357.pdf&downFile=1670304837878_143357.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670304837878_143357.pdf&downFile=1670304837878_143357.pdf&seqnum=",
+   "size": 55966,
+   "filename": "1670304837878_143357.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670304837871_143357.hwp&downFile=1670304837871_143357.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670304837871_143357.hwp&downFile=1670304837871_143357.hwp&seqnum=",
+   "size": 16896,
+   "filename": "1670304837871_143357.hwp"
   },
   {
    "type": "xlsx",
@@ -6827,6 +7218,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -6847,11 +7239,15 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791192466391_182746.pdf&downFile=1791192466391_182746.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791192466391_182746.pdf&downFile=1791192466391_182746.pdf&seqnum=",
+   "size": 90436,
+   "filename": "1791192466391_182746.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791192466379_182746.hwp&downFile=1791192466379_182746.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791192466379_182746.hwp&downFile=1791192466379_182746.hwp&seqnum=",
+   "size": 17408,
+   "filename": "1791192466379_182746.hwp"
   },
   {
    "type": "xlsx",
@@ -6864,6 +7260,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "민사소송을 시작할 때 법원에 내는 기본 서류입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6882,11 +7279,15 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1759283292133_104812.pdf&downFile=1759283292133_104812.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1759283292133_104812.pdf&downFile=1759283292133_104812.pdf&seqnum=",
+   "size": 100903,
+   "filename": "1759283292133_104812.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1759283292109_104812.hwp&downFile=1759283292109_104812.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1759283292109_104812.hwp&downFile=1759283292109_104812.hwp&seqnum=",
+   "size": 17408,
+   "filename": "1759283292109_104812.hwp"
   },
   {
    "type": "xlsx",
@@ -6899,6 +7300,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "보증금을 못 받고 이사해야 할 때 임차권을 등기로 남기는 신청서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6917,11 +7319,15 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791192544166_182904.pdf&downFile=1791192544166_182904.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791192544166_182904.pdf&downFile=1791192544166_182904.pdf&seqnum=",
+   "size": 74738,
+   "filename": "1791192544166_182904.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791192544149_182904.hwp&downFile=1791192544149_182904.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791192544149_182904.hwp&downFile=1791192544149_182904.hwp&seqnum=",
+   "size": 15872,
+   "filename": "1791192544149_182904.hwp"
   },
   {
    "type": "xlsx",
@@ -6934,6 +7340,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "소송 전에 조정으로 합의를 시도할 때 냅니다(인지대 부담이 적습니다).",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6952,7 +7359,9 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670407132199_185852.hwp&downFile=1670407132199_185852.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670407132199_185852.hwp&downFile=1670407132199_185852.hwp&seqnum=",
+   "size": 16384,
+   "filename": "1670407132199_185852.hwp"
   },
   {
    "type": "xlsx",
@@ -6964,6 +7373,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -6983,7 +7393,9 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1769937396096_181636.hwp&downFile=1769937396096_181636.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1769937396096_181636.hwp&downFile=1769937396096_181636.hwp&seqnum=",
+   "size": 25088,
+   "filename": "1769937396096_181636.hwp"
   },
   {
    "type": "xlsx",
@@ -6996,6 +7408,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "판결·지급명령을 받은 뒤 상대 계좌·급여를 압류할 때 씁니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7014,7 +7427,9 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1733727123493_155203.hwp&downFile=1733727123493_155203.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1733727123493_155203.hwp&downFile=1733727123493_155203.hwp&seqnum=",
+   "size": 14848,
+   "filename": "1733727123493_155203.hwp"
   },
   {
    "type": "xlsx",
@@ -7027,6 +7442,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "상대가 재산을 처분하기 전에 묶어 두고 싶을 때 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7050,7 +7466,9 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670395686734_154806.hwp&downFile=1670395686734_154806.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670395686734_154806.hwp&downFile=1670395686734_154806.hwp&seqnum=",
+   "size": 15360,
+   "filename": "1670395686734_154806.hwp"
   },
   {
    "type": "xlsx",
@@ -7063,6 +7481,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "집이 경매로 넘어갔을 때 보증금을 배당받기 위해 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7083,7 +7502,9 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1671438179522_172259.hwp&downFile=1671438179522_172259.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1671438179522_172259.hwp&downFile=1671438179522_172259.hwp&seqnum=",
+   "size": 15360,
+   "filename": "1671438179522_172259.hwp"
   },
   {
    "type": "xlsx",
@@ -7095,6 +7516,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7117,11 +7539,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702297"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702297",
+   "filename": "[ë³ì§ ì 15í¸ì2ìì] ì ì(ì¸ë ì¼ë¶ ì´ëÂ¸ í¸ìÂ¸ í©ê°Â¸ ììì©)Â¸ ì¬ë±ë¡ì ê³ ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702295"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702295",
+   "filename": "[ë³ì§ ì 15í¸ì2ìì] ì ì(ì¸ë ì¼ë¶ ì´ëÂ¸ í¸ìÂ¸ í©ê°Â¸ ììì©)Â¸ ì¬ë±ë¡ì ê³ ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
   },
   {
    "type": "xlsx",
@@ -7133,6 +7557,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7152,11 +7577,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702229"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702229",
+   "filename": "[ë³ì§ ì 10í¸ìì] ì£¼ë¯¼ë±ë¡ì ê³ ì(ê±°ì£¼ìì© ë° ìì£¼ê·êµ­ìì©)(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702227"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702227",
+   "filename": "[ë³ì§ ì 10í¸ìì] ì£¼ë¯¼ë±ë¡ì ê³ ì(ê±°ì£¼ìì© ë° ìì£¼ê·êµ­ìì©)(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
   },
   {
    "type": "xlsx",
@@ -7168,6 +7595,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7189,11 +7617,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702457"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702457",
+   "filename": "[ë³ì§ ì 30í¸ìì] ì£¼ë¯¼ë±ë¡ì¦ ë°ê¸ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702455"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702455",
+   "filename": "[ë³ì§ ì 30í¸ìì] ì£¼ë¯¼ë±ë¡ì¦ ë°ê¸ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
   },
   {
    "type": "xlsx",
@@ -7205,6 +7635,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7226,11 +7657,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702477"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702477",
+   "filename": "[ë³ì§ ì 32í¸ìì] ì£¼ë¯¼ë±ë¡ì¦ ì¬ë°ê¸ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702475"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702475",
+   "filename": "[ë³ì§ ì 32í¸ìì] ì£¼ë¯¼ë±ë¡ì¦ ì¬ë°ê¸ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
   },
   {
    "type": "xlsx",
@@ -7242,6 +7675,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7262,11 +7696,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702497"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702497",
+   "filename": "[ë³ì§ ì 34í¸ìì] [(ì£¼ë¯¼ë±ë¡ì¦Â¸ ëª¨ë°ì¼ ì£¼ë¯¼ë±ë¡ì¦)ë¶ì¤ì ê³ ìÂ¸ ë¶ì¤ì ê³  ì² í ì ì²­ì](ì£¼ë¯¼ë±ë¡ë² ìíë ¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702495"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702495",
+   "filename": "[ë³ì§ ì 34í¸ìì] [(ì£¼ë¯¼ë±ë¡ì¦Â¸ ëª¨ë°ì¼ ì£¼ë¯¼ë±ë¡ì¦)ë¶ì¤ì ê³ ìÂ¸ ë¶ì¤ì ê³  ì² í ì ì²­ì](ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
   },
   {
    "type": "xlsx",
@@ -7278,6 +7714,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7301,11 +7738,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702471"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702471",
+   "filename": "[ë³ì§ ì 31í¸ì2ìì] ëª¨ë°ì¼ ì£¼ë¯¼ë±ë¡ì¦ (ë°ê¸Â¸ ì¬ë°ê¸) ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702469"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702469",
+   "filename": "[ë³ì§ ì 31í¸ì2ìì] ëª¨ë°ì¼ ì£¼ë¯¼ë±ë¡ì¦ (ë°ê¸Â¸ ì¬ë°ê¸) ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíë ¹).hwp"
   },
   {
    "type": "xlsx",
@@ -7317,6 +7756,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -7337,11 +7777,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927439"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927439",
+   "filename": "[ë³ì§ ì 1í¸ì2ìì] ì£¼ë¯¼ë±ë¡ë²í¸ ë³ê²½ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927437"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927437",
+   "filename": "[ë³ì§ ì 1í¸ì2ìì] ì£¼ë¯¼ë±ë¡ë²í¸ ë³ê²½ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -7353,6 +7795,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -7374,11 +7817,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927673"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927673",
+   "filename": "[ë³ì§ ì 15í¸ìì] ì ìì¸ëíì¸ì ì´ë ëë êµë¶ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927671"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927671",
+   "filename": "[ë³ì§ ì 15í¸ìì] ì ìì¸ëíì¸ì ì´ë ëë êµë¶ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -7390,6 +7835,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7412,11 +7858,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927603"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927603",
+   "filename": "[ë³ì§ ì 9í¸ìì] ì£¼ë¯¼ë±ë¡í ì´ë ëë ë±ãì´ë³¸ êµë¶ ì ì²­ì (ììì©)(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927601"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927601",
+   "filename": "[ë³ì§ ì 9í¸ìì] ì£¼ë¯¼ë±ë¡í ì´ë ëë ë±ãì´ë³¸ êµë¶ ì ì²­ì (ììì©)(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -7429,6 +7877,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "가족·직원 대신 등본을 떼러 갈 때 쓰는 위임용 신청서입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -7453,11 +7902,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927619"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927619",
+   "filename": "[ë³ì§ ì 11í¸ìì] ì±ê¶ãì±ë¬´ ê´ê³ìì ì£¼ë¯¼ë±ë¡í ì´ë³¸ ì´ë ëë êµë¶ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927617"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927617",
+   "filename": "[ë³ì§ ì 11í¸ìì] ì±ê¶ãì±ë¬´ ê´ê³ìì ì£¼ë¯¼ë±ë¡í ì´ë³¸ ì´ë ëë êµë¶ ì ì²­ì(ì£¼ë¯¼ë±ë¡ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -7469,6 +7920,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -7490,11 +7942,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805871"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805871",
+   "filename": "[ë³ì§ ì 9í¸ìì] ì¸ê°(ë³ê²½)ì ê³ ì(ìë©´ì ê³ ì©)(ì¸ê°ì¦ëªë² ìíë ¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805869"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805869",
+   "filename": "[ë³ì§ ì 9í¸ìì] ì¸ê°(ë³ê²½)ì ê³ ì(ìë©´ì ê³ ì©)(ì¸ê°ì¦ëªë² ìíë ¹).hwp"
   },
   {
    "type": "xlsx",
@@ -7507,6 +7961,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "인감도장을 새로 신고하거나 바꿀 때 주민센터에 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7526,11 +7981,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805939"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805939",
+   "filename": "[ë³ì§ ì 14í¸ìì] ì¸ê°ì¦ëªì(ì¸ê°ì¦ëªë² ìíë ¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805937"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805937",
+   "filename": "[ë³ì§ ì 14í¸ìì] ì¸ê°ì¦ëªì(ì¸ê°ì¦ëªë² ìíë ¹).hwp"
   },
   {
    "type": "xlsx",
@@ -7542,6 +7999,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -7563,11 +8021,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805963"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805963",
+   "filename": "[ë³ì§ ì 15í¸ì3ìì] ì¸ê°ë³´í¸ ì ì²­Â¸ ì¸ê°ë³´í¸ í´ì§ì ì²­(ì¸ê°ì¦ëªë² ìíë ¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805961"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145805961",
+   "filename": "[ë³ì§ ì 15í¸ì3ìì] ì¸ê°ë³´í¸ ì ì²­Â¸ ì¸ê°ë³´í¸ í´ì§ì ì²­(ì¸ê°ì¦ëªë² ìíë ¹).hwp"
   },
   {
    "type": "xlsx",
@@ -7579,6 +8039,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7598,11 +8059,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628879"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628879",
+   "filename": "[ë³ì§ ì 2í¸ìì] ì¬ê¶ ë¶ì¤ ì ê³ ì(ì¬ê¶ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628877"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628877",
+   "filename": "[ë³ì§ ì 2í¸ìì] ì¬ê¶ ë¶ì¤ ì ê³ ì(ì¬ê¶ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -7614,6 +8077,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7633,11 +8097,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628905"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628905",
+   "filename": "[ë³ì§ ì 5í¸ìì] ì¬ê¶ ê¸°ì¬ì¬í­ë³ê²½ ì ì²­ì(ì¬ê¶ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628903"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628903",
+   "filename": "[ë³ì§ ì 5í¸ìì] ì¬ê¶ ê¸°ì¬ì¬í­ë³ê²½ ì ì²­ì(ì¬ê¶ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -7649,6 +8115,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -7668,11 +8135,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628893"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628893",
+   "filename": "[ë³ì§ ì 4í¸ìì] ì¬ê¶ ì¬ì¤ì¦ëª ì ì²­ì(ì¬ê¶ë² ìíê·ì¹).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628891"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164628891",
+   "filename": "[ë³ì§ ì 4í¸ìì] ì¬ê¶ ì¬ì¤ì¦ëª ì ì²­ì(ì¬ê¶ë² ìíê·ì¹).hwp"
   },
   {
    "type": "xlsx",
@@ -7684,6 +8153,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -7702,11 +8172,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232213"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232213",
+   "filename": "[별지 제1호서식] 학교설립 인가신청서(초ㆍ중등교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232211"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232211",
+   "filename": "[별지 제1호서식] 학교설립 인가신청서(초ㆍ중등교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -7719,6 +8191,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "초·중등학교를 새로 세울 때 교육청에 내는 인가 신청서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7737,11 +8210,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232221"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232221",
+   "filename": "[별지 제2호서식] 학교폐교 인가신청서(초ㆍ중등교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232219"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232219",
+   "filename": "[별지 제2호서식] 학교폐교 인가신청서(초ㆍ중등교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -7753,6 +8228,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7771,11 +8247,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232229"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232229",
+   "filename": "[별지 제3호서식] 학교변경 인가신청서(초ㆍ중등교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232227"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232227",
+   "filename": "[별지 제3호서식] 학교변경 인가신청서(초ㆍ중등교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -7787,6 +8265,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7807,11 +8286,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232245"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232245",
+   "filename": "[별지 제4호서식] 중학교 졸업학력 검정고시 응시원서(초ㆍ중등교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232243"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232243",
+   "filename": "[별지 제4호서식] 중학교 졸업학력 검정고시 응시원서(초ㆍ중등교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -7824,6 +8305,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "중학교를 다니지 못했을 때 검정고시로 학력을 인정받는 원서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7844,11 +8326,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232253"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232253",
+   "filename": "[별지 제5호서식] 고등학교 졸업학력 검정고시 응시원서(초ㆍ중등교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232251"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232251",
+   "filename": "[별지 제5호서식] 고등학교 졸업학력 검정고시 응시원서(초ㆍ중등교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -7860,6 +8344,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -7880,11 +8365,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232309"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232309",
+   "filename": "[별지 제9호서식] 중학교 졸업학력 검정고시 합격증명서(초ㆍ중등교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232307"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232307",
+   "filename": "[별지 제9호서식] 중학교 졸업학력 검정고시 합격증명서(초ㆍ중등교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -7896,6 +8383,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -7916,11 +8404,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232339"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232339",
+   "filename": "[별지 제14호서식] 고등학교 졸업학력 검정고시 합격증명서(초ㆍ중등교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232337"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232337",
+   "filename": "[별지 제14호서식] 고등학교 졸업학력 검정고시 합격증명서(초ㆍ중등교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -7932,6 +8422,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -7952,11 +8443,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232297"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232297",
+   "filename": "[별지 제7호서식] 중학교 졸업학력 검정고시 성적증명서(초ㆍ중등교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232295"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232295",
+   "filename": "[별지 제7호서식] 중학교 졸업학력 검정고시 성적증명서(초ㆍ중등교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -7968,6 +8461,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -7988,11 +8482,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232327"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232327",
+   "filename": "[별지 제12호서식] 고등학교 졸업학력 검정고시 성적증명서(초ㆍ중등교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232325"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232325",
+   "filename": "[별지 제12호서식] 고등학교 졸업학력 검정고시 성적증명서(초ㆍ중등교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8004,6 +8500,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -8022,11 +8519,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232447"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232447",
+   "filename": "[별지 제27호서식] 학교발전기금 기탁서(초ㆍ중등교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232445"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162232445",
+   "filename": "[별지 제27호서식] 학교발전기금 기탁서(초ㆍ중등교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8039,6 +8538,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "학교에 장학금·발전기금을 내고 기탁 증서를 받을 때 씁니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8058,11 +8558,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=104210631"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=104210631",
+   "filename": "[별지 제1호서식] 학교급식 개시 보고서(학교급식법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=104210629"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=104210629",
+   "filename": "[별지 제1호서식] 학교급식 개시 보고서(학교급식법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8074,6 +8576,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8092,11 +8595,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080281"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080281",
+   "filename": "[별지 제1호서식] 학원설립ㆍ운영등록신청서(학원의 설립ㆍ운영 및 과외교습에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080279"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080279",
+   "filename": "[별지 제1호서식] 학원설립ㆍ운영등록신청서(학원의 설립ㆍ운영 및 과외교습에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8109,6 +8614,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "학원을 차릴 때 교육청에 등록하는 신청서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8127,11 +8633,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080295"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080295",
+   "filename": "[별지 제3호서식] 학원설립ㆍ운영등록증명서(학원의 설립ㆍ운영 및 과외교습에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080293"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080293",
+   "filename": "[별지 제3호서식] 학원설립ㆍ운영등록증명서(학원의 설립ㆍ운영 및 과외교습에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8143,6 +8651,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -8161,11 +8670,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080333"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080333",
+   "filename": "[별지 제8호서식] 학원 변경등록신청서(학원의 설립ㆍ운영 및 과외교습에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080331"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080331",
+   "filename": "[별지 제8호서식] 학원 변경등록신청서(학원의 설립ㆍ운영 및 과외교습에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8177,6 +8688,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -8197,11 +8709,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080361"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080361",
+   "filename": "[별지 제11호서식] 학원 (휴원¸ 폐원) 신고서(학원의 설립ㆍ운영 및 과외교습에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080359"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080359",
+   "filename": "[별지 제11호서식] 학원 (휴원¸ 폐원) 신고서(학원의 설립ㆍ운영 및 과외교습에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8213,6 +8727,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8231,11 +8746,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080441"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080441",
+   "filename": "[별지 제22호의2서식] 개인과외교습자 신고증명서(학원의 설립ㆍ운영 및 과외교습에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080439"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080439",
+   "filename": "[별지 제22호의2서식] 개인과외교습자 신고증명서(학원의 설립ㆍ운영 및 과외교습에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8248,6 +8765,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "과외교습을 신고하고 증명서를 받을 때 씁니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -8267,11 +8785,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080473"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080473",
+   "filename": "[별지 제24호서식] 교습비등 영수증 원부(학원의 설립ㆍ운영 및 과외교습에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080471"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167080471",
+   "filename": "[별지 제24호서식] 교습비등 영수증 원부(학원의 설립ㆍ운영 및 과외교습에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8283,6 +8803,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8301,11 +8822,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171628829"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171628829",
+   "filename": "[별지 제4호서식] 어린이집 인가신청서(영유아보육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171628827"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171628827",
+   "filename": "[별지 제4호서식] 어린이집 인가신청서(영유아보육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8318,6 +8841,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "어린이집을 새로 열 때 지자체에 내는 인가 신청서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8336,11 +8860,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171628845"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171628845",
+   "filename": "[별지 제6호서식] 어린이집 변경인가신청서(영유아보육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171628843"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171628843",
+   "filename": "[별지 제6호서식] 어린이집 변경인가신청서(영유아보육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8352,6 +8878,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8373,11 +8900,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171628947"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171628947",
+   "filename": "[별지 제18호서식] 어린이집 폐지ㆍ휴지ㆍ재개 신고서(영유아보육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171628945"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171628945",
+   "filename": "[별지 제18호서식] 어린이집 폐지ㆍ휴지ㆍ재개 신고서(영유아보육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8389,6 +8918,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8410,11 +8940,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171628883"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171628883",
+   "filename": "[별지 제11호서식] (어린이집의 원장¸ 보육교사) 자격증 (발급¸ 재발급) 신청서(영유아보육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171628881"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171628881",
+   "filename": "[별지 제11호서식] (어린이집의 원장¸ 보육교사) 자격증 (발급¸ 재발급) 신청서(영유아보육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8427,6 +8959,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "보육교사 자격증을 새로 받거나 다시 발급받을 때 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8446,11 +8979,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172336921"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172336921",
+   "filename": "[별지 제1호서식] 평생교육이용권 발급 신청서(평생교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172336919"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172336919",
+   "filename": "[별지 제1호서식] 평생교육이용권 발급 신청서(평생교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8463,6 +8998,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "배움 수강료를 지원받는 평생교육이용권(바우처) 신청서입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -8481,11 +9017,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337465"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337465",
+   "filename": "[별지 제14호서식] 평생교육시설 신고서(평생교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337463"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337463",
+   "filename": "[별지 제14호서식] 평생교육시설 신고서(평생교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8497,6 +9035,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -8516,11 +9055,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337401"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337401",
+   "filename": "[별지 제9호서식] 학교형태의 평생교육시설 등록신청서(평생교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337399"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337399",
+   "filename": "[별지 제9호서식] 학교형태의 평생교육시설 등록신청서(평생교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8532,6 +9073,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -8550,11 +9092,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337309"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337309",
+   "filename": "[별지 제1호의5서식] 장애인평생교육시설 등록신청서(평생교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337307"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337307",
+   "filename": "[별지 제1호의5서식] 장애인평생교육시설 등록신청서(평생교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8566,6 +9110,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -8586,11 +9131,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=153183941"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=153183941",
+   "filename": "[별지 제6호서식] 심사청구서 (고등학교 과정 이하)(장애인 등에 대한 특수교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=153183939"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=153183939",
+   "filename": "[별지 제6호서식] 심사청구서 (고등학교 과정 이하)(장애인 등에 대한 특수교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8603,6 +9150,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "자녀의 특수교육 대상 여부를 심사받을 때 내는 청구서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8621,11 +9169,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391225"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391225",
+   "filename": "[별지 제14호서식] 의료기관 개설 (신고서¸ 신고사항 변경신고서)(의료법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391223"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391223",
+   "filename": "[별지 제14호서식] 의료기관 개설 (신고서¸ 신고사항 변경신고서)(의료법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8638,6 +9188,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "의원·치과·한의원을 열 때 보건소에 내는 신고서입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -8656,11 +9207,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391265"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391265",
+   "filename": "[별지 제16호서식] 의료기관 개설 (허가신청서¸ 허가사항 변경신청서)(의료법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391263"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391263",
+   "filename": "[별지 제16호서식] 의료기관 개설 (허가신청서¸ 허가사항 변경신청서)(의료법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8673,6 +9226,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "병원·요양병원처럼 허가가 필요한 의료기관을 열 때 냅니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -8693,11 +9247,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391291"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391291",
+   "filename": "[별지 제18호서식] 의료기관 휴업(폐업) 신고서(의료법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391289"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391289",
+   "filename": "[별지 제18호서식] 의료기관 휴업(폐업) 신고서(의료법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8709,6 +9265,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8731,11 +9288,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391303"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391303",
+   "filename": "[별지 제20호서식] 부속 의료기관 개설 (신고(변경신고)서¸ 허가(변경허가)신청서)(의료법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391301"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391301",
+   "filename": "[별지 제20호서식] 부속 의료기관 개설 (신고(변경신고)서¸ 허가(변경허가)신청서)(의료법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8747,6 +9306,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8765,11 +9325,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391479"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391479",
+   "filename": "[별지 제29호서식] 의료법인 설립허가신청서(의료법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391477"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391477",
+   "filename": "[별지 제29호서식] 의료법인 설립허가신청서(의료법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8781,6 +9343,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8800,11 +9363,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391491"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391491",
+   "filename": "[별지 제31호서식] 의료법인 정관변경 허가신청서(의료법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391489"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391489",
+   "filename": "[별지 제31호서식] 의료법인 정관변경 허가신청서(의료법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8816,6 +9381,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8836,11 +9402,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745503"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745503",
+   "filename": "[별지 제1호서식] 응급의료에관한설명·동의서(응급의료에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745501"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745501",
+   "filename": "[별지 제1호서식] 응급의료에관한설명·동의서(응급의료에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8853,6 +9421,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "응급상황에서 수술·처치에 동의를 받을 때 쓰는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8871,11 +9440,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745575"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745575",
+   "filename": "[별지 제9호서식] 응급의료시설 설치신고서(응급의료에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745573"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745573",
+   "filename": "[별지 제9호서식] 응급의료시설 설치신고서(응급의료에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8887,6 +9458,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8908,11 +9480,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745807"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745807",
+   "filename": "[별지 제22호서식] 응급환자이송업의(휴업¸ 폐업¸ 재개업)신고서(응급의료에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745805"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745805",
+   "filename": "[별지 제22호서식] 응급환자이송업의(휴업¸ 폐업¸ 재개업)신고서(응급의료에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8924,6 +9498,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8943,11 +9518,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745615"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745615",
+   "filename": "[별지 제13호의3서식] (응급구조사 양성대학¸ 응급구조사 양성기관) 지정신청서(응급의료에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745613"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745613",
+   "filename": "[별지 제13호의3서식] (응급구조사 양성대학¸ 응급구조사 양성기관) 지정신청서(응급의료에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8959,6 +9536,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -8979,11 +9557,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177567"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177567",
+   "filename": "[별지 제1호의3서식] 감염병(발생¸ 사망(검안))신고서(감염병의 예방 및 관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177565"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177565",
+   "filename": "[별지 제1호의3서식] 감염병(발생¸ 사망(검안))신고서(감염병의 예방 및 관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -8996,6 +9576,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "감염병 환자가 발생했을 때 의료기관·학교가 보건소에 신고하는 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -9013,11 +9594,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177779"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177779",
+   "filename": "[별지 제16호서식] 예방접종증명서(감염병의 예방 및 관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177777"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177777",
+   "filename": "[별지 제16호서식] 예방접종증명서(감염병의 예방 및 관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9030,6 +9613,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "예방접종 이력을 증명받을 때 쓰는 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -9049,11 +9633,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177591"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177591",
+   "filename": "[별지 제2호서식] 예방접종 후 이상반응 발생신고(보고)서(감염병의 예방 및 관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177589"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177589",
+   "filename": "[별지 제2호서식] 예방접종 후 이상반응 발생신고(보고)서(감염병의 예방 및 관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9065,6 +9651,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9085,11 +9672,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177797"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177797",
+   "filename": "[별지 제18호의2서식] 예방접종 유급휴가 비용지원 신청서(사업주¸ 예술인 및 노무제공자)(감염병의 예방 및 관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177795"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177795",
+   "filename": "[별지 제18호의2서식] 예방접종 유급휴가 비용지원 신청서(사업주¸ 예술인 및 노무제공자)(감염병의 예방 및 관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9102,6 +9691,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "직원 예방접종 유급휴가 비용을 지원받을 때 사업주가 냅니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -9120,11 +9710,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172105083"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172105083",
+   "filename": "[별지 제31호서식] 국제공인예방접종증명서 발급신청서(검역법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172105081"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172105081",
+   "filename": "[별지 제31호서식] 국제공인예방접종증명서 발급신청서(검역법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9137,6 +9729,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "해외여행·유학에 필요한 국제 예방접종증명서를 받을 때 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9156,11 +9749,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076057"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076057",
+   "filename": "[별지 제1호서식] 임산부ㆍ영유아 신고서 모자보건수첩 재발급 신청서(모자보건법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076055"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076055",
+   "filename": "[별지 제1호서식] 임산부ㆍ영유아 신고서 모자보건수첩 재발급 신청서(모자보건법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9173,6 +9768,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "임산부·영유아 신고와 모자보건수첩 재발급을 함께 하는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9192,11 +9788,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076457"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076457",
+   "filename": "[별지 제9호서식] 난임시술(자궁내 정자주입 시술) 의료기관 지정신청서(모자보건법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076455"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076455",
+   "filename": "[별지 제9호서식] 난임시술(자궁내 정자주입 시술) 의료기관 지정신청서(모자보건법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9208,6 +9806,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9229,11 +9828,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076569"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076569",
+   "filename": "[별지 제22호서식] 산후조리업 (폐업¸ 휴업¸ 재개) 신고서(모자보건법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076567"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076567",
+   "filename": "[별지 제22호서식] 산후조리업 (폐업¸ 휴업¸ 재개) 신고서(모자보건법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9245,6 +9846,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9266,11 +9868,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171721799"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171721799",
+   "filename": "[별지 제8호서식] [약국¸ 안전상비의약품 판매업¸ 의약품 판매업(폐업¸ 휴업¸ 업무재개)]신고서(약사법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171721797"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171721797",
+   "filename": "[별지 제8호서식] [약국¸ 안전상비의약품 판매업¸ 의약품 판매업(폐업¸ 휴업¸ 업무재개)]신고서(약사법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9282,6 +9886,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -9303,11 +9908,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171722009"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171722009",
+   "filename": "[별지 제29호서식] (약사¸ 한약사) 면허증 재발급 신청서(약사법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171722007"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171722007",
+   "filename": "[별지 제29호서식] (약사¸ 한약사) 면허증 재발급 신청서(약사법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9319,6 +9926,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -9338,11 +9946,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163696645"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163696645",
+   "filename": "[별지 제1호서식] 정신건강전문요원 자격증 발급신청서(정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163696643"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163696643",
+   "filename": "[별지 제1호서식] 정신건강전문요원 자격증 발급신청서(정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9354,6 +9964,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9374,11 +9985,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154065299"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154065299",
+   "filename": "[별지 제6호서식] 장기등 및 조직 기증희망자 등록신청서(장기등 이식에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154065297"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154065297",
+   "filename": "[별지 제6호서식] 장기등 및 조직 기증희망자 등록신청서(장기등 이식에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9391,6 +10004,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "장기기증 희망 등록을 할 때 쓰는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9409,11 +10023,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154065293"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154065293",
+   "filename": "[별지 제5호서식] 장기등이식대기자 등록신청서(장기등 이식에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154065291"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154065291",
+   "filename": "[별지 제5호서식] 장기등이식대기자 등록신청서(장기등 이식에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9425,6 +10041,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9445,11 +10062,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908255"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908255",
+   "filename": "[별지 제4호의2서식] 의료급여기관선택사실통보서(의료급여법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908253"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908253",
+   "filename": "[별지 제4호의2서식] 의료급여기관선택사실통보서(의료급여법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9462,6 +10081,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "의료급여 수급자가 진료받을 병원을 바꿀 때 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9476,18 +10096,23 @@ window.DOCUHUB_FORMS = [
   "휠체어",
   "의료용",
   "스쿠터",
-  "처방전"
+  "처방전",
+  "처방",
+  "약",
+  "병원서류"
  ],
  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18482103&lsiSeq=290599",
  "pageLabel": "법령 원문·서식 보기",
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566549"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566549",
+   "filename": "[별지 제22호의2서식] 보조기기(수동ㆍ전동휠체어 및 의료용 스쿠터) 처방전(국민건강보험법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566547"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566547",
+   "filename": "[별지 제22호의2서식] 보조기기(수동ㆍ전동휠체어 및 의료용 스쿠터) 처방전(국민건강보험법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9499,6 +10124,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9519,11 +10145,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144247"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144247",
+   "filename": "[별지 제1호의4서식] 장애인 등록 및 서비스 신청서(장애인복지법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144245"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144245",
+   "filename": "[별지 제1호의4서식] 장애인 등록 및 서비스 신청서(장애인복지법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9536,6 +10164,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "장애인 등록을 신청할 때 주민센터에 내는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9553,11 +10182,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144327"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144327",
+   "filename": "[별지 제9호서식] 장애인증명서(장애인복지법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144325"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144325",
+   "filename": "[별지 제9호서식] 장애인증명서(장애인복지법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9570,6 +10201,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "장애인 등록 사실을 증명하는 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -9589,11 +10221,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144295"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144295",
+   "filename": "[별지 제5호서식] 장애인등록증 기재사항 변경신청서(장애인복지법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144293"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144293",
+   "filename": "[별지 제5호서식] 장애인등록증 기재사항 변경신청서(장애인복지법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9605,6 +10239,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9625,11 +10260,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144315"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144315",
+   "filename": "[별지 제7호의2서식] 장애인 등록 취소 신청서(장애인복지법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144313"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144313",
+   "filename": "[별지 제7호의2서식] 장애인 등록 취소 신청서(장애인복지법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9641,6 +10278,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -9661,11 +10299,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144381"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144381",
+   "filename": "[별지 제15호서식] 장애인 보조견표지 발급(재발급) 신청서(장애인복지법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144379"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144379",
+   "filename": "[별지 제15호서식] 장애인 보조견표지 발급(재발급) 신청서(장애인복지법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9677,6 +10317,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9696,11 +10337,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144675"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144675",
+   "filename": "[별지 제42호서식] 장애인복지급여수급계좌 입금 신청서(장애인복지법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144673"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144673",
+   "filename": "[별지 제42호서식] 장애인복지급여수급계좌 입금 신청서(장애인복지법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9712,6 +10355,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9732,11 +10376,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144413"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144413",
+   "filename": "[별지 제20호서식] 장애인복지시설 설치ㆍ운영 신고서(장애인복지법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144411"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144411",
+   "filename": "[별지 제20호서식] 장애인복지시설 설치ㆍ운영 신고서(장애인복지법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9748,6 +10394,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9768,11 +10415,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169888237"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169888237",
+   "filename": "[별지 제15호서식] 장애인 고용계획 및 실시상황 보고서¸ 장애인 고용부담금(신고서¸ 수정신고서)¸ 장애인 고용장려금 지급신청서¸ 장애인 고용부담금 분할납부 신청서(장애인고용촉진 및 직업재활법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169888235"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169888235",
+   "filename": "[별지 제15호서식] 장애인 고용계획 및 실시상황 보고서¸ 장애인 고용부담금(신고서¸ 수정신고서)¸ 장애인 고용장려금 지급신청서¸ 장애인 고용부담금 분할납부 신청서(장애인고용촉진 및 직업재활법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9785,6 +10434,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "장애인 의무고용 사업장이 부담금을 신고하거나 장려금을 청구할 때 씁니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -9804,11 +10454,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169888295"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169888295",
+   "filename": "[별지 제23호의2서식] 장애인 고용부담금 이의신청서(장애인고용촉진 및 직업재활법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169888293"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169888293",
+   "filename": "[별지 제23호의2서식] 장애인 고용부담금 이의신청서(장애인고용촉진 및 직업재활법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9820,6 +10472,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9841,11 +10494,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169888149"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169888149",
+   "filename": "[별지 제3호의2서식] 중증장애인 근로자 출퇴근 교통비 지원 신청서(장애인고용촉진 및 직업재활법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169888147"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169888147",
+   "filename": "[별지 제3호의2서식] 중증장애인 근로자 출퇴근 교통비 지원 신청서(장애인고용촉진 및 직업재활법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9857,6 +10512,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -9878,11 +10534,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169888155"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169888155",
+   "filename": "[별지 제3호의3서식] 장애인 근로자 작업 보조 공학기기ㆍ장비 지원 신청서(장애인고용촉진 및 직업재활법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169888153"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169888153",
+   "filename": "[별지 제3호의3서식] 장애인 근로자 작업 보조 공학기기ㆍ장비 지원 신청서(장애인고용촉진 및 직업재활법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9894,6 +10552,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -9912,11 +10571,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420741"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420741",
+   "filename": "[별지 제1호서식] 한부모가족증명서 발급신청서(한부모가족지원법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420739"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420739",
+   "filename": "[별지 제1호서식] 한부모가족증명서 발급신청서(한부모가족지원법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9929,6 +10590,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "한부모가족 지원을 받을 때 필요한 증명서를 신청하는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -9946,11 +10608,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420747"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420747",
+   "filename": "[별지 제2호서식] 한부모가족증명서(한부모가족지원법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420745"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420745",
+   "filename": "[별지 제2호서식] 한부모가족증명서(한부모가족지원법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9962,6 +10626,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -9980,11 +10645,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420765"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420765",
+   "filename": "[별지 제4호서식] 한부모가족복지시설 설치신고서(한부모가족지원법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420763"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420763",
+   "filename": "[별지 제4호서식] 한부모가족복지시설 설치신고서(한부모가족지원법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -9996,6 +10663,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10016,11 +10684,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420759"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420759",
+   "filename": "[별지 제3호의2서식] 청소년 한부모 건강진단 신청서(한부모가족지원법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420757"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420757",
+   "filename": "[별지 제3호의2서식] 청소년 한부모 건강진단 신청서(한부모가족지원법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10032,6 +10702,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10051,11 +10722,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167119"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167119",
+   "filename": "[별지 제1호서식] 아동수당 관련 위임장(아동수당법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167117"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167117",
+   "filename": "[별지 제1호서식] 아동수당 관련 위임장(아동수당법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10067,6 +10740,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10087,11 +10761,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167125"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167125",
+   "filename": "[별지 제2호서식] 아동수당 대리수령 등 입금계좌 변경 신청서(아동수당법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167123"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167123",
+   "filename": "[별지 제2호서식] 아동수당 대리수령 등 입금계좌 변경 신청서(아동수당법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10103,6 +10779,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10123,11 +10800,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167153"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167153",
+   "filename": "[별지 제5호서식] 아동수당 보호자 변경 신청서(아동수당법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167151"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167151",
+   "filename": "[별지 제5호서식] 아동수당 보호자 변경 신청서(아동수당법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10139,6 +10818,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10160,11 +10840,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167167"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167167",
+   "filename": "[별지 제7호서식] 아동수당 지급 정지 사유의 발생 등 신고서(아동수당법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167165"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167165",
+   "filename": "[별지 제7호서식] 아동수당 지급 정지 사유의 발생 등 신고서(아동수당법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10176,6 +10858,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10196,11 +10879,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167139"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167139",
+   "filename": "[별지 제3호서식] 미지급 아동수당 지급 청구서(아동수당법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167137"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169167137",
+   "filename": "[별지 제3호서식] 미지급 아동수당 지급 청구서(아동수당법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10212,6 +10897,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10223,18 +10909,22 @@ window.DOCUHUB_FORMS = [
  "basis": "「노인장기요양보험법 시행규칙」 [서식 1의2]",
  "kw": [
   "장기요양인정",
-  "신청서"
+  "신청서",
+  "의사소견서",
+  "요양등급"
  ],
  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17831953&lsiSeq=280315",
  "pageLabel": "법령 원문·서식 보기",
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159225813"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159225813",
+   "filename": "[별지 제1호의2서식] 장기요양인정 신청서¸ 장기요양인정 갱신신청서¸ 장기요양등급 변경신청서¸ 장기요양 급여종류ㆍ내용 변경신청서(노인장기요양보험법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159225811"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159225811",
+   "filename": "[별지 제1호의2서식] 장기요양인정 신청서¸ 장기요양인정 갱신신청서¸ 장기요양등급 변경신청서¸ 장기요양 급여종류ㆍ내용 변경신청서(노인장기요양보험법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10247,6 +10937,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "부모님 돌봄(장기요양등급)을 신청할 때 내는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10259,18 +10950,23 @@ window.DOCUHUB_FORMS = [
  "kw": [
   "가족요양비",
   "지급",
-  "신청서"
+  "신청서",
+  "본인부담",
+  "환급",
+  "건강보험"
  ],
  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17832001&lsiSeq=280315",
  "pageLabel": "법령 원문·서식 보기",
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159226007"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159226007",
+   "filename": "[별지 제17호서식] 가족요양비 지급 신청서(노인장기요양보험법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159226005"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159226005",
+   "filename": "[별지 제17호서식] 가족요양비 지급 신청서(노인장기요양보험법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10282,6 +10978,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10295,18 +10992,22 @@ window.DOCUHUB_FORMS = [
   "장기요양기관",
   "폐업",
   "휴업",
-  "신고서"
+  "신고서",
+  "의사소견서",
+  "요양등급"
  ],
  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17832025&lsiSeq=280315",
  "pageLabel": "법령 원문·서식 보기",
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159226103"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159226103",
+   "filename": "[별지 제26호서식] 장기요양기관 (폐업¸ 휴업¸ 지정 비갱신) 신고서(노인장기요양보험법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159226101"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159226101",
+   "filename": "[별지 제26호서식] 장기요양기관 (폐업¸ 휴업¸ 지정 비갱신) 신고서(노인장기요양보험법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10318,6 +11019,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10336,11 +11038,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164709461"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164709461",
+   "filename": "[별지 제13호서식] 노인주거복지시설 설치신고서(노인복지법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164709459"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164709459",
+   "filename": "[별지 제13호서식] 노인주거복지시설 설치신고서(노인복지법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10352,6 +11056,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10372,11 +11077,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168658177"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168658177",
+   "filename": "[별지 제1호서식] 등급별 사회복지사자격증 발급 신청서(사회복지사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168658175"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168658175",
+   "filename": "[별지 제1호서식] 등급별 사회복지사자격증 발급 신청서(사회복지사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10388,6 +11095,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -10408,11 +11116,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168658331"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168658331",
+   "filename": "[별지 제15호서식] 사회복지시설 설치ㆍ운영 신고서(사회복지사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168658329"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168658329",
+   "filename": "[별지 제15호서식] 사회복지시설 설치ㆍ운영 신고서(사회복지사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10424,6 +11134,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10443,11 +11154,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168658253"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168658253",
+   "filename": "[별지 제7호서식] 사회복지법인 설립허가 신청서(사회복지사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168658251"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168658251",
+   "filename": "[별지 제7호서식] 사회복지법인 설립허가 신청서(사회복지사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10459,6 +11172,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10477,11 +11191,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=149095545"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=149095545",
+   "filename": "[별지 제1호의2서식] (광역¸ 지역)자활센터 지정신청서(국민기초생활 보장법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=149095541"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=149095541",
+   "filename": "[별지 제1호의2서식] (광역¸ 지역)자활센터 지정신청서(국민기초생활 보장법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10493,6 +11209,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10512,11 +11229,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169900845"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169900845",
+   "filename": "[별지 제21호서식] 아동복지시설 설치 신고서(아동복지법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169900843"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169900843",
+   "filename": "[별지 제21호서식] 아동복지시설 설치 신고서(아동복지법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10528,6 +11247,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10546,11 +11266,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391929"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391929",
+   "filename": "[별지 제6호서식] 사업장폐기물배출자(신고서¸ 변경신고서)(「폐기물관리법 시행규칙」 제18조제2항제1호 및 제4항에 해당하는 경우)(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391927"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391927",
+   "filename": "[별지 제6호서식] 사업장폐기물배출자(신고서¸ 변경신고서)(「폐기물관리법 시행규칙」 제18조제2항제1호 및 제4항에 해당하는 경우)(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10563,6 +11285,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "공장·사업장에서 폐기물이 나올 때 구청에 배출자 신고를 하는 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -10582,11 +11305,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391975"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391975",
+   "filename": "[별지 제12호서식] 폐기물 처리계획(변경)서(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391973"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391973",
+   "filename": "[별지 제12호서식] 폐기물 처리계획(변경)서(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10598,6 +11323,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -10618,11 +11344,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391789"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391789",
+   "filename": "[별지 제1호서식] 폐기물 수집ㆍ운반업자 등의 임시보관장소(설치승인¸ 변경승인) 신청서(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391787"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391787",
+   "filename": "[별지 제1호서식] 폐기물 수집ㆍ운반업자 등의 임시보관장소(설치승인¸ 변경승인) 신청서(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10634,6 +11362,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -10654,11 +11383,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392649"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392649",
+   "filename": "[별지 제68호서식] 폐기물 수집ㆍ운반증 발급신청서(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392647"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392647",
+   "filename": "[별지 제68호서식] 폐기물 수집ㆍ운반증 발급신청서(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10670,6 +11401,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -10693,11 +11425,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391879"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391879",
+   "filename": "[별지 제4호의11서식] 음식물류 폐기물 발생 억제 및 처리 계획(신고서¸ 변경신고서)(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391877"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391877",
+   "filename": "[별지 제4호의11서식] 음식물류 폐기물 발생 억제 및 처리 계획(신고서¸ 변경신고서)(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10710,6 +11444,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "음식점·급식소가 음식물 쓰레기 처리 계획을 신고할 때 냅니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -10731,11 +11466,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171151769"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171151769",
+   "filename": "[별지 제1호서식] 소음ㆍ진동배출시설 설치(허가신청서¸ 신고서)(소음ㆍ진동관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171151767"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171151767",
+   "filename": "[별지 제1호서식] 소음ㆍ진동배출시설 설치(허가신청서¸ 신고서)(소음ㆍ진동관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10747,6 +11484,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10766,11 +11504,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171152027"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171152027",
+   "filename": "[별지 제25호서식] 소음도 (검사¸ 검사면세) 신청서(소음ㆍ진동관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171152025"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171152025",
+   "filename": "[별지 제25호서식] 소음도 (검사¸ 검사면세) 신청서(소음ㆍ진동관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10782,6 +11522,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10800,11 +11541,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171151863"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171151863",
+   "filename": "[별지 제13호서식] 자동차소음 인증신청서(소음ㆍ진동관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171151861"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171151861",
+   "filename": "[별지 제13호서식] 자동차소음 인증신청서(소음ㆍ진동관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10816,6 +11559,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10834,11 +11578,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171667761"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171667761",
+   "filename": "[별지 제4호서식] 특정토양오염관리대상시설 설치신고서(토양환경보전법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171667759"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171667759",
+   "filename": "[별지 제4호서식] 특정토양오염관리대상시설 설치신고서(토양환경보전법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10851,6 +11597,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "주유소 등 토양오염 우려 시설을 설치할 때 신고하는 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -10869,11 +11616,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171667781"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171667781",
+   "filename": "[별지 제7호서식] 토양오염검사(토양오염도검사.누출검사)신청서(토양환경보전법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171667779"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171667779",
+   "filename": "[별지 제7호서식] 토양오염검사(토양오염도검사.누출검사)신청서(토양환경보전법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10885,6 +11634,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -10903,11 +11653,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171667855"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171667855",
+   "filename": "[별지 제15호서식] 토양정화업(등록¸ 변경등록)신청서(토양환경보전법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171667853"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171667853",
+   "filename": "[별지 제15호서식] 토양정화업(등록¸ 변경등록)신청서(토양환경보전법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10919,6 +11671,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -10937,11 +11690,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728323"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728323",
+   "filename": "[별지 제1호서식] (제조¸ 수입) 화학물질 확인명세서(화학물질관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728321"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728321",
+   "filename": "[별지 제1호서식] (제조¸ 수입) 화학물질 확인명세서(화학물질관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10954,6 +11709,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "화학물질을 제조·수입할 때 제출하는 확인명세서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -10972,11 +11728,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728331"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728331",
+   "filename": "[별지 제2호서식] (제조¸ 수입) 화학물질확인 증명신청서(화학물질관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728329"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728329",
+   "filename": "[별지 제2호서식] (제조¸ 수입) 화학물질확인 증명신청서(화학물질관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -10988,6 +11746,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11008,11 +11767,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728731"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728731",
+   "filename": "[별지 제43호서식] 유해화학물질 [제조업¸ 판매업¸ 보관ㆍ저장업¸ 운반업¸ 사용업(허가신청서¸ 신고서)](화학물질관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728729"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728729",
+   "filename": "[별지 제43호서식] 유해화학물질 [제조업¸ 판매업¸ 보관ㆍ저장업¸ 운반업¸ 사용업(허가신청서¸ 신고서)](화학물질관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11024,6 +11785,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11044,11 +11806,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728813"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728813",
+   "filename": "[별지 제49호서식] 유해화학물질관리자 (선임¸ 해임¸ 퇴직) 신고서(화학물질관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728811"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728811",
+   "filename": "[별지 제49호서식] 유해화학물질관리자 (선임¸ 해임¸ 퇴직) 신고서(화학물질관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11060,6 +11824,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11079,11 +11844,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728797"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728797",
+   "filename": "[별지 제48호서식] 유해화학물질 취급 도급신고서(화학물질관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728795"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156728795",
+   "filename": "[별지 제48호서식] 유해화학물질 취급 도급신고서(화학물질관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11095,6 +11862,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11114,11 +11882,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165093083"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165093083",
+   "filename": "[별지 제16호서식] 폐수배출시설 및 수질오염방지시설의 가동시작 신고서(물환경보전법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165093081"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165093081",
+   "filename": "[별지 제16호서식] 폐수배출시설 및 수질오염방지시설의 가동시작 신고서(물환경보전법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11130,6 +11900,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11149,11 +11920,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165082199"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165082199",
+   "filename": "[별지 제7호서식] 배수설비 설치 신고서(하수도법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165082197"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165082197",
+   "filename": "[별지 제7호서식] 배수설비 설치 신고서(하수도법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11166,6 +11939,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건물 하수 배관(배수설비)을 설치할 때 구청에 신고하는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11185,11 +11959,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165093317"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165093317",
+   "filename": "[별지 제32호의4서식] 배수설비 설치(승인¸ 변경승인)신청서(물환경보전법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165093315"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165093315",
+   "filename": "[별지 제32호의4서식] 배수설비 설치(승인¸ 변경승인)신청서(물환경보전법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11201,6 +11977,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11221,11 +11998,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165093389"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165093389",
+   "filename": "[별지 제37호서식] 기타수질오염원 설치ㆍ관리신고서(물환경보전법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165093387"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165093387",
+   "filename": "[별지 제37호서식] 기타수질오염원 설치ㆍ관리신고서(물환경보전법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11237,6 +12016,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11255,11 +12035,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172515329"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172515329",
+   "filename": "[별지 제19호서식] (대기¸ 폐수)배출부과금 조정신청서(대기환경보전법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172515327"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172515327",
+   "filename": "[별지 제19호서식] (대기¸ 폐수)배출부과금 조정신청서(대기환경보전법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11271,6 +12053,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -11289,11 +12072,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172515403"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172515403",
+   "filename": "[별지 제22호서식] 고체연료 사용승인신청서(대기환경보전법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172515401"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172515401",
+   "filename": "[별지 제22호서식] 고체연료 사용승인신청서(대기환경보전법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11305,6 +12090,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -11325,11 +12111,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172515763"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172515763",
+   "filename": "[별지 제47호서식] 배출가스 전문정비사업 등록신청서(대기환경보전법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172515761"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172515761",
+   "filename": "[별지 제47호서식] 배출가스 전문정비사업 등록신청서(대기환경보전법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11341,6 +12129,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11360,11 +12149,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432389"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432389",
+   "filename": "[별지 제14호서식] 멸종위기 야생생물 보관신고서(야생생물 보호 및 관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432387"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432387",
+   "filename": "[별지 제14호서식] 멸종위기 야생생물 보관신고서(야생생물 보호 및 관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11376,6 +12167,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -11397,11 +12189,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432561"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432561",
+   "filename": "[별지 제27호서식] 야생생물 포획ㆍ채취 또는 고사 허가 신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432559"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432559",
+   "filename": "[별지 제27호서식] 야생생물 포획ㆍ채취 또는 고사 허가 신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11413,6 +12207,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -11432,11 +12227,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162680313"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162680313",
+   "filename": "[별지 제18호서식] 자연환경해설사 양성기관(지정¸ 재지정)신청서(자연환경보전법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162680311"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162680311",
+   "filename": "[별지 제18호서식] 자연환경해설사 양성기관(지정¸ 재지정)신청서(자연환경보전법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11448,6 +12245,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11469,11 +12267,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158670629"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158670629",
+   "filename": "[별지 제8호서식] 환경영향평가 대상사업(착공¸ 준공¸ 공사 중지¸ 공사 재개)통보서(환경영향평가법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158670627"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158670627",
+   "filename": "[별지 제8호서식] 환경영향평가 대상사업(착공¸ 준공¸ 공사 중지¸ 공사 재개)통보서(환경영향평가법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11485,6 +12285,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11502,11 +12303,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090525"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090525",
+   "filename": "[별지 제3호서식] 농지취득자격증명신청서(농지법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090523"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090523",
+   "filename": "[별지 제3호서식] 농지취득자격증명신청서(농지법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11519,6 +12322,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "농지를 살 때 필요한 농지취득자격증명을 신청하는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11536,11 +12340,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090639"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090639",
+   "filename": "[별지 제14호서식] 농지전용(허가¸ 변경허가)신청서(농지법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090637"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090637",
+   "filename": "[별지 제14호서식] 농지전용(허가¸ 변경허가)신청서(농지법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11553,6 +12359,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "농지를 집·공장 등 다른 용도로 바꿀 때 허가를 신청하는 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -11570,11 +12377,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090695"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090695",
+   "filename": "[별지 제22호서식] 농지전용(신고서¸ 변경신고서)(농지법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090693"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090693",
+   "filename": "[별지 제22호서식] 농지전용(신고서¸ 변경신고서)(농지법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11586,6 +12395,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11605,11 +12415,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090717"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090717",
+   "filename": "[별지 제25호서식] 농지의 타용도일시사용(허가¸ 변경허가)신청서(농지법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090715"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090715",
+   "filename": "[별지 제25호서식] 농지의 타용도일시사용(허가¸ 변경허가)신청서(농지법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11621,6 +12433,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -11639,11 +12452,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090965"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090965",
+   "filename": "[별지 제57호의2서식] 농지개량행위(신고서¸ 변경신고서)(농지법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090963"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170090963",
+   "filename": "[별지 제57호의2서식] 농지개량행위(신고서¸ 변경신고서)(농지법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11655,6 +12470,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -11674,11 +12490,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166068179"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166068179",
+   "filename": "[별지 제1호서식] 농업경영체 등록신청서(농업인용)(농어업경영체 육성 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166068057"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166068057",
+   "filename": "[별지 제1호서식] 농업경영체 등록신청서(농업인용)(농어업경영체 육성 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11691,6 +12509,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "보조금·직불금을 받으려면 먼저 하는 농업경영체 등록 신청서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11709,11 +12528,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166068311"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166068311",
+   "filename": "[별지 제6호서식] 농업경영체 변경등록신청서(농어업경영체 육성 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166068309"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166068309",
+   "filename": "[별지 제6호서식] 농업경영체 변경등록신청서(농어업경영체 육성 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11725,6 +12546,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11743,11 +12565,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166068271"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166068271",
+   "filename": "[별지 제2호의5서식] 농업경영체 증명서(농어업경영체 육성 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166068269"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166068269",
+   "filename": "[별지 제2호의5서식] 농업경영체 증명서(농어업경영체 육성 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11759,6 +12583,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -11777,11 +12602,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166068503"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166068503",
+   "filename": "[별지 제22호의2서식] 농업회사법인[(합명¸ 합자¸ 유한책임¸ 유한¸ 주식)회사]설립신고서(농어업경영체 육성 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166068501"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166068501",
+   "filename": "[별지 제22호의2서식] 농업회사법인[(합명¸ 합자¸ 유한책임¸ 유한¸ 주식)회사]설립신고서(농어업경영체 육성 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11793,6 +12620,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11811,11 +12639,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349759"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349759",
+   "filename": "[별지 제29호의2서식] 가축사육업 등록신청서(한우ㆍ육우¸ 젖소¸ 돼지¸ 닭¸ 오리¸ 양¸ 사슴¸ 거위¸ 칠면조¸ 메추리¸ 타조¸ 꿩¸ 기타)(축산법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349757"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349757",
+   "filename": "[별지 제29호의2서식] 가축사육업 등록신청서(한우ㆍ육우¸ 젖소¸ 돼지¸ 닭¸ 오리¸ 양¸ 사슴¸ 거위¸ 칠면조¸ 메추리¸ 타조¸ 꿩¸ 기타)(축산법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11828,6 +12658,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "소·돼지·닭 등을 일정 규모 이상 기를 때 등록하는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11849,11 +12680,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349775"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349775",
+   "filename": "[별지 제29호의4서식] 가축사육업(휴업¸ 폐업¸ 영업재개¸ 등록사항 변경)신고서(축산법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349773"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349773",
+   "filename": "[별지 제29호의4서식] 가축사육업(휴업¸ 폐업¸ 영업재개¸ 등록사항 변경)신고서(축산법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11865,6 +12698,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11883,11 +12717,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349609"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349609",
+   "filename": "[별지 제16호서식] 종축업(허가¸ 변경 허가¸ 휴업¸ 폐업¸ 영업재개)신청서¸ 신고서(축산법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349607"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349607",
+   "filename": "[별지 제16호서식] 종축업(허가¸ 변경 허가¸ 휴업¸ 폐업¸ 영업재개)신청서¸ 신고서(축산법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11899,6 +12735,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -11918,11 +12755,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349841"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349841",
+   "filename": "[별지 제35호의4서식] 가축거래상인 등록 신청서¸ 가축거래상인(휴업¸ 폐업¸ 영업재개¸ 등록사항 변경)신고서(축산법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349839"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349839",
+   "filename": "[별지 제35호의4서식] 가축거래상인 등록 신청서¸ 가축거래상인(휴업¸ 폐업¸ 영업재개¸ 등록사항 변경)신고서(축산법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11934,6 +12773,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11952,11 +12792,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349507"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349507",
+   "filename": "[별지 제1호서식] 가축인공수정사 면허신청서(축산법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349505"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349505",
+   "filename": "[별지 제1호서식] 가축인공수정사 면허신청서(축산법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -11968,6 +12810,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -11987,11 +12830,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349881"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349881",
+   "filename": "[별지 제36호서식] 축산물 (소¸ 돼지¸ 말)등급판정신청서(축산법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349879"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349879",
+   "filename": "[별지 제36호서식] 축산물 (소¸ 돼지¸ 말)등급판정신청서(축산법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12003,6 +12848,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12021,11 +12867,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169650699"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169650699",
+   "filename": "[별지 제1호의9서식] 가축방역위생관리업 신고서(가축전염병 예방법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169650697"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169650697",
+   "filename": "[별지 제1호의9서식] 가축방역위생관리업 신고서(가축전염병 예방법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12037,6 +12885,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -12054,11 +12903,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169650913"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169650913",
+   "filename": "[별지 제14호서식] 동물검역신청서(APPLICATION FOR ANIMAL QUARANTINE)(가축전염병 예방법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169650911"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169650911",
+   "filename": "[별지 제14호서식] 동물검역신청서(APPLICATION FOR ANIMAL QUARANTINE)(가축전염병 예방법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12071,6 +12922,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "반려동물·가축을 수입할 때 동물검역을 신청하는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12090,11 +12942,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169650663"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169650663",
+   "filename": "[별지 제1호의4서식] 입국자 동물검역 신고서(가축전염병 예방법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169650661"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169650661",
+   "filename": "[별지 제1호의4서식] 입국자 동물검역 신고서(가축전염병 예방법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12106,6 +12960,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12125,11 +12980,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503057"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503057",
+   "filename": "[별지 제4호서식] 식물검역대상물품 수입신고 및 검역신청서(식물방역법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503055"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503055",
+   "filename": "[별지 제4호서식] 식물검역대상물품 수입신고 및 검역신청서(식물방역법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12141,6 +12998,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -12159,11 +13017,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503263"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503263",
+   "filename": "[별지 제25호서식] 수출식물 검역신청서(식물방역법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503261"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503261",
+   "filename": "[별지 제25호서식] 수출식물 검역신청서(식물방역법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12175,6 +13035,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12193,11 +13054,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503425"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503425",
+   "filename": "[별지 제34호서식] 수출입목재열처리업 등록신청서(식물방역법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503423"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503423",
+   "filename": "[별지 제34호서식] 수출입목재열처리업 등록신청서(식물방역법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12209,6 +13072,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -12228,11 +13092,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925477"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925477",
+   "filename": "[별지 제30호서식] 식품 영업허가 신청서(식품위생법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925475"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925475",
+   "filename": "[별지 제30호서식] 식품 영업허가 신청서(식품위생법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12244,6 +13110,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12263,11 +13130,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925533"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925533",
+   "filename": "[별지 제37호서식] 식품 영업 신고서(식품위생법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925531"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925531",
+   "filename": "[별지 제37호서식] 식품 영업 신고서(식품위생법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12280,6 +13149,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "식당·카페 등 식품접객업을 열 때 구청에 내는 신고서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12299,11 +13169,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925593"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925593",
+   "filename": "[별지 제42호서식] 영업의 폐업신고서(식품위생법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925591"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925591",
+   "filename": "[별지 제42호서식] 영업의 폐업신고서(식품위생법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12315,6 +13187,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12333,11 +13206,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164785065"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164785065",
+   "filename": "[별지 제6호서식] 건강기능식품 영업신고서(건강기능식품에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164785063"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164785063",
+   "filename": "[별지 제6호서식] 건강기능식품 영업신고서(건강기능식품에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12349,6 +13224,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -12367,11 +13243,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164785129"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164785129",
+   "filename": "[별지 제15호서식] 건강기능식품 품목제조신고서(건강기능식품에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164785127"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164785127",
+   "filename": "[별지 제15호서식] 건강기능식품 품목제조신고서(건강기능식품에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12383,6 +13261,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -12401,11 +13280,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170144121"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170144121",
+   "filename": "[별지 제25호서식] 수입식품등의 수입신고서(수입식품안전관리 특별법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170144119"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170144119",
+   "filename": "[별지 제25호서식] 수입식품등의 수입신고서(수입식품안전관리 특별법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12417,6 +13298,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12435,11 +13317,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164861667"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164861667",
+   "filename": "[별지 제9호서식] 수산물가공업 신고서(수산식품산업의 육성 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164861665"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164861665",
+   "filename": "[별지 제9호서식] 수산물가공업 신고서(수산식품산업의 육성 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12451,6 +13335,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12469,11 +13354,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171491875"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171491875",
+   "filename": "[별지 제41호서식] 어업폐업 신고서(수산업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171491873"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171491873",
+   "filename": "[별지 제41호서식] 어업폐업 신고서(수산업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12485,6 +13372,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12504,11 +13392,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164861807"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164861807",
+   "filename": "[별지 제31호서식] 수산가공식품 원산지인증 신청서(수산식품산업의 육성 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164861805"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164861805",
+   "filename": "[별지 제31호서식] 수산가공식품 원산지인증 신청서(수산식품산업의 육성 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12520,6 +13410,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -12540,11 +13431,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164246057"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164246057",
+   "filename": "[별지 제2호서식] 공익직접지불금 지급대상자 등록신청서(임업인용)(임업ㆍ산림 공익기능 증진을 위한 직접지불제도 운영에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164246055"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164246055",
+   "filename": "[별지 제2호서식] 공익직접지불금 지급대상자 등록신청서(임업인용)(임업ㆍ산림 공익기능 증진을 위한 직접지불제도 운영에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12556,6 +13449,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -12577,11 +13471,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314609"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314609",
+   "filename": "[별지 제59호서식] (자동차운전면허증 갱신¸ 자동차운전면허증 재발급¸ 영문ㆍ국제ㆍ모바일운전면허증 발급¸ 운전면허증갱신발급(적성검사)연기) 신청서(도로교통법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314607"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314607",
+   "filename": "[별지 제59호서식] (자동차운전면허증 갱신¸ 자동차운전면허증 재발급¸ 영문ㆍ국제ㆍ모바일운전면허증 발급¸ 운전면허증갱신발급(적성검사)연기) 신청서(도로교통법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12594,6 +13490,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "면허증 갱신·재발급, 영문·국제·모바일 면허증 발급을 한 장으로 신청합니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12616,11 +13513,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314675"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314675",
+   "filename": "[별지 제65호서식] 자동차 운전면허 정기(수시) 적성검사 (제1종 보통¸ 제2종) 신청서(도로교통법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314673"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314673",
+   "filename": "[별지 제65호서식] 자동차 운전면허 정기(수시) 적성검사 (제1종 보통¸ 제2종) 신청서(도로교통법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12633,6 +13532,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "면허 갱신 때 받는 적성검사 신청서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12656,11 +13556,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314665"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314665",
+   "filename": "[별지 제64호서식] 자동차 운전면허 정기(수시) 적성검사 제1종 (대형¸ 특수¸ 소형) 신청서(도로교통법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314663"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314663",
+   "filename": "[별지 제64호서식] 자동차 운전면허 정기(수시) 적성검사 제1종 (대형¸ 특수¸ 소형) 신청서(도로교통법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12672,6 +13574,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12691,11 +13594,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314831"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314831",
+   "filename": "[별지 제87호서식] 운전면허처분 이의 신청서(도로교통법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314829"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314829",
+   "filename": "[별지 제87호서식] 운전면허처분 이의 신청서(도로교통법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12708,6 +13613,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "면허 정지·취소 처분에 이의가 있을 때 내는 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -12726,11 +13632,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314047"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314047",
+   "filename": "[별지 제1호서식] 긴급자동차 지정신청서(도로교통법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314045"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314045",
+   "filename": "[별지 제1호서식] 긴급자동차 지정신청서(도로교통법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12742,6 +13650,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -12760,11 +13669,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172359979"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172359979",
+   "filename": "[별지 제68호서식] 이륜자동차 사용폐지신고서(자동차관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172359977"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172359977",
+   "filename": "[별지 제68호서식] 이륜자동차 사용폐지신고서(자동차관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12776,6 +13687,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -12795,11 +13707,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172359961"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172359961",
+   "filename": "[별지 제65호서식] 이륜자동차 신고사항변경신고서(자동차관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172359959"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172359959",
+   "filename": "[별지 제65호서식] 이륜자동차 신고사항변경신고서(자동차관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12811,6 +13725,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -12829,11 +13744,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172359841"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172359841",
+   "filename": "[별지 제57호서식] 지정정비사업자 지정신청서(자동차관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172359839"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172359839",
+   "filename": "[별지 제57호서식] 지정정비사업자 지정신청서(자동차관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12845,6 +13762,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12866,11 +13784,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172360105"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172360105",
+   "filename": "[별지 제81호서식] 자동차관리사업 신고서(휴업¸ 폐업¸ 재개업)(자동차관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172360103"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172360103",
+   "filename": "[별지 제81호서식] 자동차관리사업 신고서(휴업¸ 폐업¸ 재개업)(자동차관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12882,6 +13802,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12902,11 +13823,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172360161"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172360161",
+   "filename": "[별지 제86호서식] 경매장개설ㆍ운영승인신청서(자동차관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172360159"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172360159",
+   "filename": "[별지 제86호서식] 경매장개설ㆍ운영승인신청서(자동차관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12918,6 +13841,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12939,11 +13863,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172360245"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172360245",
+   "filename": "[별지 제94호의2서식] 온라인 자동차 매매정보제공 등록 신청서(자동차관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172360243"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172360243",
+   "filename": "[별지 제94호의2서식] 온라인 자동차 매매정보제공 등록 신청서(자동차관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12955,6 +13881,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -12973,11 +13900,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172359585"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172359585",
+   "filename": "[별지 제34호의12서식] 저속전기자동차 운행허가신청서(자동차관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172359583"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172359583",
+   "filename": "[별지 제34호의12서식] 저속전기자동차 운행허가신청서(자동차관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -12989,6 +13918,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13007,11 +13937,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964069"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964069",
+   "filename": "[별지 제6호서식] 여객자동차운송사업 면허신청서(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964067"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964067",
+   "filename": "[별지 제6호서식] 여객자동차운송사업 면허신청서(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13024,6 +13956,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "버스·택시 등 여객운송사업을 시작할 때 내는 면허 신청서입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -13042,11 +13975,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964091"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964091",
+   "filename": "[별지 제9호서식] 여객자동차운송사업 등록신청서(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964089"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964089",
+   "filename": "[별지 제9호서식] 여객자동차운송사업 등록신청서(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13058,6 +13993,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13079,11 +14015,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964283"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964283",
+   "filename": "[별지 제28호서식] [버스¸ 택시(운전자격증¸ 운전자격증명)]발급¸ 정정 및 재발급 신청서(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964281"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964281",
+   "filename": "[별지 제28호서식] [버스¸ 택시(운전자격증¸ 운전자격증명)]발급¸ 정정 및 재발급 신청서(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13095,6 +14033,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -13115,11 +14054,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964155"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964155",
+   "filename": "[별지 제17호서식] (여객자동차운송사업¸ 자동차대여사업¸ 여객자동차플랫폼운송사업¸ 여객자동차플랫폼운송가맹사업) 양도ㆍ양수 신고서(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964153"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964153",
+   "filename": "[별지 제17호서식] (여객자동차운송사업¸ 자동차대여사업¸ 여객자동차플랫폼운송사업¸ 여객자동차플랫폼운송가맹사업) 양도ㆍ양수 신고서(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13131,6 +14072,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -13151,11 +14093,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964115"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964115",
+   "filename": "[별지 제12호서식] 여객자동차운송사업 운임ㆍ요금 (신고서¸ 변경신고서)(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964113"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964113",
+   "filename": "[별지 제12호서식] 여객자동차운송사업 운임ㆍ요금 (신고서¸ 변경신고서)(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13167,6 +14111,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -13185,11 +14130,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164574993"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164574993",
+   "filename": "[별지 제13호서식] 분쟁조정신청서(화물자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164574991"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164574991",
+   "filename": "[별지 제13호서식] 분쟁조정신청서(화물자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13201,6 +14148,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13220,11 +14168,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167567239"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167567239",
+   "filename": "[별지 제4호서식] 부설주차장 설치의무 면제신청서 및 면제서(주차장법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167567237"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167567237",
+   "filename": "[별지 제4호서식] 부설주차장 설치의무 면제신청서 및 면제서(주차장법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13236,6 +14186,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13255,11 +14206,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167567267"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167567267",
+   "filename": "[별지 제8호서식] 부설주차장 용도변경 신청서(주차장법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167567265"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167567265",
+   "filename": "[별지 제8호서식] 부설주차장 용도변경 신청서(주차장법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13271,6 +14224,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13290,11 +14244,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167567319"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167567319",
+   "filename": "[별지 제8호의8서식] 기계식주차장 검사 신청서(주차장법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167567317"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167567317",
+   "filename": "[별지 제8호의8서식] 기계식주차장 검사 신청서(주차장법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13306,6 +14262,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13325,11 +14282,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167567365"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167567365",
+   "filename": "[별지 제10호서식] 기계식주차장치 보수업 등록신청서(주차장법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167567363"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167567363",
+   "filename": "[별지 제10호서식] 기계식주차장치 보수업 등록신청서(주차장법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13341,6 +14300,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13359,11 +14319,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169242217"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169242217",
+   "filename": "[별지 제24호서식] 도로점용허가 신청서(도로법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169242215"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169242215",
+   "filename": "[별지 제24호서식] 도로점용허가 신청서(도로법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13376,6 +14338,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "가게 앞 도로를 공사·적치로 빌려 쓸 때 도로관리청에 내는 허가 신청서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13396,11 +14359,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169242089"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169242089",
+   "filename": "[별지 제11호서식] 도로공사 시행 허가 신청서(도로법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169242087"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169242087",
+   "filename": "[별지 제11호서식] 도로공사 시행 허가 신청서(도로법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13412,6 +14377,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13431,11 +14397,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169242095"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169242095",
+   "filename": "[별지 제12호서식] 도로공사 착수 신고서(도로법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169242093"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169242093",
+   "filename": "[별지 제12호서식] 도로공사 착수 신고서(도로법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13447,6 +14415,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13467,11 +14436,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171638163"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171638163",
+   "filename": "[별지 제75호서식] 무인항공기 비행허가 신청서(항공안전법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171638161"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171638161",
+   "filename": "[별지 제75호서식] 무인항공기 비행허가 신청서(항공안전법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13484,6 +14455,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "드론을 비행금지구역 등에서 띄우려면 받는 비행허가 신청서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13503,11 +14475,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171638121"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171638121",
+   "filename": "[별지 제73호서식] 항공기 입출항 신고서(GENERAL DECLARATION)(항공안전법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171638119"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171638119",
+   "filename": "[별지 제73호서식] 항공기 입출항 신고서(GENERAL DECLARATION)(항공안전법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13519,6 +14493,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13537,11 +14512,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569183"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569183",
+   "filename": "[별지 제4호서식] 선박검사 신청서(선박안전법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569181"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569181",
+   "filename": "[별지 제4호서식] 선박검사 신청서(선박안전법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13553,6 +14530,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -13570,11 +14548,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152578791"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152578791",
+   "filename": "[별지 제6호서식] 선박등록신청서(선박법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152578789"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152578789",
+   "filename": "[별지 제6호서식] 선박등록신청서(선박법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13586,6 +14566,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13605,11 +14586,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152578887"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152578887",
+   "filename": "[별지 제20호서식] 선박 말소등록 신청서(선박법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152578885"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152578885",
+   "filename": "[별지 제20호서식] 선박 말소등록 신청서(선박법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13621,6 +14604,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13640,11 +14624,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569937"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569937",
+   "filename": "[별지 제67호의2서식] 컨테이너 안전점검사업자(등록¸ 변경등록)신청서(선박안전법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569935"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569935",
+   "filename": "[별지 제67호의2서식] 컨테이너 안전점검사업자(등록¸ 변경등록)신청서(선박안전법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13656,6 +14642,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13674,11 +14661,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167613205"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167613205",
+   "filename": "[별지 제1호서식] 관세 등 납세증명서(관세법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167613203"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167613203",
+   "filename": "[별지 제1호서식] 관세 등 납세증명서(관세법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13691,6 +14680,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "수입 물품의 관세를 냈음을 증명하는 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -13710,11 +14700,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167613213"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167613213",
+   "filename": "[별지 제1호의2서식] (수출¸ 반송)신고서(관세법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167613211"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167613211",
+   "filename": "[별지 제1호의2서식] (수출¸ 반송)신고서(관세법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13727,6 +14719,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "물품을 수출하거나 되돌려 보낼 때 세관에 내는 신고서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13746,11 +14739,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047861"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047861",
+   "filename": "[별지 제1호서식] 협정관세 적용신청서 (갑지)¸ 협정관세 적용신청서 (을지)(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047859"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047859",
+   "filename": "[별지 제1호서식] 협정관세 적용신청서 (갑지)¸ 협정관세 적용신청서 (을지)(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13763,6 +14758,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "FTA 협정세율을 적용받을 때 세관에 내는 신청서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13782,11 +14778,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047905"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047905",
+   "filename": "[별지 제5호서식] 원산지(포괄)확인서(Declaration of Origin)(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047903"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047903",
+   "filename": "[별지 제5호서식] 원산지(포괄)확인서(Declaration of Origin)(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13799,6 +14797,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "수입자에게 원산지를 확인해 주는 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -13820,11 +14819,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047881"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047881",
+   "filename": "[별지 제3호서식] 원산지증명서 발급(재발급ㆍ정정발급)신청서(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047879"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047879",
+   "filename": "[별지 제3호서식] 원산지증명서 발급(재발급ㆍ정정발급)신청서(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13837,6 +14838,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "수출 물품의 원산지증명서를 발급받을 때 내는 신청서입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13857,11 +14859,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048149"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048149",
+   "filename": "[별지 제25호서식] 업체별 원산지인증수출자 인증(연장) 신청서(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048147"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048147",
+   "filename": "[별지 제25호서식] 업체별 원산지인증수출자 인증(연장) 신청서(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13873,6 +14877,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -13893,11 +14898,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048177"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048177",
+   "filename": "[별지 제29호서식] 품목별 원산지인증수출자 인증(연장) 신청서(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048175"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048175",
+   "filename": "[별지 제29호서식] 품목별 원산지인증수출자 인증(연장) 신청서(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13909,6 +14916,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -13929,11 +14937,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048171"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048171",
+   "filename": "[별지 제28호서식] 원산지인증수출자 인증서 재발급 신청서(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048169"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048169",
+   "filename": "[별지 제28호서식] 원산지인증수출자 인증서 재발급 신청서(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13945,6 +14955,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -13963,11 +14974,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048229"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048229",
+   "filename": "[별지 제37호서식] 관세상호협의 신청서(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048227"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048227",
+   "filename": "[별지 제37호서식] 관세상호협의 신청서(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -13979,6 +14992,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -13999,11 +15013,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048241"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048241",
+   "filename": "[별지 제39호서식] 협정관세 적용제한자 지정해제 신청서(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048239"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048239",
+   "filename": "[별지 제39호서식] 협정관세 적용제한자 지정해제 신청서(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14015,6 +15031,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -14036,11 +15053,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167613259"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167613259",
+   "filename": "[별지 제4호서식] 종교용품 등에 대한 관세 면제 신청에 관한 자료(관세법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167613257"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167613257",
+   "filename": "[별지 제4호서식] 종교용품 등에 대한 관세 면제 신청에 관한 자료(관세법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14052,6 +15071,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -14072,11 +15092,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167613375"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167613375",
+   "filename": "[별지 제20호서식] 용역거래에 대한 정상가격 산출방법 신고서(관세법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167613373"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167613373",
+   "filename": "[별지 제20호서식] 용역거래에 대한 정상가격 산출방법 신고서(관세법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14088,6 +15110,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -14107,11 +15130,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047961"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047961",
+   "filename": "[별지 제12호서식] 아세안회원국과의 협정에 따른 원산지증명서의 서식(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047959"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047959",
+   "filename": "[별지 제12호서식] 아세안회원국과의 협정에 따른 원산지증명서의 서식(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14123,6 +15148,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -14142,11 +15168,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047997"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047997",
+   "filename": "[별지 제17호서식] 미합중국과의 협정에 따른 원산지증명서의 서식(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047995"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047995",
+   "filename": "[별지 제17호서식] 미합중국과의 협정에 따른 원산지증명서의 서식(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14158,6 +15186,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -14177,11 +15206,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048049"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048049",
+   "filename": "[별지 제24호서식] 중국과의 협정에 따른 원산지증명서의 서식(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048047"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048047",
+   "filename": "[별지 제24호서식] 중국과의 협정에 따른 원산지증명서의 서식(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14193,6 +15224,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -14212,11 +15244,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047975"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047975",
+   "filename": "[별지 제14호서식] 인도와의 협정에 따른 원산지증명서의 서식(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047973"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047973",
+   "filename": "[별지 제14호서식] 인도와의 협정에 따른 원산지증명서의 서식(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14228,6 +15262,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -14247,11 +15282,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048035"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048035",
+   "filename": "[별지 제22호서식] 베트남과의 협정에 따른 원산지증명서의 서식(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048033"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048033",
+   "filename": "[별지 제22호서식] 베트남과의 협정에 따른 원산지증명서의 서식(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14263,6 +15300,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -14280,11 +15318,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164173119"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164173119",
+   "filename": "[별지 제14호서식] 특허출원서(특허법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164173117"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164173117",
+   "filename": "[별지 제14호서식] 특허출원서(특허법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14297,6 +15337,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "아이디어·기술을 특허로 출원할 때 내는 기본 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -14314,11 +15355,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164174629"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164174629",
+   "filename": "[별지 제1호서식] 실용신안등록출원서(실용신안법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164174627"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164174627",
+   "filename": "[별지 제1호서식] 실용신안등록출원서(실용신안법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14331,6 +15374,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "소형·단순한 고안을 실용신안으로 등록할 때 냅니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -14348,11 +15392,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164992551"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164992551",
+   "filename": "[별지 제3호서식] 상표등록출원서(상표법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164992549"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164992549",
+   "filename": "[별지 제3호서식] 상표등록출원서(상표법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14365,6 +15411,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "가게·제품 이름이나 로고를 상표로 등록할 때 내는 서식입니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -14382,11 +15429,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164984687"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164984687",
+   "filename": "[별지 제3호서식] 디자인등록출원서(디자인보호법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164984685"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164984685",
+   "filename": "[별지 제3호서식] 디자인등록출원서(디자인보호법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14399,6 +15448,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "제품 디자인을 디자인권으로 등록할 때 냅니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -14416,11 +15466,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164984749"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164984749",
+   "filename": "[별지 제6호서식] 디자인등록출원공개신청서(디자인보호법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164984747"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164984747",
+   "filename": "[별지 제6호서식] 디자인등록출원공개신청서(디자인보호법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14432,6 +15484,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -14450,11 +15503,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164984781"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164984781",
+   "filename": "[별지 제8호서식] 디자인일부심사등록 이의신청서(디자인보호법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164984779"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164984779",
+   "filename": "[별지 제8호서식] 디자인일부심사등록 이의신청서(디자인보호법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14466,6 +15521,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -14483,11 +15539,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164172869"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164172869",
+   "filename": "[별지 제4호서식] 특허고객번호부여신청서(특허법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164172867"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164172867",
+   "filename": "[별지 제4호서식] 특허고객번호부여신청서(특허법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14499,6 +15557,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -14517,11 +15576,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164173571"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164173571",
+   "filename": "[별지 제30호의3서식] 특허취소신청서ㆍ실용신안등록취소신청서(특허법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164173569"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164173569",
+   "filename": "[별지 제30호의3서식] 특허취소신청서ㆍ실용신안등록취소신청서(특허법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14533,6 +15594,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -14552,11 +15614,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164173535"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164173535",
+   "filename": "[별지 제30호서식] 허가등에 따른 특허권의 존속기간의 연장등록출원서(특허법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164173533"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164173533",
+   "filename": "[별지 제30호서식] 허가등에 따른 특허권의 존속기간의 연장등록출원서(특허법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14568,6 +15632,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -14587,11 +15652,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164992649"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164992649",
+   "filename": "[별지 제6호의2서식] 상표 전문기관 등록신청서(상표법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164992647"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164992647",
+   "filename": "[별지 제6호의2서식] 상표 전문기관 등록신청서(상표법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14603,6 +15670,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -14622,11 +15690,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164992971"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164992971",
+   "filename": "[별지 제41호서식] 국제상표의 분할 신청서(상표법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164992969"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164992969",
+   "filename": "[별지 제41호서식] 국제상표의 분할 신청서(상표법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14638,6 +15708,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -14656,11 +15727,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170970835"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170970835",
+   "filename": "[별지 제1호서식] 관광사업 등록신청서(관광진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170970833"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170970833",
+   "filename": "[별지 제1호서식] 관광사업 등록신청서(관광진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14673,6 +15746,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "여행사·호텔 등 관광사업을 시작할 때 시·도에 등록하는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -14691,11 +15765,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170970889"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170970889",
+   "filename": "[별지 제6호서식] 관광사업 변경등록신청서(관광진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170970887"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170970887",
+   "filename": "[별지 제6호서식] 관광사업 변경등록신청서(관광진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14707,6 +15783,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -14727,11 +15804,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971021"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971021",
+   "filename": "[별지 제24호서식] 관광사업 휴업 또는 폐업(통보서¸ 신고서)(관광진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971019"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971019",
+   "filename": "[별지 제24호서식] 관광사업 휴업 또는 폐업(통보서¸ 신고서)(관광진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14743,6 +15822,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -14763,11 +15843,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971011"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971011",
+   "filename": "[별지 제23호서식] 관광사업 양수(지위승계) 신고서(관광진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971009"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971009",
+   "filename": "[별지 제23호서식] 관광사업 양수(지위승계) 신고서(관광진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14779,6 +15861,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -14798,11 +15881,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170970995"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170970995",
+   "filename": "[별지 제21호서식] 관광 편의시설업(지정 신청서¸ 지정사항 변경 신청서)(관광진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170970993"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170970993",
+   "filename": "[별지 제21호서식] 관광 편의시설업(지정 신청서¸ 지정사항 변경 신청서)(관광진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14814,6 +15899,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -14835,11 +15921,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971179"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971179",
+   "filename": "[별지 제38호서식] 관광종사원 (등록¸ 자격증재발급) 신청서(관광진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971177"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971177",
+   "filename": "[별지 제38호서식] 관광종사원 (등록¸ 자격증재발급) 신청서(관광진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14851,6 +15939,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -14870,11 +15959,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971173"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971173",
+   "filename": "[별지 제37호서식] 관광종사원 자격시험 면제신청서(관광진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971171"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971171",
+   "filename": "[별지 제37호서식] 관광종사원 자격시험 면제신청서(관광진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14886,6 +15977,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -14905,11 +15997,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971217"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971217",
+   "filename": "[별지 제39호의6서식] 한국관광 품질인증 신청서(관광진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971215"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971215",
+   "filename": "[별지 제39호의6서식] 한국관광 품질인증 신청서(관광진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14921,6 +16015,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -14941,11 +16036,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971271"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971271",
+   "filename": "[별지 제40호서식] 관광지(관광단지) 지정(변경지정ㆍ지정취소) 신청서(관광진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971269"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971269",
+   "filename": "[별지 제40호서식] 관광지(관광단지) 지정(변경지정ㆍ지정취소) 신청서(관광진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14957,6 +16054,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -14977,11 +16075,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971057"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971057",
+   "filename": "[별지 제24호의6서식] (국외여행 인솔자 등록¸국외여행 인솔자 자격증 재발급)신청서(관광진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971055"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971055",
+   "filename": "[별지 제24호의6서식] (국외여행 인솔자 등록¸국외여행 인솔자 자격증 재발급)신청서(관광진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -14993,6 +16093,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15012,11 +16113,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144181"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144181",
+   "filename": "[별지 제5호서식] 체육지도자 자격증 발급신청서(국민체육진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144179"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144179",
+   "filename": "[별지 제5호서식] 체육지도자 자격증 발급신청서(국민체육진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15028,6 +16131,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -15047,11 +16151,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144241"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144241",
+   "filename": "[별지 제5호의9서식] 체육지도자 자격증 재발급신청서(국민체육진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144239"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144239",
+   "filename": "[별지 제5호의9서식] 체육지도자 자격증 재발급신청서(국민체육진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15063,6 +16169,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -15083,11 +16190,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144289"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144289",
+   "filename": "[별지 제7호의2서식] 생활체육 활동 및 체력인증 신청서(국민체육진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144287"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144287",
+   "filename": "[별지 제7호의2서식] 생활체육 활동 및 체력인증 신청서(국민체육진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15099,6 +16208,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -15119,11 +16229,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172385837"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172385837",
+   "filename": "[별지 제16호서식] 공공도서관(등록¸ 변경등록)신청서(도서관법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172385835"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172385835",
+   "filename": "[별지 제16호서식] 공공도서관(등록¸ 변경등록)신청서(도서관법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15135,6 +16247,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15153,11 +16266,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172385857"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172385857",
+   "filename": "[별지 제19호서식] 공공도서관 폐관신고서(도서관법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172385855"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172385855",
+   "filename": "[별지 제19호서식] 공공도서관 폐관신고서(도서관법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15169,6 +16284,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15186,11 +16302,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170965579"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170965579",
+   "filename": "[별지 제3호서식] 저작권등록신청서(저작권법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170965577"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170965577",
+   "filename": "[별지 제3호서식] 저작권등록신청서(저작권법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15203,6 +16321,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "내가 만든 저작물(책·음악·앱)을 저작권으로 등록할 때 냅니다.",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -15221,11 +16340,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170966223"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170966223",
+   "filename": "[별지 제25호서식] 저작권 등록증(저작권법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170966221"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170966221",
+   "filename": "[별지 제25호서식] 저작권 등록증(저작권법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15237,6 +16358,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -15255,11 +16377,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170966763"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170966763",
+   "filename": "[별지 제48호서식] 저작권대리중개업 신고서(저작권법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170966761"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170966761",
+   "filename": "[별지 제48호서식] 저작권대리중개업 신고서(저작권법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15271,6 +16395,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15290,11 +16415,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170966749"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170966749",
+   "filename": "[별지 제46호서식] 저작권신탁관리업 (허가¸ 변경허가)신청서(저작권법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170966747"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170966747",
+   "filename": "[별지 제46호서식] 저작권신탁관리업 (허가¸ 변경허가)신청서(저작권법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15306,6 +16433,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -15325,11 +16453,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705363"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705363",
+   "filename": "[별지 제15호서식] 소방시설 착공 및 완공대장(소방시설공사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705361"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705361",
+   "filename": "[별지 제15호서식] 소방시설 착공 및 완공대장(소방시설공사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15341,6 +16471,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15360,11 +16491,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705597"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705597",
+   "filename": "[별지 제36호의3서식] 공사감리용역 수행현황확인서(소방시설공사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705595"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705595",
+   "filename": "[별지 제36호의3서식] 공사감리용역 수행현황확인서(소방시설공사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15376,6 +16509,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -15396,11 +16530,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705427"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705427",
+   "filename": "[별지 제23호서식] 소방공사감리자 변경신고서(소방시설공사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705425"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705425",
+   "filename": "[별지 제23호서식] 소방공사감리자 변경신고서(소방시설공사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15412,6 +16548,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15430,11 +16567,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705387"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705387",
+   "filename": "[별지 제18호서식] 소방시설 부분완공검사신청서(소방시설공사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705385"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705385",
+   "filename": "[별지 제18호서식] 소방시설 부분완공검사신청서(소방시설공사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15446,6 +16585,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15465,11 +16605,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705381"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705381",
+   "filename": "[별지 제17호서식] 소방시설공사 완공검사신청서(소방시설공사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705379"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705379",
+   "filename": "[별지 제17호서식] 소방시설공사 완공검사신청서(소방시설공사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15481,6 +16623,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15500,11 +16643,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705463"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705463",
+   "filename": "[별지 제28호서식] 소방시설공사 위반사항보고서(소방시설공사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705461"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705461",
+   "filename": "[별지 제28호서식] 소방시설공사 위반사항보고서(소방시설공사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15516,6 +16661,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15535,11 +16681,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705097"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705097",
+   "filename": "[별지 제5호서식] 소방시설업 등록대장(소방시설공사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705095"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705095",
+   "filename": "[별지 제5호서식] 소방시설업 등록대장(소방시설공사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15551,6 +16699,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15570,11 +16719,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705185"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705185",
+   "filename": "[별지 제8호서식] 소방시설업 지위승계신고서(소방시설공사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705183"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705183",
+   "filename": "[별지 제8호서식] 소방시설업 지위승계신고서(소방시설공사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15586,6 +16737,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15605,11 +16757,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705241"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705241",
+   "filename": "[별지 제9호서식] 소방시설업 합병신고서(소방시설공사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705239"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705239",
+   "filename": "[별지 제9호서식] 소방시설업 합병신고서(소방시설공사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15621,6 +16775,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15639,11 +16794,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705587"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705587",
+   "filename": "[별지 제36호의2서식] 설계용역 수행현황확인서(소방시설공사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705585"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170705585",
+   "filename": "[별지 제36호의2서식] 설계용역 수행현황확인서(소방시설공사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15655,6 +16812,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -15673,11 +16831,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362153"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362153",
+   "filename": "[별지 제21호서식] 소방기술인력대장(소방시설 설치 및 관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362151"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362151",
+   "filename": "[별지 제21호서식] 소방기술인력대장(소방시설 설치 및 관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15689,6 +16849,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15708,11 +16869,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362111"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362111",
+   "filename": "[별지 제15호서식] 소방시설관리사증 발급대장(소방시설 설치 및 관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362109"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362109",
+   "filename": "[별지 제15호서식] 소방시설관리사증 발급대장(소방시설 설치 및 관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15724,6 +16887,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15744,11 +16908,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362117"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362117",
+   "filename": "[별지 제16호서식] 소방시설관리사증 재발급 신청서(소방시설 설치 및 관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362115"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362115",
+   "filename": "[별지 제16호서식] 소방시설관리사증 재발급 신청서(소방시설 설치 및 관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15760,6 +16926,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15779,11 +16946,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362173"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362173",
+   "filename": "[별지 제24호서식] 소방시설관리업 등록대장(소방시설 설치 및 관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362171"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362171",
+   "filename": "[별지 제24호서식] 소방시설관리업 등록대장(소방시설 설치 및 관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15795,6 +16964,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15815,11 +16985,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362189"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362189",
+   "filename": "[별지 제26호서식] 소방시설관리업 등록사항 변경신고서(소방시설 설치 및 관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362187"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362187",
+   "filename": "[별지 제26호서식] 소방시설관리업 등록사항 변경신고서(소방시설 설치 및 관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15831,6 +17003,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15850,11 +17023,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362145"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362145",
+   "filename": "[별지 제20호서식] 소방시설관리업 등록신청서(소방시설 설치 및 관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362143"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362143",
+   "filename": "[별지 제20호서식] 소방시설관리업 등록신청서(소방시설 설치 및 관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15866,6 +17041,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15886,11 +17062,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362197"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362197",
+   "filename": "[별지 제27호서식] 소방시설관리업 지위승계 신고서(소방시설 설치 및 관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362195"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362195",
+   "filename": "[별지 제27호서식] 소방시설관리업 지위승계 신고서(소방시설 설치 및 관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15902,6 +17080,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15922,11 +17101,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362205"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362205",
+   "filename": "[별지 제28호서식] 소방시설관리업 합병 신고서(소방시설 설치 및 관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362203"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362203",
+   "filename": "[별지 제28호서식] 소방시설관리업 합병 신고서(소방시설 설치 및 관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15938,6 +17119,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15958,11 +17140,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362219"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362219",
+   "filename": "[별지 제30호서식] 소방시설등의 점검실적 증명서(소방시설 설치 및 관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362217"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362217",
+   "filename": "[별지 제30호서식] 소방시설등의 점검실적 증명서(소방시설 설치 및 관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -15974,6 +17158,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -15992,11 +17177,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362139"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362139",
+   "filename": "[별지 제19호서식] 경력ㆍ재직증명서(소방시설 설치 및 관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362137"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172362137",
+   "filename": "[별지 제19호서식] 경력ㆍ재직증명서(소방시설 설치 및 관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16008,6 +17195,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -16028,11 +17216,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457741"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457741",
+   "filename": "[별지 제19호서식] 건설현장 소방안전관리자 선임신고서(화재의 예방 및 안전관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457739"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457739",
+   "filename": "[별지 제19호서식] 건설현장 소방안전관리자 선임신고서(화재의 예방 및 안전관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16044,6 +17234,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -16063,11 +17254,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457733"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457733",
+   "filename": "[별지 제18호서식] 소방안전관리보조자 선임신고서(화재의 예방 및 안전관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457731"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457731",
+   "filename": "[별지 제18호서식] 소방안전관리보조자 선임신고서(화재의 예방 및 안전관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16079,6 +17272,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -16100,11 +17294,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457727"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457727",
+   "filename": "[별지 제17호서식] 소방안전관리자 등 선임 이력 확인서(화재의 예방 및 안전관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457725"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457725",
+   "filename": "[별지 제17호서식] 소방안전관리자 등 선임 이력 확인서(화재의 예방 및 안전관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16116,6 +17312,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -16135,11 +17332,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457713"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457713",
+   "filename": "[별지 제15호서식] 소방안전관리자 선임신고서(화재의 예방 및 안전관리에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457711"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457711",
+   "filename": "[별지 제15호서식] 소방안전관리자 선임신고서(화재의 예방 및 안전관리에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16151,6 +17350,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -16171,11 +17371,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505753"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505753",
+   "filename": "[별지 제32호서식] 의료기기영업의 폐업ㆍ휴업 등 신고서(의료기기법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505751"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505751",
+   "filename": "[별지 제32호서식] 의료기기영업의 폐업ㆍ휴업 등 신고서(의료기기법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16187,6 +17389,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -16206,11 +17409,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505885"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505885",
+   "filename": "[별지 제48호의2서식] 의료기기 공급내역 보고서(의료기기법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505883"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505883",
+   "filename": "[별지 제48호의2서식] 의료기기 공급내역 보고서(의료기기법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16222,6 +17427,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -16242,11 +17448,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505715"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505715",
+   "filename": "[별지 제27호서식] 의료기기 사전 검토 신청서(의료기기법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505713"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505713",
+   "filename": "[별지 제27호서식] 의료기기 사전 검토 신청서(의료기기법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16258,6 +17466,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -16278,11 +17487,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505771"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505771",
+   "filename": "[별지 제35호서식] 의료기기 수리업 신고사항 변경신고서(의료기기법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505769"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505769",
+   "filename": "[별지 제35호서식] 의료기기 수리업 신고사항 변경신고서(의료기기법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16294,6 +17505,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -16313,11 +17525,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505759"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505759",
+   "filename": "[별지 제33호서식] 의료기기 수리업 신고서(의료기기법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505757"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505757",
+   "filename": "[별지 제33호서식] 의료기기 수리업 신고서(의료기기법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16329,6 +17543,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -16350,11 +17565,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505619"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505619",
+   "filename": "[별지 제16호의3서식] 의료기기 시판 후 조사 정기 보고서(의료기기법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505617"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505617",
+   "filename": "[별지 제16호의3서식] 의료기기 시판 후 조사 정기 보고서(의료기기법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16366,6 +17583,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -16385,11 +17603,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505745"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505745",
+   "filename": "[별지 제31호서식] 의료기기 인증사항 변경인증신청서(의료기기법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505743"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505743",
+   "filename": "[별지 제31호서식] 의료기기 인증사항 변경인증신청서(의료기기법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16401,6 +17621,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -16419,11 +17640,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505977"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505977",
+   "filename": "[별지 제54호서식] 의료기기 재분류신청서(의료기기법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505975"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505975",
+   "filename": "[별지 제54호서식] 의료기기 재분류신청서(의료기기법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16435,6 +17658,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -16456,11 +17680,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505813"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505813",
+   "filename": "[별지 제38호의4서식] 의료기기 제조 및 품질관리체계(적합성인정¸ 변경적합성인정)신청서(의료기기법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505811"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505811",
+   "filename": "[별지 제38호의4서식] 의료기기 제조 및 품질관리체계(적합성인정¸ 변경적합성인정)신청서(의료기기법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16472,6 +17698,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -16492,11 +17719,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505499"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505499",
+   "filename": "[별지 제7호서식] 의료기기 제조(수입) 신고서(의료기기법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505497"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505497",
+   "filename": "[별지 제7호서식] 의료기기 제조(수입) 신고서(의료기기법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16508,6 +17737,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -16528,11 +17758,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505483"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505483",
+   "filename": "[별지 제5호서식] 의료기기 제조(수입) 인증신청서(의료기기법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505481"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505481",
+   "filename": "[별지 제5호서식] 의료기기 제조(수입) 인증신청서(의료기기법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16544,6 +17776,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -16564,11 +17797,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505467"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505467",
+   "filename": "[별지 제3호서식] 의료기기 제조(수입) 허가신청서(의료기기법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505465"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505465",
+   "filename": "[별지 제3호서식] 의료기기 제조(수입) 허가신청서(의료기기법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16580,6 +17815,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -16602,11 +17838,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505957"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505957",
+   "filename": "[별지 제51호의3서식] 의료기기 제조(수입)신고 갱신 신고서(의료기기법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505955"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505955",
+   "filename": "[별지 제51호의3서식] 의료기기 제조(수입)신고 갱신 신고서(의료기기법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16618,6 +17856,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -16639,11 +17878,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505729"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505729",
+   "filename": "[별지 제29호서식] 의료기기 제조(수입)업 허가사항 변경허가신청서(의료기기법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505727"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505727",
+   "filename": "[별지 제29호서식] 의료기기 제조(수입)업 허가사항 변경허가신청서(의료기기법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16655,6 +17896,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -16675,11 +17917,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505451"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505451",
+   "filename": "[별지 제1호서식] 의료기기 제조(수입)업 허가신청서(의료기기법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505449"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505449",
+   "filename": "[별지 제1호서식] 의료기기 제조(수입)업 허가신청서(의료기기법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16691,6 +17935,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -16713,11 +17958,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505949"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505949",
+   "filename": "[별지 제51호의2서식] 의료기기 제조(수입)인증 갱신 신청서(의료기기법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505947"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505947",
+   "filename": "[별지 제51호의2서식] 의료기기 제조(수입)인증 갱신 신청서(의료기기법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16729,6 +17976,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -16750,11 +17998,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925193"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925193",
+   "filename": "[별지 제1호서식] 국내식품 중 (농약¸ 동물용 의약품) 잔류허용기준 (설정¸ 변경¸ 설정면제) 신청서(식품위생법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925191"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925191",
+   "filename": "[별지 제1호서식] 국내식품 중 (농약¸ 동물용 의약품) 잔류허용기준 (설정¸ 변경¸ 설정면제) 신청서(식품위생법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16766,6 +18016,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -16786,11 +18037,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925667"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925667",
+   "filename": "[별지 제51호의2서식] 식품 또는 식품첨가물 오염사고보고서(식품위생법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925665"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925665",
+   "filename": "[별지 제51호의2서식] 식품 또는 식품첨가물 오염사고보고서(식품위생법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16802,6 +18055,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -16821,11 +18075,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925585"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925585",
+   "filename": "[별지 제41호의4서식] 식품 영업등록사항 변경(등록신청서¸ 신고서)(식품위생법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925583"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925583",
+   "filename": "[별지 제41호의4서식] 식품 영업등록사항 변경(등록신청서¸ 신고서)(식품위생법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16837,6 +18093,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -16855,11 +18112,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925571"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925571",
+   "filename": "[별지 제41호의2서식] 식품 영업등록신청서(식품위생법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925569"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925569",
+   "filename": "[별지 제41호의2서식] 식품 영업등록신청서(식품위생법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16871,6 +18130,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -16890,11 +18150,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925563"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925563",
+   "filename": "[별지 제41호서식] 식품 영업신고사항 변경신고서(식품위생법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925561"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925561",
+   "filename": "[별지 제41호서식] 식품 영업신고사항 변경신고서(식품위생법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16906,6 +18168,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -16925,11 +18188,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925525"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925525",
+   "filename": "[별지 제36호서식] 식품 영업허가사항 변경(허가신청서¸ 신고서)(식품위생법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925523"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925523",
+   "filename": "[별지 제36호서식] 식품 영업허가사항 변경(허가신청서¸ 신고서)(식품위생법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16941,6 +18206,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -16961,11 +18227,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925613"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925613",
+   "filename": "[별지 제45호서식] 식품ㆍ식품첨가물 품목제조보고사항 변경보고서(식품위생법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925611"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925611",
+   "filename": "[별지 제45호서식] 식품ㆍ식품첨가물 품목제조보고사항 변경보고서(식품위생법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -16977,6 +18245,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -16997,11 +18266,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925685"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925685",
+   "filename": "[별지 제51호의5서식] 식품접객업소 위생등급 유효기간 연장신청서(식품위생법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925683"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925683",
+   "filename": "[별지 제51호의5서식] 식품접객업소 위생등급 유효기간 연장신청서(식품위생법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17013,6 +18284,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -17032,11 +18304,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925639"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925639",
+   "filename": "[별지 제49호서식] 식품영업자 지위승계 신고서(식품위생법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925637"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925637",
+   "filename": "[별지 제49호서식] 식품영업자 지위승계 신고서(식품위생법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17048,6 +18322,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -17068,11 +18343,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925511"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925511",
+   "filename": "[별지 제34호서식] 식품접객업 영업허가(신고) 관리대장(식품위생법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925509"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925509",
+   "filename": "[별지 제34호서식] 식품접객업 영업허가(신고) 관리대장(식품위생법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17084,6 +18361,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -17104,11 +18382,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925501"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925501",
+   "filename": "[별지 제33호서식] 영업허가(신고ㆍ등록) 관리대장(식품위생법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925499"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168925499",
+   "filename": "[별지 제33호서식] 영업허가(신고ㆍ등록) 관리대장(식품위생법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17120,6 +18400,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -17141,11 +18422,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349649"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349649",
+   "filename": "[별지 제19호의3서식] 가축사육업(돼지) (허가¸ 변경 허가) 신청서(축산법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349647"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349647",
+   "filename": "[별지 제19호의3서식] 가축사육업(돼지) (허가¸ 변경 허가) 신청서(축산법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17157,6 +18440,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -17175,11 +18459,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349869"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349869",
+   "filename": "[별지 제35호의8서식] 가축거래상인(휴업ㆍ폐업ㆍ영업재개 및 등록사항 변경) 신고대장(축산법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349867"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349867",
+   "filename": "[별지 제35호의8서식] 가축거래상인(휴업ㆍ폐업ㆍ영업재개 및 등록사항 변경) 신고대장(축산법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17191,6 +18477,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -17209,11 +18496,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349555"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349555",
+   "filename": "[별지 제9호서식] 가축인공수정소(개설¸ 휴업¸ 폐업¸ 영업재개¸ 신고사항 변경)신고서(축산법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349553"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349553",
+   "filename": "[별지 제9호서식] 가축인공수정소(개설¸ 휴업¸ 폐업¸ 영업재개¸ 신고사항 변경)신고서(축산법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17225,6 +18514,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -17246,11 +18536,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349617"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349617",
+   "filename": "[별지 제17호서식] 부화업(허가¸ 변경 허가¸ 휴업¸ 폐업¸ 영업재개)신청서¸ 신고서(축산법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349615"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349615",
+   "filename": "[별지 제17호서식] 부화업(허가¸ 변경 허가¸ 휴업¸ 폐업¸ 영업재개)신청서¸ 신고서(축산법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17262,6 +18554,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -17281,11 +18574,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349625"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349625",
+   "filename": "[별지 제18호서식] 정액등처리업(허가¸ 변경 허가¸ 휴업¸ 폐업¸ 영업재개)신청서¸ 신고서(축산법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349623"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168349623",
+   "filename": "[별지 제18호서식] 정액등처리업(허가¸ 변경 허가¸ 휴업¸ 폐업¸ 영업재개)신청서¸ 신고서(축산법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17297,6 +18592,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -17317,11 +18613,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964147"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964147",
+   "filename": "[별지 제16호서식] (여객자동차운송사업¸ 자동차대여사업) 관리위탁 (신고서¸ 허가신청서)(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964145"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964145",
+   "filename": "[별지 제16호서식] (여객자동차운송사업¸ 자동차대여사업) 관리위탁 (신고서¸ 허가신청서)(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17333,6 +18631,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -17351,11 +18650,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964179"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964179",
+   "filename": "[별지 제20호서식] (여객자동차운송사업¸ 자동차대여사업¸ 여객자동차플랫폼운송가맹사업) 상속신고서(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964177"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964177",
+   "filename": "[별지 제20호서식] (여객자동차운송사업¸ 자동차대여사업¸ 여객자동차플랫폼운송가맹사업) 상속신고서(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17367,6 +18668,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -17387,11 +18689,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964187"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964187",
+   "filename": "[별지 제21호서식] [여객자동차운송사업¸ 자동차대여사업¸ 여객자동차플랫폼운송사업¸ 여객자동차플랫폼운송가맹사업(휴업¸ 폐업)]허가 신청서¸ 신고서(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964185"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964185",
+   "filename": "[별지 제21호서식] [여객자동차운송사업¸ 자동차대여사업¸ 여객자동차플랫폼운송사업¸ 여객자동차플랫폼운송가맹사업(휴업¸ 폐업)]허가 신청서¸ 신고서(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17403,6 +18707,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -17423,11 +18728,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964289"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964289",
+   "filename": "[별지 제29호서식] (버스운전자격¸ 택시운전자격)등록대장(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964287"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964287",
+   "filename": "[별지 제29호서식] (버스운전자격¸ 택시운전자격)등록대장(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17439,6 +18746,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -17458,11 +18766,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964445"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964445",
+   "filename": "[별지 제48호서식] 여객자동차터미널사업[□휴업□폐업] 허가신청서(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964443"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964443",
+   "filename": "[별지 제48호서식] 여객자동차터미널사업[□휴업□폐업] 허가신청서(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17474,6 +18784,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -17493,11 +18804,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964579"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964579",
+   "filename": "[별지 제55호서식] 사업용자동차 차령조정 신청서(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964577"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964577",
+   "filename": "[별지 제55호서식] 사업용자동차 차령조정 신청서(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17509,6 +18822,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -17528,11 +18842,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964195"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964195",
+   "filename": "[별지 제22호서식] 여객자동차운송사업 개시 등 신고서(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964193"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964193",
+   "filename": "[별지 제22호서식] 여객자동차운송사업 개시 등 신고서(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17544,6 +18860,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -17562,11 +18879,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964021"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964021",
+   "filename": "[별지 제3호서식] 여객자동차운송사업 등록대장(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964019"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964019",
+   "filename": "[별지 제3호서식] 여객자동차운송사업 등록대장(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17578,6 +18897,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -17596,11 +18916,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964009"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964009",
+   "filename": "[별지 제2호서식] 여객자동차운송사업 면허대장(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964007"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964007",
+   "filename": "[별지 제2호서식] 여객자동차운송사업 면허대장(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17612,6 +18934,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -17633,11 +18956,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964099"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964099",
+   "filename": "[별지 제10호서식] 여객자동차운송사업[□운송개시기일 연기□운송개시기간 연장]신청서(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964097"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964097",
+   "filename": "[별지 제10호서식] 여객자동차운송사업[□운송개시기일 연기□운송개시기간 연장]신청서(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17649,6 +18974,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -17670,11 +18996,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964131"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964131",
+   "filename": "[별지 제14호서식] 여객자동차운송사업계획 변경 (인가¸ 등록) 신청서(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964129"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964129",
+   "filename": "[별지 제14호서식] 여객자동차운송사업계획 변경 (인가¸ 등록) 신청서(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17686,6 +19014,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -17706,11 +19035,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964365"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964365",
+   "filename": "[별지 제38호서식] 여객자동차터미널 공사계획 변경인가 신청서(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964363"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964363",
+   "filename": "[별지 제38호서식] 여객자동차터미널 공사계획 변경인가 신청서(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17722,6 +19053,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -17742,11 +19074,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964373"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964373",
+   "filename": "[별지 제39호서식] 여객자동차터미널 공사시행인가 신청기간 연장신청서(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964371"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964371",
+   "filename": "[별지 제39호서식] 여객자동차터미널 공사시행인가 신청기간 연장신청서(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17758,6 +19092,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -17777,11 +19112,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964357"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964357",
+   "filename": "[별지 제37호서식] 여객자동차터미널 공사시행인가 신청서(여객자동차 운수사업법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964355"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171964355",
+   "filename": "[별지 제37호서식] 여객자동차터미널 공사시행인가 신청서(여객자동차 운수사업법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17793,6 +19130,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -17812,11 +19150,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392619"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392619",
+   "filename": "[별지 제63호서식] 폐기물매립시설 사후관리이행보증금 반환청구서(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392617"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392617",
+   "filename": "[별지 제63호서식] 폐기물매립시설 사후관리이행보증금 반환청구서(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17828,6 +19168,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -17847,11 +19188,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392271"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392271",
+   "filename": "[별지 제34호의3서식] (폐기물처리업¸ 폐기물처리시설¸ 폐기물처리 신고 대상시설¸ 전용용기 제조업) 양수ㆍ인수 허가신청서(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392269"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392269",
+   "filename": "[별지 제34호의3서식] (폐기물처리업¸ 폐기물처리시설¸ 폐기물처리 신고 대상시설¸ 전용용기 제조업) 양수ㆍ인수 허가신청서(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17863,6 +19206,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -17882,11 +19226,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392279"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392279",
+   "filename": "[별지 제34호의4서식] (폐기물처리업¸ 폐기물처리시설¸ 폐기물처리 신고 대상시설¸ 전용용기 제조업)합병ㆍ분할 허가신청서(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392277"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392277",
+   "filename": "[별지 제34호의4서식] (폐기물처리업¸ 폐기물처리시설¸ 폐기물처리 신고 대상시설¸ 전용용기 제조업)합병ㆍ분할 허가신청서(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17898,6 +19244,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -17917,11 +19264,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392447"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392447",
+   "filename": "[별지 제48호의3서식] 전용용기 제조업 (휴업¸ 폐업¸ 재개업) 신고서(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392445"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392445",
+   "filename": "[별지 제48호의3서식] 전용용기 제조업 (휴업¸ 폐업¸ 재개업) 신고서(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17933,6 +19282,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -17951,11 +19301,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391865"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391865",
+   "filename": "[별지 제4호의9서식] 계약금액 조정신청서(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391863"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391863",
+   "filename": "[별지 제4호의9서식] 계약금액 조정신청서(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -17967,6 +19319,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -17985,11 +19338,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392225"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392225",
+   "filename": "[별지 제29호서식] [소각시설¸ 멸균분쇄시설¸ 소각열회수시설¸ 열분해시설¸ 음식물류 폐기물 처리시설¸ 시멘트 소성로 (설치¸ 정기)] 검사신청서(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392223"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392223",
+   "filename": "[별지 제29호서식] [소각시설¸ 멸균분쇄시설¸ 소각열회수시설¸ 열분해시설¸ 음식물류 폐기물 처리시설¸ 시멘트 소성로 (설치¸ 정기)] 검사신청서(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18001,6 +19356,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -18020,11 +19376,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392327"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392327",
+   "filename": "[별지 제37호서식] 공동처리 사업장폐기물 관리대장(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392325"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392325",
+   "filename": "[별지 제37호서식] 공동처리 사업장폐기물 관리대장(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18036,6 +19394,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -18056,11 +19415,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392319"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392319",
+   "filename": "[별지 제36호의3서식] 공동처리 음식물류 폐기물 관리대장(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392317"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392317",
+   "filename": "[별지 제36호의3서식] 공동처리 음식물류 폐기물 관리대장(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18072,6 +19433,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -18090,11 +19452,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392303"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392303",
+   "filename": "[별지 제36호서식] 사업장폐기물 관리대장(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392301"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171392301",
+   "filename": "[별지 제36호서식] 사업장폐기물 관리대장(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18106,6 +19470,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -18124,11 +19489,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391953"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391953",
+   "filename": "[별지 제9호서식] 사업장폐기물배출자 신고증명서(「폐기물관리법 시행규칙」 제18조제2항제1호 및 제2호에 해당하는 경우)(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391951"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391951",
+   "filename": "[별지 제9호서식] 사업장폐기물배출자 신고증명서(「폐기물관리법 시행규칙」 제18조제2항제1호 및 제2호에 해당하는 경우)(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18140,6 +19507,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -18159,11 +19527,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391937"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391937",
+   "filename": "[별지 제7호서식] 사업장폐기물배출자(신고서¸ 변경신고서)(「폐기물관리법 시행규칙」 제18조제2항제2호 및 제4항에 해당되는 경우)(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391935"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391935",
+   "filename": "[별지 제7호서식] 사업장폐기물배출자(신고서¸ 변경신고서)(「폐기물관리법 시행규칙」 제18조제2항제2호 및 제4항에 해당되는 경우)(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18175,6 +19545,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -18194,11 +19565,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391871"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391871",
+   "filename": "[별지 제4호의10서식] 생활폐기물 배출실적 신고서(폐기물관리법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391869"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391869",
+   "filename": "[별지 제4호의10서식] 생활폐기물 배출실적 신고서(폐기물관리법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18210,6 +19583,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -18230,11 +19604,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482711"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482711",
+   "filename": "[별지 제79호서식] 수급자격증 기재사항 변경ㆍ정정 신고서¸ 실업인정일 변경 신청서(고용보험법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482709"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482709",
+   "filename": "[별지 제79호서식] 수급자격증 기재사항 변경ㆍ정정 신고서¸ 실업인정일 변경 신청서(고용보험법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18246,6 +19622,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -18265,11 +19642,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482457"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482457",
+   "filename": "[별지 제52호의3서식] 임금피크제 지원금 신청서(고용보험법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482455"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482455",
+   "filename": "[별지 제52호의3서식] 임금피크제 지원금 신청서(고용보험법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18281,6 +19660,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -18302,11 +19682,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482103"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482103",
+   "filename": "[별지 제7호서식] (고용보험¸ 산재보험) 근로내용 확인신고서(일용근로자용)(고용보험법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482101"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482101",
+   "filename": "[별지 제7호서식] (고용보험¸ 산재보험) 근로내용 확인신고서(일용근로자용)(고용보험법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18318,6 +19700,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -18339,11 +19722,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482179"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482179",
+   "filename": "[별지 제17호서식] 고용보험(피보험자 전근 신고서¸ 근로자 전보 신고서)¸ 산재보험(피보험자 전근 신고서¸ 근로자 전보 신고서)(고용보험법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482177"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482177",
+   "filename": "[별지 제17호서식] 고용보험(피보험자 전근 신고서¸ 근로자 전보 신고서)¸ 산재보험(피보험자 전근 신고서¸ 근로자 전보 신고서)(고용보험법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18355,6 +19740,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -18377,11 +19763,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482193"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482193",
+   "filename": "[별지 제19호서식] 국민연금 사업장가입자 내용 변경 신고서¸ 건강보험 직장가입자 내용 변경 신고서¸ 고용보험 피보험자 내용 변경 신고서(근로자 종사 사업장)¸ 산재보험 근로자 내용 변경 신고서(근로자 종사 사업장)(고용보험법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482191"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482191",
+   "filename": "[별지 제19호서식] 국민연금 사업장가입자 내용 변경 신고서¸ 건강보험 직장가입자 내용 변경 신고서¸ 고용보험 피보험자 내용 변경 신고서(근로자 종사 사업장)¸ 산재보험 근로자 내용 변경 신고서(근로자 종사 사업장)(고용보험법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18393,6 +19781,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -18413,11 +19802,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482081"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482081",
+   "filename": "[별지 제6호서식] 국민연금 사업장가입자 자격상실 신고서¸ 건강보험 직장가입자 자격상실 신고서¸ 고용보험 근로자 피보험 자격상실 신고서¸ 산재보험 근로자 자격상실 신고서(고용보험법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482079"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482079",
+   "filename": "[별지 제6호서식] 국민연금 사업장가입자 자격상실 신고서¸ 건강보험 직장가입자 자격상실 신고서¸ 고용보험 근로자 피보험 자격상실 신고서¸ 산재보험 근로자 자격상실 신고서(고용보험법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18429,6 +19820,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -18449,11 +19841,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482049"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482049",
+   "filename": "[별지 제5호서식] 국민연금 사업장가입자 자격취득 신고서¸ 건강보험 직장가입자 자격취득 신고서¸ 고용보험 근로자 피보험 자격취득 신고서¸ 산재보험 근로자 자격취득 신고서(고용보험법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482047"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482047",
+   "filename": "[별지 제5호서식] 국민연금 사업장가입자 자격취득 신고서¸ 건강보험 직장가입자 자격취득 신고서¸ 고용보험 근로자 피보험 자격취득 신고서¸ 산재보험 근로자 자격취득 신고서(고용보험법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18465,6 +19859,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -18486,11 +19881,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482925"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482925",
+   "filename": "[별지 제106호의2서식] 기간제ㆍ파견근로자의 출산전후휴가 급여등에 상당하는 금액 지급 신청서(고용보험법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482923"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169482923",
+   "filename": "[별지 제106호의2서식] 기간제ㆍ파견근로자의 출산전후휴가 급여등에 상당하는 금액 지급 신청서(고용보험법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18502,6 +19899,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -18526,11 +19924,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169481983"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169481983",
+   "filename": "[별지 제1호서식] 농업ㆍ임업ㆍ어업 근로자 고용보험(가입¸ 가입탈퇴)신청서(고용보험법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169481981"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169481981",
+   "filename": "[별지 제1호서식] 농업ㆍ임업ㆍ어업 근로자 고용보험(가입¸ 가입탈퇴)신청서(고용보험법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18542,6 +19942,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -18563,11 +19964,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164907863"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164907863",
+   "filename": "[별지 제7호서식] 장애인 건강 주치의 등록 신청서(장애인 건강권 및 의료접근성 보장에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164907861"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164907861",
+   "filename": "[별지 제7호서식] 장애인 건강 주치의 등록 신청서(장애인 건강권 및 의료접근성 보장에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18579,6 +19982,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -18598,11 +20002,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177505"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177505",
+   "filename": "[별지 제55호의7서식] 국가유공자(전공사상자) 확인서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177503"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177503",
+   "filename": "[별지 제55호의7서식] 국가유공자(전공사상자) 확인서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18614,6 +20020,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -18633,11 +20040,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177123"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177123",
+   "filename": "[별지 제13호의2서식] 생활조정수당 지급 신청서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177121"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177121",
+   "filename": "[별지 제13호의2서식] 생활조정수당 지급 신청서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18649,6 +20058,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -18670,11 +20080,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177165"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177165",
+   "filename": "[별지 제14호서식] (사망일시금¸ 미지급 보훈급여금) 지급 신청서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177163"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177163",
+   "filename": "[별지 제14호서식] (사망일시금¸ 미지급 보훈급여금) 지급 신청서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18686,6 +20098,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -18706,11 +20119,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177153"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177153",
+   "filename": "[별지 제13호의6서식] 6ㆍ25전몰군경자녀수당 분할 지급 신청서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177151"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177151",
+   "filename": "[별지 제13호의6서식] 6ㆍ25전몰군경자녀수당 분할 지급 신청서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18722,6 +20137,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -18742,11 +20158,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177159"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177159",
+   "filename": "[별지 제13호의7서식] 6ㆍ25전몰군경자녀수당 추가지원금 지급 신청서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177157"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177157",
+   "filename": "[별지 제13호의7서식] 6ㆍ25전몰군경자녀수당 추가지원금 지급 신청서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18758,6 +20176,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -18777,11 +20196,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177207"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177207",
+   "filename": "[별지 제19호서식] 대학수업료등 면제대상자 증명서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177205"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177205",
+   "filename": "[별지 제19호서식] 대학수업료등 면제대상자 증명서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18793,6 +20214,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -18813,11 +20235,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177213"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177213",
+   "filename": "[별지 제20호서식] 대학수업료등 보조금 지급 신청서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177211"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177211",
+   "filename": "[별지 제20호서식] 대학수업료등 보조금 지급 신청서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18829,6 +20253,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -18852,11 +20277,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177499"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177499",
+   "filename": "[별지 제55호의6서식] 국가유공자에 준하는 군경 등(유족 또는 가족) 확인서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177497"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177497",
+   "filename": "[별지 제55호의6서식] 국가유공자에 준하는 군경 등(유족 또는 가족) 확인서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18868,6 +20295,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -18889,11 +20317,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177487"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177487",
+   "filename": "[별지 제55호의4서식] 독립유공자(유족 또는 가족) 확인서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177485"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177485",
+   "filename": "[별지 제55호의4서식] 독립유공자(유족 또는 가족) 확인서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18905,6 +20335,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -18926,11 +20357,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177043"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177043",
+   "filename": "[별지 제3호서식] 국가유공자 요건 관련 사실 확인서(1)(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177041"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177041",
+   "filename": "[별지 제3호서식] 국가유공자 요건 관련 사실 확인서(1)(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18942,6 +20375,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -18961,11 +20395,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177035"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177035",
+   "filename": "[별지 제2호서식] 국가유공자(유족) 등 등록신청서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177033"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177033",
+   "filename": "[별지 제2호서식] 국가유공자(유족) 등 등록신청서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -18977,6 +20413,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -18996,11 +20433,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924283"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924283",
+   "filename": "[별지 제49호서식] 지방세 세목별 과세증명서¸ 재산세(토지) 과세내역(지방세기본법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924281"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924281",
+   "filename": "[별지 제49호서식] 지방세 세목별 과세증명서¸ 재산세(토지) 과세내역(지방세기본법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19012,6 +20451,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -19033,11 +20473,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924291"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924291",
+   "filename": "[별지 제50호서식] 비거주자 등의 지방소득세 납부내역 증명서(지방세기본법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924289"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924289",
+   "filename": "[별지 제50호서식] 비거주자 등의 지방소득세 납부내역 증명서(지방세기본법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19049,6 +20491,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -19071,11 +20514,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924297"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924297",
+   "filename": "[별지 제51호서식] 비거주자 등의 지방소득세 납부내역 증명서 발급대장(지방세기본법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924295"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924295",
+   "filename": "[별지 제51호서식] 비거주자 등의 지방소득세 납부내역 증명서 발급대장(지방세기본법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19087,6 +20532,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19107,11 +20553,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169926551"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169926551",
+   "filename": "[별지 제424호서식] 납세관리인(변경¸ 해임)신고서(지방세기본법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169926549"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169926549",
+   "filename": "[별지 제424호서식] 납세관리인(변경¸ 해임)신고서(지방세기본법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19123,6 +20571,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19143,11 +20592,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924047"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924047",
+   "filename": "[별지 제16호서식] 지방세 가산세 감면 등 신청서(지방세기본법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924045"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924045",
+   "filename": "[별지 제16호서식] 지방세 가산세 감면 등 신청서(지방세기본법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19159,6 +20610,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -19183,11 +20635,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924029"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924029",
+   "filename": "[별지 제14호서식] 지방세 과세표준 및 세액 등의 결정 또는 경정 청구서(지방세기본법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924027"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924027",
+   "filename": "[별지 제14호서식] 지방세 과세표준 및 세액 등의 결정 또는 경정 청구서(지방세기본법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19199,6 +20653,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -19218,11 +20673,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924023"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924023",
+   "filename": "[별지 제13호서식] 지방세 과세표준 수정신고서(지방세기본법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924021"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924021",
+   "filename": "[별지 제13호서식] 지방세 과세표준 수정신고서(지방세기본법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19234,6 +20691,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19253,11 +20711,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169923951"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169923951",
+   "filename": "[별지 제1호서식] 지방세 기한연장 신청서(지방세기본법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169923949"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169923949",
+   "filename": "[별지 제1호서식] 지방세 기한연장 신청서(지방세기본법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19269,6 +20729,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -19289,11 +20750,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169923957"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169923957",
+   "filename": "[별지 제2호서식] 지방세 납부기한 연장 신청서(지방세기본법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169923955"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169923955",
+   "filename": "[별지 제2호서식] 지방세 납부기한 연장 신청서(지방세기본법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19305,6 +20768,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -19324,11 +20788,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924011"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924011",
+   "filename": "[별지 제11호서식] 지방세 상속인대표자 신고서(지방세기본법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924009"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169924009",
+   "filename": "[별지 제11호서식] 지방세 상속인대표자 신고서(지방세기본법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19340,6 +20806,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19358,11 +20825,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047875"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047875",
+   "filename": "[별지 제2호서식] 원산지증명서 발급대장(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047873"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047873",
+   "filename": "[별지 제2호서식] 원산지증명서 발급대장(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19374,6 +20843,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19392,11 +20862,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048193"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048193",
+   "filename": "[별지 제31호서식] 원산지증명서 수정통보서(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048191"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164048191",
+   "filename": "[별지 제31호서식] 원산지증명서 수정통보서(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19408,6 +20880,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19426,11 +20899,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047923"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047923",
+   "filename": "[별지 제7호서식] 원산지증명서 작성대장(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047921"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164047921",
+   "filename": "[별지 제7호서식] 원산지증명서 작성대장(자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19442,6 +20917,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19462,11 +20938,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337395"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337395",
+   "filename": "[별지 제8호서식] 학교 부설 평생교육시설 설치보고서(평생교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337393"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337393",
+   "filename": "[별지 제8호서식] 학교 부설 평생교육시설 설치보고서(평생교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19478,6 +20956,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19497,11 +20976,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337421"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337421",
+   "filename": "[별지 제10호의3서식] 학교형태 평생교육시설 변경등록대장(평생교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337419"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337419",
+   "filename": "[별지 제10호의3서식] 학교형태 평생교육시설 변경등록대장(평생교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19513,6 +20994,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19533,11 +21015,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337413"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337413",
+   "filename": "[별지 제10호의2서식] 학교형태의 평생교육시설 변경등록 신청서(평생교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337411"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337411",
+   "filename": "[별지 제10호의2서식] 학교형태의 평생교육시설 변경등록 신청서(평생교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19549,6 +21033,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -19568,11 +21053,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337457"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337457",
+   "filename": "[별지 제13호의3서식] 사내대학 변경인가 신청서(평생교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337455"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337455",
+   "filename": "[별지 제13호의3서식] 사내대학 변경인가 신청서(평생교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19584,6 +21071,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19603,11 +21091,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337449"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337449",
+   "filename": "[별지 제13호의2서식] 사내대학 설치계획서(인가신청서)(평생교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337447"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337447",
+   "filename": "[별지 제13호의2서식] 사내대학 설치계획서(인가신청서)(평생교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19619,6 +21109,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19640,11 +21131,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337441"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337441",
+   "filename": "[별지 제13호서식] 전문대학 학력인정 평생교육시설 설치계획서(변경인가 신청서)(평생교육법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337439"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172337439",
+   "filename": "[별지 제13호서식] 전문대학 학력인정 평생교육시설 설치계획서(변경인가 신청서)(평생교육법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19656,6 +21149,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19676,11 +21170,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971277"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971277",
+   "filename": "[별지 제40호의2서식] 공사(사업) 진행상황 신고서(관광진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971275"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971275",
+   "filename": "[별지 제40호의2서식] 공사(사업) 진행상황 신고서(관광진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19692,6 +21188,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19712,11 +21209,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971133"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971133",
+   "filename": "[별지 제32호서식] 카지노 영업 종류별 영업 방법 등 (신고서¸ 변경신고서)(관광진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971131"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170971131",
+   "filename": "[별지 제32호서식] 카지노 영업 종류별 영업 방법 등 (신고서¸ 변경신고서)(관광진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19728,6 +21227,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19749,11 +21249,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144155"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144155",
+   "filename": "[별지 제1호서식] (체육지도자 배치¸ 운동경기부 설치)면제신청서(국민체육진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144153"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144153",
+   "filename": "[별지 제1호서식] (체육지도자 배치¸ 운동경기부 설치)면제신청서(국민체육진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19765,6 +21267,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -19785,11 +21288,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144253"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144253",
+   "filename": "[별지 제5호의11서식] 체육지도자 재교육 연기 신청서(국민체육진흥법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144251"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164144251",
+   "filename": "[별지 제5호의11서식] 체육지도자 재교육 연기 신청서(국민체육진흥법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19801,6 +21306,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19821,11 +21327,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172385741"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172385741",
+   "filename": "[별지 제1호서식] 도서관법 적용대상 시설 인정신청서(도서관법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172385739"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172385739",
+   "filename": "[별지 제1호서식] 도서관법 적용대상 시설 인정신청서(도서관법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19837,6 +21345,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19857,11 +21366,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170965947"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170965947",
+   "filename": "[별지 제20호의2서식] (등록¸ 변경¸ 경정¸ 말소등록¸ 말소등록의 회복등록) 신청 반려에 대한 이의신청서(저작권법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170965945"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170965945",
+   "filename": "[별지 제20호의2서식] (등록¸ 변경¸ 경정¸ 말소등록¸ 말소등록의 회복등록) 신청 반려에 대한 이의신청서(저작권법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19873,6 +21384,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19894,11 +21406,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344881"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344881",
+   "filename": "[별지 제2호서식] 안전관리자ㆍ보건관리자ㆍ산업보건의 선임 등 보고서(산업안전보건법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344879"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344879",
+   "filename": "[별지 제2호서식] 안전관리자ㆍ보건관리자ㆍ산업보건의 선임 등 보고서(산업안전보건법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19910,6 +21424,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19931,11 +21446,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344893"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344893",
+   "filename": "[별지 제3호의2서식] 안전관리자ㆍ보건관리자ㆍ산업보건의 해임 등 보고서(산업안전보건법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344891"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344891",
+   "filename": "[별지 제3호의2서식] 안전관리자ㆍ보건관리자ㆍ산업보건의 해임 등 보고서(산업안전보건법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19947,6 +21464,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19964,11 +21482,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345577"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345577",
+   "filename": "[별지 제104호서식] 기술지도계약서(산업안전보건법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345575"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345575",
+   "filename": "[별지 제104호서식] 기술지도계약서(산업안전보건법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -19980,6 +21500,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -19998,11 +21519,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345531"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345531",
+   "filename": "[별지 제97호서식] 보증보험가입 신고서(산업안전보건법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345529"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345529",
+   "filename": "[별지 제97호서식] 보증보험가입 신고서(산업안전보건법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -20014,6 +21537,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -20026,18 +21550,23 @@ window.DOCUHUB_FORMS = [
  "kw": [
   "보증보험금",
   "지급사유",
-  "발생확인서"
+  "발생확인서",
+  "보험청구",
+  "실손",
+  "청구서"
  ],
  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679855&lsiSeq=292611",
  "pageLabel": "법령 원문·서식 보기",
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345543"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345543",
+   "filename": "[별지 제99호서식] 보증보험금 지급사유 발생확인서(산업안전보건법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345541"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345541",
+   "filename": "[별지 제99호서식] 보증보험금 지급사유 발생확인서(산업안전보건법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -20049,6 +21578,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -20061,18 +21591,23 @@ window.DOCUHUB_FORMS = [
  "kw": [
   "보증보험금",
   "지급사유",
-  "발생확인신청서"
+  "발생확인신청서",
+  "보험청구",
+  "실손",
+  "청구서"
  ],
  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679853&lsiSeq=292611",
  "pageLabel": "법령 원문·서식 보기",
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345537"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345537",
+   "filename": "[별지 제98호서식] 보증보험금 지급사유 발생확인신청서(산업안전보건법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345535"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345535",
+   "filename": "[별지 제98호서식] 보증보험금 지급사유 발생확인신청서(산업안전보건법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -20084,6 +21619,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -20106,11 +21642,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345343"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345343",
+   "filename": "[별지 제72호서식] (제조¸ 사용)허가신청서(산업안전보건법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345341"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345341",
+   "filename": "[별지 제72호서식] (제조¸ 사용)허가신청서(산업안전보건법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -20122,6 +21660,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -20143,11 +21682,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889787"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889787",
+   "filename": "[별지 제22호서식] 임대차계약 신고대장(민간임대주택에 관한 특별법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889785"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889785",
+   "filename": "[별지 제22호서식] 임대차계약 신고대장(민간임대주택에 관한 특별법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -20159,6 +21700,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -20181,11 +21723,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889799"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889799",
+   "filename": "[별지 제23호의2서식] 임대차계약 신고이력 확인서(민간임대주택에 관한 특별법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889797"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889797",
+   "filename": "[별지 제23호의2서식] 임대차계약 신고이력 확인서(민간임대주택에 관한 특별법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -20197,6 +21741,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -20220,11 +21765,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889793"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889793",
+   "filename": "[별지 제23호서식] 임대차계약 신고이력 확인서 발급신청서(민간임대주택에 관한 특별법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889791"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889791",
+   "filename": "[별지 제23호서식] 임대차계약 신고이력 확인서 발급신청서(민간임대주택에 관한 특별법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -20236,6 +21783,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -20254,11 +21802,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889729"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889729",
+   "filename": "[별지 제18호의5서식] 공공지원민간임대주택 등 공급신청서(민간임대주택에 관한 특별법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889727"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889727",
+   "filename": "[별지 제18호의5서식] 공공지원민간임대주택 등 공급신청서(민간임대주택에 관한 특별법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -20270,6 +21820,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -20290,11 +21841,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889747"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889747",
+   "filename": "[별지 제18호의8서식] 민간임대주택 공급 신고서(신고증명서)(민간임대주택에 관한 특별법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889745"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889745",
+   "filename": "[별지 제18호의8서식] 민간임대주택 공급 신고서(신고증명서)(민간임대주택에 관한 특별법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -20306,6 +21859,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -20324,11 +21878,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889763"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889763",
+   "filename": "[별지 제19호서식] 민간임대주택 양도신고서(민간임대주택에 관한 특별법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889761"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170889761",
+   "filename": "[별지 제19호서식] 민간임대주택 양도신고서(민간임대주택에 관한 특별법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -20340,6 +21896,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -20360,11 +21917,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702195"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702195",
+   "filename": "[별지 제6호서식] 주민등록번호 부여대장(주민등록법 시행령).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702193"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702193",
+   "filename": "[별지 제6호서식] 주민등록번호 부여대장(주민등록법 시행령).hwp"
   },
   {
    "type": "xlsx",
@@ -20376,6 +21935,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -20395,11 +21955,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702213"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702213",
+   "filename": "[별지 제9호서식] (정정¸ 말소¸ 거주불명) 등록신고서(거주자용 및 영주귀국자용)(주민등록법 시행령).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702211"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702211",
+   "filename": "[별지 제9호서식] (정정¸ 말소¸ 거주불명) 등록신고서(거주자용 및 영주귀국자용)(주민등록법 시행령).hwp"
   },
   {
    "type": "xlsx",
@@ -20411,6 +21973,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -20429,11 +21992,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927689"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927689",
+   "filename": "[별지 제15호의3서식] 전입세대확인서(주민등록법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927687"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927687",
+   "filename": "[별지 제15호의3서식] 전입세대확인서(주민등록법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -20445,6 +22010,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -20467,11 +22033,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927695"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927695",
+   "filename": "[별지 제16호서식] 전입세대확인서 열람 또는 교부 일괄신청서(주민등록법 시행규칙).pdf"
   },
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927693"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927693",
+   "filename": "[별지 제16호서식] 전입세대확인서 열람 또는 교부 일괄신청서(주민등록법 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -20483,6 +22051,1861 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18685439",
+ "name": "진단서",
+ "cat": "병원·진료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료법 시행규칙」 [서식 5의2]",
+ "kw": [
+  "진단서",
+  "진단",
+  "병원",
+  "병원서류",
+  "소견서",
+  "진료"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18685439&lsiSeq=292627",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391103",
+   "filename": "[별지 제5호의2서식] 진단서(의료법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391101",
+   "filename": "[별지 제5호의2서식] 진단서(의료법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18685439.xlsx",
+   "size": 7760,
+   "filename": "law-18685439.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "병원에서 발급받는 일반 진단서. 회사·학교·보험사에 제출할 때 씁니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18685441",
+ "name": "상해진단서",
+ "cat": "병원·진료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료법 시행규칙」 [서식 5의3]",
+ "kw": [
+  "상해진단서",
+  "진단",
+  "병원",
+  "병원서류",
+  "소견서",
+  "진료"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18685441&lsiSeq=292627",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391109",
+   "filename": "[별지 제5호의3서식] 상해진단서(의료법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391107",
+   "filename": "[별지 제5호의3서식] 상해진단서(의료법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18685441.xlsx",
+   "size": 8238,
+   "filename": "law-18685441.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "다치거나 사고가 났을 때 발급받는 진단서. 보험 청구·소송 자료로 씁니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18685443",
+ "name": "사망진단서 (시체검안서)",
+ "cat": "병원·진료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료법 시행규칙」 [서식 6]",
+ "kw": [
+  "사망진단서",
+  "시체검안서",
+  "진단",
+  "병원",
+  "병원서류",
+  "소견서",
+  "진료"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18685443&lsiSeq=292627",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391115",
+   "filename": "[별지 제6호서식] 사망진단서(시체검안서)(의료법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391113",
+   "filename": "[별지 제6호서식] 사망진단서(시체검안서)(의료법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18685443.xlsx",
+   "size": 8841,
+   "filename": "law-18685443.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "사망 원인을 의사가 확인해 적는 서류. 장례·상속·보험 처리에 필요합니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18685451",
+ "name": "처방전",
+ "cat": "병원·진료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료법 시행규칙」 [서식 9]",
+ "kw": [
+  "처방전",
+  "처방",
+  "약",
+  "병원서류"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18685451&lsiSeq=292627",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391139",
+   "filename": "[별지 제9호서식] 처방전(의료법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391137",
+   "filename": "[별지 제9호서식] 처방전(의료법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18685451.xlsx",
+   "size": 9250,
+   "filename": "law-18685451.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "note": "병원에서 약을 처방받을 때 의사가 발급하는 처방전 서식입니다.",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "law-18685449",
+ "name": "처방전 대리수령 신청서",
+ "cat": "병원·진료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료법 시행규칙」 [서식 8의2]",
+ "kw": [
+  "처방전",
+  "대리수령",
+  "신청서",
+  "처방",
+  "약",
+  "병원서류"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18685449&lsiSeq=292627",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391133",
+   "filename": "[별지 제8호의2서식] 처방전 대리수령 신청서(의료법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391131",
+   "filename": "[별지 제8호의2서식] 처방전 대리수령 신청서(의료법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18685449.xlsx",
+   "size": 6972,
+   "filename": "law-18685449.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "가족이 대신 약을 받으러 갈 때 약국에 내는 신청서입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18685453",
+ "name": "진료기록 열람·사본 발급 동의서",
+ "cat": "병원·진료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료법 시행규칙」 [서식 9의2]",
+ "kw": [
+  "진료기록",
+  "열람",
+  "사본",
+  "발급",
+  "동의서",
+  "의무기록",
+  "진료기록사본",
+  "병원"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18685453&lsiSeq=292627",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391145",
+   "filename": "[별지 제9호의2서식] 진료기록의 열람¸ 사본 발급¸ 전송ㆍ송부 동의서(의료법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391143",
+   "filename": "[별지 제9호의2서식] 진료기록의 열람¸ 사본 발급¸ 전송ㆍ송부 동의서(의료법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18685453.xlsx",
+   "size": 7005,
+   "filename": "law-18685453.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "내 진료기록을 가족이나 보험사가 받아 볼 때 내는 동의서입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18685455",
+ "name": "진료기록 열람·사본발급 위임장",
+ "cat": "병원·진료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료법 시행규칙」 [서식 9의3]",
+ "kw": [
+  "진료기록",
+  "열람",
+  "사본발급",
+  "위임장",
+  "의무기록",
+  "진료기록사본",
+  "병원",
+  "병원서류"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18685455&lsiSeq=292627",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391151",
+   "filename": "[별지 제9호의3서식] 진료기록 열람 및 사본발급 위임장(의료법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391149",
+   "filename": "[별지 제9호의3서식] 진료기록 열람 및 사본발급 위임장(의료법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18685455.xlsx",
+   "size": 6381,
+   "filename": "law-18685455.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "가족·지인이 대신 진료기록 사본을 받으러 갈 때 쓰는 위임장입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18685507",
+ "name": "의료영상 열람·제공·보관연장 요청서",
+ "cat": "병원·진료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료법 시행규칙」 [서식 20의5]",
+ "kw": [
+  "의료영상",
+  "열람",
+  "제공",
+  "보관연장",
+  "요청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18685507&lsiSeq=292627",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391333",
+   "filename": "[별지 제20호의5서식] 영상정보 (열람¸ 제공¸ 보관연장) 요청서(의료법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391331",
+   "filename": "[별지 제20호의5서식] 영상정보 (열람¸ 제공¸ 보관연장) 요청서(의료법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18685507.xlsx",
+   "size": 6845,
+   "filename": "law-18685507.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "MRI·CT 같은 영상 자료 사본(CD)을 달라고 병원에 요청할 때 씁니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18685509",
+ "name": "의료영상 정보 열람·제공 동의서",
+ "cat": "병원·진료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료법 시행규칙」 [서식 20의6]",
+ "kw": [
+  "의료영상",
+  "정보",
+  "열람",
+  "제공",
+  "동의서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18685509&lsiSeq=292627",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391339",
+   "filename": "[별지 제20호의6서식] 영상정보 (열람¸ 제공) 동의서(의료법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172391337",
+   "filename": "[별지 제20호의6서식] 영상정보 (열람¸ 제공) 동의서(의료법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18685509.xlsx",
+   "size": 6732,
+   "filename": "law-18685509.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "영상 자료를 다른 병원이나 가족에게 넘길 때 내는 동의서입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18601591",
+ "name": "진료비 계산서·영수증 (외래)",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민건강보험 요양급여의 기준에 관한 규칙」 [서식 6]",
+ "kw": [
+  "진료비",
+  "계산서",
+  "영수증",
+  "외래",
+  "병원비",
+  "진료비세부내역서",
+  "실손",
+  "병원서류"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18601591&lsiSeq=291953",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171466913",
+   "filename": "[별지 제6호서식] [외래¸ 입원(퇴원¸ 중간)] 진료비 계산서ㆍ영수증(국민건강보험 요양급여의 기준에 관한 규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171466911",
+   "filename": "[별지 제6호서식] [외래¸ 입원(퇴원¸ 중간)] 진료비 계산서ㆍ영수증(국민건강보험 요양급여의 기준에 관한 규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18601591.xlsx",
+   "size": 12575,
+   "filename": "law-18601591.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "외래 진료 후 병원에서 받는 진료비 영수증. 실손보험 청구에 냅니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18601593",
+ "name": "진료비 계산서·영수증 (입원·퇴원)",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민건강보험 요양급여의 기준에 관한 규칙」 [서식 7]",
+ "kw": [
+  "진료비",
+  "계산서",
+  "영수증",
+  "입원",
+  "퇴원",
+  "병원비",
+  "진료비세부내역서",
+  "실손"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18601593&lsiSeq=291953",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171466919",
+   "filename": "[별지 제7호서식] [외래¸ 입원(퇴원¸ 중간)] 진료비 계산서ㆍ영수증(국민건강보험 요양급여의 기준에 관한 규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171466917",
+   "filename": "[별지 제7호서식] [외래¸ 입원(퇴원¸ 중간)] 진료비 계산서ㆍ영수증(국민건강보험 요양급여의 기준에 관한 규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18601593.xlsx",
+   "size": 12044,
+   "filename": "law-18601593.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "입원·퇴원할 때 병원에서 받는 진료비 영수증. 실손보험 청구에 냅니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18601603",
+ "name": "간이 외래 진료비 계산서·영수증",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민건강보험 요양급여의 기준에 관한 규칙」 [서식 12]",
+ "kw": [
+  "간이",
+  "외래",
+  "진료비",
+  "계산서",
+  "영수증",
+  "병원비",
+  "진료비세부내역서",
+  "실손"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18601603&lsiSeq=291953",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171466949",
+   "filename": "[별지 제12호서식] 간이 외래 진료비 계산서ㆍ영수증(국민건강보험 요양급여의 기준에 관한 규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171466947",
+   "filename": "[별지 제12호서식] 간이 외래 진료비 계산서ㆍ영수증(국민건강보험 요양급여의 기준에 관한 규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18601603.xlsx",
+   "size": 7097,
+   "filename": "law-18601603.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "note": "소액 외래 진료에 쓰는 간이 영수증 서식입니다.",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "law-18601605",
+ "name": "진료비(약제비) 납입 확인서",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민건강보험 요양급여의 기준에 관한 규칙」 [서식 12의2]",
+ "kw": [
+  "진료비",
+  "약제비",
+  "납입",
+  "확인서",
+  "병원비",
+  "영수증",
+  "진료비세부내역서",
+  "실손"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18601605&lsiSeq=291953",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171466955",
+   "filename": "[별지 제12호의2서식] 진료비(약제비) 납입 확인서(국민건강보험 요양급여의 기준에 관한 규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171466953",
+   "filename": "[별지 제12호의2서식] 진료비(약제비) 납입 확인서(국민건강보험 요양급여의 기준에 관한 규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18601605.xlsx",
+   "size": 8223,
+   "filename": "law-18601605.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "병원비를 냈다는 확인서. 회사·보험사 제출용으로 씁니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18601609",
+ "name": "급여·비급여 대상 여부 확인 신청서",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민건강보험 요양급여의 기준에 관한 규칙」 [서식 13의2]",
+ "kw": [
+  "급여",
+  "비급여",
+  "대상",
+  "여부",
+  "확인",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18601609&lsiSeq=291953",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171466967",
+   "filename": "[별지 제13호의2서식] 요양급여대상ㆍ비급여대상 여부 확인 신청서(국민건강보험 요양급여의 기준에 관한 규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171466965",
+   "filename": "[별지 제13호의2서식] 요양급여대상ㆍ비급여대상 여부 확인 신청서(국민건강보험 요양급여의 기준에 관한 규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18601609.xlsx",
+   "size": 8655,
+   "filename": "law-18601609.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "받으려는 치료가 건강보험 적용인지 미리 확인해 달라고 낼 때 씁니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18482077",
+ "name": "요양급여 대상 여부 확인 요청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민건강보험법 시행규칙」 [서식 17의2]",
+ "kw": [
+  "요양급여",
+  "대상",
+  "여부",
+  "확인",
+  "요청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18482077&lsiSeq=290599",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566447",
+   "filename": "[별지 제17호의2서식] 요양급여 대상 여부 확인 요청서(국민건강보험법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566445",
+   "filename": "[별지 제17호의2서식] 요양급여 대상 여부 확인 요청서(국민건강보험법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18482077.xlsx",
+   "size": 8851,
+   "filename": "law-18482077.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "건강보험 적용 여부를 공단에 확인 요청할 때 쓰는 서식입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18601587",
+ "name": "요양급여의뢰서 (진료의뢰서)",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민건강보험 요양급여의 기준에 관한 규칙」 [서식 4]",
+ "kw": [
+  "요양급여의뢰서",
+  "진료의뢰서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18601587&lsiSeq=291953",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171466897",
+   "filename": "[별지 제4호서식] 요양급여의뢰서(국민건강보험 요양급여의 기준에 관한 규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171466895",
+   "filename": "[별지 제4호서식] 요양급여의뢰서(국민건강보험 요양급여의 기준에 관한 규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18601587.xlsx",
+   "size": 7423,
+   "filename": "law-18601587.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "다른 병원으로 진료를 의뢰할 때 병원이 발급하는 진료의뢰서입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18601589",
+ "name": "요양급여회송서",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민건강보험 요양급여의 기준에 관한 규칙」 [서식 5]",
+ "kw": [
+  "요양급여회송서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18601589&lsiSeq=291953",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171466905",
+   "filename": "[별지 제5호서식] 요양급여회송서(국민건강보험 요양급여의 기준에 관한 규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171466903",
+   "filename": "[별지 제5호서식] 요양급여회송서(국민건강보험 요양급여의 기준에 관한 규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18601589.xlsx",
+   "size": 7574,
+   "filename": "law-18601589.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "진료를 마치고 결과를 원래 병원으로 보낼 때 쓰는 회송서입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18618345",
+ "name": "응급환자진료의뢰서",
+ "cat": "병원·진료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「응급의료에 관한 법률 시행규칙」 [서식 2]",
+ "kw": [
+  "응급환자진료의뢰서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18618345&lsiSeq=292067",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745509",
+   "filename": "[별지 제2호서식] 응급환자진료의뢰서(응급의료에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745507",
+   "filename": "[별지 제2호서식] 응급환자진료의뢰서(응급의료에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18618345.xlsx",
+   "size": 7103,
+   "filename": "law-18618345.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "응급실에서 다른 병원으로 환자를 옮길 때 쓰는 의뢰서입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18658773",
+ "name": "입원·격리 사실확인서",
+ "cat": "병원·진료",
+ "agency": "질병관리청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「감염병의 예방 및 관리에 관한 법률 시행규칙」 [서식 22의2]",
+ "kw": [
+  "입원",
+  "격리",
+  "사실확인서",
+  "퇴원",
+  "입퇴원",
+  "병원서류"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18658773&lsiSeq=292347",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177859",
+   "filename": "[별지 제22호의2서식] 입원ㆍ격리 사실확인서(입원ㆍ격리중¸ 입원ㆍ격리해제)(감염병의 예방 및 관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172177857",
+   "filename": "[별지 제22호의2서식] 입원ㆍ격리 사실확인서(입원ㆍ격리중¸ 입원ㆍ격리해제)(감염병의 예방 및 관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18658773.xlsx",
+   "size": 7053,
+   "filename": "law-18658773.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "note": "감염병으로 입원·격리했다는 사실을 확인받아 회사·학교에 낼 때 씁니다.",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "law-18105077",
+ "name": "정신건강 입원 신청서 (자의·동의)",
+ "cat": "병원·진료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙」 [서식 14]",
+ "kw": [
+  "정신건강",
+  "입원",
+  "신청서",
+  "자의",
+  "동의",
+  "퇴원",
+  "입퇴원",
+  "병원서류"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105077&lsiSeq=285743",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163696765",
+   "filename": "[별지 제14호서식] (자의¸ 동의) 입원등 신청서(정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163696763",
+   "filename": "[별지 제14호서식] (자의¸ 동의) 입원등 신청서(정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18105077.xlsx",
+   "size": 7226,
+   "filename": "law-18105077.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "note": "본인 의사로 정신건강의학과에 입원할 때 내는 신청서입니다.",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "law-18105079",
+ "name": "보호입원 신청서",
+ "cat": "병원·진료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙」 [서식 15]",
+ "kw": [
+  "보호입원",
+  "신청서",
+  "퇴원",
+  "입퇴원",
+  "병원서류"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105079&lsiSeq=285743",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163696771",
+   "filename": "[별지 제15호서식] 보호입원등 신청서(정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163696769",
+   "filename": "[별지 제15호서식] 보호입원등 신청서(정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18105079.xlsx",
+   "size": 8383,
+   "filename": "law-18105079.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "보호자가 정신건강의학과 입원을 신청할 때 쓰는 서식입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18105085",
+ "name": "응급입원 의뢰서",
+ "cat": "병원·진료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙」 [서식 18]",
+ "kw": [
+  "응급입원",
+  "의뢰서",
+  "퇴원",
+  "입퇴원",
+  "병원서류"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105085&lsiSeq=285743",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163696793",
+   "filename": "[별지 제18호서식] 응급입원 의뢰서(정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163696791",
+   "filename": "[별지 제18호서식] 응급입원 의뢰서(정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18105085.xlsx",
+   "size": 7988,
+   "filename": "law-18105085.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "정신과 응급상황에서 입원을 의뢰할 때 쓰는 서식입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18585933",
+ "name": "사전연명의료의향서",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙」 [서식 6]",
+ "kw": [
+  "사전연명의료의향서",
+  "호스피스",
+  "웰다잉"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18585933&lsiSeq=291895",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171275753",
+   "filename": "[별지 제6호서식] 사전연명의료의향서(호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171275751",
+   "filename": "[별지 제6호서식] 사전연명의료의향서(호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18585933.xlsx",
+   "size": 8751,
+   "filename": "law-18585933.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "연명의료를 받지 않겠다는 뜻을 미리 등록할 때 쓰는 서식입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18585923",
+ "name": "연명의료계획서",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙」 [서식 1]",
+ "kw": [
+  "연명의료계획서",
+  "사전연명의료의향서",
+  "호스피스",
+  "웰다잉"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18585923&lsiSeq=291895",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171275721",
+   "filename": "[별지 제1호서식] 연명의료계획서(호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171275719",
+   "filename": "[별지 제1호서식] 연명의료계획서(호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18585923.xlsx",
+   "size": 8552,
+   "filename": "law-18585923.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "말기 환자가 연명의료 중단 등을 의사와 함께 정해 적는 서식입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18585961",
+ "name": "호스피스·완화의료 이용동의서",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙」 [서식 20]",
+ "kw": [
+  "호스피스",
+  "완화의료",
+  "이용동의서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18585961&lsiSeq=291895",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171275841",
+   "filename": "[별지 제20호서식] 호스피스ㆍ완화의료 이용동의서(호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171275839",
+   "filename": "[별지 제20호서식] 호스피스ㆍ완화의료 이용동의서(호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18585961.xlsx",
+   "size": 8996,
+   "filename": "law-18585961.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "note": "호스피스·완화의료를 받기로 동의할 때 내는 서식입니다.",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "law-18585963",
+ "name": "호스피스·완화의료 이용 철회서",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙」 [서식 20의2]",
+ "kw": [
+  "호스피스",
+  "완화의료",
+  "이용",
+  "철회서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18585963&lsiSeq=291895",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171275847",
+   "filename": "[별지 제20호의2서식] 호스피스ㆍ완화의료 이용 철회서(호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171275845",
+   "filename": "[별지 제20호의2서식] 호스피스ㆍ완화의료 이용 철회서(호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18585963.xlsx",
+   "size": 7240,
+   "filename": "law-18585963.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "호스피스 이용을 그만두겠다고 철회할 때 내는 서식입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18585941",
+ "name": "연명의료 중단 결정 환자 의사 확인서",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙」 [서식 10]",
+ "kw": [
+  "연명의료",
+  "중단",
+  "결정",
+  "환자",
+  "의사",
+  "확인서",
+  "사전연명의료의향서",
+  "호스피스"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18585941&lsiSeq=291895",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171275779",
+   "filename": "[별지 제10호서식] 연명의료중단등결정에 대한 환자의사 확인서(사전연명의료의향서)(호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171275777",
+   "filename": "[별지 제10호서식] 연명의료중단등결정에 대한 환자의사 확인서(사전연명의료의향서)(호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18585941.xlsx",
+   "size": 6982,
+   "filename": "law-18585941.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "note": "환자 본인이 연명의료 중단 의사를 확인하는 서식입니다.",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "law-17831955",
+ "name": "의사소견서 (노인장기요양)",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「노인장기요양보험법 시행규칙」 [서식 2]",
+ "kw": [
+  "의사소견서",
+  "노인장기요양",
+  "요양등급"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17831955&lsiSeq=280315",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159225823",
+   "filename": "[별지 제2호서식] 의사소견서(노인장기요양보험법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159225821",
+   "filename": "[별지 제2호서식] 의사소견서(노인장기요양보험법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17831955.xlsx",
+   "size": 18515,
+   "filename": "law-17831955.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "노인장기요양 인정을 신청할 때 병원이 작성하는 의사소견서입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-17831957",
+ "name": "의사소견서 발급 의뢰서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「노인장기요양보험법 시행규칙」 [서식 3]",
+ "kw": [
+  "의사소견서",
+  "발급",
+  "의뢰서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17831957&lsiSeq=280315",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159225835",
+   "filename": "[별지 제3호서식] 의사소견서 발급의뢰서(노인장기요양보험법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159225833",
+   "filename": "[별지 제3호서식] 의사소견서 발급의뢰서(노인장기요양보험법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17831957.xlsx",
+   "size": 6936,
+   "filename": "law-17831957.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "note": "장기요양 의사소견서 작성을 병원에 의뢰할 때 쓰는 서식입니다.",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "law-17621759",
+ "name": "재난적의료비 지급신청서",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「재난적의료비 지원에 관한 법률 시행규칙」 [서식 1]",
+ "kw": [
+  "재난적의료비",
+  "지급신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17621759&lsiSeq=273903",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156417063",
+   "filename": "[별지 제1호서식] 재난적의료비 지급신청서(기초생활 수급자¸ 차상위계층¸ 그 외 지원대상자)(재난적의료비 지원에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156417061",
+   "filename": "[별지 제1호서식] 재난적의료비 지급신청서(기초생활 수급자¸ 차상위계층¸ 그 외 지원대상자)(재난적의료비 지원에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17621759.xlsx",
+   "size": 13767,
+   "filename": "law-17621759.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "note": "병원비가 형편에 벅찰 때 국가 지원을 신청하는 서식입니다.",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "law-17621765",
+ "name": "재난적의료비 지원대상자 확인 신청서",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「재난적의료비 지원에 관한 법률 시행규칙」 [서식 4]",
+ "kw": [
+  "재난적의료비",
+  "지원대상자",
+  "확인",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17621765&lsiSeq=273903",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156417083",
+   "filename": "[별지 제4호서식] 의료기관 등 직접 지급 및 재난적의료비 지원대상자 확인 신청서(기초생활 수급자¸ 차상위계층¸ 그 외 지원대상자)(재난적의료비 지원에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156417081",
+   "filename": "[별지 제4호서식] 의료기관 등 직접 지급 및 재난적의료비 지원대상자 확인 신청서(기초생활 수급자¸ 차상위계층¸ 그 외 지원대상자)(재난적의료비 지원에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17621765.xlsx",
+   "size": 11520,
+   "filename": "law-17621765.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "note": "재난적의료비 지원 대상인지 먼저 확인받을 때 내는 서식입니다.",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "law-17945353",
+ "name": "의약품 부작용 피해구제 급여 지급신청서",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의약품 부작용 피해구제에 관한 규정 시행규칙」 [서식 8]",
+ "kw": [
+  "의약품",
+  "부작용",
+  "피해구제",
+  "급여",
+  "지급신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17945353&lsiSeq=282415",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160859193",
+   "filename": "[별지 제8호서식] 피해구제급여 지급신청서(진료비¸ 장애일시보상금¸ 사망일시보상금¸ 장례비)(의약품 부작용 피해구제에 관한 규정 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160859191",
+   "filename": "[별지 제8호서식] 피해구제급여 지급신청서(진료비¸ 장애일시보상금¸ 사망일시보상금¸ 장례비)(의약품 부작용 피해구제에 관한 규정 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17945353.xlsx",
+   "size": 11868,
+   "filename": "law-17945353.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "note": "약 부작용으로 다쳤을 때 피해구제 급여를 신청하는 서식입니다.",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "law-16959227",
+ "name": "근로능력평가용 진단서",
+ "cat": "병원·진료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민기초생활 보장법 시행규칙」 [서식 6]",
+ "kw": [
+  "근로능력평가용",
+  "진단서",
+  "진단",
+  "병원",
+  "병원서류",
+  "소견서",
+  "진료"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16959227&lsiSeq=269175",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=149095587",
+   "filename": "[별지 제6호서식] 근로능력평가용 진단서(국민기초생활 보장법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=149095585",
+   "filename": "[별지 제6호서식] 근로능력평가용 진단서(국민기초생활 보장법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-16959227.xlsx",
+   "size": 10542,
+   "filename": "law-16959227.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "note": "기초생활보장 근로능력 평가를 받을 때 병원에서 발급받는 진단서입니다.",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "law-18574609",
+ "name": "병무용진단서",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「병역법 시행규칙」 [서식 106]",
+ "kw": [
+  "병무용진단서",
+  "진단",
+  "병원",
+  "병원서류",
+  "소견서",
+  "진료"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18574609&lsiSeq=291527",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171052885",
+   "filename": "[별지 제106호서식] 병무용진단서(병역법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171052883",
+   "filename": "[별지 제106호서식] 병무용진단서(병역법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18574609.xlsx",
+   "size": 8493,
+   "filename": "law-18574609.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "note": "병역판정검사 때 병원에서 발급받는 진단서입니다.",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "law-17830423",
+ "name": "국가보훈 장해진단서",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국가유공자 등 예우 및 지원에 관한 법률 시행규칙」 [서식 9]",
+ "kw": [
+  "국가보훈",
+  "장해진단서",
+  "진단",
+  "병원",
+  "병원서류",
+  "소견서",
+  "진료"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17830423&lsiSeq=280321",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177083",
+   "filename": "[별지 제9호서식] 국가보훈 장해진단서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159177081",
+   "filename": "[별지 제9호서식] 국가보훈 장해진단서(국가유공자 등 예우 및 지원에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17830423.xlsx",
+   "size": 8951,
+   "filename": "law-17830423.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "국가유공자 장해 등급 판정을 받을 때 병원에서 발급받는 진단서입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-17902477",
+ "name": "장애 정도 심사용 진단서",
+ "cat": "병원·진료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「장애인복지법 시행규칙」 [서식 3]",
+ "kw": [
+  "장애",
+  "정도",
+  "심사용",
+  "진단서",
+  "진단",
+  "병원",
+  "병원서류",
+  "소견서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17902477&lsiSeq=282417",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144283",
+   "filename": "[별지 제3호서식] 장애 정도 심사용 진단서(장애인복지법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160144281",
+   "filename": "[별지 제3호서식] 장애 정도 심사용 진단서(장애인복지법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17902477.xlsx",
+   "size": 7664,
+   "filename": "law-17902477.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "note": "장애인 등록 심사를 받을 때 병원에서 발급받는 진단서입니다.",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "law-18679821",
+ "name": "일반건강진단 결과표",
+ "cat": "병원·진료",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업안전보건법 시행규칙」 [서식 84]",
+ "kw": [
+  "일반건강진단",
+  "결과표"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679821&lsiSeq=292611",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345429",
+   "filename": "[별지 제84호서식] 일반건강진단 결과표(산업안전보건법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345427",
+   "filename": "[별지 제84호서식] 일반건강진단 결과표(산업안전보건법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18679821.xlsx",
+   "size": 30576,
+   "filename": "law-18679821.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "사업장 일반 건강진단 결과를 적는 결과표 서식입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18679823",
+ "name": "특수·배치전·수시 건강진단 결과표",
+ "cat": "병원·진료",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업안전보건법 시행규칙」 [서식 85]",
+ "kw": [
+  "특수",
+  "배치전",
+  "수시",
+  "건강진단",
+  "결과표"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679823&lsiSeq=292611",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345439",
+   "filename": "[별지 제85호서식] (특수¸ 배치전¸ 수시¸ 임시)건강진단 결과표(산업안전보건법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172345437",
+   "filename": "[별지 제85호서식] (특수¸ 배치전¸ 수시¸ 임시)건강진단 결과표(산업안전보건법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18679823.xlsx",
+   "size": 57768,
+   "filename": "law-18679823.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "유해물질 취급 등 특수 건강진단 결과를 적는 결과표입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18484373",
+ "name": "식품위생 종사자 건강진단 결과서",
+ "cat": "병원·진료",
+ "agency": "법제처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「식품위생 분야 종사자의 건강진단 규칙」 [서식]",
+ "kw": [
+  "식품위생",
+  "종사자",
+  "건강진단",
+  "결과서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18484373&lsiSeq=290621",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169661289",
+   "filename": "[별지 서식] 식품위생 분야 종사자 건강진단 결과서(식품위생 분야 종사자의 건강진단 규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169661287",
+   "filename": "[별지 서식] 식품위생 분야 종사자 건강진단 결과서(식품위생 분야 종사자의 건강진단 규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18484373.xlsx",
+   "size": 7627,
+   "filename": "law-18484373.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "note": "식품위생업에 종사할 때 받는 건강진단 결과서입니다.",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "law-18482101",
+ "name": "보조기기 처방전 (자세보조용구·의지·보조기)",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민건강보험법 시행규칙」 [서식 22]",
+ "kw": [
+  "보조기기",
+  "처방전",
+  "자세보조용구",
+  "의지",
+  "보조기",
+  "처방",
+  "약",
+  "병원서류"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18482101&lsiSeq=290599",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566541",
+   "filename": "[별지 제22호서식] 보조기기(자세보조용구¸ 의지·보조기 등) 처방전(국민건강보험법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566539",
+   "filename": "[별지 제22호서식] 보조기기(자세보조용구¸ 의지·보조기 등) 처방전(국민건강보험법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18482101.xlsx",
+   "size": 12901,
+   "filename": "law-18482101.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "건강보험으로 보조기를 살 때 병원에서 발급받는 처방전입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18482105",
+ "name": "보조기기 처방전 (보청기·음성증폭기)",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민건강보험법 시행규칙」 [서식 22의3]",
+ "kw": [
+  "보조기기",
+  "처방전",
+  "보청기",
+  "음성증폭기",
+  "처방",
+  "약",
+  "병원서류"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18482105&lsiSeq=290599",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566557",
+   "filename": "[별지 제22호의3서식] 보조기기(개인용 음성증폭기ㆍ보청기) 처방전(국민건강보험법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566555",
+   "filename": "[별지 제22호의3서식] 보조기기(개인용 음성증폭기ㆍ보청기) 처방전(국민건강보험법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18482105.xlsx",
+   "size": 10181,
+   "filename": "law-18482105.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "건강보험으로 보청기를 살 때 병원에서 발급받는 처방전입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18482107",
+ "name": "보조기기 처방전 (저시력 보조안경·의안)",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민건강보험법 시행규칙」 [서식 22의4]",
+ "kw": [
+  "보조기기",
+  "처방전",
+  "저시력",
+  "보조안경",
+  "의안",
+  "처방",
+  "약",
+  "병원서류"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18482107&lsiSeq=290599",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566565",
+   "filename": "[별지 제22호의4서식] 보조기기(저시력 보조안경 및 의안 등) 처방전(국민건강보험법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169566563",
+   "filename": "[별지 제22호의4서식] 보조기기(저시력 보조안경 및 의안 등) 처방전(국민건강보험법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18482107.xlsx",
+   "size": 8495,
+   "filename": "law-18482107.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "건강보험으로 저시력 보조안경·의안을 살 때 쓰는 처방전입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18284291",
+ "name": "의료급여증 신규·추가·재발급 신청서",
+ "cat": "민원·증명",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료급여법 시행규칙」 [서식 8]",
+ "kw": [
+  "의료급여증",
+  "신규",
+  "추가",
+  "재발급",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18284291&lsiSeq=288079",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908287",
+   "filename": "[별지 제8호서식] 의료급여증 (신규발급¸ 추가발급¸ 재발급) 신청서(의료급여법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908285",
+   "filename": "[별지 제8호서식] 의료급여증 (신규발급¸ 추가발급¸ 재발급) 신청서(의료급여법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18284291.xlsx",
+   "size": 7418,
+   "filename": "law-18284291.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "의료급여증을 새로 만들거나 다시 발급받을 때 내는 서식입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18284289",
+ "name": "의료급여증명서",
+ "cat": "민원·증명",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료급여법 시행규칙」 [서식 7]",
+ "kw": [
+  "의료급여증명서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18284289&lsiSeq=288079",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908281",
+   "filename": "[별지 제7호서식] 의료급여증명서(의료급여법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908279",
+   "filename": "[별지 제7호서식] 의료급여증명서(의료급여법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18284289.xlsx",
+   "size": 6691,
+   "filename": "law-18284289.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "의료급여 수급권자임을 증명하는 서류입니다.",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18284277",
+ "name": "의료급여의뢰서",
+ "cat": "병원·진료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료급여법 시행규칙」 [서식 3]",
+ "kw": [
+  "의료급여의뢰서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18284277&lsiSeq=288079",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908239",
+   "filename": "[별지 제3호서식] 의료급여의뢰서(의료급여법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908237",
+   "filename": "[별지 제3호서식] 의료급여의뢰서(의료급여법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18284277.xlsx",
+   "size": 8708,
+   "filename": "law-18284277.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "note": "의료급여 수급자가 다른 병원으로 진료를 의뢰할 때 쓰는 서식입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -20503,11 +23926,15 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1792116373477_110613.pdf&downFile=1792116373477_110613.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1792116373477_110613.pdf&downFile=1792116373477_110613.pdf&seqnum=",
+   "size": 147853,
+   "filename": "1792116373477_110613.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1792116373468_110613.hwp&downFile=1792116373468_110613.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1792116373468_110613.hwp&downFile=1792116373468_110613.hwp&seqnum=",
+   "size": 17920,
+   "filename": "1792116373468_110613.hwp"
   },
   {
    "type": "xlsx",
@@ -20520,6 +23947,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "협의이혼이 안 될 때 법원에 내는 이혼 소장입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -20542,11 +23970,15 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1792116458352_110738.pdf&downFile=1792116458352_110738.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1792116458352_110738.pdf&downFile=1792116458352_110738.pdf&seqnum=",
+   "size": 220619,
+   "filename": "1792116458352_110738.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1792116458343_110738.hwp&downFile=1792116458343_110738.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1792116458343_110738.hwp&downFile=1792116458343_110738.hwp&seqnum=",
+   "size": 27136,
+   "filename": "1792116458343_110738.hwp"
   },
   {
    "type": "xlsx",
@@ -20558,6 +23990,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -20576,15 +24009,20 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1792399344545_174224.pdf&downFile=1792399344545_174224.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1792399344545_174224.pdf&downFile=1792399344545_174224.pdf&seqnum=",
+   "size": 46543,
+   "filename": "1792399344545_174224.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1792399344520_174224.hwp&downFile=1792399344520_174224.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1792399344520_174224.hwp&downFile=1792399344520_174224.hwp&seqnum=",
+   "size": 12288,
+   "filename": "1792399344520_174224.hwp"
   }
  ],
  "type": "court",
- "note": "소송 전 조정으로 이혼 조건을 정할 때 냅니다."
+ "note": "소송 전 조정으로 이혼 조건을 정할 때 냅니다.",
+ "xlsxTier": null
 },
 {
  "id": "court-1671437580443-171300-hwp",
@@ -20606,11 +24044,15 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1745482190973_170950.pdf&downFile=1745482190973_170950.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1745482190973_170950.pdf&downFile=1745482190973_170950.pdf&seqnum=",
+   "size": 122291,
+   "filename": "1745482190973_170950.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1671437580443_171300.hwp&downFile=1671437580443_171300.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1671437580443_171300.hwp&downFile=1671437580443_171300.hwp&seqnum=",
+   "size": 17408,
+   "filename": "1671437580443_171300.hwp"
   },
   {
    "type": "xlsx",
@@ -20623,6 +24065,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "양육비를 안 주는 상대방 급여에서 바로 받아내는 절차입니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -20642,15 +24085,20 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1745482258665_171058.pdf&downFile=1745482258665_171058.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1745482258665_171058.pdf&downFile=1745482258665_171058.pdf&seqnum=",
+   "size": 30153,
+   "filename": "1745482258665_171058.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1671587585160_105305.hwp&downFile=1671587585160_105305.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1671587585160_105305.hwp&downFile=1671587585160_105305.hwp&seqnum=",
+   "size": 11776,
+   "filename": "1671587585160_105305.hwp"
   }
  ],
  "type": "court",
- "note": "이혼 재산분할 전에 상대 재산 목록을 법원에 내게 하는 신청입니다."
+ "note": "이혼 재산분할 전에 상대 재산 목록을 법원에 내게 하는 신청입니다.",
+ "xlsxTier": null
 },
 {
  "id": "court-1671435405816-163645-hwp",
@@ -20669,11 +24117,15 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1745885814391_091654.pdf&downFile=1745885814391_091654.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1745885814391_091654.pdf&downFile=1745885814391_091654.pdf&seqnum=",
+   "size": 190263,
+   "filename": "1745885814391_091654.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1671435405816_163645.hwp&downFile=1671435405816_163645.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1671435405816_163645.hwp&downFile=1671435405816_163645.hwp&seqnum=",
+   "size": 24576,
+   "filename": "1671435405816_163645.hwp"
   },
   {
    "type": "xlsx",
@@ -20685,6 +24137,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -20704,11 +24157,15 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791185924415_163844.pdf&downFile=1791185924415_163844.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791185924415_163844.pdf&downFile=1791185924415_163844.pdf&seqnum=",
+   "size": 63388,
+   "filename": "1791185924415_163844.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791185924397_163844.hwp&downFile=1791185924397_163844.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791185924397_163844.hwp&downFile=1791185924397_163844.hwp&seqnum=",
+   "size": 14848,
+   "filename": "1791185924397_163844.hwp"
   },
   {
    "type": "xlsx",
@@ -20721,6 +24178,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "1심 판결에 불복해 2심에 다시 다툴 때 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -20740,11 +24198,15 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791093433378_145713.pdf&downFile=1791093433378_145713.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791093433378_145713.pdf&downFile=1791093433378_145713.pdf&seqnum=",
+   "size": 59675,
+   "filename": "1791093433378_145713.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791093433348_145713.hwp&downFile=1791093433348_145713.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1791093433348_145713.hwp&downFile=1791093433348_145713.hwp&seqnum=",
+   "size": 15360,
+   "filename": "1791093433348_145713.hwp"
   },
   {
    "type": "xlsx",
@@ -20757,6 +24219,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "상대가 건 소송에 맞소송으로 되받을 때 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -20775,11 +24238,15 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670306561332_150241.pdf&downFile=1670306561332_150241.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670306561332_150241.pdf&downFile=1670306561332_150241.pdf&seqnum=",
+   "size": 60126,
+   "filename": "1670306561332_150241.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670306561325_150241.hwp&downFile=1670306561325_150241.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1670306561325_150241.hwp&downFile=1670306561325_150241.hwp&seqnum=",
+   "size": 15872,
+   "filename": "1670306561325_150241.hwp"
   },
   {
    "type": "xlsx",
@@ -20792,6 +24259,7 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "이긴 소송의 변호사비·인지대를 상대에게 청구할 때 냅니다.",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -20810,14 +24278,19 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1745802634558_101034.pdf&downFile=1745802634558_101034.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1745802634558_101034.pdf&downFile=1745802634558_101034.pdf&seqnum=",
+   "size": 43698,
+   "filename": "1745802634558_101034.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1671411875276_100435.hwp&downFile=1671411875276_100435.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1671411875276_100435.hwp&downFile=1671411875276_100435.hwp&seqnum=",
+   "size": 12288,
+   "filename": "1671411875276_100435.hwp"
   }
  ],
- "type": "court"
+ "type": "court",
+ "xlsxTier": null
 },
 {
  "id": "court-1671352058970-172738-hwp",
@@ -20835,14 +24308,19 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "pdf",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1745803663022_102743.pdf&downFile=1745803663022_102743.pdf&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1745803663022_102743.pdf&downFile=1745803663022_102743.pdf&seqnum=",
+   "size": 41750,
+   "filename": "1745803663022_102743.pdf"
   },
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1671352058970_172738.hwp&downFile=1671352058970_172738.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1671352058970_172738.hwp&downFile=1671352058970_172738.hwp&seqnum=",
+   "size": 11264,
+   "filename": "1671352058970_172738.hwp"
   }
  ],
- "type": "court"
+ "type": "court",
+ "xlsxTier": null
 },
 {
  "id": "court-1793234490385-094130-hwp",
@@ -20862,7 +24340,9 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1793234490385_094130.hwp&downFile=1793234490385_094130.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1793234490385_094130.hwp&downFile=1793234490385_094130.hwp&seqnum=",
+   "size": 15360,
+   "filename": "1793234490385_094130.hwp"
   },
   {
    "type": "xlsx",
@@ -20874,6 +24354,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -20893,10 +24374,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1752631672024_110752.hwp&downFile=1752631672024_110752.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1752631672024_110752.hwp&downFile=1752631672024_110752.hwp&seqnum=",
+   "size": 15872,
+   "filename": "1752631672024_110752.hwp"
   }
  ],
- "type": "court"
+ "type": "court",
+ "xlsxTier": null
 },
 {
  "id": "court-1669866811974-125331-hwp",
@@ -20916,10 +24400,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1669866811974_125331.hwp&downFile=1669866811974_125331.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1669866811974_125331.hwp&downFile=1669866811974_125331.hwp&seqnum=",
+   "size": 11776,
+   "filename": "1669866811974_125331.hwp"
   }
  ],
- "type": "court"
+ "type": "court",
+ "xlsxTier": null
 },
 {
  "id": "court-1671498385953-100625-hwp",
@@ -20937,10 +24424,13 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1671498385953_100625.hwp&downFile=1671498385953_100625.hwp&seqnum="
+   "url": "https://file.scourt.go.kr/AttachDownload?path=004&file=1671498385953_100625.hwp&downFile=1671498385953_100625.hwp&seqnum=",
+   "size": 12288,
+   "filename": "1671498385953_100625.hwp"
   }
  ],
- "type": "court"
+ "type": "court",
+ "xlsxTier": null
 },
 {
  "id": "ordin-2041817",
@@ -20958,7 +24448,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=152419421"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=152419421",
+   "filename": "(별지 제1호서식) 임대주택 입주신청서(포항시 저소득주민 주거안정자금 융자 및 특별회계 설치ㆍ운용에 관한 조례 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -20972,6 +24463,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "지자체가 공급하는 임대주택 입주를 신청할 때 쓰는 조례 별지입니다. 관할 시·군·구 조례에 따라 서식이 조금씩 다릅니다.",
  "region": "포항시",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -20990,7 +24482,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=136929627"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=136929627",
+   "filename": "[별지 제1호서식] 영구임대주택 입주신청서(통영시 공공임대주택 관리규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -21004,6 +24497,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "영구임대주택 입주 신청 조례 별지입니다. 신청 자격·소득 기준은 지자체마다 다릅니다.",
  "region": "통영시",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21023,7 +24517,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=170081571"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=170081571",
+   "filename": "[별지 서식]  주택 화재피해 신고서(태백시 주택화재 피해주민 지원에 관한 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -21037,6 +24532,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "화재로 집이 피해를 입었을 때 지자체에 복구 지원을 신청하는 조례 별지입니다.",
  "region": "태백시",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21056,12 +24552,14 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=167482997"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=167482997",
+   "filename": "[별지 제16호서식] 옥외광고물 심의신청서(창원시 옥외광고물 등의 관리와 옥외광고산업 진흥에 관한 조례).hwpx"
   }
  ],
  "type": "ordin",
  "note": "큰 간판·현수막 등 옥외광고물을 설치하기 전에 지자체 광고물 심의를 받을 때 냅니다.",
- "region": "창원시"
+ "region": "창원시",
+ "xlsxTier": null
 },
 {
  "id": "ordin-2183359",
@@ -21079,7 +24577,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=171306167"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=171306167",
+   "filename": "(별지 제10호서식) 공유재산 대부 계약서(인천광역시부평구 공유재산 관리 조례 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -21093,6 +24592,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "시·군·구 소유 토지·건물을 빌려 쓰는 대부계약 조례 별지입니다.",
  "region": "인천광역시 부평구",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21111,12 +24611,14 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=32867354"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=32867354",
+   "filename": "9.공유재산(유상ㆍ무상) 사용허가서(예천군 공유재산관리 조례 시행규칙).hwp"
   }
  ],
  "type": "ordin",
  "note": "공유재산을 잠시 사용하는 허가를 받을 때 쓰는 조례 별지입니다.",
- "region": "예천군"
+ "region": "예천군",
+ "xlsxTier": null
 },
 {
  "id": "ordin-1894355",
@@ -21137,7 +24639,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=152180053"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=152180053",
+   "filename": "[별지 제10호서식] 공유재산 ( )사용료( )대부료( )변상금( )매각대금 분할납부신청서(고양시 공유재산 관리 조례 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -21151,6 +24654,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "공유재산 사용료·대부료를 나눠 내고 싶을 때 내는 조례 별지입니다.",
  "region": "고양시",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21169,7 +24673,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=167850069"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=167850069",
+   "filename": "별지 제1호서식 - 도시계획사업허가신청서(대구광역시 도시공원 및 녹지관리 조례 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -21183,6 +24688,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "도시계획시설 안에서 공작물 설치·토지 형질변경을 할 때 지자체 허가를 받는 서식입니다.",
  "region": "대구광역시",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21203,7 +24709,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=166401729"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=166401729",
+   "filename": "(별지 제1호서식) 음식물류폐기물 공동배출계획(신규¸변경¸취소)신청서(개정 2020.3.9.¸ 2026.6.29.)(인천광역시 서해구 음식물류 폐기물의 발생억제¸ 수집ㆍ운반 및 재활용에 관한 조례 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -21217,6 +24724,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "음식점·급식소가 음식물류 폐기물을 공동으로 배출하려고 계획을 신고할 때 냅니다.",
  "region": "인천광역시 서해구",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21237,7 +24745,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=160468167"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=160468167",
+   "filename": "[별지 1호서식] 음식물류폐기물 감량의무 이행계획 신고서(양양군 음식물류쓰레기수집ㆍ운반 및 재활용 촉진을 위한 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -21251,6 +24760,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "다량배출사업장이 음식물류 폐기물 감량 계획을 지자체에 신고할 때 씁니다.",
  "region": "양양군",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -21270,7 +24780,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=154522139"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=154522139",
+   "filename": "[별지 제1-1호서식] 공사장 생활폐기물 배출신고서(양구군 폐기물관리에 관한 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -21284,6 +24795,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "공사장에서 나오는 생활폐기물을 배출·처리하려고 지자체에 신고할 때 냅니다.",
  "region": "양구군",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21304,7 +24816,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=148789987"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=148789987",
+   "filename": "[별지 제10-1호서식] 대형폐기물 배출 수수료 환불 신청서(밀양시 생활폐기물 관리에 관한 조례 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -21318,6 +24831,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "대형폐기물(가구·가전) 배출 수수료를 잘못 냈거나 배출을 취소할 때 환불받는 서식입니다.",
  "region": "밀양시",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21338,7 +24852,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=154787991"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=154787991",
+   "filename": "<별지 제12호 서식>대형폐기물 배출신고필증(스티커) 신청·공급 확인서(양주시 폐기물 관리조례 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -21352,6 +24867,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "침대·장롱 같은 대형폐기물을 버릴 때 필요한 배출 필증을 신청하는 조례 별지입니다.",
  "region": "양주시",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21370,12 +24886,14 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=157192545"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=157192545",
+   "filename": "(별지 제3호서식) 공공하수도사용(개시¸ 중지¸ 폐지)신고서(광주광역시 하수도 사용 조례 시행 규칙).hwpx"
   }
  ],
  "type": "ordin",
  "note": "공공하수도에 오수를 연결해 쓰기 시작할 때 지자체에 신고하는 서식입니다.",
- "region": "광주광역시"
+ "region": "광주광역시",
+ "xlsxTier": null
 },
 {
  "id": "ordin-2137797",
@@ -21394,7 +24912,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=172009701"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=172009701",
+   "filename": "[별지 제17호서식] 분뇨수집ㆍ운반업 []허가신청서[]변경신고서(제주특별자치도 하수도 사용 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -21408,6 +24927,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "분뇨 수집·운반업을 하려고 지자체 허가를 받을 때 내는 조례 별지입니다.",
  "region": "제주특별자치도",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21428,7 +24948,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=168952879"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=168952879",
+   "filename": "[별지 제1호서식] 허가대상 가축분뇨배출시설 [ ]설치허가신청서(제주특별자치도 가축분뇨의 관리에 관한 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -21442,6 +24963,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "일정 규모 이상 축사를 지을 때 가축분뇨 배출시설 설치허가를 받는 서식입니다.",
  "region": "제주특별자치도",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -21462,7 +24984,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=138549449"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=138549449",
+   "filename": "[별지 제10호서식] 농지의 타용도일시사용 허가·변경허가 신청서(강원특별자치도 농지 관리 등에 관한 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -21476,6 +24999,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "농사를 짓는 땅을 잠시 다른 용도로 쓰려고 지자체 허가를 받을 때 냅니다.",
  "region": "강원특별자치도",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -21495,7 +25019,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=152881031"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=152881031",
+   "filename": "[별지 제1호서식] 귀농귀촌인 신고서(옥천군 귀농ㆍ귀촌 활성화 및 지원에 관한 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -21509,6 +25034,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "귀농·귀촌 사실을 지자체에 신고해 지원사업 대상에 오를 때 쓰는 조례 별지입니다.",
  "region": "옥천군",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21528,12 +25054,14 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=170242453"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=170242453",
+   "filename": "[별지 서식] 산림휴양시설 사용허가 신청서(의정부시 산림휴양시설 운영ㆍ관리에 관한 조례).hwpx"
   }
  ],
  "type": "ordin",
  "note": "지자체가 운영하는 산림휴양시설(숲속의 집·야영장)을 단체로 빌릴 때 내는 서식입니다.",
- "region": "의정부시"
+ "region": "의정부시",
+ "xlsxTier": null
 },
 {
  "id": "ordin-1894733",
@@ -21552,7 +25080,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=141656551"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=141656551",
+   "filename": "(별지 제1호서식) 시장사용(갱신) 허가 신청서(옥천공설시장 관리 및 운영 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -21566,6 +25095,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "공설시장 안의 점포·자리를 쓰려고 지자체 허가를 받는 조례 별지입니다.",
  "region": "지방자치단체",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21585,12 +25115,14 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=165020269"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=165020269",
+   "filename": "[별지 제4호서식]비정상가동개인하수처리시설신고서(전남광주통합특별시 서구 개인하수처리 등에 관한 조례).hwpx"
   }
  ],
  "type": "ordin",
  "note": "정화조(개인하수처리시설)가 고장 나 정상 가동이 어려울 때 지자체에 신고하는 조례 별지입니다.",
- "region": "전남광주통합특별시 서구"
+ "region": "전남광주통합특별시 서구",
+ "xlsxTier": null
 },
 {
  "id": "ordin-1581257",
@@ -21608,7 +25140,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=157649287"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=157649287",
+   "filename": "[별지 서식] 공유주차장 지원 신청서(부산광역시 북구 주차공유 활성화 지원 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -21622,6 +25155,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "낮에 비는 주차 공간을 이웃에게 개방하고 지원금을 받을 때 내는 조례 별지입니다.",
  "region": "부산광역시 북구",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21641,7 +25175,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=155561197"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=155561197",
+   "filename": "[별지 제1호서식] 자전거 등록신청서 변경신고서(부산광역시 연제구 자전거 이용 활성화에 관한 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -21655,6 +25190,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "자전거를 등록하거나 소유자·주소가 바뀌었을 때 지자체에 신고하는 서식입니다.",
  "region": "부산광역시 연제구",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21675,7 +25211,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=167691713"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=167691713",
+   "filename": "(별지 제1호서식)「화물자동차 운수사업법」위반행위 신고서(전라남도 화물자동차 운수사업법 위반행위 신고포상금 지급 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -21689,6 +25226,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "불법 화물운송·과적 같은 위반행위를 지자체에 신고하고 포상금을 받을 때 씁니다.",
  "region": "전라남도",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21708,7 +25246,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=163398107"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=163398107",
+   "filename": "[별지 서식] 공공도서관 회원 가입신청서(고성군 공공도서관 관리 운영 조례 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -21722,6 +25261,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "지자체 공공도서관 회원으로 가입할 때 쓰는 조례 별지 서식입니다.",
  "region": "고성군",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -21742,7 +25282,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=165072829"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=165072829",
+   "filename": "<별지 제5호서식>도서관 시설 사용허가 신청서(서울특별시 영등포구립도서관 설치 및 운영에 관한 조례 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -21756,6 +25297,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "도서관 강당·회의실 같은 시설을 단체 행사로 빌릴 때 내는 서식입니다.",
  "region": "서울특별시 영등포구",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21775,7 +25317,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=169939511"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=169939511",
+   "filename": "<별지 제1호서식> 체육시설 사용허가 신청서 (규칙 제2조 관련)(서울특별시 구로구 체육시설의 설치 및 운영에 관한 조례 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -21789,6 +25332,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "지자체 체육관·운동장을 대관하려고 사용허가를 받을 때 쓰는 조례 별지입니다.",
  "region": "서울특별시 구로구",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21808,7 +25352,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=161754663"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=161754663",
+   "filename": "(별지 제1호서식) 포항시 청소년수련시설 사용(변경)허가 신청서(포항시 청소년수련시설 운영 및 관리 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -21822,6 +25367,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "청소년수련관·수련원을 단체 활동으로 빌릴 때 내는 조례 별지입니다.",
  "region": "포항시",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21841,7 +25387,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=147168405"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=147168405",
+   "filename": "[별지 서식] 노인복지관 사용허가 신청서(예천군 노인복지관 설치 및 운영 조례 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -21855,6 +25402,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "노인복지관의 강당·프로그램실을 단체로 이용하려고 허가를 받는 서식입니다.",
  "region": "예천군",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21874,7 +25422,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=152488925"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=152488925",
+   "filename": "[별지 서식] 청소년유해환경 신고서(산청군 청소년유해환경 신고 처리와 포상금 지급에 관한 규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -21888,6 +25437,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "청소년 출입·고용 금지 위반 같은 유해환경을 지자체에 신고할 때 쓰는 서식입니다.",
  "region": "산청군",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21908,7 +25458,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=160185637"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=160185637",
+   "filename": "(별지 서식) 갑질 행위 피해 신고서(보령시 갑질 행위 근절 및 피해자 지원 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -21922,6 +25473,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "지자체 갑질 근절 조례에 따라 피해 사실을 신고하고 지원을 요청할 때 냅니다.",
  "region": "보령시",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -21943,7 +25495,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=163343575"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=163343575",
+   "filename": "[별지 제10호서식] 청소년수련시설 []휴지 []재개 []폐지 신고서(제주특별자치도 청소년수련시설 설치 및 운영 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -21957,6 +25510,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "청소년수련시설을 잠시 닫거나 다시 열거나 없앨 때 지자체에 신고하는 서식입니다.",
  "region": "제주특별자치도",
+ "xlsxTier": "rough",
  "xlsxOk": true
 },
 {
@@ -21975,7 +25529,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=171834791"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=171834791",
+   "filename": "(별지 제2호서식) 유료화장실 설치(변경)신고서(인천광역시 서해구 공중화장실 등 설치 및 관리에 관한 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -21989,6 +25544,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "민간이 유료 공중화장실을 설치·운영하려고 지자체에 신고할 때 냅니다.",
  "region": "인천광역시 서해구",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -22007,12 +25563,14 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=172234243"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=172234243",
+   "filename": "(별지 제5호서식) 지역개발채권 사고신고서(전남광주통합특별시 지역개발기금 설치 및 운용 조례 시행규칙).hwpx"
   }
  ],
  "type": "ordin",
  "note": "지역개발채권을 잃어버리거나 훼손했을 때 사고 신고를 하는 조례 별지입니다.",
- "region": "전남광주통합특별시"
+ "region": "전남광주통합특별시",
+ "xlsxTier": null
 },
 {
  "id": "ordin-1712737",
@@ -22033,7 +25591,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=152627617"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=152627617",
+   "filename": "[별지 서식] 도로무단점용자 과태료부과 징수대장(안양시 도로 무단점용자에 대한 과태료 부과ㆍ징수 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -22047,6 +25606,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "도로 무단점용 과태료 부과·징수 내역을 기록하는 지자체 서식입니다.",
  "region": "안양시",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -22067,7 +25627,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=154744571"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=154744571",
+   "filename": "[별지 제8호서식] 시장(사용포기¸ 휴업¸ 폐업) 신고서(영암군 전통시장 및 상점가 육성을 위한 조례 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -22081,6 +25642,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "전통시장·상점가로 인정받아 지원을 받으려고 지자체에 신고하는 서식입니다.",
  "region": "영암군",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -22099,7 +25661,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=157301441"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=157301441",
+   "filename": "(제5호서식)상인회 등록신고서(서울특별시 중구 전통시장 및 상점가 육성을 위한 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -22113,6 +25676,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "전통시장 상인회를 구성해 지자체에 등록할 때 내는 조례 별지입니다.",
  "region": "서울특별시 중구",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -22131,7 +25695,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=170355845"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=170355845",
+   "filename": "[별지 제1호 서식] 작은도서관 등록신청서(평창군 작은도서관 설치ㆍ운영 및 지원에 관한 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -22145,6 +25710,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "마을 작은도서관을 지자체에 등록해 운영 지원을 받을 때 내는 서식입니다.",
  "region": "평창군",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -22165,7 +25731,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=171144913"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=171144913",
+   "filename": "[별지 제1호서식] 작은 도서관 등록¸ 변경등록 신청서(보령시 작은도서관 설치 및 운영에 관한 조례).hwp"
   },
   {
    "type": "xlsx",
@@ -22179,6 +25746,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "작은도서관 등록 사항(장소·운영자)이 바뀌었을 때 변경등록하는 조례 별지입니다.",
  "region": "보령시",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -22197,7 +25765,8 @@ window.DOCUHUB_FORMS = [
  "formats": [
   {
    "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=172234321"
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=172234321",
+   "filename": "(별지 제1호서식) 직무발명신고서(전남광주통합특별시 공무원등 직무발명 보상 조례 시행규칙).hwp"
   },
   {
    "type": "xlsx",
@@ -22211,6 +25780,7 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "공무원·공공기관 직원이 직무 중 발명한 내용을 신고하고 보상받을 때 쓰는 서식입니다.",
  "region": "전남광주통합특별시",
+ "xlsxTier": "clean",
  "xlsxOk": true
 },
 {
@@ -22475,7 +26045,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-annual-leave-status",
@@ -22502,7 +26073,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-leave-of-absence",
@@ -22528,7 +26100,8 @@ window.DOCUHUB_FORMS = [
    "label": "워드"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-early-leave-request",
@@ -22556,7 +26129,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-business-trip-request",
@@ -22577,12 +26151,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/business-trip-request.xlsx",
-   "size": 6940,
+   "size": 6941,
    "filename": "business-trip-request.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-business-trip-report",
@@ -22608,7 +26183,8 @@ window.DOCUHUB_FORMS = [
    "label": "워드"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-overtime-request",
@@ -22635,7 +26211,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-remote-work-request",
@@ -22662,7 +26239,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-family-event-allowance",
@@ -22684,12 +26262,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/family-event-allowance.xlsx",
-   "size": 6994,
+   "size": 6998,
    "filename": "family-event-allowance.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-certificate-request",
@@ -22712,12 +26291,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/certificate-request.xlsx",
-   "size": 6805,
+   "size": 6803,
    "filename": "certificate-request.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-id-card-request",
@@ -22744,7 +26324,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-handover-note",
@@ -22770,7 +26351,8 @@ window.DOCUHUB_FORMS = [
    "label": "워드"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-incident-statement",
@@ -22796,7 +26378,8 @@ window.DOCUHUB_FORMS = [
    "label": "워드"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-reason-letter",
@@ -22822,7 +26405,8 @@ window.DOCUHUB_FORMS = [
    "label": "워드"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-performance-review",
@@ -22848,7 +26432,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-interview-evaluation",
@@ -22869,12 +26454,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/interview-evaluation.xlsx",
-   "size": 6786,
+   "size": 6785,
    "filename": "interview-evaluation.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-exit-interview",
@@ -22901,7 +26487,8 @@ window.DOCUHUB_FORMS = [
    "label": "워드"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-expense-voucher",
@@ -22927,7 +26514,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-purchase-approval",
@@ -22948,12 +26536,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/purchase-approval.xlsx",
-   "size": 6886,
+   "size": 6887,
    "filename": "purchase-approval.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-purchase-order",
@@ -22979,7 +26568,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-purchase-request",
@@ -23005,7 +26595,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-goods-receipt",
@@ -23031,7 +26622,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-stock-ledger",
@@ -23057,7 +26649,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-fixed-asset-ledger",
@@ -23083,7 +26676,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-payroll-statement",
@@ -23109,7 +26703,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-payroll-ledger",
@@ -23130,12 +26725,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/payroll-ledger.xlsx",
-   "size": 7731,
+   "size": 7729,
    "filename": "payroll-ledger.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-severance-calc",
@@ -23162,7 +26758,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-corporate-card-usage",
@@ -23184,12 +26781,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/corporate-card-usage.xlsx",
-   "size": 7033,
+   "size": 7032,
    "filename": "corporate-card-usage.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-budget-execution",
@@ -23215,7 +26813,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-sales-ledger",
@@ -23236,12 +26835,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/sales-ledger.xlsx",
-   "size": 7453,
+   "size": 7451,
    "filename": "sales-ledger.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-cash-book",
@@ -23267,7 +26867,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-tax-invoice-ledger",
@@ -23294,7 +26895,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-petty-cash",
@@ -23315,12 +26917,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/petty-cash.xlsx",
-   "size": 6615,
+   "size": 6614,
    "filename": "petty-cash.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-household-budget",
@@ -23345,7 +26948,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-daily-work-log",
@@ -23366,12 +26970,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/daily-work-log.xlsx",
-   "size": 6594,
+   "size": 6593,
    "filename": "daily-work-log.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-weekly-report",
@@ -23397,7 +27002,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-meeting-minutes",
@@ -23423,7 +27029,8 @@ window.DOCUHUB_FORMS = [
    "label": "워드"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-meeting-room-request",
@@ -23445,12 +27052,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/meeting-room-request.xlsx",
-   "size": 6686,
+   "size": 6685,
    "filename": "meeting-room-request.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-customer-consult-log",
@@ -23471,12 +27079,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/customer-consult-log.xlsx",
-   "size": 6690,
+   "size": 6689,
    "filename": "customer-consult-log.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-client-visit-log",
@@ -23503,7 +27112,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-quote-request",
@@ -23524,12 +27134,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/quote-request.xlsx",
-   "size": 6729,
+   "size": 6732,
    "filename": "quote-request.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-delivery-request",
@@ -23555,7 +27166,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-delivery-confirmation",
@@ -23581,7 +27193,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-service-completion",
@@ -23607,7 +27220,8 @@ window.DOCUHUB_FORMS = [
    "label": "워드"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-defect-repair-request",
@@ -23628,12 +27242,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/defect-repair-request.xlsx",
-   "size": 6730,
+   "size": 6729,
    "filename": "defect-repair-request.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-as-log",
@@ -23655,12 +27270,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/as-log.xlsx",
-   "size": 7191,
+   "size": 7190,
    "filename": "as-log.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-claim-log",
@@ -23687,7 +27303,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-project-status",
@@ -23714,7 +27331,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-contract-review",
@@ -23740,7 +27358,8 @@ window.DOCUHUB_FORMS = [
    "label": "워드"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-education-log",
@@ -23760,12 +27379,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/education-log.xlsx",
-   "size": 6931,
+   "size": 6930,
    "filename": "education-log.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-lecture-evaluation",
@@ -23785,12 +27405,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/lecture-evaluation.xlsx",
-   "size": 6489,
+   "size": 6488,
    "filename": "lecture-evaluation.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-training-request",
@@ -23810,12 +27431,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/training-request.xlsx",
-   "size": 6543,
+   "size": 6541,
    "filename": "training-request.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-visitor-log",
@@ -23836,12 +27458,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/visitor-log.xlsx",
-   "size": 6953,
+   "size": 6952,
    "filename": "visitor-log.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-vehicle-log",
@@ -23862,12 +27485,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/vehicle-log.xlsx",
-   "size": 7209,
+   "size": 7208,
    "filename": "vehicle-log.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-supply-issue-log",
@@ -23893,7 +27517,8 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-key-log",
@@ -23914,12 +27539,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/key-log.xlsx",
-   "size": 6614,
+   "size": 6613,
    "filename": "key-log.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-safety-check-log",
@@ -23941,12 +27567,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/safety-check-log.xlsx",
-   "size": 6947,
+   "size": 6946,
    "filename": "safety-check-log.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-fire-check-log",
@@ -23968,12 +27595,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/fire-check-log.xlsx",
-   "size": 6872,
+   "size": 6871,
    "filename": "fire-check-log.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-supply-purchase-request",
@@ -23994,12 +27622,13 @@ window.DOCUHUB_FORMS = [
   {
    "type": "xlsx",
    "url": "forms/civil/supply-purchase-request.xlsx",
-   "size": 7179,
+   "size": 7178,
    "filename": "supply-purchase-request.xlsx",
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
 },
 {
  "id": "civil-external-work-request",
@@ -24025,6 +27654,1916 @@ window.DOCUHUB_FORMS = [
    "label": "엑셀"
   }
  ],
- "type": "civil"
+ "type": "civil",
+ "xlsxTier": null
+},
+{
+ "id": "civil-sick-leave-request",
+ "name": "병가 신청서",
+ "cat": "민간·회사",
+ "subcat": "인사·총무",
+ "agency": "서식왕 자체 양식",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+ "kw": [
+  "병가",
+  "신청서",
+  "인사",
+  "총무",
+  "직장"
+ ],
+ "note": "병원 진료·입원으로 쉬어야 할 때 냅니다. 진단서 제출 여부와 복귀 예정일을 함께 적습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/civil/sick-leave-request.xlsx",
+   "size": 7070,
+   "filename": "sick-leave-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null
+},
+{
+ "id": "civil-medical-cert-submit",
+ "name": "진단서 제출 확인서",
+ "cat": "민간·회사",
+ "subcat": "인사·총무",
+ "agency": "서식왕 자체 양식",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+ "kw": [
+  "진단서",
+  "제출",
+  "확인서",
+  "인사",
+  "총무",
+  "직장"
+ ],
+ "note": "병가·휴직 때 회사에 낸 진단서를 확인받아 두는 서류입니다. 원본 보관과 반환 여부를 남깁니다.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/civil/medical-cert-submit.docx",
+   "size": 38902,
+   "filename": "medical-cert-submit.docx",
+   "label": "워드"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null
+},
+{
+ "id": "nhis-10805877-366174",
+ "name": "사업장 건강검진 대상자 추가 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "사업장",
+  "건강검진",
+  "대상자",
+  "추가",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금"
+ ],
+ "note": "사업장 건강(암)검진 대상자를 추가할 때 회사가 내는 서식입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10805877",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10805877&attachNo=366174",
+   "filename": "사업장_건강(암)_검진_대상자_변경(추가)_신청서.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10805877&attachNo=366175",
+   "filename": "사업장_건강(암)_검진_대상자_변경(추가)_신청서.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-10805877-366174.xlsx",
+   "size": 10592,
+   "filename": "nhis-10805877-366174.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-11004579-368871",
+ "name": "건강보험 자격득실확인서 발급 신청서",
+ "cat": "민원·증명",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "건강보험",
+  "자격득실확인서",
+  "발급",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "공단"
+ ],
+ "note": "건강보험 자격을 얻고 잃은 이력을 확인받을 때 내는 서식입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=11004579",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11004579&attachNo=368871",
+   "filename": "자격득실확인서_발급_신청서.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11004579&attachNo=368872",
+   "filename": "자격득실확인서_발급_신청서.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-11004579-368871.xlsx",
+   "size": 7186,
+   "filename": "nhis-11004579-368871.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-131363-354680",
+ "name": "조산아·저체중아 진료비 본인부담 경감신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "조산아",
+  "저체중아",
+  "진료비",
+  "본인부담",
+  "경감신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금"
+ ],
+ "note": "조산아·저체중 출생아의 외래진료비 본인부담을 줄여 달라고 신청합니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=131363",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=131363&attachNo=354680",
+   "filename": "조산아_및_저체중_출생아_외래진료비_본인부담률_경감_신청서.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=131363&attachNo=354681",
+   "filename": "조산아_및_저체중_출생아_외래진료비_본인부담률_경감_신청서.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-131363-354680.xlsx",
+   "size": 9896,
+   "filename": "nhis-131363-354680.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-10805878-366176",
+ "name": "사업장 건강검진 대상자 제외 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "사업장",
+  "건강검진",
+  "대상자",
+  "제외",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금"
+ ],
+ "note": "사업장 건강(암)검진 대상자에서 빼 달라고 할 때 회사가 냅니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10805878",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10805878&attachNo=366176",
+   "filename": "사업장_건강(암)_검진_대상자_변경(제외)_신청서.pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10805878&attachNo=366177",
+   "filename": "사업장_건강(암)_검진_대상자_변경(제외)_신청서.hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-10805878-366176.xlsx",
+   "size": 13729,
+   "filename": "nhis-10805878-366176.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-101678-314958",
+ "name": "의료급여 자격득실 확인서",
+ "cat": "민원·증명",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "의료급여",
+  "자격득실",
+  "확인서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험",
+  "공단"
+ ],
+ "note": "의료급여 수급 자격 변동 이력을 확인하는 서식입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=101678",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=101678&attachNo=314958",
+   "filename": "의료급여_자격득실_확인서.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=101678&attachNo=340161",
+   "filename": "의료급여_자격득실_확인서.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-101678-314958.xlsx",
+   "size": 6217,
+   "filename": "nhis-101678-314958.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-11004580-368869",
+ "name": "건강보험 자격확인서 발급 신청서",
+ "cat": "민원·증명",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "건강보험",
+  "자격확인서",
+  "발급",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "공단"
+ ],
+ "note": "지금 건강보험 자격이 있는지 확인서를 받을 때 내는 서식입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=11004580",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11004580&attachNo=368869",
+   "filename": "1._자격확인서_발급_신청서.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11004580&attachNo=368870",
+   "filename": "1._자격확인서_발급_신청서.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-11004580-368869.xlsx",
+   "size": 7102,
+   "filename": "nhis-11004580-368869.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-130900-358480",
+ "name": "임신·출산 진료비 지급신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실 · 별지 제1호서식",
+ "kw": [
+  "임신",
+  "출산",
+  "진료비",
+  "지급신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험"
+ ],
+ "note": "임신·출산 진료비(국민행복카드)를 지원받을 때 내는 신청서입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=130900",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130900&attachNo=358480",
+   "filename": "[별지_제1호서식]_건강보험_임신·출산_진료비_지급신청서.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130900&attachNo=358481",
+   "filename": "[별지_제1호서식]_건강보험_임신·출산_진료비_지급신청서.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-130900-358480.xlsx",
+   "size": 11007,
+   "filename": "nhis-130900-358480.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-130830-357880",
+ "name": "본인부담금 환급금 계좌 신규·변경 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "본인부담금",
+  "환급금",
+  "계좌",
+  "신규",
+  "변경",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료"
+ ],
+ "note": "진료비 환급금을 받을 계좌를 등록하거나 바꿀 때 냅니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=130830",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130830&attachNo=357880",
+   "filename": "본인부담_환급금_지급동의계좌_신규_변경_해지_신청서.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130830&attachNo=357881",
+   "filename": "본인부담_환급금_지급동의계좌_신규_변경_해지_신청서.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-130830-357880.xlsx",
+   "size": 7578,
+   "filename": "nhis-130830-357880.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-135248-367194",
+ "name": "요양비 지급청구서 (당뇨병 관리기기)",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "요양비",
+  "지급청구서",
+  "당뇨병",
+  "관리기기",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험"
+ ],
+ "note": "인슐린펌프 등 당뇨병 관리기기 구입비를 청구할 때 씁니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=135248",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=135248&attachNo=367194",
+   "filename": "[별지_제19호의3서식]_요양비_지급청구서(당뇨병_관리기기).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=135248&attachNo=367195",
+   "filename": "[별지_제19호의3서식]_요양비_지급청구서(당뇨병_관리기기).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-135248-367194.xlsx",
+   "size": 12498,
+   "filename": "nhis-135248-367194.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-10805952-365625",
+ "name": "본인부담금 초과금 지급청구서 (의료급여)",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "본인부담금",
+  "초과금",
+  "지급청구서",
+  "의료급여",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험"
+ ],
+ "note": "의료급여 본인부담금이 기준을 넘었을 때 초과금을 청구하는 서식입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10805952",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10805952&attachNo=365625",
+   "filename": "본인부담금의_초과_금액_지급_청구서(hwp).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10805952&attachNo=365626",
+   "filename": "본인부담금의_초과_금액_지급_청구서(PDF).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-10805952-365625.xlsx",
+   "size": 11019,
+   "filename": "nhis-10805952-365625.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-10814582-324259",
+ "name": "차상위 본인부담경감 변경 신청서",
+ "cat": "민원·증명",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "차상위",
+  "본인부담경감",
+  "변경",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험"
+ ],
+ "note": "차상위계층 본인부담 경감 대상 내용이 바뀌었을 때 냅니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10814582",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10814582&attachNo=324259",
+   "filename": "차상위_본인부담경감_변경_신청서.hwp"
+  },
+  {
+   "type": "docx",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10814582&attachNo=324260",
+   "filename": "차상위_본인부담경감_변경_신청서.docx"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-10814582-324259.xlsx",
+   "size": 6556,
+   "filename": "nhis-10814582-324259.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-130598-354292",
+ "name": "의료급여일수 연장승인 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "의료급여일수",
+  "연장승인",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험",
+  "공단"
+ ],
+ "note": "의료급여 입원 일수를 연장해야 할 때 병원이 내는 신청서입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=130598",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130598&attachNo=354292",
+   "filename": "의료급여일수_연장승인_신청서.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130598&attachNo=354293",
+   "filename": "의료급여일수_연장승인_신청서.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-130598-354292.xlsx",
+   "size": 10507,
+   "filename": "nhis-130598-354292.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-101688-365621",
+ "name": "의료급여 임신·출산 진료비 지원 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "의료급여",
+  "임신",
+  "출산",
+  "진료비",
+  "지원",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료"
+ ],
+ "note": "의료급여 수급자가 임신·출산 진료비 지원을 신청할 때 씁니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=101688",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=101688&attachNo=365621",
+   "filename": "의료급여_임신출산_진료비_지원(변경)신청서(hwp).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=101688&attachNo=365622",
+   "filename": "의료급여_임신출산_진료비_지원(변경)신청서(PDF).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-101688-365621.xlsx",
+   "size": 8806,
+   "filename": "nhis-101688-365621.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-135947-370796",
+ "name": "당뇨병환자 변경·해지 신고서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실 · 별지 제4호서식",
+ "kw": [
+  "당뇨병환자",
+  "변경",
+  "해지",
+  "신고서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험"
+ ],
+ "note": "당뇨병 소모품 급여 대상자 정보를 바꾸거나 해지할 때 냅니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=135947",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=135947&attachNo=370796",
+   "filename": "[별지_제4호서식]_건강보험_당뇨병환자_변경_및_해지_신고(신청)서.pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=135947&attachNo=370797",
+   "filename": "[별지_제4호서식]_건강보험_당뇨병환자_변경_및_해지_신고(신청)서.hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-135947-370796.xlsx",
+   "size": 8049,
+   "filename": "nhis-135947-370796.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-129956-351147",
+ "name": "양압기 처방전",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "양압기",
+  "처방전",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험",
+  "공단"
+ ],
+ "note": "수면무호흡 치료용 양압기를 건강보험으로 살 때 병원에서 받는 처방전입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=129956",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=129956&attachNo=351147",
+   "filename": "[별지_제2호의7서식]_건강보험_양압기_처방전.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=129956&attachNo=351148",
+   "filename": "[별지_제2호의7서식]_건강보험_양압기_처방전.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-129956-351147.xlsx",
+   "size": 10865,
+   "filename": "nhis-129956-351147.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-130832-367188",
+ "name": "요양비 지급청구서 (출산비·복막투석·자가도뇨)",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실 · 별지 제18호서식",
+ "kw": [
+  "요양비",
+  "지급청구서",
+  "출산비",
+  "복막투석",
+  "자가도뇨",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금"
+ ],
+ "note": "병원을 거치지 않고 요양비를 공단에 직접 청구할 때 씁니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=130832",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130832&attachNo=367188",
+   "filename": "[별지_제18호서식]_요양비_지급청구서(출산비,_복막투석,_자가도뇨,_기타).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130832&attachNo=367189",
+   "filename": "[별지_제18호서식]_요양비_지급청구서(출산비,_복막투석,_자가도뇨,_기타).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-130832-367188.xlsx",
+   "size": 13049,
+   "filename": "nhis-130832-367188.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-129950-370776",
+ "name": "자가도뇨 소모성 재료 처방전",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실 · 별지 제1호서식",
+ "kw": [
+  "자가도뇨",
+  "소모성",
+  "재료",
+  "처방전",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험"
+ ],
+ "note": "자가도뇨 소모품을 건강보험으로 살 때 병원에서 받는 처방전입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=129950",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=129950&attachNo=370777",
+   "filename": "[별지_제1호서식]_자가도뇨_소모성_재료_처방전.pdf"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": null
+},
+{
+ "id": "nhis-10841877-370784",
+ "name": "당뇨병 관리기기 처방전 (인슐린 자동주입기)",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "당뇨병",
+  "관리기기",
+  "처방전",
+  "인슐린",
+  "자동주입기",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금"
+ ],
+ "note": "인슐린 자동주입기를 건강보험으로 살 때 받는 처방전입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10841877",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10841877&attachNo=370785",
+   "filename": "[별지_제2호의8서식]_당뇨병_관리기기_처방전(인슐린자동주입기).pdf"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": null
+},
+{
+ "id": "nhis-130840-367199",
+ "name": "요양비 지급청구서 (양압기)",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "요양비",
+  "지급청구서",
+  "양압기",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험",
+  "공단"
+ ],
+ "note": "수면무호흡 치료용 양압기 비용을 청구할 때 씁니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=130840",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130840&attachNo=367199",
+   "filename": "[별지_제19호의5서식]_요양비_지급청구서(양압기).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130840&attachNo=367200",
+   "filename": "[별지_제19호의5서식]_요양비_지급청구서(양압기).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-130840-367199.xlsx",
+   "size": 14135,
+   "filename": "nhis-130840-367199.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-129966-343336",
+ "name": "양압기 급여대상자 등록 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "양압기",
+  "급여대상자",
+  "등록",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험"
+ ],
+ "note": "양압기 급여 대상자로 등록할 때 병원을 통해 내는 서식입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=129966",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=129966&attachNo=343336",
+   "filename": "[별지_제4호의4서식]_건강보험_양압기_급여대상자_등록_신청서.hwp"
+  },
+  {
+   "type": "docx",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=129966&attachNo=343337",
+   "filename": "[별지_제4호의4서식]_건강보험_양압기_급여대상자_등록_신청서.docx"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-129966-343336.xlsx",
+   "size": 10926,
+   "filename": "nhis-129966-343336.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-129960-370788",
+ "name": "자가도뇨 소모성 재료 급여대상자 등록 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실 · 별지 제4호서식",
+ "kw": [
+  "자가도뇨",
+  "소모성",
+  "재료",
+  "급여대상자",
+  "등록",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료"
+ ],
+ "note": "자가도뇨 소모품 급여 대상자로 등록할 때 내는 서식입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=129960",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=129960&attachNo=370789",
+   "filename": "[별지_제4호서식]_자가도뇨_소모성_재료_급여대상자_등록_신청서.pdf"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": null
+},
+{
+ "id": "nhis-101694-354290",
+ "name": "의료급여 외래진료 본인부담 면제 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "의료급여",
+  "외래진료",
+  "본인부담",
+  "면제",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금"
+ ],
+ "note": "의료급여 수급자의 외래진료 본인부담을 면제받을 때 냅니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=101694",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=101694&attachNo=354290",
+   "filename": "의료급여기관_외래진료_본인부담면제_신청서.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=101694&attachNo=354291",
+   "filename": "의료급여기관_외래진료_본인부담면제_신청서.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-101694-354290.xlsx",
+   "size": 6454,
+   "filename": "nhis-101694-354290.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-135956-338718",
+ "name": "양압기 급여대상자 변경·해지 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실 · 별지 제8호서식",
+ "kw": [
+  "양압기",
+  "급여대상자",
+  "변경",
+  "해지",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금"
+ ],
+ "note": "양압기 급여 대상자 정보를 바꾸거나 해지할 때 냅니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=135956",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=135956&attachNo=338718",
+   "filename": "[별지_제8호서식]_건강보험_양압기_급여대상자_변경해지_신청서.hwp"
+  },
+  {
+   "type": "docx",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=135956&attachNo=338719",
+   "filename": "[별지_제8호서식]_건강보험_양압기_급여대상자_변경해지_신청서.docx"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-135956-338718.xlsx",
+   "size": 7353,
+   "filename": "nhis-135956-338718.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-10803137-342588",
+ "name": "만성신부전증 환자 등록 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "만성신부전증",
+  "환자",
+  "등록",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험"
+ ],
+ "note": "투석 등 만성신부전 치료를 위한 환자 등록 신청서입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10803137",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10803137&attachNo=342588",
+   "filename": "[별지_제4호의5서식]_건강보험_만성신부전증_환자_등록_신청서.docx"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10803137&attachNo=342599",
+   "filename": "[별지_제4호의5서식]_건강보험_만성신부전증_환자_등록_신청서.hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-10803137-342588.xlsx",
+   "size": 9900,
+   "filename": "nhis-10803137-342588.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-130838-367196",
+ "name": "요양비 지급청구서 (인공호흡기·기침유발기)",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "요양비",
+  "지급청구서",
+  "인공호흡기",
+  "기침유발기",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험"
+ ],
+ "note": "집에서 쓰는 인공호흡기·기침유발기 비용을 청구할 때 씁니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=130838",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130838&attachNo=367196",
+   "filename": "[별지_제19호의4서식]_요양비_지급청구서(인공호흡기,_기침유발기).hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130838&attachNo=367197",
+   "filename": "[별지_제19호의4서식]_요양비_지급청구서(인공호흡기,_기침유발기).pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-130838-367196.xlsx",
+   "size": 15430,
+   "filename": "nhis-130838-367196.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-10828707-338720",
+ "name": "산소치료 급여대상자 변경·해지 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실 · 별지 제9호서식",
+ "kw": [
+  "산소치료",
+  "급여대상자",
+  "변경",
+  "해지",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금"
+ ],
+ "note": "산소치료 급여 대상자 정보를 바꾸거나 해지할 때 냅니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10828707",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10828707&attachNo=338720",
+   "filename": "[별지_제9호서식]_건강보험_산소치료_급여대상자_변경해지_신청서.hwp"
+  },
+  {
+   "type": "docx",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10828707&attachNo=338721",
+   "filename": "[별지_제9호서식]_건강보험_산소치료_급여대상자_변경해지_신청서.docx"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-10828707-338720.xlsx",
+   "size": 7355,
+   "filename": "nhis-10828707-338720.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-130853-346570",
+ "name": "기침유발기 처방전",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "기침유발기",
+  "처방전",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험",
+  "공단"
+ ],
+ "note": "기침유발기를 건강보험으로 살 때 병원에서 받는 처방전입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=130853",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130853&attachNo=346570",
+   "filename": "[별지_제2호의6서식]_건강보험_기침유발기_처방전.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130853&attachNo=346571",
+   "filename": "[별지_제2호의6서식]_건강보험_기침유발기_처방전.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-130853-346570.xlsx",
+   "size": 9377,
+   "filename": "nhis-130853-346570.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-135950-338712",
+ "name": "인공호흡기 급여대상자 변경·해지 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실 · 별지 제6호서식",
+ "kw": [
+  "인공호흡기",
+  "급여대상자",
+  "변경",
+  "해지",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금"
+ ],
+ "note": "인공호흡기 급여 대상자 정보를 바꾸거나 해지할 때 냅니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=135950",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=135950&attachNo=338712",
+   "filename": "[별지_제6호서식]_건강보험_인공호흡기_급여대상자_변경해지_신청서.hwp"
+  },
+  {
+   "type": "docx",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=135950&attachNo=338713",
+   "filename": "[별지_제6호서식]_건강보험_인공호흡기_급여대상자_변경해지_신청서.docx"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-135950-338712.xlsx",
+   "size": 7357,
+   "filename": "nhis-135950-338712.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-10847196-357174",
+ "name": "난임시술 급여대상자 재등록 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "난임시술",
+  "급여대상자",
+  "재등록",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험"
+ ],
+ "note": "난임시술 급여 대상자 등록을 다시 할 때 내는 서식입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10847196",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10847196&attachNo=357174",
+   "filename": "[별지3]_건강보험_난임시술_급여대상자_재등록_신청서.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10847196&attachNo=357175",
+   "filename": "[별지3]_건강보험_난임시술_급여대상자_재등록_신청서.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-10847196-357174.xlsx",
+   "size": 10049,
+   "filename": "nhis-10847196-357174.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-11010865-367107",
+ "name": "산소포화도측정기 급여대상자 등록 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "산소포화도측정기",
+  "급여대상자",
+  "등록",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험"
+ ],
+ "note": "중증 소아·청소년 가정간호용 산소포화도측정기 급여 등록 서식입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=11010865",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11010865&attachNo=367108",
+   "filename": "[별지_제4호의7서식]_산소포화도측정기_급여대상자_등록신청서.pdf"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": null
+},
+{
+ "id": "nhis-11010867-367111",
+ "name": "경장영양주입펌프 급여대상자 등록 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "경장영양주입펌프",
+  "급여대상자",
+  "등록",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험"
+ ],
+ "note": "가정간호용 경장영양주입펌프 급여 등록 신청서입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=11010867",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11010867&attachNo=367112",
+   "filename": "[별지_제4호의9서식]_경장영양주입펌프_급여대상자_등록신청서.pdf"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": null
+},
+{
+ "id": "nhis-11010866-367109",
+ "name": "기도흡인기 급여대상자 등록 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "기도흡인기",
+  "급여대상자",
+  "등록",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험"
+ ],
+ "note": "가정간호용 기도흡인기 급여 등록 신청서입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=11010866",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11010866&attachNo=367110",
+   "filename": "[별지_제4호의8서식]_기도흡인기_급여대상자_등록신청서.pdf"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": null
+},
+{
+ "id": "nhis-11011957-368004",
+ "name": "요양비 지급내역 발급·열람 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실 · 별지 제25호서식",
+ "kw": [
+  "요양비",
+  "지급내역",
+  "발급",
+  "열람",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금"
+ ],
+ "note": "지금까지 받은 요양비 내역을 발급받을 때 내는 서식입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=11011957",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11011957&attachNo=368004",
+   "filename": "[별지_제25호서식]_요양비_지급내역_발급(열람)_신청서.pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11011957&attachNo=368005",
+   "filename": "[별지_제25호서식]_요양비_지급내역_발급(열람)_신청서.hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-11011957-368004.xlsx",
+   "size": 9882,
+   "filename": "nhis-11011957-368004.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-11011958-368006",
+ "name": "요양비 지급내역 발급·열람 위임장",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실 · 별지 제26호서식",
+ "kw": [
+  "요양비",
+  "지급내역",
+  "발급",
+  "열람",
+  "위임장",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금"
+ ],
+ "note": "가족이 대신 요양비 내역을 발급받을 때 쓰는 위임장입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=11011958",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11011958&attachNo=368006",
+   "filename": "[별지_제26호서식]_요양비_지급내역_발급(열람)_위임장.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=11011958&attachNo=368007",
+   "filename": "[별지_제26호서식]_요양비_지급내역_발급(열람)_위임장.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-11011958-368006.xlsx",
+   "size": 8368,
+   "filename": "nhis-11011958-368006.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-130884-366347",
+ "name": "보조기기 급여 지급청구서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실 · 별지 제21호서식",
+ "kw": [
+  "보조기기",
+  "급여",
+  "지급청구서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험",
+  "공단"
+ ],
+ "note": "휠체어·보청기 등 보조기기를 사고 급여비를 청구할 때 씁니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=130884",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130884&attachNo=366347",
+   "filename": "[별지_제21호서식]_보조기기_급여_지급청구서.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=130884&attachNo=366348",
+   "filename": "[별지_제21호서식]_보조기기_급여_지급청구서.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-130884-366347.xlsx",
+   "size": 15994,
+   "filename": "nhis-130884-366347.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "rough",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-131900-366353",
+ "name": "보조기기 급여 사전 승인 신청서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실 · 별지 제24호서식",
+ "kw": [
+  "보조기기",
+  "급여",
+  "사전",
+  "승인",
+  "신청서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금"
+ ],
+ "note": "보조기기를 사기 전에 급여 대상인지 미리 승인받을 때 냅니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=131900",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=131900&attachNo=366353",
+   "filename": "[별지_제24호서식]_보조기기_급여_사전_승인_신청서.pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=131900&attachNo=366354",
+   "filename": "[별지_제24호서식]_보조기기_급여_사전_승인_신청서.hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-131900-366353.xlsx",
+   "size": 10180,
+   "filename": "nhis-131900-366353.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-10809433-341957",
+ "name": "보조기기 급여 지급청구 위임장",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "보조기기",
+  "급여",
+  "지급청구",
+  "위임장",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금",
+  "건강보험"
+ ],
+ "note": "보조기기 급여 청구를 가족 등에게 맡길 때 쓰는 위임장입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10809433",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10809433&attachNo=341957",
+   "filename": "[별지_제21호의2서식]_보조기기_급여_지급청구_위임장.hwp"
+  },
+  {
+   "type": "docx",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10809433&attachNo=341958",
+   "filename": "[별지_제21호의2서식]_보조기기_급여_지급청구_위임장.docx"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-10809433-341957.xlsx",
+   "size": 8221,
+   "filename": "nhis-10809433-341957.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-10847195-357170",
+ "name": "난임진료 급여대상자 등록 신청서 (무자격자)",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "난임진료",
+  "급여대상자",
+  "등록",
+  "신청서",
+  "무자격자",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금"
+ ],
+ "note": "건강보험 자격이 없을 때 난임시술 급여 대상자로 등록하는 서식입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10847195",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10847195&attachNo=357170",
+   "filename": "[별지1]건강보험_무자격자_난임시술_급여대상자_등록_신청서.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10847195&attachNo=357171",
+   "filename": "[별지1]건강보험_무자격자_난임시술_급여대상자_등록_신청서.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-10847195-357170.xlsx",
+   "size": 9973,
+   "filename": "nhis-10847195-357170.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "nhis-10847207-357172",
+ "name": "난임시술 급여대상자 내역 변경 신고서",
+ "cat": "병원·진료",
+ "agency": "국민건강보험공단",
+ "source": "국민건강보험공단 서식자료실",
+ "basis": "국민건강보험공단 서식자료실",
+ "kw": [
+  "난임시술",
+  "급여대상자",
+  "내역",
+  "변경",
+  "신고서",
+  "병원",
+  "병원서류",
+  "진료",
+  "보험금"
+ ],
+ "note": "난임시술 급여 대상자 정보가 바뀌었을 때 신고하는 서식입니다.",
+ "page": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10847207",
+ "pageLabel": "공단 서식 안내 열기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10847207&attachNo=357172",
+   "filename": "[별지2]_건강보험_난임시술_급여대상자_내역_변경_신고서.hwp"
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10847207&attachNo=357173",
+   "filename": "[별지2]_건강보험_난임시술_급여대상자_내역_변경_신고서.pdf"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/nhis-10847207-357172.xlsx",
+   "size": 9606,
+   "filename": "nhis-10847207-357172.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "nhis",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "ins-samsung-claim",
+ "name": "삼성화재 보험금 청구서 (질병·상해)",
+ "cat": "보험금 청구",
+ "agency": "삼성화재",
+ "source": "삼성화재 필요서류양식",
+ "basis": "삼성화재 공식 보험금 청구서 (질병·상해용)",
+ "kw": [
+  "삼성화재",
+  "보험금청구서",
+  "실손",
+  "실손의료비",
+  "진단비",
+  "입원",
+  "통원",
+  "보험청구",
+  "병원서류"
+ ],
+ "note": "삼성화재에 실손·진단비를 청구할 때 내는 청구서. 병원 영수증·진단서와 함께 냅니다.",
+ "page": "https://www.samsungfire.com/m2/customer/paper/paper01_m04.html",
+ "pageLabel": "삼성화재 서류양식 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.samsungfire.com/download/claim/claim_new.pdf",
+   "filename": "samsungfire-claim_new.pdf",
+   "size": 1519306
+  }
+ ],
+ "type": "ins",
+ "xlsxTier": null
+},
+{
+ "id": "ins-samsung-relay",
+ "name": "삼성화재 실손 청구서류 접수대행 신청서",
+ "cat": "보험금 청구",
+ "agency": "삼성화재",
+ "source": "삼성화재 필요서류양식",
+ "basis": "삼성화재 공식 청구서류 접수대행 신청서",
+ "kw": [
+  "삼성화재",
+  "접수대행",
+  "실손",
+  "보험금",
+  "여러보험사",
+  "중복가입",
+  "청구서류"
+ ],
+ "note": "실손보험을 여러 회사에 가입했을 때 삼성화재가 다른 보험사로 청구서류를 보내 주도록 신청합니다.",
+ "page": "https://www.samsungfire.com/m2/customer/paper/paper01_m04.html",
+ "pageLabel": "삼성화재 서류양식 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.samsungfire.com/download/claim/claim_sickness.pdf",
+   "filename": "samsungfire-claim_sickness.pdf",
+   "size": 168691
+  }
+ ],
+ "type": "ins",
+ "xlsxTier": null
+},
+{
+ "id": "ins-samsung-attorney",
+ "name": "삼성화재 보험금 청구 위임장",
+ "cat": "보험금 청구",
+ "agency": "삼성화재",
+ "source": "삼성화재 필요서류양식",
+ "basis": "삼성화재 공식 위임장",
+ "kw": [
+  "삼성화재",
+  "위임장",
+  "보험금",
+  "대리청구",
+  "보험수익자",
+  "병원서류"
+ ],
+ "note": "보험금을 가족 등 다른 사람이 대신 받을 때 내는 위임장입니다.",
+ "page": "https://www.samsungfire.com/m2/customer/paper/paper01_m04.html",
+ "pageLabel": "삼성화재 서류양식 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.samsungfire.com/download/claim/claim_attorney.pdf",
+   "filename": "samsungfire-claim_attorney.pdf",
+   "size": 667915
+  }
+ ],
+ "type": "ins",
+ "xlsxTier": null
+},
+{
+ "id": "ins-db-claim",
+ "name": "DB손해보험 보험금 청구서 (질병·상해)",
+ "cat": "보험금 청구",
+ "agency": "DB손해보험",
+ "source": "DB손해보험 필요서류안내",
+ "basis": "DB손해보험 장기보상 보험금 청구서 (표준)",
+ "kw": [
+  "DB손해보험",
+  "보험금청구서",
+  "실손",
+  "실손의료비",
+  "진단비",
+  "입원",
+  "통원",
+  "보험청구",
+  "병원서류"
+ ],
+ "note": "DB손해보험에 실손·진단비를 청구할 때 내는 청구서. 병원 영수증·진단서와 함께 냅니다.",
+ "page": "https://www.idbins.com/FMCLAV1542.do",
+ "pageLabel": "DB손해보험 필요서류 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.idbins.com/pcweb/bizxpress/ct/dc/__etc/DB%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98-[%EC%9E%A5%EA%B8%B0%EB%B3%B4%EC%83%81]%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C(%ED%91%9C%EC%A4%80)_7P%2020260729.pdf",
+   "filename": "DB-insurance-claim.pdf",
+   "size": 351661
+  }
+ ],
+ "type": "ins",
+ "xlsxTier": null
+},
+{
+ "id": "ins-db-attorney",
+ "name": "DB손해보험 위임장",
+ "cat": "보험금 청구",
+ "agency": "DB손해보험",
+ "source": "DB손해보험 필요서류안내",
+ "basis": "DB손해보험 공식 위임장",
+ "kw": [
+  "DB손해보험",
+  "위임장",
+  "보험금",
+  "대리청구",
+  "보험수익자"
+ ],
+ "note": "보험금을 다른 사람 계좌로 받거나 대신 청구할 때 내는 위임장입니다.",
+ "page": "https://www.idbins.com/FMCLAV1542.do",
+ "pageLabel": "DB손해보험 필요서류 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.idbins.com/pcweb/bizxpress/ct/dc/__etc/DB%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98_%EC%9C%84%EC%9E%84%EC%9E%A5(1P)_2609.pdf",
+   "filename": "DB-attorney.pdf",
+   "size": 101802
+  }
+ ],
+ "type": "ins",
+ "xlsxTier": null
+},
+{
+ "id": "ins-meritz-claim",
+ "name": "메리츠화재 보험금 청구서",
+ "cat": "보험금 청구",
+ "agency": "메리츠화재",
+ "source": "메리츠화재 보험금청구 안내",
+ "basis": "메리츠화재 공식 보험금청구서",
+ "kw": [
+  "메리츠화재",
+  "보험금청구서",
+  "실손",
+  "실손의료비",
+  "진단비",
+  "입원",
+  "통원",
+  "보험청구",
+  "병원서류"
+ ],
+ "note": "메리츠화재에 실손·진단비를 청구할 때 내는 청구서. 개인정보 동의서가 함께 들어 있습니다.",
+ "page": "https://www.meritzfire.com/",
+ "pageLabel": "메리츠화재 홈페이지 열기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://cmdown.meritzfire.com/manager/cm/document/meritzfire_claim_form.pdf",
+   "filename": "meritzfire-claim.pdf",
+   "size": 494919
+  }
+ ],
+ "type": "ins",
+ "xlsxTier": null
 }
 ];

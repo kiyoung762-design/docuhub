@@ -125737,5 +125737,4834 @@
   "queries": [
    "구직"
   ]
+ },
+ {
+  "bylSeq": "18685497",
+  "lsiSeq": "292627",
+  "title": "[서식 19] 진료기록 보관계획서",
+  "law": "의료법 시행규칙",
+  "lawMeta": "[시행 2026. 12. 10.] [보건복지부령 제1217호, 2026. 12. 9., 일부개정]",
+  "hwpFl": "172391295",
+  "pdfFl": "172391297",
+  "queries": [
+   "진료기록"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EA%B8%B0%EB%A1%9D"
+ },
+ {
+  "bylSeq": "17902469",
+  "lsiSeq": "282417",
+  "title": "[서식 1의5] 진료기록 열람 및 사본 교부 요청 동의서",
+  "law": "장애인복지법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [보건복지부령 제1149호, 2025. 12. 31., 일부개정]",
+  "hwpFl": "160144257",
+  "pdfFl": "160144259",
+  "queries": [
+   "진료기록"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EA%B8%B0%EB%A1%9D"
+ },
+ {
+  "bylSeq": "18685455",
+  "lsiSeq": "292627",
+  "title": "[서식 9의3] 진료기록 열람 및 사본발급 위임장",
+  "law": "의료법 시행규칙",
+  "lawMeta": "[시행 2026. 12. 10.] [보건복지부령 제1217호, 2026. 12. 9., 일부개정]",
+  "hwpFl": "172391149",
+  "pdfFl": "172391151",
+  "queries": [
+   "진료기록"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EA%B8%B0%EB%A1%9D"
+ },
+ {
+  "bylSeq": "17019541",
+  "lsiSeq": "270019",
+  "title": "[서식 25] 진료기록부",
+  "law": "농어촌 등 보건의료를 위한 특별조치법 시행규칙",
+  "lawMeta": "[시행 2025. 3. 21.] [보건복지부령 제1099호, 2025. 3. 13., 일부개정]",
+  "hwpFl": "149833141",
+  "pdfFl": "149833143",
+  "queries": [
+   "진료기록"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EA%B8%B0%EB%A1%9D"
+ },
+ {
+  "bylSeq": "18685453",
+  "lsiSeq": "292627",
+  "title": "[서식 9의2] 진료기록의 열람, 사본 발급, 전송ㆍ송부 동의서",
+  "law": "의료법 시행규칙",
+  "lawMeta": "[시행 2026. 12. 10.] [보건복지부령 제1217호, 2026. 12. 9., 일부개정]",
+  "hwpFl": "172391143",
+  "pdfFl": "172391145",
+  "queries": [
+   "진료기록"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EA%B8%B0%EB%A1%9D"
+ },
+ {
+  "bylSeq": "16959227",
+  "lsiSeq": "269175",
+  "title": "[서식 6] 근로능력평가용 진단서",
+  "law": "국민기초생활 보장법 시행규칙",
+  "lawMeta": "[시행 2025. 3. 21.] [보건복지부령 제1089호, 2025. 2. 17., 일부개정]",
+  "hwpFl": "149095585",
+  "pdfFl": "149095587",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "18574609",
+  "lsiSeq": "291527",
+  "title": "[서식 106] 병무용진단서",
+  "law": "병역법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 29.] [국방부령 제1235호, 2026. 10. 29., 일부개정]",
+  "hwpFl": "171052883",
+  "pdfFl": "171052885",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "18685443",
+  "lsiSeq": "292627",
+  "title": "[서식 6] 사망진단서(시체검안서)",
+  "law": "의료법 시행규칙",
+  "lawMeta": "[시행 2026. 12. 10.] [보건복지부령 제1217호, 2026. 12. 9., 일부개정]",
+  "hwpFl": "172391113",
+  "pdfFl": "172391115",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "18685441",
+  "lsiSeq": "292627",
+  "title": "[서식 5의3] 상해진단서",
+  "law": "의료법 시행규칙",
+  "lawMeta": "[시행 2026. 12. 10.] [보건복지부령 제1217호, 2026. 12. 9., 일부개정]",
+  "hwpFl": "172391107",
+  "pdfFl": "172391109",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "17673473",
+  "lsiSeq": "277685",
+  "title": "[서식 10] 신체(정신)장해진단서",
+  "law": "지뢰피해자 지원에 관한 특별법 시행령",
+  "lawMeta": "[시행 2025. 10. 1.] [대통령령 제35811호, 2025. 10. 1., 타법개정]",
+  "hwpFl": "156961057",
+  "pdfFl": "156961059",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "17668721",
+  "lsiSeq": "277733",
+  "title": "[서식 12] 신체(정신)장해진단서",
+  "law": "부마민주항쟁 관련자의 명예회복 및 보상 등에 관한 법률 시행령",
+  "lawMeta": "[시행 2025. 10. 1.] [대통령령 제35811호, 2025. 10. 1., 타법개정]",
+  "hwpFl": "156895159",
+  "pdfFl": "156895161",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "17673513",
+  "lsiSeq": "277689",
+  "title": "[서식 12] 신체(정신)장해진단서",
+  "law": "특수임무수행자 보상에 관한 법률 시행령",
+  "lawMeta": "[시행 2025. 10. 1.] [대통령령 제35811호, 2025. 10. 1., 타법개정]",
+  "hwpFl": "156961283",
+  "pdfFl": "156961285",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "17680851",
+  "lsiSeq": "277639",
+  "title": "[서식 9] 신체(정신)장해진단서",
+  "law": "군사정전에 관한 협정 체결 이후 납북피해자의 보상 및 지원에 관한 법률 시행령",
+  "lawMeta": "[시행 2025. 10. 1.] [대통령령 제35811호, 2025. 10. 1., 타법개정]",
+  "hwpFl": "157041859",
+  "pdfFl": "157041861",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "18481709",
+  "lsiSeq": "290169",
+  "title": "[서식 9] 신체(정신)장해진단서",
+  "law": "5ㆍ18민주화운동 관련자 보상 등에 관한 법률 시행령",
+  "lawMeta": "[시행 2026. 10. 2.] [대통령령 제36728호, 2026. 9. 29., 타법개정]",
+  "hwpFl": "169563091",
+  "pdfFl": "169563093",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "17673353",
+  "lsiSeq": "277675",
+  "title": "[서식 15] 신체[정신]장애진단서",
+  "law": "삼청교육피해자의 명예회복 및 보상에 관한 법률 시행령",
+  "lawMeta": "[시행 2025. 10. 1.] [대통령령 제35811호, 2025. 10. 1., 타법개정]",
+  "hwpFl": "156960293",
+  "pdfFl": "156960295",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "18344417",
+  "lsiSeq": "288475",
+  "title": "[서식 9] 신체[정신]장해진단서",
+  "law": "민주화운동관련자 명예회복 및 보상 등에 관한 법률 시행령",
+  "lawMeta": "[시행 2026. 8. 6.] [대통령령 제36560호, 2026. 8. 4., 타법개정]",
+  "hwpFl": "167638355",
+  "pdfFl": "167638357",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "17253883",
+  "lsiSeq": "271375",
+  "title": "[별표 7] 안전진단서의 작성기준(제12조제2항 관련)",
+  "law": "해상교통안전법 시행규칙",
+  "lawMeta": "[시행 2025. 5. 26.] [해양수산부령 제734호, 2025. 5. 26., 일부개정]",
+  "hwpFl": "152213093",
+  "pdfFl": "152213095",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "17253885",
+  "lsiSeq": "271375",
+  "title": "[별표 8] 안전진단서의 제출시기(제12조제3항 관련)",
+  "law": "해상교통안전법 시행규칙",
+  "lawMeta": "[시행 2025. 5. 26.] [해양수산부령 제734호, 2025. 5. 26., 일부개정]",
+  "hwpFl": "152213103",
+  "pdfFl": "152213105",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "18681869",
+  "lsiSeq": "292553",
+  "title": "[서식 48의3] 자동차 기능 종합 진단서",
+  "law": "자동차관리법 시행규칙",
+  "lawMeta": "[시행 2026. 12. 3.] [국토교통부령 제1649호, 2026. 12. 3., 일부개정]",
+  "hwpFl": "172359771",
+  "pdfFl": "172359773",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "17902477",
+  "lsiSeq": "282417",
+  "title": "[서식 3] 장애 정도 심사용 진단서",
+  "law": "장애인복지법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [보건복지부령 제1149호, 2025. 12. 31., 일부개정]",
+  "hwpFl": "160144281",
+  "pdfFl": "160144283",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "14229857",
+  "lsiSeq": "240013",
+  "title": "[서식 1] 직무윤리 사전진단서",
+  "law": "법무자문위원회 운영규칙",
+  "lawMeta": "[시행 2022. 2. 3.] [법무부령 제1021호, 2022. 2. 3., 일부개정]",
+  "hwpFl": "112608765",
+  "pdfFl": "112608767",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "18512029",
+  "lsiSeq": "291025",
+  "title": "[서식 1] 직무윤리 사전진단서",
+  "law": "영장심의위원회 규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1165호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169969869",
+  "pdfFl": "169969871",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "6443496",
+  "lsiSeq": "184394",
+  "title": "[서식 1] 직무윤리 사전진단서",
+  "law": "외국법자문사법 시행규칙",
+  "lawMeta": "[시행 2016. 6. 28.] [법무부령 제869호, 2016. 6. 28., 일부개정]",
+  "hwpFl": "25018807",
+  "pdfFl": "25018815",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "17962959",
+  "lsiSeq": "283215",
+  "title": "[서식 10의19] 진단서",
+  "law": "산림보호법 시행규칙",
+  "lawMeta": "[시행 2026. 2. 1.] [농림축산식품부령 제753호, 2026. 1. 30., 타법개정]",
+  "hwpFl": "161283419",
+  "pdfFl": "161283421",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "18098393",
+  "lsiSeq": "285617",
+  "title": "[서식 4의2] 진단서",
+  "law": "수의사법 시행규칙",
+  "lawMeta": "[시행 2026. 4. 21.] [농림축산식품부령 제765호, 2026. 4. 21., 일부개정]",
+  "hwpFl": "163581921",
+  "pdfFl": "163581923",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "18615589",
+  "lsiSeq": "292027",
+  "title": "[서식 24의5] 진단서",
+  "law": "수산생물질병 관리법 시행규칙",
+  "lawMeta": "[시행 2026. 11. 23.] [해양수산부령 제838호, 2026. 11. 23., 일부개정]",
+  "hwpFl": "171670139",
+  "pdfFl": "171670141",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "18685439",
+  "lsiSeq": "292627",
+  "title": "[서식 5의2] 진단서",
+  "law": "의료법 시행규칙",
+  "lawMeta": "[시행 2026. 12. 10.] [보건복지부령 제1217호, 2026. 12. 9., 일부개정]",
+  "hwpFl": "172391101",
+  "pdfFl": "172391103",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "18098395",
+  "lsiSeq": "285617",
+  "title": "[서식 5] 폐사 진단서",
+  "law": "수의사법 시행규칙",
+  "lawMeta": "[시행 2026. 4. 21.] [농림축산식품부령 제765호, 2026. 4. 21., 일부개정]",
+  "hwpFl": "163581927",
+  "pdfFl": "163581929",
+  "queries": [
+   "진단서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%8B%A8%EC%84%9C"
+ },
+ {
+  "bylSeq": "18133787",
+  "lsiSeq": "286037",
+  "title": "[서식 15] (제조, 수입) 척추동물 시험자료 사용 부동의 확인소견서",
+  "law": "화학물질의 등록 및 평가 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 5. 12.] [기후에너지환경부령 제37호, 2026. 5. 12., 일부개정]",
+  "hwpFl": "164101535",
+  "pdfFl": "164101537",
+  "queries": [
+   "소견서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%86%8C%EA%B2%AC%EC%84%9C"
+ },
+ {
+  "bylSeq": "17830425",
+  "lsiSeq": "280321",
+  "title": "[서식 10] 신체검사 의사 소견서",
+  "law": "국가유공자 등 예우 및 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 12. 16.] [국가보훈부령 제63호, 2025. 12. 16., 일부개정]",
+  "hwpFl": "159177087",
+  "pdfFl": "159177089",
+  "queries": [
+   "소견서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%86%8C%EA%B2%AC%EC%84%9C"
+ },
+ {
+  "bylSeq": "17831955",
+  "lsiSeq": "280315",
+  "title": "[서식 2] 의사소견서",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159225821",
+  "pdfFl": "159225823",
+  "queries": [
+   "소견서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%86%8C%EA%B2%AC%EC%84%9C"
+ },
+ {
+  "bylSeq": "17831959",
+  "lsiSeq": "280315",
+  "title": "[서식 4] 의사소견서 발급비용 청구서",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159225839",
+  "pdfFl": "159225841",
+  "queries": [
+   "소견서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%86%8C%EA%B2%AC%EC%84%9C"
+ },
+ {
+  "bylSeq": "17831957",
+  "lsiSeq": "280315",
+  "title": "[서식 3] 의사소견서 발급의뢰서",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159225833",
+  "pdfFl": "159225835",
+  "queries": [
+   "소견서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%86%8C%EA%B2%AC%EC%84%9C"
+ },
+ {
+  "bylSeq": "15123411",
+  "lsiSeq": "246359",
+  "title": "[서식 5] 진료소견서",
+  "law": "보호소년 등의 처우에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2022. 12. 19.] [법무부령 제1039호, 2022. 12. 19., 타법개정]",
+  "hwpFl": "122494203",
+  "pdfFl": "122494205",
+  "queries": [
+   "소견서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%86%8C%EA%B2%AC%EC%84%9C"
+ },
+ {
+  "bylSeq": "18601605",
+  "lsiSeq": "291953",
+  "title": "[서식 12의2] 진료비(약제비) 납입 확인서",
+  "law": "국민건강보험 요양급여의 기준에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 13.] [보건복지부령 제1209호, 2026. 11. 13., 일부개정]",
+  "hwpFl": "171466953",
+  "pdfFl": "171466955",
+  "queries": [
+   "진료확인"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%ED%99%95%EC%9D%B8"
+ },
+ {
+  "bylSeq": "18284259",
+  "lsiSeq": "288085",
+  "title": "[서식 3] 진료지원전담간호사 진료지원업무 현장실습교육 확인서",
+  "law": "간호사의 진료지원업무 수행에 관한 규칙",
+  "lawMeta": "[시행 2026. 8. 11.] [보건복지부령 제1187호, 2026. 7. 10., 제정]",
+  "hwpFl": "166908123",
+  "pdfFl": "166908125",
+  "queries": [
+   "진료확인"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%ED%99%95%EC%9D%B8"
+ },
+ {
+  "bylSeq": "17945359",
+  "lsiSeq": "282415",
+  "title": "[서식 11] 진료확인서",
+  "law": "의약품 부작용 피해구제에 관한 규정 시행규칙",
+  "lawMeta": "[시행 2025. 12. 31.] [총리령 제2081호, 2025. 12. 31., 일부개정]",
+  "hwpFl": "160859211",
+  "pdfFl": "160859213",
+  "queries": [
+   "진료확인"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%ED%99%95%EC%9D%B8"
+ },
+ {
+  "bylSeq": "17945361",
+  "lsiSeq": "282415",
+  "title": "[서식 12] 미지급 진료비 등 지급신청서(진료비, 장애일시보상금)",
+  "law": "의약품 부작용 피해구제에 관한 규정 시행규칙",
+  "lawMeta": "[시행 2025. 12. 31.] [총리령 제2081호, 2025. 12. 31., 일부개정]",
+  "hwpFl": "160859217",
+  "pdfFl": "160859219",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17414647",
+  "lsiSeq": "270337",
+  "title": "[서식 25] 사전검진 진료비 지급신청서",
+  "law": "장기등 이식에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 3. 26.] [보건복지부령 제1104호, 2025. 3. 25., 타법개정]",
+  "hwpFl": "154065419",
+  "pdfFl": "154065421",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18194343",
+  "lsiSeq": "286971",
+  "title": "[별표 1] 상이처 외의 질병에 대한 진료비용 중 전상군경등의 본인 부담 비용(제5조제1항 단서 및 제9조 단서 관련)",
+  "law": "국가보훈대상자 의료지원에 관한 규칙",
+  "lawMeta": "[시행 2026. 8. 20.] [국가보훈부령 제67호, 2026. 6. 17., 일부개정]",
+  "hwpFl": "164985345",
+  "pdfFl": "164985347",
+  "queries": [
+   "진료비",
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "15123423",
+  "lsiSeq": "246359",
+  "title": "[서식 11] 외래진료 진료비용 지급 청구서",
+  "law": "보호소년 등의 처우에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2022. 12. 19.] [법무부령 제1039호, 2022. 12. 19., 타법개정]",
+  "hwpFl": "122494241",
+  "pdfFl": "122494243",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18610987",
+  "lsiSeq": "292019",
+  "title": "[서식 22의3] 외래진료비용 지급 청구서",
+  "law": "치료감호 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 19.] [법무부령 제1175호, 2026. 11. 19., 일부개정]",
+  "hwpFl": "171590795",
+  "pdfFl": "171590797",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18618349",
+  "lsiSeq": "292067",
+  "title": "[서식 4] 응급환자진료비(이송처치료) 미수금 대지급 청구서",
+  "law": "응급의료에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 25.] [보건복지부령 제1214호, 2026. 11. 25., 일부개정]",
+  "hwpFl": "171745519",
+  "pdfFl": "171745521",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17414645",
+  "lsiSeq": "270337",
+  "title": "[서식 24] 정기검진 진료비 지급신청서",
+  "law": "장기등 이식에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 3. 26.] [보건복지부령 제1104호, 2025. 3. 25., 타법개정]",
+  "hwpFl": "154065413",
+  "pdfFl": "154065415",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "18658803",
+  "lsiSeq": "292347",
+  "title": "[서식 32] 진료비 및 간병비 신청서",
+  "law": "감염병의 예방 및 관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 12. 10.] [보건복지부령 제1216호, 2026. 12. 3., 일부개정]",
+  "hwpFl": "172177951",
+  "pdfFl": "172177953",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17755221",
+  "lsiSeq": "279267",
+  "title": "[서식 1] 진료비 및 간병비 청구서",
+  "law": "코로나바이러스감염증-19 예방접종 피해보상 등에 관한 특별법 시행규칙",
+  "lawMeta": "[시행 2025. 10. 23.] [보건복지부령 제1130호, 2025. 10. 23., 제정]",
+  "hwpFl": "158058967",
+  "pdfFl": "158058969",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17945353",
+  "lsiSeq": "282415",
+  "title": "[서식 8] 피해구제급여 지급신청서(진료비, 장애일시보상금, 사망일시보상금, 장례비)",
+  "law": "의약품 부작용 피해구제에 관한 규정 시행규칙",
+  "lawMeta": "[시행 2025. 12. 31.] [총리령 제2081호, 2025. 12. 31., 일부개정]",
+  "hwpFl": "160859191",
+  "pdfFl": "160859193",
+  "queries": [
+   "진료비"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EB%B9%84"
+ },
+ {
+  "bylSeq": "17092271",
+  "lsiSeq": "270341",
+  "title": "[서식 19] 본인부담금 변경신청서",
+  "law": "장애인활동 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 3. 26.] [보건복지부령 제1104호, 2025. 3. 25., 타법개정]",
+  "hwpFl": "150362847",
+  "pdfFl": "150362849",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "18601607",
+  "lsiSeq": "291953",
+  "title": "[서식 13] 본인부담금 수납대장",
+  "law": "국민건강보험 요양급여의 기준에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 13.] [보건복지부령 제1209호, 2026. 11. 13., 일부개정]",
+  "hwpFl": "171466959",
+  "pdfFl": "171466961",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "17832049",
+  "lsiSeq": "280315",
+  "title": "[서식 34] 본인부담금수납대장",
+  "law": "노인장기요양보험법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 12.] [보건복지부령 제1138호, 2025. 12. 12., 일부개정]",
+  "hwpFl": "159226183",
+  "pdfFl": "159226185",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "18284285",
+  "lsiSeq": "288079",
+  "title": "[서식 5] 본인부담금수납대장",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908265",
+  "pdfFl": "166908267",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "17092219",
+  "lsiSeq": "270341",
+  "title": "[별표 6] 본인부담금의 산정 방법(제37조 관련)",
+  "law": "장애인활동 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 3. 26.] [보건복지부령 제1104호, 2025. 3. 25., 타법개정]",
+  "hwpFl": "150362679",
+  "pdfFl": "150362681",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "18284301",
+  "lsiSeq": "288079",
+  "title": "[서식 11의3] 본인부담금의 초과 금액 지급 청구서",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908319",
+  "pdfFl": "166908321",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "18623755",
+  "lsiSeq": "292081",
+  "title": "[별표 3] 본인부담상한액의 산정방법(제19조제4항 관련)",
+  "law": "국민건강보험법 시행령",
+  "lawMeta": "[시행 2026. 12. 1.] [대통령령 제36867호, 2026. 11. 30., 일부개정]",
+  "hwpFl": "171851793",
+  "pdfFl": "171851795",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "18482027",
+  "lsiSeq": "290599",
+  "title": "[별표 5] 본인부담액 경감 대상자 기준(제15조 관련)",
+  "law": "국민건강보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 28.] [보건복지부령 제1202호, 2026. 9. 28., 일부개정]",
+  "hwpFl": "169566221",
+  "pdfFl": "169566223",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "18623753",
+  "lsiSeq": "292081",
+  "title": "[별표 2] 본인일부부담금의 부담률 및 부담액(제19조제1항 관련)",
+  "law": "국민건강보험법 시행령",
+  "lawMeta": "[시행 2026. 12. 1.] [대통령령 제36867호, 2026. 11. 30., 일부개정]",
+  "hwpFl": "171851755",
+  "pdfFl": "171851757",
+  "queries": [
+   "본인부담"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4"
+ },
+ {
+  "bylSeq": "17344131",
+  "lsiSeq": "272553",
+  "title": "[서식 1] 건강검진 등 신고서",
+  "law": "지역보건법 시행규칙",
+  "lawMeta": "[시행 2025. 6. 21.] [보건복지부령 제1118호, 2025. 6. 20., 타법개정]",
+  "hwpFl": "153267361",
+  "pdfFl": "153267363",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "17344133",
+  "lsiSeq": "272553",
+  "title": "[서식 1의2] 건강검진 등 신고확인서",
+  "law": "지역보건법 시행규칙",
+  "lawMeta": "[시행 2025. 6. 21.] [보건복지부령 제1118호, 2025. 6. 20., 타법개정]",
+  "hwpFl": "153267367",
+  "pdfFl": "153267369",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "17008777",
+  "lsiSeq": "269791",
+  "title": "[별표 2] 건강검진 항목 및 방법(제5조제2항 관련)",
+  "law": "학교건강검사규칙",
+  "lawMeta": "[시행 2025. 3. 10.] [교육부령 제354호, 2025. 3. 10., 일부개정]",
+  "hwpFl": "149708795",
+  "pdfFl": "149708797",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18573793",
+  "lsiSeq": "291563",
+  "title": "[서식 2] 건강검진기관 지정서",
+  "law": "건강검진기본법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 30.] [보건복지부령 제1206호, 2026. 10. 30., 일부개정]",
+  "hwpFl": "171019281",
+  "pdfFl": "171019283",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18573797",
+  "lsiSeq": "291563",
+  "title": "[서식 3] 건강검진기관 지정취소 요청서",
+  "law": "건강검진기본법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 30.] [보건복지부령 제1206호, 2026. 10. 30., 일부개정]",
+  "hwpFl": "171019297",
+  "pdfFl": "171019299",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18573795",
+  "lsiSeq": "291563",
+  "title": "[서식 2의2] 건강검진기관 현황 등 변경신고서",
+  "law": "건강검진기본법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 30.] [보건복지부령 제1206호, 2026. 10. 30., 일부개정]",
+  "hwpFl": "171019287",
+  "pdfFl": "171019289",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18254755",
+  "lsiSeq": "287767",
+  "title": "[별표] 구조ㆍ구급대원의 정기건강검진 항목(제22조 관련)",
+  "law": "119구조ㆍ구급에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [행정안전부령 제628호, 2026. 7. 1., 타법개정]",
+  "hwpFl": "166445181",
+  "pdfFl": "166445183",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "17283035",
+  "lsiSeq": "271595",
+  "title": "[별표 2] 생식세포 기증자의 건강검진 항목(제23조제1항 관련)",
+  "law": "생명윤리 및 안전에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 12. 3.] [보건복지부령 제1115호, 2025. 6. 2., 일부개정]",
+  "hwpFl": "152528383",
+  "pdfFl": "152528385",
+  "queries": [
+   "건강검진"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+ },
+ {
+  "bylSeq": "18618345",
+  "lsiSeq": "292067",
+  "title": "[서식 2] 응급환자진료의뢰서",
+  "law": "응급의료에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 25.] [보건복지부령 제1214호, 2026. 11. 25., 일부개정]",
+  "hwpFl": "171745507",
+  "pdfFl": "171745509",
+  "queries": [
+   "진료의뢰"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A7%84%EB%A3%8C%EC%9D%98%EB%A2%B0"
+ },
+ {
+  "bylSeq": "18284303",
+  "lsiSeq": "288079",
+  "title": "[서식 11의4] 의료급여 대상 여부 확인 요청서",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908327",
+  "pdfFl": "166908329",
+  "queries": [
+   "의료급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18045497",
+  "lsiSeq": "284977",
+  "title": "[서식 146] 의료급여 수급권자에 관한 자료",
+  "law": "과세자료의 제출 및 관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 3. 20.] [재정경제부령 제6호, 2026. 3. 20., 일부개정]",
+  "hwpFl": "162624067",
+  "pdfFl": "162624069",
+  "queries": [
+   "의료급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18284343",
+  "lsiSeq": "288079",
+  "title": "[서식 18의2] 의료급여 자격득실 확인서",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908471",
+  "pdfFl": "166908473",
+  "queries": [
+   "의료급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18284347",
+  "lsiSeq": "288079",
+  "title": "[서식 20] 의료급여기금 교부신청서",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908483",
+  "pdfFl": "166908485",
+  "queries": [
+   "의료급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18284349",
+  "lsiSeq": "288079",
+  "title": "[서식 21] 의료급여기금 운용현황",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908489",
+  "pdfFl": "166908491",
+  "queries": [
+   "의료급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "17832921",
+  "lsiSeq": "280521",
+  "title": "[별표 1] 의료급여기금에서 부담하는 급여비용의 범위(제13조 관련)",
+  "law": "의료급여법 시행령",
+  "lawMeta": "[시행 2026. 1. 1.] [대통령령 제35932호, 2025. 12. 23., 일부개정]",
+  "hwpFl": "159255729",
+  "pdfFl": "159255731",
+  "queries": [
+   "의료급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18045337",
+  "lsiSeq": "284977",
+  "title": "[서식 70] 의료급여비용의 지급에 관한 자료",
+  "law": "과세자료의 제출 및 관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 3. 20.] [재정경제부령 제6호, 2026. 3. 20., 일부개정]",
+  "hwpFl": "162623577",
+  "pdfFl": "162623579",
+  "queries": [
+   "의료급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18284277",
+  "lsiSeq": "288079",
+  "title": "[서식 3] 의료급여의뢰서",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908237",
+  "pdfFl": "166908239",
+  "queries": [
+   "의료급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18284287",
+  "lsiSeq": "288079",
+  "title": "[서식 6] 의료급여증",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908271",
+  "pdfFl": "166908273",
+  "queries": [
+   "의료급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18284291",
+  "lsiSeq": "288079",
+  "title": "[서식 8] 의료급여증 (신규발급, 추가발급, 재발급) 신청서",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908285",
+  "pdfFl": "166908287",
+  "queries": [
+   "의료급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18284293",
+  "lsiSeq": "288079",
+  "title": "[서식 9] 의료급여증기재사항변경통보서",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908291",
+  "pdfFl": "166908293",
+  "queries": [
+   "의료급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18284289",
+  "lsiSeq": "288079",
+  "title": "[서식 7] 의료급여증명서",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908279",
+  "pdfFl": "166908281",
+  "queries": [
+   "의료급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18284279",
+  "lsiSeq": "288079",
+  "title": "[서식 4] 의료급여회송서",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908245",
+  "pdfFl": "166908247",
+  "queries": [
+   "의료급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9D%98%EB%A3%8C%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18585933",
+  "lsiSeq": "291895",
+  "title": "[서식 6] 사전연명의료의향서",
+  "law": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 12.] [보건복지부령 제1208호, 2026. 11. 10., 일부개정]",
+  "hwpFl": "171275751",
+  "pdfFl": "171275753",
+  "queries": [
+   "연명의료"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B0%EB%AA%85%EC%9D%98%EB%A3%8C"
+ },
+ {
+  "bylSeq": "18585923",
+  "lsiSeq": "291895",
+  "title": "[서식 1] 연명의료계획서",
+  "law": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 12.] [보건복지부령 제1208호, 2026. 11. 10., 일부개정]",
+  "hwpFl": "171275719",
+  "pdfFl": "171275721",
+  "queries": [
+   "연명의료"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B0%EB%AA%85%EC%9D%98%EB%A3%8C"
+ },
+ {
+  "bylSeq": "18585947",
+  "lsiSeq": "291895",
+  "title": "[서식 13] 연명의료중단등결정 이행서",
+  "law": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 12.] [보건복지부령 제1208호, 2026. 11. 10., 일부개정]",
+  "hwpFl": "171275797",
+  "pdfFl": "171275799",
+  "queries": [
+   "연명의료"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B0%EB%AA%85%EC%9D%98%EB%A3%8C"
+ },
+ {
+  "bylSeq": "18585941",
+  "lsiSeq": "291895",
+  "title": "[서식 10] 연명의료중단등결정에 대한 환자의사 확인서(사전연명의료의향서)",
+  "law": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 12.] [보건복지부령 제1208호, 2026. 11. 10., 일부개정]",
+  "hwpFl": "171275777",
+  "pdfFl": "171275779",
+  "queries": [
+   "연명의료"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B0%EB%AA%85%EC%9D%98%EB%A3%8C"
+ },
+ {
+  "bylSeq": "18585951",
+  "lsiSeq": "291895",
+  "title": "[서식 15] (중앙호스피스센터, 권역별호스피스센터)지정서",
+  "law": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 12.] [보건복지부령 제1208호, 2026. 11. 10., 일부개정]",
+  "hwpFl": "171275809",
+  "pdfFl": "171275811",
+  "queries": [
+   "호스피스"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%98%B8%EC%8A%A4%ED%94%BC%EC%8A%A4"
+ },
+ {
+  "bylSeq": "18585949",
+  "lsiSeq": "291895",
+  "title": "[서식 14] (중앙호스피스센터, 권역별호스피스센터)지정신청서",
+  "law": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 12.] [보건복지부령 제1208호, 2026. 11. 10., 일부개정]",
+  "hwpFl": "171275803",
+  "pdfFl": "171275805",
+  "queries": [
+   "호스피스"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%98%B8%EC%8A%A4%ED%94%BC%EC%8A%A4"
+ },
+ {
+  "bylSeq": "18585797",
+  "lsiSeq": "291895",
+  "title": "[별표 1] 호스피스 대상 질환(제2조의2 관련)",
+  "law": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 12.] [보건복지부령 제1208호, 2026. 11. 10., 일부개정]",
+  "hwpFl": "171275615",
+  "pdfFl": "171275617",
+  "queries": [
+   "호스피스"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%98%B8%EC%8A%A4%ED%94%BC%EC%8A%A4"
+ },
+ {
+  "bylSeq": "18585963",
+  "lsiSeq": "291895",
+  "title": "[서식 20의2] 호스피스ㆍ완화의료 이용 철회서",
+  "law": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 12.] [보건복지부령 제1208호, 2026. 11. 10., 일부개정]",
+  "hwpFl": "171275845",
+  "pdfFl": "171275847",
+  "queries": [
+   "호스피스"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%98%B8%EC%8A%A4%ED%94%BC%EC%8A%A4"
+ },
+ {
+  "bylSeq": "18585961",
+  "lsiSeq": "291895",
+  "title": "[서식 20] 호스피스ㆍ완화의료 이용동의서",
+  "law": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 12.] [보건복지부령 제1208호, 2026. 11. 10., 일부개정]",
+  "hwpFl": "171275839",
+  "pdfFl": "171275841",
+  "queries": [
+   "호스피스"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%98%B8%EC%8A%A4%ED%94%BC%EC%8A%A4"
+ },
+ {
+  "bylSeq": "18585957",
+  "lsiSeq": "291895",
+  "title": "[서식 18] 호스피스전문기관 변경신고서",
+  "law": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 12.] [보건복지부령 제1208호, 2026. 11. 10., 일부개정]",
+  "hwpFl": "171275827",
+  "pdfFl": "171275829",
+  "queries": [
+   "호스피스"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%98%B8%EC%8A%A4%ED%94%BC%EC%8A%A4"
+ },
+ {
+  "bylSeq": "18585921",
+  "lsiSeq": "291895",
+  "title": "[별표 3] 호스피스전문기관 지정 취소 및 업무 정지 기준(제24조제1항 관련)",
+  "law": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 12.] [보건복지부령 제1208호, 2026. 11. 10., 일부개정]",
+  "hwpFl": "171275713",
+  "pdfFl": "171275715",
+  "queries": [
+   "호스피스"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%98%B8%EC%8A%A4%ED%94%BC%EC%8A%A4"
+ },
+ {
+  "bylSeq": "18585955",
+  "lsiSeq": "291895",
+  "title": "[서식 17] 호스피스전문기관 지정서",
+  "law": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 12.] [보건복지부령 제1208호, 2026. 11. 10., 일부개정]",
+  "hwpFl": "171275821",
+  "pdfFl": "171275823",
+  "queries": [
+   "호스피스"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%98%B8%EC%8A%A4%ED%94%BC%EC%8A%A4"
+ },
+ {
+  "bylSeq": "18585953",
+  "lsiSeq": "291895",
+  "title": "[서식 16] 호스피스전문기관 지정신청서",
+  "law": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 12.] [보건복지부령 제1208호, 2026. 11. 10., 일부개정]",
+  "hwpFl": "171275815",
+  "pdfFl": "171275817",
+  "queries": [
+   "호스피스"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%98%B8%EC%8A%A4%ED%94%BC%EC%8A%A4"
+ },
+ {
+  "bylSeq": "18585959",
+  "lsiSeq": "291895",
+  "title": "[서식 19] 호스피스전문기관 휴업ㆍ폐업 신고서",
+  "law": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 12.] [보건복지부령 제1208호, 2026. 11. 10., 일부개정]",
+  "hwpFl": "171275833",
+  "pdfFl": "171275835",
+  "queries": [
+   "호스피스"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%98%B8%EC%8A%A4%ED%94%BC%EC%8A%A4"
+ },
+ {
+  "bylSeq": "18585919",
+  "lsiSeq": "291895",
+  "title": "[별표 2] 호스피스전문기관의 지정기준(제20조제1항 관련)",
+  "law": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 12.] [보건복지부령 제1208호, 2026. 11. 10., 일부개정]",
+  "hwpFl": "171275701",
+  "pdfFl": "171275703",
+  "queries": [
+   "호스피스"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%98%B8%EC%8A%A4%ED%94%BC%EC%8A%A4"
+ },
+ {
+  "bylSeq": "16444449",
+  "lsiSeq": "263325",
+  "title": "[별표 2] 광역치매센터의 설치기준 및 운영기준(제7조의2제1항 관련)",
+  "law": "치매관리법 시행규칙",
+  "lawMeta": "[시행 2024. 7. 3.] [보건복지부령 제1020호, 2024. 6. 20., 일부개정]",
+  "hwpFl": "141363821",
+  "pdfFl": "141363823",
+  "queries": [
+   "치매"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B9%98%EB%A7%A4"
+ },
+ {
+  "bylSeq": "16444457",
+  "lsiSeq": "263325",
+  "title": "[서식 1] 중앙치매센터 위탁 신청서",
+  "law": "치매관리법 시행규칙",
+  "lawMeta": "[시행 2024. 7. 3.] [보건복지부령 제1020호, 2024. 6. 20., 일부개정]",
+  "hwpFl": "141363853",
+  "pdfFl": "141363855",
+  "queries": [
+   "치매"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B9%98%EB%A7%A4"
+ },
+ {
+  "bylSeq": "16444447",
+  "lsiSeq": "263325",
+  "title": "[별표 1] 중앙치매센터의 설치기준 및 운영기준(제6조제1항 관련)",
+  "law": "치매관리법 시행규칙",
+  "lawMeta": "[시행 2024. 7. 3.] [보건복지부령 제1020호, 2024. 6. 20., 일부개정]",
+  "hwpFl": "141363813",
+  "pdfFl": "141363815",
+  "queries": [
+   "치매"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B9%98%EB%A7%A4"
+ },
+ {
+  "bylSeq": "16444463",
+  "lsiSeq": "263325",
+  "title": "[서식 2] 치매상담전화센터 위탁 신청서",
+  "law": "치매관리법 시행규칙",
+  "lawMeta": "[시행 2024. 7. 3.] [보건복지부령 제1020호, 2024. 6. 20., 일부개정]",
+  "hwpFl": "141363871",
+  "pdfFl": "141363873",
+  "queries": [
+   "치매"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B9%98%EB%A7%A4"
+ },
+ {
+  "bylSeq": "16444455",
+  "lsiSeq": "263325",
+  "title": "[별표 3] 치매상담전화센터의 설치기준 및 운영기준(제9조제1항 관련)",
+  "law": "치매관리법 시행규칙",
+  "lawMeta": "[시행 2024. 7. 3.] [보건복지부령 제1020호, 2024. 6. 20., 일부개정]",
+  "hwpFl": "141363845",
+  "pdfFl": "141363847",
+  "queries": [
+   "치매"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B9%98%EB%A7%A4"
+ },
+ {
+  "bylSeq": "16444451",
+  "lsiSeq": "263325",
+  "title": "[별표 2의2] 치매안심병원 지정기준(제7조의6제1항 관련)",
+  "law": "치매관리법 시행규칙",
+  "lawMeta": "[시행 2024. 7. 3.] [보건복지부령 제1020호, 2024. 6. 20., 일부개정]",
+  "hwpFl": "141363829",
+  "pdfFl": "141363831",
+  "queries": [
+   "치매"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B9%98%EB%A7%A4"
+ },
+ {
+  "bylSeq": "16444461",
+  "lsiSeq": "263325",
+  "title": "[서식 1의3] 치매안심병원 지정서",
+  "law": "치매관리법 시행규칙",
+  "lawMeta": "[시행 2024. 7. 3.] [보건복지부령 제1020호, 2024. 6. 20., 일부개정]",
+  "hwpFl": "141363865",
+  "pdfFl": "141363867",
+  "queries": [
+   "치매"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B9%98%EB%A7%A4"
+ },
+ {
+  "bylSeq": "16444459",
+  "lsiSeq": "263325",
+  "title": "[서식 1의2] 치매안심병원 지정신청서",
+  "law": "치매관리법 시행규칙",
+  "lawMeta": "[시행 2024. 7. 3.] [보건복지부령 제1020호, 2024. 6. 20., 일부개정]",
+  "hwpFl": "141363859",
+  "pdfFl": "141363861",
+  "queries": [
+   "치매"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B9%98%EB%A7%A4"
+ },
+ {
+  "bylSeq": "16444453",
+  "lsiSeq": "263325",
+  "title": "[별표 2의3] 치매안심센터의 시설ㆍ인력 기준(제8조 관련)",
+  "law": "치매관리법 시행규칙",
+  "lawMeta": "[시행 2024. 7. 3.] [보건복지부령 제1020호, 2024. 6. 20., 일부개정]",
+  "hwpFl": "141363839",
+  "pdfFl": "141363841",
+  "queries": [
+   "치매"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B9%98%EB%A7%A4"
+ },
+ {
+  "bylSeq": "16444465",
+  "lsiSeq": "263325",
+  "title": "[서식 3] 치매환자 등록카드",
+  "law": "치매관리법 시행규칙",
+  "lawMeta": "[시행 2024. 7. 3.] [보건복지부령 제1020호, 2024. 6. 20., 일부개정]",
+  "hwpFl": "141363877",
+  "pdfFl": "141363879",
+  "queries": [
+   "치매"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B9%98%EB%A7%A4"
+ },
+ {
+  "bylSeq": "16661131",
+  "lsiSeq": "265679",
+  "title": "[서식 2] 결핵환자등 사례조사서",
+  "law": "결핵예방법 시행규칙",
+  "lawMeta": "[시행 2025. 1. 1.] [보건복지부령 제1059호, 2024. 9. 30., 일부개정]",
+  "hwpFl": "144448055",
+  "pdfFl": "144448057",
+  "queries": [
+   "결핵"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B2%B0%ED%95%B5"
+ },
+ {
+  "bylSeq": "16661129",
+  "lsiSeq": "265679",
+  "title": "[서식 1] 결핵환자등 신고ㆍ보고서",
+  "law": "결핵예방법 시행규칙",
+  "lawMeta": "[시행 2025. 1. 1.] [보건복지부령 제1059호, 2024. 9. 30., 일부개정]",
+  "hwpFl": "144448045",
+  "pdfFl": "144448047",
+  "queries": [
+   "결핵"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B2%B0%ED%95%B5"
+ },
+ {
+  "bylSeq": "18580939",
+  "lsiSeq": "291683",
+  "title": "[별표 9] 국립결핵병원 공무원 정원표(제28조제3항 본문 관련)",
+  "law": "질병관리청과 그 소속기관 직제 시행규칙",
+  "lawMeta": "[시행 2026. 11. 6.] [보건복지부령 제1207호, 2026. 11. 6., 일부개정]",
+  "hwpFl": "171205267",
+  "pdfFl": "171205269",
+  "queries": [
+   "결핵"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B2%B0%ED%95%B5"
+ },
+ {
+  "bylSeq": "18579697",
+  "lsiSeq": "291705",
+  "title": "[별표 3] 국립결핵병원의 위치(제33조 관련)",
+  "law": "질병관리청과 그 소속기관 직제",
+  "lawMeta": "[시행 2026. 11. 6.] [대통령령 제36801호, 2026. 11. 6., 타법개정]",
+  "hwpFl": "171178345",
+  "pdfFl": "171178347",
+  "queries": [
+   "결핵"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B2%B0%ED%95%B5"
+ },
+ {
+  "bylSeq": "16661133",
+  "lsiSeq": "265679",
+  "title": "[서식 3] 전염성결핵환자 등의 접촉자 명부",
+  "law": "결핵예방법 시행규칙",
+  "lawMeta": "[시행 2025. 1. 1.] [보건복지부령 제1059호, 2024. 9. 30., 일부개정]",
+  "hwpFl": "144448065",
+  "pdfFl": "144448067",
+  "queries": [
+   "결핵"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B2%B0%ED%95%B5"
+ },
+ {
+  "bylSeq": "15560639",
+  "lsiSeq": "252121",
+  "title": "[서식 3] 권역심뇌혈관질환센터 지정신청서",
+  "law": "심뇌혈관질환의 예방 및 관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2023. 6. 22.] [보건복지부령 제945호, 2023. 6. 22., 일부개정]",
+  "hwpFl": "129564505",
+  "pdfFl": "129564507",
+  "queries": [
+   "정신질환"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A0%95%EC%8B%A0%EC%A7%88%ED%99%98"
+ },
+ {
+  "bylSeq": "18105049",
+  "lsiSeq": "285743",
+  "title": "[서식 4의3] 급성기 정신질환 집중치료병원 운영계획서",
+  "law": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 4. 23.] [보건복지부령 제1172호, 2026. 4. 23., 일부개정]",
+  "hwpFl": "163696673",
+  "pdfFl": "163696675",
+  "queries": [
+   "정신질환"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A0%95%EC%8B%A0%EC%A7%88%ED%99%98"
+ },
+ {
+  "bylSeq": "18105051",
+  "lsiSeq": "285743",
+  "title": "[서식 4의4] 급성기 정신질환 집중치료병원 지정서",
+  "law": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 4. 23.] [보건복지부령 제1172호, 2026. 4. 23., 일부개정]",
+  "hwpFl": "163696679",
+  "pdfFl": "163696681",
+  "queries": [
+   "정신질환"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A0%95%EC%8B%A0%EC%A7%88%ED%99%98"
+ },
+ {
+  "bylSeq": "18105047",
+  "lsiSeq": "285743",
+  "title": "[서식 4의2] 급성기 정신질환 집중치료병원 지정신청서",
+  "law": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 4. 23.] [보건복지부령 제1172호, 2026. 4. 23., 일부개정]",
+  "hwpFl": "163696667",
+  "pdfFl": "163696669",
+  "queries": [
+   "정신질환"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A0%95%EC%8B%A0%EC%A7%88%ED%99%98"
+ },
+ {
+  "bylSeq": "18105017",
+  "lsiSeq": "285743",
+  "title": "[별표 5의2] 급성기 정신질환 집중치료병원의 지정기준(제12조의2제3항 관련)",
+  "law": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 4. 23.] [보건복지부령 제1172호, 2026. 4. 23., 일부개정]",
+  "hwpFl": "163696537",
+  "pdfFl": "163696539",
+  "queries": [
+   "정신질환"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A0%95%EC%8B%A0%EC%A7%88%ED%99%98"
+ },
+ {
+  "bylSeq": "15560635",
+  "lsiSeq": "252121",
+  "title": "[서식 1] 중앙심뇌혈관질환센터 지정신청서",
+  "law": "심뇌혈관질환의 예방 및 관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2023. 6. 22.] [보건복지부령 제945호, 2023. 6. 22., 일부개정]",
+  "hwpFl": "129564493",
+  "pdfFl": "129564495",
+  "queries": [
+   "정신질환"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A0%95%EC%8B%A0%EC%A7%88%ED%99%98"
+ },
+ {
+  "bylSeq": "15560643",
+  "lsiSeq": "252121",
+  "title": "[서식 5] 지역 (심뇌혈관질환센터, 심혈관질환센터, 뇌혈관질환센터) 지정신청서",
+  "law": "심뇌혈관질환의 예방 및 관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2023. 6. 22.] [보건복지부령 제945호, 2023. 6. 22., 일부개정]",
+  "hwpFl": "129564517",
+  "pdfFl": "129564519",
+  "queries": [
+   "정신질환"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%A0%95%EC%8B%A0%EC%A7%88%ED%99%98"
+ },
+ {
+  "bylSeq": "18284327",
+  "lsiSeq": "288079",
+  "title": "[서식 14의3] 보조기기(개인용 음성증폭기ㆍ보청기) 처방전",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908417",
+  "pdfFl": "166908419",
+  "queries": [
+   "처방"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B2%98%EB%B0%A9"
+ },
+ {
+  "bylSeq": "18482105",
+  "lsiSeq": "290599",
+  "title": "[서식 22의3] 보조기기(개인용 음성증폭기ㆍ보청기) 처방전",
+  "law": "국민건강보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 28.] [보건복지부령 제1202호, 2026. 9. 28., 일부개정]",
+  "hwpFl": "169566555",
+  "pdfFl": "169566557",
+  "queries": [
+   "처방"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B2%98%EB%B0%A9"
+ },
+ {
+  "bylSeq": "18482101",
+  "lsiSeq": "290599",
+  "title": "[서식 22] 보조기기(자세보조용구, 의지·보조기 등) 처방전",
+  "law": "국민건강보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 28.] [보건복지부령 제1202호, 2026. 9. 28., 일부개정]",
+  "hwpFl": "169566539",
+  "pdfFl": "169566541",
+  "queries": [
+   "처방"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B2%98%EB%B0%A9"
+ },
+ {
+  "bylSeq": "18284323",
+  "lsiSeq": "288079",
+  "title": "[서식 14] 보조기기(자세보조용구, 의지ㆍ보조기 등) 처방전",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908401",
+  "pdfFl": "166908403",
+  "queries": [
+   "처방"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B2%98%EB%B0%A9"
+ },
+ {
+  "bylSeq": "18482107",
+  "lsiSeq": "290599",
+  "title": "[서식 22의4] 보조기기(저시력 보조안경 및 의안 등) 처방전",
+  "law": "국민건강보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 28.] [보건복지부령 제1202호, 2026. 9. 28., 일부개정]",
+  "hwpFl": "169566563",
+  "pdfFl": "169566565",
+  "queries": [
+   "처방"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B2%98%EB%B0%A9"
+ },
+ {
+  "bylSeq": "18284329",
+  "lsiSeq": "288079",
+  "title": "[서식 14의4] 보조기기(저시력 보조안경 및 의안 등) 처방전",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908425",
+  "pdfFl": "166908427",
+  "queries": [
+   "처방"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B2%98%EB%B0%A9"
+ },
+ {
+  "bylSeq": "18098405",
+  "lsiSeq": "285617",
+  "title": "[서식 10] 처방전",
+  "law": "수의사법 시행규칙",
+  "lawMeta": "[시행 2026. 4. 21.] [농림축산식품부령 제765호, 2026. 4. 21., 일부개정]",
+  "hwpFl": "163581957",
+  "pdfFl": "163581959",
+  "queries": [
+   "처방"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B2%98%EB%B0%A9"
+ },
+ {
+  "bylSeq": "18615593",
+  "lsiSeq": "292027",
+  "title": "[서식 24의7] 처방전",
+  "law": "수산생물질병 관리법 시행규칙",
+  "lawMeta": "[시행 2026. 11. 23.] [해양수산부령 제838호, 2026. 11. 23., 일부개정]",
+  "hwpFl": "171670151",
+  "pdfFl": "171670153",
+  "queries": [
+   "처방"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B2%98%EB%B0%A9"
+ },
+ {
+  "bylSeq": "18685451",
+  "lsiSeq": "292627",
+  "title": "[서식 9] 처방전",
+  "law": "의료법 시행규칙",
+  "lawMeta": "[시행 2026. 12. 10.] [보건복지부령 제1217호, 2026. 12. 9., 일부개정]",
+  "hwpFl": "172391137",
+  "pdfFl": "172391139",
+  "queries": [
+   "처방"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B2%98%EB%B0%A9"
+ },
+ {
+  "bylSeq": "17962957",
+  "lsiSeq": "283215",
+  "title": "[서식 10의18] 처방전",
+  "law": "산림보호법 시행규칙",
+  "lawMeta": "[시행 2026. 2. 1.] [농림축산식품부령 제753호, 2026. 1. 30., 타법개정]",
+  "hwpFl": "161283413",
+  "pdfFl": "161283415",
+  "queries": [
+   "처방"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B2%98%EB%B0%A9"
+ },
+ {
+  "bylSeq": "18685449",
+  "lsiSeq": "292627",
+  "title": "[서식 8의2] 처방전 대리수령 신청서",
+  "law": "의료법 시행규칙",
+  "lawMeta": "[시행 2026. 12. 10.] [보건복지부령 제1217호, 2026. 12. 9., 일부개정]",
+  "hwpFl": "172391131",
+  "pdfFl": "172391133",
+  "queries": [
+   "처방"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%B2%98%EB%B0%A9"
+ },
+ {
+  "bylSeq": "18658771",
+  "lsiSeq": "292347",
+  "title": "[서식 22] (입원, 격리, 입원해제, 격리해제)통지서",
+  "law": "감염병의 예방 및 관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 12. 10.] [보건복지부령 제1216호, 2026. 12. 3., 일부개정]",
+  "hwpFl": "172177851",
+  "pdfFl": "172177853",
+  "queries": [
+   "입원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%85%EC%9B%90"
+ },
+ {
+  "bylSeq": "15982491",
+  "lsiSeq": "256435",
+  "title": "[서식] (입원, 격리치료)명령서",
+  "law": "결핵예방법 시행령",
+  "lawMeta": "[시행 2023. 12. 14.] [대통령령 제33902호, 2023. 12. 5., 일부개정]",
+  "hwpFl": "135021943",
+  "pdfFl": "135021945",
+  "queries": [
+   "입원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%85%EC%9B%90"
+ },
+ {
+  "bylSeq": "18105077",
+  "lsiSeq": "285743",
+  "title": "[서식 14] (자의, 동의) 입원등 신청서",
+  "law": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 4. 23.] [보건복지부령 제1172호, 2026. 4. 23., 일부개정]",
+  "hwpFl": "163696763",
+  "pdfFl": "163696765",
+  "queries": [
+   "입원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%85%EC%9B%90"
+ },
+ {
+  "bylSeq": "18526353",
+  "lsiSeq": "290921",
+  "title": "[서식 100] 감정피의자 입원 의뢰",
+  "law": "군검찰 사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [국방부령 제1225호, 2026. 10. 2., 일부개정]",
+  "hwpFl": "170149869",
+  "pdfFl": "170149871",
+  "queries": [
+   "입원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%85%EC%9B%90"
+ },
+ {
+  "bylSeq": "18105079",
+  "lsiSeq": "285743",
+  "title": "[서식 15] 보호입원등 신청서",
+  "law": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 4. 23.] [보건복지부령 제1172호, 2026. 4. 23., 일부개정]",
+  "hwpFl": "163696769",
+  "pdfFl": "163696771",
+  "queries": [
+   "입원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%85%EC%9B%90"
+ },
+ {
+  "bylSeq": "18105099",
+  "lsiSeq": "285743",
+  "title": "[서식 24] 외래치료 지원 청구서(입원 환자)",
+  "law": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 4. 23.] [보건복지부령 제1172호, 2026. 4. 23., 일부개정]",
+  "hwpFl": "163696833",
+  "pdfFl": "163696835",
+  "queries": [
+   "입원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%85%EC%9B%90"
+ },
+ {
+  "bylSeq": "18105085",
+  "lsiSeq": "285743",
+  "title": "[서식 18] 응급입원 의뢰서",
+  "law": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 4. 23.] [보건복지부령 제1172호, 2026. 4. 23., 일부개정]",
+  "hwpFl": "163696791",
+  "pdfFl": "163696793",
+  "queries": [
+   "입원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%85%EC%9B%90"
+ },
+ {
+  "bylSeq": "18658773",
+  "lsiSeq": "292347",
+  "title": "[서식 22의2] 입원ㆍ격리 사실확인서(입원ㆍ격리중, 입원ㆍ격리해제)",
+  "law": "감염병의 예방 및 관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 12. 10.] [보건복지부령 제1216호, 2026. 12. 3., 일부개정]",
+  "hwpFl": "172177857",
+  "pdfFl": "172177859",
+  "queries": [
+   "입원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%85%EC%9B%90"
+ },
+ {
+  "bylSeq": "7724949",
+  "lsiSeq": "194077",
+  "title": "[서식] 입원신청서",
+  "law": "국립소록도병원 운영규칙",
+  "lawMeta": "[시행 2017. 5. 30.] [보건복지부령 제497호, 2017. 5. 30., 타법개정]",
+  "hwpFl": "36257327",
+  "pdfFl": "36257329",
+  "queries": [
+   "입원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%85%EC%9B%90"
+ },
+ {
+  "bylSeq": "18195945",
+  "lsiSeq": "287177",
+  "title": "[별표 4] 입원적합성심사위원회 설치기관 및 관할 지역(제21조제2항 관련)",
+  "law": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행령",
+  "lawMeta": "[시행 2026. 7. 1.] [대통령령 제36423호, 2026. 6. 23., 타법개정]",
+  "hwpFl": "165011031",
+  "pdfFl": "165011033",
+  "queries": [
+   "입원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%85%EC%9B%90"
+ },
+ {
+  "bylSeq": "15123405",
+  "lsiSeq": "246359",
+  "title": "[서식 2] 입원통지서",
+  "law": "보호소년 등의 처우에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2022. 12. 19.] [법무부령 제1039호, 2022. 12. 19., 타법개정]",
+  "hwpFl": "122494185",
+  "pdfFl": "122494187",
+  "queries": [
+   "입원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%85%EC%9B%90"
+ },
+ {
+  "bylSeq": "18498123",
+  "lsiSeq": "290883",
+  "title": "[서식 7의2] (임시)퇴원심사 신청서",
+  "law": "보호관찰 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1132호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169895313",
+  "pdfFl": "169895315",
+  "queries": [
+   "퇴원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%87%B4%EC%9B%90"
+ },
+ {
+  "bylSeq": "18498169",
+  "lsiSeq": "290883",
+  "title": "[서식 27] 가석방 취소, 임시퇴원 취소 신청",
+  "law": "보호관찰 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1132호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169895469",
+  "pdfFl": "169895471",
+  "queries": [
+   "퇴원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%87%B4%EC%9B%90"
+ },
+ {
+  "bylSeq": "18526355",
+  "lsiSeq": "290921",
+  "title": "[서식 101] 감정피의자 퇴원 의뢰",
+  "law": "군검찰 사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [국방부령 제1225호, 2026. 10. 2., 일부개정]",
+  "hwpFl": "170149875",
+  "pdfFl": "170149877",
+  "queries": [
+   "퇴원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%87%B4%EC%9B%90"
+ },
+ {
+  "bylSeq": "15123461",
+  "lsiSeq": "246359",
+  "title": "[서식 28] 임시퇴원증",
+  "law": "보호소년 등의 처우에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2022. 12. 19.] [법무부령 제1039호, 2022. 12. 19., 타법개정]",
+  "hwpFl": "122494357",
+  "pdfFl": "122494359",
+  "queries": [
+   "퇴원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%87%B4%EC%9B%90"
+ },
+ {
+  "bylSeq": "18105095",
+  "lsiSeq": "285743",
+  "title": "[서식 22] 퇴원등 또는 처우개선 심사 결과 통지서",
+  "law": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 4. 23.] [보건복지부령 제1172호, 2026. 4. 23., 일부개정]",
+  "hwpFl": "163696821",
+  "pdfFl": "163696823",
+  "queries": [
+   "퇴원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%87%B4%EC%9B%90"
+ },
+ {
+  "bylSeq": "18105093",
+  "lsiSeq": "285743",
+  "title": "[서식 21] 퇴원등 또는 처우개선 심사청구서",
+  "law": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 4. 23.] [보건복지부령 제1172호, 2026. 4. 23., 일부개정]",
+  "hwpFl": "163696815",
+  "pdfFl": "163696817",
+  "queries": [
+   "퇴원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%87%B4%EC%9B%90"
+ },
+ {
+  "bylSeq": "18105089",
+  "lsiSeq": "285743",
+  "title": "[서식 20] 퇴원등 사실 통보서",
+  "law": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 4. 23.] [보건복지부령 제1172호, 2026. 4. 23., 일부개정]",
+  "hwpFl": "163696803",
+  "pdfFl": "163696805",
+  "queries": [
+   "퇴원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%87%B4%EC%9B%90"
+ },
+ {
+  "bylSeq": "18105091",
+  "lsiSeq": "285743",
+  "title": "[서식 20의2] 퇴원등의 사실 통보 여부 심사 청구서",
+  "law": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 4. 23.] [보건복지부령 제1172호, 2026. 4. 23., 일부개정]",
+  "hwpFl": "163696809",
+  "pdfFl": "163696811",
+  "queries": [
+   "퇴원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%87%B4%EC%9B%90"
+ },
+ {
+  "bylSeq": "15123459",
+  "lsiSeq": "246359",
+  "title": "[서식 27] 퇴원증",
+  "law": "보호소년 등의 처우에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2022. 12. 19.] [법무부령 제1039호, 2022. 12. 19., 타법개정]",
+  "hwpFl": "122494351",
+  "pdfFl": "122494353",
+  "queries": [
+   "퇴원"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%ED%87%B4%EC%9B%90"
+ },
+ {
+  "bylSeq": "6469620",
+  "lsiSeq": "184656",
+  "title": "[서식 3] (등본 발급, 열람)청구서",
+  "law": "광업등록령 시행규칙",
+  "lawMeta": "[시행 2016. 7. 7.] [산업통상자원부령 제196호, 2016. 7. 7., 일부개정]",
+  "hwpFl": "25199275",
+  "pdfFl": "25199358",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "6981822",
+  "lsiSeq": "194802",
+  "title": "[서식 50] (등본, 초본)의 (열람, 복사)신청서",
+  "law": "식물신품종 보호법 시행규칙",
+  "lawMeta": "[시행 2017. 7. 12.] [농림축산식품부령 제277호, 2017. 7. 12., 타법개정]",
+  "hwpFl": "30432634",
+  "pdfFl": "30432635",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18290571",
+  "lsiSeq": "288089",
+  "title": "[서식 44] (열람)ㆍ(사본교부) 신청서",
+  "law": "정치자금사무관리 규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [중앙선거관리위원회규칙 제662호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "167006445",
+  "pdfFl": "167006447",
+  "queries": [
+   "열람",
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "17047847",
+  "lsiSeq": "270275",
+  "title": "[서식 3] 감정서 등(열람, 복사)신청서",
+  "law": "의료사고 피해구제 및 의료분쟁 조정 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 5. 1.] [보건복지부령 제1102호, 2025. 3. 21., 일부개정]",
+  "hwpFl": "150098045",
+  "pdfFl": "150098047",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "15863659",
+  "lsiSeq": "255265",
+  "title": "[서식 6] 개인영상정보 (존재확인, 열람, 삭제) 통지서",
+  "law": "헌법재판소 개인정보 보호 규칙",
+  "lawMeta": "[시행 2023. 10. 5.] [헌법재판소규칙 제461호, 2023. 10. 5., 일부개정]",
+  "hwpFl": "133565899",
+  "pdfFl": "133565901",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "15863657",
+  "lsiSeq": "255265",
+  "title": "[서식 5] 개인영상정보(존재확인, 열람, 삭제) 요구서",
+  "law": "헌법재판소 개인정보 보호 규칙",
+  "lawMeta": "[시행 2023. 10. 5.] [헌법재판소규칙 제461호, 2023. 10. 5., 일부개정]",
+  "hwpFl": "133565893",
+  "pdfFl": "133565895",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "15863653",
+  "lsiSeq": "255265",
+  "title": "[서식 3] 개인정보 열람 통지서",
+  "law": "헌법재판소 개인정보 보호 규칙",
+  "lawMeta": "[시행 2023. 10. 5.] [헌법재판소규칙 제461호, 2023. 10. 5., 일부개정]",
+  "hwpFl": "133565881",
+  "pdfFl": "133565883",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "15863651",
+  "lsiSeq": "255265",
+  "title": "[서식 2] 개인정보(열람, 정정ㆍ삭제, 처리정지) 요구서",
+  "law": "헌법재판소 개인정보 보호 규칙",
+  "lawMeta": "[시행 2023. 10. 5.] [헌법재판소규칙 제461호, 2023. 10. 5., 일부개정]",
+  "hwpFl": "133565875",
+  "pdfFl": "133565877",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18591869",
+  "lsiSeq": "291857",
+  "title": "[서식 16의2] 건설기계등록원부[등본, 초본(발급, 열람)]신청서",
+  "law": "건설기계관리법 시행규칙",
+  "lawMeta": "[시행 2026. 11. 9.] [국토교통부령 제1636호, 2026. 11. 9., 일부개정]",
+  "hwpFl": "171342775",
+  "pdfFl": "171342777",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "10012281",
+  "lsiSeq": "221041",
+  "title": "[별표] 계약이전과 관련된 자료의 보관ㆍ관리 및 열람에 필요한 기준과 절차(제10조 관련)",
+  "law": "수산업협동조합의 부실예방 및 구조개선에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2020. 8. 19.] [해양수산부령 제424호, 2020. 8. 19., 제정]",
+  "hwpFl": "74510543",
+  "pdfFl": "74510547",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "12240513",
+  "lsiSeq": "228367",
+  "title": "[별표 2] 계약이전과 관련된 자료의 보관ㆍ관리 및 열람에 필요한 기준과 절차(제6조 관련)",
+  "law": "산림조합의 구조개선에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2021. 1. 1.] [농림수산식품부령 제466호, 2020. 12. 31., 일부개정]",
+  "hwpFl": "92645503",
+  "pdfFl": "92645507",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18543579",
+  "lsiSeq": "291031",
+  "title": "[서식 179] 고소인등의 이의신청 목적 수사 관계 기록 열람ㆍ등사 신청서",
+  "law": "중대범죄수사청 사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [행정안전부령 제651호, 2026. 10. 2., 제정]",
+  "hwpFl": "170343659",
+  "pdfFl": "170343661",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "16821647",
+  "lsiSeq": "267499",
+  "title": "[서식 7] 국내거소신고 사실증명 발급ㆍ열람 신청서",
+  "law": "재외동포의 출입국과 법적 지위에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 2. 1.] [법무부령 제1087호, 2024. 12. 24., 일부개정]",
+  "hwpFl": "146517937",
+  "pdfFl": "146517939",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18585965",
+  "lsiSeq": "291895",
+  "title": "[서식 21] 기록 열람 신청서",
+  "law": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 11. 12.] [보건복지부령 제1208호, 2026. 11. 10., 일부개정]",
+  "hwpFl": "171275851",
+  "pdfFl": "171275853",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18542523",
+  "lsiSeq": "291021",
+  "title": "[서식 6의5] 기록 열람ㆍ등사 동의 여부 확인 안내",
+  "law": "공소청보존사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1157호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "170327583",
+  "pdfFl": "170327585",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18496325",
+  "lsiSeq": "290913",
+  "title": "[서식 13] 기록 열람ㆍ복사 동의 여부 확인 안내",
+  "law": "군검찰 보존사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [국방부령 제1229호, 2026. 10. 2., 타법개정]",
+  "hwpFl": "169884943",
+  "pdfFl": "169884945",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18499765",
+  "lsiSeq": "290567",
+  "title": "[서식 31] 긴급 수신자료 열람ㆍ조회 대장",
+  "law": "전자장치 부착 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1135호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169904165",
+  "pdfFl": "169904167",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18499755",
+  "lsiSeq": "290567",
+  "title": "[서식 26] 긴급 수신자료 열람ㆍ조회 요청서",
+  "law": "전자장치 부착 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1135호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169904135",
+  "pdfFl": "169904137",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "17650621",
+  "lsiSeq": "278895",
+  "title": "[서식 3] 댐사용권등록부열람청구서",
+  "law": "댐사용권등록령 시행규칙",
+  "lawMeta": "[시행 2025. 10. 1.] [기후에너지환경부령 제1호, 2025. 10. 1., 타법개정]",
+  "hwpFl": "156736887",
+  "pdfFl": "156736889",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "15730079",
+  "lsiSeq": "252615",
+  "title": "[서식 3] 동력수상레저기구 등록원부(열람, 발급)신청서",
+  "law": "수상레저기구의 등록 및 검사에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2023. 7. 6.] [해양수산부령 제612호, 2023. 7. 6., 제정]",
+  "hwpFl": "131450023",
+  "pdfFl": "131450025",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18570483",
+  "lsiSeq": "291525",
+  "title": "[서식 24의2] 등록부(열람, 사본발급)신청서",
+  "law": "저작권법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 29.] [문화체육관광부령 제651호, 2026. 10. 29., 일부개정]",
+  "hwpFl": "170966173",
+  "pdfFl": "170966175",
+  "queries": [
+   "열람",
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "17831581",
+  "lsiSeq": "280329",
+  "title": "[서식 12] 등록사항 (열람, 복사) 허가신청서",
+  "law": "공직자윤리법의 시행에 관한 헌법재판소 규칙",
+  "lawMeta": "[시행 2025. 12. 15.] [헌법재판소규칙 제485호, 2025. 12. 15., 일부개정]",
+  "hwpFl": "159223649",
+  "pdfFl": "159223651",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18570951",
+  "lsiSeq": "291531",
+  "title": "[서식 27] 등록사항 열람·복사 기록부",
+  "law": "공직자윤리법의 시행에 관한 대법원규칙",
+  "lawMeta": "[시행 2026. 11. 3.] [대법원규칙 제3300호, 2026. 11. 3., 일부개정]",
+  "hwpFl": "170972649",
+  "pdfFl": "170972651",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18413655",
+  "lsiSeq": "283565",
+  "title": "[서식 13] 등록사항 열람ㆍ복사 기록부",
+  "law": "공직자윤리법의 시행에 관한 중앙선거관리위원회 규칙",
+  "lawMeta": "[시행 2026. 2. 20.] [중앙선거관리위원회규칙 제648호, 2026. 2. 20., 일부개정]",
+  "hwpFl": "168574429",
+  "pdfFl": "168574431",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "17831583",
+  "lsiSeq": "280329",
+  "title": "[서식 13] 등록사항 열람ㆍ복사기록부",
+  "law": "공직자윤리법의 시행에 관한 헌법재판소 규칙",
+  "lawMeta": "[시행 2025. 12. 15.] [헌법재판소규칙 제485호, 2025. 12. 15., 일부개정]",
+  "hwpFl": "159223659",
+  "pdfFl": "159223661",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18247443",
+  "lsiSeq": "287733",
+  "title": "[서식 12] 등록사항(열람, 복사)허가신청서",
+  "law": "공직자윤리법 시행규칙",
+  "lawMeta": "[시행 2026. 6. 30.] [총리령 제2125호, 2026. 6. 30., 일부개정]",
+  "hwpFl": "166351545",
+  "pdfFl": "166351547",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18570949",
+  "lsiSeq": "291531",
+  "title": "[서식 26] 등록사항(열람·복사) 허가 신청서",
+  "law": "공직자윤리법의 시행에 관한 대법원규칙",
+  "lawMeta": "[시행 2026. 11. 3.] [대법원규칙 제3300호, 2026. 11. 3., 일부개정]",
+  "hwpFl": "170972639",
+  "pdfFl": "170972641",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18413653",
+  "lsiSeq": "283565",
+  "title": "[서식 12] 등록사항(열람ㆍ복사) 허가 신청서",
+  "law": "공직자윤리법의 시행에 관한 중앙선거관리위원회 규칙",
+  "lawMeta": "[시행 2026. 2. 20.] [중앙선거관리위원회규칙 제648호, 2026. 2. 20., 일부개정]",
+  "hwpFl": "168574421",
+  "pdfFl": "168574423",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18247445",
+  "lsiSeq": "287733",
+  "title": "[서식 13] 등록사항열람·복사기록부",
+  "law": "공직자윤리법 시행규칙",
+  "lawMeta": "[시행 2026. 6. 30.] [총리령 제2125호, 2026. 6. 30., 일부개정]",
+  "hwpFl": "166351555",
+  "pdfFl": "166351557",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "14654339",
+  "lsiSeq": "243859",
+  "title": "[서식 19] 문서(열람, 복사)신청서",
+  "law": "행정절차법 시행규칙",
+  "lawMeta": "[시행 2022. 7. 12.] [행정안전부령 제343호, 2022. 7. 11., 일부개정]",
+  "hwpFl": "116887929",
+  "pdfFl": "116887931",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "14654341",
+  "lsiSeq": "243859",
+  "title": "[서식 20] 문서열람ㆍ복사결정(거부)통지서",
+  "law": "행정절차법 시행규칙",
+  "lawMeta": "[시행 2022. 7. 12.] [행정안전부령 제343호, 2022. 7. 11., 일부개정]",
+  "hwpFl": "116887935",
+  "pdfFl": "116887937",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18680561",
+  "lsiSeq": "292603",
+  "title": "[서식 110] 방사선환경영향평가서 초안열람부",
+  "law": "원자력안전법 시행규칙",
+  "lawMeta": "[시행 2026. 12. 8.] [총리령 제2178호, 2026. 12. 8., 타법개정]",
+  "hwpFl": "172348405",
+  "pdfFl": "172348407",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18024245",
+  "lsiSeq": "284983",
+  "title": "[서식 83] 배분 관련 서류의 열람ㆍ복사 신청서",
+  "law": "국세징수법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 1.] [재정경제부령 제19호, 2026. 3. 20., 일부개정]",
+  "hwpFl": "162512635",
+  "pdfFl": "162512637",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18502677",
+  "lsiSeq": "291009",
+  "title": "[서식 87] 배분 관련 서류의 열람ㆍ복사 신청서",
+  "law": "지방세징수법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [행정안전부령 제648호, 2026. 10. 2., 타법개정]",
+  "hwpFl": "169922979",
+  "pdfFl": "169922981",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18501161",
+  "lsiSeq": "290987",
+  "title": "[서식 9] 범죄신고자 등 신원관리카드 열람허가신청서",
+  "law": "특정범죄신고자 등 보호법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1167호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169916721",
+  "pdfFl": "169916723",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18501167",
+  "lsiSeq": "290987",
+  "title": "[서식 12] 범죄신고자 등 신원관리카드(열람신청, 면담신청)거부처분에 대한 이의신청서",
+  "law": "특정범죄신고자 등 보호법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1167호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169916739",
+  "pdfFl": "169916741",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18676543",
+  "lsiSeq": "292555",
+  "title": "[서식 23] 보관 공작물등 열람부",
+  "law": "도로교통법 시행규칙",
+  "lawMeta": "[시행 2026. 12. 3.] [행정안전부령 제658호, 2026. 12. 3., 일부개정]",
+  "hwpFl": "172314313",
+  "pdfFl": "172314315",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "17646941",
+  "lsiSeq": "278937",
+  "title": "[서식 7] 보상계획 열람부",
+  "law": "송ㆍ변전설비 주변지역의 보상 및 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 10. 1.] [기후에너지환경부령 제1호, 2025. 10. 1., 타법개정]",
+  "hwpFl": "156717305",
+  "pdfFl": "156717307",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18471451",
+  "lsiSeq": "266797",
+  "title": "[서식 11] 본인서명사실확인서 및 전자본인서명확인서 발급자료 열람대장",
+  "law": "본인서명사실 확인 등에 관한 법률 시행령",
+  "lawMeta": "[시행 2024. 12. 27.] [대통령령 제35038호, 2024. 12. 3., 타법개정]",
+  "hwpFl": "169358955",
+  "pdfFl": "169358957",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18496321",
+  "lsiSeq": "290913",
+  "title": "[서식 11] 불기소사건기록등(수사 중 사건)(열람, 복사)불허가(제한) 통지",
+  "law": "군검찰 보존사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [국방부령 제1229호, 2026. 10. 2., 타법개정]",
+  "hwpFl": "169884931",
+  "pdfFl": "169884933",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18535983",
+  "lsiSeq": "289825",
+  "title": "[서식 14] 비공개기록물 제한적 열람신청서, 비공개기록물 열람 재심의 요청서",
+  "law": "공공기록물 관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 9. 11.] [행정안전부령 제642호, 2026. 9. 11., 일부개정]",
+  "hwpFl": "170269177",
+  "pdfFl": "170269179",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "14954597",
+  "lsiSeq": "245095",
+  "title": "[서식 24] 비밀열람기록전",
+  "law": "비밀보호규칙",
+  "lawMeta": "[시행 2022. 10. 27.] [대법원규칙 제3074호, 2022. 10. 27., 일부개정]",
+  "hwpFl": "120462567",
+  "pdfFl": "120462569",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "17176427",
+  "lsiSeq": "270915",
+  "title": "[서식 21] 비밀열람기록전",
+  "law": "선거관리위원회 보안업무규칙",
+  "lawMeta": "[시행 2025. 4. 25.] [중앙선거관리위원회규칙 제627호, 2025. 4. 25., 제정]",
+  "hwpFl": "151293003",
+  "pdfFl": "151293005",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "17830587",
+  "lsiSeq": "280327",
+  "title": "[서식 12] 비밀열람기록전",
+  "law": "헌법재판소 비밀관리업무 규칙",
+  "lawMeta": "[시행 2026. 1. 1.] [헌법재판소규칙 제487호, 2025. 12. 15., 타법개정]",
+  "hwpFl": "159183417",
+  "pdfFl": "159183419",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18542429",
+  "lsiSeq": "291021",
+  "title": "[서식 5] 사건기록 (열람, 등사) 신청서",
+  "law": "공소청보존사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1157호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "170327535",
+  "pdfFl": "170327537",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18542435",
+  "lsiSeq": "291021",
+  "title": "[서식 6] 사건기록(열람, 등사) 불허가 통지",
+  "law": "공소청보존사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1157호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "170327559",
+  "pdfFl": "170327561",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18542431",
+  "lsiSeq": "291021",
+  "title": "[서식 5의2] 사건기록(열람, 등사)신청서",
+  "law": "공소청보존사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1157호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "170327543",
+  "pdfFl": "170327545",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18542433",
+  "lsiSeq": "291021",
+  "title": "[서식 5의3] 사건기록(열람, 등사)신청서",
+  "law": "공소청보존사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1157호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "170327551",
+  "pdfFl": "170327553",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18496317",
+  "lsiSeq": "290913",
+  "title": "[서식 9] 사건기록(열람, 복사)신청서",
+  "law": "군검찰 보존사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [국방부령 제1229호, 2026. 10. 2., 타법개정]",
+  "hwpFl": "169884917",
+  "pdfFl": "169884919",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18563901",
+  "lsiSeq": "291289",
+  "title": "[서식 138의2] 사실증명 발급ㆍ열람 신청서 APPLICATION FOR ISSUANCE OF / ACCESS TO CERTIFICATE OF FACT",
+  "law": "출입국관리법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 23.] [법무부령 제1172호, 2026. 10. 23., 일부개정]",
+  "hwpFl": "170814633",
+  "pdfFl": "170814635",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "17747503",
+  "lsiSeq": "278997",
+  "title": "[서식 6] 사업시행계획 열람부",
+  "law": "전원개발촉진법 시행규칙",
+  "lawMeta": "[시행 2025. 10. 1.] [기후에너지환경부령 제1호, 2025. 10. 1., 타법개정]",
+  "hwpFl": "157779179",
+  "pdfFl": "157779181",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18624569",
+  "lsiSeq": "292317",
+  "title": "[서식 6] 선거인명부 열람 및 등재여부 확인기간 등 공고",
+  "law": "공직선거관리규칙",
+  "lawMeta": "[시행 2026. 11. 27.] [중앙선거관리위원회규칙 제672호, 2026. 11. 27., 일부개정]",
+  "hwpFl": "171859667",
+  "pdfFl": "171859669",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "17655015",
+  "lsiSeq": "278941",
+  "title": "[서식 3] 수도시설관리권등록부 열람청구서",
+  "law": "수도시설관리권 등록령 시행규칙",
+  "lawMeta": "[시행 2025. 10. 1.] [기후에너지환경부령 제1호, 2025. 10. 1., 타법개정]",
+  "hwpFl": "156757655",
+  "pdfFl": "156757657",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18543673",
+  "lsiSeq": "291031",
+  "title": "[서식 226] 수사서류 열람ㆍ복사 불허가 등 통지서",
+  "law": "중대범죄수사청 사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [행정안전부령 제651호, 2026. 10. 2., 제정]",
+  "hwpFl": "170343955",
+  "pdfFl": "170343957",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18543671",
+  "lsiSeq": "291031",
+  "title": "[서식 225] 수사서류 열람ㆍ복사 신청서",
+  "law": "중대범죄수사청 사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [행정안전부령 제651호, 2026. 10. 2., 제정]",
+  "hwpFl": "170343947",
+  "pdfFl": "170343949",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18499763",
+  "lsiSeq": "290567",
+  "title": "[서식 30] 수신자료 열람ㆍ조회 대장",
+  "law": "전자장치 부착 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1135호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169904159",
+  "pdfFl": "169904161",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18499767",
+  "lsiSeq": "290567",
+  "title": "[서식 32] 수신자료 열람ㆍ조회 접수 대장",
+  "law": "전자장치 부착 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1135호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169904171",
+  "pdfFl": "169904173",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18499761",
+  "lsiSeq": "290567",
+  "title": "[서식 29] 수신자료 열람ㆍ조회 허가 청구(사후)",
+  "law": "전자장치 부착 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1135호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169904153",
+  "pdfFl": "169904155",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18499757",
+  "lsiSeq": "290567",
+  "title": "[서식 27] 수신자료 열람ㆍ조회 허가 청구(사후)",
+  "law": "전자장치 부착 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1135호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169904141",
+  "pdfFl": "169904143",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18499751",
+  "lsiSeq": "290567",
+  "title": "[서식 24] 수신자료 열람ㆍ조회 허가신청",
+  "law": "전자장치 부착 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1135호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169904123",
+  "pdfFl": "169904125",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18499759",
+  "lsiSeq": "290567",
+  "title": "[서식 28] 수신자료 열람ㆍ조회 허가신청(사후)",
+  "law": "전자장치 부착 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1135호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169904147",
+  "pdfFl": "169904149",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18499749",
+  "lsiSeq": "290567",
+  "title": "[서식 23] 수신자료 열람ㆍ조회 허가청구서",
+  "law": "전자장치 부착 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1135호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169904117",
+  "pdfFl": "169904119",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18499753",
+  "lsiSeq": "290567",
+  "title": "[서식 25] 수신자료 열람ㆍ조회 허가청구서",
+  "law": "전자장치 부착 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1135호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169904129",
+  "pdfFl": "169904131",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "6072027",
+  "lsiSeq": "175133",
+  "title": "[서식 3] 신상카드 열람신청서",
+  "law": "실종아동등의 보호 및 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2015. 9. 22.] [보건복지부령 제354호, 2015. 9. 22., 일부개정]",
+  "hwpFl": "21734500",
+  "pdfFl": "",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18479429",
+  "lsiSeq": "288723",
+  "title": "[서식 125] 심리조서 열람 신청서",
+  "law": "고용보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 18.] [고용노동부령 제479호, 2026. 8. 19., 일부개정]",
+  "hwpFl": "169483061",
+  "pdfFl": "169483063",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "16131783",
+  "lsiSeq": "260125",
+  "title": "[서식 10의2] 심판조서 등의 열람ㆍ복사 신청서",
+  "law": "해양사고의 조사 및 심판에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2024. 1. 26.] [해양수산부령 제652호, 2024. 2. 5., 타법개정]",
+  "hwpFl": "137499749",
+  "pdfFl": "137499751",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "17669087",
+  "lsiSeq": "279081",
+  "title": "[서식 10] 열람(복사, 교부, 재교부)신청서",
+  "law": "반도체집적회로의 배치설계에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 10. 1.] [총리령 제2054호, 2025. 10. 1., 타법개정]",
+  "hwpFl": "156909975",
+  "pdfFl": "156909977",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "17958921",
+  "lsiSeq": "283099",
+  "title": "[서식 4] 열람·복사 신청서",
+  "law": "군인 징계령 시행규칙",
+  "lawMeta": "[시행 2026. 1. 28.] [국방부령 제1203호, 2026. 1. 28., 일부개정]",
+  "hwpFl": "161203559",
+  "pdfFl": "161203561",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18545169",
+  "lsiSeq": "290927",
+  "title": "[서식 222] 열람ㆍ등사 거부 또는 범위제한 통지",
+  "law": "공소청사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1159호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "170373037",
+  "pdfFl": "170373039",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18545505",
+  "lsiSeq": "290927",
+  "title": "[서식 383] 열람ㆍ등사 거부 또는 범위제한 통지",
+  "law": "공소청사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1159호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "170374065",
+  "pdfFl": "170374067",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18542519",
+  "lsiSeq": "291021",
+  "title": "[서식 6의3] 열람ㆍ등사 불허가 또는 사용 목적 제한 등 통지",
+  "law": "공소청보존사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1157호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "170327571",
+  "pdfFl": "170327573",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18545173",
+  "lsiSeq": "290927",
+  "title": "[서식 222의3] 열람ㆍ등사 불허가 또는 사용 목적 제한 등 통지",
+  "law": "공소청사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1159호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "170373053",
+  "pdfFl": "170373055",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18543581",
+  "lsiSeq": "291031",
+  "title": "[서식 180] 열람ㆍ등사 불허가 또는 사용 목적 제한 등 통지서",
+  "law": "중대범죄수사청 사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [행정안전부령 제651호, 2026. 10. 2., 제정]",
+  "hwpFl": "170343669",
+  "pdfFl": "170343671",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18545503",
+  "lsiSeq": "290927",
+  "title": "[서식 382] 열람ㆍ등사 신청서",
+  "law": "공소청사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1159호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "170374059",
+  "pdfFl": "170374061",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18545167",
+  "lsiSeq": "290927",
+  "title": "[서식 221] 열람ㆍ등사 신청서(「형사소송법」 제266조의3제1항제3호 및 제4호), 열람ㆍ등사 신청 내용",
+  "law": "공소청사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1159호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "170373027",
+  "pdfFl": "170373029",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18545165",
+  "lsiSeq": "290927",
+  "title": "[서식 220] 열람ㆍ등사ㆍ서면교부 신청서(「형사소송법」 제266조의3제1항제1호 및 제2호)",
+  "law": "공소청사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1159호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "170373017",
+  "pdfFl": "170373019",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18526525",
+  "lsiSeq": "290921",
+  "title": "[서식 180] 열람ㆍ복사 거부 또는 범위제한 통지서",
+  "law": "군검찰 사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [국방부령 제1225호, 2026. 10. 2., 일부개정]",
+  "hwpFl": "170150395",
+  "pdfFl": "170150397",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "16785063",
+  "lsiSeq": "266929",
+  "title": "[서식 7의2] 열람ㆍ복사 대장",
+  "law": "난민법 시행규칙",
+  "lawMeta": "[시행 2024. 12. 3.] [법무부령 제1084호, 2024. 12. 3., 일부개정]",
+  "hwpFl": "146016315",
+  "pdfFl": "146016317",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18543425",
+  "lsiSeq": "291031",
+  "title": "[서식 102] 열람ㆍ복사 불허가 또는 사용 목적 제한 등 통지서",
+  "law": "중대범죄수사청 사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [행정안전부령 제651호, 2026. 10. 2., 제정]",
+  "hwpFl": "170343167",
+  "pdfFl": "170343169",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "14608715",
+  "lsiSeq": "243585",
+  "title": "[별표 2] 열람ㆍ복사 수수료(녹음물ㆍ녹화물ㆍ속기록 전자파일 등)",
+  "law": "군사법원 재판기록 열람ㆍ복사 규칙",
+  "lawMeta": "[시행 2022. 7. 1.] [대법원규칙 제3056호, 2022. 6. 30., 일부개정]",
+  "hwpFl": "116437327",
+  "pdfFl": "116437329",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "17570347",
+  "lsiSeq": "273607",
+  "title": "[별표 2] 열람ㆍ복사 수수료(녹음물ㆍ녹화물ㆍ속기록 전자파일 등)",
+  "law": "재판기록 열람ㆍ복사 규칙",
+  "lawMeta": "[시행 2025. 10. 10.] [대법원규칙 제3226호, 2025. 9. 1., 일부개정]",
+  "hwpFl": "155901601",
+  "pdfFl": "155901603",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "14290243",
+  "lsiSeq": "241083",
+  "title": "[별표] 열람ㆍ복사 수수료(사진, 슬라이드, 필름, 녹음물 등)",
+  "law": "심판기록 열람ㆍ복사 등에 관한 규칙",
+  "lawMeta": "[시행 2022. 2. 23.] [헌법재판소규칙 제445호, 2022. 2. 23., 전부개정]",
+  "hwpFl": "113325295",
+  "pdfFl": "113325297",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "14608713",
+  "lsiSeq": "243585",
+  "title": "[별표 1] 열람ㆍ복사 수수료(사진ㆍ슬라이드ㆍ필름ㆍ녹음물 등)",
+  "law": "군사법원 재판기록 열람ㆍ복사 규칙",
+  "lawMeta": "[시행 2022. 7. 1.] [대법원규칙 제3056호, 2022. 6. 30., 일부개정]",
+  "hwpFl": "116437319",
+  "pdfFl": "116437321",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "17570345",
+  "lsiSeq": "273607",
+  "title": "[별표 1] 열람ㆍ복사 수수료(사진ㆍ슬라이드ㆍ필름ㆍ녹음물 등)",
+  "law": "재판기록 열람ㆍ복사 규칙",
+  "lawMeta": "[시행 2025. 10. 10.] [대법원규칙 제3226호, 2025. 9. 1., 일부개정]",
+  "hwpFl": "155901595",
+  "pdfFl": "155901597",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18526523",
+  "lsiSeq": "290921",
+  "title": "[서식 179] 열람ㆍ복사 신청서",
+  "law": "군검찰 사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [국방부령 제1225호, 2026. 10. 2., 일부개정]",
+  "hwpFl": "170150387",
+  "pdfFl": "170150389",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "16785061",
+  "lsiSeq": "266929",
+  "title": "[서식 7] 열람ㆍ복사 신청서",
+  "law": "난민법 시행규칙",
+  "lawMeta": "[시행 2024. 12. 3.] [법무부령 제1084호, 2024. 12. 3., 일부개정]",
+  "hwpFl": "146016309",
+  "pdfFl": "146016311",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18526521",
+  "lsiSeq": "290921",
+  "title": "[서식 178] 열람ㆍ복사ㆍ서면 발급 신청서",
+  "law": "군검찰 사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [국방부령 제1225호, 2026. 10. 2., 일부개정]",
+  "hwpFl": "170150379",
+  "pdfFl": "170150381",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "16766457",
+  "lsiSeq": "266817",
+  "title": "[서식 3] 열람거부결정서",
+  "law": "행정조사기본법 시행령",
+  "lawMeta": "[시행 2024. 12. 27.] [대통령령 제35038호, 2024. 12. 3., 타법개정]",
+  "hwpFl": "145818809",
+  "pdfFl": "145818811",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18563985",
+  "lsiSeq": "291507",
+  "title": "[서식] 열람신청서",
+  "law": "선거관리위원회 행정업무 등의 전자적 처리에 관한 규칙",
+  "lawMeta": "[시행 2026. 10. 23.] [중앙선거관리위원회규칙 제670호, 2026. 10. 23., 일부개정]",
+  "hwpFl": "170815749",
+  "pdfFl": "170815751",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18383339",
+  "lsiSeq": "288965",
+  "title": "[서식] 열람신청서",
+  "law": "전자정부법 시행령",
+  "lawMeta": "[시행 2026. 8. 28.] [대통령령 제36605호, 2026. 8. 25., 일부개정]",
+  "hwpFl": "168263671",
+  "pdfFl": "168263673",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18137799",
+  "lsiSeq": "286191",
+  "title": "[서식 29] 열람신청서ㆍ복사신청서ㆍ발급신청서ㆍ재발급신청서ㆍ정정발급신청서",
+  "law": "특허법 시행규칙",
+  "lawMeta": "[시행 2026. 5. 14.] [총리령 제2115호, 2026. 5. 14., 일부개정]",
+  "hwpFl": "164173479",
+  "pdfFl": "164173481",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "16766455",
+  "lsiSeq": "266817",
+  "title": "[서식 2] 열람신청서처리대장",
+  "law": "행정조사기본법 시행령",
+  "lawMeta": "[시행 2024. 12. 27.] [대통령령 제35038호, 2024. 12. 3., 타법개정]",
+  "hwpFl": "145818803",
+  "pdfFl": "145818805",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "16766459",
+  "lsiSeq": "266817",
+  "title": "[서식 4] 열람위임장",
+  "law": "행정조사기본법 시행령",
+  "lawMeta": "[시행 2024. 12. 27.] [대통령령 제35038호, 2024. 12. 3., 타법개정]",
+  "hwpFl": "145818815",
+  "pdfFl": "145818817",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18332765",
+  "lsiSeq": "288419",
+  "title": "[서식 8] 염전원부 열람 및 등본 발급 신청서",
+  "law": "소금산업 진흥법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 27.] [해양수산부령 제810호, 2026. 7. 27., 타법개정]",
+  "hwpFl": "167422597",
+  "pdfFl": "167422599",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18543423",
+  "lsiSeq": "291031",
+  "title": "[서식 101] 영상기록 열람ㆍ복사 신청서",
+  "law": "중대범죄수사청 사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [행정안전부령 제651호, 2026. 10. 2., 제정]",
+  "hwpFl": "170343159",
+  "pdfFl": "170343161",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18685509",
+  "lsiSeq": "292627",
+  "title": "[서식 20의6] 영상정보 (열람, 제공) 동의서",
+  "law": "의료법 시행규칙",
+  "lawMeta": "[시행 2026. 12. 10.] [보건복지부령 제1217호, 2026. 12. 9., 일부개정]",
+  "hwpFl": "172391337",
+  "pdfFl": "172391339",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18685507",
+  "lsiSeq": "292627",
+  "title": "[서식 20의5] 영상정보 (열람, 제공, 보관연장) 요청서",
+  "law": "의료법 시행규칙",
+  "lawMeta": "[시행 2026. 12. 10.] [보건복지부령 제1217호, 2026. 12. 9., 일부개정]",
+  "hwpFl": "172391331",
+  "pdfFl": "172391333",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18624367",
+  "lsiSeq": "292051",
+  "title": "[서식] 외교문서 열람신청서(전직 공무원용)",
+  "law": "외교문서 공개에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 27.] [외교부령 제169호, 2026. 11. 27., 타법개정]",
+  "hwpFl": "171857753",
+  "pdfFl": "171857755",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "16660967",
+  "lsiSeq": "265597",
+  "title": "[서식 15] 유전자검사 결과기록 열람(사본 발급) 신청서",
+  "law": "실종아동등의 발견 및 유전자검사 등에 관한 규칙",
+  "lawMeta": "[시행 2024. 9. 27.] [행정안전부령 제518호, 2024. 9. 27., 일부개정]",
+  "hwpFl": "144445877",
+  "pdfFl": "144445879",
+  "queries": [
+   "열람",
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "17283289",
+  "lsiSeq": "271595",
+  "title": "[서식 53] 유전자검사에 관한(기록 열람, 사본 발급)신청서",
+  "law": "생명윤리 및 안전에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 12. 3.] [보건복지부령 제1115호, 2025. 6. 2., 일부개정]",
+  "hwpFl": "152528831",
+  "pdfFl": "152528833",
+  "queries": [
+   "열람",
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18175403",
+  "lsiSeq": "286693",
+  "title": "[서식 5의2] 이해관계인의 자동차등록원부 초본 발급ㆍ열람 신청서",
+  "law": "자동차등록규칙",
+  "lawMeta": "[시행 2026. 6. 3.] [국토교통부령 제1596호, 2026. 6. 2., 일부개정]",
+  "hwpFl": "164701065",
+  "pdfFl": "164701067",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18175401",
+  "lsiSeq": "286693",
+  "title": "[서식 5] 자동차등록원부 등본(초본) 발급ㆍ열람 신청서",
+  "law": "자동차등록규칙",
+  "lawMeta": "[시행 2026. 6. 3.] [국토교통부령 제1596호, 2026. 6. 2., 일부개정]",
+  "hwpFl": "164701059",
+  "pdfFl": "164701061",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "6981823",
+  "lsiSeq": "194802",
+  "title": "[서식 51] 자료(열람, 복사)신청서",
+  "law": "식물신품종 보호법 시행규칙",
+  "lawMeta": "[시행 2017. 7. 12.] [농림축산식품부령 제277호, 2017. 7. 12., 타법개정]",
+  "hwpFl": "30432638",
+  "pdfFl": "30432639",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18542437",
+  "lsiSeq": "291021",
+  "title": "[서식 6의2] 재판확정기록 (열람, 등사) 불허(제한) 통지",
+  "law": "공소청보존사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1157호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "170327565",
+  "pdfFl": "170327567",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18496319",
+  "lsiSeq": "290913",
+  "title": "[서식 10] 재판확정기록(열람, 복사)불허가(제한) 통지",
+  "law": "군검찰 보존사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [국방부령 제1229호, 2026. 10. 2., 타법개정]",
+  "hwpFl": "169884925",
+  "pdfFl": "169884927",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "17299675",
+  "lsiSeq": "271487",
+  "title": "[별표 2] 전자기록의 열람 등에 따른 수수료",
+  "law": "형사사법절차에서의 전자문서 이용 등에 관한 규칙",
+  "lawMeta": "[시행 2025. 5. 30.] [대법원규칙 제3214호, 2025. 5. 30., 일부개정]",
+  "hwpFl": "152693543",
+  "pdfFl": "152693545",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18570649",
+  "lsiSeq": "291533",
+  "title": "[별표 1] 전자기록의 열람 등에 따른 수수료",
+  "law": "민사소송 등에서의 전자문서 이용 등에 관한 규칙",
+  "lawMeta": "[시행 2026. 11. 3.] [대법원규칙 제3289호, 2026. 11. 3., 일부개정]",
+  "hwpFl": "170970179",
+  "pdfFl": "170970181",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18471047",
+  "lsiSeq": "289773",
+  "title": "[서식 4] 정보 열람 및 제공 신청서",
+  "law": "자동차손해배상 보장법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 10.] [국토교통부령 제1622호, 2026. 9. 10., 일부개정]",
+  "hwpFl": "169326225",
+  "pdfFl": "169326227",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18551765",
+  "lsiSeq": "291187",
+  "title": "[서식 25] 정보 제공ㆍ열람 명령 신청 결과 통보",
+  "law": "가습기살균제 피해구제 및 지원을 위한 특별법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 8.] [기후에너지환경부령 제61호, 2026. 10. 8., 전부개정]",
+  "hwpFl": "170456215",
+  "pdfFl": "170456217",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18279259",
+  "lsiSeq": "287893",
+  "title": "[서식 32] 정보 제공ㆍ열람 명령 신청결과 통지",
+  "law": "생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [기후에너지환경부령 제48호, 2026. 7. 1., 일부개정]",
+  "hwpFl": "166787015",
+  "pdfFl": "166787017",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18134139",
+  "lsiSeq": "286039",
+  "title": "[서식 3] 정보 제공ㆍ열람 명령 신청서",
+  "law": "환경오염피해 배상책임 및 구제에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 5. 12.] [기후에너지환경부령 제40호, 2026. 5. 12., 일부개정]",
+  "hwpFl": "164111837",
+  "pdfFl": "164111839",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18551763",
+  "lsiSeq": "291187",
+  "title": "[서식 24] 정보 제공ㆍ열람 명령 신청서",
+  "law": "가습기살균제 피해구제 및 지원을 위한 특별법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 8.] [기후에너지환경부령 제61호, 2026. 10. 8., 전부개정]",
+  "hwpFl": "170456209",
+  "pdfFl": "170456211",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18551767",
+  "lsiSeq": "291187",
+  "title": "[서식 26] 정보 제공ㆍ열람 명령 이행 결과 보고서",
+  "law": "가습기살균제 피해구제 및 지원을 위한 특별법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 8.] [기후에너지환경부령 제61호, 2026. 10. 8., 전부개정]",
+  "hwpFl": "170456221",
+  "pdfFl": "170456223",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18279263",
+  "lsiSeq": "287893",
+  "title": "[서식 34] 정보 제공ㆍ열람 명령 처리대장",
+  "law": "생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [기후에너지환경부령 제48호, 2026. 7. 1., 일부개정]",
+  "hwpFl": "166787027",
+  "pdfFl": "166787029",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18134145",
+  "lsiSeq": "286039",
+  "title": "[서식 6] 정보 제공ㆍ열람 명령 처리대장",
+  "law": "환경오염피해 배상책임 및 구제에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 5. 12.] [기후에너지환경부령 제40호, 2026. 5. 12., 일부개정]",
+  "hwpFl": "164111855",
+  "pdfFl": "164111857",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18279257",
+  "lsiSeq": "287893",
+  "title": "[서식 31] 정보 제공ㆍ열람 명령신청서",
+  "law": "생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [기후에너지환경부령 제48호, 2026. 7. 1., 일부개정]",
+  "hwpFl": "166787009",
+  "pdfFl": "166787011",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18551759",
+  "lsiSeq": "291187",
+  "title": "[서식 22] 정보 제공ㆍ열람 청구서",
+  "law": "가습기살균제 피해구제 및 지원을 위한 특별법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 8.] [기후에너지환경부령 제61호, 2026. 10. 8., 전부개정]",
+  "hwpFl": "170456197",
+  "pdfFl": "170456199",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18134135",
+  "lsiSeq": "286039",
+  "title": "[서식 1] 정보 제공ㆍ열람 청구서",
+  "law": "환경오염피해 배상책임 및 구제에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 5. 12.] [기후에너지환경부령 제40호, 2026. 5. 12., 일부개정]",
+  "hwpFl": "164111825",
+  "pdfFl": "164111827",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18279253",
+  "lsiSeq": "287893",
+  "title": "[서식 29] 정보 제공ㆍ열람청구서",
+  "law": "생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [기후에너지환경부령 제48호, 2026. 7. 1., 일부개정]",
+  "hwpFl": "166786997",
+  "pdfFl": "166786999",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18279261",
+  "lsiSeq": "287893",
+  "title": "[서식 33] 정보(제공, 열람) 명령",
+  "law": "생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [기후에너지환경부령 제48호, 2026. 7. 1., 일부개정]",
+  "hwpFl": "166787021",
+  "pdfFl": "166787023",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18134143",
+  "lsiSeq": "286039",
+  "title": "[서식 5] 정보(제공, 열람)명령서",
+  "law": "환경오염피해 배상책임 및 구제에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 5. 12.] [기후에너지환경부령 제40호, 2026. 5. 12., 일부개정]",
+  "hwpFl": "164111849",
+  "pdfFl": "164111851",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "17849605",
+  "lsiSeq": "282067",
+  "title": "[서식 10] 제대혈 위탁 및 이식 등에 관한(기록 열람, 사본 교부)신청서",
+  "law": "제대혈 관리 및 연구에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 12. 26.] [보건복지부령 제1142호, 2025. 12. 26., 일부개정]",
+  "hwpFl": "159548681",
+  "pdfFl": "159548683",
+  "queries": [
+   "열람",
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "18168653",
+  "lsiSeq": "286473",
+  "title": "[서식 1] 제품 안전성조사 결과 열람 신청서",
+  "law": "제품안전기본법 시행령",
+  "lawMeta": "[시행 2026. 6. 3.] [대통령령 제36370호, 2026. 6. 2., 일부개정]",
+  "hwpFl": "164531943",
+  "pdfFl": "164531945",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "16766453",
+  "lsiSeq": "266817",
+  "title": "[서식 1] 조사대상선정기준열람신청서",
+  "law": "행정조사기본법 시행령",
+  "lawMeta": "[시행 2024. 12. 27.] [대통령령 제35038호, 2024. 12. 3., 타법개정]",
+  "hwpFl": "145818797",
+  "pdfFl": "145818799",
+  "queries": [
+   "열람"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%97%B4%EB%9E%8C"
+ },
+ {
+  "bylSeq": "15730081",
+  "lsiSeq": "252615",
+  "title": "[서식 4] 동력수상레저기구 등록원부(갑구, 을구) 사본",
+  "law": "수상레저기구의 등록 및 검사에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2023. 7. 6.] [해양수산부령 제612호, 2023. 7. 6., 제정]",
+  "hwpFl": "131450029",
+  "pdfFl": "131450031",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "18492185",
+  "lsiSeq": "290855",
+  "title": "[서식 26] 민사본안사건 지휘감독부",
+  "law": "국가를 당사자로 하는 소송에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1128호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169826615",
+  "pdfFl": "169826617",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "18492127",
+  "lsiSeq": "290855",
+  "title": "[서식 1] 민사본안사건기록",
+  "law": "국가를 당사자로 하는 소송에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1128호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169826439",
+  "pdfFl": "169826441",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "18492231",
+  "lsiSeq": "290855",
+  "title": "[서식 43] 민사본안사건처리현황",
+  "law": "국가를 당사자로 하는 소송에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1128호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169826761",
+  "pdfFl": "169826763",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "17215527",
+  "lsiSeq": "271101",
+  "title": "[서식 4] 사본 발급신청서",
+  "law": "농업기계화 촉진법 시행규칙",
+  "lawMeta": "[시행 2025. 5. 7.] [농림축산식품부령 제717호, 2025. 5. 7., 일부개정]",
+  "hwpFl": "151594757",
+  "pdfFl": "151594759",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "18526321",
+  "lsiSeq": "290921",
+  "title": "[서식 85] 속기록ㆍ녹음물ㆍ영상녹화물 사본 청구",
+  "law": "군검찰 사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [국방부령 제1225호, 2026. 10. 2., 일부개정]",
+  "hwpFl": "170149773",
+  "pdfFl": "170149775",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "18544877",
+  "lsiSeq": "290927",
+  "title": "[서식 109] 속기록ㆍ녹음물ㆍ영상녹화물 사본 청구",
+  "law": "공소청사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1159호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "170372143",
+  "pdfFl": "170372145",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "18545227",
+  "lsiSeq": "290927",
+  "title": "[서식 248] 속기록ㆍ녹음테이프ㆍ비디오테이프 사본교부청구",
+  "law": "공소청사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1159호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "170373215",
+  "pdfFl": "170373217",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "18545479",
+  "lsiSeq": "290927",
+  "title": "[서식 370] 영상녹화물 사본청구",
+  "law": "공소청사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [법무부령 제1159호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "170373975",
+  "pdfFl": "170373977",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "18554871",
+  "lsiSeq": "290929",
+  "title": "[서식 36의2] 영장 사본 교부 확인서",
+  "law": "경찰수사규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [행정안전부령 제649호, 2026. 10. 2., 일부개정]",
+  "hwpFl": "170541563",
+  "pdfFl": "170541565",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "18531399",
+  "lsiSeq": "290949",
+  "title": "[서식 47의7] 영장 사본 교부 확인서",
+  "law": "해양경찰수사규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [해양수산부령 제828호, 2026. 10. 2., 일부개정]",
+  "hwpFl": "170219799",
+  "pdfFl": "170219801",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "18543321",
+  "lsiSeq": "291031",
+  "title": "[서식 50] 영장 사본 교부 확인서",
+  "law": "중대범죄수사청 사건사무규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [행정안전부령 제651호, 2026. 10. 2., 제정]",
+  "hwpFl": "170342853",
+  "pdfFl": "170342855",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "18132523",
+  "lsiSeq": "264881",
+  "title": "[서식 25] 원본스탬프 및 사본스탬프",
+  "law": "위생용품 관리법 시행규칙",
+  "lawMeta": "[시행 2026. 8. 13.] [총리령 제1978호, 2024. 8. 12., 일부개정]",
+  "hwpFl": "164073867",
+  "pdfFl": "164073869",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "18015545",
+  "lsiSeq": "282377",
+  "title": "[서식 8] 측량성과 등의 사본발급신청서",
+  "law": "공간정보의 구축 및 관리 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 1. 2.] [국토교통부령 제1553호, 2025. 12. 30., 타법개정]",
+  "hwpFl": "162455467",
+  "pdfFl": "162455469",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "12454939",
+  "lsiSeq": "229631",
+  "title": "[서식 37] 해양정보 사본 발급 신청서",
+  "law": "해양조사와 해양정보 활용에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2021. 2. 19.] [해양수산부령 제466호, 2021. 2. 19., 제정]",
+  "hwpFl": "96139549",
+  "pdfFl": "96139551",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "12454883",
+  "lsiSeq": "229631",
+  "title": "[서식 9] 해양정보 사본의 적합성 심사 결과서",
+  "law": "해양조사와 해양정보 활용에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2021. 2. 19.] [해양수산부령 제466호, 2021. 2. 19., 제정]",
+  "hwpFl": "96139357",
+  "pdfFl": "96139359",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "12454881",
+  "lsiSeq": "229631",
+  "title": "[서식 8] 해양정보 사본의 적합성 심사 수수료 명세서",
+  "law": "해양조사와 해양정보 활용에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2021. 2. 19.] [해양수산부령 제466호, 2021. 2. 19., 제정]",
+  "hwpFl": "96139351",
+  "pdfFl": "96139353",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "12454863",
+  "lsiSeq": "229631",
+  "title": "[별표 8] 해양정보 사본의 적합성 심사 수수료의 산정방법(제43조제1항 관련)",
+  "law": "해양조사와 해양정보 활용에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2021. 2. 19.] [해양수산부령 제466호, 2021. 2. 19., 제정]",
+  "hwpFl": "96139297",
+  "pdfFl": "96139299",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "12454879",
+  "lsiSeq": "229631",
+  "title": "[서식 7] 해양정보 사본의 적합성 심사 신청서",
+  "law": "해양조사와 해양정보 활용에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2021. 2. 19.] [해양수산부령 제466호, 2021. 2. 19., 제정]",
+  "hwpFl": "96139345",
+  "pdfFl": "96139347",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "18685401",
+  "lsiSeq": "292627",
+  "title": "[별표 2의2] 환자의 동의를 받을 수 없는 경우 기록 열람ㆍ사본 발급 요청 시 구비서류(제13조의3제3항 관련)",
+  "law": "의료법 시행규칙",
+  "lawMeta": "[시행 2026. 12. 10.] [보건복지부령 제1217호, 2026. 12. 9., 일부개정]",
+  "hwpFl": "172390951",
+  "pdfFl": "172390953",
+  "queries": [
+   "사본"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%82%AC%EB%B3%B8"
+ },
+ {
+  "bylSeq": "18525565",
+  "lsiSeq": "290915",
+  "title": "[서식 16] 공무상요양 승인 신청서",
+  "law": "군인 재해보상법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [국방부령 제1229호, 2026. 10. 2., 타법개정]",
+  "hwpFl": "170142523",
+  "pdfFl": "170142525",
+  "queries": [
+   "요양신청"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EC%8B%A0%EC%B2%AD"
+ },
+ {
+  "bylSeq": "18525567",
+  "lsiSeq": "290915",
+  "title": "[서식 17] 공무상요양(기간 연장, 추가질병ㆍ부상)승인 신청서",
+  "law": "군인 재해보상법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [국방부령 제1229호, 2026. 10. 2., 타법개정]",
+  "hwpFl": "170142531",
+  "pdfFl": "170142533",
+  "queries": [
+   "요양신청"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EC%8B%A0%EC%B2%AD"
+ },
+ {
+  "bylSeq": "18177029",
+  "lsiSeq": "282119",
+  "title": "[서식 20의3] 요양보호사 자격증 발급ㆍ재발급 신청서",
+  "law": "노인복지법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 29.] [보건복지부령 제1143호, 2025. 12. 29., 일부개정]",
+  "hwpFl": "164709517",
+  "pdfFl": "164709519",
+  "queries": [
+   "요양신청"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EC%8B%A0%EC%B2%AD"
+ },
+ {
+  "bylSeq": "18177043",
+  "lsiSeq": "282119",
+  "title": "[서식 20의10] 요양보호사교육기관 변경지정 신청서",
+  "law": "노인복지법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 29.] [보건복지부령 제1143호, 2025. 12. 29., 일부개정]",
+  "hwpFl": "164709561",
+  "pdfFl": "164709563",
+  "queries": [
+   "요양신청"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EC%8B%A0%EC%B2%AD"
+ },
+ {
+  "bylSeq": "18177039",
+  "lsiSeq": "282119",
+  "title": "[서식 20의8] 요양보호사교육기관 지정신청서",
+  "law": "노인복지법 시행규칙",
+  "lawMeta": "[시행 2025. 12. 29.] [보건복지부령 제1143호, 2025. 12. 29., 일부개정]",
+  "hwpFl": "164709547",
+  "pdfFl": "164709549",
+  "queries": [
+   "요양신청"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EC%8B%A0%EC%B2%AD"
+ },
+ {
+  "bylSeq": "17647349",
+  "lsiSeq": "278933",
+  "title": "[서식 11] 요양생활수당 지급신청서",
+  "law": "석면피해구제법 시행규칙",
+  "lawMeta": "[시행 2025. 10. 1.] [기후에너지환경부령 제1호, 2025. 10. 1., 타법개정]",
+  "hwpFl": "156719813",
+  "pdfFl": "156719815",
+  "queries": [
+   "요양신청"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EC%8B%A0%EC%B2%AD"
+ },
+ {
+  "bylSeq": "18339763",
+  "lsiSeq": "288515",
+  "title": "[서식 8의6] 요양지원 보조금 지급 신청서",
+  "law": "고엽제후유의증 등 환자지원 및 단체설립에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 7. 30.] [국가보훈부령 제72호, 2026. 7. 30., 일부개정]",
+  "hwpFl": "167548571",
+  "pdfFl": "167548573",
+  "queries": [
+   "요양신청"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EC%8B%A0%EC%B2%AD"
+ },
+ {
+  "bylSeq": "17166843",
+  "lsiSeq": "270859",
+  "title": "[서식 8] 요양지원 보조금 지급 신청서",
+  "law": "독립유공자예우에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 4. 22.] [국가보훈부령 제42호, 2025. 4. 18., 일부개정]",
+  "hwpFl": "151157465",
+  "pdfFl": "151157467",
+  "queries": [
+   "요양신청"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EC%8B%A0%EC%B2%AD"
+ },
+ {
+  "bylSeq": "18339161",
+  "lsiSeq": "288521",
+  "title": "[서식 6의5] 요양지원 보조금 지급 신청서",
+  "law": "참전유공자 예우 및 단체설립에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 7. 30.] [국가보훈부령 제71호, 2026. 7. 30., 일부개정]",
+  "hwpFl": "167545795",
+  "pdfFl": "167545797",
+  "queries": [
+   "요양신청"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EC%8B%A0%EC%B2%AD"
+ },
+ {
+  "bylSeq": "18339715",
+  "lsiSeq": "288367",
+  "title": "[서식 44] 요양지원 보조금 지급 신청서",
+  "law": "특수임무유공자 예우 및 단체설립에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 7. 30.] [국가보훈부령 제74호, 2026. 7. 30., 일부개정]",
+  "hwpFl": "167548235",
+  "pdfFl": "167548237",
+  "queries": [
+   "요양신청"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EC%8B%A0%EC%B2%AD"
+ },
+ {
+  "bylSeq": "18339485",
+  "lsiSeq": "288511",
+  "title": "[서식 35] 요양지원 보조금 지급 신청서",
+  "law": "5ㆍ18민주유공자예우 및 단체설립에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 7. 30.] [국가보훈부령 제73호, 2026. 7. 30., 일부개정]",
+  "hwpFl": "167547317",
+  "pdfFl": "167547319",
+  "queries": [
+   "요양신청"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EC%8B%A0%EC%B2%AD"
+ },
+ {
+  "bylSeq": "17830531",
+  "lsiSeq": "280321",
+  "title": "[서식 53] 요양지원 보조금 지급 신청서",
+  "law": "국가유공자 등 예우 및 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 12. 16.] [국가보훈부령 제63호, 2025. 12. 16., 일부개정]",
+  "hwpFl": "159177439",
+  "pdfFl": "159177441",
+  "queries": [
+   "요양신청"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EC%8B%A0%EC%B2%AD"
+ },
+ {
+  "bylSeq": "18525569",
+  "lsiSeq": "290915",
+  "title": "[서식 18] 재요양 승인 신청서",
+  "law": "군인 재해보상법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [국방부령 제1229호, 2026. 10. 2., 타법개정]",
+  "hwpFl": "170142539",
+  "pdfFl": "170142541",
+  "queries": [
+   "요양신청"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EC%8B%A0%EC%B2%AD"
+ },
+ {
+  "bylSeq": "18482065",
+  "lsiSeq": "290599",
+  "title": "[서식 12] 전문요양기관 인정신청서",
+  "law": "국민건강보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 28.] [보건복지부령 제1202호, 2026. 9. 28., 일부개정]",
+  "hwpFl": "169566397",
+  "pdfFl": "169566399",
+  "queries": [
+   "요양신청"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EC%8B%A0%EC%B2%AD"
+ },
+ {
+  "bylSeq": "18105055",
+  "lsiSeq": "285743",
+  "title": "[서식 5] 정신요양시설 허가신청서",
+  "law": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 4. 23.] [보건복지부령 제1172호, 2026. 4. 23., 일부개정]",
+  "hwpFl": "163696691",
+  "pdfFl": "163696693",
+  "queries": [
+   "요양신청"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9A%94%EC%96%91%EC%8B%A0%EC%B2%AD"
+ },
+ {
+  "bylSeq": "18525573",
+  "lsiSeq": "290915",
+  "title": "[서식 20] (상이연금 수급권 소멸로 인한 퇴역연금, 상이연금 수급권 소멸로 인한 차액, 행방불명 후 생환으로 인한 상이연금 차액, 급여 제한 사유 소멸로 인한 잔여 상이연금)청구서",
+  "law": "군인 재해보상법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [국방부령 제1229호, 2026. 10. 2., 타법개정]",
+  "hwpFl": "170142553",
+  "pdfFl": "170142555",
+  "queries": [
+   "급여청구"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B8%89%EC%97%AC%EC%B2%AD%EA%B5%AC"
+ },
+ {
+  "bylSeq": "17439525",
+  "lsiSeq": "272937",
+  "title": "[서식 1] 공제급여(위로금, 보전비용) 청구서(중간, 최종)",
+  "law": "학교안전사고 예방 및 보상에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2025. 7. 22.] [교육부령 제363호, 2025. 7. 22., 일부개정]",
+  "hwpFl": "154580215",
+  "pdfFl": "154580217",
+  "queries": [
+   "급여청구"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B8%89%EC%97%AC%EC%B2%AD%EA%B5%AC"
+ },
+ {
+  "bylSeq": "17981253",
+  "lsiSeq": "283561",
+  "title": "[서식 19] 미지급 급여 청구서",
+  "law": "국민연금법 시행규칙",
+  "lawMeta": "[시행 2026. 2. 13.] [보건복지부령 제1157호, 2026. 2. 13., 일부개정]",
+  "hwpFl": "161706689",
+  "pdfFl": "161706691",
+  "queries": [
+   "급여청구"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B8%89%EC%97%AC%EC%B2%AD%EA%B5%AC"
+ },
+ {
+  "bylSeq": "18482099",
+  "lsiSeq": "290599",
+  "title": "[서식 21의2] 보조기기 급여 지급청구 위임장",
+  "law": "국민건강보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 28.] [보건복지부령 제1202호, 2026. 9. 28., 일부개정]",
+  "hwpFl": "169566531",
+  "pdfFl": "169566533",
+  "queries": [
+   "급여청구"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B8%89%EC%97%AC%EC%B2%AD%EA%B5%AC"
+ },
+ {
+  "bylSeq": "18482097",
+  "lsiSeq": "290599",
+  "title": "[서식 21] 보조기기 급여 지급청구서",
+  "law": "국민건강보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 28.] [보건복지부령 제1202호, 2026. 9. 28., 일부개정]",
+  "hwpFl": "169566521",
+  "pdfFl": "169566523",
+  "queries": [
+   "급여청구"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B8%89%EC%97%AC%EC%B2%AD%EA%B5%AC"
+ },
+ {
+  "bylSeq": "18284331",
+  "lsiSeq": "288079",
+  "title": "[서식 14의5] 보조기기 급여비 지급 청구서",
+  "law": "의료급여법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 10.] [보건복지부령 제1188호, 2026. 7. 10., 일부개정]",
+  "hwpFl": "166908431",
+  "pdfFl": "166908433",
+  "queries": [
+   "급여청구"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B8%89%EC%97%AC%EC%B2%AD%EA%B5%AC"
+ },
+ {
+  "bylSeq": "18479359",
+  "lsiSeq": "288723",
+  "title": "[서식 95] 상병급여 청구서",
+  "law": "고용보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 18.] [고용노동부령 제479호, 2026. 8. 19., 일부개정]",
+  "hwpFl": "169482823",
+  "pdfFl": "169482825",
+  "queries": [
+   "급여청구"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B8%89%EC%97%AC%EC%B2%AD%EA%B5%AC"
+ },
+ {
+  "bylSeq": "18479361",
+  "lsiSeq": "288723",
+  "title": "[서식 96] 상병급여(출산시) 청구서",
+  "law": "고용보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 18.] [고용노동부령 제479호, 2026. 8. 19., 일부개정]",
+  "hwpFl": "169482829",
+  "pdfFl": "169482831",
+  "queries": [
+   "급여청구"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EA%B8%89%EC%97%AC%EC%B2%AD%EA%B5%AC"
+ },
+ {
+  "bylSeq": "18339227",
+  "lsiSeq": "288509",
+  "title": "[서식 13의3] [(공연장, 공연) 재해대처계획](신고, 변경신고)서",
+  "law": "공연법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 30.] [문화체육관광부령 제644호, 2026. 7. 30., 일부개정]",
+  "hwpFl": "167546281",
+  "pdfFl": "167546283",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18672539",
+  "lsiSeq": "292361",
+  "title": "[별표 19] 건설재해예방전문지도기관의 인력ㆍ시설 및 장비 기준(제61조 관련)",
+  "law": "산업안전보건법 시행령",
+  "lawMeta": "[시행 2026. 12. 8.] [대통령령 제36905호, 2026. 12. 7., 타법개정]",
+  "hwpFl": "172289475",
+  "pdfFl": "172289477",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18672537",
+  "lsiSeq": "292361",
+  "title": "[별표 18] 건설재해예방전문지도기관의 지도 기준(제60조 관련)",
+  "law": "산업안전보건법 시행령",
+  "lawMeta": "[시행 2026. 12. 8.] [대통령령 제36905호, 2026. 12. 7., 타법개정]",
+  "hwpFl": "172289465",
+  "pdfFl": "172289467",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18481323",
+  "lsiSeq": "290363",
+  "title": "[별표 2] 공무상 재해의 구체적인 인정기준(제3조제2항 관련)",
+  "law": "군인 재해보상법 시행령",
+  "lawMeta": "[시행 2026. 10. 2.] [대통령령 제36728호, 2026. 9. 29., 타법개정]",
+  "hwpFl": "169557901",
+  "pdfFl": "169557903",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18151019",
+  "lsiSeq": "286319",
+  "title": "[별표 2] 공무상 재해의 구체적인 인정기준(제5조제2항 관련)",
+  "law": "공무원 재해보상법 시행령",
+  "lawMeta": "[시행 2026. 5. 28.] [대통령령 제36359호, 2026. 5. 26., 일부개정]",
+  "hwpFl": "164376065",
+  "pdfFl": "164376067",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18601763",
+  "lsiSeq": "291825",
+  "title": "[별표 4의2] 공무원재해보상연금위원회 사무국 정원표(제17조제3항 관련)",
+  "law": "인사혁신처와 그 소속기관 직제 시행규칙",
+  "lawMeta": "[시행 2026. 11. 6.] [총리령 제2168호, 2026. 11. 6., 일부개정]",
+  "hwpFl": "171471023",
+  "pdfFl": "171471025",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18337847",
+  "lsiSeq": "288489",
+  "title": "[서식 4의2] 상습가뭄재해지역 관리카드",
+  "law": "자연재해대책법 시행규칙",
+  "lawMeta": "[시행 2026. 8. 30.] [행정안전부령 제633호, 2026. 7. 29., 타법개정]",
+  "hwpFl": "167504245",
+  "pdfFl": "167504247",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18337845",
+  "lsiSeq": "288489",
+  "title": "[서식 4] 상습가뭄재해지역 지정 현황",
+  "law": "자연재해대책법 시행규칙",
+  "lawMeta": "[시행 2026. 8. 30.] [행정안전부령 제633호, 2026. 7. 29., 타법개정]",
+  "hwpFl": "167504239",
+  "pdfFl": "167504241",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18247037",
+  "lsiSeq": "287775",
+  "title": "[서식 13] 어선원재해조사표",
+  "law": "어선안전조업 및 어선원의 안전ㆍ보건 증진 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [해양수산부령 제802호, 2026. 6. 30., 일부개정]",
+  "hwpFl": "166346635",
+  "pdfFl": "166346637",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "17758313",
+  "lsiSeq": "279875",
+  "title": "[별표 2] 어업작업안전재해의 구체적 인정기준 등(제4조제2항 관련)",
+  "law": "농어업인의 안전보험 및 안전재해예방에 관한 법률 시행령",
+  "lawMeta": "[시행 2026. 1. 1.] [대통령령 제35870호, 2025. 11. 25., 일부개정]",
+  "hwpFl": "158242515",
+  "pdfFl": "158242517",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18133199",
+  "lsiSeq": "286045",
+  "title": "[서식 13] 영화상영관재해대처계획(신규, 변경)신고서",
+  "law": "영화 및 비디오물의 진흥에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 5. 12.] [문화체육관광부령 제632호, 2026. 5. 12., 일부개정]",
+  "hwpFl": "164098609",
+  "pdfFl": "164098611",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18284947",
+  "lsiSeq": "288175",
+  "title": "[별표 1의2] 유기구제보험등 및 재해보상보험등의 계약 체결 사실 등의 통지(제19조의3 관련)",
+  "law": "선원법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 13.] [해양수산부령 제807호, 2026. 7. 13., 타법개정]",
+  "hwpFl": "166913881",
+  "pdfFl": "166913883",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18337671",
+  "lsiSeq": "288489",
+  "title": "[서식 2의4] 자연재해위험개선지구 점검ㆍ정비 요청서(명령서)",
+  "law": "자연재해대책법 시행규칙",
+  "lawMeta": "[시행 2026. 8. 30.] [행정안전부령 제633호, 2026. 7. 29., 타법개정]",
+  "hwpFl": "167504193",
+  "pdfFl": "167504195",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18337669",
+  "lsiSeq": "288489",
+  "title": "[서식 2의3] 자연재해위험개선지구 지정 결과 보고",
+  "law": "자연재해대책법 시행규칙",
+  "lawMeta": "[시행 2026. 8. 30.] [행정안전부령 제633호, 2026. 7. 29., 타법개정]",
+  "hwpFl": "167504187",
+  "pdfFl": "167504189",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18337729",
+  "lsiSeq": "288491",
+  "title": "[서식 2의2] 재해경감 우수기업 인증 유효기간 연장 신청서",
+  "law": "재해경감을 위한 기업의 자율활동 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 8. 30.] [행정안전부령 제633호, 2026. 7. 29., 타법개정]",
+  "hwpFl": "167501325",
+  "pdfFl": "167501327",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18503549",
+  "lsiSeq": "291007",
+  "title": "[서식 341] 재해경감 우수기업 인증대행기관의 지정에 관한 자료",
+  "law": "지방세기본법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 2.] [행정안전부령 제648호, 2026. 10. 2., 타법개정]",
+  "hwpFl": "169926051",
+  "pdfFl": "169926053",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18337727",
+  "lsiSeq": "288491",
+  "title": "[서식 2] 재해경감 우수기업 인증서",
+  "law": "재해경감을 위한 기업의 자율활동 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 8. 30.] [행정안전부령 제633호, 2026. 7. 29., 타법개정]",
+  "hwpFl": "167501317",
+  "pdfFl": "167501319",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18337731",
+  "lsiSeq": "288491",
+  "title": "[서식 3] 재해경감 우수기업 인증서 재발급 신청서",
+  "law": "재해경감을 위한 기업의 자율활동 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 8. 30.] [행정안전부령 제633호, 2026. 7. 29., 타법개정]",
+  "hwpFl": "167501331",
+  "pdfFl": "167501333",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18337725",
+  "lsiSeq": "288491",
+  "title": "[서식 1] 재해경감 우수기업 인증신청서",
+  "law": "재해경감을 위한 기업의 자율활동 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 8. 30.] [행정안전부령 제633호, 2026. 7. 29., 타법개정]",
+  "hwpFl": "167501311",
+  "pdfFl": "167501313",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18337739",
+  "lsiSeq": "288491",
+  "title": "[서식 6] 재해경감활동계획 수립 대행자 (등록ㆍ변경등록) 신청서",
+  "law": "재해경감을 위한 기업의 자율활동 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 8. 30.] [행정안전부령 제633호, 2026. 7. 29., 타법개정]",
+  "hwpFl": "167501359",
+  "pdfFl": "167501361",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18337741",
+  "lsiSeq": "288491",
+  "title": "[서식 7] 재해경감활동계획 수립 대행자 등록증",
+  "law": "재해경감을 위한 기업의 자율활동 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 8. 30.] [행정안전부령 제633호, 2026. 7. 29., 타법개정]",
+  "hwpFl": "167501369",
+  "pdfFl": "167501371",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18337743",
+  "lsiSeq": "288491",
+  "title": "[서식 8] 재해경감활동계획 수립 대행자(업무 휴지, 업무 폐지, 업무 재개)신고서",
+  "law": "재해경감을 위한 기업의 자율활동 지원에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 8. 30.] [행정안전부령 제633호, 2026. 7. 29., 타법개정]",
+  "hwpFl": "167501377",
+  "pdfFl": "167501379",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "16520343",
+  "lsiSeq": "264095",
+  "title": "[서식 1의2] 재해구호 사업계획서",
+  "law": "재해구호법 시행규칙",
+  "lawMeta": "[시행 2024. 7. 17.] [행정안전부령 제495호, 2024. 7. 16., 일부개정]",
+  "hwpFl": "142508631",
+  "pdfFl": "142508633",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "16520345",
+  "lsiSeq": "264095",
+  "title": "[서식 1의3] 재해구호 전문인력 양성기관 지정 신청서",
+  "law": "재해구호법 시행규칙",
+  "lawMeta": "[시행 2024. 7. 17.] [행정안전부령 제495호, 2024. 7. 16., 일부개정]",
+  "hwpFl": "142508637",
+  "pdfFl": "142508639",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "16520347",
+  "lsiSeq": "264095",
+  "title": "[서식 1의4] 재해구호 전문인력 양성기관 지정서",
+  "law": "재해구호법 시행규칙",
+  "lawMeta": "[시행 2024. 7. 17.] [행정안전부령 제495호, 2024. 7. 16., 일부개정]",
+  "hwpFl": "142508645",
+  "pdfFl": "142508647",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18380619",
+  "lsiSeq": "288751",
+  "title": "[서식 1] 재해대책 명령서",
+  "law": "농어업재해대책법 시행규칙",
+  "lawMeta": "[시행 2026. 8. 15.] [해양수산부령 제812호, 2026. 8. 11., 일부개정]",
+  "hwpFl": "168206373",
+  "pdfFl": "168206375",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "17701357",
+  "lsiSeq": "278695",
+  "title": "[서식 14] 재해보고서",
+  "law": "광산안전법 시행규칙",
+  "lawMeta": "[시행 2026. 1. 1.] [산업통상부령 제1호, 2025. 10. 1., 타법개정]",
+  "hwpFl": "157244223",
+  "pdfFl": "157244225",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18646057",
+  "lsiSeq": "292401",
+  "title": "[서식 8] 재해보고서",
+  "law": "석유광산안전규칙",
+  "lawMeta": "[시행 2026. 12. 1.] [산업통상부령 제30호, 2026. 12. 1., 타법개정]",
+  "hwpFl": "172023765",
+  "pdfFl": "172023767",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18493231",
+  "lsiSeq": "290559",
+  "title": "[서식 15] 재해보상신청 현지조사서",
+  "law": "산림자원의 조성 및 관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 1.] [농림축산식품부령 제794호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169859919",
+  "pdfFl": "169859921",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18493229",
+  "lsiSeq": "290559",
+  "title": "[서식 14] 재해보상신청서",
+  "law": "산림자원의 조성 및 관리에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 10. 1.] [농림축산식품부령 제794호, 2026. 10. 1., 일부개정]",
+  "hwpFl": "169859913",
+  "pdfFl": "169859915",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18518439",
+  "lsiSeq": "291059",
+  "title": "[별표 13의3] 재해보상의 종류 및 지급기준(제35조의2제4항 관련)",
+  "law": "해양환경관리법 시행규칙",
+  "lawMeta": "[시행 2026. 10. 6.] [해양수산부령 제829호, 2026. 10. 6., 일부개정]",
+  "hwpFl": "170014025",
+  "pdfFl": "170014027",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18255661",
+  "lsiSeq": "287843",
+  "title": "[별표 8] 재해보상의 종류별 지급기준(제21조제2항 관련)",
+  "law": "의용소방대 설치 및 운영에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [행정안전부령 제628호, 2026. 7. 1., 타법개정]",
+  "hwpFl": "166446629",
+  "pdfFl": "166446631",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18341415",
+  "lsiSeq": "288463",
+  "title": "[별표 1] 재해보험에서 보상하는 재해의 범위(제8조 관련)",
+  "law": "농어업재해보험법 시행령",
+  "lawMeta": "[시행 2026. 8. 15.] [대통령령 제36555호, 2026. 8. 4., 일부개정]",
+  "hwpFl": "167567671",
+  "pdfFl": "167567673",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18191465",
+  "lsiSeq": "287031",
+  "title": "[서식 43의14] 재해손실세액 차감신청서",
+  "law": "지방세법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [행정안전부령 제624호, 2026. 6. 15., 일부개정]",
+  "hwpFl": "164921127",
+  "pdfFl": "164921129",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18161333",
+  "lsiSeq": "286379",
+  "title": "[서식 12] 재해손실세액공제신청서",
+  "law": "소득세법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [재정경제부령 제33호, 2026. 5. 22., 일부개정]",
+  "hwpFl": "164443457",
+  "pdfFl": "164443459",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18410789",
+  "lsiSeq": "287787",
+  "title": "[서식 65] 재해손실세액공제신청서",
+  "law": "법인세법 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [재정경제부령 제37호, 2026. 7. 1., 일부개정]",
+  "hwpFl": "168518221",
+  "pdfFl": "168518223",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18337663",
+  "lsiSeq": "288489",
+  "title": "[서식 1의2] 재해영향평가등의 협의 내용 관리책임자(지정, 변경) 통보서",
+  "law": "자연재해대책법 시행규칙",
+  "lawMeta": "[시행 2026. 8. 30.] [행정안전부령 제633호, 2026. 7. 29., 타법개정]",
+  "hwpFl": "167504165",
+  "pdfFl": "167504167",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18337661",
+  "lsiSeq": "288489",
+  "title": "[서식 1] 재해영향평가등의 협의 내용 조치결과ㆍ조치계획 통보서",
+  "law": "자연재해대책법 시행규칙",
+  "lawMeta": "[시행 2026. 8. 30.] [행정안전부령 제633호, 2026. 7. 29., 타법개정]",
+  "hwpFl": "167504159",
+  "pdfFl": "167504161",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18337665",
+  "lsiSeq": "288489",
+  "title": "[서식 2] 재해영향평가등의 협의 내용의 이행상황 관리대장",
+  "law": "자연재해대책법 시행규칙",
+  "lawMeta": "[시행 2026. 8. 30.] [행정안전부령 제633호, 2026. 7. 29., 타법개정]",
+  "hwpFl": "167504171",
+  "pdfFl": "167504173",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "17949057",
+  "lsiSeq": "273837",
+  "title": "[별표 1] 재해영향평가등의 협의 대상 행정계획 및 개발사업의 범위 및 협의시기(제6조제1항 관련)",
+  "law": "자연재해대책법 시행령",
+  "lawMeta": "[시행 2026. 9. 24.] [대통령령 제35770호, 2025. 9. 23., 일부개정]",
+  "hwpFl": "161065489",
+  "pdfFl": "161065491",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18337839",
+  "lsiSeq": "288489",
+  "title": "[서식 2의8] 재해예방조치 결과통보서",
+  "law": "자연재해대책법 시행규칙",
+  "lawMeta": "[시행 2026. 8. 30.] [행정안전부령 제633호, 2026. 7. 29., 타법개정]",
+  "hwpFl": "167504219",
+  "pdfFl": "167504221",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18337677",
+  "lsiSeq": "288489",
+  "title": "[서식 2의7] 재해예방조치 요청서(명령서)",
+  "law": "자연재해대책법 시행규칙",
+  "lawMeta": "[시행 2026. 8. 30.] [행정안전부령 제633호, 2026. 7. 29., 타법개정]",
+  "hwpFl": "167504213",
+  "pdfFl": "167504215",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18275233",
+  "lsiSeq": "287859",
+  "title": "[서식 18의2] 재해예방활동 인정 신청서",
+  "law": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [고용노동부령 제473호, 2026. 7. 1., 일부개정]",
+  "hwpFl": "166731117",
+  "pdfFl": "166731119",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18275237",
+  "lsiSeq": "287859",
+  "title": "[서식 18의4] 재해예방활동 인정 취소 통지서",
+  "law": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [고용노동부령 제473호, 2026. 7. 1., 일부개정]",
+  "hwpFl": "166731129",
+  "pdfFl": "166731131",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18275235",
+  "lsiSeq": "287859",
+  "title": "[서식 18의3] 재해예방활동 인정서",
+  "law": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2026. 7. 1.] [고용노동부령 제473호, 2026. 7. 1., 일부개정]",
+  "hwpFl": "166731123",
+  "pdfFl": "166731125",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "12292599",
+  "lsiSeq": "228725",
+  "title": "[서식 5] 재해위험 개선사업 시행계획(승인, 변경승인)신청서",
+  "law": "재해위험 개선사업 및 이주대책에 관한 특별법 시행규칙",
+  "lawMeta": "[시행 2021. 1. 12.] [행정안전부령 제235호, 2021. 1. 12., 일부개정]",
+  "hwpFl": "93873349",
+  "pdfFl": "93873353",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "12292601",
+  "lsiSeq": "228725",
+  "title": "[서식 6] 재해위험 개선사업 준공검사 신청서",
+  "law": "재해위험 개선사업 및 이주대책에 관한 특별법 시행규칙",
+  "lawMeta": "[시행 2021. 1. 12.] [행정안전부령 제235호, 2021. 1. 12., 일부개정]",
+  "hwpFl": "93873365",
+  "pdfFl": "93873369",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "12292597",
+  "lsiSeq": "228725",
+  "title": "[서식 4] 재해위험 개선사업계획(승인, 변경승인)신청서",
+  "law": "재해위험 개선사업 및 이주대책에 관한 특별법 시행규칙",
+  "lawMeta": "[시행 2021. 1. 12.] [행정안전부령 제235호, 2021. 1. 12., 일부개정]",
+  "hwpFl": "93873333",
+  "pdfFl": "93873337",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "12292591",
+  "lsiSeq": "228725",
+  "title": "[서식 1] 재해위험 개선사업지구 지정신청서",
+  "law": "재해위험 개선사업 및 이주대책에 관한 특별법 시행규칙",
+  "lawMeta": "[시행 2021. 1. 12.] [행정안전부령 제235호, 2021. 1. 12., 일부개정]",
+  "hwpFl": "93873281",
+  "pdfFl": "93873285",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18414513",
+  "lsiSeq": "289043",
+  "title": "[서식 4의2] 재해위험성 검토의견서",
+  "law": "산지관리법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 18.] [기후에너지환경부령 제54호, 2026. 8. 27., 타법개정]",
+  "hwpFl": "168602235",
+  "pdfFl": "168602237",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18680669",
+  "lsiSeq": "292661",
+  "title": "[서식 14] 재해인정 등의 이의에 관한(심사, 중재)신청서",
+  "law": "근로기준법 시행규칙",
+  "lawMeta": "[시행 2026. 12. 8.] [고용노동부령 제491호, 2026. 12. 8., 일부개정]",
+  "hwpFl": "172351613",
+  "pdfFl": "172351615",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18679709",
+  "lsiSeq": "292611",
+  "title": "[서식 28] 중대재해 시 작업중지 명령서",
+  "law": "산업안전보건법 시행규칙",
+  "lawMeta": "[시행 2026. 12. 8.] [고용노동부령 제490호, 2026. 12. 8., 타법개정]",
+  "hwpFl": "172345065",
+  "pdfFl": "172345067",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "18638495",
+  "lsiSeq": "292329",
+  "title": "[별표 1의2] 지방고용노동청 및 지청의 중대재해수사과 관할구역(제14조제14항 및 제15조제8항 관련)",
+  "law": "고용노동부와 그 소속기관 직제 시행규칙",
+  "lawMeta": "[시행 2026. 12. 8.] [고용노동부령 제489호, 2026. 11. 30., 일부개정]",
+  "hwpFl": "171967687",
+  "pdfFl": "171967689",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "15590555",
+  "lsiSeq": "252309",
+  "title": "[서식 30] 진폐재해위로금 지급 신청서",
+  "law": "진폐의 예방과 진폐근로자의 보호 등에 관한 법률 시행규칙",
+  "lawMeta": "[시행 2023. 6. 30.] [고용노동부령 제383호, 2023. 6. 30., 일부개정]",
+  "hwpFl": "129806815",
+  "pdfFl": "129806817",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "16359851",
+  "lsiSeq": "262219",
+  "title": "[서식 3] 풍수해ㆍ지진재해보험관리지도 작성 대행자 지정서",
+  "law": "풍수해ㆍ지진재해보험법 시행규칙",
+  "lawMeta": "[시행 2024. 5. 14.] [행정안전부령 제480호, 2024. 4. 30., 일부개정]",
+  "hwpFl": "140111207",
+  "pdfFl": "140111209",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "16359849",
+  "lsiSeq": "262219",
+  "title": "[서식 2] 풍수해ㆍ지진재해보험관리지도 작성 대행자 지정신청서",
+  "law": "풍수해ㆍ지진재해보험법 시행규칙",
+  "lawMeta": "[시행 2024. 5. 14.] [행정안전부령 제480호, 2024. 4. 30., 일부개정]",
+  "hwpFl": "140111201",
+  "pdfFl": "140111203",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "17992455",
+  "lsiSeq": "283719",
+  "title": "[별표] 풍수해ㆍ지진재해보험관리지도 작성 대행자의 기술인력 구비 조건(제16조의3 관련)",
+  "law": "풍수해ㆍ지진재해보험법 시행령",
+  "lawMeta": "[시행 2026. 3. 3.] [대통령령 제36157호, 2026. 3. 3., 일부개정]",
+  "hwpFl": "161888827",
+  "pdfFl": "161888829",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
+ },
+ {
+  "bylSeq": "16520337",
+  "lsiSeq": "264095",
+  "title": "[별표 1] 확보하여야 하는 재해구호물자의 종류 및 기준(제3조제5항 관련)",
+  "law": "재해구호법 시행규칙",
+  "lawMeta": "[시행 2024. 7. 17.] [행정안전부령 제495호, 2024. 7. 16., 일부개정]",
+  "hwpFl": "142508569",
+  "pdfFl": "142508571",
+  "queries": [
+   "재해"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%9E%AC%ED%95%B4"
  }
 ]

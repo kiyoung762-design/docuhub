@@ -1,0 +1,173 @@
+[
+ {
+  "id": "ins-samsung-claim",
+  "name": "삼성화재 보험금 청구서 (질병·상해)",
+  "cat": "보험금 청구",
+  "agency": "삼성화재",
+  "source": "삼성화재 필요서류양식",
+  "basis": "삼성화재 공식 보험금 청구서 (질병·상해용)",
+  "kw": [
+   "삼성화재",
+   "보험금청구서",
+   "실손",
+   "실손의료비",
+   "진단비",
+   "입원",
+   "통원",
+   "보험청구",
+   "병원서류"
+  ],
+  "note": "삼성화재에 실손·진단비를 청구할 때 내는 청구서. 병원 영수증·진단서와 함께 냅니다.",
+  "page": "https://www.samsungfire.com/m2/customer/paper/paper01_m04.html",
+  "pageLabel": "삼성화재 서류양식 열기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.samsungfire.com/download/claim/claim_new.pdf",
+    "filename": "samsungfire-claim_new.pdf"
+   }
+  ],
+  "type": "ins"
+ },
+ {
+  "id": "ins-samsung-relay",
+  "name": "삼성화재 실손 청구서류 접수대행 신청서",
+  "cat": "보험금 청구",
+  "agency": "삼성화재",
+  "source": "삼성화재 필요서류양식",
+  "basis": "삼성화재 공식 청구서류 접수대행 신청서",
+  "kw": [
+   "삼성화재",
+   "접수대행",
+   "실손",
+   "보험금",
+   "여러보험사",
+   "중복가입",
+   "청구서류"
+  ],
+  "note": "실손보험을 여러 회사에 가입했을 때 삼성화재가 다른 보험사로 청구서류를 보내 주도록 신청합니다.",
+  "page": "https://www.samsungfire.com/m2/customer/paper/paper01_m04.html",
+  "pageLabel": "삼성화재 서류양식 열기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.samsungfire.com/download/claim/claim_sickness.pdf",
+    "filename": "samsungfire-claim_sickness.pdf"
+   }
+  ],
+  "type": "ins"
+ },
+ {
+  "id": "ins-samsung-attorney",
+  "name": "삼성화재 보험금 청구 위임장",
+  "cat": "보험금 청구",
+  "agency": "삼성화재",
+  "source": "삼성화재 필요서류양식",
+  "basis": "삼성화재 공식 위임장",
+  "kw": [
+   "삼성화재",
+   "위임장",
+   "보험금",
+   "대리청구",
+   "보험수익자",
+   "병원서류"
+  ],
+  "note": "보험금을 가족 등 다른 사람이 대신 받을 때 내는 위임장입니다.",
+  "page": "https://www.samsungfire.com/m2/customer/paper/paper01_m04.html",
+  "pageLabel": "삼성화재 서류양식 열기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.samsungfire.com/download/claim/claim_attorney.pdf",
+    "filename": "samsungfire-claim_attorney.pdf"
+   }
+  ],
+  "type": "ins"
+ },
+ {
+  "id": "ins-db-claim",
+  "name": "DB손해보험 보험금 청구서 (질병·상해)",
+  "cat": "보험금 청구",
+  "agency": "DB손해보험",
+  "source": "DB손해보험 필요서류안내",
+  "basis": "DB손해보험 장기보상 보험금 청구서 (표준)",
+  "kw": [
+   "DB손해보험",
+   "보험금청구서",
+   "실손",
+   "실손의료비",
+   "진단비",
+   "입원",
+   "통원",
+   "보험청구",
+   "병원서류"
+  ],
+  "note": "DB손해보험에 실손·진단비를 청구할 때 내는 청구서. 병원 영수증·진단서와 함께 냅니다.",
+  "page": "https://www.idbins.com/FMCLAV1542.do",
+  "pageLabel": "DB손해보험 필요서류 열기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.idbins.com/pcweb/bizxpress/ct/dc/__etc/DB%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98-[%EC%9E%A5%EA%B8%B0%EB%B3%B4%EC%83%81]%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C(%ED%91%9C%EC%A4%80)_7P%2020260729.pdf",
+    "filename": "DB-insurance-claim.pdf"
+   }
+  ],
+  "type": "ins"
+ },
+ {
+  "id": "ins-db-attorney",
+  "name": "DB손해보험 위임장",
+  "cat": "보험금 청구",
+  "agency": "DB손해보험",
+  "source": "DB손해보험 필요서류안내",
+  "basis": "DB손해보험 공식 위임장",
+  "kw": [
+   "DB손해보험",
+   "위임장",
+   "보험금",
+   "대리청구",
+   "보험수익자"
+  ],
+  "note": "보험금을 다른 사람 계좌로 받거나 대신 청구할 때 내는 위임장입니다.",
+  "page": "https://www.idbins.com/FMCLAV1542.do",
+  "pageLabel": "DB손해보험 필요서류 열기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.idbins.com/pcweb/bizxpress/ct/dc/__etc/DB%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98_%EC%9C%84%EC%9E%84%EC%9E%A5(1P)_2609.pdf",
+    "filename": "DB-attorney.pdf"
+   }
+  ],
+  "type": "ins"
+ },
+ {
+  "id": "ins-meritz-claim",
+  "name": "메리츠화재 보험금 청구서",
+  "cat": "보험금 청구",
+  "agency": "메리츠화재",
+  "source": "메리츠화재 보험금청구 안내",
+  "basis": "메리츠화재 공식 보험금청구서",
+  "kw": [
+   "메리츠화재",
+   "보험금청구서",
+   "실손",
+   "실손의료비",
+   "진단비",
+   "입원",
+   "통원",
+   "보험청구",
+   "병원서류"
+  ],
+  "note": "메리츠화재에 실손·진단비를 청구할 때 내는 청구서. 개인정보 동의서가 함께 들어 있습니다.",
+  "page": "https://www.meritzfire.com/",
+  "pageLabel": "메리츠화재 홈페이지 열기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://cmdown.meritzfire.com/manager/cm/document/meritzfire_claim_form.pdf",
+    "filename": "meritzfire-claim.pdf"
+   }
+  ],
+  "type": "ins"
+ }
+]

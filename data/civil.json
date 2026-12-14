@@ -125,7 +125,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/business-trip-request.xlsx",
-    "size": 6940,
+    "size": 6941,
     "filename": "business-trip-request.xlsx",
     "label": "엑셀"
    }
@@ -232,7 +232,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/family-event-allowance.xlsx",
-    "size": 6994,
+    "size": 6998,
     "filename": "family-event-allowance.xlsx",
     "label": "엑셀"
    }
@@ -260,7 +260,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/certificate-request.xlsx",
-    "size": 6805,
+    "size": 6803,
     "filename": "certificate-request.xlsx",
     "label": "엑셀"
    }
@@ -417,7 +417,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/interview-evaluation.xlsx",
-    "size": 6786,
+    "size": 6785,
     "filename": "interview-evaluation.xlsx",
     "label": "엑셀"
    }
@@ -496,7 +496,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/purchase-approval.xlsx",
-    "size": 6886,
+    "size": 6887,
     "filename": "purchase-approval.xlsx",
     "label": "엑셀"
    }
@@ -678,7 +678,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/payroll-ledger.xlsx",
-    "size": 7731,
+    "size": 7729,
     "filename": "payroll-ledger.xlsx",
     "label": "엑셀"
    }
@@ -732,7 +732,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/corporate-card-usage.xlsx",
-    "size": 7033,
+    "size": 7032,
     "filename": "corporate-card-usage.xlsx",
     "label": "엑셀"
    }
@@ -784,7 +784,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/sales-ledger.xlsx",
-    "size": 7453,
+    "size": 7451,
     "filename": "sales-ledger.xlsx",
     "label": "엑셀"
    }
@@ -863,7 +863,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/petty-cash.xlsx",
-    "size": 6615,
+    "size": 6614,
     "filename": "petty-cash.xlsx",
     "label": "엑셀"
    }
@@ -914,7 +914,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/daily-work-log.xlsx",
-    "size": 6594,
+    "size": 6593,
     "filename": "daily-work-log.xlsx",
     "label": "엑셀"
    }
@@ -993,7 +993,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/meeting-room-request.xlsx",
-    "size": 6686,
+    "size": 6685,
     "filename": "meeting-room-request.xlsx",
     "label": "엑셀"
    }
@@ -1019,7 +1019,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/customer-consult-log.xlsx",
-    "size": 6690,
+    "size": 6689,
     "filename": "customer-consult-log.xlsx",
     "label": "엑셀"
    }
@@ -1072,7 +1072,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/quote-request.xlsx",
-    "size": 6729,
+    "size": 6732,
     "filename": "quote-request.xlsx",
     "label": "엑셀"
    }
@@ -1176,7 +1176,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/defect-repair-request.xlsx",
-    "size": 6730,
+    "size": 6729,
     "filename": "defect-repair-request.xlsx",
     "label": "엑셀"
    }
@@ -1203,7 +1203,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/as-log.xlsx",
-    "size": 7191,
+    "size": 7190,
     "filename": "as-log.xlsx",
     "label": "엑셀"
    }
@@ -1308,7 +1308,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/education-log.xlsx",
-    "size": 6931,
+    "size": 6930,
     "filename": "education-log.xlsx",
     "label": "엑셀"
    }
@@ -1333,7 +1333,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/lecture-evaluation.xlsx",
-    "size": 6489,
+    "size": 6488,
     "filename": "lecture-evaluation.xlsx",
     "label": "엑셀"
    }
@@ -1358,7 +1358,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/training-request.xlsx",
-    "size": 6543,
+    "size": 6541,
     "filename": "training-request.xlsx",
     "label": "엑셀"
    }
@@ -1384,7 +1384,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/visitor-log.xlsx",
-    "size": 6953,
+    "size": 6952,
     "filename": "visitor-log.xlsx",
     "label": "엑셀"
    }
@@ -1410,7 +1410,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/vehicle-log.xlsx",
-    "size": 7209,
+    "size": 7208,
     "filename": "vehicle-log.xlsx",
     "label": "엑셀"
    }
@@ -1462,7 +1462,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/key-log.xlsx",
-    "size": 6614,
+    "size": 6613,
     "filename": "key-log.xlsx",
     "label": "엑셀"
    }
@@ -1489,7 +1489,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/safety-check-log.xlsx",
-    "size": 6947,
+    "size": 6946,
     "filename": "safety-check-log.xlsx",
     "label": "엑셀"
    }
@@ -1516,7 +1516,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/fire-check-log.xlsx",
-    "size": 6872,
+    "size": 6871,
     "filename": "fire-check-log.xlsx",
     "label": "엑셀"
    }
@@ -1542,7 +1542,7 @@
    {
     "type": "xlsx",
     "url": "forms/civil/supply-purchase-request.xlsx",
-    "size": 7179,
+    "size": 7178,
     "filename": "supply-purchase-request.xlsx",
     "label": "엑셀"
    }
@@ -1571,6 +1571,61 @@
     "size": 6631,
     "filename": "external-work-request.xlsx",
     "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-sick-leave-request",
+  "name": "병가 신청서",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "병가",
+   "신청서",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "병원 진료·입원으로 쉬어야 할 때 냅니다. 진단서 제출 여부와 복귀 예정일을 함께 적습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/civil/sick-leave-request.xlsx",
+    "size": 7070,
+    "filename": "sick-leave-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "civil-medical-cert-submit",
+  "name": "진단서 제출 확인서",
+  "cat": "민간·회사",
+  "subcat": "인사·총무",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 회사·직장 관용 양식",
+  "kw": [
+   "진단서",
+   "제출",
+   "확인서",
+   "인사",
+   "총무",
+   "직장"
+  ],
+  "note": "병가·휴직 때 회사에 낸 진단서를 확인받아 두는 서류입니다. 원본 보관과 반환 여부를 남깁니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/civil/medical-cert-submit.docx",
+    "size": 38902,
+    "filename": "medical-cert-submit.docx",
+    "label": "워드"
    }
   ],
   "type": "civil"

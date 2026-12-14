@@ -17,11 +17,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 VERIFIED = "2026-12-14"
 CATEGORIES = ["전체", "부동산·임대차", "세무·사업자", "인사·노무", "4대보험",
-              "복지·사회서비스", "보건·의료", "교육·학교",
+              "복지·사회서비스", "보건·의료", "병원·진료", "교육·학교",
               "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권",
               "민원·증명", "환경·에너지", "농림·수산·식품",
               "교통·자동차·물류", "관세·무역", "특허·지식재산", "문화·관광·체육",
-              "금융·은행", "민간·회사", "자유 양식"]
+              "금융·은행", "보험금 청구", "민간·회사", "자유 양식"]
 
 # 기존 항목의 카테고리만 새 이름으로 옮깁니다 (id 는 그대로 두어 POPULAR·안내 문구가 계속 동작)
 CAT_REMAP = {"은행": "금융·은행"}
@@ -122,6 +122,18 @@ SYNONYMS = [
     ("감리", ["공사감리"]),
     ("기성실적", ["실적증명"]),
     ("어린이", []),
+    # 4차 확장(2026-12-14): 환자·개인 관점 병원 서류
+    ("진단서", ["진단", "병원", "병원서류", "소견서", "진료"]),
+    ("진료기록", ["의무기록", "진료기록사본", "병원", "병원서류", "차트"]),
+    ("진료비", ["병원비", "영수증", "진료비세부내역서", "실손", "병원서류"]),
+    ("처방전", ["처방", "약", "병원서류"]),
+    ("건강검진", ["검진", "건강진단", "병원서류"]),
+    ("요양비", ["본인부담", "환급", "건강보험"]),
+    ("실손", ["보험금", "보험청구", "실손의료비", "의료비"]),
+    ("보험금", ["보험청구", "실손", "청구서"]),
+    ("입원", ["퇴원", "입퇴원", "병원서류"]),
+    ("연명의료", ["사전연명의료의향서", "호스피스", "웰다잉"]),
+    ("장기요양", ["의사소견서", "요양등급"]),
 ]
 
 # 색인에서 빼기로 한 항목(같은 서식이 이미 다른 이름으로 들어 있음)
@@ -563,12 +575,19 @@ def main():
     old = load_js_entries()
 
     free = [e for e in old if e.get("type") == "free"]
+    # 공단·보험사 서식은 별도 파일에서 그대로 읽습니다 (링크는 verify_links 로 검증)
+    extra_groups = []
+    for fname in ("nhis.json", "insurers.json"):
+        path = os.path.join(ROOT, "data", fname)
+        if os.path.isfile(path):
+            extra_groups.append(json.load(open(path, encoding="utf-8")))
     civil_path = os.path.join(ROOT, "data/civil.json")
     if os.path.isfile(civil_path):
         civil = json.load(open(civil_path, encoding="utf-8"))
     else:
         civil = [e for e in old if e.get("type") == "civil"]
-    old_official = {e["id"]: e for e in old if e.get("type") not in ("free", "civil")}
+    old_official = {e["id"]: e for e in old
+                    if e.get("type") not in ("free", "civil", "nhis", "ins")}
 
     selection = list(SELECTION)
     ext = os.path.join(ROOT, "data/selection_ext2.json")
@@ -580,6 +599,11 @@ def main():
     if os.path.isfile(ext3):
         selection += [("law", r[1], r[0], r[2], r[3] if len(r) > 3 else None)
                       for r in json.load(open(ext3, encoding="utf-8"))]
+    ext4 = os.path.join(ROOT, "data/selection_med.json")
+    if os.path.isfile(ext4):
+        # 파일 형식: [카테고리, 후보번호, 이름, 설명] — 환자·개인 관점 병원 서류
+        selection += [("law", r[1], r[0], r[2], r[3] if len(r) > 3 else None)
+                      for r in json.load(open(ext4, encoding="utf-8"))]
     court3 = os.path.join(ROOT, "data/selection_court3.json")
     if os.path.isfile(court3):
         selection += [("court", r["title"], r["cat"], r.get("name"), r.get("note"))
@@ -638,15 +662,16 @@ def main():
             print("   ", m)
         return 1
 
-    ids = [e["id"] for e in kept + new + free + civil]
+    ids = [e["id"] for e in kept + new + free + civil + [x for g in extra_groups for x in g]]
     dup = {i for i in ids if ids.count(i) > 1}
     if dup:
         print("!! id 중복:", dup)
         return 1
 
-    entries = kept + new + free + civil
+    entries = kept + new + free + civil + [x for g in extra_groups for x in g]
+    extra_n = sum(len(g) for g in extra_groups)
     print(f"기존 공식 {len(kept)} · 새 공식 {len(new)} · 자유 {len(free)} · 민간 {len(civil)} "
-          f"= {len(entries)}종")
+          f"· 공단·보험사 {extra_n} = {len(entries)}종")
     if args.dry:
         for e in new:
             print(f"  {e['cat']:12s} {e['name'][:34]:34s} | {e['basis'][:50]}")
