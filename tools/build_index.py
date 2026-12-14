@@ -491,7 +491,7 @@ def region_of(ordin):
     return "지방자치단체"
 
 
-def entry_from_ordin(row, cat, name, note):
+def entry_from_ordin(row, cat, name, note, agency=None):
     prefix, rest = split_prefix(row["title"])
     nm = name or form_name(row["title"])
     formats = []
@@ -503,7 +503,7 @@ def entry_from_ordin(row, cat, name, note):
         "id": "ordin-" + row["bylSeq"],
         "name": nm,
         "cat": cat,
-        "agency": region_of(row["ordin"]),
+        "agency": agency or region_of(row["ordin"]),
         "source": "법제처 국가법령정보센터 자치법규 별표·서식",
         "basis": f"「{clean_title(row['ordin'])}」" + (f" [{prefix}]" if prefix else ""),
         "kw": keywords(nm),
@@ -589,11 +589,13 @@ def main():
     if os.path.isfile(ordin_sel):
         ordin_rows = {r["bylSeq"]: r for r in
                       json.load(open(os.path.join(ROOT, "data/candidates3.json"), encoding="utf-8"))}
-        selection += [("ordin", r["bylSeq"], r["cat"], r.get("name"), r.get("note"))
+        selection += [("ordin", r["bylSeq"], r["cat"], r.get("name"), r.get("note"), r)
                       for r in json.load(open(ordin_sel, encoding="utf-8"))]
 
     new, missing = [], []
-    for src, key, cat, name, note in selection:
+    for item in selection:
+        src, key, cat, name, note = item[:5]
+        rec = item[5] if len(item) > 5 else {}
         if src == "law":
             row = cand.get(key)
             if not row:
@@ -605,7 +607,7 @@ def main():
             if not row:
                 missing.append(f"ordin {key} {name}")
                 continue
-            new.append(entry_from_ordin(row, cat, name, note))
+            new.append(entry_from_ordin(row, cat, name, note, rec.get("agency")))
         else:
             row = court.get(key)
             if not row:
