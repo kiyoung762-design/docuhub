@@ -752,6 +752,147 @@
   ];
 
   /* ============================================================
+     1-b. 방문처 안내 · 서식 한 번에 받기(ZIP)
+     ============================================================ */
+  /* 단계마다 '어디로 가나요' — mode: visit(직접 방문) / online(방문 불필요) / internal(회사·집) / bank(은행) */
+  var VISITS = {
+    'corp-move': [
+      { mode: 'internal', place: '내 정관 · 법인등기사항증명서', note: '등기사항증명서는 인터넷등기소에서 1,400원에 발급 — 방문하지 않아도 됩니다.' },
+      { mode: 'internal', place: '회사 안 (주주총회)', note: '방문할 곳 없음. 의사록은 공증인이 있는 공증사무소에서 인증을 받습니다.' },
+      { mode: 'internal', place: '회사 안 (이사회·대표이사 결정)', note: '방문할 곳 없음.' },
+      { mode: 'online', place: '위택스 (지자체 세무과는 문의할 때만)', note: '방문 불필요 — 위택스에서 전자신고·납부하고 영수필확인서를 출력합니다.' },
+      { mode: 'visit', place: '관할 등기소 (법원 등기국)', lookup: { n: '관할 등기소 찾기', u: 'https://data.iros.go.kr/rp/ro/openRgsOfficeInfrm.do' }, note: '법인 본점 소재지를 관할하는 등기소에 냅니다. 전자신청하면 방문 불필요 — 인터넷등기소에서. 서면으로 낼 때만 관할 등기소로 가세요.' },
+      { mode: 'online', place: '인터넷등기소', note: '방문 불필요 — 인터넷등기소에서 열람·발급.' },
+      { mode: 'online', place: '홈택스', lookup: { n: '관할 세무서 찾기', u: 'https://www.nts.go.kr/nts/taxSrch/taxSrchPage.do' }, note: '방문 불필요 — 홈택스에서 정정신고. 창구로 내려면 사업장 관할 세무서.' },
+      { mode: 'online', place: '4대보험 정보연계센터 · 금융사', note: '방문 불필요 — 4대보험 정보연계센터와 각 은행·카드사 앱에서 주소를 바꿉니다.' }
+    ],
+    'ceo-change': [
+      { mode: 'internal', place: '회사 안 (주주총회·이사회)', note: '방문할 곳 없음. 의사록 인증은 공증사무소.' },
+      { mode: 'visit', place: '주민센터 (인감증명서)', note: '인감증명서는 주민센터 창구에서 발급합니다. 본인서명사실확인서로 갈음하면 정부24에서 온라인 발급도 됩니다.' },
+      { mode: 'online', place: '위택스', note: '방문 불필요 — 위택스 전자납부.' },
+      { mode: 'visit', place: '관할 등기소 (법원 등기국)', lookup: { n: '관할 등기소 찾기', u: 'https://data.iros.go.kr/rp/ro/openRgsOfficeInfrm.do' }, note: '전자신청하면 방문 불필요 — 인터넷등기소에서. 서면 신청은 관할 등기소로.' },
+      { mode: 'online', place: '인터넷등기소', note: '방문 불필요.' },
+      { mode: 'online', place: '홈택스', lookup: { n: '관할 세무서 찾기', u: 'https://www.nts.go.kr/nts/taxSrch/taxSrchPage.do' }, note: '방문 불필요 — 홈택스.' },
+      { mode: 'visit', place: '거래 은행 (법인인감카드)', lookup: { n: '4대보험 정보연계센터', u: 'https://www.4insure.or.kr' }, note: '법인인감카드는 거래 은행에 가서 만들어야 합니다. 4대보험 신고는 정보연계센터에서 온라인.' }
+    ],
+    'corp-found': [
+      { mode: 'online', place: '인터넷등기소', note: '방문 불필요 — 상호 중복 확인은 인터넷등기소에서.' },
+      { mode: 'online', place: '온라인법인설립시스템', note: '방문 불필요 — 기본정관을 내려받아 작성.' },
+      { mode: 'internal', place: '회사 안 (발기인 총회)', note: '방문할 곳 없음.' },
+      { mode: 'bank', place: '거래 은행', note: '자본금을 넣고 잔액증명서를 받아야 해서 은행 창구에 한 번 갑니다(은행별 수수료).' },
+      { mode: 'visit', place: '관할 등기소 (법원 등기국)', lookup: { n: '관할 등기소 찾기', u: 'https://data.iros.go.kr/rp/ro/openRgsOfficeInfrm.do' }, note: '본점 소재지 관할 등기소. 전자신청하면 방문 불필요.' },
+      { mode: 'online', place: '홈택스 (또는 관할 세무서)', lookup: { n: '관할 세무서 찾기', u: 'https://www.nts.go.kr/nts/taxSrch/taxSrchPage.do' }, note: '방문 불필요 — 홈택스에서 법인설립신고·사업자등록. 창구 접수는 본점 관할 세무서.' },
+      { mode: 'online', place: '4대보험 정보연계센터', lookup: { n: '근로복지공단 지사 찾기', u: 'https://www.comwel.or.kr' }, note: '방문 불필요 — 정보연계센터에서 한 번에 신고. 지사 상담이 필요하면 근로복지공단 지사로.' },
+      { mode: 'bank', place: '거래 은행', note: '법인 통장·법인인감카드는 은행 창구에서.' }
+    ],
+    'sole-prop': [
+      { mode: 'online', place: '정부24 · 국세청 업종코드', note: '방문 불필요 — 온라인에서 확인.' },
+      { mode: 'visit', place: '임대인 · 주민센터(확정일자)', note: '계약서 원본과 신분증을 들고 주민센터에 가면 확정일자를 받습니다(600원).' },
+      { mode: 'visit', place: '관할 세무서 (민원봉사실)', lookup: { n: '관할 세무서 찾기', u: 'https://www.nts.go.kr/nts/taxSrch/taxSrchPage.do' }, note: '방문 불필요 — 홈택스에서 신청. 창구로 내려면 사업장 관할 세무서 민원봉사실.' },
+      { mode: 'online', place: '홈택스', note: '방문 불필요 — 등록증은 홈택스에서 출력.' },
+      { mode: 'visit', place: '관할 구청·시청 (인허가)', lookup: { n: '정부24', u: 'https://www.gov.kr' }, note: '업종에 따라 구청·시청 위생과 등에 가야 합니다. 정부24에서 온라인 신청이 되는 인허가도 있습니다.' },
+      { mode: 'online', place: '4대보험 정보연계센터', note: '방문 불필요 — 직원을 두면 정보연계센터에서 성립·취득 신고.' }
+    ],
+    'biz-fix': [
+      { mode: 'internal', place: '내 사업자등록증', note: '방문할 곳 없음.' },
+      { mode: 'internal', place: '서식왕 (정정신고서)', note: '방문할 곳 없음 — 서식왕에서 양식을 받아 작성.' },
+      { mode: 'online', place: '홈택스 (또는 관할 세무서)', lookup: { n: '관할 세무서 찾기', u: 'https://www.nts.go.kr/nts/taxSrch/taxSrchPage.do' }, note: '방문 불필요 — 홈택스. 창구 접수는 사업장 관할 세무서.' },
+      { mode: 'online', place: '홈택스', note: '방문 불필요.' },
+      { mode: 'online', place: '4대보험 정보연계센터 · 금융사', note: '방문 불필요 — 온라인으로 정리.' }
+    ],
+    'hire': [
+      { mode: 'internal', place: '회사 안', note: '방문할 곳 없음.' },
+      { mode: 'internal', place: '회사 안 (고용노동부 표준서식 내려받기)', note: '방문할 곳 없음 — 표준서식은 고용노동부 누리집에서 내려받습니다.' },
+      { mode: 'online', place: '4대보험 정보연계센터', lookup: { n: '근로복지공단 지사 찾기', u: 'https://www.comwel.or.kr' }, note: '방문 불필요 — 정보연계센터에서 한 번에 취득신고. 국민연금·건강보험 지사 상담은 각 공단 누리집에서 위치 확인.' },
+      { mode: 'online', place: '고용노동부 (취업규칙 신고)', note: '방문 불필요 — 고용노동부 민원마당에서 온라인 신고. 관할 지청에 내도 됩니다.' },
+      { mode: 'internal', place: '회사 안', note: '방문할 곳 없음.' },
+      { mode: 'online', place: '홈택스', note: '방문 불필요 — 원천징수이행상황신고는 홈택스.' },
+      { mode: 'online', place: '4대보험 정보연계센터', note: '방문 불필요 — 상실신고도 정보연계센터에서.' }
+    ]
+  };
+
+  var MODE_LABEL = {
+    visit: { t: '방문', cls: 'bg-[#fff1cf] text-[#8a5a00] border-[#ffd37a]', icon: 'fa-location-dot' },
+    bank: { t: '은행 방문', cls: 'bg-[#eef4ff] text-[#1b4f9c] border-[#cfe0fb]', icon: 'fa-building-columns' },
+    online: { t: '방문 불필요', cls: 'bg-[#e9f7f3] text-[#0b7a6e] border-[#a9e8dc]', icon: 'fa-laptop' },
+    internal: { t: '회사·집에서', cls: 'bg-[#f4f1ea] text-[#6b5a45] border-[#e6ddcb]', icon: 'fa-house' }
+  };
+
+  function whereHtml(w, v) {
+    if (!v) {
+      if (!w || (!w.name && !w.url)) return '';
+      return w.url
+        ? '<a href="' + esc(w.url) + '" target="_blank" rel="noopener" class="inline-flex items-center gap-1 text-[11px] font-extrabold text-[#1b5fd0] underline-offset-2 hover:underline"><i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>' + esc(w.name) + '</a>'
+        : '<span class="text-[11px] font-bold text-[#8a7860]">' + esc(w.name) + '</span>';
+    }
+    var m = MODE_LABEL[v.mode] || MODE_LABEL.internal;
+    var link = '';
+    if (w && w.url) link += '<a href="' + esc(w.url) + '" target="_blank" rel="noopener" class="text-[10.5px] font-extrabold text-[#1b5fd0] underline-offset-2 hover:underline">' + esc(w.name || '바로가기') + '</a>';
+    if (v.lookup) link += (link ? ' <span class="text-[#c0ac8a]">·</span> ' : '') + '<a href="' + esc(v.lookup.u) + '" target="_blank" rel="noopener" class="text-[10.5px] font-extrabold text-[#1b5fd0] underline-offset-2 hover:underline"><i class="fa-solid fa-magnifying-glass-location text-[9px]"></i> ' + esc(v.lookup.n) + '</a>';
+    return '<div class="mt-1.5 rounded-xl border border-[#e8e2d5] bg-[#fbf9f4] px-2.5 py-1.5">' +
+      '<span class="inline-flex items-center gap-1 rounded-full border px-1.5 py-0.5 text-[9.5px] font-black ' + m.cls + '"><i class="fa-solid ' + m.icon + ' text-[8.5px]"></i>' + m.t + '</span>' +
+      '<span class="ml-1.5 text-[11px] font-extrabold text-[#3f3327]">' + esc(v.place) + '</span>' +
+      (link ? '<div class="mt-0.5 leading-snug">' + link + '</div>' : '') +
+      (v.note ? '<div class="mt-0.5 text-[10px] text-[#7a6448] leading-snug">' + esc(v.note) + '</div>' : '') +
+      '</div>';
+  }
+
+  /* 가이드에서 실제로 가야 하는 곳 (방문·은행만) */
+  function visitPlaces(g) {
+    var out = [], seen = {};
+    (VISITS[g.id] || []).forEach(function (v) {
+      if (v.mode !== 'visit' && v.mode !== 'bank') return;
+      var key = v.place + '|' + (v.lookup ? v.lookup.u : '');
+      if (seen[key]) return;
+      seen[key] = 1;
+      out.push(v);
+    });
+    return out;
+  }
+
+  function bundleOf(g) { return (window.SEO_BUNDLES || {})[g.id] || null; }
+  function mb(n) { return (n / 1048576).toFixed(1) + 'MB'; }
+
+  function bundleButton(g, big) {
+    var b = bundleOf(g);
+    if (!b) return '';
+    return '<a href="' + esc(b.file) + '" download class="inline-flex items-center gap-1.5 ' + (big ? 'w-full justify-center px-4 py-3' : 'px-3.5 py-2.5') + ' rounded-full bg-[#241c14] text-white ' + (big ? 'text-[13px]' : 'text-[12px]') + ' font-black active:scale-95 shadow-sm">' +
+      '<i class="fa-solid fa-box-archive text-[11px]"></i>서식 한 번에 받기 (한글+PDF)</a>';
+  }
+
+  function bundleBox(g) {
+    var b = bundleOf(g);
+    if (!b) return '';
+    var list = b.names.map(function (n) {
+      return '<li class="flex items-start gap-1 text-[10.5px] text-[#5a4a35] leading-snug"><i class="fa-solid fa-file-lines text-[8.5px] text-[#d0a860] mt-1"></i><span class="min-w-0 break-all">' + esc(n.split('/').pop()) + '</span></li>';
+    }).join('');
+    return '<div class="mt-3 rounded-[20px] border-2 border-[#ffd37a] bg-[#fffdf6] p-3.5">' +
+      '<p class="text-[13px] font-black text-[#241c14] flex items-center gap-1.5"><i class="fa-solid fa-box-archive text-[#e59b00]"></i>서식 한 번에 받기</p>' +
+      '<p class="mt-1 text-[11px] text-[#7a6448] leading-snug">한글(HWP)·PDF <b class="text-[#241c14]">' + b.files + '개</b> · ' + mb(b.bytes) + ' · 출처 목록 동봉</p>' +
+      '<div class="mt-2">' + bundleButton(g, true) + '</div>' +
+      '<details class="mt-2"><summary class="text-[10.5px] font-extrabold text-[#8a5a00] cursor-pointer select-none">무엇이 들어 있나요?</summary><ul class="mt-1.5 space-y-0.5">' + list + '</ul></details>' +
+      '<p class="mt-1.5 text-[10px] text-[#a6926f] leading-snug">공공 서식(법령·행정규칙 별지, 고용노동부, 온라인법인설립시스템)과 서식왕이 직접 만든 양식만 묶었습니다. PDF가 없는 서식은 목록에 그렇게 적었습니다.</p>' +
+      '</div>';
+  }
+
+  function visitBox(g) {
+    var places = visitPlaces(g);
+    if (!places.length) return '';
+    var rows = places.map(function (v) {
+      var m = MODE_LABEL[v.mode] || MODE_LABEL.visit;
+      return '<li class="flex items-start gap-1.5 py-1 border-b border-[#f1ece1] last:border-0">' +
+        '<span class="shrink-0 mt-0.5 inline-flex items-center gap-0.5 rounded-full border px-1.5 py-0.5 text-[9px] font-black ' + m.cls + '">' + m.t + '</span>' +
+        '<span class="min-w-0"><span class="block text-[11.5px] font-extrabold text-[#241c14] leading-snug">' + esc(v.place) + '</span>' +
+        (v.lookup ? '<a href="' + esc(v.lookup.u) + '" target="_blank" rel="noopener" class="text-[10.5px] font-bold text-[#1b5fd0] underline-offset-2 hover:underline"><i class="fa-solid fa-magnifying-glass-location text-[8.5px]"></i> ' + esc(v.lookup.n) + '</a>' : '') +
+        '</span></li>';
+    }).join('');
+    return '<div class="mt-3 rounded-[20px] border-2 border-[#e8e2d5] bg-[#fbf9f4] p-3.5">' +
+      '<p class="text-[13px] font-black text-[#241c14] flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-[#b3401c]"></i>가야 하는 곳</p>' +
+      '<p class="mt-0.5 text-[10.5px] text-[#7a6448] leading-snug">지역에 따라 기관이 달라서, 주소를 적는 대신 <b>관할 찾기</b> 링크를 달았습니다.</p>' +
+      '<ul class="mt-1.5">' + rows + '</ul></div>';
+  }
+
+  /* ============================================================
      2. 유틸
      ============================================================ */
   var $ = function (id) { return document.getElementById(id); };
@@ -818,6 +959,7 @@
             '<i class="fa-solid fa-bag-shopping text-[11px]"></i>준비물만 보기</button>' +
           (g.calc === 'corp' ? '<button type="button" data-guide-calc="' + g.id + '" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full bg-white border-2 border-[#ffd37a] text-[#7a4d00] text-[12px] font-extrabold active:scale-95">' +
             '<i class="fa-solid fa-calculator text-[11px]"></i>비용 계산기</button>' : '') +
+          (bundleOf(g) ? bundleButton(g, false) : '') +
         '</div>' +
       '</div></div>';
   }
@@ -864,9 +1006,7 @@
         return '<button type="button" data-guide-form="' + esc(id) + '" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-[#fff8ea] hover:bg-[#fff1cf] border-2 border-[#ffe0a8] text-[11px] font-extrabold text-[#7a5a1c] active:scale-95">' +
           '<i class="fa-solid fa-file-arrow-down text-[10px] text-[#e59b00]"></i>' + esc(f.name) + '</button>';
       }).join('');
-      var where = s.where && s.where.url
-        ? '<a href="' + esc(s.where.url) + '" target="_blank" rel="noopener" class="inline-flex items-center gap-1 text-[11px] font-extrabold text-[#1b5fd0] underline-offset-2 hover:underline"><i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>' + esc(s.where.name) + '</a>'
-        : (s.where && s.where.name ? '<span class="text-[11px] font-bold text-[#8a7860]">' + esc(s.where.name) + '</span>' : '');
+      var where = whereHtml(s.where, (VISITS[g.id] || [])[i]);
       return '<div class="relative pl-9 pb-4 last:pb-1">' +
         '<span class="absolute left-0 top-0 w-6 h-6 rounded-full bg-[#ffb200] text-white text-[11px] font-black flex items-center justify-center">' + (i + 1) + '</span>' +
         (i < g.steps.length - 1 ? '<span class="absolute left-[11px] top-7 bottom-1 w-0.5 bg-[#ffe4b0]"></span>' : '') +
@@ -875,8 +1015,8 @@
         '<div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">' +
           (s.deadline ? '<span class="inline-flex items-center gap-1 text-[10.5px] font-extrabold text-[#b3401c]"><i class="fa-solid fa-clock text-[9px]"></i>' + esc(s.deadline) + '</span>' : '') +
           (s.cost ? '<span class="inline-flex items-center gap-1 text-[10.5px] font-extrabold text-[#0b7a6e]"><i class="fa-solid fa-won-sign text-[9px]"></i>' + esc(s.cost) + '</span>' : '') +
-          where +
         '</div>' +
+        where +
         (s.tip ? '<p class="mt-1.5 rounded-xl bg-[#fff8ea] border border-[#ffe9c7] px-2.5 py-1.5 text-[10.5px] text-[#7a5a1c] leading-relaxed"><i class="fa-solid fa-lightbulb text-[#e59b00] mr-1"></i>' + esc(s.tip) + '</p>' : '') +
         (forms ? '<div class="mt-2 flex flex-wrap gap-1.5">' + forms + '</div>' : '') +
         '</div>';
@@ -1021,6 +1161,9 @@
           (g.prepNote ? '<p class="mt-1 text-[11px] text-[#3f6159] leading-relaxed">' + esc(g.prepNote) + '</p>' : '') +
           '<div class="mt-2.5">' + prepSection(g) + '</div>' +
         '</div>' +
+
+        bundleBox(g) +
+        visitBox(g) +
 
         '<div class="mt-4">' +
           '<p class="text-[13px] font-black text-[#241c14] flex items-center gap-1.5"><i class="fa-solid fa-list-ol text-[#e59b00]"></i>이 순서대로 하세요</p>' +

@@ -1,6 +1,6 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v11'; // v11: 혼자하기 가이드(준비물·단계·등록면허세 계산기) + guides.js
-const SHELL = ['./', './index.html', './app.js', './guides.js', './pkl-auth.js', './forms.js', './manifest.webmanifest'];
+const CACHE = 'seosikwang-v12'; // v12: 가이드별 서식 ZIP(한글+PDF)·방문처 안내 + guides.js
+const SHELL = ['./', './index.html', './app.js', './guides.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
