@@ -93,7 +93,7 @@ def _info(ws, r, pairs, n):
         put(ws, f"{L(v)}{r}", None, f=font(10), a=align("left"), border=INNER,
             merge_to=f"{L(min(n - 1, v + span - 1))}{r}")
         x = v + span
-        ws.row_dimensions[r].height = 22
+        ws.row_dimensions[r].height = 24
         if k == per_row - 1 or i == len(pairs) - 1:
             r += 1
     return r
@@ -165,6 +165,9 @@ def _summary(ws, r, s, first, last, n):
             f2 = fx(c["f"], first, last)
             for k in range(6):
                 f2 = f2.replace("{s%d}" % k, str(sum_start + k))
+            mm = re.match(r"^=SUM\(([A-Z]+\d+:[A-Z]+\d+)\)$", f2)
+            if mm:
+                f2 = f'=IF(COUNT({mm.group(1)})=0,"",SUM({mm.group(1)}))'
             cell.value = f2
             cell.font = font(c.get("size", 10.5), item.get("bold", True))
             cell.alignment = align("right")
@@ -1163,7 +1166,7 @@ def specs():
         sheet="차량운행",
         title="차 량 운 행 일 지", subtitle="VEHICLE LOG",
         note="업무 차량의 운행 거리·주유·비용을 기록합니다. 주행거리와 연비가 자동 계산됩니다.",
-        info=[("차량번호", 3), ("운전자", 3), ("기간", 4), ("시작 주행거리", 4)],
+        info=[("차량번호", 3), ("운전자", 3), ("기간", 4), ("시작 거리", 4)],
         cols=[dict(h="일자", w=12, fmt="yyyy-mm-dd"), dict(h="출발", w=14, a="left"),
               dict(h="도착", w=14, a="left"), dict(h="목적", w=22, a="left"),
               dict(h="주행 전", w=11, fmt="#,##0"), dict(h="주행 후", w=11, fmt="#,##0"),
