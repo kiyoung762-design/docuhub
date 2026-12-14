@@ -103,6 +103,11 @@ def main():
                            label="엑셀" if s["kind"] == "xlsx" else "워드"))
             e["formats"] = [fm]
             entries.append(e)
+        # 이 스크립트가 모르는 항목(다른 작업이 만든 서식)은 지우지 않고 그대로 둡니다.
+        known = {e["id"] for e in entries}
+        for eid, e in old.items():
+            if "civil-" + eid not in known:
+                entries.append(e)
         json.dump(entries, open(CIVIL, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(f"{len(entries)}종 → data/civil.json")
     if missing:
