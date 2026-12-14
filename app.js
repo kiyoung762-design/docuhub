@@ -435,7 +435,7 @@
       { label: '견적서', q: '견적서', color: '#ff6b4a' }
     ];
     $('quick-chips').innerHTML = chips.map(function (c) {
-      return '<button type="button" data-q="' + escapeHtml(c.q) + '" class="chip px-3 py-1.5 rounded-full text-[11.5px] sm:text-xs font-extrabold">' +
+      return '<button type="button" data-q="' + escapeHtml(c.q) + '" class="chip shrink-0 whitespace-nowrap px-3 py-1.5 rounded-full text-[11.5px] sm:text-xs font-extrabold">' +
         '<span style="color:' + c.color + '">#</span> ' + escapeHtml(c.label) + '</button>';
     }).join('');
     Array.prototype.forEach.call($('quick-chips').querySelectorAll('.chip'), function (b) {
@@ -446,7 +446,7 @@
   function renderTabs() {
     var counts = {};
     FORMS.forEach(function (f) { counts[f.cat] = (counts[f.cat] || 0) + 1; });
-    $('category-tabs').innerHTML = deptChipHtml() + CATS.map(function (c) {
+    $('category-tabs').innerHTML = CATS.map(function (c) {
       var n = c === '전체' ? FORMS.length : (counts[c] || 0);
       if (!n && c !== '전체') return '';
       var t = theme(c);
@@ -899,48 +899,84 @@
     var isPremium = f.type === 'premium';
     var isFree = f.type === 'free' || f.type === 'civil' || isPremium;
     var t = theme(f.cat);
-    var formats = (f.formats || []).slice().sort(function (a, b) {
-      var order = { pdf: 0, hwp: 1, xlsx: 2, docx: 3 };
+    var fmts = (f.formats || []).slice();
+    var order = { pdf: 0, hwp: 1, xlsx: 2, docx: 3 };
+    var sorted = fmts.slice().sort(function (a, b) {
       return (order[a.type] == null ? 9 : order[a.type]) - (order[b.type] == null ? 9 : order[b.type]);
-    }).map(function (x) { return fileBtn(x, f); }).join('');
+    });
+    function pick(type) {
+      for (var i = 0; i < fmts.length; i++) if (fmts[i].type === type) return fmts[i];
+      return null;
+    }
+    var pdf = pick('pdf'), hwp = pick('hwp'), xlsx = pick('xlsx'), docx = pick('docx');
+    var hasHwp = !!hwp, hasXlsx = !!xlsx;
+
+    // 카드에 드러나는 행동은 두 개뿐 — 미리보기(PDF)와 다운로드(고쳐 쓸 원본 파일).
+    // 형식 선택·원본 페이지·공유·요청은 '자세히'를 열면 나옵니다.
+    var previewFmt = pdf || null;
+    var previewHref = previewFmt ? previewFmt.url : (f.page || '');
+    var previewLabel = previewFmt ? '미리보기' : '원본 보기';
+    var previewIcon = previewFmt ? 'fa-file-pdf' : 'fa-arrow-up-right-from-square';
+    var dlFmt = isFree ? (xlsx || docx || pdf || hwp) : (hwp || pdf || xlsx || docx);
+    var dlExternal = dlFmt ? String(dlFmt.url || '').indexOf('http') === 0 : false;
+    var dlTitle = dlFmt ? ((dlFmt.label || String(dlFmt.type || '').toUpperCase()) + ' 내려받기') : '';
+
     var pageLabel = f.pageLabel || (f.type === 'bank' ? '서식함 열기' : '원본 페이지');
     var pageBtn = f.page
       ? '<a href="' + escapeHtml(f.page) + '" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl bg-white hover:bg-[#fff8ea] text-[#7a6448] border-2 border-[#f0e3ca] text-[11px] font-bold transition">' +
         '<i class="fa-solid fa-arrow-up-right-from-square text-[9px] text-[#c0ac8a]"></i>' + escapeHtml(pageLabel) + '</a>'
       : '';
-    var hasHwp = (f.formats || []).some(function (x) { return x.type === 'hwp'; });
-    var hasXlsx = (f.formats || []).some(function (x) { return x.type === 'xlsx'; });
+
     var head = isPremium
       ? '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-extrabold" style="background:#fff6df;color:#7a5a1c;border:1.5px solid #e8c46a">' +
-        '<i class="fa-solid fa-gem text-[9px] text-[#c9a227]"></i>프리미엄 · 직접 제작</span>'
+        '<i class="fa-solid fa-gem text-[9px] text-[#c9a227]"></i>프리미엄</span>'
       : isFree
       ? '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-extrabold" style="background:#fff0ea;color:#b3401c;border:1.5px solid #ffc0ad">' +
-        '<i class="fa-solid fa-pen-ruler text-[9px]"></i>' + (f.type === 'civil' ? '민간·회사 · 참고용' : '자유 양식 · 참고용') + '</span>'
+        '<i class="fa-solid fa-pen-ruler text-[9px]"></i>' + (f.type === 'civil' ? '민간·회사' : '자유 양식') + '</span>'
       : '<span class="badge-cat inline-flex items-center px-2.5 py-1 rounded-full text-[10px] font-extrabold" style="background:' + t.bg + ';color:' + t.fg + ';border:1.5px solid ' + t.bd + '">' +
         escapeHtml(f.cat) + '</span>';
-    return '<article id="form-' + escapeHtml(f.id) + '" class="card fade-in p-3.5 sm:p-4 flex flex-col gap-2 ' + (isFree ? 'card-free' : '') + '"' +
+
+    var primary =
+      (previewHref
+        ? '<a href="' + escapeHtml(previewHref) + '" target="_blank" rel="noopener" class="card-btn card-btn-main" ' +
+          'title="' + escapeHtml(previewFmt ? 'PDF로 바로 보기 (인쇄도 됩니다)' : pageLabel + ' 열기') + '">' +
+          '<i class="fa-solid ' + previewIcon + '"></i>' + previewLabel + '</a>'
+        : '') +
+      (dlFmt
+        ? '<a href="' + escapeHtml(dlFmt.url) + '"' + (dlExternal ? ' target="_blank" rel="noopener"' : ' download="' + escapeHtml(dlFmt.filename || '') + '"') +
+          ' class="card-btn card-btn-dl" title="' + escapeHtml(dlTitle) + '"><i class="fa-solid fa-download"></i>다운로드</a>'
+        : '') +
+      '<button type="button" data-card-more="1" aria-expanded="false" class="card-btn card-btn-more" title="파일 형식·공유·요청 보기">' +
+        '<i class="fa-solid fa-chevron-down"></i>자세히</button>';
+
+    var detail =
+      '<div class="card-more hidden mt-2.5 pt-2.5 border-t-2 border-dashed border-[#f2e3c8]">' +
+        '<div class="flex flex-wrap items-center gap-1.5">' + sorted.map(function (x) { return fileBtn(x, f); }).join('') + pageBtn + shareBtn(f) + '</div>' +
+        (hasHwp && !hasXlsx ? '<p class="mt-1.5 text-[10.5px] text-[#a6926f]">엑셀판은 아직 없어요 · 필요하면 요청해 주세요</p>' : '') +
+        (hasHwp && !hasXlsx ? '<div class="mt-1">' + requestBtn(f, 'excel') + '</div>' : '') +
+        (hasXlsx && !isFree && f.xlsxTier === 'rough'
+          ? '<p class="mt-1.5 text-[10.5px] text-[#a6926f] leading-snug"><i class="fa-solid fa-circle-info mr-1"></i>엑셀은 참고용 변환본이에요 — 서체·여백이 원본과 달라요</p>'
+          : '') +
+        (hasXlsx && !isFree && f.xlsxTier !== 'rough'
+          ? '<p class="mt-1.5 text-[10.5px] text-[#a6926f] leading-snug"><i class="fa-solid fa-circle-check text-[#12b8a6] mr-1"></i>표 구조·한글 검증 통과 — 제출은 HWP·PDF 원본</p>'
+          : '') +
+        (isFree ? '<div class="mt-1.5">' + requestBtn(f, 'free') + '</div>' : '') +
+      '</div>';
+
+    return '<article id="form-' + escapeHtml(f.id) + '" class="card fade-in p-3.5 sm:p-4 flex flex-col gap-1.5 ' + (isFree ? 'card-free' : '') + '"' +
         (isPremium ? ' style="border-color:#e8c46a"' : (isFree ? '' : ' style="border-color:' + t.bd + '"')) + '>' +
       '<div class="flex items-center justify-between gap-2">' + head +
         '<span class="text-[10.5px] font-bold text-[#a6926f] truncate max-w-[55%]" title="' + escapeHtml(f.agency) + '">' + escapeHtml(f.agency) + (f.subcat ? ' · ' + escapeHtml(f.subcat) : '') + '</span>' +
       '</div>' +
       '<h3 class="text-[15px] sm:text-[15.5px] font-black text-[#241c14] leading-snug clamp-2">' + escapeHtml(f.name) + '</h3>' +
       (isPremium
-        ? '<p class="text-[11px] font-bold text-[#7a5a1c] leading-snug"><i class="fa-solid fa-wand-magic-sparkles text-[#c9a227] mr-1"></i>' + escapeHtml(f.basis || '법정 서식 아님 · 서식왕 직접 제작') + '</p>'
+        ? '<p class="text-[11px] font-bold text-[#7a5a1c] leading-snug clamp-1"><i class="fa-solid fa-wand-magic-sparkles text-[#c9a227] mr-1"></i>' + escapeHtml(f.basis || '법정 서식 아님 · 서식왕 직접 제작') + '</p>'
         : isFree
-        ? '<p class="text-[11px] font-bold text-[#b3401c] leading-snug"><i class="fa-solid fa-triangle-exclamation text-[#ff9c7a] mr-1"></i>' + (f.type === 'civil' ? escapeHtml(f.basis || '법정 서식 아님 · 회사·직장 관용 양식') + '입니다' : '법정 양식이 아닌 통용 양식으로, 내용은 직접 확인하세요') + '</p>'
-        : '<p class="text-[11px] text-[#8a7860] leading-snug clamp-2" title="' + escapeHtml(f.basis) + '"><i class="fa-solid fa-scale-balanced text-[#d8c6a4] mr-1"></i>' + escapeHtml(f.basis) + '</p>') +
-      (f.note ? '<p class="text-[11.5px] text-[#6b5a45] leading-snug clamp-2">' + escapeHtml(f.note) + '</p>' : '') +
-      '<div class="mt-auto pt-2 flex flex-wrap items-center gap-1.5">' + (formats + pageBtn + shareBtn(f)) + '</div>' +
-      (hasHwp && !hasXlsx ? '<p class="text-[10.5px] text-[#a6926f]">엑셀판은 아직 없어요 · 필요하면 요청해 주세요</p>' : '') +
-      (hasHwp && !hasXlsx ? '<div>' + requestBtn(f, 'excel') + '</div>' : '') +
-
-      (hasXlsx && !isFree && f.xlsxTier === 'rough'
-        ? '<p class="text-[10.5px] text-[#a6926f] leading-snug"><i class="fa-solid fa-circle-info mr-1"></i>참고용 변환본이에요 — 서체·여백이 원본과 달라요</p>'
-        : '') +
-      (hasXlsx && !isFree && f.xlsxTier !== 'rough'
-        ? '<p class="text-[10.5px] text-[#a6926f] leading-snug"><i class="fa-solid fa-circle-check text-[#12b8a6] mr-1"></i>표 구조·한글 검증 통과 — 제출은 HWP·PDF 원본</p>'
-        : '') +
-      (isFree ? '<div class="pt-1">' + requestBtn(f, 'free') + '</div>' : '') +
+        ? '<p class="text-[11px] font-bold text-[#b3401c] leading-snug clamp-1"><i class="fa-solid fa-triangle-exclamation text-[#ff9c7a] mr-1"></i>' + (f.type === 'civil' ? escapeHtml(f.basis || '법정 서식 아님 · 회사·직장 관용 양식') : '법정 양식이 아닌 참고용 양식') + '</p>'
+        : '<p class="text-[11px] text-[#8a7860] leading-snug clamp-1" title="' + escapeHtml(f.basis) + '"><i class="fa-solid fa-scale-balanced text-[#d8c6a4] mr-1"></i>' + escapeHtml(f.basis) + '</p>') +
+      (f.note ? '<p class="text-[11.5px] text-[#6b5a45] leading-snug clamp-1">' + escapeHtml(f.note) + '</p>' : '') +
+      '<div class="mt-auto pt-2 flex items-center gap-1.5">' + primary + '</div>' +
+      detail +
       '</article>';
   }
 
@@ -1517,6 +1553,43 @@
     }
     reqCountPaint();
   }
+
+  // 카드의 '자세히' — 주 행동(미리보기·다운로드) 뒤에 숨은 형식·공유·요청을 펼친다
+  function bindCardMore() {
+    if (window.__cardMoreBound) return;
+    window.__cardMoreBound = true;
+    document.addEventListener('click', function (e) {
+      var el = e.target.closest ? e.target.closest('[data-card-more]') : null;
+      if (!el) return;
+      var art = el.closest ? el.closest('.card') : null;
+      if (!art) return;
+      var box = art.querySelector('.card-more');
+      if (!box) return;
+      var open = box.classList.contains('hidden');
+      box.classList.toggle('hidden', !open);
+      el.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var ic = el.querySelector('i');
+      if (ic) ic.className = 'fa-solid ' + (open ? 'fa-chevron-up' : 'fa-chevron-down');
+      if (open) el.classList.add('is-open');
+      else el.classList.remove('is-open');
+    });
+  }
+
+  // 다른 화면(agency-ui.js)이 카드·색인을 그대로 쓸 수 있게 넘긴다
+  window.DOCUHUB_UI = {
+    forms: FORMS,
+    card: card,
+    esc: escapeHtml,
+    idOf: idOf,
+    theme: theme,
+    bindCardMore: bindCardMore
+  };
+
+  var _init = init;
+  init = function () {
+    _init();
+    bindCardMore();
+  };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();

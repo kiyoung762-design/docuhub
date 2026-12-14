@@ -108,6 +108,17 @@
     .is-shared { box-shadow: 0 0 0 4px rgba(255, 178, 0, .45); border-color: #ffb200; }
     .card-free { background: linear-gradient(180deg, #fffdf4 0%, #ffffff 60%); border-color: #ffd9a3; }
 
+    /* 분류 진입 탭 · 카드 버튼 · 메뉴 시트 (버튼 과밀 정리) */
+    .seg-btn { flex: none; padding: 5px 12px; border-radius: 999px; border: 2px solid #ffe3b0; background: #fff; color: #8a5a00; font-size: 11.5px; font-weight: 900; line-height: 1.2; transition: background .15s ease, color .15s ease, border-color .15s ease; }
+    .seg-btn:active { transform: scale(.96); }
+    .card-btn { display: inline-flex; align-items: center; gap: 5px; padding: 7px 11px; border-radius: 12px; font-size: 11.5px; font-weight: 900; border: 2px solid transparent; transition: filter .15s ease, background .15s ease; }
+    .card-btn i { font-size: 10.5px; }
+    .card-btn-main { background: linear-gradient(180deg, #ff8a6b 0%, #ff5f3c 100%); color: #fff; box-shadow: 0 8px 16px -12px rgba(255, 95, 60, .9); }
+    .card-btn-dl { background: #fff8ea; color: #8a5a00; border-color: #ffd37a; }
+    .card-btn-more { margin-left: auto; background: #fff; color: #a6926f; border-color: #f0e3ca; padding: 7px 9px; }
+    .card-btn-more.is-open { background: #fff3d9; color: #8a5a00; border-color: #ffe0a8; }
+    .menu-item { display: inline-flex; align-items: center; gap: 6px; padding: 10px; border-radius: 14px; background: #fffdf8; border: 1.5px solid #ffe9c7; color: #5a4a35; font-size: 12px; font-weight: 800; text-align: left; }
+    .menu-item:active { transform: scale(.98); }
     .clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
     .clamp-1 { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
     .modal-backdrop { backdrop-filter: blur(4px); }
@@ -146,14 +157,14 @@
   <!-- ===================== 헤더 ===================== -->
   <header class="sticky top-0 z-40 bg-[#fffdf8]/92 backdrop-blur border-b-2 border-[#ffe4b0]">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
-      <div class="h-16 sm:h-[70px] flex items-center justify-between gap-2">
+      <div class="h-14 sm:h-16 flex items-center justify-between gap-2">
         <a href="./" class="flex items-center gap-2.5 min-w-0 group" aria-label="서식왕 홈">
           <span class="relative shrink-0">
-            <img src="icons/seosikwang-face.png" alt="왕관 쓴 서식 캐릭터" class="w-11 h-11 sm:w-12 sm:h-12 object-contain logo-shadow" />
+            <img src="icons/seosikwang-face.png" alt="왕관 쓴 서식 캐릭터" class="w-9 h-9 sm:w-10 sm:h-10 object-contain logo-shadow" />
           </span>
           <span class="min-w-0">
             <span class="flex items-baseline gap-1.5">
-              <strong class="text-[19px] sm:text-[22px] font-black tracking-tight text-[#2a2118]">서식왕</strong>
+              <strong class="text-[17px] sm:text-[20px] font-black tracking-tight text-[#2a2118]">서식왕</strong>
               <i class="fa-solid fa-crown text-[#ffb200] text-[11px] sm:text-xs -translate-y-0.5"></i>
               <span class="hidden sm:inline text-[10px] font-extrabold text-[#8a5a00] bg-[#fff1cf] border border-[#ffd37a] rounded-full px-2 py-0.5">공식 원본</span>
               <span class="hidden sm:inline text-[10px] font-extrabold text-[#b3401c] bg-[#ffe9e1] border border-[#ffc0ad] rounded-full px-2 py-0.5">자유 양식</span>
@@ -163,114 +174,113 @@
         </a>
 
         <div class="flex items-center gap-1.5 shrink-0">
-          <a href="#sources" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-bold text-[#7a6448] hover:bg-[#fff3d9] transition">
-            <i class="fa-solid fa-link text-[11px] text-[#d0a860]"></i> 출처
-          </a>
-          <button type="button" data-guide-list="1" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-[#fff7e2] border-2 border-[#ffd37a] text-[#7a4d00] text-xs font-extrabold transition active:scale-95" title="혼자하기 가이드 — 신청 절차·준비물·비용" aria-label="혼자하기 가이드">
-            <i class="fa-solid fa-route text-[11px]"></i>
-            <span class="hidden md:inline">혼자하기 가이드</span>
-            <span class="md:hidden">가이드</span>
-          </button>
-          <button type="button" onclick="openMyRequests()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-white border-2 border-[#ffe0a8] text-[#8a5a00] text-xs font-extrabold transition active:scale-95" title="내가 보낸 서식 요청" aria-label="내가 보낸 서식 요청">
-            <i class="fa-solid fa-clipboard-list text-[11px]"></i>
-            <span class="hidden sm:inline">내 요청</span>
-            <b id="reqCount" style="display:none;background:#ffb200;color:#fff;border-radius:999px;padding:0 5px;font-size:10px;line-height:15px">0</b>
-          </button>
-          <div id="pklAuth" class="flex items-center"></div>
-          <a href="dojang.html" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-white border-2 border-[#ffe0a8] text-[#8a5a00] text-xs font-extrabold transition active:scale-95" title="도장·싸인 만들기 — 이름만 넣으면 도장 완성" aria-label="도장·싸인 만들기">
-            <i class="fa-solid fa-stamp text-[11px]"></i>
-            <span class="hidden sm:inline">도장·싸인</span>
-            <span class="sm:hidden">도장</span>
-          </a>
-          <button type="button" onclick="shareApp()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border-2 border-[#ffe0a8] text-[#8a5a00] text-xs font-extrabold transition active:scale-95" aria-label="서식왕을 카카오톡으로 공유" title="카톡으로 서식왕 보내기">
-            <i class="fa-solid fa-share-nodes text-[11px]"></i>
-            <span class="hidden sm:inline">공유</span>
-          </button>
-          <button type="button" onclick="openInfo()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full btn-gold text-xs font-extrabold transition active:scale-95">
-            <i class="fa-solid fa-circle-info text-[11px]"></i>
-            <span>이용 안내</span>
+          <button type="button" id="menu-btn" onclick="openMenu()" aria-controls="menu-sheet" aria-expanded="false"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border-2 border-[#ffe0a8] text-[#8a5a00] text-xs font-extrabold transition active:scale-95"
+            title="가이드·도장·공유·내 요청·로그인" aria-label="메뉴 열기">
+            <i class="fa-solid fa-bars text-[12px]"></i><span>메뉴</span>
           </button>
         </div>
       </div>
     </div>
   </header>
 
+  <!-- ===================== 메뉴 시트 (헤더에 있던 버튼을 한 곳에) ===================== -->
+  <div id="menu-sheet" class="hidden fixed inset-0 z-50 bg-[#2a2118]/55 modal-backdrop flex items-end sm:items-center justify-center p-0 sm:p-4" onclick="if(event.target===this)closeMenu()">
+    <div class="bg-white w-full sm:max-w-sm rounded-t-[26px] sm:rounded-[26px] shadow-2xl border-2 border-[#ffe0a8] overflow-hidden">
+      <div class="px-5 py-3.5 border-b border-[#ffe9c7] flex items-center justify-between bg-[#fffdf8]">
+        <h3 class="text-sm font-black text-[#241c14]"><i class="fa-solid fa-crown text-[#ffb200] text-xs mr-1"></i>서식왕 메뉴</h3>
+        <button type="button" onclick="closeMenu()" class="p-1.5 rounded-full text-[#a6926f] hover:bg-[#fff3d9]" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="p-3 grid grid-cols-2 gap-1.5">
+        <button type="button" data-guide-list="1" onclick="closeMenu()" class="menu-item"><i class="fa-solid fa-route text-[#e59b00]"></i>혼자하기 가이드</button>
+        <button type="button" onclick="closeMenu();openMyRequests()" class="menu-item"><i class="fa-solid fa-clipboard-list text-[#8a5a00]"></i>내 요청 <b id="reqCount" style="display:none;background:#ffb200;color:#fff;border-radius:999px;padding:0 5px;font-size:10px;line-height:15px">0</b></button>
+        <a href="dojang.html" class="menu-item"><i class="fa-solid fa-stamp text-[#8a5a00]"></i>도장·싸인 만들기</a>
+        <button type="button" onclick="closeMenu();shareApp()" class="menu-item"><i class="fa-solid fa-share-nodes text-[#8a5a00]"></i>카톡으로 공유</button>
+        <a href="#sources" onclick="closeMenu()" class="menu-item"><i class="fa-solid fa-link text-[#d0a860]"></i>서식 원본 배포처</a>
+        <a href="#install-guide" onclick="closeMenu()" class="menu-item"><i class="fa-solid fa-mobile-screen text-[#12b8a6]"></i>앱으로 설치</a>
+        <button type="button" onclick="closeMenu();openInfo()" class="menu-item"><i class="fa-solid fa-circle-info text-[#ffb200]"></i>이용 안내</button>
+        <div id="pklAuth" class="menu-item justify-start"></div>
+      </div>
+    </div>
+  </div>
+
   <main class="flex-1">
-    <!-- ===================== 검색 히어로 ===================== -->
+    <!-- ===================== 검색 히어로 (첫 화면: 제목 + 검색 + 분류) ===================== -->
     <section class="relative overflow-hidden">
       <div class="absolute inset-0 dotty pointer-events-none" aria-hidden="true"></div>
-      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-7 sm:pt-11 lg:pt-14 pb-6 sm:pb-9">
-        <div class="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-7">
-          <div class="flex items-center gap-3 sm:block shrink-0">
-            <img src="icons/seosikwang-face.png" alt="" class="w-20 h-20 sm:w-28 sm:h-28 lg:w-32 lg:h-32 object-contain logo-shadow float" />
-            <div class="sm:hidden">
-              <p class="text-[11px] font-extrabold text-[#b8791a]">법정 서식은 원본만</p>
-              <p class="text-[13px] font-extrabold text-[#2a2118] leading-tight">이름만 치면<br />바로 나와요</p>
-            </div>
-          </div>
+      <div class="relative max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 pt-3 sm:pt-7 pb-2.5 sm:pb-6">
+        <div class="flex items-center gap-2.5 sm:gap-5">
+          <img src="icons/seosikwang-face.png" alt="왕관 쓴 서식 캐릭터" class="w-9 h-9 sm:w-16 sm:h-16 object-contain logo-shadow shrink-0 sm:float" />
           <div class="min-w-0 flex-1">
-            <span class="hidden sm:inline-flex items-center gap-1.5 text-[11px] font-extrabold text-[#8a5a00] bg-[#fff1cf]/90 border border-[#ffd37a] rounded-full px-3 py-1 shadow-sm">
-              <i class="fa-solid fa-stamp text-[10px]"></i>
-              법령 별지서식 · 부처 표준서식 · 법원 양식 · 은행 서식 · 자유 양식 · 프리미엄 자동계산
-            </span>
-            <h1 class="mt-2 sm:mt-3 text-[27px] leading-[1.2] sm:text-[40px] sm:leading-[1.16] lg:text-[46px] font-black tracking-tight text-[#241c14]">
-              <span class="text-[#ff6b4a]">원서식</span>을<br class="sm:hidden" />
-              <span class="bg-gradient-to-r from-[#ff9f1c] to-[#ff5f3c] bg-clip-text text-transparent">한 곳에서</span>.
+            <h1 class="text-[19px] sm:text-[30px] leading-tight font-black tracking-tight text-[#241c14]">
+              <span class="text-[#ff6b4a]">원서식</span>을 <span class="bg-gradient-to-r from-[#ff9f1c] to-[#ff5f3c] bg-clip-text text-transparent">한 곳에서</span>.
             </h1>
-            <p class="mt-2 text-[13px] sm:text-[15px] text-[#6b5a45] leading-relaxed">
-              카운터에서 반려되지 않게, <strong class="text-[#2a2118]">기관이 배포한 그 파일</strong>을 연결합니다.
-              근거 법령과 소관 기관도 함께 보여 드려요.
+            <p class="hidden sm:block mt-1 text-[13px] text-[#6b5a45] leading-relaxed">
+              카운터에서 반려되지 않게, <strong class="text-[#2a2118]">기관이 배포한 그 파일</strong>을 연결합니다. 근거 법령과 소관 기관도 함께 보여 드려요.
             </p>
           </div>
         </div>
 
-        <div class="mt-5 sm:mt-6 max-w-3xl lg:max-w-2xl lg:mx-auto">
-          <div class="search-shell flex items-center gap-2 rounded-[26px] px-3 sm:px-5 py-2 sm:py-2.5">
-            <i class="fa-solid fa-magnifying-glass text-[#ffb200] text-base sm:text-lg shrink-0"></i>
+        <div class="mt-2.5 sm:mt-4 max-w-3xl lg:max-w-2xl lg:mx-auto">
+          <div class="search-shell flex items-center gap-2 rounded-[22px] px-2.5 sm:px-4 py-1.5 sm:py-2">
+            <i class="fa-solid fa-magnifying-glass text-[#ffb200] text-base shrink-0"></i>
             <label for="search-input" class="sr-only">서식명 검색</label>
             <input id="search-input" type="search" autocomplete="off" enterkeyhint="search"
-              placeholder="서식명을 입력하세요 (예: 임대차 신고, 퇴직금, 지급명령)"
-              class="search-input flex-1 min-w-0 bg-transparent text-[15px] sm:text-[17px] font-semibold text-[#241c14] placeholder:text-[#b8a888] placeholder:font-medium py-2" />
-            <button id="clear-btn" type="button" onclick="clearSearch()" class="hidden shrink-0 w-8 h-8 rounded-full text-[#b8a888] hover:text-[#7a6448] hover:bg-[#fff3d9]" aria-label="검색어 지우기">
-              <i class="fa-solid fa-xmark"></i>
+              placeholder="서식명을 입력하세요 (예: 임대차 신고, 퇴직금)"
+              class="search-input flex-1 min-w-0 bg-transparent text-[15px] sm:text-[16px] font-semibold text-[#241c14] placeholder:text-[#b8a888] placeholder:font-medium py-2" />
+            <button id="clear-btn" type="button" onclick="clearSearch()" class="hidden shrink-0 w-7 h-7 rounded-full text-[#b8a888] hover:text-[#7a6448] hover:bg-[#fff3d9]" aria-label="검색어 지우기">
+              <i class="fa-solid fa-xmark text-[13px]"></i>
             </button>
-            <button type="button" onclick="runSearchNow()" class="shrink-0 inline-flex items-center gap-1.5 px-4 sm:px-5 py-2.5 rounded-full btn-coral text-[13px] sm:text-sm font-extrabold transition active:scale-95">
-              찾기 <i class="fa-solid fa-arrow-right text-[11px]"></i>
+            <button type="button" onclick="runSearchNow()" class="shrink-0 inline-flex items-center gap-1 px-3.5 sm:px-4 py-2 rounded-full btn-coral text-[12.5px] sm:text-sm font-extrabold transition active:scale-95">
+              찾기 <i class="fa-solid fa-arrow-right text-[10px]"></i>
             </button>
           </div>
 
-          <div class="mt-3 flex flex-wrap items-center gap-1.5" id="quick-chips" aria-label="많이 찾는 서식"></div>
+          <p class="mt-2 rounded-xl bg-[#fff8ea]/80 border border-[#ffe9c7] px-2.5 py-1.5 text-[10.5px] sm:text-[11.5px] font-semibold text-[#8a6a3a] leading-snug" role="note">아직 부족한 게 많아요. 대신 필요한 서식은 매일 조금씩 채워지고 있어요&nbsp;🌱</p>
 
-          <div class="mt-3">
-            <p class="text-[11px] font-black text-[#8a5a00] flex items-center gap-1.5"><i class="fa-solid fa-route text-[10px] text-[#e59b00]"></i>혼자하기 가이드 — 준비물·순서·비용</p>
-            <div id="guide-chips" class="mt-1.5 flex gap-1.5 overflow-x-auto no-scrollbar py-0.5" aria-label="혼자하기 가이드 바로가기"></div>
+          <div class="mt-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar" id="quick-chips" aria-label="많이 찾는 서식"></div>
+
+          <div class="mt-1.5 flex items-center justify-between gap-2">
+            <p class="min-w-0 truncate text-[10.5px] sm:text-[11.5px] font-bold text-[#a6926f]">법령 별지 · 부처 · 법원 · 은행 · 지자체 · 자체 양식</p>
+            <button type="button" id="hero-more-btn" onclick="toggleHeroMore()" aria-expanded="false" aria-controls="hero-more"
+              class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white border-2 border-[#ffe3b0] text-[10.5px] font-extrabold text-[#8a5a00] active:scale-95">
+              더보기 <i class="fa-solid fa-chevron-down text-[9px]"></i>
+            </button>
           </div>
 
-          <p class="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11.5px] sm:text-xs text-[#7a6448]">
-            <span class="inline-flex items-center gap-1.5 font-bold text-[#8a5a00] bg-[#fff1cf] border border-[#ffe0a8] rounded-full px-2.5 py-1">
-              <i class="fa-solid fa-lightbulb text-[10px]"></i>
-              한글(hwp)은 편집용 · 그냥 보기·인쇄는 PDF
-            </span>
-            <span class="hidden sm:inline text-[#a6926f]">폰에서 열 때 인증·뷰어 없이 바로 보이는 PDF를 먼저 두었어요.</span>
-          </p>
-        </div>
-
-        <div class="mt-4 flex flex-wrap items-center gap-1.5 text-[11px] sm:text-xs">
-          <span id="stat-premium-wrap" class="hidden"><span class="inline-flex items-center gap-1.5 font-bold bg-white border border-[#e8c46a] text-[#7a5a1c] rounded-full px-3 py-1.5 shadow-sm"><i class="fa-solid fa-gem text-[#c9a227]"></i>프리미엄 <strong class="text-[#241c14]" id="stat-premium">0</strong>종</span></span>
-          <span class="inline-flex items-center gap-1.5 font-bold bg-white border border-[#ffe0a8] text-[#8a5a00] rounded-full px-3 py-1.5 shadow-sm"><i class="fa-solid fa-database text-[#12b8a6]"></i>공식 서식 <strong class="text-[#241c14]" id="stat-count">0</strong>종</span>
-          <span id="stat-free-wrap" class="hidden"><span class="inline-flex items-center gap-1.5 font-bold bg-white border border-[#ffc0ad] text-[#b3401c] rounded-full px-3 py-1.5 shadow-sm"><i class="fa-solid fa-pen-ruler text-[#ff6b4a]"></i>자유 양식 <strong class="text-[#241c14]" id="stat-free">0</strong>종</span></span>
-          <span id="stat-civil-wrap" class="hidden"><span class="inline-flex items-center gap-1.5 font-bold bg-white border border-[#ffc0ad] text-[#b3401c] rounded-full px-3 py-1.5 shadow-sm"><i class="fa-solid fa-briefcase text-[#ff6b4a]"></i>직접 제작 <strong class="text-[#241c14]" id="stat-civil">0</strong>종</span></span>
-          <span class="inline-flex items-center gap-1.5 font-bold bg-white border border-[#c8f0e8] text-[#0b7a6e] rounded-full px-3 py-1.5 shadow-sm"><i class="fa-solid fa-circle-check text-[#12b8a6]"></i>링크 <strong class="text-[#241c14]" id="stat-verified">-</strong> 확인</span>
-          <span class="inline-flex items-center gap-1.5 font-bold bg-white border border-[#e5d6ff] text-[#5b3ecf] rounded-full px-3 py-1.5 shadow-sm"><i class="fa-solid fa-file-arrow-down text-[#7c5cff]"></i>HWP · PDF · 엑셀</span>
+          <div id="hero-more" class="hidden mt-2 space-y-2">
+            <div>
+              <p class="text-[11px] font-black text-[#8a5a00] flex items-center gap-1.5"><i class="fa-solid fa-route text-[10px] text-[#e59b00]"></i>혼자하기 가이드 — 준비물·순서·비용</p>
+              <div id="guide-chips" class="mt-1.5 flex gap-1.5 overflow-x-auto no-scrollbar py-0.5" aria-label="혼자하기 가이드 바로가기"></div>
+            </div>
+            <p class="text-[11px] text-[#7a6448] leading-relaxed">
+              <span class="inline-flex items-center gap-1 font-bold text-[#8a5a00] bg-[#fff1cf] border border-[#ffe0a8] rounded-full px-2.5 py-1">
+                <i class="fa-solid fa-lightbulb text-[10px]"></i>한글(hwp)은 편집용 · 그냥 보기·인쇄는 PDF
+              </span>
+            </p>
+            <div class="flex flex-wrap items-center gap-1.5 text-[10.5px]">
+              <span id="stat-premium-wrap" class="hidden"><span class="inline-flex items-center gap-1 font-bold bg-white border border-[#e8c46a] text-[#7a5a1c] rounded-full px-2.5 py-1"><i class="fa-solid fa-gem text-[#c9a227]"></i>프리미엄 <strong class="text-[#241c14]" id="stat-premium">0</strong>종</span></span>
+              <span class="inline-flex items-center gap-1 font-bold bg-white border border-[#ffe0a8] text-[#8a5a00] rounded-full px-2.5 py-1"><i class="fa-solid fa-database text-[#12b8a6]"></i>공식 <strong class="text-[#241c14]" id="stat-count">0</strong>종</span>
+              <span id="stat-free-wrap" class="hidden"><span class="inline-flex items-center gap-1 font-bold bg-white border border-[#ffc0ad] text-[#b3401c] rounded-full px-2.5 py-1"><i class="fa-solid fa-pen-ruler text-[#ff6b4a]"></i>자유 양식 <strong class="text-[#241c14]" id="stat-free">0</strong>종</span></span>
+              <span id="stat-civil-wrap" class="hidden"><span class="inline-flex items-center gap-1 font-bold bg-white border border-[#ffc0ad] text-[#b3401c] rounded-full px-2.5 py-1"><i class="fa-solid fa-briefcase text-[#ff6b4a]"></i>직접 제작 <strong class="text-[#241c14]" id="stat-civil">0</strong>종</span></span>
+              <span class="inline-flex items-center gap-1 font-bold bg-white border border-[#c8f0e8] text-[#0b7a6e] rounded-full px-2.5 py-1"><i class="fa-solid fa-circle-check text-[#12b8a6]"></i>링크 <strong class="text-[#241c14]" id="stat-verified">-</strong> 확인</span>
+            </div>
+          </div>
         </div>
       </div>
       <div class="gold-rule h-1 w-full" aria-hidden="true"></div>
     </section>
 
-    <!-- ===================== 카테고리 ===================== -->
-    <section class="bg-[#fffdf8]/95 border-b border-[#ffe9c7] sticky top-16 sm:top-[70px] z-30">
+    <!-- ===================== 분류 진입 (주제별 · 부서별 · 관공서별) ===================== -->
+    <section id="cat-strip" class="bg-[#fffdf8]/95 border-b border-[#ffe9c7] sticky top-14 sm:top-16 z-30">
       <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
-        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-2.5" id="category-tabs" role="tablist" aria-label="분야"></div>
+        <div id="view-tabs" class="flex items-center gap-1 pt-1.5 pb-1" role="tablist" aria-label="분류 방식">
+          <button type="button" role="tab" data-view="topic" aria-selected="true" class="seg-btn">주제별</button>
+          <button type="button" role="tab" data-view="dept" aria-selected="false" class="seg-btn">부서별</button>
+          <button type="button" role="tab" data-view="agency" aria-selected="false" class="seg-btn">관공서별</button>
+          <span class="ml-auto shrink-0 text-[10.5px] font-bold text-[#b09a76] hidden sm:inline">기관이 낸 그대로</span>
+        </div>
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-0.5 pb-2" id="category-tabs" role="tablist" aria-label="분야"></div>
       </div>
     </section>
 
@@ -289,6 +299,24 @@
           <div id="dept-subchips" class="mt-2 flex gap-1.5 overflow-x-auto no-scrollbar py-0.5" aria-label="부서 안 분류"></div>
         </div>
         <div id="dept-body" class="px-3.5 sm:px-5 py-4"></div>
+      </div>
+    </section>
+
+    <!-- ===================== 관공서별 (분류 진입 탭에서 관공서별을 눌렀을 때) ===================== -->
+    <section id="agency-panel" class="hidden max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-6">
+      <div class="rounded-[26px] border-2 border-[#bfe8e2] bg-white shadow-sm overflow-hidden">
+        <div class="bg-gradient-to-r from-[#effcf9] to-[#fff8ea] px-3.5 sm:px-5 py-3.5 border-b-2 border-[#e6f7f4]">
+          <div class="flex items-start justify-between gap-2">
+            <div class="min-w-0">
+              <h2 class="text-[15px] sm:text-lg font-black text-[#0b4b45]"><i class="fa-solid fa-landmark text-[#12b8a6] mr-1 text-[13px]"></i>관공서별 서식</h2>
+              <p id="agency-desc" class="mt-0.5 text-[11.5px] sm:text-xs text-[#3f6159] leading-relaxed">기관이 배포한 서식을 소관 기관별로 모았습니다.</p>
+            </div>
+            <button type="button" data-agency-close class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-white border-2 border-[#bfe8e2] text-[11px] font-extrabold text-[#0b5f57] active:scale-95"><i class="fa-solid fa-xmark text-[10px]"></i>닫기</button>
+          </div>
+          <div id="agency-tabs" class="mt-3 flex gap-1.5 overflow-x-auto no-scrollbar py-0.5" role="tablist" aria-label="관공서 묶음"></div>
+          <div id="agency-subchips" class="mt-2 flex gap-1.5 overflow-x-auto no-scrollbar py-0.5" aria-label="기관 안 분류"></div>
+        </div>
+        <div id="agency-body" class="px-3.5 sm:px-5 py-4"></div>
       </div>
     </section>
 
@@ -512,7 +540,9 @@
   <script src="bundles/manifest.js?v=202612141905"></script>
   <script src="guides.js?v=202612141905"></script>
   <script src="dept.js?v=202612142235"></script>
-  <script src="app.js?v=202612142215"></script>
+  <script src="agency.js?v=202612150700"></script>
+  <script src="app.js?v=202612150700"></script>
+  <script src="agency-ui.js?v=202612150700"></script>
   <script>
     // 인앱(카톡·네이버·인스타) 브라우저 판정 — 세 앱(급똥·산타박스·서식왕)이 같은 규칙을 쓴다.
     function getInAppEnv() {
@@ -613,6 +643,38 @@
       }
     })();
   </script>
+<script>
+// 메뉴 시트 — 헤더에 흩어져 있던 버튼을 한 곳에서 연다
+function openMenu() {
+  var s = document.getElementById('menu-sheet');
+  if (!s) return;
+  s.classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+  var b = document.getElementById('menu-btn');
+  if (b) b.setAttribute('aria-expanded', 'true');
+}
+function closeMenu() {
+  var s = document.getElementById('menu-sheet');
+  if (!s) return;
+  s.classList.add('hidden');
+  document.body.style.overflow = '';
+  var b = document.getElementById('menu-btn');
+  if (b) b.setAttribute('aria-expanded', 'false');
+}
+// 첫 화면 더보기 — 가이드 칩·안내·종수는 접어 두고 필요할 때만 펼친다
+function toggleHeroMore() {
+  var box = document.getElementById('hero-more');
+  var btn = document.getElementById('hero-more-btn');
+  if (!box || !btn) return;
+  var open = box.classList.contains('hidden');
+  box.classList.toggle('hidden', !open);
+  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  btn.innerHTML = open
+    ? '접기 <i class="fa-solid fa-chevron-up text-[9px]"></i>'
+    : '더보기 <i class="fa-solid fa-chevron-down text-[9px]"></i>';
+}
+document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+</script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function () { navigator.serviceWorker.register('./sw.js').catch(function () {}); });
