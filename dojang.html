@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="icons/icon-180.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&family=Noto+Serif+KR:wght@700;900&family=Nanum+Brush+Script&family=Nanum+Pen+Script&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700;900&family=Nanum+Brush+Script&family=Nanum+Pen+Script&display=swap" rel="stylesheet" />
   <style>
     :root {
       --cream: #fff8ec;
@@ -28,7 +28,7 @@
       margin: 0;
       background: var(--cream);
       color: var(--ink);
-      font-family: 'Noto Sans KR', system-ui, -apple-system, 'Malgun Gothic', sans-serif;
+      font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
       -webkit-font-smoothing: antialiased;
       padding-bottom: 28px;
     }
@@ -702,9 +702,15 @@
     txtCtx.textAlign = 'center';
     txtCtx.textBaseline = 'middle';
     txtCtx.fillStyle = txtColor;
+    txtCtx.strokeStyle = txtColor;
+    txtCtx.lineJoin = 'round';
     txtCtx.font = txtFontCss(kind, size);
     txtCtx.fillText(name, 0, 0);
-    txtCtx.globalAlpha = 0.2;
+    if (kind !== 'serif') {
+      txtCtx.lineWidth = Math.max(1, size * 0.012);
+      txtCtx.strokeText(name, 0, 0);
+    }
+    txtCtx.globalAlpha = 0.18;
     txtCtx.fillText(name, 1.3, -1.3);
     txtCtx.restore();
     txtReady = true;
@@ -747,18 +753,18 @@
   }
   function layoutChars(chars, inner) {
     var n = chars.length, pts = [], fs;
-    if (n <= 1) { fs = inner * 1.3; pts = [[0, 0]]; }
-    else if (n === 2) { fs = inner * 0.95; pts = [[0, -inner * 0.46], [0, inner * 0.46]]; }
+    if (n <= 1) { fs = inner * 1.32; pts = [[0, 0]]; }
+    else if (n === 2) { fs = inner * 0.78; pts = [[0, -inner * 0.36], [0, inner * 0.36]]; }
     else if (n === 3) {
-      fs = inner * 0.86;
-      pts = [[-inner * 0.40, -inner * 0.38], [inner * 0.40, -inner * 0.38], [0, inner * 0.46]];
+      fs = inner * 0.68;
+      pts = [[-inner * 0.33, -inner * 0.34], [inner * 0.33, -inner * 0.34], [0, inner * 0.40]];
     } else if (n === 4) {
-      fs = inner * 0.84;
-      var r = inner * 0.41;
+      fs = inner * 0.62;
+      var r = inner * 0.36;
       pts = [[r, -r], [r, r], [-r, -r], [-r, r]];
     } else {
-      fs = inner * 0.66;
-      var q = inner * 0.45;
+      fs = inner * 0.50;
+      var q = inner * 0.37;
       pts = [[q, -q], [q, q], [-q, -q], [-q, q], [0, 0]];
     }
     return { fs: fs, pts: pts };
@@ -797,9 +803,9 @@
     var fine = noiseLayer(140, 0.28);
     g.save();
     g.globalCompositeOperation = 'destination-out';
-    g.globalAlpha = strength * 0.85;
+    g.globalAlpha = strength * 0.55;
     g.drawImage(big, 0, 0, cv.width, cv.height);
-    g.globalAlpha = strength * 0.6;
+    g.globalAlpha = strength * 0.5;
     g.drawImage(mid, 0, 0, cv.width, cv.height);
     g.globalAlpha = strength * 0.3;
     g.drawImage(fine, 0, 0, cv.width, cv.height);
@@ -812,10 +818,10 @@
     g.clearRect(0, 0, S, S);
     var chars = sealChars();
     var color = sealState.color;
-    var pad = S * 0.05;
+    var pad = S * 0.055;
     var R = S / 2 - pad;
-    var ringT = R * 0.135;
-    var inner = R - ringT - S * 0.035;
+    var ringT = R * 0.108;
+    var inner = R - ringT - S * 0.055;
 
     g.save();
     g.fillStyle = color;
@@ -860,6 +866,9 @@
       g.font = '900 ' + fs + 'px "Noto Serif KR", "Nanum Myeongjo", "Malgun Gothic", serif';
       if (sealState.ink === 'solid') g.globalCompositeOperation = 'destination-out';
       g.fillStyle = color;
+      g.strokeStyle = color;
+      g.lineJoin = 'round';
+      g.lineWidth = Math.max(1.5, fs * 0.028);
       for (var k = 0; k < chars.length; k++) {
         var pt = L.pts[k];
         var jx = (k % 2 ? 1 : -1) * S * 0.0025;
@@ -868,6 +877,7 @@
         g.translate(S / 2 + pt[0] + jx, S / 2 + pt[1] + jy);
         g.rotate((k % 2 ? 1 : -1) * 0.012);
         g.fillText(chars[k], 0, fs * 0.02);
+        if (sealState.ink !== 'solid') g.strokeText(chars[k], 0, fs * 0.02);
         g.restore();
       }
       g.restore();
@@ -878,10 +888,10 @@
       copy.width = copy.height = S;
       copy.getContext('2d').drawImage(sealCv, 0, 0);
       g.save();
-      g.globalAlpha = 0.26;
+      g.globalAlpha = 0.16;
       g.drawImage(copy, S * 0.0016, S * 0.0016);
       g.restore();
-      applyTexture(sealCv, 0.5);
+      applyTexture(sealCv, 0.34);
     }
     if (sealState.withQr) paintQr();
   }
