@@ -824,9 +824,11 @@
         var i4 = (y * W + x) * 4 + 3;
         var al = d[i4];
         if (!al) continue;
-        var v = sample(n1, g1, x, y) * 0.5 + sample(n2, g2, x, y) * 0.34 + Math.random() * 0.16;
-        var keep = 1 - strength * (v < 0.42 ? v * 0.45 : (0.19 + (v - 0.42) * 1.55));
-        if (v > 0.90) keep -= strength * 0.35;          // 큰 구멍
+        var v = sample(n1, g1, x, y) * 0.46 + sample(n2, g2, x, y) * 0.36 + Math.random() * 0.18;
+        var t = (v - 0.40) / 0.60;
+        if (t < 0) t = 0; else if (t > 1) t = 1;
+        var keep = 1 - strength * Math.pow(t, 1.6);
+        if (v > 0.94) keep = 0;                          // 큰 구멍
         if (keep < 0) keep = 0;
         d[i4] = al * keep;
       }
@@ -913,7 +915,7 @@
       g.globalAlpha = 0.16;
       g.drawImage(copy, S * 0.0016, S * 0.0016);
       g.restore();
-      applyTexture(sealCv, 0.5);
+      applyTexture(sealCv, 0.95);
     }
     if (sealState.withQr) paintQr();
   }
