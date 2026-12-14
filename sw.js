@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v48'; // v48: 미리보기 창 높이(74vh) 수정 — app.js 갱신
+const CACHE = 'seosikwang-v49'; // v49: 미리보기 무대 높이(70vh, flex-basis auto) 수정 — app.js 갱신
 const SHELL = ['./', './index.html', './app.js', './guides.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {

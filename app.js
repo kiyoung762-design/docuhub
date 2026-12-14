@@ -1653,7 +1653,7 @@
           '<button type="button" id="pv-close" class="shrink-0 w-8 h-8 rounded-full text-[#a6926f] hover:bg-[#fff3d9] flex items-center justify-center" aria-label="미리보기 닫기">' +
             '<i class="fa-solid fa-xmark"></i></button>' +
         '</div>' +
-        '<div id="pv-stage" class="flex-1 relative overflow-hidden bg-[#efeadd]" style="height:74vh;min-height:300px"></div>' +
+        '<div id="pv-stage" class="relative overflow-hidden bg-[#efeadd]" style="height:70vh;min-height:280px;flex:0 1 auto"></div>' +
         '<div id="pv-foot" class="px-4 sm:px-5 py-2.5 border-t border-[#ffe9c7] bg-[#fffdf8] flex flex-wrap items-center gap-1.5 shrink-0"></div>' +
       '</div>';
     document.body.appendChild(d);
