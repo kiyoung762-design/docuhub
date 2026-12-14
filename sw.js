@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v41'; // v41: 바로 다시 만들기(remake.js) — 고르는 창 없이 새 문서 초안
+const CACHE = 'seosikwang-v42'; // v42: 스크립트 버전 쿼리 갱신(캐시된 옛 app.js 방지)
 const SHELL = ['./', './index.html', './app.js', './guides.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
