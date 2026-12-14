@@ -3,7 +3,7 @@
 // 카드의 [바로 다시 만들기] 한 번이면, 고르는 창 없이 정해진 실무 양식 틀에 맞춰
 // 새 문서 초안을 바로 만들어 화면에 펴 줍니다. (비즈폼·예스폼식 문서 구성:
 // 문서번호 · 결재란 · 제목 · 격자 표 · 작성요령 · 붙임)
-// 만든 문서는 화면에서 인쇄/PDF 저장, 워드(.doc)·HTML 내려받기, 새 번호로 다시 만들기.
+// 만든 문서는 화면에서 인쇄/PDF 저장, 한글·워드로 받기(.docx)·HTML 내려받기, 새 번호로 다시 만들기.
 //
 // 서버·AI 호출 없이 브라우저 안에서만 만듭니다(법정 서식은 대상이 아님 — 자유/민간 양식만).
 (function () {
@@ -252,6 +252,7 @@
     '#remake-sheet .rm-btn{display:inline-flex;align-items:center;gap:5px;padding:8px 12px;border-radius:12px;font-size:11.5px;font-weight:900;border:2px solid #f0e3ca;background:#fff;color:#7a6448}' +
     '#remake-sheet .rm-btn.main{background:linear-gradient(180deg,#ff8a6b,#ff5f3c);color:#fff;border-color:transparent}' +
     '#remake-sheet .rm-btn:active{transform:scale(.97)}' +
+    '#remake-sheet .rm-hint{padding:7px 16px;font-size:10.5px;line-height:1.5;color:#8a7a63;background:#fffaf0;border-bottom:1px solid #f0e3ca;flex:none}' +
     '#remake-sheet .rm-body{overflow:auto;background:#f3efe6;padding:12px;flex:1}' +
     '#remake-sheet .d-sheet{background:#fff;margin:0 auto;padding:34px 34px 26px;font-family:"Malgun Gothic","맑은 고딕","Apple SD Gothic Neo",sans-serif;color:#111;font-size:12px;line-height:1.6;max-width:760px;box-shadow:0 6px 18px -12px #00000055}' +
     '#remake-sheet .d-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}' +
@@ -289,11 +290,12 @@
         '<div class="rm-top"><div class="rm-title" id="rm-title">새로 만든 문서</div>' +
           '<button type="button" class="rm-btn" data-rm-close><i class="fa-solid fa-xmark"></i>닫기</button></div>' +
         '<div class="rm-tools">' +
-          '<button type="button" class="rm-btn main" data-rm-print><i class="fa-solid fa-print"></i>인쇄 · PDF로 저장</button>' +
-          '<button type="button" class="rm-btn" data-rm-doc><i class="fa-solid fa-file-word"></i>워드(.doc) 내려받기</button>' +
-          '<button type="button" class="rm-btn" data-rm-html><i class="fa-solid fa-code"></i>HTML 내려받기</button>' +
+          '<button type="button" class="rm-btn main" data-rm-docx><i class="fa-solid fa-file-lines"></i>한글로 받기 (.docx)</button>' +
+          '<button type="button" class="rm-btn" data-rm-print><i class="fa-solid fa-print"></i>인쇄 · PDF로 저장</button>' +
+          '<button type="button" class="rm-btn" data-rm-html><i class="fa-solid fa-code"></i>HTML로 받기</button>' +
           '<button type="button" class="rm-btn" data-rm-again><i class="fa-solid fa-rotate"></i>새 번호로 다시</button>' +
         '</div>' +
+        '<div class="rm-hint">.docx 파일을 한글에서 [파일 → 불러오기]로 열면 바로 고칠 수 있습니다. 한글 2010 이상 · MS워드에서 열립니다.</div>' +
         '<div class="rm-body" id="rm-body"></div>' +
       '</div>';
     sheet.style.display = 'none';
@@ -303,7 +305,7 @@
       var t = e.target;
       if (t === sheet || (t.closest && t.closest('[data-rm-close]'))) { close(); return; }
       if (t.closest && t.closest('[data-rm-print]')) { printDoc(); return; }
-      if (t.closest && t.closest('[data-rm-doc]')) { download('doc'); return; }
+      if (t.closest && t.closest('[data-rm-docx]')) { download('docx'); return; }
       if (t.closest && t.closest('[data-rm-html]')) { download('html'); return; }
       if (t.closest && t.closest('[data-rm-again]')) { if (cur) open(cur.form); return; }
     });
@@ -349,17 +351,459 @@
     }, 120);
   }
 
-  function download(kind) {
-    if (!cur) return;
-    var html = standalone();
-    var name = (cur.form.name || '문서').replace(/[\\/:*?"<>|]/g, '').trim();
-    var blob = new Blob(['\ufeff' + html], { type: kind === 'doc' ? 'application/msword' : 'text/html;charset=utf-8' });
+  function saveFile(blob, filename) {
     var a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = name + '_초안.' + (kind === 'doc' ? 'doc' : 'html');
+    a.download = filename;
     document.body.appendChild(a);
     a.click();
-    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 2000);
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+  }
+
+  function download(kind) {
+    if (!cur) return;
+    var name = (cur.form.name || '문서').replace(/[\\/:*?"<>|]/g, '').trim();
+    if (kind === 'docx') {
+      saveFile(docxBlob(), name + '_초안.docx');
+      return;
+    }
+    saveFile(new Blob(['\ufeff' + standalone()], { type: 'text/html;charset=utf-8' }), name + '_초안.html');
+  }
+
+  // ---------- 워드(.docx) — 브라우저에서 유효한 OOXML 직접 만들기 ----------
+  // 화면에 펼친 서식(DOM)을 워드 문단·표로 옮기고, ZIP은 무압축(store)으로 직접 씁니다.
+  // 외부 라이브러리를 쓰지 않으므로 오프라인·구형 브라우저에서도 똑같이 동작합니다.
+  var CW = 10206;   // A4 본문 폭(twips) = 210mm − 좌우 여백 15mm
+  var FONT = 'Malgun Gothic';
+  var FONT_KR = '맑은 고딕';
+
+  function px2tw(v) { return Math.round((parseFloat(v) || 0) * 15); }
+
+  function xmlEsc(s) {
+    return String(s == null ? '' : s)
+      .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '')
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  var CRC_TBL = null;
+  function crc32(u8) {
+    if (!CRC_TBL) {
+      CRC_TBL = new Uint32Array(256);
+      for (var n = 0; n < 256; n++) {
+        var c = n;
+        for (var k = 0; k < 8; k++) c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+        CRC_TBL[n] = c >>> 0;
+      }
+    }
+    var crc = 0xFFFFFFFF;
+    for (var i = 0; i < u8.length; i++) crc = (crc >>> 8) ^ CRC_TBL[(crc ^ u8[i]) & 0xFF];
+    return (crc ^ 0xFFFFFFFF) >>> 0;
+  }
+
+  // ZIP(무압축) — [Content_Types].xml 같은 작은 XML만 담으므로 store로 층분합니다.
+  function zipStore(files) {
+    var enc = new TextEncoder();
+    var d = new Date();
+    var time = ((d.getHours() & 0x1F) << 11) | ((d.getMinutes() & 0x3F) << 5) | ((d.getSeconds() / 2) & 0x1F);
+    var date = (((d.getFullYear() - 1980) & 0x7F) << 9) | (((d.getMonth() + 1) & 0x0F) << 5) | (d.getDate() & 0x1F);
+    var parts = [], cd = [], off = 0;
+    files.forEach(function (f) {
+      var name = enc.encode(f.name);
+      var data = typeof f.data === 'string' ? enc.encode(f.data) : f.data;
+      var crc = crc32(data);
+      var lh = new Uint8Array(30 + name.length);
+      var lv = new DataView(lh.buffer);
+      lv.setUint32(0, 0x04034b50, true);
+      lv.setUint16(4, 20, true);        // version needed
+      lv.setUint16(6, 0x0800, true);    // UTF-8 파일명
+      lv.setUint16(8, 0, true);         // 0 = store
+      lv.setUint16(10, time, true);
+      lv.setUint16(12, date, true);
+      lv.setUint32(14, crc, true);
+      lv.setUint32(18, data.length, true);
+      lv.setUint32(22, data.length, true);
+      lv.setUint16(26, name.length, true);
+      lh.set(name, 30);
+      parts.push(lh, data);
+
+      var ch = new Uint8Array(46 + name.length);
+      var cv = new DataView(ch.buffer);
+      cv.setUint32(0, 0x02014b50, true);
+      cv.setUint16(4, 20, true);
+      cv.setUint16(6, 20, true);
+      cv.setUint16(8, 0x0800, true);
+      cv.setUint16(10, 0, true);
+      cv.setUint16(12, time, true);
+      cv.setUint16(14, date, true);
+      cv.setUint32(16, crc, true);
+      cv.setUint32(20, data.length, true);
+      cv.setUint32(24, data.length, true);
+      cv.setUint16(28, name.length, true);
+      cv.setUint32(38, 0, true);
+      cv.setUint32(42, off, true);
+      ch.set(name, 46);
+      cd.push(ch);
+      off += lh.length + data.length;
+    });
+    var cdSize = 0;
+    for (var i = 0; i < cd.length; i++) cdSize += cd[i].length;
+    var eocd = new Uint8Array(22);
+    var ev = new DataView(eocd.buffer);
+    ev.setUint32(0, 0x06054b50, true);
+    ev.setUint16(8, files.length, true);
+    ev.setUint16(10, files.length, true);
+    ev.setUint32(12, cdSize, true);
+    ev.setUint32(16, off, true);
+    return new Blob(parts.concat(cd, [eocd]), { type: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' });
+  }
+
+  // --- 문서 조각 → WordprocessingML ---
+  function rPrXml(o) {
+    o = o || {};
+    return '<w:rPr><w:rFonts w:ascii="' + FONT + '" w:hAnsi="' + FONT + '" w:eastAsia="' + FONT_KR + '" w:cs="' + FONT + '"/>' +
+      (o.bold ? '<w:b/><w:bCs/>' : '') +
+      (o.color ? '<w:color w:val="' + o.color + '"/>' : '') +
+      '<w:sz w:val="' + (o.sz || 20) + '"/><w:szCs w:val="' + (o.sz || 20) + '"/></w:rPr>';
+  }
+  function runsXml(parts, o) {
+    o = o || {};
+    var out = '';
+    for (var i = 0; i < parts.length; i++) {
+      var r = parts[i];
+      if (r.br) { out += '<w:r><w:br/></w:r>'; continue; }
+      if (!r.t) continue;
+      out += '<w:r>' + rPrXml({ sz: o.sz, bold: o.bold || r.b, color: o.color }) +
+        '<w:t xml:space="preserve">' + xmlEsc(r.t) + '</w:t></w:r>';
+    }
+    return out;
+  }
+  function pXml(runs, o) {
+    o = o || {};
+    var ppr = '';
+    if (o.border) ppr += '<w:pBdr>' + o.border + '</w:pBdr>';
+    if (o.shd) ppr += '<w:shd w:val="clear" w:color="auto" w:fill="' + o.shd + '"/>';
+    var sp = '';
+    if (o.before) sp += ' w:before="' + o.before + '"';
+    if (o.after) sp += ' w:after="' + o.after + '"';
+    if (o.line) sp += ' w:line="' + o.line + '" w:lineRule="auto"';
+    if (sp) ppr += '<w:spacing' + sp + '/>';
+    if (o.ind) ppr += '<w:ind' + o.ind + '/>';
+    if (o.jc) ppr += '<w:jc w:val="' + o.jc + '"/>';
+    return '<w:p>' + (ppr ? '<w:pPr>' + ppr + '</w:pPr>' : '') + runsXml(runs, o) + '</w:p>';
+  }
+  function tcXml(c, inner) {
+    var pr = '<w:tcW w:w="' + Math.round(c.w || 100) + '" w:type="dxa"/>';
+    if (c.span && c.span > 1) pr += '<w:gridSpan w:val="' + c.span + '"/>';
+    if (c.vmerge === 'restart') pr += '<w:vMerge w:val="restart"/>';
+    else if (c.vmerge === 'continue') pr += '<w:vMerge/>';
+    if (c.borders) pr += '<w:tcBorders>' + c.borders + '</w:tcBorders>';
+    if (c.shd) pr += '<w:shd w:val="clear" w:color="auto" w:fill="' + c.shd + '"/>';
+    if (c.valign) pr += '<w:vAlign w:val="' + c.valign + '"/>';
+    return '<w:tc><w:tcPr>' + pr + '</w:tcPr>' + (inner || '<w:p/>') + '</w:tc>';
+  }
+  function trXml(cells, h) {
+    var pr = (h && h > 0) ? '<w:trPr><w:trHeight w:val="' + Math.round(h) + '" w:hRule="atLeast"/></w:trPr>' : '';
+    return '<w:tr>' + pr + cells + '</w:tr>';
+  }
+  function tblXml(colW, rows, opt) {
+    opt = opt || {};
+    var total = 0, grid = '';
+    for (var i = 0; i < colW.length; i++) { total += colW[i]; grid += '<w:gridCol w:w="' + Math.round(colW[i]) + '"/>'; }
+    var sides = ['top', 'left', 'bottom', 'right', 'insideH', 'insideV'], b = '';
+    for (var s = 0; s < sides.length; s++) {
+      b += '<w:' + sides[s] + ' w:val="' + (opt.borders === 'none' ? 'none' : 'single') + '" w:sz="4" w:space="0" w:color="444444"/>';
+    }
+    return '<w:tbl><w:tblPr><w:tblW w:w="' + Math.round(total) + '" w:type="dxa"/>' +
+      '<w:tblBorders>' + b + '</w:tblBorders><w:tblLayout w:type="fixed"/>' +
+      '<w:tblCellMar><w:top w:w="28" w:type="dxa"/><w:left w:w="85" w:type="dxa"/><w:bottom w:w="28" w:type="dxa"/><w:right w:w="85" w:type="dxa"/></w:tblCellMar>' +
+      '<w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/></w:tblPr>' +
+      '<w:tblGrid>' + grid + '</w:tblGrid>' + rows + '</w:tbl>';
+  }
+  var CELL_B = '<w:top w:val="single" w:sz="4" w:space="0" w:color="444444"/><w:left w:val="single" w:sz="4" w:space="0" w:color="444444"/>' +
+    '<w:bottom w:val="single" w:sz="4" w:space="0" w:color="444444"/><w:right w:val="single" w:sz="4" w:space="0" w:color="444444"/>';
+
+  // 인라인 텍스트(텍스트·<br>·<b>) 수집
+  function collect(el, bold, out) {
+    out = out || [];
+    for (var n = el.firstChild; n; n = n.nextSibling) {
+      if (n.nodeType === 3) {
+        var t = n.nodeValue.replace(/[\r\n\t]+/g, ' ');
+        if (t) out.push({ t: t, b: bold });
+      } else if (n.nodeType === 1) {
+        var tag = n.tagName;
+        if (tag === 'BR') out.push({ br: true });
+        else if (tag === 'B' || tag === 'STRONG' || tag === 'TH') collect(n, true, out);
+        else collect(n, bold, out);
+      }
+    }
+    return out;
+  }
+
+  function pFromEl(el) {
+    var cls = el.className || '';
+    var o = { sz: 20, after: 40, line: 300 };
+    if (/(^|\s)d-h(\s|$)/.test(cls)) { o.bold = true; o.sz = 22; o.before = 200; o.after = 60; }
+    var st = el.style || {};
+    if (st.textAlign === 'center') o.jc = 'center';
+    if (st.textAlign === 'right') o.jc = 'right';
+    if (st.marginTop) o.before = px2tw(st.marginTop);
+    if (st.marginBottom) o.after = px2tw(st.marginBottom);
+    var runs = collect(el, false, []);
+    if (!runs.length) return '<w:p/>';
+    return pXml(runs, o);
+  }
+
+  function metaXml(meta) {
+    var out = '';
+    for (var n = meta.firstElementChild; n; n = n.nextElementSibling) {
+      var runs = collect(n, false, []);
+      if (runs.length) out += pXml(runs, { sz: 17, after: 20 });
+    }
+    return out || '<w:p/>';
+  }
+
+  function guideXml(el) {
+    var inner = '';
+    for (var n = el.firstElementChild; n; n = n.nextElementSibling) {
+      if (n.tagName === 'UL') {
+        for (var li = n.firstElementChild; li; li = li.nextElementSibling) {
+          inner += pXml([{ t: '· ' }].concat(collect(li, false, [])), { sz: 16, after: 20, ind: ' w:left="170" w:hanging="170"' });
+        }
+      } else {
+        inner += pXml(collect(n, true, []), { sz: 16, bold: true, after: 30 });
+      }
+    }
+    return tblXml([CW], trXml(tcXml({ w: CW, borders: '<w:top w:val="single" w:sz="4" w:space="0" w:color="BBBBBB"/><w:left w:val="single" w:sz="4" w:space="0" w:color="BBBBBB"/><w:bottom w:val="single" w:sz="4" w:space="0" w:color="BBBBBB"/><w:right w:val="single" w:sz="4" w:space="0" w:color="BBBBBB"/>', shd: 'FAFAFA' }, inner || '<w:p/>')), { borders: 'none' }) +
+      '<w:p><w:pPr><w:spacing w:after="60"/></w:pPr></w:p>';
+  }
+
+  // 표 하나 → w:tbl (행·열 병합과 화면에서 잰 열록을 그대로 따릅니다)
+  function htmlTableXml(tbl) {
+    var rows = [], i, k;
+    for (i = 0; i < tbl.rows.length; i++) rows.push(tbl.rows[i]);
+    var occ = {}, colCount = 0, grid = [];
+    for (var r = 0; r < rows.length; r++) {
+      var list = [], c = 0, cells = rows[r].cells;
+      for (k = 0; k < cells.length; k++) {
+        while (occ[r + ':' + c]) c++;
+        var el = cells[k];
+        var rs = el.rowSpan > 0 ? el.rowSpan : 1;
+        var cs = el.colSpan > 0 ? el.colSpan : 1;
+        var item = { el: el, r: r, c: c, cs: cs, rs: rs };
+        list.push(item);
+        for (var rr = r; rr < r + rs; rr++) for (var cc = c; cc < c + cs; cc++) occ[rr + ':' + cc] = item;
+        c += cs;
+        if (c > colCount) colCount = c;
+      }
+      grid.push(list);
+    }
+    if (!colCount) return '';
+    var w = new Array(colCount), sum = 0, z;
+    for (var r2 = 0; r2 < grid.length; r2++) {
+      for (k = 0; k < grid[r2].length; k++) {
+        var it = grid[r2][k];
+        if (it.rs > 1 && it.cs === 1) continue;
+        var px = 0;
+        try { px = it.el.getBoundingClientRect().width; } catch (e) { px = 0; }
+        if (!px) continue;
+        for (z = 0; z < it.cs; z++) if (!w[it.c + z]) w[it.c + z] = px / it.cs;
+      }
+    }
+    var known = 0, cnt = 0;
+    for (z = 0; z < colCount; z++) if (w[z]) { known += w[z]; cnt++; }
+    var avg = cnt ? known / cnt : 1;
+    for (z = 0; z < colCount; z++) { if (!w[z]) w[z] = avg; sum += w[z]; }
+    var cols = [];
+    for (z = 0; z < colCount; z++) cols.push(w[z] / sum * CW);
+
+    var rowsXml = '';
+    for (var r3 = 0; r3 < grid.length; r3++) {
+      var cellsXml = '', c3 = 0, guard = 0;
+      while (c3 < colCount && guard++ < 200) {
+        var ow = occ[r3 + ':' + c3];
+        if (!ow) { c3++; continue; }
+        if (ow.r === r3) {
+          var spanW = 0;
+          for (z = 0; z < ow.cs; z++) spanW += cols[ow.c + z];
+          cellsXml += cellXml(ow, spanW);
+          c3 += ow.cs;
+        } else {
+          var spanW2 = 0;
+          for (z = 0; z < ow.cs; z++) spanW2 += cols[ow.c + z];
+          cellsXml += tcXml({ w: spanW2, span: ow.cs, vmerge: 'continue' }, '<w:p/>');
+          c3 += ow.cs;
+        }
+      }
+      var h = 0;
+      try { h = px2tw(rows[r3].getBoundingClientRect().height); } catch (e) { h = 0; }
+      rowsXml += trXml(cellsXml, h);
+    }
+    return tblXml(cols, rowsXml, {}) + '<w:p><w:pPr><w:spacing w:after="0"/></w:pPr></w:p>';
+  }
+
+  function cellXml(it, width) {
+    var el = it.el, isTh = el.tagName === 'TH', cls = String(el.className || '');
+    var paras = [], block = false, n;
+    for (n = el.firstElementChild; n; n = n.nextElementSibling) {
+      if (n.tagName === 'P' || n.tagName === 'DIV' || n.tagName === 'UL') { block = true; break; }
+    }
+    if (block) {
+      for (n = el.firstElementChild; n; n = n.nextElementSibling) {
+        if (n.tagName === 'P' || n.tagName === 'DIV') paras.push(pFromEl(n));
+      }
+      if (!paras.length) paras.push('<w:p/>');
+    } else {
+      var o = { sz: isTh ? 19 : 20 };
+      if (isTh) { o.bold = true; o.jc = 'center'; }
+      else if (/(^|\s)cl(\s|$)/.test(cls)) o.jc = 'center';
+      paras.push(pXml(collect(el, isTh, []), o));
+    }
+    return tcXml({
+      w: width, span: it.cs, vmerge: it.rs > 1 ? 'restart' : null,
+      valign: isTh ? 'center' : 'top', shd: isTh ? 'F5F5F5' : null
+    }, paras.join(''));
+  }
+
+  // 문서 상단(문서번호·작성일·결재란) — 결재란을 오른쪽에 나란히 놓기 위해
+  // 테이프 없이 한 표로 묶습니다.
+  function topXml(el) {
+    var meta = el.querySelector('.d-meta'), sign = el.querySelector('.d-sign');
+    if (!meta || !sign || !sign.rows.length) {
+      var out = [];
+      if (meta) out.push(metaXml(meta));
+      if (sign) out.push(htmlTableXml(sign));
+      return out.join('');
+    }
+    var sr = sign.rows;
+    var head = sr[0] && sr[0].cells[0] ? (sr[0].cells[0].textContent || '결　재').replace(/\s+/g, '　') : '결　재';
+    var labels = [];
+    if (sr[1]) for (var i = 0; i < sr[1].cells.length; i++) labels.push((sr[1].cells[i].textContent || '').trim());
+    if (!labels.length) labels = ['담당', '부서장', '대표'];
+    var n2 = labels.length;
+    var per = 2790 / n2;
+    var metaW = CW - 2790;
+    var colW = [metaW];
+    for (var j = 0; j < n2; j++) colW.push(per);
+    var rowsXml = '';
+    rowsXml += trXml(
+      tcXml({ w: metaW, vmerge: 'restart', valign: 'top' }, metaXml(meta)) +
+      tcXml({ w: 2790, span: n2, borders: CELL_B, valign: 'center' },
+        pXml([{ t: head }], { sz: 18, bold: true, jc: 'center', after: 0 })), 0);
+    var mid = tcXml({ w: metaW, vmerge: 'continue' }, '<w:p/>');
+    for (var k2 = 0; k2 < n2; k2++) {
+      mid += tcXml({ w: per, borders: CELL_B, valign: 'center' },
+        pXml([{ t: labels[k2] }], { sz: 16, bold: true, jc: 'center', after: 0 }));
+    }
+    rowsXml += trXml(mid, 0);
+    var box = tcXml({ w: metaW, vmerge: 'continue' }, '<w:p/>');
+    for (var k3 = 0; k3 < n2; k3++) box += tcXml({ w: per, borders: CELL_B }, '<w:p/>');
+    rowsXml += trXml(box, 510);
+    return tblXml(colW, rowsXml, { borders: 'none' }) + '<w:p><w:pPr><w:spacing w:after="0"/></w:pPr></w:p>';
+  }
+
+  function walkBlocks(root, out) {
+    for (var n = root.firstElementChild; n; n = n.nextElementSibling) {
+      var tag = n.tagName, cls = String(n.className || '');
+      if (tag === 'TABLE') {
+        if (/(^|\s)d-sign(\s|$)/.test(cls)) out.push(htmlTableXml(n));
+        else out.push(htmlTableXml(n));
+      } else if (tag === 'DIV') {
+        if (/(^|\s)d-top(\s|$)/.test(cls)) out.push(topXml(n));
+        else if (/(^|\s)d-rule(\s|$)/.test(cls)) out.push('<w:p><w:pPr><w:pBdr><w:bottom w:val="single" w:sz="12" w:space="1" w:color="222222"/></w:pBdr><w:spacing w:after="120"/></w:pPr></w:p>');
+        else if (/(^|\s)d-title(\s|$)/.test(cls)) out.push(pXml(collect(n, true, []), { sz: 40, bold: true, jc: 'center', before: 120, after: 60 }));
+        else if (/(^|\s)d-guide(\s|$)/.test(cls)) out.push(guideXml(n));
+        else if (/(^|\s)d-foot(\s|$)/.test(cls)) out.push(pXml(collect(n, false, []), { sz: 16, color: '888888', jc: 'center', before: 160 }));
+        else if (/(^|\s)d-meta(\s|$)/.test(cls)) out.push(metaXml(n));
+        else walkBlocks(n, out);
+      } else if (tag === 'P') {
+        out.push(pFromEl(n));
+      } else if (tag === 'UL' || tag === 'OL') {
+        for (var li = n.firstElementChild; li; li = li.nextElementSibling) {
+          out.push(pXml([{ t: '· ' }].concat(collect(li, false, [])), { sz: 20, after: 40, ind: ' w:left="170" w:hanging="170"' }));
+        }
+      } else {
+        var runs = collect(n, false, []);
+        if (runs.length) out.push(pXml(runs, { sz: 20, after: 40 }));
+      }
+    }
+  }
+
+  function docXml(body) {
+    return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+      '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" ' +
+      'xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">' +
+      '<w:body>' + body +
+      '<w:sectPr><w:pgSz w:w="11906" w:h="16838"/>' +
+      '<w:pgMar w:top="850" w:right="850" w:bottom="850" w:left="850" w:header="567" w:footer="567" w:gutter="0"/>' +
+      '<w:docGrid w:linePitch="312"/></w:sectPr></w:body></w:document>';
+  }
+
+  var CT_XML = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+    '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">' +
+    '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>' +
+    '<Default Extension="xml" ContentType="application/xml"/>' +
+    '<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/>' +
+    '<Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/>' +
+    '<Override PartName="/docProps/core.xml" ContentType="application/vnd.openxmlformats-package.core-properties+xml"/>' +
+    '<Override PartName="/docProps/app.xml" ContentType="application/vnd.openxmlformats-officedocument.extended-properties+xml"/>' +
+    '</Types>';
+  var RELS_XML = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+    '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+    '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/>' +
+    '<Relationship Id="rId2" Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" Target="docProps/core.xml"/>' +
+    '<Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/extended-properties" Target="docProps/app.xml"/>' +
+    '</Relationships>';
+  var DOC_RELS_XML = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+    '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+    '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>' +
+    '</Relationships>';
+  var APP_XML = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+    '<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties" xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes">' +
+    '<Application>서식왕</Application></Properties>';
+  var STYLES_XML = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+    '<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">' +
+    '<w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="' + FONT + '" w:eastAsia="' + FONT_KR + '" w:hAnsi="' + FONT + '" w:cs="' + FONT + '"/>' +
+    '<w:sz w:val="20"/><w:szCs w:val="20"/><w:lang w:val="ko-KR" w:eastAsia="ko-KR"/></w:rPr></w:rPrDefault>' +
+    '<w:pPrDefault><w:pPr><w:spacing w:after="0" w:line="240" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults>' +
+    '<w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/><w:qFormat/></w:style>' +
+    '</w:styles>';
+
+  function coreXml(title, iso) {
+    return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+      '<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" ' +
+      'xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" ' +
+      'xmlns:dcmitype="http://purl.org/dc/dcmitype/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">' +
+      '<dc:title>' + title + '</dc:title><dc:creator>서식왕</dc:creator><cp:lastModifiedBy>서식왕</cp:lastModifiedBy>' +
+      '<dcterms:created xsi:type="dcterms:W3CDTF">' + iso + '</dcterms:created>' +
+      '<dcterms:modified xsi:type="dcterms:W3CDTF">' + iso + '</dcterms:modified>' +
+      '</cp:coreProperties>';
+  }
+
+  function docxBlob() {
+    var sheetEl = document.querySelector('#rm-body .d-sheet'), body = '';
+    if (sheetEl) {
+      var parts = [];
+      walkBlocks(sheetEl, parts);
+      body = parts.join('');
+    } else if (cur) {
+      try {
+        var doc = new DOMParser().parseFromString('<div>' + cur.html + '</div>', 'text/html');
+        var sh = doc.querySelector('.d-sheet');
+        if (sh) { var ps = []; walkBlocks(sh, ps); body = ps.join(''); }
+      } catch (e) { body = ''; }
+    }
+    if (!body) body = '<w:p/>';
+    body += '<w:p><w:pPr><w:spacing w:after="0"/></w:pPr></w:p>';
+    var iso = new Date().toISOString().replace(/\.[0-9]+Z$/, 'Z');
+    return zipStore([
+      { name: '[Content_Types].xml', data: CT_XML },
+      { name: '_rels/.rels', data: RELS_XML },
+      { name: 'docProps/core.xml', data: coreXml(xmlEsc(cur ? cur.form.name : '문서'), iso) },
+      { name: 'docProps/app.xml', data: APP_XML },
+      { name: 'word/_rels/document.xml.rels', data: DOC_RELS_XML },
+      { name: 'word/styles.xml', data: STYLES_XML },
+      { name: 'word/document.xml', data: docXml(body) }
+    ]);
   }
 
   // 카드의 [바로 다시 만들기] — 고르는 창 없이 곧바로 만든다(진행 표시만)

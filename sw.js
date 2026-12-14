@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v43'; // v43: 자치법규 기관명 잘림 정정(소방시→자치단체) + forms.js 갱신
+const CACHE = 'seosikwang-v44'; // v44: 「바로 다시 만들기」 한글로 받기(.docx) — remake.js 갱신
 const SHELL = ['./', './index.html', './app.js', './guides.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
