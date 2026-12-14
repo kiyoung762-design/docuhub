@@ -1,0 +1,1410 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>도장·싸인 만들기 — 서식왕</title>
+  <meta name="description" content="이름만 넣으면 원형 도장·막도장을 만들고, 손가락으로 싸인을 그려 투명 배경 PNG로 내려받으세요. 도장 옆에 QR을 붙이면 찍은 문서의 사용처를 누구나 확인할 수 있습니다." />
+  <meta name="theme-color" content="#FFB200" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700;900&family=Nanum+Brush+Script&family=Nanum+Pen+Script&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cream: #fff8ec;
+      --gold: #ffb200;
+      --gold-deep: #b8791a;
+      --coral: #ff6b4a;
+      --ink: #2a2118;
+      --line: #f2e3c8;
+      --soft: #8a7860;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 28px;
+    }
+    body::before {
+      content: '';
+      position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      background-image: radial-gradient(#f3c978 1.2px, transparent 1.2px);
+      background-size: 16px 16px;
+      opacity: .4;
+      -webkit-mask-image: radial-gradient(ellipse at 50% 0%, #000 8%, transparent 70%);
+      mask-image: radial-gradient(ellipse at 50% 0%, #000 8%, transparent 70%);
+    }
+    a { color: inherit; }
+
+    /* 헤더 */
+    header.top { position: sticky; top: 0; z-index: 40; background: rgba(255,253,248,.93); backdrop-filter: blur(8px); border-bottom: 2px solid #ffe4b0; }
+    .top-in { max-width: 760px; margin: 0 auto; padding: 0 12px; height: 58px; display: flex; align-items: center; gap: 8px; }
+    .back { display: inline-flex; align-items: center; gap: 5px; flex: none; padding: 7px 11px 7px 9px; border-radius: 999px; border: 2px solid #ffe0a8; background: #fff; font-size: 12px; font-weight: 800; color: #8a5a00; text-decoration: none; }
+    .back:active { transform: scale(.97); }
+    .top-title { flex: 1; min-width: 0; display: flex; align-items: center; gap: 7px; }
+    .top-title img { width: 34px; height: 34px; object-fit: contain; filter: drop-shadow(0 6px 10px rgba(184,121,26,.25)); }
+    .top-title b { font-size: 16px; font-weight: 900; letter-spacing: -.4px; white-space: nowrap; }
+    .top-title span { font-size: 10.5px; font-weight: 800; color: #8a5a00; background: #fff1cf; border: 1px solid #ffd37a; border-radius: 999px; padding: 2px 7px; white-space: nowrap; }
+    #pklAuth { flex: none; display: flex; align-items: center; }
+
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 12px; }
+    .hero { padding: 20px 2px 12px; }
+    .hero h1 { margin: 0; font-size: 23px; line-height: 1.32; font-weight: 900; letter-spacing: -.9px; }
+    .hero h1 em { font-style: normal; background: linear-gradient(transparent 62%, #ffe08a 62%); }
+    .hero p { margin: 7px 0 0; font-size: 12.5px; line-height: 1.6; font-weight: 600; color: var(--soft); }
+
+    /* 탭 */
+    .tabs { display: flex; gap: 7px; padding: 4px 0 14px; position: sticky; top: 58px; z-index: 30; background: linear-gradient(180deg, #fff8ec 72%, rgba(255,248,236,0)); }
+    .tab { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 9px 4px 8px; border-radius: 16px; border: 2px solid #ffe0a8; background: #fff; font-family: inherit; font-size: 12px; font-weight: 900; color: #8a5a00; cursor: pointer; line-height: 1.2; }
+    .tab i { font-size: 15px; font-style: normal; }
+    .tab[aria-selected="true"] { background: linear-gradient(180deg, #ffcf4d, #ffb200); border-color: #e79c00; color: #4a3200; box-shadow: 0 10px 20px -14px rgba(255,178,0,.95); }
+    .tab small { font-size: 9.5px; font-weight: 800; opacity: .72; }
+
+    /* 카드 */
+    .card { background: #fff; border: 2px solid var(--line); border-radius: 22px; padding: 15px 14px 14px; margin-bottom: 13px; box-shadow: 0 14px 30px -26px rgba(84,60,20,.6); }
+    .card h2 { margin: 0 0 3px; font-size: 14.5px; font-weight: 900; letter-spacing: -.4px; display: flex; align-items: center; gap: 6px; }
+    .card h2 span.ic { font-size: 15px; }
+    .card .sub { margin: 0 0 11px; font-size: 11.5px; font-weight: 600; color: var(--soft); line-height: 1.55; }
+
+    /* 판 */
+    .pad { position: relative; border-radius: 15px; background: linear-gradient(180deg, #fffdf8, #fffaf0); border: 2px dashed #f0d9ac; overflow: hidden; }
+    .pad canvas { display: block; width: 100%; height: auto; touch-action: none; }
+    .pad .ph { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; color: #cdb98e; pointer-events: none; letter-spacing: -.2px; }
+
+    .seal-stage { display: flex; align-items: center; justify-content: center; padding: 10px; border-radius: 18px; background: repeating-conic-gradient(#fffdf6 0% 25%, #fff8e8 0% 50%) 50% / 16px 16px; border: 2px dashed #f0d9ac; }
+    .seal-stage canvas { width: 190px; height: 190px; display: block; }
+
+    /* 컨트롤 */
+    .row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 11px; }
+    .row.tight { margin-top: 8px; }
+    .row > .grow { flex: 1; min-width: 0; }
+    .lab { font-size: 11px; font-weight: 900; color: #7a6448; letter-spacing: -.2px; flex: none; }
+    .chk { display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 800; color: #8a7452; }
+    .chk input { width: 16px; height: 16px; accent-color: #c8342a; }
+
+    input[type="text"], input[type="date"] { width: 100%; height: 42px; padding: 0 12px; border-radius: 12px; border: 2px solid #ffe0a8; background: #fffdf8; color: var(--ink); font-family: inherit; font-size: 14px; font-weight: 700; outline: none; }
+    input[type="text"]:focus { border-color: var(--gold); box-shadow: 0 0 0 4px rgba(255,178,0,.16); }
+    input[type="text"]::placeholder { color: #c4b393; font-weight: 600; }
+    select { height: 38px; padding: 0 8px; border-radius: 11px; border: 2px solid #ffe0a8; background: #fffdf8; font-family: inherit; font-size: 12.5px; font-weight: 800; color: #6b5638; outline: none; }
+
+    .seg { display: flex; gap: 5px; background: #fdf3e0; border-radius: 12px; padding: 4px; }
+    .seg button { flex: 1; padding: 7px 6px; border-radius: 9px; border: 0; background: transparent; font-family: inherit; font-size: 11.5px; font-weight: 900; color: #8a7452; cursor: pointer; white-space: nowrap; }
+    .seg button[aria-pressed="true"] { background: #fff; color: #4a3200; box-shadow: 0 2px 6px -3px rgba(120,90,30,.5); }
+
+    .sw { display: inline-flex; gap: 6px; }
+    .sw button { width: 26px; height: 26px; border-radius: 50%; border: 2px solid #fff; cursor: pointer; box-shadow: 0 0 0 1.5px #e8dcc4; padding: 0; }
+    .sw button[aria-pressed="true"] { box-shadow: 0 0 0 2.5px #b8791a; }
+
+    input[type="range"] { -webkit-appearance: none; appearance: none; height: 22px; background: transparent; width: 100%; }
+    input[type="range"]::-webkit-slider-runnable-track { height: 5px; border-radius: 3px; background: #ffe3b0; }
+    input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; margin-top: -6px; width: 17px; height: 17px; border-radius: 50%; background: #fff; border: 2.5px solid var(--gold); box-shadow: 0 2px 5px -1px rgba(120,90,30,.4); }
+    input[type="range"]::-moz-range-track { height: 5px; border-radius: 3px; background: #ffe3b0; }
+    input[type="range"]::-moz-range-thumb { width: 15px; height: 15px; border-radius: 50%; background: #fff; border: 2.5px solid var(--gold); }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 5px; height: 42px; padding: 0 14px; border-radius: 13px; border: 2px solid transparent; font-family: inherit; font-size: 12.5px; font-weight: 900; cursor: pointer; line-height: 1; letter-spacing: -.3px; transition: transform .12s ease; }
+    .btn:active { transform: scale(.975); }
+    .btn.gold { background: linear-gradient(180deg, #ffcf4d, #ffb200); color: #4a3200; box-shadow: 0 10px 20px -14px rgba(255,178,0,.95); }
+    .btn.solid { background: #fff5ee; border-color: #ffc0ad; color: #b3401c; }
+    .btn.ghost { background: #fff; border-color: #ffe0a8; color: #8a5a00; }
+    .btn.mini { height: 33px; padding: 0 10px; font-size: 11.5px; border-radius: 10px; }
+    .btn:disabled { opacity: .5; cursor: default; }
+
+    .note { margin-top: 11px; font-size: 11px; font-weight: 700; line-height: 1.6; color: #9b8459; background: #fffbf1; border: 1.5px solid #ffe9c7; border-radius: 12px; padding: 8px 10px; }
+    .note b { color: #7a5a1c; }
+
+    /* QR */
+    .qrbox { display: flex; gap: 11px; align-items: center; margin-top: 10px; padding: 10px; border-radius: 15px; background: #fffdf8; border: 2px solid #ffe9c7; }
+    .qrbox canvas { width: 92px; height: 92px; flex: none; border-radius: 8px; background: #fff; }
+    .qrbox .qt { min-width: 0; }
+    .qrbox .qt b { display: block; font-size: 12px; font-weight: 900; color: #6b5326; }
+    .qrbox .qt span { display: block; margin-top: 3px; font-size: 10.5px; font-weight: 700; color: #a6926f; line-height: 1.5; }
+    .qrbox .qt code { display: block; margin-top: 5px; font-size: 9.5px; color: #b09a76; word-break: break-all; font-family: ui-monospace, monospace; }
+
+    /* 보관함 */
+    .syncbar { display: flex; align-items: center; gap: 8px; font-size: 11.5px; font-weight: 800; color: #7a6448; background: #fffbf1; border: 1.5px solid #ffe9c7; border-radius: 13px; padding: 9px 11px; margin-bottom: 12px; line-height: 1.45; }
+    .syncbar .dot { width: 7px; height: 7px; border-radius: 50%; background: #cbb489; flex: none; }
+    .syncbar.on .dot { background: #12b8a6; }
+    .box { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .tile { border: 2px solid var(--line); border-radius: 16px; background: #fff; padding: 8px 8px 9px; display: flex; flex-direction: column; gap: 7px; }
+    .tile .img { position: relative; aspect-ratio: 1 / 1; border-radius: 11px; background: #fffdf8; border: 1.5px dashed #f0e3ca; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+    .tile .img img { max-width: 86%; max-height: 86%; object-fit: contain; }
+    .tile.sign .img img { max-width: 92%; max-height: 74%; }
+    .tile .qtag { position: absolute; right: 5px; bottom: 5px; font-size: 8.5px; font-weight: 900; background: #2a2118; color: #fff; border-radius: 999px; padding: 2px 6px; letter-spacing: -.2px; }
+    .tile .nm { font-size: 11.5px; font-weight: 900; color: #4a3a24; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .tile .meta { font-size: 9.5px; font-weight: 800; color: #ab9670; margin-top: -4px; }
+    .tile .acts { display: flex; gap: 5px; }
+    .tile .acts .btn { flex: 1; height: 30px; padding: 0 4px; font-size: 10.5px; border-radius: 9px; }
+    .empty { padding: 30px 16px; text-align: center; font-size: 12.5px; font-weight: 700; color: #a6926f; line-height: 1.7; border: 2px dashed #f0e3ca; border-radius: 18px; background: #fffdf8; }
+    .empty b { display: block; font-size: 22px; margin-bottom: 6px; }
+
+    footer.foot { max-width: 760px; margin: 6px auto 0; padding: 0 14px; font-size: 10.5px; font-weight: 600; line-height: 1.7; color: #a6926f; }
+    footer.foot b { color: #8a7452; }
+
+    .toast { position: fixed; left: 50%; bottom: 22px; transform: translate(-50%, 16px); background: #2a2118; color: #fff; font-size: 12px; font-weight: 800; padding: 10px 15px; border-radius: 999px; box-shadow: 0 14px 30px -14px rgba(0,0,0,.6); opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 90; max-width: 88vw; text-align: center; }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    /* 사용 기록 모달 */
+    .modal { position: fixed; inset: 0; z-index: 60; background: rgba(42,33,24,.55); backdrop-filter: blur(3px); display: flex; align-items: flex-end; justify-content: center; }
+    .modal .sheet { background: #fff; width: 100%; max-width: 560px; border-radius: 22px 22px 0 0; max-height: 92vh; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 -12px 40px rgba(0,0,0,.3); }
+    .modal .sh-top { display: flex; align-items: center; gap: 8px; padding: 13px 14px; border-bottom: 1px solid #ffe9c7; background: #fffdf8; }
+    .modal .sh-top b { font-size: 14px; font-weight: 900; }
+    .modal .sh-top .x { margin-left: auto; width: 30px; height: 30px; border-radius: 50%; border: 0; background: #f2f2f5; color: #666; font-size: 14px; cursor: pointer; }
+    .modal .sh-body { overflow-y: auto; padding: 12px 14px calc(18px + env(safe-area-inset-bottom)); }
+
+    .use-item { padding: 9px 0; border-bottom: 1px solid #f6efe1; }
+    .use-item:last-child { border-bottom: 0; }
+    .use-item .d { font-size: 12.5px; font-weight: 900; color: #3a2f1e; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .use-item .w { font-size: 11px; font-weight: 800; color: #a08a62; margin-top: 2px; }
+    .use-item .m { font-size: 11px; font-weight: 600; color: #8a7860; margin-top: 3px; line-height: 1.5; white-space: pre-wrap; }
+    .use-item .t { font-size: 9.5px; font-weight: 800; color: #c0ad8c; margin-top: 3px; }
+    .use-empty { padding: 18px 8px; text-align: center; font-size: 12px; font-weight: 700; color: #b0a084; line-height: 1.6; }
+
+    .hide { display: none !important; }
+    @media (min-width: 560px) {
+      .hero h1 { font-size: 27px; }
+      .box { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .seal-stage canvas { width: 230px; height: 230px; }
+      .modal { align-items: center; padding: 18px; }
+      .modal .sheet { border-radius: 22px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <a class="back" href="./" aria-label="서식왕으로 돌아가기">← 서식왕</a>
+    <div class="top-title">
+      <img src="icons/seosikwang-face.png" alt="" />
+      <b>도장·싸인</b>
+      <span>무료</span>
+    </div>
+    <div id="pklAuth"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>서식 받고, <em>도장까지</em> 여기서</h1>
+    <p>이름만 넣으면 도장이 되고, 손가락으로 그으면 싸인이 됩니다. 투명 배경 PNG로 받아 한글·워드 문서에 바로 넣으세요. 도장 옆에 QR을 붙이면 어디에 썼는지도 보여요.</p>
+  </div>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab" role="tab" id="tabbtn-sign" aria-selected="true" aria-controls="pane-sign" type="button"><i>✍️</i>싸인 만들기<small>그리기·글자</small></button>
+    <button class="tab" role="tab" id="tabbtn-seal" aria-selected="false" aria-controls="pane-seal" type="button"><i>🔴</i>도장 만들기<small>원형·막도장</small></button>
+    <button class="tab" role="tab" id="tabbtn-box" aria-selected="false" aria-controls="pane-box" type="button"><i>💾</i>보관함<small id="boxCount">0</small></button>
+  </nav>
+
+  <!-- ══════════ 싸인 ══════════ -->
+  <section id="pane-sign" role="tabpanel" aria-labelledby="tabbtn-sign">
+    <div class="card">
+      <h2><span class="ic">✍️</span>직접 그리기</h2>
+      <p class="sub">손가락이나 마우스로 서명해 보세요. 마음에 안 들면 되돌리기로 한 획만 지울 수 있어요.</p>
+      <div class="pad" id="sigPad">
+        <canvas id="sigCanvas" width="1200" height="440" aria-label="싸인 그리는 곳"></canvas>
+        <div class="ph" id="sigPh">여기에 서명해 보세요</div>
+      </div>
+
+      <div class="row tight">
+        <span class="lab">굵기</span>
+        <div class="grow"><input type="range" id="sigWidth" min="2" max="12" step="1" value="5" aria-label="선 굵기" /></div>
+        <span class="sw" id="sigColors" role="group" aria-label="펜 색">
+          <button type="button" data-color="#1b2233" aria-pressed="true" style="background:#1b2233" aria-label="검정"></button>
+          <button type="button" data-color="#1d3f8f" aria-pressed="false" style="background:#1d3f8f" aria-label="남색"></button>
+          <button type="button" data-color="#8a0f0f" aria-pressed="false" style="background:#8a0f0f" aria-label="다홍"></button>
+        </span>
+      </div>
+
+      <div class="row">
+        <button type="button" class="btn ghost mini" id="sigUndo">↩︎ 되돌리기</button>
+        <button type="button" class="btn ghost mini" id="sigClear">🧽 지우기</button>
+        <span class="grow"></span>
+        <button type="button" class="btn gold mini" id="sigDownload">⬇︎ PNG 저장</button>
+        <button type="button" class="btn solid mini" id="sigSave">＋ 보관함</button>
+      </div>
+      <div class="note">투명 배경 PNG로 저장돼요. 문서에 넣으면 종이에 서명한 것처럼 보입니다.</div>
+    </div>
+
+    <div class="card">
+      <h2><span class="ic">⌨️</span>글자로 만들기</h2>
+      <p class="sub">손으로 그리기 어려우면 이름을 입력해 흘림체 싸인으로 만드세요.</p>
+      <div class="pad" id="txtPad" style="background:#fff">
+        <canvas id="txtCanvas" width="900" height="300" aria-label="글자 싸인 미리보기"></canvas>
+      </div>
+      <div class="row">
+        <div class="grow"><input type="text" id="txtName" maxlength="12" placeholder="예: 김기영" aria-label="싸인할 이름" /></div>
+      </div>
+      <div class="row tight">
+        <span class="lab">글씨체</span>
+        <div class="grow"><select id="txtFont" aria-label="싸인 글씨체">
+          <option value="brush">붓글씨 (힘찬 느낌)</option>
+          <option value="pen">펜글씨 (가벼운 느낌)</option>
+          <option value="serif">명조 흘림 (단정한 느낌)</option>
+        </select></div>
+      </div>
+      <div class="row tight">
+        <span class="lab">색</span>
+        <span class="sw" id="txtColors" role="group" aria-label="싸인 색">
+          <button type="button" data-color="#1b2233" aria-pressed="true" style="background:#1b2233" aria-label="검정"></button>
+          <button type="button" data-color="#1d3f8f" aria-pressed="false" style="background:#1d3f8f" aria-label="남색"></button>
+          <button type="button" data-color="#8a0f0f" aria-pressed="false" style="background:#8a0f0f" aria-label="다홍"></button>
+        </span>
+        <span class="grow"></span>
+        <button type="button" class="btn gold mini" id="txtDownload">⬇︎ PNG 저장</button>
+        <button type="button" class="btn solid mini" id="txtSave">＋ 보관함</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ 도장 ══════════ -->
+  <section id="pane-seal" class="hide" role="tabpanel" aria-labelledby="tabbtn-seal">
+    <div class="card">
+      <h2><span class="ic">🔴</span>도장 만들기</h2>
+      <p class="sub">이름을 넣으면 도장 모양으로 글자를 앉혀 드려요. 2~4글자가 가장 예쁩니다.</p>
+
+      <div class="seal-stage"><canvas id="sealCanvas" width="600" height="600" aria-label="도장 미리보기"></canvas></div>
+
+      <div class="row">
+        <div class="grow"><input type="text" id="sealName" maxlength="4" placeholder="예: 김기영" aria-label="도장에 넣을 이름" /></div>
+      </div>
+
+      <div class="row tight"><span class="lab" style="width:34px">모양</span>
+        <div class="seg grow" id="sealShape">
+          <button type="button" data-v="circle" aria-pressed="true">● 원형 도장</button>
+          <button type="button" data-v="square" aria-pressed="false">■ 사각 막도장</button>
+        </div>
+      </div>
+
+      <div class="row tight"><span class="lab" style="width:34px">새김</span>
+        <div class="seg grow" id="sealInk">
+          <button type="button" data-v="line" aria-pressed="true">테두리 도장</button>
+          <button type="button" data-v="solid" aria-pressed="false">빨간 바탕(음각)</button>
+        </div>
+      </div>
+
+      <div class="row tight">
+        <span class="lab">인주색</span>
+        <span class="sw" id="sealColors" role="group" aria-label="인주색">
+          <button type="button" data-color="#c8342a" aria-pressed="true" style="background:#c8342a" aria-label="인주 빨강"></button>
+          <button type="button" data-color="#d4632b" aria-pressed="false" style="background:#d4632b" aria-label="주홍"></button>
+          <button type="button" data-color="#1d2f6b" aria-pressed="false" style="background:#1d2f6b" aria-label="남색"></button>
+          <button type="button" data-color="#232323" aria-pressed="false" style="background:#232323" aria-label="검정"></button>
+        </span>
+        <span class="grow"></span>
+        <label class="chk"><input type="checkbox" id="sealIn" /> ‘印’자 넣기</label>
+      </div>
+
+      <div class="row tight">
+        <span class="lab">질감</span>
+        <div class="seg grow" id="sealTexture">
+          <button type="button" data-v="ink" aria-pressed="true">인주 느낌</button>
+          <button type="button" data-v="clean" aria-pressed="false">깔끔하게</button>
+        </div>
+      </div>
+
+      <div class="row tight">
+        <span class="lab">QR</span>
+        <label class="chk"><input type="checkbox" id="sealQr" /> 사용 이력 QR 함께 만들기</label>
+      </div>
+
+      <div class="qrbox hide" id="qrBox">
+        <canvas id="qrCanvas" width="240" height="240" aria-label="도장 사용 이력 QR"></canvas>
+        <div class="qt">
+          <b>찍으면 사용처가 보여요</b>
+          <span>도장을 찍은 문서 옆에 이 QR을 함께 인쇄하면, 받는 사람이 어디에 쓴 도장인지 확인할 수 있어요.</span>
+          <code id="qrUrl"></code>
+        </div>
+      </div>
+
+      <div class="row">
+        <button type="button" class="btn gold" id="sealDownload" style="flex:1">⬇︎ 도장 PNG</button>
+        <button type="button" class="btn solid" id="sealSave" style="flex:1">＋ 보관함에 담기</button>
+      </div>
+      <div class="row tight hide" id="qrBtns">
+        <button type="button" class="btn ghost mini" id="qrCombo">⬇︎ 도장 + QR</button>
+        <button type="button" class="btn ghost mini" id="qrOnly">⬇︎ QR만</button>
+        <span class="grow"></span>
+        <button type="button" class="btn ghost mini" id="qrCopy">🔗 링크 복사</button>
+      </div>
+      <div class="note">
+        <b>‘印’자</b>를 켜면 이름 옆에 인(印)이 붙어 실제 도장처럼 됩니다. 4글자 이름에는 붙지 않아요.<br />
+        QR 사용 기록은 본인이 직접 남긴 참고 기록이며 법적 인증 장치가 아닙니다.
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ 보관함 ══════════ -->
+  <section id="pane-box" class="hide" role="tabpanel" aria-labelledby="tabbtn-box">
+    <div class="syncbar" id="syncBar"><span class="dot"></span><span id="syncText">이 기기에 저장돼요. 로그인하면 기기 사이에 이어집니다.</span></div>
+    <div class="box" id="boxGrid"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <b>안내</b> · 전자 이미지 도장은 참고용이며, 법인 인감증명 등 공식 절차엔 실물 인감이 필요합니다. 서식왕이 만든 도장·싸인은 내 문서에 찍는 용도이며, 타인의 도장을 대신 만들어 쓰는 것은 법적 책임이 따를 수 있습니다.<br />
+  © 서식왕 · <a href="./" style="color:#8a7452;font-weight:800">서식 찾으러 가기</a>
+</footer>
+
+<!-- 사용 기록 모달 -->
+<div class="modal hide" id="useModal">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="useTitle">
+    <div class="sh-top">
+      <b id="useTitle">🧾 도장 사용 기록</b>
+      <button type="button" class="x" id="useClose" aria-label="닫기">✕</button>
+    </div>
+    <div class="sh-body">
+      <div class="qrbox" style="margin-top:0">
+        <canvas id="useQr" width="240" height="240" aria-label="도장 사용 이력 QR"></canvas>
+        <div class="qt">
+          <b id="useSealName">도장</b>
+          <span>이 QR을 찍으면 아래 기록이 그대로 보여요. 문서에 도장과 함께 인쇄하세요.</span>
+          <code id="useUrl"></code>
+        </div>
+      </div>
+
+      <div class="row tight">
+        <button type="button" class="btn ghost mini" id="useCopy">🔗 링크 복사</button>
+        <button type="button" class="btn ghost mini" id="useOpen">↗︎ 미리보기</button>
+        <span class="grow"></span>
+        <button type="button" class="btn ghost mini" id="useQrDl">⬇︎ QR PNG</button>
+      </div>
+
+      <div class="row" style="margin-top:14px">
+        <div class="grow"><input type="text" id="useDoc" maxlength="60" placeholder="문서명 — 예: 2027 근로계약서" aria-label="문서명" /></div>
+      </div>
+      <div class="row tight">
+        <div class="grow"><input type="text" id="useWhere" maxlength="30" placeholder="사용처·상대방 — 예: ○○주식회사" aria-label="사용처" /></div>
+      </div>
+      <div class="row tight">
+        <div class="grow"><input type="text" id="useNote" maxlength="120" placeholder="메모 (선택)" aria-label="메모" /></div>
+      </div>
+      <div class="row tight">
+        <button type="button" class="btn solid" id="useAdd" style="flex:1">📝 이 사용 기록 남기기</button>
+      </div>
+      <div class="note" id="useLoginNote" style="display:none">
+        기록을 남기려면 <b>로그인</b>이 필요해요. 기록은 QR을 찍은 누구나 볼 수 있습니다.
+      </div>
+
+      <h3 style="margin:16px 0 2px;font-size:12.5px;font-weight:900;color:#5d4a2c">사용 기록</h3>
+      <div id="useList"><div class="use-empty">불러오는 중…</div></div>
+      <div class="note">이 기록은 도장 주인이 직접 남긴 참고 기록이며, 법적 인증 장치가 아닙니다.</div>
+      <div class="row tight">
+        <button type="button" class="btn ghost mini" id="useClear" style="color:#b3401c;border-color:#ffc0ad">🗑 공개 기록 모두 지우기</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="vendor/qrcode.js"></script>
+<script src="pkl-auth.js"></script>
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var TAU = Math.PI * 2;
+
+  var VERIFY_BASE = 'https://kiyoung762-design.github.io/docuhub/verify.html?id=';
+  var FS_BASE = 'https://firestore.googleapis.com/v1/projects/giyeong-apps/databases/(default)/documents';
+  var FS_KEY = 'AIzaSyCOt6SBU_DNb_3qNi0wrFjXN8BrtZAFRdg';
+
+  /* ── 토스트 ─────────────────────────────────── */
+  var toastTimer = null;
+  function toast(msg) {
+    var t = $('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove('show'); }, 2400);
+  }
+
+  /* ── 탭 ─────────────────────────────────────── */
+  var TABS = ['sign', 'seal', 'box'];
+  function showTab(name) {
+    TABS.forEach(function (k) {
+      var on = k === name;
+      $('pane-' + k).classList.toggle('hide', !on);
+      $('tabbtn-' + k).setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    if (name === 'sign') { fitSigCanvas(); redrawSig(); renderTxtSig(); }
+    if (name === 'seal') { renderSeal(); }
+    if (name === 'box') { paintBox(); }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  TABS.forEach(function (k) {
+    $('tabbtn-' + k).addEventListener('click', function () { showTab(k); });
+  });
+
+  /* ── 도우미 ─────────────────────────────────── */
+  function downloadCanvas(cv, filename) {
+    if (!cv.toBlob) { toast('이 브라우저에서는 저장이 안 돼요'); return; }
+    cv.toBlob(function (blob) {
+      if (!blob) { toast('이미지를 만들지 못했어요'); return; }
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url; a.download = filename; a.rel = 'noopener';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 5000);
+      toast('PNG로 저장했어요 · 다운로드 폴더를 확인하세요');
+    }, 'image/png');
+  }
+  function fileStamp(kind, name) {
+    var d = new Date();
+    var p = function (n) { return (n < 10 ? '0' : '') + n; };
+    var base = (name || (kind === 'seal' ? '도장' : '싸인')).replace(/[\\/:*?"<>|]/g, '');
+    return base + '_' + d.getFullYear() + p(d.getMonth() + 1) + p(d.getDate()) + '_' + p(d.getHours()) + p(d.getMinutes()) + '.png';
+  }
+  function trimmed(src, pad) {
+    var w = src.width, h = src.height, d;
+    try { d = src.getContext('2d').getImageData(0, 0, w, h).data; } catch (e) { return src; }
+    var minX = w, minY = h, maxX = -1, maxY = -1;
+    for (var y = 0; y < h; y++) {
+      var row = y * w * 4;
+      for (var x = 0; x < w; x++) {
+        if (d[row + x * 4 + 3] > 8) {
+          if (x < minX) minX = x;
+          if (x > maxX) maxX = x;
+          if (y < minY) minY = y;
+          if (y > maxY) maxY = y;
+        }
+      }
+    }
+    if (maxX < 0) return null;
+    pad = pad || 0;
+    minX = Math.max(0, minX - pad); minY = Math.max(0, minY - pad);
+    maxX = Math.min(w - 1, maxX + pad); maxY = Math.min(h - 1, maxY + pad);
+    var nw = maxX - minX + 1, nh = maxY - minY + 1;
+    var out = document.createElement('canvas');
+    out.width = nw; out.height = nh;
+    out.getContext('2d').drawImage(src, minX, minY, nw, nh, 0, 0, nw, nh);
+    return out;
+  }
+  function copyText(text) {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch (e) {}
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+
+  /* ── QR ─────────────────────────────────────── */
+  function qrCanvas(url, size) {
+    var cv = document.createElement('canvas');
+    cv.width = cv.height = size;
+    var g = cv.getContext('2d');
+    g.fillStyle = '#fff';
+    g.fillRect(0, 0, size, size);
+    try {
+      var qr = qrcode(0, 'M');
+      qr.addData(url);
+      qr.make();
+      var n = qr.getModuleCount();
+      var quiet = 3;
+      var cell = Math.floor(size / (n + quiet * 2));
+      var off = Math.round((size - cell * n) / 2);
+      g.fillStyle = '#111';
+      for (var r = 0; r < n; r++) {
+        for (var c = 0; c < n; c++) {
+          if (qr.isDark(r, c)) g.fillRect(off + c * cell, off + r * cell, cell, cell);
+        }
+      }
+    } catch (e) {}
+    return cv;
+  }
+  function paintQrInto(target, url) {
+    var src = qrCanvas(url, target.width);
+    var g = target.getContext('2d');
+    g.clearRect(0, 0, target.width, target.height);
+    g.drawImage(src, 0, 0);
+  }
+
+  /* ══════════ 싸인 — 직접 그리기 ══════════ */
+  var sigCv = $('sigCanvas');
+  var sigCtx = sigCv.getContext('2d');
+  var sigStrokes = [];
+  var sigCur = null;
+  var sigColor = '#1b2233';
+  var sigWidth = 5;
+
+  function fitSigCanvas() {
+    var pad = $('sigPad');
+    if (!pad.clientWidth) return;
+    var w = Math.round(pad.clientWidth);
+    var h = Math.round(w * (440 / 1200));
+    if (sigCv.width !== w || sigCv.height !== h) {
+      sigCv.width = w; sigCv.height = h;
+      redrawSig();
+    }
+  }
+  function sigScale() { return sigCv.width / 1200; }
+  function ptFromEvent(e) {
+    var r = sigCv.getBoundingClientRect();
+    var p = 0.5;
+    if (e.pointerType === 'pen' && e.pressure > 0) p = Math.min(1, e.pressure * 1.6);
+    else if (e.pointerType === 'mouse' && e.pressure > 0) p = Math.max(0.45, e.pressure);
+    return {
+      x: (e.clientX - r.left) * (sigCv.width / r.width),
+      y: (e.clientY - r.top) * (sigCv.height / r.height),
+      p: p
+    };
+  }
+  function strokeWidth(s, p) {
+    return Math.max(0.8, s.width * sigScale() * (0.5 + p.p * 1.05));
+  }
+  function strokePath(g, s) {
+    var pts = s.pts;
+    if (!pts.length) return;
+    g.strokeStyle = s.color;
+    g.lineJoin = 'round';
+    g.lineCap = 'round';
+    if (pts.length === 1) {
+      g.beginPath();
+      g.arc(pts[0].x, pts[0].y, Math.max(0.6, strokeWidth(s, pts[0]) * 0.5), 0, TAU);
+      g.fillStyle = s.color;
+      g.fill();
+      return;
+    }
+    function mid(a, b) { return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, p: (a.p + b.p) / 2 }; }
+    // 1) 시작점 → 첫 중간점
+    var m0 = mid(pts[0], pts[1]);
+    g.lineWidth = strokeWidth(s, pts[0]);
+    g.beginPath();
+    g.moveTo(pts[0].x, pts[0].y);
+    g.lineTo(m0.x, m0.y);
+    g.stroke();
+    // 2) 중간점끼리 잇는 곡선 (점 사이가 벌어져도 끊기지 않게)
+    for (var i = 1; i < pts.length - 1; i++) {
+      var a = mid(pts[i - 1], pts[i]);
+      var b = mid(pts[i], pts[i + 1]);
+      g.lineWidth = strokeWidth(s, pts[i]);
+      g.beginPath();
+      g.moveTo(a.x, a.y);
+      g.quadraticCurveTo(pts[i].x, pts[i].y, b.x, b.y);
+      g.stroke();
+    }
+    // 3) 마지막 중간점 → 끝점
+    var last = pts[pts.length - 1];
+    var ml = mid(pts[pts.length - 2], last);
+    g.lineWidth = strokeWidth(s, last);
+    g.beginPath();
+    g.moveTo(ml.x, ml.y);
+    g.lineTo(last.x, last.y);
+    g.stroke();
+  }
+  function redrawSig() {
+    sigCtx.clearRect(0, 0, sigCv.width, sigCv.height);
+    for (var i = 0; i < sigStrokes.length; i++) strokePath(sigCtx, sigStrokes[i]);
+    $('sigPh').classList.toggle('hide', sigStrokes.length > 0);
+  }
+
+  var drawing = false;
+  sigCv.addEventListener('pointerdown', function (e) {
+    if (e.button !== undefined && e.button > 0) return;
+    e.preventDefault();
+    drawing = true;
+    try { sigCv.setPointerCapture(e.pointerId); } catch (err) {}
+    sigCur = { color: sigColor, width: sigWidth, pts: [ptFromEvent(e)] };
+    sigStrokes.push(sigCur);
+    redrawSig();
+  });
+  sigCv.addEventListener('pointermove', function (e) {
+    if (!drawing || !sigCur) return;
+    e.preventDefault();
+    var list = (e.getCoalescedEvents && e.getCoalescedEvents().length) ? e.getCoalescedEvents() : [e];
+    for (var i = 0; i < list.length; i++) {
+      var p = ptFromEvent(list[i]);
+      var last = sigCur.pts[sigCur.pts.length - 1];
+      if (Math.abs(p.x - last.x) + Math.abs(p.y - last.y) < 0.6) continue;
+      sigCur.pts.push(p);
+    }
+    redrawSig();
+  });
+  function endStroke() {
+    if (!drawing) return;
+    drawing = false;
+    if (sigCur && sigCur.pts.length === 1) {
+      var q = sigCur.pts[0];
+      sigCur.pts.push({ x: q.x + 0.7, y: q.y + 0.7, p: q.p });
+      redrawSig();
+    }
+    sigCur = null;
+  }
+  sigCv.addEventListener('pointerup', endStroke);
+  sigCv.addEventListener('pointercancel', endStroke);
+  window.addEventListener('pointerup', endStroke);
+
+  $('sigUndo').addEventListener('click', function () {
+    if (!sigStrokes.length) return;
+    sigStrokes.pop();
+    redrawSig();
+  });
+  $('sigClear').addEventListener('click', function () {
+    if (!sigStrokes.length) return;
+    sigStrokes = [];
+    redrawSig();
+    toast('싸인을 지웠어요');
+  });
+  $('sigWidth').addEventListener('input', function () { sigWidth = parseInt(this.value, 10) || 5; });
+  $('sigColors').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-color]');
+    if (!b) return;
+    sigColor = b.getAttribute('data-color');
+    Array.prototype.forEach.call(this.children, function (c) { c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
+  });
+  function sigOutput() {
+    if (!sigStrokes.length) return null;
+    return trimmed(sigCv, Math.round(sigCv.width * 0.012));
+  }
+  $('sigDownload').addEventListener('click', function () {
+    var out = sigOutput();
+    if (!out) { toast('먼저 서명을 그려 주세요'); return; }
+    downloadCanvas(out, fileStamp('sign', '싸인'));
+  });
+  $('sigSave').addEventListener('click', function () {
+    var out = sigOutput();
+    if (!out) { toast('먼저 서명을 그려 주세요'); return; }
+    addItem('sign', '내 싸인', out);
+  });
+
+  /* ══════════ 싸인 — 글자로 만들기 ══════════ */
+  var txtCv = $('txtCanvas');
+  var txtCtx = txtCv.getContext('2d');
+  var txtColor = '#1b2233';
+  var txtReady = false;
+
+  function txtFontCss(kind, size) {
+    if (kind === 'brush') return size + 'px "Nanum Brush Script", "Nanum Pen Script", cursive';
+    if (kind === 'pen') return size + 'px "Nanum Pen Script", "Nanum Brush Script", cursive';
+    return '700 ' + size + 'px "Noto Serif KR", serif';
+  }
+  function renderTxtSig() {
+    var name = ($('txtName').value || '').trim();
+    var kind = $('txtFont').value;
+    var W = txtCv.width, H = txtCv.height;
+    txtCtx.setTransform(1, 0, 0, 1, 0, 0);
+    txtCtx.clearRect(0, 0, W, H);
+    if (!name) { txtReady = false; return; }
+    var size = 185;
+    txtCtx.font = txtFontCss(kind, size);
+    var w = txtCtx.measureText(name).width;
+    var maxW = W * 0.8;
+    if (w > maxW) {
+      size = Math.max(34, Math.floor(size * maxW / w));
+      txtCtx.font = txtFontCss(kind, size);
+    }
+    txtCtx.save();
+    txtCtx.translate(W / 2, H / 2);
+    txtCtx.rotate(-0.045);
+    txtCtx.textAlign = 'center';
+    txtCtx.textBaseline = 'middle';
+    txtCtx.fillStyle = txtColor;
+    txtCtx.strokeStyle = txtColor;
+    txtCtx.lineJoin = 'round';
+    txtCtx.font = txtFontCss(kind, size);
+    txtCtx.fillText(name, 0, 0);
+    if (kind !== 'serif') {
+      txtCtx.lineWidth = Math.max(1, size * 0.012);
+      txtCtx.strokeText(name, 0, 0);
+    }
+    txtCtx.globalAlpha = 0.18;
+    txtCtx.fillText(name, 1.3, -1.3);
+    txtCtx.restore();
+    txtReady = true;
+  }
+  function txtOutput() {
+    renderTxtSig();
+    if (!txtReady) return null;
+    return trimmed(txtCv, 10);
+  }
+  $('txtName').addEventListener('input', renderTxtSig);
+  $('txtFont').addEventListener('change', renderTxtSig);
+  $('txtColors').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-color]');
+    if (!b) return;
+    txtColor = b.getAttribute('data-color');
+    Array.prototype.forEach.call(this.children, function (c) { c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
+    renderTxtSig();
+  });
+  $('txtDownload').addEventListener('click', function () {
+    var out = txtOutput();
+    if (!out) { toast('이름을 먼저 입력해 주세요'); return; }
+    downloadCanvas(out, fileStamp('sign', $('txtName').value.trim()));
+  });
+  $('txtSave').addEventListener('click', function () {
+    var out = txtOutput();
+    if (!out) { toast('이름을 먼저 입력해 주세요'); return; }
+    addItem('sign', ($('txtName').value.trim() || '내 싸인'), out);
+  });
+
+  /* ══════════ 도장 ══════════ */
+  var sealCv = $('sealCanvas');
+  var S = sealCv.width;
+  var sealState = { name: '', shape: 'circle', ink: 'line', color: '#c8342a', withIn: false, texture: 'ink', withQr: false };
+  var sealId = '';
+
+  function sealChars() {
+    var chars = Array.from(sealState.name);
+    if (sealState.withIn && chars.length > 0 && chars.length < 4) chars.push('印');
+    return chars;
+  }
+  function layoutChars(chars, inner) {
+    var n = chars.length, pts = [], fs;
+    if (n <= 1) { fs = inner * 1.32; pts = [[0, 0]]; }
+    else if (n === 2) { fs = inner * 0.78; pts = [[0, -inner * 0.36], [0, inner * 0.36]]; }
+    else if (n === 3) {
+      fs = inner * 0.70;
+      pts = [[-inner * 0.33, -inner * 0.33], [inner * 0.33, -inner * 0.33], [0, inner * 0.40]];
+    } else if (n === 4) {
+      fs = inner * 0.62;
+      var r = inner * 0.36;
+      pts = [[r, -r], [r, r], [-r, -r], [-r, r]];
+    } else {
+      fs = inner * 0.50;
+      var q = inner * 0.37;
+      pts = [[q, -q], [q, q], [-q, -q], [-q, q], [0, 0]];
+    }
+    return { fs: fs, pts: pts };
+  }
+  function roundRectPath(g, x, y, w, h, r) {
+    g.beginPath();
+    g.moveTo(x + r, y);
+    g.lineTo(x + w - r, y);
+    g.quadraticCurveTo(x + w, y, x + w, y + r);
+    g.lineTo(x + w, y + h - r);
+    g.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+    g.lineTo(x + r, y + h);
+    g.quadraticCurveTo(x, y + h, x, y + h - r);
+    g.lineTo(x, y + r);
+    g.quadraticCurveTo(x, y, x + r, y);
+    g.closePath();
+  }
+  /* 인주 질감 — 픽셀 단위로 알갱이와 얼룩을 깎아 낸다 */
+  function applyTexture(cv, strength) {
+    var g = cv.getContext('2d');
+    var W = cv.width, H = cv.height;
+    var img;
+    try { img = g.getImageData(0, 0, W, H); } catch (e) { return; }
+    var d = img.data;
+    var g1 = 13, g2 = 44;
+    var n1 = [], n2 = [], i;
+    for (i = 0; i < g1 * g1; i++) n1.push(Math.random());
+    for (i = 0; i < g2 * g2; i++) n2.push(Math.random());
+    function sample(grid, gs, x, y) {
+      var fx = x / W * (gs - 1), fy = y / H * (gs - 1);
+      var x0 = Math.floor(fx), y0 = Math.floor(fy);
+      var x1 = Math.min(gs - 1, x0 + 1), y1 = Math.min(gs - 1, y0 + 1);
+      var tx = fx - x0, ty = fy - y0;
+      var a = grid[y0 * gs + x0], b = grid[y0 * gs + x1];
+      var c = grid[y1 * gs + x0], e = grid[y1 * gs + x1];
+      return (a * (1 - tx) + b * tx) * (1 - ty) + (c * (1 - tx) + e * tx) * ty;
+    }
+    for (var y = 0; y < H; y++) {
+      for (var x = 0; x < W; x++) {
+        var i4 = (y * W + x) * 4 + 3;
+        var al = d[i4];
+        if (!al) continue;
+        var v = sample(n1, g1, x, y) * 0.46 + sample(n2, g2, x, y) * 0.36 + Math.random() * 0.18;
+        var t = (v - 0.40) / 0.60;
+        if (t < 0) t = 0; else if (t > 1) t = 1;
+        var keep = 1 - strength * Math.pow(t, 1.6);
+        if (v > 0.94) keep = 0;                          // 큰 구멍
+        if (keep < 0) keep = 0;
+        d[i4] = al * keep;
+      }
+    }
+    g.putImageData(img, 0, 0);
+  }
+
+  function renderSeal() {
+    var g = sealCv.getContext('2d');
+    g.setTransform(1, 0, 0, 1, 0, 0);
+    g.clearRect(0, 0, S, S);
+    var chars = sealChars();
+    var color = sealState.color;
+    var pad = S * 0.055;
+    var R = S / 2 - pad;
+    var ringT = R * 0.098;
+    var inner = R - ringT - S * 0.05;
+
+    g.save();
+    g.fillStyle = color;
+    g.strokeStyle = color;
+    g.lineCap = 'round';
+    if (sealState.shape === 'circle') {
+      if (sealState.ink === 'solid') {
+        g.beginPath(); g.arc(S / 2, S / 2, R, 0, TAU); g.fill();
+      } else {
+        var segs = 260, ja = R * 0.006;
+        g.lineWidth = ringT;
+        g.beginPath();
+        for (var i = 0; i <= segs; i++) {
+          var a = i / segs * TAU;
+          var rr = R - ringT / 2 + Math.sin(a * 7.3 + 1.7) * ja + Math.sin(a * 17.1 + 0.4) * ja * 0.5;
+          var x = S / 2 + Math.cos(a) * rr, y = S / 2 + Math.sin(a) * rr;
+          if (i === 0) g.moveTo(x, y); else g.lineTo(x, y);
+        }
+        g.closePath();
+        g.stroke();
+      }
+    } else {
+      var half = R, inset = ringT / 2, rad = S * 0.035;
+      if (sealState.ink === 'solid') {
+        roundRectPath(g, S / 2 - half, S / 2 - half, half * 2, half * 2, rad);
+        g.fill();
+      } else {
+        g.lineWidth = ringT;
+        g.lineJoin = 'round';
+        roundRectPath(g, S / 2 - half + inset, S / 2 - half + inset, (half - inset) * 2, (half - inset) * 2, rad);
+        g.stroke();
+      }
+    }
+    g.restore();
+
+    if (chars.length) {
+      var L = layoutChars(chars, inner);
+      var fs = Math.round(L.fs);
+      g.save();
+      g.textAlign = 'center';
+      g.textBaseline = 'middle';
+      g.font = '900 ' + fs + 'px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Serif KR", serif';
+      if (sealState.ink === 'solid') g.globalCompositeOperation = 'destination-out';
+      g.fillStyle = color;
+      g.strokeStyle = color;
+      g.lineJoin = 'round';
+      g.lineWidth = Math.max(2, fs * 0.035);
+      for (var k = 0; k < chars.length; k++) {
+        var pt = L.pts[k];
+        var jx = (k % 2 ? 1 : -1) * S * 0.0025;
+        var jy = S * 0.0015 * (k - (chars.length - 1) / 2);
+        g.save();
+        g.translate(S / 2 + pt[0] + jx, S / 2 + pt[1] + jy);
+        g.rotate((k % 2 ? 1 : -1) * 0.012);
+        g.fillText(chars[k], 0, fs * 0.02);
+        if (sealState.ink !== 'solid') g.strokeText(chars[k], 0, fs * 0.02);
+        g.restore();
+      }
+      g.restore();
+    }
+
+    if (sealState.texture === 'ink' && sealState.name) {
+      var copy = document.createElement('canvas');
+      copy.width = copy.height = S;
+      copy.getContext('2d').drawImage(sealCv, 0, 0);
+      g.save();
+      g.globalAlpha = 0.16;
+      g.drawImage(copy, S * 0.0016, S * 0.0016);
+      g.restore();
+      applyTexture(sealCv, 0.95);
+    }
+    if (sealState.withQr) paintQr();
+  }
+
+  var sealTimer = null;
+  function queueSeal() { clearTimeout(sealTimer); sealTimer = setTimeout(renderSeal, 40); }
+
+  $('sealName').addEventListener('input', function () {
+    var v = this.value.replace(/\s/g, '');
+    if (v !== this.value) this.value = v;
+    sealState.name = Array.from(v).slice(0, 4).join('');
+    var inBox = $('sealIn');
+    if (Array.from(sealState.name).length >= 4) {
+      inBox.checked = false; inBox.disabled = true; sealState.withIn = false;
+    } else {
+      inBox.disabled = false;
+    }
+    queueSeal();
+  });
+  $('sealIn').addEventListener('change', function () {
+    sealState.withIn = this.checked && !this.disabled;
+    renderSeal();
+  });
+  function segment(el, key) {
+    el.addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-v]');
+      if (!b) return;
+      sealState[key] = b.getAttribute('data-v');
+      Array.prototype.forEach.call(el.children, function (c) { c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
+      renderSeal();
+    });
+  }
+  segment($('sealShape'), 'shape');
+  segment($('sealInk'), 'ink');
+  segment($('sealTexture'), 'texture');
+  $('sealColors').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-color]');
+    if (!b) return;
+    sealState.color = b.getAttribute('data-color');
+    Array.prototype.forEach.call(this.children, function (c) { c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
+    renderSeal();
+  });
+
+  function newSealId() {
+    var s = '';
+    var abc = 'abcdefghijkmnpqrstuvwxyz23456789';
+    for (var i = 0; i < 8; i++) s += abc.charAt(Math.floor(Math.random() * abc.length));
+    return 'seal-' + s;
+  }
+  function sealTitle() { return sealState.name + (sealState.withIn ? '인' : ''); }
+  var sealIdName = '';
+  function currentVerifyUrl() {
+    // 이름이 바뀌면 다른 도장이므로 QR ID도 새로 발급한다
+    if (!sealId || sealIdName !== sealState.name) { sealId = newSealId(); sealIdName = sealState.name; }
+    return VERIFY_BASE + sealId;
+  }
+  function paintQr() {
+    var url = currentVerifyUrl();
+    paintQrInto($('qrCanvas'), url);
+    $('qrUrl').textContent = url;
+  }
+  $('sealQr').addEventListener('change', function () {
+    sealState.withQr = this.checked;
+    $('qrBox').classList.toggle('hide', !this.checked);
+    $('qrBtns').classList.toggle('hide', !this.checked);
+    if (this.checked) {
+      if (!sealState.name) { this.checked = false; sealState.withQr = false; $('qrBox').classList.add('hide'); $('qrBtns').classList.add('hide'); toast('이름을 먼저 넣어 주세요'); return; }
+      paintQr();
+    }
+  });
+
+  $('sealDownload').addEventListener('click', function () {
+    if (!sealState.name) { toast('이름을 먼저 넣어 주세요'); $('sealName').focus(); return; }
+    var out = trimmed(sealCv, Math.round(S * 0.01)) || sealCv;
+    downloadCanvas(out, fileStamp('seal', sealTitle()));
+  });
+  $('sealSave').addEventListener('click', function () {
+    if (!sealState.name) { toast('이름을 먼저 넣어 주세요'); $('sealName').focus(); return; }
+    var out = trimmed(sealCv, Math.round(S * 0.01)) || sealCv;
+    addItem('seal', sealTitle(), out, sealState.withQr ? currentVerifyUrl() : '');
+  });
+
+  $('qrCombo').addEventListener('click', function () {
+    if (!sealState.name) { toast('이름을 먼저 넣어 주세요'); return; }
+    downloadCanvas(comboCanvas(), fileStamp('seal', sealTitle() + '_QR'));
+  });
+  $('qrOnly').addEventListener('click', function () {
+    if (!sealState.name) { toast('이름을 먼저 넣어 주세요'); return; }
+    downloadCanvas(qrCanvas(currentVerifyUrl(), 640), fileStamp('seal', sealTitle() + '_QR'));
+  });
+  $('qrCopy').addEventListener('click', function () {
+    if (!sealState.name) { toast('이름을 먼저 넣어 주세요'); return; }
+    toast(copyText(currentVerifyUrl()) ? '링크를 복사했어요' : currentVerifyUrl());
+  });
+
+  /* 도장 + QR 한 장으로 */
+  function comboCanvas() {
+    var sealImg = trimmed(sealCv, Math.round(S * 0.01)) || sealCv;
+    var qr = qrCanvas(currentVerifyUrl(), 440);
+    var gap = 34, padx = 34, pady = 30, capH = 46, capGap = 8;
+    var contentH = Math.max(sealImg.height, qr.height + capGap + capH);
+    var W = padx * 2 + sealImg.width + gap + qr.width;
+    var H = pady * 2 + contentH;
+    var cv = document.createElement('canvas');
+    cv.width = W; cv.height = H;
+    var g = cv.getContext('2d');
+    g.fillStyle = '#fff';
+    g.fillRect(0, 0, W, H);
+    var sealY = pady + (contentH - sealImg.height) / 2;
+    g.drawImage(sealImg, padx, sealY);
+    var qrX = padx + sealImg.width + gap;
+    var qrY = pady + (contentH - (qr.height + capGap + capH)) / 2;
+    g.drawImage(qr, qrX, qrY);
+    g.fillStyle = '#5a4a35';
+    g.textAlign = 'center';
+    g.textBaseline = 'top';
+    g.font = '700 26px "Noto Sans KR", sans-serif';
+    g.fillText('찍으면 사용처가 보여요', qrX + qr.width / 2, qrY + qr.height + capGap);
+    g.font = '700 22px "Noto Sans KR", sans-serif';
+    g.fillStyle = '#a6926f';
+    g.fillText('서식왕 · ' + sealTitle(), qrX + qr.width / 2, qrY + qr.height + capGap + 26);
+    return cv;
+  }
+
+  /* ══════════ 보관함 ══════════ */
+  var LS_KEY = 'seosikwang_seals_v1';
+  var COL = 'seals';
+  var MAX_ITEMS = 40;
+  var items = [];
+
+  function loadItems() {
+    try {
+      var raw = localStorage.getItem(LS_KEY);
+      items = raw ? JSON.parse(raw) : [];
+      if (!Array.isArray(items)) items = [];
+    } catch (e) { items = []; }
+  }
+  function saveItems() {
+    try { localStorage.setItem(LS_KEY, JSON.stringify(items)); return true; }
+    catch (e) {
+      if (items.length > 6) {
+        items = items.slice(0, Math.max(6, Math.floor(items.length * 0.7)));
+        try { localStorage.setItem(LS_KEY, JSON.stringify(items)); toast('저장 공간이 부족해 오래된 항목을 정리했어요'); return true; } catch (e2) {}
+      }
+      toast('저장 공간이 부족해 담지 못했어요');
+      return false;
+    }
+  }
+  function uid() { return 's' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
+  function isOn() { try { return !!(window.PKL && window.PKL.user()); } catch (e) { return false; } }
+
+  function addItem(kind, title, cv, verifyUrl) {
+    var dataUrl;
+    try { dataUrl = cv.toDataURL('image/png'); } catch (e) { toast('이미지를 만들지 못했어요'); return; }
+    var it = {
+      id: uid(), kind: kind, title: (title || (kind === 'seal' ? '도장' : '내 싸인')).slice(0, 24),
+      w: cv.width, h: cv.height, png: dataUrl, at: Date.now()
+    };
+    if (verifyUrl) { it.sealId = sealId; it.verify = verifyUrl; }
+    items.unshift(it);
+    if (items.length > MAX_ITEMS) items = items.slice(0, MAX_ITEMS);
+    if (!saveItems()) { items = items.filter(function (x) { return x.id !== it.id; }); return; }
+    paintBox();
+    try { if (window.PKL && window.PKL.user()) window.PKL.put(COL, it.id, it); } catch (e) {}
+    toast('보관함에 담았어요' + (isOn() ? ' · 계정에도 저장' : ''));
+    if (it.sealId && isOn()) ensurePublicDoc(it);
+  }
+  function removeItem(id) {
+    items = items.filter(function (x) { return x.id !== id; });
+    saveItems();
+    paintBox();
+    try { if (window.PKL && window.PKL.user()) window.PKL.del(COL, id); } catch (e) {}
+  }
+  function fmtDay(ts) {
+    var d = new Date(ts || Date.now());
+    return (d.getMonth() + 1) + '.' + d.getDate() + ' ' + (d.getHours() < 10 ? '0' : '') + d.getHours() + ':' + (d.getMinutes() < 10 ? '0' : '') + d.getMinutes();
+  }
+
+  function paintBox() {
+    var grid = $('boxGrid');
+    $('boxCount').textContent = String(items.length || 0);
+    grid.innerHTML = '';
+    if (!items.length) {
+      var e = document.createElement('div');
+      e.className = 'empty';
+      e.style.gridColumn = '1 / -1';
+      e.innerHTML = '<b>💾</b>아직 담은 도장·싸인이 없어요.<br />만들고 <b style="display:inline">＋ 보관함</b>을 누르면 여기에 쌓여요.';
+      grid.appendChild(e);
+      return;
+    }
+    items.forEach(function (it) {
+      var tile = document.createElement('div');
+      tile.className = 'tile ' + (it.kind === 'seal' ? 'seal' : 'sign');
+
+      var imgWrap = document.createElement('div');
+      imgWrap.className = 'img';
+      var img = document.createElement('img');
+      img.alt = it.title || (it.kind === 'seal' ? '도장' : '싸인');
+      img.src = it.png;
+      imgWrap.appendChild(img);
+      if (it.sealId) {
+        var qtag = document.createElement('span');
+        qtag.className = 'qtag';
+        qtag.textContent = 'QR';
+        imgWrap.appendChild(qtag);
+      }
+
+      var nm = document.createElement('div');
+      nm.className = 'nm';
+      nm.textContent = it.title || '(이름 없음)';
+
+      var meta = document.createElement('div');
+      meta.className = 'meta';
+      meta.textContent = (it.kind === 'seal' ? '도장' : '싸인') + ' · ' + fmtDay(it.at);
+
+      var acts = document.createElement('div');
+      acts.className = 'acts';
+      var dl = document.createElement('button');
+      dl.type = 'button'; dl.className = 'btn gold'; dl.textContent = '⬇︎';
+      dl.setAttribute('aria-label', 'PNG 저장');
+      dl.addEventListener('click', function () {
+        var a = document.createElement('a');
+        a.href = it.png;
+        a.download = fileStamp(it.kind, it.title);
+        document.body.appendChild(a); a.click(); a.remove();
+        toast('PNG로 저장했어요');
+      });
+      acts.appendChild(dl);
+
+      if (it.kind === 'seal') {
+        var rec = document.createElement('button');
+        rec.type = 'button'; rec.className = 'btn ghost'; rec.textContent = '🧾';
+        rec.setAttribute('aria-label', '사용 기록 · QR');
+        rec.addEventListener('click', function () { openUse(it); });
+        acts.appendChild(rec);
+      }
+
+      var rm = document.createElement('button');
+      rm.type = 'button'; rm.className = 'btn ghost'; rm.textContent = '🗑';
+      rm.setAttribute('aria-label', '삭제');
+      rm.addEventListener('click', function () {
+        removeItem(it.id);
+        toast('삭제했어요');
+      });
+      acts.appendChild(rm);
+
+      tile.appendChild(imgWrap);
+      tile.appendChild(nm);
+      tile.appendChild(meta);
+      tile.appendChild(acts);
+      grid.appendChild(tile);
+    });
+  }
+
+  /* ── 공개 문서(seals_public) ─────────────────── */
+  function fsUrl(path, query) {
+    return FS_BASE + '/' + path + '?key=' + encodeURIComponent(FS_KEY) + (query ? '&' + query : '');
+  }
+  function ensurePublicDoc(it) {
+    if (!isOn() || !it || !it.sealId) return Promise.resolve(false);
+    return window.PKL.ready().then(function (s) {
+      var u = window.PKL.user();
+      return s.dbMod.setDoc(
+        s.dbMod.doc(s.db, 'seals_public', String(it.sealId)),
+        { ownerUid: u.uid, title: String(it.title || '도장').slice(0, 40), kind: 'seal', at: Date.now() },
+        { merge: true }
+      );
+    }).then(function () { return true; }).catch(function (err) {
+      toast('공개 기록을 만들지 못했어요');
+      return false;
+    });
+  }
+  function fsGetJson(url) {
+    return fetch(url, { method: 'GET' }).then(function (r) {
+      return r.json().then(function (j) { return { ok: r.ok, status: r.status, body: j }; });
+    });
+  }
+  function fsVal(field) {
+    if (!field) return '';
+    if (field.stringValue !== undefined) return field.stringValue;
+    if (field.integerValue !== undefined) return field.integerValue;
+    if (field.doubleValue !== undefined) return field.doubleValue;
+    if (field.booleanValue !== undefined) return field.booleanValue;
+    if (field.timestampValue !== undefined) return field.timestampValue;
+    return '';
+  }
+
+  /* ── 사용 기록 모달 ─────────────────────────── */
+  var modalItem = null;
+  function openUse(it) {
+    modalItem = it;
+    if (!it.sealId) it.sealId = newSealId();
+    if (!it.verify) it.verify = VERIFY_BASE + it.sealId;
+    $('useModal').classList.remove('hide');
+    $('useSealName').textContent = it.title || '도장';
+    paintQrInto($('useQr'), it.verify);
+    $('useUrl').textContent = it.verify;
+    $('useLoginNote').style.display = isOn() ? 'none' : 'block';
+    $('useDoc').value = ''; $('useWhere').value = ''; $('useNote').value = '';
+    loadUsages(it);
+    saveItems();
+  }
+  function closeUse() { $('useModal').classList.add('hide'); modalItem = null; }
+  $('useClose').addEventListener('click', closeUse);
+  $('useModal').addEventListener('click', function (e) { if (e.target === this) closeUse(); });
+  $('useCopy').addEventListener('click', function () {
+    if (!modalItem) return;
+    toast(copyText(modalItem.verify) ? '링크를 복사했어요' : modalItem.verify);
+  });
+  $('useOpen').addEventListener('click', function () {
+    if (!modalItem) return;
+    window.open(modalItem.verify, '_blank', 'noopener');
+  });
+  $('useQrDl').addEventListener('click', function () {
+    if (!modalItem) return;
+    downloadCanvas(qrCanvas(modalItem.verify, 640), fileStamp('seal', (modalItem.title || '도장') + '_QR'));
+  });
+
+  function loadUsages(it) {
+    var box = $('useList');
+    box.innerHTML = '<div class="use-empty">불러오는 중…</div>';
+    var url = fsUrl('seals_public/' + encodeURIComponent(it.sealId) + '/usages', 'pageSize=50&orderBy=at%20desc');
+    fsGetJson(url).then(function (r) {
+      if (!r.ok) {
+        box.innerHTML = '<div class="use-empty">아직 남긴 기록이 없어요.<br />아래에서 첫 기록을 남겨 보세요.</div>';
+        return;
+      }
+      var docs = (r.body && r.body.documents) || [];
+      if (!docs.length) {
+        box.innerHTML = '<div class="use-empty">아직 남긴 기록이 없어요.<br />아래에서 첫 기록을 남겨 보세요.</div>';
+        return;
+      }
+      box.innerHTML = '';
+      docs.forEach(function (d) {
+        var f = d.fields || {};
+        var row = document.createElement('div');
+        row.className = 'use-item';
+        var t = document.createElement('div');
+        t.className = 'd';
+        t.textContent = fsVal(f.doc) || '(문서명 없음)';
+        var w = document.createElement('div');
+        w.className = 'w';
+        w.textContent = fsVal(f.who) ? ('사용처 · ' + fsVal(f.who)) : '사용처 미기록';
+        row.appendChild(t); row.appendChild(w);
+        var note = fsVal(f.note);
+        if (note) {
+          var m = document.createElement('div');
+          m.className = 'm';
+          m.textContent = note;
+          row.appendChild(m);
+        }
+        var at = document.createElement('div');
+        at.className = 't';
+        var when = Number(fsVal(f.at)) || 0;
+        at.textContent = when ? fmtDay(when) : '';
+        row.appendChild(at);
+        box.appendChild(row);
+      });
+    }).catch(function () {
+      box.innerHTML = '<div class="use-empty">기록을 불러오지 못했어요.<br />인터넷 연결을 확인해 주세요.</div>';
+    });
+  }
+
+  $('useAdd').addEventListener('click', function () {
+    if (!modalItem) return;
+    var doc = $('useDoc').value.trim();
+    if (!doc) { toast('문서명을 적어 주세요'); $('useDoc').focus(); return; }
+    if (!isOn()) {
+      toast('먼저 로그인해 주세요');
+      try { window.PKL.signIn(); } catch (e) {}
+      return;
+    }
+    var btn = this;
+    btn.disabled = true;
+    var it = modalItem;
+    ensurePublicDoc(it).then(function (ok) {
+      if (!ok) return;
+      return window.PKL.ready().then(function (s) {
+        return s.dbMod.addDoc(
+          s.dbMod.collection(s.db, 'seals_public', String(it.sealId), 'usages'),
+          {
+            doc: doc.slice(0, 60),
+            who: ($('useWhere').value || '').trim().slice(0, 30),
+            note: ($('useNote').value || '').trim().slice(0, 120),
+            at: Date.now()
+          }
+        );
+      });
+    }).then(function () {
+      btn.disabled = false;
+      $('useDoc').value = ''; $('useWhere').value = ''; $('useNote').value = '';
+      toast('사용 기록을 남겼어요');
+      loadUsages(it);
+    }).catch(function () {
+      btn.disabled = false;
+      toast('기록을 남기지 못했어요 — 잠시 뒤 다시 시도해 주세요');
+    });
+  });
+
+  function clearPublic(it) {
+    if (!isOn()) return Promise.reject(new Error('no-login'));
+    return window.PKL.ready().then(function (s) {
+      var col = s.dbMod.collection(s.db, 'seals_public', String(it.sealId), 'usages');
+      return s.dbMod.getDocs(col).then(function (snap) {
+        var jobs = [];
+        snap.forEach(function (d) { jobs.push(s.dbMod.deleteDoc(d.ref)); });
+        return Promise.all(jobs);
+      }).then(function () {
+        return s.dbMod.deleteDoc(s.dbMod.doc(s.db, 'seals_public', String(it.sealId)));
+      });
+    });
+  }
+  $('useClear').addEventListener('click', function () {
+    if (!modalItem) return;
+    if (!isOn()) { toast('로그인해야 지울 수 있어요'); try { window.PKL.signIn(); } catch (e) {} return; }
+    if (!window.confirm('이 도장의 공개 사용 기록을 모두 지울까요?\n지운 기록은 QR을 찍어도 다시 보이지 않습니다.')) return;
+    var it = modalItem;
+    var btn = this;
+    btn.disabled = true;
+    clearPublic(it).then(function () {
+      btn.disabled = false;
+      toast('공개 기록을 모두 지웠어요');
+      loadUsages(it);
+    }).catch(function () {
+      btn.disabled = false;
+      toast('지우지 못했어요 — 로그인 상태를 확인해 주세요');
+    });
+  });
+
+  /* ── 로그인 · 동기화 ─────────────────────────── */
+  function paintSync() {
+    var on = isOn();
+    $('syncBar').classList.toggle('on', on);
+    $('syncText').textContent = on
+      ? '로그인한 계정과 이어지는 중 — 다른 기기에서도 그대로 보여요'
+      : '이 기기에 저장돼요. 로그인하면 기기 사이에 이어집니다.';
+  }
+  function mergeFromCloud() {
+    if (!isOn()) return;
+    window.PKL.pull(COL).then(function (remote) {
+      var have = {};
+      items.forEach(function (x) { have[x.id] = true; });
+      var added = 0;
+      Object.keys(remote || {}).forEach(function (id) {
+        var d = remote[id] || {};
+        if (!d.png) return;
+        if (!have[id]) { d.id = id; items.push(d); added++; }
+      });
+      var push = items.filter(function (x) { return !remote[x.id]; })
+        .map(function (x) { return { id: x.id, data: x }; });
+      if (added) {
+        items.sort(function (a, b) { return (b.at || 0) - (a.at || 0); });
+        saveItems();
+        paintBox();
+        toast('계정의 도장·싸인 ' + added + '개를 담았어요');
+      }
+      if (push.length) window.PKL.putMany(COL, push);
+    }).catch(function () {});
+  }
+
+  /* ── 시작 ───────────────────────────────────── */
+  function boot() {
+    loadItems();
+    paintBox();
+    fitSigCanvas();
+    redrawSig();
+    renderTxtSig();
+    renderSeal();
+    paintSync();
+    if (window.PKL) {
+      try {
+        window.PKL.mount($('pklAuth'), { key: 'docuhub', toast: toast });
+        window.PKL.onUser(function (u) { paintSync(); if (u) mergeFromCloud(); });
+      } catch (e) {}
+    }
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function () { renderTxtSig(); renderSeal(); });
+    }
+    if (document.fonts && document.fonts.load) {
+      document.fonts.load('900 100px "Malgun Gothic"', '김기영印').then(function () { renderSeal(); }).catch(function () {});
+      document.fonts.load('100px "Nanum Brush Script"', '김기영').then(function () { renderTxtSig(); }).catch(function () {});
+      document.fonts.load('100px "Nanum Pen Script"', '김기영').then(function () { renderTxtSig(); }).catch(function () {});
+    }
+  }
+  window.addEventListener('resize', function () { fitSigCanvas(); });
+  window.addEventListener('orientationchange', function () { setTimeout(fitSigCanvas, 250); });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();
+</script>
+</body>
+</html>
