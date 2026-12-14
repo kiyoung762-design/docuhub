@@ -920,12 +920,12 @@
     var pdf = pick('pdf'), hwp = pick('hwp'), xlsx = pick('xlsx'), docx = pick('docx');
     var hasHwp = !!hwp, hasXlsx = !!xlsx;
 
-    // 카드에 드러나는 행동은 두 개뿐 — 미리보기(PDF)와 다운로드(고쳐 쓸 원본 파일).
+    // 카드에 드러나는 행동은 두 개뿐 — 미리보기(창으로 보기)와 다운로드(고쳐 쓸 원본 파일).
     // 형식 선택·원본 페이지·공유·요청은 '자세히'를 열면 나옵니다.
-    var previewFmt = pdf || null;
-    var previewHref = previewFmt ? previewFmt.url : (f.page || '');
-    var previewLabel = previewFmt ? '미리보기' : '원본 보기';
-    var previewIcon = previewFmt ? 'fa-file-pdf' : 'fa-arrow-up-right-from-square';
+    var pv = previewPlan(f);
+    var previewHref = pv.kind === 'page' ? pv.url : '';
+    var previewLabel = pv.label || '원본 보기';
+    var previewIcon = pv.icon || 'fa-arrow-up-right-from-square';
     var dlFmt = isFree ? (xlsx || docx || pdf || hwp) : (hwp || pdf || xlsx || docx);
     var dlExternal = dlFmt ? String(dlFmt.url || '').indexOf('http') === 0 : false;
     var dlTitle = dlFmt ? ((dlFmt.label || String(dlFmt.type || '').toUpperCase()) + ' 내려받기') : '';
@@ -946,10 +946,14 @@
         escapeHtml(f.cat) + '</span>';
 
     var primary =
-      (previewHref
+      (pv.kind === 'page'
         ? '<a href="' + escapeHtml(previewHref) + '" target="_blank" rel="noopener" class="card-btn card-btn-main" ' +
-          'title="' + escapeHtml(previewFmt ? 'PDF로 바로 보기 (인쇄도 됩니다)' : pageLabel + ' 열기') + '">' +
+          'title="' + escapeHtml(pageLabel + ' 열기') + '">' +
           '<i class="fa-solid ' + previewIcon + '"></i>' + previewLabel + '</a>'
+        : pv.kind !== 'none'
+        ? '<button type="button" onclick="PREVIEW.open(\'' + escapeHtml(f.id) + '\')" class="card-btn card-btn-main" ' +
+          'title="' + escapeHtml(pv.title || previewLabel) + '">' +
+          '<i class="fa-solid ' + previewIcon + '"></i>' + previewLabel + '</button>'
         : '') +
       (dlFmt
         ? '<a href="' + escapeHtml(dlFmt.url) + '"' + (dlExternal ? ' target="_blank" rel="noopener"' : ' download="' + escapeHtml(dlFmt.filename || '') + '"') +
@@ -1585,6 +1589,201 @@
   }
 
   // 다른 화면(agency-ui.js)이 카드·색인을 그대로 쓸 수 있게 넘긴다
+  // ---------- 미리보기 창 (내려받지 않고 화면에서 먼저 보기) ----------
+  // 카드의 [미리보기] 가 이 창을 엽니다. 형식별 처리:
+  //   · PDF        → 브라우저 PDF 뷰어를 창 안에 iframe 으로 (모바일은 '새 창에서 열기' 안내 함께)
+  //   · 우리가 만든 xlsx·docx → tools/build_previews.py 가 구운 HTML(previews/…)을 창 안에
+  //   · HWP 원본   → 브라우저가 그릴 수 없어 창 안에서 안내 + 내려받기 버튼
+  //   · 그 밖(원본 페이지만 있는 서식) → 지금처럼 새 창으로 원본 페이지 열기
+  var FILE_LABEL = { pdf: 'PDF', hwp: '한글(HWP)', xlsx: '엑셀', docx: '워드(DOCX)' };
+
+  function fmtOf(f, type) {
+    var a = f.formats || [];
+    for (var i = 0; i < a.length; i++) if (a[i].type === type) return a[i];
+    return null;
+  }
+
+  function isLocalUrl(u) { return String(u || '').indexOf('http') !== 0; }
+
+  // 어떤 방식으로 보여 줄지 정한다 (카드 버튼과 창이 같은 규칙을 씁니다)
+  function previewPlan(f) {
+    var pdf = fmtOf(f, 'pdf'), xlsx = fmtOf(f, 'xlsx'), docx = fmtOf(f, 'docx'), hwp = fmtOf(f, 'hwp');
+    if (pdf && pdf.url) {
+      return { kind: 'pdf', fmt: pdf, label: '미리보기', icon: 'fa-file-pdf',
+               title: 'PDF로 바로 보기 — 인쇄도 됩니다' };
+    }
+    var local = null;
+    if (xlsx && isLocalUrl(xlsx.url)) local = xlsx;
+    else if (docx && isLocalUrl(docx.url)) local = docx;
+    if (local) {
+      return { kind: 'html', fmt: local, label: '미리보기', icon: 'fa-eye',
+               title: (local.label || '문서') + ' 화면에서 바로 보기' };
+    }
+    if (hwp || xlsx || docx) {
+      return { kind: 'hwp', fmt: hwp || xlsx || docx, label: '미리보기', icon: 'fa-eye',
+               title: '한글 파일이라 내려받아 봐야 합니다' };
+    }
+    if (f.page) {
+      return { kind: 'page', url: f.page, label: '원본 보기', icon: 'fa-arrow-up-right-from-square',
+               title: '원본 페이지 열기' };
+    }
+    return { kind: 'none' };
+  }
+
+  function previewPath(url) {
+    return 'previews/' + String(url).replace(/^forms\//, '') + '.html';
+  }
+
+  var PV = { el: null, form: null, token: 0 };
+
+  function pvEl(id) { return PV.el ? PV.el.querySelector(id) : null; }
+
+  function pvEnsure() {
+    if (PV.el) return PV.el;
+    var d = document.createElement('div');
+    d.id = 'pv-modal';
+    d.className = 'hidden fixed inset-0 z-[70] bg-[#2a2118]/60 modal-backdrop flex items-end sm:items-center justify-center p-0 sm:p-4';
+    d.innerHTML =
+      '<div class="bg-white w-full sm:max-w-[880px] rounded-t-[26px] sm:rounded-[26px] shadow-2xl border-2 border-[#ffe0a8] flex flex-col overflow-hidden" style="max-height:94vh">' +
+        '<div class="px-4 sm:px-5 py-2.5 border-b border-[#ffe9c7] flex items-center justify-between gap-2 shrink-0 bg-[#fffdf8]">' +
+          '<div class="min-w-0">' +
+            '<h3 id="pv-title" class="text-[13.5px] font-black text-[#241c14] truncate">미리보기</h3>' +
+            '<p id="pv-sub" class="text-[10.5px] font-bold text-[#a6926f] truncate"></p>' +
+          '</div>' +
+          '<button type="button" id="pv-close" class="shrink-0 w-8 h-8 rounded-full text-[#a6926f] hover:bg-[#fff3d9] flex items-center justify-center" aria-label="미리보기 닫기">' +
+            '<i class="fa-solid fa-xmark"></i></button>' +
+        '</div>' +
+        '<div id="pv-stage" class="flex-1 relative overflow-hidden bg-[#efeadd]"></div>' +
+        '<div id="pv-foot" class="px-4 sm:px-5 py-2.5 border-t border-[#ffe9c7] bg-[#fffdf8] flex flex-wrap items-center gap-1.5 shrink-0"></div>' +
+      '</div>';
+    document.body.appendChild(d);
+    d.addEventListener('click', function (e) { if (e.target === d) pvClose(); });
+    d.querySelector('#pv-close').addEventListener('click', pvClose);
+    PV.el = d;
+    return d;
+  }
+
+  function pvStage() { return pvEl('#pv-stage'); }
+
+  function pvSpin(text) {
+    var s = pvStage();
+    s.innerHTML =
+      '<div class="absolute inset-0 flex flex-col items-center justify-center gap-2.5 text-[#8a7860] text-[12px] font-bold text-center px-6">' +
+        '<i class="fa-solid fa-circle-notch fa-spin text-[22px] text-[#e59b00]"></i>' +
+        '<span>' + escapeHtml(text || '여는 중…') + '</span></div>';
+  }
+
+  function pvFoot(f) {
+    var box = pvEl('#pv-foot');
+    var fmts = (f.formats || []).slice();
+    var order = { pdf: 0, hwp: 1, xlsx: 2, docx: 3 };
+    fmts.sort(function (a, b) {
+      return (order[a.type] == null ? 9 : order[a.type]) - (order[b.type] == null ? 9 : order[b.type]);
+    });
+    var extra = '';
+    var pdf = fmtOf(f, 'pdf');
+    if (pdf && pdf.url) {
+      extra = '<a href="' + escapeHtml(pdf.url) + '" target="_blank" rel="noopener" ' +
+        'class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white border-2 border-[#ffe0a8] text-[11.5px] font-extrabold text-[#8a5a00]">' +
+        '<i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>새 창에서 열기</a>';
+    } else if (f.page) {
+      extra = '<a href="' + escapeHtml(f.page) + '" target="_blank" rel="noopener" ' +
+        'class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white border-2 border-[#ffe0a8] text-[11.5px] font-extrabold text-[#8a5a00]">' +
+        '<i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>' + escapeHtml(f.pageLabel || '원본 페이지') + '</a>';
+    }
+    box.innerHTML = '<span class="text-[10.5px] font-bold text-[#a6926f] mr-auto">내려받기도 여기서</span>' +
+      fmts.map(function (x) { return fileBtn(x, f); }).join('') + extra;
+  }
+
+  function pvFail(f) {
+    var s = pvStage();
+    var dl = fmtOf(f, 'xlsx') || fmtOf(f, 'docx');
+    s.innerHTML =
+      '<div class="absolute inset-0 flex flex-col items-center justify-center text-center gap-2.5 px-6">' +
+        '<i class="fa-solid fa-triangle-exclamation text-[26px] text-[#ff9c7a]"></i>' +
+        '<p class="text-[13px] font-black text-[#241c14]">미리보기를 불러오지 못했어요</p>' +
+        '<p class="text-[11.5px] text-[#8a7860] leading-relaxed">인터넷이 끊겼거나 파일을 찾지 못했어요.<br>아래에서 원본 파일을 내려받아 열어 주세요.</p>' +
+        (dl ? '<div class="mt-1">' + fileBtn(dl, f) + '</div>' : '') +
+      '</div>';
+  }
+
+  function pvPdf(f, fmt) {
+    var s = pvStage();
+    s.innerHTML =
+      '<iframe src="' + escapeHtml(fmt.url) + '" title="' + escapeHtml(f.name + ' PDF 미리보기') + '" ' +
+      'style="width:100%;height:100%;border:0;background:#fff;display:block"></iframe>' +
+      '<div class="absolute left-0 right-0 bottom-0 px-3 py-2 bg-[#fffdf8]/95 border-t border-[#ffe9c7] text-[10.5px] text-[#8a7860] leading-snug">' +
+        '<i class="fa-solid fa-circle-info text-[#e59b00] mr-1"></i>휴대폰에서는 PDF가 안 보일 수 있어요. 그때는 아래 <b>새 창에서 열기</b>나 <b>PDF</b>를 눌러 주세요.</div>';
+  }
+
+  function pvHwp(f, plan) {
+    var s = pvStage();
+    var dl = plan.fmt;
+    s.innerHTML =
+      '<div class="absolute inset-0 flex flex-col items-center justify-center text-center gap-2 px-6">' +
+        '<div class="w-12 h-12 rounded-2xl bg-[#12b981]/12 text-[#12b981] flex items-center justify-center">' +
+          '<i class="fa-solid fa-file-lines text-[22px]"></i></div>' +
+        '<p class="text-[13px] font-black text-[#241c14] mt-1">이 서식은 한글 파일이라 받아서 봐야 해요</p>' +
+        '<p class="text-[11.5px] text-[#8a7860] leading-relaxed">한글(HWP)은 브라우저에서 그림으로 그릴 수 없습니다.<br>파일을 내려받아 한글 뷰어·한컴오피스에서 열어 주세요.</p>' +
+        (dl ? '<div class="mt-1.5">' + fileBtn(dl, f) + '</div>' : '') +
+      '</div>';
+  }
+
+  function pvOpen(id) {
+    var f = idOf(id);
+    if (!f) return;
+    var plan = previewPlan(f);
+    if (plan.kind === 'page') { window.open(plan.url, '_blank', 'noopener'); return; }
+    if (plan.kind === 'none') return;
+    pvEnsure();
+    PV.form = f;
+    PV.token += 1;
+    var token = PV.token;
+    pvEl('#pv-title').textContent = f.name;
+    var labels = (f.formats || []).map(function (x) { return FILE_LABEL[x.type] || String(x.type).toUpperCase(); });
+    pvEl('#pv-sub').textContent = [f.agency, f.subcat, labels.join(' · ')].filter(Boolean).join(' · ');
+    pvFoot(f);
+    PV.el.classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+
+    if (plan.kind === 'pdf') { pvPdf(f, plan.fmt); return; }
+    if (plan.kind === 'hwp') { pvHwp(f, plan); return; }
+
+    pvSpin('미리보기를 여는 중…');
+    var path = previewPath(plan.fmt.url);
+    fetch(path, { credentials: 'same-origin' }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.text();
+    }).then(function (t) {
+      if (token !== PV.token || PV.form !== f) return;   // 그 사이 다른 서식을 열었으면 버림
+      var s = pvStage();
+      var fr = document.createElement('iframe');
+      fr.setAttribute('title', f.name + ' 미리보기');
+      fr.style.cssText = 'width:100%;height:100%;border:0;background:#efeadd;display:block';
+      fr.srcdoc = t;
+      s.innerHTML = '';
+      s.appendChild(fr);
+    }).catch(function () {
+      if (token === PV.token && PV.form === f) pvFail(f);
+    });
+  }
+
+  function pvClose() {
+    if (!PV.el) return;
+    PV.el.classList.add('hidden');
+    var s = pvStage();
+    if (s) s.innerHTML = '';       // iframe 안의 PDF·HTML 을 내려 메모리를 돌려준다
+    PV.form = null;
+    PV.token += 1;
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && PV.el && !PV.el.classList.contains('hidden')) pvClose();
+  });
+
+  window.PREVIEW = { open: pvOpen, close: pvClose, plan: previewPlan };
+
   window.DOCUHUB_UI = {
     forms: FORMS,
     card: card,
