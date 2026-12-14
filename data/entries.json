@@ -75359,5 +75359,388 @@
   "xlsxTier": null,
   "dept": "",
   "subcat": "일·소득"
+ },
+ {
+  "id": "ev-opening-ceremony-order",
+  "name": "개회식 식순",
+  "cat": "민간·회사",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕이 직접 만든 참고 양식",
+  "kw": [
+   "개회식",
+   "식순",
+   "개회식식순",
+   "행사",
+   "의전",
+   "사회자",
+   "진행순서",
+   "준공식",
+   "창립기념식",
+   "개소식",
+   "행사진행"
+  ],
+  "note": "개회식 진행 순서표. 개회 선언→국민의례→내빈 소개→개회사→축사→격려사→기념 촬영→폐회, 시간·담당까지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/event/ev-opening-ceremony-order.xlsx",
+    "size": 13093,
+    "filename": "ev-opening-ceremony-order.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "행사·의전",
+  "subcat": "행사·의전"
+ },
+ {
+  "id": "ev-wedding-ceremony-order",
+  "name": "결혼식 식순",
+  "cat": "민간·회사",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕이 직접 만든 참고 양식",
+  "kw": [
+   "결혼식",
+   "식순",
+   "결혼식식순",
+   "예식",
+   "예식순서",
+   "사회자",
+   "주례",
+   "축가",
+   "웨딩",
+   "혼인서약",
+   "행사"
+  ],
+  "note": "결혼식 진행 순서표. 개식사→입장→혼인 서약→성혼선언문→주례사→축가→부모님 인사→행진→폐식.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/event/ev-wedding-ceremony-order.xlsx",
+    "size": 13052,
+    "filename": "ev-wedding-ceremony-order.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "행사·의전",
+  "subcat": "행사·의전"
+ },
+ {
+  "id": "ev-announcement-scripts",
+  "name": "각종 안내 멘트",
+  "cat": "민간·회사",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕이 직접 만든 참고 양식",
+  "kw": [
+   "안내멘트",
+   "멘트",
+   "사회자",
+   "대본",
+   "안내방송",
+   "방송멘트",
+   "행사",
+   "의전",
+   "개회안내",
+   "폐회안내",
+   "대피안내",
+   "진행멘트"
+  ],
+  "note": "사회자·안내 방송 멘트 모음. 개회·내빈 입장·국민의례·축사 소개·촬영·폐회·주차·분실물·화재 대피.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/event/ev-announcement-scripts.xlsx",
+    "size": 12742,
+    "filename": "ev-announcement-scripts.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "행사·의전",
+  "subcat": "행사·의전"
+ },
+ {
+  "id": "ev-speech-award",
+  "name": "수상 소감문",
+  "cat": "민간·회사",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕이 직접 만든 참고 양식",
+  "kw": [
+   "수상소감",
+   "소감문",
+   "수상",
+   "표창",
+   "시상식",
+   "소감",
+   "감사인사",
+   "예문",
+   "수상소감문",
+   "행사"
+  ],
+  "note": "수상 소감문. 30초·1~2분·3분 세 분량 예문 + 내 말로 고치는 요령.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/event/ev-speech-award.docx",
+    "size": 41507,
+    "filename": "ev-speech-award.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "행사·의전",
+  "subcat": "행사·의전"
+ },
+ {
+  "id": "ev-speech-election",
+  "name": "당선 소감문",
+  "cat": "민간·회사",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕이 직접 만든 참고 양식",
+  "kw": [
+   "당선소감",
+   "소감문",
+   "당선",
+   "선거",
+   "회장",
+   "취임",
+   "소감",
+   "예문",
+   "당선소감문",
+   "행사"
+  ],
+  "note": "당선 소감문. 감사 → 상대 배려 → 먼저 할 한 가지 → 다짐, 세 분량 예문.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/event/ev-speech-election.docx",
+    "size": 41642,
+    "filename": "ev-speech-election.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "행사·의전",
+  "subcat": "행사·의전"
+ },
+ {
+  "id": "ev-speech-farewell",
+  "name": "퇴임·이임 소감문",
+  "cat": "민간·회사",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕이 직접 만든 참고 양식",
+  "kw": [
+   "퇴임소감",
+   "이임소감",
+   "소감문",
+   "퇴임",
+   "이임",
+   "송별",
+   "이취임식",
+   "정년",
+   "소감",
+   "예문",
+   "행사"
+  ],
+  "note": "퇴임·이임 소감문. 함께한 시간 정리 + 남은 사람에게 한 가지 부탁 + 다음 자리 인사.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/event/ev-speech-farewell.docx",
+    "size": 41628,
+    "filename": "ev-speech-farewell.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "행사·의전",
+  "subcat": "행사·의전"
+ },
+ {
+  "id": "ev-speech-graduation",
+  "name": "졸업 소감문",
+  "cat": "민간·회사",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕이 직접 만든 참고 양식",
+  "kw": [
+   "졸업소감",
+   "소감문",
+   "졸업",
+   "졸업식",
+   "수료",
+   "답사",
+   "학생",
+   "소감",
+   "예문",
+   "행사"
+  ],
+  "note": "졸업 소감문. 학교에서의 시간 회고 + 선생님·부모님·친구에게 감사 + 앞으로의 다짐.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/event/ev-speech-graduation.docx",
+    "size": 41500,
+    "filename": "ev-speech-graduation.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "행사·의전",
+  "subcat": "행사·의전"
+ },
+ {
+  "id": "ev-speech-inauguration",
+  "name": "취임 소감문",
+  "cat": "민간·회사",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕이 직접 만든 참고 양식",
+  "kw": [
+   "취임소감",
+   "소감문",
+   "취임",
+   "취임사",
+   "이취임식",
+   "회장",
+   "팀장",
+   "소감",
+   "예문",
+   "행사"
+  ],
+  "note": "취임 소감문. 자리의 무게 → 전임자 인정 → 먼저 할 일 → 함께하자는 부탁.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/event/ev-speech-inauguration.docx",
+    "size": 41472,
+    "filename": "ev-speech-inauguration.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "행사·의전",
+  "subcat": "행사·의전"
+ },
+ {
+  "id": "ev-year-end-dinner-order",
+  "name": "연말회식 식순",
+  "cat": "민간·회사",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕이 직접 만든 참고 양식",
+  "kw": [
+   "연말회식",
+   "송년회",
+   "식순",
+   "회식",
+   "연말",
+   "망년회",
+   "건배",
+   "행사",
+   "의전",
+   "장기자랑",
+   "경품"
+  ],
+  "note": "연말회식(송년회) 진행 순서표. 개회→대표 인사말→건배 제의→만찬→장기자랑·경품 추첨→폐회, 시간·담당.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/event/ev-year-end-dinner-order.xlsx",
+    "size": 12875,
+    "filename": "ev-year-end-dinner-order.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "행사·의전",
+  "subcat": "행사·의전"
+ },
+ {
+  "id": "ev-toast-collection",
+  "name": "건배사 모음",
+  "cat": "민간·회사",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕이 직접 만든 참고 양식",
+  "kw": [
+   "건배사",
+   "건배",
+   "덕담",
+   "회식",
+   "송년회",
+   "연말",
+   "대표",
+   "임원",
+   "인사말",
+   "예문",
+   "행사"
+  ],
+  "note": "건배사 모음. 직장인용·임원용·대표이사용, 짧은 버전과 긴 버전 예문.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/event/ev-toast-collection.xlsx",
+    "size": 12868,
+    "filename": "ev-toast-collection.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "행사·의전",
+  "subcat": "행사·의전"
+ },
+ {
+  "id": "life-condolence-etiquette",
+  "name": "장례식 조문 예절",
+  "cat": "민간·회사",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕이 직접 만든 참고 양식",
+  "kw": [
+   "조문",
+   "문상",
+   "장례",
+   "장례식",
+   "조의금",
+   "부의",
+   "삼가 고인의 명복을",
+   "예절",
+   "조문예절",
+   "분향",
+   "근조",
+   "상가"
+  ],
+  "note": "장례식 조문 예절 안내문. 조문 절차·복장·조의금 봉투·하면 안 되는 말·문상 시간.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/event/life-condolence-etiquette.docx",
+    "size": 42099,
+    "filename": "life-condolence-etiquette.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "생활·예절",
+  "subcat": "생활·예절"
  }
 ]

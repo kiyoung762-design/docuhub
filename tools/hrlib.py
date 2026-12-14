@@ -237,6 +237,10 @@ def _table(ws, r, cols, rows, total, rowh, dv, note):
             if opt.get("f"):
                 value = re.sub(r"\{c:([^}]+)\}", lambda m: coll(m.group(1)), opt["f"])
                 value = value.replace("{r}", str(r))
+            # 예시 줄: opt["ex"] = [첫째 줄 값, 둘째 줄 값, …] — 그 줄에 미리 채워 둡니다
+            ex = opt.get("ex")
+            if value is None and ex and k < len(ex) and ex[k] not in (None, ""):
+                value = ex[k]
             _cell(ws, r, c1, c2, value,
                   f=Font(name=FONT, size=opt.get("size", 9.4), bold=opt.get("b", False),
                          color=opt.get("color", INK)),
@@ -483,10 +487,15 @@ def _dtable(doc, cols, rows=5, total=None, dv=None):
     _dfix(table, widths)
     for i, c in enumerate(cols):
         _dcell(table.rows[0].cells[i], c[0], size=8.8, bold=True, fill="E8EDF6", color=NAVY_RGB)
-    for _ in range(rows):
+    for k in range(rows):
         cells = table.add_row().cells
         for i in range(len(cols)):
-            _dcell(cells[i], "", size=9.2, fill="FFFDF7")
+            col = cols[i]
+            opt = col[2] if len(col) > 2 else {}
+            ex = opt.get("ex") or []
+            val = ex[k] if k < len(ex) and ex[k] not in (None, "") else ""
+            _dcell(cells[i], str(val), size=opt.get("size", 9.2), bold=opt.get("b", False),
+                   align_=opt.get("a", "center"), fill="FFFDF7")
         for c in cells:
             for p in c.paragraphs:
                 p.paragraph_format.space_before = Pt(4)
