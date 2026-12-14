@@ -166,6 +166,11 @@
           <a href="#sources" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-bold text-[#7a6448] hover:bg-[#fff3d9] transition">
             <i class="fa-solid fa-link text-[11px] text-[#d0a860]"></i> 출처
           </a>
+          <button type="button" data-guide-list="1" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-[#fff7e2] border-2 border-[#ffd37a] text-[#7a4d00] text-xs font-extrabold transition active:scale-95" title="혼자하기 가이드 — 신청 절차·준비물·비용" aria-label="혼자하기 가이드">
+            <i class="fa-solid fa-route text-[11px]"></i>
+            <span class="hidden md:inline">혼자하기 가이드</span>
+            <span class="md:hidden">가이드</span>
+          </button>
           <button type="button" onclick="openMyRequests()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-white border-2 border-[#ffe0a8] text-[#8a5a00] text-xs font-extrabold transition active:scale-95" title="내가 보낸 서식 요청" aria-label="내가 보낸 서식 요청">
             <i class="fa-solid fa-clipboard-list text-[11px]"></i>
             <span class="hidden sm:inline">내 요청</span>
@@ -231,6 +236,11 @@
 
           <div class="mt-3 flex flex-wrap items-center gap-1.5" id="quick-chips" aria-label="많이 찾는 서식"></div>
 
+          <div class="mt-3">
+            <p class="text-[11px] font-black text-[#8a5a00] flex items-center gap-1.5"><i class="fa-solid fa-route text-[10px] text-[#e59b00]"></i>혼자하기 가이드 — 준비물·순서·비용</p>
+            <div id="guide-chips" class="mt-1.5 flex gap-1.5 overflow-x-auto no-scrollbar py-0.5" aria-label="혼자하기 가이드 바로가기"></div>
+          </div>
+
           <p class="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11.5px] sm:text-xs text-[#7a6448]">
             <span class="inline-flex items-center gap-1.5 font-bold text-[#8a5a00] bg-[#fff1cf] border border-[#ffe0a8] rounded-full px-2.5 py-1">
               <i class="fa-solid fa-lightbulb text-[10px]"></i>
@@ -260,6 +270,9 @@
 
     <!-- ===================== 결과 ===================== -->
     <section class="max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 py-5 sm:py-7">
+      <!-- 혼자하기 가이드 카드 (검색어가 가이드 주제와 맞으면 맨 위에) -->
+      <div id="guide-hero" class="hidden mb-3.5"></div>
+
       <div class="flex flex-wrap items-end justify-between gap-2 mb-3">
         <div class="min-w-0">
           <h2 class="text-[15px] sm:text-lg font-black text-[#241c14]" id="result-title">전체 서식</h2>
@@ -463,9 +476,15 @@
   <!-- 공유 결과 알림 (짧게 떠 있다 사라짐) -->
   <div id="share-toast" class="hidden fixed left-1/2 -translate-x-1/2 bottom-24 z-[60] max-w-[86vw] px-4 py-2.5 rounded-full text-white text-[12px] font-bold shadow-lg text-center" style="background:rgba(36,28,20,.92)"></div>
 
+  <!-- ===================== 혼자하기 가이드 시트 ===================== -->
+  <div id="guide-modal" class="hidden fixed inset-0 z-50 bg-[#2a2118]/55 modal-backdrop flex items-end sm:items-center justify-center p-0 sm:p-4" onclick="if(event.target===this)window.SEOGUIDE.close()">
+    <div data-guide-body class="contents"></div>
+  </div>
+
   <script src="pkl-auth.js"></script>
   <script src="forms.js?v=202612141445"></script>
-  <script src="app.js?v=202612141445"></script>
+  <script src="guides.js?v=202612141530"></script>
+  <script src="app.js?v=202612141530"></script>
   <script>
     // 인앱(카톡·네이버·인스타) 브라우저 판정 — 세 앱(급똥·산타박스·서식왕)이 같은 규칙을 쓴다.
     function getInAppEnv() {

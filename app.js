@@ -1035,6 +1035,10 @@
     $('empty-state').classList.toggle('hidden', !empty);
     $('result-grid').classList.toggle('hidden', empty);
     renderHint(q, list.length);
+    // 혼자하기 가이드 — 검색어가 가이드 주제와 맞으면 결과 맨 위에 큰 카드로
+    if (window.SEOGUIDE) {
+      try { window.SEOGUIDE.mountTop(q, list.length, state.cat); } catch (e) {}
+    }
     if (empty) {
       $('empty-query').textContent = q || state.cat;
       var rel = q ? relatedFor(q) : null;
@@ -1217,6 +1221,9 @@
     renderChips();
     renderTabs();
     renderSources();
+    if (window.SEOGUIDE) {
+      try { window.SEOGUIDE.init(); } catch (e) {}
+    }
 
     // 공유 링크로 들어왔으면 그 서식명으로 검색해 목록 앞에 두고, 카드로 내려간다
     var shared = readSharedLink();
