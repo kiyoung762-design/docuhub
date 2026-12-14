@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v31'; // v31: 구매부 42종 추가(색인 2,076종)
+const CACHE = 'seosikwang-v32'; // v32: 경영부 32종 추가(색인 2,108종)
 const SHELL = ['./', './index.html', './app.js', './guides.js', './dept.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {

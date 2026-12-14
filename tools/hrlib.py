@@ -18,6 +18,7 @@ from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.datavalidation import DataValidation
 from openpyxl.worksheet.properties import PageSetupProperties
 from openpyxl.worksheet.page import PageMargins
+from openpyxl.chart import BarChart, LineChart, Reference
 
 from docx import Document
 from docx.enum.table import WD_TABLE_ALIGNMENT
@@ -367,6 +368,26 @@ def _guide(wb, spec):
     return ws
 
 
+def _charts(wb, src, spec, tables):
+    """spec['charts'] = [{'kind':'bar'|'line','title':str,'cat':1,'cols':[2,3],'rows':(first,last)}]"""
+    ch_ws = wb.create_sheet("그래프")
+    ch_ws.sheet_view.showGridLines = False
+    row = 1
+    for c in spec["charts"]:
+        first, last = tables[c.get("table", 0)]
+        chart = BarChart() if c.get("kind", "bar") == "bar" else LineChart()
+        chart.title = c.get("title", spec["name"])
+        chart.height = c.get("height", 8)
+        chart.width = c.get("width", 20)
+        data = Reference(src, min_col=min(c["cols"]), max_col=max(c["cols"]),
+                         min_row=first - 1, max_row=last)
+        chart.add_data(data, titles_from_data=True)
+        chart.set_categories(Reference(src, min_col=c.get("cat", 1), min_row=first, max_row=last))
+        ch_ws.add_chart(chart, f"A{row}")
+        row += 18
+    ch_ws.column_dimensions["A"].width = 12
+
+
 # ---------------------------------------------------------------- docx
 def _rf():
     rfonts = OxmlElement("w:rFonts")
@@ -579,6 +600,7 @@ def render_xlsx(spec, path):
     ws.title = spec.get("sheet", spec["name"][:26])
     _setup(ws, spec.get("orient", "portrait"))
     r = _head(ws, spec, 1)
+    tables = []
     for block in spec.get("blocks", []):
         kind = block[0]
         if kind == "band":
@@ -587,6 +609,7 @@ def render_xlsx(spec, path):
             r = _kv(ws, r, block[1])
         elif kind == "table":
             r, first, last = _table(ws, r, block[1], block[2], block[3], block[4], block[5], block[6])
+            tables.append((first, last))
         elif kind == "check":
             r = _check(ws, r, block[1], block[2], block[3] if len(block) > 3 else None)
         elif kind == "text":
@@ -618,6 +641,8 @@ def render_xlsx(spec, path):
     wb.properties.title = spec["name"]
     wb.properties.creator = "서식왕 (직접 제작한 부서 서식)"
     wb.properties.description = "법정 서식이 아닌 참고용 양식입니다."
+    if spec.get("charts"):
+        _charts(wb, ws, spec, tables)
     if spec.get("guide", True):
         _guide(wb, spec)
     wb.save(path)
