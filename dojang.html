@@ -395,6 +395,9 @@
       <h3 style="margin:16px 0 2px;font-size:12.5px;font-weight:900;color:#5d4a2c">사용 기록</h3>
       <div id="useList"><div class="use-empty">불러오는 중…</div></div>
       <div class="note">이 기록은 도장 주인이 직접 남긴 참고 기록이며, 법적 인증 장치가 아닙니다.</div>
+      <div class="row tight">
+        <button type="button" class="btn ghost mini" id="useClear" style="color:#b3401c;border-color:#ffc0ad">🗑 공개 기록 모두 지우기</button>
+      </div>
     </div>
   </div>
 </div>
@@ -1286,6 +1289,36 @@
     }).catch(function () {
       btn.disabled = false;
       toast('기록을 남기지 못했어요 — 잠시 뒤 다시 시도해 주세요');
+    });
+  });
+
+  function clearPublic(it) {
+    if (!isOn()) return Promise.reject(new Error('no-login'));
+    return window.PKL.ready().then(function (s) {
+      var col = s.dbMod.collection(s.db, 'seals_public', String(it.sealId), 'usages');
+      return s.dbMod.getDocs(col).then(function (snap) {
+        var jobs = [];
+        snap.forEach(function (d) { jobs.push(s.dbMod.deleteDoc(d.ref)); });
+        return Promise.all(jobs);
+      }).then(function () {
+        return s.dbMod.deleteDoc(s.dbMod.doc(s.db, 'seals_public', String(it.sealId)));
+      });
+    });
+  }
+  $('useClear').addEventListener('click', function () {
+    if (!modalItem) return;
+    if (!isOn()) { toast('로그인해야 지울 수 있어요'); try { window.PKL.signIn(); } catch (e) {} return; }
+    if (!window.confirm('이 도장의 공개 사용 기록을 모두 지울까요?\n지운 기록은 QR을 찍어도 다시 보이지 않습니다.')) return;
+    var it = modalItem;
+    var btn = this;
+    btn.disabled = true;
+    clearPublic(it).then(function () {
+      btn.disabled = false;
+      toast('공개 기록을 모두 지웠어요');
+      loadUsages(it);
+    }).catch(function () {
+      btn.disabled = false;
+      toast('지우지 못했어요 — 로그인 상태를 확인해 주세요');
     });
   });
 
