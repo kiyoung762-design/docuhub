@@ -632,13 +632,24 @@ def main():
     if os.path.isfile(court3):
         selection += [("court", r["title"], r["cat"], r.get("name"), r.get("note"))
                       for r in json.load(open(court3, encoding="utf-8"))]
+    ext5 = os.path.join(ROOT, "data/selection_ext5.json")
+    if os.path.isfile(ext5):
+        # 파일 형식: [카테고리, 후보번호, 이름, 설명] — 2026-12-14 500종 확장(법령 별지)
+        selection += [("law", r[1], r[0], r[2], r[3] if len(r) > 3 else None)
+                      for r in json.load(open(ext5, encoding="utf-8"))]
     ordin_sel = os.path.join(ROOT, "data/selection_ordin.json")
+    ordin_sel2 = os.path.join(ROOT, "data/selection_ordin2.json")
     ordin_rows = {}
-    if os.path.isfile(ordin_sel):
+    if os.path.isfile(ordin_sel) or os.path.isfile(ordin_sel2):
         ordin_rows = {r["bylSeq"]: r for r in
                       json.load(open(os.path.join(ROOT, "data/candidates3.json"), encoding="utf-8"))}
+    if os.path.isfile(ordin_sel):
         selection += [("ordin", r["bylSeq"], r["cat"], r.get("name"), r.get("note"), r)
                       for r in json.load(open(ordin_sel, encoding="utf-8"))]
+    if os.path.isfile(ordin_sel2):
+        # 자치법규 별지 2차 선별분(2026-12-14 500종 확장)
+        selection += [("ordin", r["bylSeq"], r["cat"], r.get("name"), r.get("note"), r)
+                      for r in json.load(open(ordin_sel2, encoding="utf-8"))]
 
     new, missing = [], []
     for item in selection:
