@@ -1,7 +1,7 @@
 // 서식왕 서식 색인 (자유 양식은 tools/build_forms.py 가 만든 forms/ 파일을 가리킵니다)
 // 마지막 링크 확인: 2026-12-14 KST
 window.DOCUHUB_VERIFIED = "2026-12-14";
-window.DOCUHUB_CATEGORIES = ["전체", "회사·영업", "회사·기획비서", "회사·경리", "프리미엄·연말 필수", "부동산·임대차", "세무·사업자", "법인·등기", "인사·노무", "4대보험", "근로복지·산재", "복지·사회서비스", "보건·의료", "병원·진료", "교육·학교", "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권", "민원·증명", "환경·에너지", "농림·수산·식품", "교통·자동차·물류", "관세·무역", "특허·지식재산", "문화·관광·체육", "금융·은행", "보험금 청구", "회사·인사", "민간·회사", "자유 양식"];
+window.DOCUHUB_CATEGORIES = ["전체", "회사·영업", "회사·기획비서", "회사·경리", "프리미엄·연말 필수", "부동산·임대차", "세무·사업자", "법인·등기", "인사·노무", "4대보험", "근로복지·산재", "복지·사회서비스", "보건·의료", "병원·진료", "교육·학교", "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권", "민원·증명", "환경·에너지", "농림·수산·식품", "교통·자동차·물류", "관세·무역", "특허·지식재산", "문화·관광·체육", "금융·은행", "보험금 청구", "회사·인사", "회사·총무", "민간·회사", "자유 양식"];
 window.DOCUHUB_FORMS = [
 {
  "id": "bid-apply",
@@ -60472,5 +60472,1817 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "civil"
+},
+{
+ "id": "ga-supplies-request",
+ "name": "비품 구입 요청서(예산 확인)",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 비품·예산 관리",
+ "kw": [
+  "비품",
+  "구입요청",
+  "구매요청",
+  "소모품",
+  "사무용품",
+  "예산",
+  "총무"
+ ],
+ "note": "비품·소모품 구입 요청서. 규격·예산 잔액·설치 필요 여부까지 한 장에.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-supplies-request.xlsx",
+   "size": 11427,
+   "filename": "ga-supplies-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-supply-issue",
+ "name": "비품·소모품 불출 신청서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 비품 관리",
+ "kw": [
+  "불출",
+  "비품불출",
+  "소모품",
+  "재고",
+  "창고",
+  "총무"
+ ],
+ "note": "비품·소모품 불출 신청서. 사용처와 재고를 함께 남깁니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-supply-issue.xlsx",
+   "size": 9727,
+   "filename": "ga-supply-issue.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-supply-stock",
+ "name": "사무용 소모품 입출고 대장",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 비품 관리",
+ "kw": [
+  "소모품",
+  "입출고",
+  "재고",
+  "비품",
+  "대장",
+  "총무"
+ ],
+ "note": "소모품 입출고·재고 대장. 재고 자동 계산과 안전재고 표시.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-supply-stock.xlsx",
+   "size": 11576,
+   "filename": "ga-supply-stock.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-supply-ledger",
+ "name": "비품 관리대장(품목·위치)",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 비품 관리",
+ "kw": [
+  "비품",
+  "비품대장",
+  "관리번호",
+  "자산",
+  "위치",
+  "총무"
+ ],
+ "note": "비품 품목·관리번호·사용부서·위치 대장. 실사 기준.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-supply-ledger.xlsx",
+   "size": 11056,
+   "filename": "ga-supply-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-asset-ledger",
+ "name": "고정자산 취득·처분 대장",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제23조 — 감가상각비 손금 산입",
+ "kw": [
+  "고정자산",
+  "자산대장",
+  "감가상각",
+  "내용연수",
+  "처분",
+  "총무"
+ ],
+ "note": "고정자산 취득·감가상각·처분 대장. 장부가 자동 계산.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-asset-ledger.xlsx",
+   "size": 11260,
+   "filename": "ga-asset-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-asset-move",
+ "name": "자산 이동·이관 신청서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 자산 관리",
+ "kw": [
+  "자산이동",
+  "이관",
+  "비품이동",
+  "인수",
+  "자산",
+  "총무"
+ ],
+ "note": "자산 이동·이관 신청서. 인수자 서명과 대장 갱신.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-asset-move.xlsx",
+   "size": 9829,
+   "filename": "ga-asset-move.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-asset-dispose",
+ "name": "불용품 처분 결과서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제23조 — 자산 처분 손익",
+ "kw": [
+  "불용품",
+  "처분",
+  "폐기",
+  "매각",
+  "자산",
+  "총무"
+ ],
+ "note": "불용품 처분 결과서. 매각·폐기·기증과 대장 말소 근거.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-asset-dispose.xlsx",
+   "size": 10244,
+   "filename": "ga-asset-dispose.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-asset-inspect",
+ "name": "자산 실사표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제23조 — 자산 관리",
+ "kw": [
+  "자산실사",
+  "실사",
+  "재고조사",
+  "비품",
+  "대장",
+  "총무"
+ ],
+ "note": "자산 실사표. 장부·실물 차이와 원인 기록.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-asset-inspect.xlsx",
+   "size": 11219,
+   "filename": "ga-asset-inspect.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-depreciation",
+ "name": "감가상각 관리표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제23조 — 감가상각비",
+ "kw": [
+  "감가상각",
+  "정액법",
+  "내용연수",
+  "자산",
+  "결산",
+  "총무"
+ ],
+ "note": "자산별 감가상각 계산표(정액법). 월액·누계·장부가 자동.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-depreciation.xlsx",
+   "size": 10685,
+   "filename": "ga-depreciation.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-office-layout",
+ "name": "사무실 좌석 배치표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 시설 관리",
+ "kw": [
+  "좌석",
+  "배치도",
+  "사무실",
+  "자리",
+  "내선",
+  "총무"
+ ],
+ "note": "부서·좌석·내선 배치표. 자리 이동과 신규 입사 안내에 사용.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-office-layout.xlsx",
+   "size": 11071,
+   "filename": "ga-office-layout.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-supply-budget",
+ "name": "사무용품 예산 집행표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 예산 관리",
+ "kw": [
+  "예산",
+  "사무용품",
+  "집행",
+  "비품",
+  "총무",
+  "관리"
+ ],
+ "note": "부서별 사무용품 예산·집행·잔액 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-supply-budget.xlsx",
+   "size": 10490,
+   "filename": "ga-supply-budget.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-doc-register",
+ "name": "수발신 문서 대장",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 문서관리",
+ "kw": [
+  "수발신",
+  "문서대장",
+  "접수",
+  "발송",
+  "공문",
+  "총무"
+ ],
+ "note": "수발신 문서 대장. 문서번호·처리결과·보관 위치.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-doc-register.xlsx",
+   "size": 10846,
+   "filename": "ga-doc-register.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-doc-retention",
+ "name": "문서 보존연한표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 제42조 — 근로계약 등 3년",
+ "kw": [
+  "보존연한",
+  "문서보존",
+  "파기",
+  "기록물",
+  "총무"
+ ],
+ "note": "문서 유형별 보존연한과 파기 시점 표. 법정 기간 근거 포함.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-doc-retention.xlsx",
+   "size": 10491,
+   "filename": "ga-doc-retention.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-seal-ledger",
+ "name": "인장 관리대장",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제11조 — 회사의 사용인감",
+ "kw": [
+  "인장",
+  "법인인감",
+  "사용인감",
+  "직인",
+  "날인",
+  "총무"
+ ],
+ "note": "인장 종류·보관자·사용 이력 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-seal-ledger.xlsx",
+   "size": 10911,
+   "filename": "ga-seal-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-seal-request",
+ "name": "날인 신청서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제11조 — 사용인감",
+ "kw": [
+  "날인",
+  "인감",
+  "사용인감",
+  "직인",
+  "신청서",
+  "총무"
+ ],
+ "note": "날인 신청서. 문서 사본 첨부와 인장 종류 명시.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/chongmu/ga-seal-request.docx",
+   "size": 39347,
+   "filename": "ga-seal-request.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-doc-distribute",
+ "name": "문서 배포·회수 확인서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 문서관리",
+ "kw": [
+  "문서배포",
+  "회수",
+  "공지",
+  "사규",
+  "확인서",
+  "총무"
+ ],
+ "note": "문서 배포·회수 확인서. 개정 시 구버전 회수까지.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-doc-distribute.xlsx",
+   "size": 10104,
+   "filename": "ga-doc-distribute.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-doc-draft",
+ "name": "공문 기안지",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 문서관리",
+ "kw": [
+  "공문",
+  "기안",
+  "시행문",
+  "문서",
+  "발송",
+  "총무"
+ ],
+ "note": "공문 기안지. 문서번호·수신처·붙임 목록.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/chongmu/ga-doc-draft.docx",
+   "size": 39279,
+   "filename": "ga-doc-draft.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-doc-archive",
+ "name": "문서 보관·폐기 확인서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "개인정보보호법 제21조 — 파기",
+ "kw": [
+  "문서폐기",
+  "파기",
+  "보관",
+  "기록물",
+  "확인서",
+  "총무"
+ ],
+ "note": "문서 보관·폐기 확인서. 파기 방법과 확인자 기록.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-doc-archive.xlsx",
+   "size": 10036,
+   "filename": "ga-doc-archive.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-notice-approval",
+ "name": "사내 공지 승인서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 문서관리",
+ "kw": [
+  "공지",
+  "게시",
+  "승인",
+  "사내방송",
+  "총무"
+ ],
+ "note": "사내 공지 승인서. 대상·채널·게시 기간.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/chongmu/ga-notice-approval.docx",
+   "size": 39205,
+   "filename": "ga-notice-approval.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-facility-repair-board",
+ "name": "시설 고장·보수 접수 대장",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 시설관리",
+ "kw": [
+  "시설",
+  "고장",
+  "보수",
+  "수리",
+  "접수",
+  "총무"
+ ],
+ "note": "시설 고장·보수 접수 대장. 처리 상태와 재발 여부.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-facility-repair-board.xlsx",
+   "size": 10850,
+   "filename": "ga-facility-repair-board.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-facility-request",
+ "name": "시설 보수 요청서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제5조 — 안전한 작업환경",
+ "kw": [
+  "시설보수",
+  "수리요청",
+  "누수",
+  "전기",
+  "냉난방",
+  "총무"
+ ],
+ "note": "시설 보수 요청서. 긴급도·안전 위험 표시.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-facility-request.xlsx",
+   "size": 9411,
+   "filename": "ga-facility-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-facility-inspect",
+ "name": "시설 점검 체크리스트",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제5조 — 안전보건 조치",
+ "kw": [
+  "시설점검",
+  "점검표",
+  "안전",
+  "소방",
+  "총무"
+ ],
+ "note": "시설 점검 체크리스트. 구역별 이상 항목과 보수 요청.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-facility-inspect.xlsx",
+   "size": 10491,
+   "filename": "ga-facility-inspect.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-cleaning",
+ "name": "미화·방역 관리표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "감염병의 예방 및 관리에 관한 법률 제51조 — 소독",
+ "kw": [
+  "미화",
+  "청소",
+  "방역",
+  "소독",
+  "위생",
+  "총무"
+ ],
+ "note": "미화·방역 관리표. 구역별 확인과 방역 이력.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-cleaning.xlsx",
+   "size": 10031,
+   "filename": "ga-cleaning.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-hvac",
+ "name": "냉난방 가동 관리표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "에너지이용 합리화법 — 에너지 절약",
+ "kw": [
+  "냉난방",
+  "에어컨",
+  "난방",
+  "전기료",
+  "시설",
+  "총무"
+ ],
+ "note": "냉난방 설정온도·가동시간 관리표. 전기료 비교 칸.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-hvac.xlsx",
+   "size": 10517,
+   "filename": "ga-hvac.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-utility",
+ "name": "전기·수도 사용량 관리표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "에너지이용 합리화법 — 에너지 사용량 관리",
+ "kw": [
+  "전기",
+  "수도",
+  "가스",
+  "사용량",
+  "요금",
+  "총무"
+ ],
+ "note": "전기·수도·가스 사용량과 요금 관리표. 전월·전년 비교.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-utility.xlsx",
+   "size": 10451,
+   "filename": "ga-utility.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-parking",
+ "name": "주차 관리대장",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "주차장법 — 주차장 관리",
+ "kw": [
+  "주차",
+  "주차대장",
+  "차량",
+  "면배정",
+  "총무"
+ ],
+ "note": "주차 면 배정·차량·연락처 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-parking.xlsx",
+   "size": 10703,
+   "filename": "ga-parking.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-space-request",
+ "name": "공용공간 사용 신청서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 시설 운영",
+ "kw": [
+  "공용공간",
+  "강당",
+  "교육장",
+  "시설사용",
+  "신청",
+  "총무"
+ ],
+ "note": "공용공간 사용 신청서. 설비·정리 담당까지.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-space-request.xlsx",
+   "size": 9092,
+   "filename": "ga-space-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-vehicle-log",
+ "name": "차량 운행일보(주행거리·유류)",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 차량 관리",
+ "kw": [
+  "운행일지",
+  "차량",
+  "주행거리",
+  "유류비",
+  "통행료",
+  "총무"
+ ],
+ "note": "차량 운행일보. 계기판·주행거리·유류·통행료와 운전자 기록.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-vehicle-log.xlsx",
+   "size": 10683,
+   "filename": "ga-vehicle-log.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-vehicle-check",
+ "name": "차량 일일 점검표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "도로교통법 제44조 — 안전운전 의무",
+ "kw": [
+  "차량점검",
+  "점검표",
+  "타이어",
+  "엔진오일",
+  "안전",
+  "차량"
+ ],
+ "note": "차량 일일 점검표. 운행 전 10개 항목 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-vehicle-check.xlsx",
+   "size": 9309,
+   "filename": "ga-vehicle-check.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-vehicle-fuel",
+ "name": "주유비 정산표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 비용 정산",
+ "kw": [
+  "주유비",
+  "정산",
+  "연비",
+  "차량",
+  "유류",
+  "총무"
+ ],
+ "note": "주유·충전비 정산표. 연비 자동 계산과 카드 대조 칸.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-vehicle-fuel.xlsx",
+   "size": 10359,
+   "filename": "ga-vehicle-fuel.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-vehicle-accident",
+ "name": "차량 사고 보고서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "도로교통법 제54조 — 사고 시 조치",
+ "kw": [
+  "교통사고",
+  "사고보고",
+  "차량",
+  "보험",
+  "블랙박스",
+  "총무"
+ ],
+ "note": "차량 사고 보고서. 현장·경위·보험 처리와 재발 방지.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/chongmu/ga-vehicle-accident.docx",
+   "size": 39852,
+   "filename": "ga-vehicle-accident.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-vehicle-repair",
+ "name": "차량 정비 요청서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "자동차관리법 제37조 — 정기점검·정비",
+ "kw": [
+  "차량정비",
+  "수리",
+  "견적",
+  "차량",
+  "부품",
+  "총무"
+ ],
+ "note": "차량 정비 요청·승인서. 견적과 완료 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-vehicle-repair.xlsx",
+   "size": 9968,
+   "filename": "ga-vehicle-repair.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-vehicle-ledger",
+ "name": "차량 관리대장",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "자동차관리법 제37조 — 정기점검",
+ "kw": [
+  "차량대장",
+  "차량",
+  "보험",
+  "검사",
+  "운전자",
+  "총무"
+ ],
+ "note": "차량 제원·보험·검사·운전자 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-vehicle-ledger.xlsx",
+   "size": 10470,
+   "filename": "ga-vehicle-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-vehicle-trip",
+ "name": "차량 배차 신청서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 차량 운영",
+ "kw": [
+  "배차",
+  "차량신청",
+  "차량",
+  "운행",
+  "총무"
+ ],
+ "note": "차량 배차 신청서. 일시·목적지·동행자·반납 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-vehicle-trip.xlsx",
+   "size": 9428,
+   "filename": "ga-vehicle-trip.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-vehicle-insurance",
+ "name": "차량 보험·검사 만기 관리표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "자동차손해배상 보장법 — 책임보험",
+ "kw": [
+  "보험만기",
+  "검사만기",
+  "차량",
+  "갱신",
+  "자동차세",
+  "총무"
+ ],
+ "note": "차량 보험·검사·세금 만기 관리표. 갱신 누락 방지.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-vehicle-insurance.xlsx",
+   "size": 10499,
+   "filename": "ga-vehicle-insurance.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-meeting-room",
+ "name": "회의실 예약 대장",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 시설 운영",
+ "kw": [
+  "회의실",
+  "예약",
+  "대장",
+  "회의",
+  "시설",
+  "총무"
+ ],
+ "note": "회의실 예약 대장. 시간대별 중복 예약 방지.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-meeting-room.xlsx",
+   "size": 10362,
+   "filename": "ga-meeting-room.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-visitor",
+ "name": "방문자 출입 대장",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "개인정보보호법 제15조 — 방문자 정보 수집",
+ "kw": [
+  "방문자",
+  "출입",
+  "방문대장",
+  "보안",
+  "출입증",
+  "총무"
+ ],
+ "note": "방문자 출입 대장. 출입증 발급·퇴실 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-visitor.xlsx",
+   "size": 10755,
+   "filename": "ga-visitor.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-business-card",
+ "name": "명함 신청서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 비품 관리",
+ "kw": [
+  "명함",
+  "명함신청",
+  "인쇄",
+  "비품",
+  "총무"
+ ],
+ "note": "명함 제작 신청서. 국·영문 표기와 수량.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-business-card.xlsx",
+   "size": 9087,
+   "filename": "ga-business-card.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-event-plan",
+ "name": "사내행사 기획·정산서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 행사 운영",
+ "kw": [
+  "행사",
+  "워크숍",
+  "체육대회",
+  "송년회",
+  "정산",
+  "총무"
+ ],
+ "note": "사내행사 기획·정산서. 프로그램·예산·평가까지.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/chongmu/ga-event-plan.docx",
+   "size": 39849,
+   "filename": "ga-event-plan.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-event-attend",
+ "name": "행사 참석자 명단",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "개인정보보호법 제15조 — 참석자 정보 수집",
+ "kw": [
+  "행사",
+  "참석자",
+  "명단",
+  "출석",
+  "총무"
+ ],
+ "note": "행사 참석자 명단. 식수·교통 신청과 당일 출석 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-event-attend.xlsx",
+   "size": 10749,
+   "filename": "ga-event-attend.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-welfare-apply",
+ "name": "복리후생 신청서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 복리후생",
+ "kw": [
+  "복리후생",
+  "기숙사",
+  "사택",
+  "통근버스",
+  "신청",
+  "총무"
+ ],
+ "note": "복리후생 신청서. 자격 요건·지원 기간 명시.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-welfare-apply.xlsx",
+   "size": 9242,
+   "filename": "ga-welfare-apply.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-condolence",
+ "name": "경조사 지원 신청서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 복리후생",
+ "kw": [
+  "경조사",
+  "경조비",
+  "축의",
+  "조의",
+  "복리후생",
+  "총무"
+ ],
+ "note": "경조사 지원 신청서. 구분별 지급과 증빙.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-condolence.xlsx",
+   "size": 9330,
+   "filename": "ga-condolence.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-condolence-standard",
+ "name": "경조사비 지급 기준표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 복리후생",
+ "kw": [
+  "경조사비",
+  "경조기준",
+  "축의금",
+  "조의금",
+  "복리후생",
+  "총무"
+ ],
+ "note": "경조사비·경조휴가 지급 기준표. 관계별 구분.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-condolence-standard.xlsx",
+   "size": 9893,
+   "filename": "ga-condolence-standard.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-holiday-gift",
+ "name": "명절 선물 대상자 명단",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "개인정보보호법 제15조 — 배송 정보 수집",
+ "kw": [
+  "명절",
+  "선물",
+  "귀향비",
+  "복리후생",
+  "총무"
+ ],
+ "note": "명절 선물 대상자 명단. 배송지·선물 선택·발송 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-holiday-gift.xlsx",
+   "size": 10627,
+   "filename": "ga-holiday-gift.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-safety-patrol",
+ "name": "안전·보안 순회 점검표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제5조 — 안전보건 조치",
+ "kw": [
+  "안전점검",
+  "순회",
+  "보안",
+  "점검표",
+  "사무실",
+  "총무"
+ ],
+ "note": "안전·보안 순회 점검표. 항목별 결과와 조치.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-safety-patrol.xlsx",
+   "size": 10339,
+   "filename": "ga-safety-patrol.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-emergency-contact",
+ "name": "비상연락망",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제5조 — 비상 시 조치",
+ "kw": [
+  "비상연락망",
+  "재난",
+  "화재",
+  "연락처",
+  "안전",
+  "총무"
+ ],
+ "note": "비상연락망. 내부 담당자와 외부 기관 번호.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-emergency-contact.xlsx",
+   "size": 10642,
+   "filename": "ga-emergency-contact.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-fire-check",
+ "name": "소방시설 점검표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "소방시설 설치 및 관리에 관한 법률 제22조 — 자체점검",
+ "kw": [
+  "소방",
+  "소화기",
+  "비상구",
+  "점검",
+  "안전",
+  "총무"
+ ],
+ "note": "소방시설 월간 점검표. 소화기·경보·비상구.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-fire-check.xlsx",
+   "size": 10165,
+   "filename": "ga-fire-check.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-evacuation-drill",
+ "name": "비상대피 훈련 기록",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "재난 및 안전관리 기본법 제35조 — 대피훈련",
+ "kw": [
+  "대피훈련",
+  "소방훈련",
+  "재난",
+  "안전",
+  "총무"
+ ],
+ "note": "비상대피 훈련 기록. 소요 시간·참여 인원·개선점.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/chongmu/ga-evacuation-drill.docx",
+   "size": 39223,
+   "filename": "ga-evacuation-drill.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-access-card",
+ "name": "출입카드 발급·회수 대장",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "개인정보보호법 제21조 — 목적 달성 후 파기",
+ "kw": [
+  "출입카드",
+  "출입증",
+  "보안",
+  "발급",
+  "회수",
+  "총무"
+ ],
+ "note": "출입카드 발급·회수 대장. 퇴사·분실 시 정지 처리.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-access-card.xlsx",
+   "size": 11011,
+   "filename": "ga-access-card.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-security-check",
+ "name": "정보보호 점검표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "개인정보보호법 제29조 — 안전성 확보조치",
+ "kw": [
+  "정보보호",
+  "보안점검",
+  "개인정보",
+  "화면잠금",
+  "총무"
+ ],
+ "note": "정보보호 점검표. 화면 잠금·출력물·저장매체.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-security-check.xlsx",
+   "size": 9141,
+   "filename": "ga-security-check.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-cctv",
+ "name": "CCTV 운영·열람 대장",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "개인정보보호법 제25조 — 고정형 영상정보처리기기",
+ "kw": [
+  "CCTV",
+  "영상정보",
+  "열람",
+  "보안",
+  "개인정보",
+  "총무"
+ ],
+ "note": "CCTV 설치·영상 열람 대장. 열람 사유와 열람자 기록.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-cctv.xlsx",
+   "size": 10441,
+   "filename": "ga-cctv.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-contract-ledger",
+ "name": "계약 관리대장",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제639조 — 계약 갱신",
+ "kw": [
+  "계약대장",
+  "계약관리",
+  "만료",
+  "갱신",
+  "계약",
+  "총무"
+ ],
+ "note": "계약 상대방·기간·금액·갱신 조건 관리대장. 만료 관리.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-contract-ledger.xlsx",
+   "size": 11372,
+   "filename": "ga-contract-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-contract-expiry",
+ "name": "계약 만료·갱신 알림표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제639조 — 계약 갱신",
+ "kw": [
+  "계약만료",
+  "갱신",
+  "알림",
+  "계약",
+  "총무"
+ ],
+ "note": "계약 만료·갱신 알림표. 통지 기한까지 남은 일수 표시.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-contract-expiry.xlsx",
+   "size": 10541,
+   "filename": "ga-contract-expiry.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-contract-review",
+ "name": "계약 검토 의뢰서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조 — 임의 규정",
+ "kw": [
+  "계약검토",
+  "법무",
+  "계약서",
+  "조항",
+  "총무"
+ ],
+ "note": "계약 검토 의뢰서. 주요·우려 조항 정리.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/chongmu/ga-contract-review.docx",
+   "size": 39345,
+   "filename": "ga-contract-review.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-rules-history",
+ "name": "사규 제·개정 이력표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 제94조 — 취업규칙 변경 절차",
+ "kw": [
+  "사규",
+  "규정",
+  "개정",
+  "취업규칙",
+  "이력",
+  "총무"
+ ],
+ "note": "사규 제·개정 이력표. 시행일과 구버전 회수까지.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-rules-history.xlsx",
+   "size": 10540,
+   "filename": "ga-rules-history.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-rules-draft",
+ "name": "사규 제정·개정 기안서",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 제93조 — 취업규칙",
+ "kw": [
+  "사규",
+  "규정개정",
+  "기안",
+  "취업규칙",
+  "총무"
+ ],
+ "note": "사규 제정·개정 기안서. 배경·변경 조항·시행 계획.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/chongmu/ga-rules-draft.docx",
+   "size": 39495,
+   "filename": "ga-rules-draft.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-dept-minutes",
+ "name": "부서 정기회의록",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 회의 운영",
+ "kw": [
+  "회의록",
+  "부서회의",
+  "주간회의",
+  "회의",
+  "총무"
+ ],
+ "note": "부서 정기회의록. 결정·담당·기한 구분.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/chongmu/ga-dept-minutes.docx",
+   "size": 39524,
+   "filename": "ga-dept-minutes.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-agenda",
+ "name": "회의 안건·자료 준비표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 회의 운영",
+ "kw": [
+  "안건",
+  "회의자료",
+  "회의",
+  "아젠다",
+  "총무"
+ ],
+ "note": "회의 안건·자료 준비표. 안건별 시간과 결정 사항.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/chongmu/ga-agenda.docx",
+   "size": 39544,
+   "filename": "ga-agenda.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-weekly-plan",
+ "name": "주간 업무계획·실적표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 업무관리",
+ "kw": [
+  "주간계획",
+  "업무보고",
+  "실적",
+  "주간업무",
+  "총무"
+ ],
+ "note": "주간 업무계획·실적표. 지연 사유와 다음 주 반영.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-weekly-plan.xlsx",
+   "size": 10237,
+   "filename": "ga-weekly-plan.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-mail-register",
+ "name": "우편물 수발 대장",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 문서관리",
+ "kw": [
+  "우편",
+  "등기",
+  "수발",
+  "발송",
+  "대장",
+  "총무"
+ ],
+ "note": "우편물 수발 대장. 등기번호와 도달 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-mail-register.xlsx",
+   "size": 10602,
+   "filename": "ga-mail-register.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-courier",
+ "name": "택배 발송·수령 대장",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 물류 관리",
+ "kw": [
+  "택배",
+  "발송",
+  "수령",
+  "운송장",
+  "대장",
+  "총무"
+ ],
+ "note": "택배 발송·수령 대장. 운송장 번호와 수령 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-courier.xlsx",
+   "size": 10472,
+   "filename": "ga-courier.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-office-machine",
+ "name": "사무기기 관리대장",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 비품 관리",
+ "kw": [
+  "복합기",
+  "프린터",
+  "사무기기",
+  "유지보수",
+  "소모품",
+  "총무"
+ ],
+ "note": "사무기기 관리대장. 임대 조건·소모품·수리 이력.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-office-machine.xlsx",
+   "size": 9974,
+   "filename": "ga-office-machine.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
+},
+{
+ "id": "ga-meal-count",
+ "name": "구내식당 식수 관리표",
+ "cat": "회사·총무",
+ "agency": "서식왕 총무부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회사 복리후생",
+ "kw": [
+  "식수",
+  "구내식당",
+  "식대",
+  "정산",
+  "복리후생",
+  "총무"
+ ],
+ "note": "구내식당 일별 식수와 식대 정산표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/chongmu/ga-meal-count.xlsx",
+   "size": 10839,
+   "filename": "ga-meal-count.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "총무부"
 }
 ];
