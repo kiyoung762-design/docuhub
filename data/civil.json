@@ -4621,5 +4621,2676 @@
    }
   ],
   "type": "civil"
+ },
+ {
+  "id": "insa-hire-plan",
+  "name": "채용계획서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제17조 — 근로계약 체결 시 임금·근로시간 등 근로조건 서면 명시",
+  "kw": [
+   "채용계획",
+   "충원계획",
+   "정원",
+   "현원",
+   "인력계획",
+   "TO",
+   "채용예산",
+   "인건비"
+  ],
+  "note": "부서별 정원·현원·충원 인원과 총인건비 증감을 한 표에. 결재용 요약과 근거까지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-hire-plan.xlsx",
+    "size": 13165,
+    "filename": "insa-hire-plan.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-request",
+  "name": "인력충원 요청서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제17조 — 근로조건 서면 명시(채용 확정 시)",
+  "kw": [
+   "인력요청",
+   "충원요청",
+   "채용요청",
+   "증원",
+   "인력계획",
+   "채용"
+  ],
+  "note": "현업이 인사팀에 사람을 요청할 때. 직무·필요 역량·시급성·대체 가능성까지 한 장에.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-hire-request.xlsx",
+    "size": 11566,
+    "filename": "insa-hire-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-spec",
+  "name": "모집 직무 요건표(채용 스펙)",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "채용절차의 공정화에 관한 법률 제7조 — 거짓 채용광고 금지",
+  "kw": [
+   "직무요건",
+   "채용스펙",
+   "자격요건",
+   "역량",
+   "JD",
+   "채용기준"
+  ],
+  "note": "공고·서류·면접이 같은 기준을 보도록. 역량별 증거와 질문을 짝지은 표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-hire-spec.xlsx",
+    "size": 12091,
+    "filename": "insa-hire-spec.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-notice",
+  "name": "채용공고문(표준)",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "채용절차의 공정화에 관한 법률 제7조 — 거짓 채용광고 금지(과태료)",
+  "kw": [
+   "채용공고",
+   "모집공고",
+   "구인공고",
+   "채용",
+   "공고문",
+   "모집"
+  ],
+  "note": "그대로 올릴 수 있는 표준 공고문. 차별 표현·거짓 광고를 막는 문구 포함.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-hire-notice.docx",
+    "size": 40710,
+    "filename": "insa-hire-notice.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-process",
+  "name": "채용전형 계획표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "채용절차의 공정화에 관한 법률 제4조의2 — 전형 정보 제공",
+  "kw": [
+   "채용전형",
+   "전형계획",
+   "면접일정",
+   "평가배점",
+   "채용일정"
+  ],
+  "note": "전형 단계·일정·평가자·배점·합격 배수를 한 장에. 면접관 교체에도 기준 유지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-hire-process.xlsx",
+    "size": 11837,
+    "filename": "insa-hire-process.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-application",
+  "name": "입사지원서(표준)",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "개인정보보호법 제15조 — 수집·이용 동의(목적·항목·기간 고지)",
+  "kw": [
+   "입사지원서",
+   "지원서",
+   "이력서",
+   "채용지원",
+   "입사서류",
+   "구직"
+  ],
+  "note": "이메일 접수용 표준 지원서. 주민번호 없이, 개인정보 동의 필수·선택 구분.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-hire-application.xlsx",
+    "size": 12463,
+    "filename": "insa-hire-application.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-resume",
+  "name": "이력서(경력 중심)",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "채용절차의 공정화에 관한 법률 제4조의2 — 전형 정보 제공",
+  "kw": [
+   "이력서",
+   "경력이력서",
+   "경력직",
+   "채용",
+   "구직"
+  ],
+  "note": "경력직용 이력서. 경력마다 담당 업무와 숫자 성과를 적는 칸.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-hire-resume.docx",
+    "size": 40149,
+    "filename": "insa-hire-resume.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-screening",
+  "name": "서류심사 평가표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "채용절차의 공정화에 관한 법률 제4조의2 — 전형 정보 제공",
+  "kw": [
+   "서류심사",
+   "서류전형",
+   "평가표",
+   "채용평가",
+   "채점",
+   "합격"
+  ],
+  "note": "지원자 여러 명을 같은 기준으로 채점. 총점·판정 자동 계산.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-hire-screening.xlsx",
+    "size": 12731,
+    "filename": "insa-hire-screening.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-interview-sheet",
+  "name": "역량면접 평가표(행동 앵커)",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "채용절차의 공정화에 관한 법률 제4조의2 — 전형 기준 사전 안내",
+  "kw": [
+   "면접평가",
+   "면접평가표",
+   "역량평가",
+   "행동앵커",
+   "구조화면접",
+   "채용평가",
+   "면접"
+  ],
+  "note": "역량별 1·3·5점 행동 앵커와 가중 총점 자동 계산. 면접관 간 편차를 줄이는 표준 평가표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-hire-interview-sheet.xlsx",
+    "size": 11907,
+    "filename": "insa-hire-interview-sheet.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-interview-questions",
+  "name": "구조화 면접 질문지",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "채용절차의 공정화에 관한 법률 제4조의2 — 전형 기준 사전 안내",
+  "kw": [
+   "면접질문",
+   "구조화면접",
+   "질문지",
+   "역량면접",
+   "면접가이드",
+   "채용면접"
+  ],
+  "note": "역량별 질문·듣고 싶은 답·감점 신호. 면접관 교육 자료로도 쓰는 질문지.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-hire-interview-questions.docx",
+    "size": 40292,
+    "filename": "insa-hire-interview-questions.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-interview-log",
+  "name": "면접 기록지(면접관용)",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "채용절차의 공정화에 관한 법률 제4조의2 — 전형 정보 제공",
+  "kw": [
+   "면접기록",
+   "면접노트",
+   "면접일지",
+   "채용기록",
+   "면접"
+  ],
+  "note": "면접 중 들은 말을 인용으로 남기는 기록지. 평가표보다 먼저 작성.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-hire-interview-log.xlsx",
+    "size": 10245,
+    "filename": "insa-hire-interview-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-reference-consent",
+  "name": "평판조회 동의서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "개인정보보호법 제15조 — 수집·이용 동의",
+  "kw": [
+   "평판조회",
+   "레퍼런스체크",
+   "동의서",
+   "채용",
+   "개인정보",
+   "조회동의"
+  ],
+  "note": "전 직장 평판조회 전 동의서. 조회 항목·대상·기간을 특정해 분쟁 예방.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-hire-reference-consent.docx",
+    "size": 40009,
+    "filename": "insa-hire-reference-consent.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-reference-result",
+  "name": "평판조회 결과서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "개인정보보호법 제15조·제17조 — 동의 범위 내 이용",
+  "kw": [
+   "평판조회",
+   "레퍼런스",
+   "결과보고",
+   "채용검증",
+   "조회결과"
+  ],
+  "note": "평판조회 결과 보고서. 사실과 평가를 구분해 기록.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-hire-reference-result.docx",
+    "size": 39769,
+    "filename": "insa-hire-reference-result.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-offer",
+  "name": "채용내정 통지서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제17조 — 근로조건 서면 명시(근로계약 체결 시)",
+  "kw": [
+   "채용내정",
+   "합격통지",
+   "오퍼레터",
+   "입사안내",
+   "처우",
+   "채용확정"
+  ],
+  "note": "최종 합격자 처우·입사 조건 서면 통지. 연봉 구성과 내정 유보 사유 명시.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-hire-offer.docx",
+    "size": 39940,
+    "filename": "insa-hire-offer.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-reject",
+  "name": "채용 불합격 통지서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "채용절차의 공정화에 관한 법률 제11조 — 채용서류 반환(청구 시 14일 이내)",
+  "kw": [
+   "불합격",
+   "결과통지",
+   "채용탈락",
+   "서류반환",
+   "채용결과"
+  ],
+  "note": "불합격 통지와 채용서류 반환 안내를 한 장에. 파기·반환 기록까지.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-hire-reject.docx",
+    "size": 39714,
+    "filename": "insa-hire-reject.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-doc-return",
+  "name": "채용서류 반환 청구·처리 대장",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "채용절차의 공정화에 관한 법률 제11조 — 반환 청구 시 14일 이내 송부",
+  "kw": [
+   "서류반환",
+   "채용서류",
+   "반환청구",
+   "채용대장",
+   "파기"
+  ],
+  "note": "채용서류 반환 청구·처리 대장. 14일 기한 준수 근거.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-hire-doc-return.xlsx",
+    "size": 11184,
+    "filename": "insa-hire-doc-return.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-pool",
+  "name": "인재풀 관리대장",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "개인정보보호법 제15조·제21조 — 보관 기간과 파기",
+  "kw": [
+   "인재풀",
+   "후보자관리",
+   "채용DB",
+   "재접촉",
+   "채용"
+  ],
+  "note": "재접촉 후보자 관리대장. 보관 동의·만료일까지 관리.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-hire-pool.xlsx",
+    "size": 11284,
+    "filename": "insa-hire-pool.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-pipeline",
+  "name": "채용 진행 현황표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "채용절차의 공정화에 관한 법률 제4조의2 — 전형 정보 제공",
+  "kw": [
+   "채용현황",
+   "채용진행",
+   "파이프라인",
+   "전형현황",
+   "채용관리"
+  ],
+  "note": "공고별 단계 인원·전환율·소요일을 한눈에. 막히는 단계 찾기.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-hire-pipeline.xlsx",
+    "size": 11269,
+    "filename": "insa-hire-pipeline.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-result",
+  "name": "채용 결과 보고서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "채용절차의 공정화에 관한 법률 제4조의2 — 전형 정보 제공",
+  "kw": [
+   "채용결과",
+   "채용보고",
+   "채용평가",
+   "채용비용",
+   "채용마감"
+  ],
+  "note": "채용 한 건의 결과·비용·개선점 보고. 다음 채용의 기준선.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-hire-result.docx",
+    "size": 40013,
+    "filename": "insa-hire-result.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-referral",
+  "name": "사내 추천 채용 추천서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "개인정보보호법 제15조 — 피추천인의 동의 확인",
+  "kw": [
+   "사내추천",
+   "추천서",
+   "추천채용",
+   "지인추천",
+   "채용"
+  ],
+  "note": "사내 추천 채용 추천서. 직무 기준 추천 사유와 피추천인 동의 확인.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-hire-referral.docx",
+    "size": 39553,
+    "filename": "insa-hire-referral.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-onboarding-checklist",
+  "name": "입사서류 체크리스트",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제17조 — 근로조건 서면 명시·교부",
+  "kw": [
+   "입사서류",
+   "입사체크",
+   "온보딩",
+   "신규입사",
+   "서류체크",
+   "입사준비"
+  ],
+  "note": "신규 입사자 서류 준비·접수 체크리스트. 4대보험·급여 신고 누락 방지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-onboarding-checklist.xlsx",
+    "size": 10949,
+    "filename": "insa-onboarding-checklist.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hr-record-card",
+  "name": "인사기록카드",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제41조 — 근로자 명부(성명·생년월일·이력 등) 작성·정정",
+  "kw": [
+   "인사기록",
+   "인사카드",
+   "근로자명부",
+   "직원정보",
+   "인사기록카드",
+   "재직"
+  ],
+  "note": "직원 1인 인사기록카드. 근로자 명부 요건과 발령 이력까지 한 장에.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-hr-record-card.xlsx",
+    "size": 12045,
+    "filename": "insa-hr-record-card.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hr-record-change",
+  "name": "인사기록 변경 신고서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제41조 제2항 — 근로자 명부 변경 시 지체 없이 정정",
+  "kw": [
+   "인사기록변경",
+   "정보변경",
+   "주소변경",
+   "계좌변경",
+   "신고서",
+   "인사"
+  ],
+  "note": "주소·연락처·계좌 등 인사기록 변경 신고. 본인 확인 절차 포함.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-hr-record-change.xlsx",
+    "size": 10087,
+    "filename": "insa-hr-record-change.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-hire-contract-confirm",
+  "name": "근로계약 체결·교부 확인서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제17조 — 근로조건 서면 명시 및 교부",
+  "kw": [
+   "근로계약",
+   "계약서교부",
+   "근로조건",
+   "명시",
+   "확인서",
+   "입사"
+  ],
+  "note": "근로계약서 교부 확인서. 임금 구성·근로시간 명시 누락 방지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-hire-contract-confirm.xlsx",
+    "size": 10376,
+    "filename": "insa-hire-contract-confirm.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-probation-eval",
+  "name": "수습기간 평가표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제26조 단서 — 수습 3개월 이내 해고 예고 면제",
+  "kw": [
+   "수습평가",
+   "수습",
+   "전환심사",
+   "신입평가",
+   "수습기간",
+   "인사평가"
+  ],
+  "note": "수습 3개월 평가표. 점수와 관찰 근거를 함께 남겨 전환·해지 판단 근거로.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-probation-eval.xlsx",
+    "size": 11155,
+    "filename": "insa-probation-eval.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-probation-decide",
+  "name": "수습 종료·정규직 전환 심사서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제26조 — 해고 예고(수습 3개월 이내 예외)",
+  "kw": [
+   "수습전환",
+   "정규직전환",
+   "수습해지",
+   "수습연장",
+   "심사서"
+  ],
+  "note": "수습 종료 심사서. 전환·연장·해지 결정 사유를 사실로 남김.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-probation-decide.docx",
+    "size": 39734,
+    "filename": "insa-probation-decide.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-exit-checklist",
+  "name": "퇴직 처리 체크리스트",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로자퇴직급여 보장법 제9조 — 퇴직금 14일 이내 지급",
+  "kw": [
+   "퇴직처리",
+   "퇴사체크",
+   "오프보딩",
+   "퇴직금",
+   "4대보험상실",
+   "인수인계"
+  ],
+  "note": "퇴사 처리 체크리스트. 4대보험 상실·퇴직금 기한·계정 회수 누락 방지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-exit-checklist.xlsx",
+    "size": 11744,
+    "filename": "insa-exit-checklist.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-severance-basis",
+  "name": "퇴직금 산정 근거 확인서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로자퇴직급여 보장법 제8조 — 1년 이상 계속근로 시 30일분 이상 평균임금",
+  "kw": [
+   "퇴직금",
+   "평균임금",
+   "퇴직금산정",
+   "퇴직정산",
+   "severance"
+  ],
+  "note": "퇴직금 산정 근거 확인서. 평균임금 내역과 계산식을 함께 보여 줍니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-severance-basis.xlsx",
+    "size": 11371,
+    "filename": "insa-severance-basis.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-handover-confirm",
+  "name": "업무 인수인계 확인서(3자 서명)",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제42조 — 관련 서류 보존",
+  "kw": [
+   "인수인계",
+   "업무인계",
+   "퇴사인계",
+   "확인서",
+   "handover"
+  ],
+  "note": "인수자·인계자·확인자 3자 서명 인수인계 확인서. 미결 업무와 다음 할 일까지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-handover-confirm.xlsx",
+    "size": 10326,
+    "filename": "insa-handover-confirm.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-return-confirm",
+  "name": "퇴직자 반납·보안 확인서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "부정경쟁방지 및 영업비밀보호에 관한 법률 제2조 — 영업비밀",
+  "kw": [
+   "자산반납",
+   "보안서약",
+   "퇴직",
+   "비밀유지",
+   "반납확인"
+  ],
+  "note": "퇴직자 자산 반납·자료 삭제·비밀유지 확인서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-return-confirm.xlsx",
+    "size": 10097,
+    "filename": "insa-return-confirm.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-cert-ledger",
+  "name": "재직·경력 증명서 발급대장",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제41조 — 근로자 명부",
+  "kw": [
+   "재직증명",
+   "경력증명",
+   "증명서발급",
+   "발급대장",
+   "재직"
+  ],
+  "note": "재직·경력 증명서 발급 대장. 용도·발급번호로 위변조 방지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-cert-ledger.xlsx",
+    "size": 11043,
+    "filename": "insa-cert-ledger.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-exit-analysis",
+  "name": "퇴직 사유 분석표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제41조 — 근로자 명부",
+  "kw": [
+   "퇴직사유",
+   "이직률",
+   "이직분석",
+   "퇴직분석",
+   "인력유지",
+   "turnover"
+  ],
+  "note": "퇴직 사유 유형별 집계표. 재직기간·부서별 이직률까지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-exit-analysis.xlsx",
+    "size": 11687,
+    "filename": "insa-exit-analysis.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-leave-promote-1",
+  "name": "연차 유급휴가 사용 촉구서(1차)",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제61조 제1항 제1호 — 사용기간 종료 6개월 전을 기준으로 10일 이내 서면 촉구",
+  "kw": [
+   "연차촉진",
+   "연차사용촉구",
+   "미사용연차",
+   "연차보상",
+   "근로기준법61조",
+   "연차"
+  ],
+  "note": "근기법 제61조 1차 절차. 6개월 전 10일 이내 서면 촉구 — 이 양식이 있어야 미사용 연차 보상 의무가 면제됩니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-leave-promote-1.docx",
+    "size": 40086,
+    "filename": "insa-leave-promote-1.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-leave-promote-2",
+  "name": "연차 유급휴가 사용시기 지정 통보서(2차)",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제61조 제1항 제2호 — 사용기간 종료 2개월 전까지 사용 시기 서면 통보",
+  "kw": [
+   "연차지정",
+   "연차촉진2차",
+   "사용시기지정",
+   "미사용연차",
+   "연차통보",
+   "근로기준법61조"
+  ],
+  "note": "근기법 제61조 2차 절차. 2개월 전까지 회사가 사용 시기를 지정해 통보 — 1차 촉구 선행 필수.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-leave-promote-2.docx",
+    "size": 40142,
+    "filename": "insa-leave-promote-2.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-leave-plan",
+  "name": "연차 사용 계획서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제61조 제1항 제1호 — 사용 시기 통보",
+  "kw": [
+   "연차계획",
+   "휴가계획",
+   "연차사용계획",
+   "연차신청",
+   "휴가"
+  ],
+  "note": "남은 연차를 분기별로 배분하는 사용 계획서. 1차 촉구 통보에도 사용.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-leave-plan.xlsx",
+    "size": 10714,
+    "filename": "insa-leave-plan.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-leave-ledger",
+  "name": "연차 발생·소멸 관리대장",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제60조 — 연차 일수(1년 15일, 3년 이상 가산 최대 25일)",
+  "kw": [
+   "연차대장",
+   "연차관리",
+   "연차발생",
+   "연차소멸",
+   "연차수당",
+   "휴가관리"
+  ],
+  "note": "연차 발생·사용·소멸·촉구 이력 관리대장. 1년 미만 월 단위 발생까지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-leave-ledger.xlsx",
+    "size": 12282,
+    "filename": "insa-leave-ledger.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-flex-request",
+  "name": "시차출퇴근 신청·확인서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제51조의2 — 시차출퇴근형 근로시간제(취업규칙에 규정)",
+  "kw": [
+   "시차출퇴근",
+   "유연근무",
+   "출퇴근시간",
+   "근무시간",
+   "탄력근무",
+   "flex"
+  ],
+  "note": "시차출퇴근 신청서. 코어타임과 1일 8시간 유지 확인 칸.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-flex-request.xlsx",
+    "size": 9994,
+    "filename": "insa-flex-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-flex-agreement",
+  "name": "시차출퇴근제 운영 합의서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제51조의2 — 시차출퇴근형 근로시간제",
+  "kw": [
+   "시차출퇴근합의",
+   "유연근무합의",
+   "근로시간합의",
+   "코어타임",
+   "취업규칙"
+  ],
+  "note": "시차출퇴근제 도입 합의서. 적용 범위·코어타임·예외 업무.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-flex-agreement.docx",
+    "size": 39663,
+    "filename": "insa-flex-agreement.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-remote-confirm",
+  "name": "재택근무 실시 확인서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제50조·제54조 — 근로시간·휴게(재택에도 적용)",
+  "kw": [
+   "재택근무",
+   "재택확인",
+   "원격근무",
+   "재택",
+   "근태",
+   "remote"
+  ],
+  "note": "재택근무 주간 실시 확인서. 근무 시간·업무 결과·자료 반출 확인.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-remote-confirm.xlsx",
+    "size": 10110,
+    "filename": "insa-remote-confirm.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-overtime-preapproval",
+  "name": "초과근무 사전승인 신청서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제53조 — 1주 12시간 한도(근로자대표 서면 합의 시 초과 가능)",
+  "kw": [
+   "초과근무",
+   "연장근무",
+   "사전승인",
+   "야간근무",
+   "시간외수당",
+   "잔업"
+  ],
+  "note": "연장·야간근무 사전승인 신청서. 주 12시간 한도와 수당 계산 근거.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-overtime-preapproval.xlsx",
+    "size": 11193,
+    "filename": "insa-overtime-preapproval.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-holiday-work",
+  "name": "휴일근무 승인·수당 산정표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제56조 제2항 — 휴일근로 8시간 이내 50%, 8시간 초과 100% 가산",
+  "kw": [
+   "휴일근무",
+   "휴일수당",
+   "가산수당",
+   "공휴일근무",
+   "주휴",
+   "수당계산"
+  ],
+  "note": "휴일근무 승인과 8시간 이내·초과 가산수당 자동 계산.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-holiday-work.xlsx",
+    "size": 11219,
+    "filename": "insa-holiday-work.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-attendance-fix",
+  "name": "출퇴근 기록 정정 신청서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제48조 — 임금대장·근로시간 기록",
+  "kw": [
+   "출퇴근정정",
+   "근태정정",
+   "출퇴근기록",
+   "근태",
+   "정정신청"
+  ],
+  "note": "출퇴근 기록 정정 신청·확인서. 연장수당 분쟁 예방.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-attendance-fix.xlsx",
+    "size": 10093,
+    "filename": "insa-attendance-fix.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-absence-report",
+  "name": "결근·지각 사유 확인서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제23조 — 정당한 이유 없는 해고 제한",
+  "kw": [
+   "결근",
+   "지각",
+   "무단결근",
+   "사유서",
+   "소명",
+   "근태"
+  ],
+  "note": "결근·지각 사유 확인서. 징계 전 소명 기회 기록.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-absence-report.docx",
+    "size": 39468,
+    "filename": "insa-absence-report.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-leave-status-ledger",
+  "name": "휴직·복직 관리대장",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "남녀고용평등과 일·가정 양립 지원에 관한 법률 제19조 — 육아휴직 1년",
+  "kw": [
+   "휴직대장",
+   "육아휴직",
+   "복직",
+   "병가",
+   "휴직관리",
+   "대체인력"
+  ],
+  "note": "휴직·복직 관리대장. 육아휴직·병가·개인휴직과 대체 인력까지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-leave-status-ledger.xlsx",
+    "size": 11020,
+    "filename": "insa-leave-status-ledger.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-parental-leave",
+  "name": "육아휴직 신청·확인서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "남녀고용평등과 일·가정 양립 지원에 관한 법률 제19조 — 육아휴직(1년)",
+  "kw": [
+   "육아휴직",
+   "출산휴가",
+   "육아",
+   "휴직신청",
+   "모성보호"
+  ],
+  "note": "육아휴직 신청·회사 확인서. 분할 사용과 급여 신청 안내 포함.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-parental-leave.docx",
+    "size": 39503,
+    "filename": "insa-parental-leave.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-family-care",
+  "name": "가족돌봄·배우자 출산휴가 신청서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "남녀고용평등과 일·가정 양립 지원에 관한 법률 제22조의2 — 가족돌봄휴가(연 10일)",
+  "kw": [
+   "가족돌봄",
+   "배우자출산휴가",
+   "돌봄휴가",
+   "출산휴가",
+   "가족돌봄휴가"
+  ],
+  "note": "가족돌봄휴가·배우자 출산휴가 신청. 법정 일수와 사용 기한 안내.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-family-care.xlsx",
+    "size": 10199,
+    "filename": "insa-family-care.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-worktime-status",
+  "name": "월별 근로시간 현황표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제53조 — 1주 12시간 연장 한도",
+  "kw": [
+   "근로시간",
+   "연장근로",
+   "야간근로",
+   "근태현황",
+   "12시간",
+   "근로시간관리"
+  ],
+  "note": "직원별 월 근로시간과 주 12시간 한도 점검표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-worktime-status.xlsx",
+    "size": 11689,
+    "filename": "insa-worktime-status.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-mbo-goal",
+  "name": "MBO 목표설정 시트",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 인사평가 제도",
+  "kw": [
+   "MBO",
+   "목표설정",
+   "성과목표",
+   "KPI",
+   "인사평가",
+   "목표관리"
+  ],
+  "note": "개인 목표·측정 지표·가중치 합의 시트. 연말 평가의 기준선.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-mbo-goal.xlsx",
+    "size": 10904,
+    "filename": "insa-mbo-goal.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-mbo-mid",
+  "name": "MBO 중간 점검 시트",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 인사평가 제도",
+  "kw": [
+   "중간점검",
+   "MBO",
+   "목표점검",
+   "성과관리",
+   "인사평가"
+  ],
+  "note": "목표 진행률 점검과 하반기 조정 합의 시트.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-mbo-mid.xlsx",
+    "size": 9725,
+    "filename": "insa-mbo-mid.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-self-eval",
+  "name": "자기평가서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 인사평가 제도",
+  "kw": [
+   "자기평가",
+   "자기평가서",
+   "성과평가",
+   "인사평가",
+   "셀프평가"
+  ],
+  "note": "목표 달성도·기여·성장 계획을 스스로 정리하는 자기평가서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-self-eval.xlsx",
+    "size": 9766,
+    "filename": "insa-self-eval.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-manager-eval",
+  "name": "상사 평가표(성과·역량)",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 인사평가 제도",
+  "kw": [
+   "상사평가",
+   "업적평가",
+   "역량평가",
+   "인사고과",
+   "평가표",
+   "인사평가"
+  ],
+  "note": "성과·역량 분리 평가와 등급 산정. 항목별 사례 기록.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-manager-eval.xlsx",
+    "size": 11007,
+    "filename": "insa-manager-eval.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-multi-survey",
+  "name": "다면평가 설문지",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 인사평가 제도",
+  "kw": [
+   "다면평가",
+   "360도",
+   "동료평가",
+   "상향평가",
+   "설문",
+   "인사평가"
+  ],
+  "note": "상사·동료·부하가 같은 문항으로 평가하는 다면평가 설문지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-multi-survey.xlsx",
+    "size": 10035,
+    "filename": "insa-multi-survey.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-multi-report",
+  "name": "다면평가 결과 리포트",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 인사평가 제도",
+  "kw": [
+   "다면평가결과",
+   "피드백",
+   "리포트",
+   "역량진단",
+   "인사평가"
+  ],
+  "note": "다면평가 결과 리포트. 역량별 점수·편차와 서술 피드백 요약.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-multi-report.docx",
+    "size": 39897,
+    "filename": "insa-multi-report.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-calibration",
+  "name": "평가 캘리브레이션 회의록",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 인사평가 제도",
+  "kw": [
+   "캘리브레이션",
+   "등급조정",
+   "평가회의",
+   "회의록",
+   "인사평가",
+   "등급"
+  ],
+  "note": "부서별 평가 등급을 맞추는 캘리브레이션 회의록. 조정 사유 기록.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-calibration.docx",
+    "size": 40271,
+    "filename": "insa-calibration.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-objection",
+  "name": "평가 이의신청서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 인사평가 제도",
+  "kw": [
+   "평가이의",
+   "이의신청",
+   "인사평가",
+   "평가불복",
+   "고과"
+  ],
+  "note": "평가 결과 이의신청·처리 기록. 접수 기한과 불이익 금지 명시.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-objection.xlsx",
+    "size": 9943,
+    "filename": "insa-objection.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-feedback",
+  "name": "평가 피드백 면담 기록지",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 인사평가 제도",
+  "kw": [
+   "피드백",
+   "면담",
+   "평가면담",
+   "기록지",
+   "인사평가",
+   "코칭"
+  ],
+  "note": "평가 결과 전달 면담 기록. 개선 행동 합의와 지원 약속.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-feedback.docx",
+    "size": 39523,
+    "filename": "insa-feedback.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-grade-table",
+  "name": "평가 등급 배분표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 인사평가 제도",
+  "kw": [
+   "등급배분",
+   "평가등급",
+   "강제배분",
+   "인사평가",
+   "등급"
+  ],
+  "note": "조직별 등급 인원·비율 배분표. 합계 검증 수식 포함.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-grade-table.xlsx",
+    "size": 10911,
+    "filename": "insa-grade-table.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-promotion-review",
+  "name": "승진 심사표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 인사제도",
+  "kw": [
+   "승진",
+   "승진심사",
+   "인사발령",
+   "직급",
+   "심사표"
+  ],
+  "note": "승진 후보자 심사표. 성과·역량·경험 배점과 심사 의견.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-promotion-review.xlsx",
+    "size": 10146,
+    "filename": "insa-promotion-review.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-annual-salary",
+  "name": "연봉계약서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제17조 — 임금의 구성·계산·지급 방법 서면 명시",
+  "kw": [
+   "연봉계약",
+   "연봉제",
+   "임금",
+   "연봉",
+   "성과급",
+   "근로계약"
+  ],
+  "note": "연봉 구성·지급 방법·성과급 조건을 담은 연봉계약서. 기본급 명시.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-annual-salary.xlsx",
+    "size": 10646,
+    "filename": "insa-annual-salary.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-wage-adjust",
+  "name": "임금 조정 통지서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제17조 — 임금 조건 변경 시 서면 명시",
+  "kw": [
+   "임금조정",
+   "연봉인상",
+   "급여인상",
+   "통지서",
+   "임금변경",
+   "연봉"
+  ],
+  "note": "임금 조정 서면 통지. 조정 전후·적용일·동의 서명.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-wage-adjust.docx",
+    "size": 39772,
+    "filename": "insa-wage-adjust.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-merit-incentive",
+  "name": "성과급 배분표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제17조 — 성과급 지급 조건은 규정·계약에 명시",
+  "kw": [
+   "성과급",
+   "인센티브",
+   "배분표",
+   "성과급배분",
+   "보상",
+   "급여"
+  ],
+  "note": "평가 등급·조직 성과 기반 성과급 배분표. 합계 검증 포함.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-merit-incentive.xlsx",
+    "size": 11829,
+    "filename": "insa-merit-incentive.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-incentive-calc",
+  "name": "인센티브 산정표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제17조 — 성과급 조건 명시",
+  "kw": [
+   "인센티브",
+   "성과급",
+   "달성률",
+   "산정표",
+   "영업수당",
+   "급여"
+  ],
+  "note": "목표 달성률 구간별 인센티브 자동 계산표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-incentive-calc.xlsx",
+    "size": 9790,
+    "filename": "insa-incentive-calc.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-allowance-table",
+  "name": "수당 지급 기준표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제17조 — 임금 구성 명시",
+  "kw": [
+   "수당",
+   "직책수당",
+   "자격수당",
+   "수당기준",
+   "급여규정",
+   "임금"
+  ],
+  "note": "수당 종류·대상·금액 기준표. 통상임금 포함 여부 구분.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-allowance-table.xlsx",
+    "size": 10073,
+    "filename": "insa-allowance-table.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-raise-sim",
+  "name": "연봉 인상률 시뮬레이션",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제17조 — 임금 조건",
+  "kw": [
+   "연봉인상",
+   "인상률",
+   "인건비",
+   "시뮬레이션",
+   "급여",
+   "예산"
+  ],
+  "note": "인상률별 총인건비 영향 시뮬레이션. 4대보험·퇴직급여 포함.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-raise-sim.xlsx",
+    "size": 11713,
+    "filename": "insa-raise-sim.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-pay-claim",
+  "name": "급여 명세 이의신청서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제48조 — 임금명세서 교부",
+  "kw": [
+   "급여이의",
+   "명세서",
+   "급여오류",
+   "임금명세서",
+   "이의신청",
+   "급여"
+  ],
+  "note": "급여 명세 항목별 이의신청과 처리 결과. 근거 기록.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-pay-claim.xlsx",
+    "size": 10508,
+    "filename": "insa-pay-claim.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-training-plan",
+  "name": "연간 교육계획서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제93조 — 취업규칙에 교육·훈련 사항",
+  "kw": [
+   "교육계획",
+   "연간교육",
+   "교육훈련",
+   "법정교육",
+   "교육예산",
+   "training"
+  ],
+  "note": "연간 교육과정·대상·시기·예산 계획표. 법정 교육 우선 배치.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-training-plan.xlsx",
+    "size": 11206,
+    "filename": "insa-training-plan.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-training-needs",
+  "name": "교육 요구조사 설문지",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 교육 제도",
+  "kw": [
+   "교육수요",
+   "요구조사",
+   "설문",
+   "교육조사",
+   "역량",
+   "training"
+  ],
+  "note": "교육 요구조사 설문. 업무 장애 요인과 희망 과정.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-training-needs.xlsx",
+    "size": 9529,
+    "filename": "insa-training-needs.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-training-request",
+  "name": "외부교육 수강 신청서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제93조 — 교육·훈련",
+  "kw": [
+   "교육신청",
+   "연수신청",
+   "자격증",
+   "교육비",
+   "외부교육",
+   "training"
+  ],
+  "note": "외부 교육·자격 과정 신청서. 비용·업무 공백·적용 계획.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-training-request.xlsx",
+    "size": 9542,
+    "filename": "insa-training-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-training-ledger",
+  "name": "교육 수료 관리대장",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "산업안전보건법 제29조 — 안전보건교육",
+  "kw": [
+   "교육이수",
+   "수료관리",
+   "교육대장",
+   "법정교육",
+   "이수현황",
+   "training"
+  ],
+  "note": "교육 이수 현황 대장. 법정 교육 증빙으로 사용.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-training-ledger.xlsx",
+    "size": 11148,
+    "filename": "insa-training-ledger.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-training-result",
+  "name": "교육 결과 보고·평가서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 교육 제도",
+  "kw": [
+   "교육결과",
+   "교육평가",
+   "만족도",
+   "교육보고",
+   "수료",
+   "training"
+  ],
+  "note": "교육 결과·만족도·현업 적용도 보고서.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-training-result.docx",
+    "size": 39492,
+    "filename": "insa-training-result.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-legal-training",
+  "name": "법정 필수교육 이수 현황",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "남녀고용평등법 제14조 — 성희롱 예방교육(연 1회, 관리자 별도)",
+  "kw": [
+   "법정교육",
+   "성희롱예방",
+   "안전보건교육",
+   "개인정보교육",
+   "이수율",
+   "의무교육"
+  ],
+  "note": "법정 필수교육별 대상·이수율 점검표. 관리자 교육 별도 관리.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-legal-training.xlsx",
+    "size": 10332,
+    "filename": "insa-legal-training.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-ojt-plan",
+  "name": "OJT·멘토링 계획일지",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 교육 제도",
+  "kw": [
+   "OJT",
+   "멘토링",
+   "신입교육",
+   "현장교육",
+   "교육일지",
+   "onboarding"
+  ],
+  "note": "신입·전입자 4주 OJT 계획과 멘토링 일지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-ojt-plan.xlsx",
+    "size": 10021,
+    "filename": "insa-ojt-plan.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-training-attendance",
+  "name": "집합교육 출석부",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "산업안전보건법 제29조 — 안전보건교육 기록",
+  "kw": [
+   "출석부",
+   "교육출석",
+   "집합교육",
+   "수강",
+   "교육기록",
+   "training"
+  ],
+  "note": "집합교육 출석부. 법정 교육 이수 증빙용.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-training-attendance.xlsx",
+    "size": 10473,
+    "filename": "insa-training-attendance.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-discipline-request",
+  "name": "징계 요구서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제93조 — 취업규칙의 징계 규정",
+  "kw": [
+   "징계요구",
+   "징계",
+   "시말서",
+   "인사조치",
+   "상벌",
+   "discipline"
+  ],
+  "note": "징계 요구서. 사실·증빙·취업규칙 조항·소명 기록까지.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-discipline-request.docx",
+    "size": 39851,
+    "filename": "insa-discipline-request.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-discipline-notice",
+  "name": "징계위원회 소집 통지서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제27조 — 해고 사유 서면 통지",
+  "kw": [
+   "징계위",
+   "징계위원회",
+   "소집통지",
+   "징계절차",
+   "출석요구",
+   "discipline"
+  ],
+  "note": "징계위원회 소집 통지. 진술·대리인 동석 기회 안내.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-discipline-notice.docx",
+    "size": 39458,
+    "filename": "insa-discipline-notice.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-discipline-minutes",
+  "name": "징계위원회 의사록",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제93조 — 징계 절차",
+  "kw": [
+   "징계의사록",
+   "징계위",
+   "의사록",
+   "징계회의",
+   "의결",
+   "discipline"
+  ],
+  "note": "징계위원회 의사록. 진술 인용과 표결 결과 기록.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-discipline-minutes.docx",
+    "size": 39496,
+    "filename": "insa-discipline-minutes.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-discipline-decision",
+  "name": "징계 의결서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제23조 — 정당한 이유 없는 징계 금지",
+  "kw": [
+   "징계의결",
+   "징계결정",
+   "징계처분",
+   "의결서",
+   "감봉",
+   "정직"
+  ],
+  "note": "징계 의결서. 종류·기간·사유·효력 발생일 명시.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-discipline-decision.docx",
+    "size": 39523,
+    "filename": "insa-discipline-decision.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-discipline-result",
+  "name": "징계 결과 통지서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제27조 — 해고·징계 사유와 시기 서면 통지",
+  "kw": [
+   "징계통지",
+   "징계결과",
+   "처분통지",
+   "징계",
+   "감봉",
+   "정직"
+  ],
+  "note": "확정 징계 서면 통지. 수령 확인과 불복 절차 안내.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-discipline-result.docx",
+    "size": 39580,
+    "filename": "insa-discipline-result.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-discipline-standard",
+  "name": "징계 기준표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제93조 — 취업규칙에 징계 사유·종류·절차 규정",
+  "kw": [
+   "징계기준",
+   "징계규정",
+   "상벌규정",
+   "취업규칙",
+   "감봉",
+   "징계"
+  ],
+  "note": "비위 유형별 징계 단계 기준표. 가중·감경 사유 포함.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-discipline-standard.xlsx",
+    "size": 10443,
+    "filename": "insa-discipline-standard.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-commendation",
+  "name": "포상·표창 추천서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 상벌 제도",
+  "kw": [
+   "표창",
+   "포상",
+   "추천서",
+   "상장",
+   "우수사원",
+   "commendation"
+  ],
+  "note": "포상·표창 추천서. 공적을 숫자로 적어 상장·포상금 근거로.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-commendation.docx",
+    "size": 39427,
+    "filename": "insa-commendation.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-workrules-consent",
+  "name": "취업규칙 변경 동의서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제94조 제1항 — 불이익 변경 시 근로자 과반수 동의",
+  "kw": [
+   "취업규칙",
+   "취업규칙변경",
+   "동의서",
+   "불이익변경",
+   "근로자과반수",
+   "노무"
+  ],
+  "note": "취업규칙 불이익 변경 동의서. 과반수 동의 요건과 절차 기록.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-workrules-consent.docx",
+    "size": 39778,
+    "filename": "insa-workrules-consent.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-workrules-opinion",
+  "name": "취업규칙 변경 의견 청취서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제94조 제1항 — 근로자 과반수(또는 노조) 의견 청취",
+  "kw": [
+   "취업규칙",
+   "의견청취",
+   "노무",
+   "근로자대표",
+   "규정개정"
+  ],
+  "note": "취업규칙 변경 의견 청취 기록. 반영·미반영 사유까지.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-workrules-opinion.docx",
+    "size": 39688,
+    "filename": "insa-workrules-opinion.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-council-minutes",
+  "name": "노사협의회 회의록",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로자참여 및 협력증진에 관한 법률 제12조 — 3개월마다 정기회의",
+  "kw": [
+   "노사협의회",
+   "회의록",
+   "노사",
+   "근로자참여법",
+   "협의회",
+   "노무"
+  ],
+  "note": "노사협의회 회의록. 3개월 주기·3년 보존·의결 정족수 기록.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-council-minutes.docx",
+    "size": 39640,
+    "filename": "insa-council-minutes.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-grievance",
+  "name": "고충처리 신청·처리 결과",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로자참여 및 협력증진에 관한 법률 제26조 — 고충처리위원",
+  "kw": [
+   "고충처리",
+   "고충",
+   "고충신청",
+   "근로자참여법",
+   "상담",
+   "노무"
+  ],
+  "note": "고충 접수·처리 기록. 10일 내 통보 기한 관리.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-grievance.xlsx",
+    "size": 9724,
+    "filename": "insa-grievance.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-harassment",
+  "name": "직장 내 괴롭힘 신고·조사 기록",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제76조의2 — 직장 내 괴롭힘 금지",
+  "kw": [
+   "직장내괴롭힘",
+   "괴롭힘",
+   "신고",
+   "조사",
+   "갑질",
+   "근로기준법76조"
+  ],
+  "note": "직장 내 괴롭힘 신고·조사·조치 기록. 피해자 보호 조치 포함.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-harassment.docx",
+    "size": 39975,
+    "filename": "insa-harassment.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-sexual-harassment-log",
+  "name": "성희롱 고충 상담 기록",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "남녀고용평등과 일·가정 양립 지원에 관한 법률 제14조의2 — 고충 처리",
+  "kw": [
+   "성희롱",
+   "고충상담",
+   "성희롱예방",
+   "상담기록",
+   "남녀고용평등법",
+   "노무"
+  ],
+  "note": "성희롱 고충 상담·처리 기록. 비밀 유지·처리 기한 관리.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-sexual-harassment-log.xlsx",
+    "size": 10418,
+    "filename": "insa-sexual-harassment-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-union-check",
+  "name": "단체협약 준수 점검표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "노동조합 및 노동관계조정법 제31조 — 단체협약 신고",
+  "kw": [
+   "단체협약",
+   "노조",
+   "협약준수",
+   "노무",
+   "점검표",
+   "labor"
+  ],
+  "note": "단체협약 조항별 준수 점검표. 미이행 조치까지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-union-check.xlsx",
+    "size": 10701,
+    "filename": "insa-union-check.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-job-analysis",
+  "name": "직무분석표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 직무관리",
+  "kw": [
+   "직무분석",
+   "직무조사",
+   "업무분석",
+   "직무관리",
+   "job analysis"
+  ],
+  "note": "직무 업무·소요시간·필요 역량·작업 조건 분석표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-job-analysis.xlsx",
+    "size": 11081,
+    "filename": "insa-job-analysis.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-job-description",
+  "name": "직무기술서",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 직무관리",
+  "kw": [
+   "직무기술서",
+   "직무정의",
+   "JD",
+   "직무",
+   "R&R",
+   "job description"
+  ],
+  "note": "직무 목적·책임·권한·성과지표를 담은 직무기술서.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-job-description.docx",
+    "size": 39690,
+    "filename": "insa-job-description.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-org-reorg",
+  "name": "조직개편안",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "근로기준법 제17조 — 근무지·직무 변경 시 근로조건 명시",
+  "kw": [
+   "조직개편",
+   "조직도",
+   "개편안",
+   "전보",
+   "조직변경",
+   "restructuring"
+  ],
+  "note": "조직개편 배경·변경 내용·인력 영향·소통 계획.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/insa/insa-org-reorg.docx",
+    "size": 39986,
+    "filename": "insa-org-reorg.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-headcount",
+  "name": "정원·현원 관리표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 인력관리",
+  "kw": [
+   "정원",
+   "현원",
+   "TO",
+   "결원",
+   "인력관리",
+   "headcount"
+  ],
+  "note": "부서별 정원·현원·결원 관리표. 채용 승인 기준.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-headcount.xlsx",
+    "size": 11065,
+    "filename": "insa-headcount.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-job-evaluation",
+  "name": "직무평가표",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 직무급 제도",
+  "kw": [
+   "직무평가",
+   "직무급",
+   "직급체계",
+   "직무가치",
+   "평가표",
+   "job evaluation"
+  ],
+  "note": "직무 요소별 점수화와 등급 구간 설정표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-job-evaluation.xlsx",
+    "size": 10030,
+    "filename": "insa-job-evaluation.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
+ },
+ {
+  "id": "insa-succession",
+  "name": "핵심인재·후계자 육성 계획",
+  "cat": "회사·인사",
+  "agency": "서식왕 인사부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 회사 인재육성",
+  "kw": [
+   "후계자",
+   "승계계획",
+   "핵심인재",
+   "인재육성",
+   "succession"
+  ],
+  "note": "핵심 직위 후계자·준비도·육성 과제 관리표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/insa/insa-succession.xlsx",
+    "size": 10537,
+    "filename": "insa-succession.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "인사부"
  }
 ]
