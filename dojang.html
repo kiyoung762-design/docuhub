@@ -773,8 +773,8 @@
     if (n <= 1) { fs = inner * 1.32; pts = [[0, 0]]; }
     else if (n === 2) { fs = inner * 0.78; pts = [[0, -inner * 0.36], [0, inner * 0.36]]; }
     else if (n === 3) {
-      fs = inner * 0.68;
-      pts = [[-inner * 0.33, -inner * 0.34], [inner * 0.33, -inner * 0.34], [0, inner * 0.40]];
+      fs = inner * 0.70;
+      pts = [[-inner * 0.33, -inner * 0.33], [inner * 0.33, -inner * 0.33], [0, inner * 0.40]];
     } else if (n === 4) {
       fs = inner * 0.62;
       var r = inner * 0.36;
@@ -799,34 +799,39 @@
     g.quadraticCurveTo(x, y, x + r, y);
     g.closePath();
   }
-  function noiseLayer(size, thresh) {
-    var c = document.createElement('canvas');
-    c.width = c.height = size;
-    var g = c.getContext('2d');
-    var img = g.createImageData(size, size);
-    var d = img.data;
-    for (var i = 0; i < size * size; i++) {
-      var v = Math.random();
-      var a = v > thresh ? Math.min(255, Math.round((v - thresh) / (1 - thresh) * 255)) : 0;
-      d[i * 4] = 0; d[i * 4 + 1] = 0; d[i * 4 + 2] = 0; d[i * 4 + 3] = a;
-    }
-    g.putImageData(img, 0, 0);
-    return c;
-  }
+  /* 인주 질감 — 픽셀 단위로 알갱이와 얼룩을 깎아 낸다 */
   function applyTexture(cv, strength) {
     var g = cv.getContext('2d');
-    var big = noiseLayer(20, 0.5);
-    var mid = noiseLayer(56, 0.42);
-    var fine = noiseLayer(140, 0.28);
-    g.save();
-    g.globalCompositeOperation = 'destination-out';
-    g.globalAlpha = strength * 0.55;
-    g.drawImage(big, 0, 0, cv.width, cv.height);
-    g.globalAlpha = strength * 0.5;
-    g.drawImage(mid, 0, 0, cv.width, cv.height);
-    g.globalAlpha = strength * 0.3;
-    g.drawImage(fine, 0, 0, cv.width, cv.height);
-    g.restore();
+    var W = cv.width, H = cv.height;
+    var img;
+    try { img = g.getImageData(0, 0, W, H); } catch (e) { return; }
+    var d = img.data;
+    var g1 = 13, g2 = 44;
+    var n1 = [], n2 = [], i;
+    for (i = 0; i < g1 * g1; i++) n1.push(Math.random());
+    for (i = 0; i < g2 * g2; i++) n2.push(Math.random());
+    function sample(grid, gs, x, y) {
+      var fx = x / W * (gs - 1), fy = y / H * (gs - 1);
+      var x0 = Math.floor(fx), y0 = Math.floor(fy);
+      var x1 = Math.min(gs - 1, x0 + 1), y1 = Math.min(gs - 1, y0 + 1);
+      var tx = fx - x0, ty = fy - y0;
+      var a = grid[y0 * gs + x0], b = grid[y0 * gs + x1];
+      var c = grid[y1 * gs + x0], e = grid[y1 * gs + x1];
+      return (a * (1 - tx) + b * tx) * (1 - ty) + (c * (1 - tx) + e * tx) * ty;
+    }
+    for (var y = 0; y < H; y++) {
+      for (var x = 0; x < W; x++) {
+        var i4 = (y * W + x) * 4 + 3;
+        var al = d[i4];
+        if (!al) continue;
+        var v = sample(n1, g1, x, y) * 0.5 + sample(n2, g2, x, y) * 0.34 + Math.random() * 0.16;
+        var keep = 1 - strength * (v < 0.42 ? v * 0.45 : (0.19 + (v - 0.42) * 1.55));
+        if (v > 0.90) keep -= strength * 0.35;          // 큰 구멍
+        if (keep < 0) keep = 0;
+        d[i4] = al * keep;
+      }
+    }
+    g.putImageData(img, 0, 0);
   }
 
   function renderSeal() {
@@ -837,8 +842,8 @@
     var color = sealState.color;
     var pad = S * 0.055;
     var R = S / 2 - pad;
-    var ringT = R * 0.108;
-    var inner = R - ringT - S * 0.055;
+    var ringT = R * 0.098;
+    var inner = R - ringT - S * 0.05;
 
     g.save();
     g.fillStyle = color;
@@ -908,7 +913,7 @@
       g.globalAlpha = 0.16;
       g.drawImage(copy, S * 0.0016, S * 0.0016);
       g.restore();
-      applyTexture(sealCv, 0.42);
+      applyTexture(sealCv, 0.5);
     }
     if (sealState.withQr) paintQr();
   }
