@@ -15519,5 +15519,1089 @@
   "type": "civil",
   "xlsxTier": null,
   "dept": "경영부"
+ },
+ {
+  "id": "qa-inspection-standard",
+  "name": "검사 기준서(수입·공정·출하)",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.6 — 제품·서비스의 방출",
+  "kw": [
+   "검사기준서",
+   "검사",
+   "규격",
+   "판정",
+   "품질"
+  ],
+  "note": "수입·공정·출하 검사 기준서. 항목·공차·샘플링.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-inspection-standard.xlsx",
+    "size": 10398,
+    "filename": "qa-inspection-standard.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-incoming",
+  "name": "수입검사 성적서(품질)",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.4 — 외부 제공 프로세스",
+  "kw": [
+   "수입검사",
+   "입고",
+   "성적서",
+   "품질"
+  ],
+  "note": "수입검사 성적서. 샘플·판정·처리.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-incoming.xlsx",
+    "size": 9708,
+    "filename": "qa-incoming.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-process",
+  "name": "공정검사 성적서(품질팀)",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.5 — 생산·서비스 제공",
+  "kw": [
+   "공정검사",
+   "성적서",
+   "공정",
+   "품질"
+  ],
+  "note": "공정검사 성적서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-process.xlsx",
+    "size": 9563,
+    "filename": "qa-process.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-outgoing",
+  "name": "출하검사 성적서(품질팀)",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.6 — 방출",
+  "kw": [
+   "출하검사",
+   "최종검사",
+   "성적서",
+   "품질"
+  ],
+  "note": "출하검사 성적서(최종). 포장·라벨 확인 포함.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-outgoing.xlsx",
+    "size": 9542,
+    "filename": "qa-outgoing.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-defect-report",
+  "name": "불량 처리 보고서(4M)",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.7 — 부적합 출력 관리",
+  "kw": [
+   "불량",
+   "4M",
+   "부적합",
+   "품질"
+  ],
+  "note": "불량 처리 보고서(4M). 현상·원인·조치·효과.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/pumjil/qa-defect-report.docx",
+    "size": 39233,
+    "filename": "qa-defect-report.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-8d",
+  "name": "8D 개선 보고서",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 10.2 — 시정조치",
+  "kw": [
+   "8D",
+   "개선",
+   "근본원인",
+   "시정조치",
+   "품질"
+  ],
+  "note": "8D 개선 보고서. 8단계 템플릿.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-8d.xlsx",
+    "size": 9444,
+    "filename": "qa-8d.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-claim",
+  "name": "고객 클레임 분석 보고서(파레토)",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "제조물 책임법",
+  "kw": [
+   "클레임",
+   "파레토",
+   "분석",
+   "품질"
+  ],
+  "note": "고객 클레임 파레토 분석. 유형별 건수·누적 비율.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-claim.xlsx",
+    "size": 10308,
+    "filename": "qa-claim.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-capa",
+  "name": "시정·예방조치(CAPA) 요구서",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 10.2 — 시정조치",
+  "kw": [
+   "CAPA",
+   "시정조치",
+   "예방조치",
+   "품질"
+  ],
+  "note": "시정·예방조치(CAPA) 요구서. 이행 확인까지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-capa.xlsx",
+    "size": 9125,
+    "filename": "qa-capa.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-capa-track",
+  "name": "CAPA 이행 점검표",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 10.2",
+  "kw": [
+   "CAPA",
+   "이행",
+   "점검",
+   "품질"
+  ],
+  "note": "CAPA 이행 점검표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-capa-track.xlsx",
+    "size": 10144,
+    "filename": "qa-capa-track.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-calibration",
+  "name": "계측기 관리대장(교정 주기)",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "계량에 관한 법률 — 검정",
+  "kw": [
+   "계측기",
+   "교정",
+   "검교정",
+   "관리",
+   "품질"
+  ],
+  "note": "계측기 관리대장. 교정 주기·성적서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-calibration.xlsx",
+    "size": 10367,
+    "filename": "qa-calibration.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-cpk",
+  "name": "공정능력지수(Cp·Cpk) 계산표",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.5.1",
+  "kw": [
+   "Cpk",
+   "Cp",
+   "공정능력",
+   "품질",
+   "통계"
+  ],
+  "note": "공정능력지수(Cp·Cpk) 계산표. 자동 계산.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-cpk.xlsx",
+    "size": 10817,
+    "filename": "qa-cpk.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-aql",
+  "name": "샘플링 검사표(AQL)",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "KS Q 2859 — 계수형 샘플링검사",
+  "kw": [
+   "샘플링",
+   "AQL",
+   "검사",
+   "품질"
+  ],
+  "note": "샘플링 검사표(AQL). 로트 크기별 샘플·합격 기준.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-aql.xlsx",
+    "size": 9805,
+    "filename": "qa-aql.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-meeting",
+  "name": "품질 회의록",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 9.3 — 경영검토(연계)",
+  "kw": [
+   "품질회의",
+   "회의록",
+   "품질",
+   "관리"
+  ],
+  "note": "품질 회의록. 지표·불량·결정·담당.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/pumjil/qa-meeting.docx",
+    "size": 39286,
+    "filename": "qa-meeting.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-supplier-eval",
+  "name": "협력사 품질 평가표",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.4 — 외부공급자 평가",
+  "kw": [
+   "협력사",
+   "품질평가",
+   "공급사",
+   "품질"
+  ],
+  "note": "협력사 품질 평가표. 데이터 기반 등급.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-supplier-eval.xlsx",
+    "size": 9647,
+    "filename": "qa-supplier-eval.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-cost",
+  "name": "품질 비용 집계표",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 9.1.3",
+  "kw": [
+   "품질비용",
+   "COQ",
+   "실패비용",
+   "품질"
+  ],
+  "note": "품질 비용 집계표. 예방·평가·실패 비용.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-cost.xlsx",
+    "size": 9711,
+    "filename": "qa-cost.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-sample",
+  "name": "표준샘플 관리대장",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 7.1.5",
+  "kw": [
+   "표준샘플",
+   "한계견본",
+   "검사",
+   "품질"
+  ],
+  "note": "표준샘플 관리대장.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-sample.xlsx",
+    "size": 9957,
+    "filename": "qa-sample.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-spc",
+  "name": "관리도(SPC) 기록지",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "KS Q ISO 7870 — 관리도",
+  "kw": [
+   "관리도",
+   "SPC",
+   "공정관리",
+   "품질"
+  ],
+  "note": "관리도(SPC) 기록지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-spc.xlsx",
+    "size": 10914,
+    "filename": "qa-spc.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-msa",
+  "name": "측정시스템 분석(MSA)표",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 7.1.5",
+  "kw": [
+   "MSA",
+   "GRR",
+   "측정",
+   "품질"
+  ],
+  "note": "측정시스템 분석(MSA)표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-msa.xlsx",
+    "size": 10156,
+    "filename": "qa-msa.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-audit-plan",
+  "name": "내부심사 계획서",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 9.2 — 내부심사",
+  "kw": [
+   "내부심사",
+   "심사",
+   "ISO",
+   "품질"
+  ],
+  "note": "내부심사 계획서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-audit-plan.xlsx",
+    "size": 9611,
+    "filename": "qa-audit-plan.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-audit-check",
+  "name": "내부심사 체크리스트",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 — 조항별 요구사항",
+  "kw": [
+   "심사",
+   "체크리스트",
+   "ISO",
+   "품질"
+  ],
+  "note": "내부심사 체크리스트.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-audit-check.xlsx",
+    "size": 10026,
+    "filename": "qa-audit-check.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-audit-report",
+  "name": "내부심사 결과 보고서",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 9.2",
+  "kw": [
+   "심사보고",
+   "부적합",
+   "시정",
+   "품질"
+  ],
+  "note": "내부심사 결과 보고서.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/pumjil/qa-audit-report.docx",
+    "size": 39215,
+    "filename": "qa-audit-report.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-customer-req",
+  "name": "고객 요구사항 관리표",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.2 — 요구사항 결정",
+  "kw": [
+   "고객요구",
+   "요구사항",
+   "품질",
+   "관리"
+  ],
+  "note": "고객 요구사항 관리표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-customer-req.xlsx",
+    "size": 9576,
+    "filename": "qa-customer-req.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-4m-change",
+  "name": "4M 변경점 관리표",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.5.6 — 변경 관리",
+  "kw": [
+   "4M",
+   "변경점",
+   "변경관리",
+   "품질"
+  ],
+  "note": "4M 변경점 관리표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-4m-change.xlsx",
+    "size": 9974,
+    "filename": "qa-4m-change.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-hold",
+  "name": "출하 보류·해제 요청서",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.7 — 부적합 출력",
+  "kw": [
+   "출하보류",
+   "보류",
+   "해제",
+   "품질"
+  ],
+  "note": "출하 보류·해제 요청서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-hold.xlsx",
+    "size": 8951,
+    "filename": "qa-hold.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-sorting",
+  "name": "선별검사 작업지시서",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.7",
+  "kw": [
+   "선별",
+   "전수검사",
+   "작업지시",
+   "품질"
+  ],
+  "note": "선별검사 작업지시서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-sorting.xlsx",
+    "size": 9264,
+    "filename": "qa-sorting.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-cert",
+  "name": "품질 인증서 관리대장",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 — 인증 유지",
+  "kw": [
+   "인증서",
+   "ISO",
+   "인증",
+   "품질"
+  ],
+  "note": "품질 인증서 관리대장.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-cert.xlsx",
+    "size": 9763,
+    "filename": "qa-cert.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-trace",
+  "name": "추적성 관리표",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.5.2 — 추적성",
+  "kw": [
+   "추적성",
+   "LOT",
+   "이력",
+   "품질"
+  ],
+  "note": "추적성 관리표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-trace.xlsx",
+    "size": 10100,
+    "filename": "qa-trace.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-daily",
+  "name": "품질 일보",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 9.1",
+  "kw": [
+   "품질일보",
+   "일보",
+   "불량",
+   "품질"
+  ],
+  "note": "품질 일보.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-daily.xlsx",
+    "size": 9478,
+    "filename": "qa-daily.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-monthly",
+  "name": "품질 월보",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 9.1",
+  "kw": [
+   "품질월보",
+   "월보",
+   "지표",
+   "품질"
+  ],
+  "note": "품질 월보.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-monthly.xlsx",
+    "size": 9558,
+    "filename": "qa-monthly.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-objective",
+  "name": "품질목표 관리표",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 6.2 — 품질목표",
+  "kw": [
+   "품질목표",
+   "목표",
+   "ISO",
+   "품질"
+  ],
+  "note": "품질목표 관리표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-objective.xlsx",
+    "size": 9685,
+    "filename": "qa-objective.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-rework-order",
+  "name": "재작업 지시서",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.7.1",
+  "kw": [
+   "재작업",
+   "부적합",
+   "지시",
+   "품질"
+  ],
+  "note": "재작업 지시서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-rework-order.xlsx",
+    "size": 8814,
+    "filename": "qa-rework-order.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-doc",
+  "name": "품질 문서·기록 관리대장",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 7.5 — 문서화된 정보",
+  "kw": [
+   "문서관리",
+   "품질문서",
+   "개정",
+   "품질"
+  ],
+  "note": "품질 문서·기록 관리대장.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-doc.xlsx",
+    "size": 10159,
+    "filename": "qa-doc.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-risk",
+  "name": "품질 리스크 평가표",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 6.1 — 리스크와 기회",
+  "kw": [
+   "리스크",
+   "평가",
+   "품질",
+   "관리"
+  ],
+  "note": "품질 리스크 평가표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-risk.xlsx",
+    "size": 9936,
+    "filename": "qa-risk.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-training",
+  "name": "품질교육 일지",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 7.2 — 역량",
+  "kw": [
+   "품질교육",
+   "교육",
+   "역량",
+   "품질"
+  ],
+  "note": "품질교육 일지.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-training.xlsx",
+    "size": 9566,
+    "filename": "qa-training.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-spec-review",
+  "name": "규격 검토서",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.2.3 — 제품 요구사항 검토",
+  "kw": [
+   "규격검토",
+   "도면",
+   "검토",
+   "품질"
+  ],
+  "note": "규격 검토서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-spec-review.xlsx",
+    "size": 9503,
+    "filename": "qa-spec-review.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-pareto-internal",
+  "name": "내부 불량 파레토 분석표",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 10.3 — 지속적 개선",
+  "kw": [
+   "파레토",
+   "불량",
+   "분석",
+   "품질"
+  ],
+  "note": "내부 불량 파레토 분석표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-pareto-internal.xlsx",
+    "size": 10003,
+    "filename": "qa-pareto-internal.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-supplier-audit",
+  "name": "협력사 품질 감사 체크리스트",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.4.2 — 외부공급자 관리",
+  "kw": [
+   "협력사감사",
+   "감사",
+   "품질",
+   "공급사"
+  ],
+  "note": "협력사 품질 감사 체크리스트.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-supplier-audit.xlsx",
+    "size": 9914,
+    "filename": "qa-supplier-audit.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-change",
+  "name": "품질 변경 관리대장",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.5.6",
+  "kw": [
+   "변경관리",
+   "품질",
+   "대장",
+   "관리"
+  ],
+  "note": "품질 변경 관리대장.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-change.xlsx",
+    "size": 9851,
+    "filename": "qa-change.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-cert-issue",
+  "name": "품질 보증서 발급대장",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.6",
+  "kw": [
+   "품질보증서",
+   "성적서",
+   "발급",
+   "품질"
+  ],
+  "note": "품질 보증서 발급대장.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/pumjil/qa-cert-issue.xlsx",
+    "size": 9890,
+    "filename": "qa-cert-issue.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
+ },
+ {
+  "id": "qa-claim-response",
+  "name": "고객 클레임 대응 기록지",
+  "cat": "회사·품질관리",
+  "agency": "서식왕 품질관리부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "제조물 책임법",
+  "kw": [
+   "클레임",
+   "대응",
+   "고객",
+   "품질"
+  ],
+  "note": "고객 클레임 대응 기록지.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/pumjil/qa-claim-response.docx",
+    "size": 39195,
+    "filename": "qa-claim-response.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "품질관리부"
  }
 ]
