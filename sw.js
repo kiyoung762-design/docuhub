@@ -1,6 +1,6 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v20'; // v20: 서식 506종 추가(법령 286·자치법규 220) → 1,509종 // v18: 프리미엄·연말 필수 팩 6종 + 도장·싸인
-const SHELL = ['./', './index.html', './app.js', './guides.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
+const CACHE = 'seosikwang-v21'; // v21: 서식 506종 추가(법령 286·자치법규 220) → 1,509종 + 부서별 보기(dept.js)
+const SHELL = ['./', './index.html', './app.js', './guides.js', './dept.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
