@@ -36750,7 +36750,7 @@ window.DOCUHUB_FORMS = [
  "id": "ordin-2137397",
  "name": "소방시설 및 피난ㆍ방화시설 등 위반행위 신고포상금 신청서",
  "cat": "건설·설비·안전",
- "agency": "전남광주통합특별시 소방시",
+ "agency": "전남광주통합특별시",
  "source": "법제처 국가법령정보센터 자치법규 별표·서식",
  "basis": "「전남광주통합특별시 소방시설 및 피난ㆍ방화시설 등 위반행위 신고포상제 운영 조례」",
  "kw": [
@@ -36779,7 +36779,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "ordin",
- "region": "전남광주통합특별시 소방시",
+ "region": "전남광주통합특별시",
  "xlsxTier": "clean",
  "xlsxOk": true
 },
@@ -36787,7 +36787,7 @@ window.DOCUHUB_FORMS = [
  "id": "ordin-2142199",
  "name": "소방시설 완공검사증명서",
  "cat": "건설·설비·안전",
- "agency": "제주특별자치도 소방시",
+ "agency": "제주특별자치도",
  "source": "법제처 국가법령정보센터 자치법규 별표·서식",
  "basis": "「제주특별자치도 소방시설공사업에 관한 조례」 [별지 제16호서식]",
  "kw": [
@@ -36812,7 +36812,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "ordin",
- "region": "제주특별자치도 소방시",
+ "region": "제주특별자치도",
  "xlsxTier": "rough",
  "xlsxOk": true
 },
@@ -37023,7 +37023,7 @@ window.DOCUHUB_FORMS = [
  "id": "ordin-2137409",
  "name": "전통시장 자율소방대 등록 신청서",
  "cat": "건설·설비·안전",
- "agency": "전남광주통합특별시 전통시",
+ "agency": "전남광주통합특별시",
  "source": "법제처 국가법령정보센터 자치법규 별표·서식",
  "basis": "「전남광주통합특별시 전통시장 자율소방대 지원 조례」",
  "kw": [
@@ -37051,7 +37051,7 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "ordin",
- "region": "전남광주통합특별시 전통시",
+ "region": "전남광주통합특별시",
  "xlsxTier": "clean",
  "xlsxOk": true
 },
