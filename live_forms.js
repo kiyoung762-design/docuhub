@@ -1,7 +1,7 @@
 // 서식왕 서식 색인 (자유 양식은 tools/build_forms.py 가 만든 forms/ 파일을 가리킵니다)
 // 마지막 링크 확인: 2026-12-14 KST
 window.DOCUHUB_VERIFIED = "2026-12-14";
-window.DOCUHUB_CATEGORIES = ["전체", "회사·영업", "회사·기획비서", "회사·경리", "프리미엄·연말 필수", "부동산·임대차", "세무·사업자", "법인·등기", "인사·노무", "4대보험", "근로복지·산재", "복지·사회서비스", "보건·의료", "병원·진료", "교육·학교", "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권", "민원·증명", "환경·에너지", "농림·수산·식품", "교통·자동차·물류", "관세·무역", "특허·지식재산", "문화·관광·체육", "금융·은행", "보험금 청구", "회사·인사", "회사·총무", "회사·관리", "민간·회사", "자유 양식"];
+window.DOCUHUB_CATEGORIES = ["전체", "회사·영업", "회사·기획비서", "회사·경리", "프리미엄·연말 필수", "부동산·임대차", "세무·사업자", "법인·등기", "인사·노무", "4대보험", "근로복지·산재", "복지·사회서비스", "보건·의료", "병원·진료", "교육·학교", "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권", "민원·증명", "환경·에너지", "농림·수산·식품", "교통·자동차·물류", "관세·무역", "특허·지식재산", "문화·관광·체육", "금융·은행", "보험금 청구", "회사·인사", "회사·총무", "회사·관리", "회사·건설", "회사·자재생산", "회사·구매", "회사·경영", "회사·품질관리", "회사·개발", "회사·무역", "회사·기업일반", "민간·회사", "자유 양식"];
 window.DOCUHUB_FORMS = [
 {
  "id": "bid-apply",
@@ -63957,5 +63957,9596 @@ window.DOCUHUB_FORMS = [
  "type": "civil",
  "xlsxTier": null,
  "dept": "관리부"
+},
+{
+ "id": "cs-contract-ledger",
+ "name": "공사 계약 관리대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조 — 건설공사 계약",
+ "kw": [
+  "공사계약",
+  "계약대장",
+  "도급",
+  "하자",
+  "현장",
+  "건설"
+ ],
+ "note": "공사 계약 관리대장. 도급금액·기간·보증·하자담보기간.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-contract-ledger.xlsx",
+   "size": 10506,
+   "filename": "cs-contract-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-gantt",
+ "name": "공정표(간트형)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조 — 공사 계약",
+ "kw": [
+  "공정표",
+  "간트",
+  "공정관리",
+  "일정",
+  "건설"
+ ],
+ "note": "공종별 월간 공정표(간트형). 실적 비교 칸 포함.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-gantt.xlsx",
+   "size": 11029,
+   "filename": "cs-gantt.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-daily-report",
+ "name": "현장 일보",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조 — 공사 기록",
+ "kw": [
+  "현장일보",
+  "일보",
+  "기상",
+  "투입인원",
+  "자재",
+  "안전",
+  "건설"
+ ],
+ "note": "현장 일보. 기상·작업조별 인원(대공/보조공)·자재 반입반출·안전사고 유무.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-daily-report.xlsx",
+   "size": 11044,
+   "filename": "cs-daily-report.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-weekly-report",
+ "name": "현장 주보",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조 — 공사 기록",
+ "kw": [
+  "주보",
+  "주간보고",
+  "현장보고",
+  "공정",
+  "건설"
+ ],
+ "note": "현장 주보. 주간 공정·인력·자재·안전·대책.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-weekly-report.xlsx",
+   "size": 9828,
+   "filename": "cs-weekly-report.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-manpower",
+ "name": "일별 인력 투입 대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 제41조 — 근로자 명부",
+ "kw": [
+  "인력투입",
+  "노무비",
+  "일용직",
+  "출역",
+  "퇴직공제",
+  "건설"
+ ],
+ "note": "일별 인력 투입·노무비 대장. 퇴직공제 신고 근거.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-manpower.xlsx",
+   "size": 10880,
+   "filename": "cs-manpower.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-material-inout",
+ "name": "자재 입출고 대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조 — 자재 관리",
+ "kw": [
+  "자재입출고",
+  "반입",
+  "반출",
+  "검수",
+  "자재",
+  "건설"
+ ],
+ "note": "자재 입출고 대장. 반입·반출 구분과 검수자.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-material-inout.xlsx",
+   "size": 10542,
+   "filename": "cs-material-inout.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-material-request",
+ "name": "자재 청구서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조",
+ "kw": [
+  "자재청구",
+  "자재요청",
+  "구매",
+  "현장",
+  "건설"
+ ],
+ "note": "현장 자재 청구서. 규격·필요일·납품 장소.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-material-request.xlsx",
+   "size": 9888,
+   "filename": "cs-material-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-equipment",
+ "name": "장비 투입 대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설기계관리법 — 건설기계 등록·검사",
+ "kw": [
+  "장비",
+  "건설기계",
+  "임대",
+  "가동",
+  "건설"
+ ],
+ "note": "장비 투입·임대료 대장. 가동·대기 구분.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-equipment.xlsx",
+   "size": 10287,
+   "filename": "cs-equipment.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-progress-claim",
+ "name": "기성금 청구 내역서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제34조 — 공사대금 지급",
+ "kw": [
+  "기성",
+  "기성금",
+  "청구",
+  "선급금",
+  "하도급공제",
+  "건설"
+ ],
+ "note": "기성금 청구 내역서. 도급금액−선급금−전회차 누계−당회차−하도급 공제 흐름.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-progress-claim.xlsx",
+   "size": 10109,
+   "filename": "cs-progress-claim.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-progress-basis",
+ "name": "기성 산출 근거표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제34조 — 공사대금",
+ "kw": [
+  "기성산출",
+  "물량",
+  "기성",
+  "공종",
+  "건설"
+ ],
+ "note": "공종별 계약·기시공 물량 대조표. 기성액 산출 근거.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-progress-basis.xlsx",
+   "size": 10889,
+   "filename": "cs-progress-basis.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-subcontract-pay",
+ "name": "하도급 대금 지급 관리대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "하도급법 제13조 — 목적물 수령 후 60일 이내 지급",
+ "kw": [
+  "하도급",
+  "대금지급",
+  "60일",
+  "지연이자",
+  "건설"
+ ],
+ "note": "하도급 대금 지급 관리대장. 수령일 기준 60일 기한 관리.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-subcontract-pay.xlsx",
+   "size": 10933,
+   "filename": "cs-subcontract-pay.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-subcontract-report",
+ "name": "하도급 계약 체결 보고서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제31조 — 하도급 통보",
+ "kw": [
+  "하도급계약",
+  "통보",
+  "보고",
+  "건설"
+ ],
+ "note": "하도급 계약 체결 보고서. 발주자 통보 근거.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-subcontract-report.xlsx",
+   "size": 9342,
+   "filename": "cs-subcontract-report.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-safety-check",
+ "name": "현장 안전점검 체크리스트",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제5조 — 안전 조치",
+ "kw": [
+  "안전점검",
+  "추락",
+  "체크리스트",
+  "현장",
+  "건설"
+ ],
+ "note": "현장 안전점검 체크리스트. 추락·낙하·감전·붕괴 항목.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-safety-check.xlsx",
+   "size": 10411,
+   "filename": "cs-safety-check.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-tbm",
+ "name": "TBM 활동일지(작업 전 안전점검)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제29조 — 안전보건교육",
+ "kw": [
+  "TBM",
+  "작업전점검",
+  "안전교육",
+  "현장",
+  "건설"
+ ],
+ "note": "TBM 활동일지. 당일 위험 요인·전달 사항·참석자 서명.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-tbm.xlsx",
+   "size": 10071,
+   "filename": "cs-tbm.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-worker-roster",
+ "name": "현장 근로자 명부",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 제41조 — 근로자 명부",
+ "kw": [
+  "근로자명부",
+  "현장인력",
+  "퇴직공제",
+  "출역",
+  "건설"
+ ],
+ "note": "현장 근로자 명부. 입·퇴장일과 안전교육 이수.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-worker-roster.xlsx",
+   "size": 10601,
+   "filename": "cs-worker-roster.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-work-permit",
+ "name": "작업허가서(화기·고소·밀폐)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제38조 — 위험작업",
+ "kw": [
+  "작업허가",
+  "화기",
+  "고소",
+  "밀폐공간",
+  "안전",
+  "건설"
+ ],
+ "note": "위험작업 허가서. 안전조치 확인과 감시자 지정.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-work-permit.xlsx",
+   "size": 9164,
+   "filename": "cs-work-permit.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-risk-assess",
+ "name": "공종별 위험성 평가표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제36조 — 위험성 평가",
+ "kw": [
+  "위험성평가",
+  "위험도",
+  "안전",
+  "공종",
+  "건설"
+ ],
+ "note": "공종별 위험성 평가표. 빈도·강도·위험도와 감소 대책.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-risk-assess.xlsx",
+   "size": 10183,
+   "filename": "cs-risk-assess.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-accident",
+ "name": "현장 사고 보고서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제54조 — 중대재해 보고",
+ "kw": [
+  "사고보고",
+  "재해",
+  "현장",
+  "중대재해",
+  "건설"
+ ],
+ "note": "현장 사고 보고서. 경위·피해·신고·재발 방지.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/geonseol/cs-accident.docx",
+   "size": 39364,
+   "filename": "cs-accident.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-completion-checklist",
+ "name": "준공 서류 체크리스트",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제35조 — 준공",
+ "kw": [
+  "준공",
+  "준공서류",
+  "체크리스트",
+  "검사",
+  "건설"
+ ],
+ "note": "준공 서류 체크리스트. 준공도면·성적서·보증증권·폐기물 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-completion-checklist.xlsx",
+   "size": 10622,
+   "filename": "cs-completion-checklist.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-completion-inspect",
+ "name": "준공 전 검사 예정표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제35조 — 준공검사",
+ "kw": [
+  "준공검사",
+  "검사",
+  "일정",
+  "보완",
+  "건설"
+ ],
+ "note": "준공 전 검사 예정표. 지적사항과 보완 계획.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-completion-inspect.xlsx",
+   "size": 9635,
+   "filename": "cs-completion-inspect.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-defect-request",
+ "name": "하자 접수·보수 요청서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제28조 — 하자담보책임",
+ "kw": [
+  "하자",
+  "하자보수",
+  "보수요청",
+  "AS",
+  "건설"
+ ],
+ "note": "하자보수 요청서. 하자 내용·사진·보수 일정.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-defect-request.xlsx",
+   "size": 9170,
+   "filename": "cs-defect-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-defect-history",
+ "name": "하자보수 이력표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제28조 — 하자담보책임",
+ "kw": [
+  "하자이력",
+  "보수",
+  "이력",
+  "하자",
+  "건설"
+ ],
+ "note": "하자보수 이력표. 반복 하자와 비용 관리.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-defect-history.xlsx",
+   "size": 10211,
+   "filename": "cs-defect-history.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-warranty",
+ "name": "하자담보책임기간 확인표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제28조",
+ "kw": [
+  "하자담보",
+  "담보기간",
+  "보증",
+  "준공",
+  "건설"
+ ],
+ "note": "시설물·공종별 하자담보책임기간(1~10년) 확인표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-warranty.xlsx",
+   "size": 10258,
+   "filename": "cs-warranty.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-design-change",
+ "name": "설계 변경 내역서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조 — 계약 변경",
+ "kw": [
+  "설계변경",
+  "변경내역",
+  "증감",
+  "공기",
+  "건설"
+ ],
+ "note": "설계 변경 내역서. 증감액과 공기 영향.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-design-change.xlsx",
+   "size": 9778,
+   "filename": "cs-design-change.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-change-order",
+ "name": "변경 계약 요청서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가계약법 제19조",
+ "kw": [
+  "계약변경",
+  "물가변동",
+  "공기연장",
+  "건설"
+ ],
+ "note": "변경 계약 요청서. 근거·금액·기간.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/geonseol/cs-change-order.docx",
+   "size": 39222,
+   "filename": "cs-change-order.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-estimate",
+ "name": "견적 내역서(공종별)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조",
+ "kw": [
+  "견적",
+  "내역서",
+  "물량",
+  "단가",
+  "공종",
+  "건설"
+ ],
+ "note": "공종별 견적 내역서. 물량·단가·노무비 구성.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-estimate.xlsx",
+   "size": 10970,
+   "filename": "cs-estimate.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-cost-total",
+ "name": "총괄 원가표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조 — 손금",
+ "kw": [
+  "원가",
+  "총괄원가",
+  "손익",
+  "실행예산",
+  "건설"
+ ],
+ "note": "총괄 원가표. 비목별 실행예산·실적·손익.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-cost-total.xlsx",
+   "size": 9924,
+   "filename": "cs-cost-total.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-site-layout",
+ "name": "현장 배치·안전시설 계획",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건기준에 관한 규칙 — 통로·안전시설",
+ "kw": [
+  "현장배치",
+  "가설",
+  "안전시설",
+  "동선",
+  "건설"
+ ],
+ "note": "현장 배치·안전시설 계획서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/geonseol/cs-site-layout.docx",
+   "size": 39328,
+   "filename": "cs-site-layout.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-attendance",
+ "name": "현장 출퇴근 대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 제48조 — 근로시간 기록",
+ "kw": [
+  "출퇴근",
+  "출역",
+  "근로시간",
+  "현장",
+  "건설"
+ ],
+ "note": "현장 출퇴근·작업시간 대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-attendance.xlsx",
+   "size": 10501,
+   "filename": "cs-attendance.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-supervisor-log",
+ "name": "감독일지(발주처·감리 대응)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설기술진흥법 제39조 — 감리",
+ "kw": [
+  "감독일지",
+  "감리",
+  "지시",
+  "현장",
+  "건설"
+ ],
+ "note": "감독일지. 발주처·감리 지시와 조치 기록.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-supervisor-log.xlsx",
+   "size": 9918,
+   "filename": "cs-supervisor-log.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-inspection-request",
+ "name": "검사 요청서(중간·은폐)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설기술진흥법 — 품질시험·검사",
+ "kw": [
+  "검사요청",
+  "은폐",
+  "중간검사",
+  "품질",
+  "건설"
+ ],
+ "note": "중간·은폐 공정 검사 요청서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-inspection-request.xlsx",
+   "size": 9472,
+   "filename": "cs-inspection-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-asbuilt",
+ "name": "준공도면 관리대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설기술진흥법 제66조 — 준공도서",
+ "kw": [
+  "준공도면",
+  "asbuilt",
+  "도면",
+  "준공",
+  "건설"
+ ],
+ "note": "준공도면 작성·제출 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-asbuilt.xlsx",
+   "size": 10017,
+   "filename": "cs-asbuilt.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-payment-request",
+ "name": "공사비 지급 청구서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제34조 — 대금 지급",
+ "kw": [
+  "공사비",
+  "청구",
+  "기성",
+  "세금계산서",
+  "건설"
+ ],
+ "note": "공사비 지급 청구서. 공제 내역과 실지급액.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-payment-request.xlsx",
+   "size": 9583,
+   "filename": "cs-payment-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-advance",
+ "name": "선급금·보증 관리표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가계약법 — 선급금",
+ "kw": [
+  "선급금",
+  "보증",
+  "이행보증",
+  "하자보증",
+  "건설"
+ ],
+ "note": "선급금·각종 보증 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-advance.xlsx",
+   "size": 9582,
+   "filename": "cs-advance.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-insurance",
+ "name": "보증보험·산재 관리표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업재해보상보험법 — 가입",
+ "kw": [
+  "보증보험",
+  "산재",
+  "퇴직공제",
+  "보험",
+  "건설"
+ ],
+ "note": "보증보험·산재·퇴직공제 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-insurance.xlsx",
+   "size": 9641,
+   "filename": "cs-insurance.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-permit",
+ "name": "인허가·신고 관리표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건축법 — 착공신고·사용승인",
+ "kw": [
+  "인허가",
+  "착공신고",
+  "사용승인",
+  "신고",
+  "건설"
+ ],
+ "note": "인허가·신고 일정 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-permit.xlsx",
+   "size": 9922,
+   "filename": "cs-permit.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-complaint",
+ "name": "현장 민원 접수·처리 대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "소음·진동관리법",
+ "kw": [
+  "민원",
+  "소음",
+  "분진",
+  "현장",
+  "건설"
+ ],
+ "note": "현장 민원 접수·처리 대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-complaint.xlsx",
+   "size": 9912,
+   "filename": "cs-complaint.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-waste",
+ "name": "건설폐기물 처리 대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "폐기물관리법 제17조 — 배출자 신고",
+ "kw": [
+  "건설폐기물",
+  "폐기물",
+  "처리",
+  "준공",
+  "건설"
+ ],
+ "note": "건설폐기물 배출·처리 대장. 처리 확인서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-waste.xlsx",
+   "size": 10357,
+   "filename": "cs-waste.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-quality",
+ "name": "검사·시험 성적서 대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설기술진흥법 제55조 — 품질시험",
+ "kw": [
+  "시험성적서",
+  "품질",
+  "검사",
+  "준공",
+  "건설"
+ ],
+ "note": "검사·시험 성적서 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-quality.xlsx",
+   "size": 10456,
+   "filename": "cs-quality.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-material-approval",
+ "name": "자재 승인 요청서(시료)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설기술진흥법 — 품질관리",
+ "kw": [
+  "자재승인",
+  "시료",
+  "승인요청",
+  "품질",
+  "건설"
+ ],
+ "note": "자재 승인 요청서. 시료·성적서 첨부.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-material-approval.xlsx",
+   "size": 9404,
+   "filename": "cs-material-approval.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-submittal",
+ "name": "시공 제출물 관리표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설기술진흥법 — 시공 관리",
+ "kw": [
+  "제출물",
+  "시공계획서",
+  "승인",
+  "건설"
+ ],
+ "note": "시공 제출물 관리표. 승인 상태 추적.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-submittal.xlsx",
+   "size": 9802,
+   "filename": "cs-submittal.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-site-meeting",
+ "name": "현장 회의록",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조 — 공사 수행",
+ "kw": [
+  "현장회의",
+  "회의록",
+  "감리",
+  "발주처",
+  "건설"
+ ],
+ "note": "현장 회의록. 결정·조치·담당.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/geonseol/cs-site-meeting.docx",
+   "size": 39326,
+   "filename": "cs-site-meeting.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-work-order",
+ "name": "현장 작업 지시서(작업조)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제5조",
+ "kw": [
+  "작업지시",
+  "지시서",
+  "현장",
+  "건설"
+ ],
+ "note": "작업 지시서. 범위·수량·기한·안전 주의.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-work-order.xlsx",
+   "size": 9552,
+   "filename": "cs-work-order.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-delay",
+ "name": "공기 지연 사유 보고서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가계약법 — 공기 연장",
+ "kw": [
+  "공기지연",
+  "지연",
+  "만회",
+  "공기연장",
+  "건설"
+ ],
+ "note": "공기 지연 사유 보고서. 원인과 만회 계획.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/geonseol/cs-delay.docx",
+   "size": 39155,
+   "filename": "cs-delay.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-extension",
+ "name": "공기 연장 요청서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가계약법 시행령 제73조 — 공기 연장",
+ "kw": [
+  "공기연장",
+  "연장요청",
+  "공기",
+  "건설"
+ ],
+ "note": "공기 연장 요청서. 사유·기간 산정 근거.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/geonseol/cs-extension.docx",
+   "size": 39185,
+   "filename": "cs-extension.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-closeout",
+ "name": "준공 정산서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제34조 — 대금 지급",
+ "kw": [
+  "준공정산",
+  "정산",
+  "잔금",
+  "준공",
+  "건설"
+ ],
+ "note": "준공 정산서. 최종 계약금액·기지급·잔금.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-closeout.xlsx",
+   "size": 9520,
+   "filename": "cs-closeout.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-handover",
+ "name": "준공 인수인계서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제35조 — 준공",
+ "kw": [
+  "인수인계",
+  "준공",
+  "인계",
+  "건설"
+ ],
+ "note": "준공 인수인계서. 열쇠·도면·매뉴얼 목록.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-handover.xlsx",
+   "size": 9472,
+   "filename": "cs-handover.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-photo",
+ "name": "현장 사진 대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설기술진흥법 — 공사 기록",
+ "kw": [
+  "현장사진",
+  "사진대장",
+  "공정",
+  "기록",
+  "건설"
+ ],
+ "note": "현장 사진 대장. 촬영 위치·공종·일자.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-photo.xlsx",
+   "size": 10040,
+   "filename": "cs-photo.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-weather",
+ "name": "기상 기록부",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가계약법 — 공기 산정",
+ "kw": [
+  "기상",
+  "강수",
+  "공기산정",
+  "날씨",
+  "건설"
+ ],
+ "note": "일별 기상 기록부. 강수량과 작업 불가 판단.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-weather.xlsx",
+   "size": 10879,
+   "filename": "cs-weather.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-daily-cost",
+ "name": "일일 원가 기록표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조 — 손금",
+ "kw": [
+  "원가",
+  "일일원가",
+  "노무비",
+  "실행예산",
+  "건설"
+ ],
+ "note": "일일 원가 기록표. 노무·자재·장비 누계.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-daily-cost.xlsx",
+   "size": 9729,
+   "filename": "cs-daily-cost.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "jp-plan-month",
+ "name": "생산계획 수립표(월)",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 생산관리",
+ "kw": [
+  "생산계획",
+  "월간계획",
+  "생산",
+  "MPS",
+  "자재생산"
+ ],
+ "note": "월 생산계획 수립표. 수요·재고·능력 반영.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-plan-month.xlsx",
+   "size": 10775,
+   "filename": "jp-plan-month.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-plan-week",
+ "name": "주간 생산계획표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 생산관리",
+ "kw": [
+  "주간계획",
+  "생산일정",
+  "라인",
+  "생산",
+  "자재생산"
+ ],
+ "note": "주간 생산계획표. 라인별 일일 생산량 배분.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-plan-week.xlsx",
+   "size": 10308,
+   "filename": "jp-plan-week.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-capacity-plan",
+ "name": "라인별 생산능력표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 생산관리",
+ "kw": [
+  "생산능력",
+  "라인",
+  "표준시간",
+  "부하",
+  "자재생산"
+ ],
+ "note": "라인별 생산능력표. 표준시간·가용시간·부하.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-capacity-plan.xlsx",
+   "size": 9731,
+   "filename": "jp-capacity-plan.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-order-review",
+ "name": "발주서 검토서",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제563조 — 매매",
+ "kw": [
+  "발주검토",
+  "수주검토",
+  "납기",
+  "단가",
+  "자재생산"
+ ],
+ "note": "발주서 검토서. 사양·납기·단가·수주 판단.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-order-review.xlsx",
+   "size": 9682,
+   "filename": "jp-order-review.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-po-ledger",
+ "name": "발주 관리대장(납기·단가·검수)",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제568조 — 대금 지급",
+ "kw": [
+  "발주대장",
+  "발주관리",
+  "납기",
+  "검수",
+  "자재생산"
+ ],
+ "note": "발주 관리대장. 납기·단가·검수 상태.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-po-ledger.xlsx",
+   "size": 10843,
+   "filename": "jp-po-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-bom",
+ "name": "BOM 자재소요량 전개표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 생산관리",
+ "kw": [
+  "BOM",
+  "자재소요량",
+  "전개",
+  "생산",
+  "자재생산"
+ ],
+ "note": "BOM 자재소요량 전개표. 손실률 반영.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-bom.xlsx",
+   "size": 10433,
+   "filename": "jp-bom.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-material-plan",
+ "name": "자재 소요 계획표(MRP)",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 생산관리",
+ "kw": [
+  "MRP",
+  "자재계획",
+  "발주시점",
+  "리드타임",
+  "자재생산"
+ ],
+ "note": "자재 소요 계획표. 소요량·재고·리드타임 역산.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-material-plan.xlsx",
+   "size": 10482,
+   "filename": "jp-material-plan.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-material-inout",
+ "name": "자재 입출고 대장(LOT)",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "식품위생법 — 이력추적(해당 시)",
+ "kw": [
+  "자재입출고",
+  "LOT",
+  "이력추적",
+  "재고",
+  "자재생산"
+ ],
+ "note": "자재 입출고 대장(LOT). 입고·출고·잔량 추적.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-material-inout.xlsx",
+   "size": 10929,
+   "filename": "jp-material-inout.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-stocktake",
+ "name": "재고 실사표(장부·실사 차이)",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제23조 — 재고자산",
+ "kw": [
+  "재고실사",
+  "실사",
+  "재고",
+  "차이",
+  "자재생산"
+ ],
+ "note": "재고 실사표. 장부·실물 차이와 원인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-stocktake.xlsx",
+   "size": 10892,
+   "filename": "jp-stocktake.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-defect",
+ "name": "불량 발생 보고서(공정·LOT)",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "제조물 책임법",
+ "kw": [
+  "불량",
+  "불량보고",
+  "4M",
+  "품질",
+  "자재생산"
+ ],
+ "note": "불량 발생 보고서. 현상·수량·원인·대책.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/jaje/jp-defect.docx",
+   "size": 39278,
+   "filename": "jp-defect.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-defect-rate",
+ "name": "불량률(PPM) 관리표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 — 성과 측정",
+ "kw": [
+  "불량률",
+  "PPM",
+  "품질",
+  "관리",
+  "자재생산"
+ ],
+ "note": "불량률(PPM) 관리표. 라인·품목별 추이.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-defect-rate.xlsx",
+   "size": 10170,
+   "filename": "jp-defect-rate.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-process-daily",
+ "name": "공정별 실적 일보",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 생산관리",
+ "kw": [
+  "공정실적",
+  "일보",
+  "생산",
+  "달성률",
+  "자재생산"
+ ],
+ "note": "공정별 실적 일보. 계획·실적·불량·달성률.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-process-daily.xlsx",
+   "size": 10459,
+   "filename": "jp-process-daily.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-production-diary",
+ "name": "생산 일지",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 생산관리",
+ "kw": [
+  "생산일지",
+  "일지",
+  "현장",
+  "생산",
+  "자재생산"
+ ],
+ "note": "생산 일지. 생산 현황·특이사항·지시.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-production-diary.xlsx",
+   "size": 9612,
+   "filename": "jp-production-diary.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-work-standard",
+ "name": "작업 표준서",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제5조",
+ "kw": [
+  "작업표준",
+  "표준서",
+  "공정",
+  "품질",
+  "자재생산"
+ ],
+ "note": "작업 표준서. 순서·기준값·주의사항.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/jaje/jp-work-standard.docx",
+   "size": 39715,
+   "filename": "jp-work-standard.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-pm-plan",
+ "name": "예방보전 계획표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 — 설비 안전",
+ "kw": [
+  "예방보전",
+  "설비",
+  "보전",
+  "점검",
+  "자재생산"
+ ],
+ "note": "예방보전 계획표. 설비별 주기와 월별 일정.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-pm-plan.xlsx",
+   "size": 10193,
+   "filename": "jp-pm-plan.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-equipment-history",
+ "name": "설비 보전 이력표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "설비관리 — 이력 관리",
+ "kw": [
+  "설비이력",
+  "보전",
+  "고장",
+  "수리",
+  "자재생산"
+ ],
+ "note": "설비 보전 이력표. 고장·수리·부품 교체.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-equipment-history.xlsx",
+   "size": 10328,
+   "filename": "jp-equipment-history.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-equipment-check",
+ "name": "설비 일상 점검표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제5조",
+ "kw": [
+  "설비점검",
+  "일상점검",
+  "안전",
+  "설비",
+  "자재생산"
+ ],
+ "note": "설비 일상 점검표. 안전장치·윤활·이상음.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-equipment-check.xlsx",
+   "size": 9119,
+   "filename": "jp-equipment-check.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-inspect-standard",
+ "name": "검사 기준서",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 — 검사 기준",
+ "kw": [
+  "검사기준",
+  "기준서",
+  "품질",
+  "규격",
+  "자재생산"
+ ],
+ "note": "검사 기준서. 항목·공차·샘플링.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-inspect-standard.xlsx",
+   "size": 9981,
+   "filename": "jp-inspect-standard.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-incoming",
+ "name": "수입검사 성적서",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 — 수입검사",
+ "kw": [
+  "수입검사",
+  "입고검사",
+  "성적서",
+  "품질",
+  "자재생산"
+ ],
+ "note": "수입검사 성적서. 샘플·판정·처리.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-incoming.xlsx",
+   "size": 9677,
+   "filename": "jp-incoming.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-process-inspect",
+ "name": "공정검사 성적서",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 — 공정검사",
+ "kw": [
+  "공정검사",
+  "성적서",
+  "품질",
+  "공정",
+  "자재생산"
+ ],
+ "note": "공정검사 성적서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-process-inspect.xlsx",
+   "size": 9511,
+   "filename": "jp-process-inspect.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-outgoing",
+ "name": "출하검사 성적서(최종)",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 — 출하검사",
+ "kw": [
+  "출하검사",
+  "성적서",
+  "최종검사",
+  "품질",
+  "자재생산"
+ ],
+ "note": "출하검사 성적서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-outgoing.xlsx",
+   "size": 9645,
+   "filename": "jp-outgoing.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-shipping-order",
+ "name": "포장·출하 지시서",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제568조 — 납품",
+ "kw": [
+  "포장",
+  "출하",
+  "지시서",
+  "납기",
+  "자재생산"
+ ],
+ "note": "포장·출하 지시서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-shipping-order.xlsx",
+   "size": 9337,
+   "filename": "jp-shipping-order.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-ship-ledger",
+ "name": "출하 대장",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제568조 — 납품",
+ "kw": [
+  "출하",
+  "출하대장",
+  "납품",
+  "운송",
+  "자재생산"
+ ],
+ "note": "출하 대장. 차량·운송장·도착 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-ship-ledger.xlsx",
+   "size": 10278,
+   "filename": "jp-ship-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-subprocess",
+ "name": "외주 가공 관리대장",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "하도급법 제3조의2 — 서면 계약",
+ "kw": [
+  "외주",
+  "가공",
+  "하도급",
+  "관리대장",
+  "자재생산"
+ ],
+ "note": "외주 가공 관리대장. 발주·검수·대금.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-subprocess.xlsx",
+   "size": 10290,
+   "filename": "jp-subprocess.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-subprocess-inspect",
+ "name": "외주 검수 결과서",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "하도급법 — 검사 기준",
+ "kw": [
+  "외주검수",
+  "검수",
+  "외주",
+  "품질",
+  "자재생산"
+ ],
+ "note": "외주 검수 결과서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-subprocess-inspect.xlsx",
+   "size": 9407,
+   "filename": "jp-subprocess-inspect.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-downtime",
+ "name": "설비 정지 기록표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "설비관리 — 가동률",
+ "kw": [
+  "정지",
+  "다운타임",
+  "가동률",
+  "설비",
+  "자재생산"
+ ],
+ "note": "설비 정지 기록표. 사유별 시간.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-downtime.xlsx",
+   "size": 10383,
+   "filename": "jp-downtime.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-yield",
+ "name": "수율 관리표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 — 성과 측정",
+ "kw": [
+  "수율",
+  "yield",
+  "품질",
+  "공정",
+  "자재생산"
+ ],
+ "note": "공정별 수율 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-yield.xlsx",
+   "size": 9728,
+   "filename": "jp-yield.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-manhour",
+ "name": "공수 관리표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 원가관리",
+ "kw": [
+  "공수",
+  "인시",
+  "표준공수",
+  "원가",
+  "자재생산"
+ ],
+ "note": "공수 관리표. 표준 대비 실적.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-manhour.xlsx",
+   "size": 10010,
+   "filename": "jp-manhour.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-cost",
+ "name": "제조원가 계산표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조 — 손금",
+ "kw": [
+  "제조원가",
+  "원가",
+  "재료비",
+  "노무비",
+  "자재생산"
+ ],
+ "note": "제조원가 계산표. 재료·노무·경비와 단위원가.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-cost.xlsx",
+   "size": 9700,
+   "filename": "jp-cost.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-material-cost",
+ "name": "자재 단가·소요 원가표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조",
+ "kw": [
+  "자재비",
+  "단가",
+  "원가",
+  "소요량",
+  "자재생산"
+ ],
+ "note": "자재 단가·소요 원가표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-material-cost.xlsx",
+   "size": 10202,
+   "filename": "jp-material-cost.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-scrap",
+ "name": "재고 폐기·손실 처리표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 — 재고 손실",
+ "kw": [
+  "폐기",
+  "손실",
+  "재고",
+  "처리",
+  "자재생산"
+ ],
+ "note": "재고 폐기·손실 처리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-scrap.xlsx",
+   "size": 9967,
+   "filename": "jp-scrap.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-tool",
+ "name": "금형·치공구 관리대장",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "설비관리 — 치공구",
+ "kw": [
+  "금형",
+  "치공구",
+  "공구",
+  "관리",
+  "자재생산"
+ ],
+ "note": "금형·치공구 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-tool.xlsx",
+   "size": 9667,
+   "filename": "jp-tool.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-calibration",
+ "name": "계측기 교정 관리대장",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "계량에 관한 법률 — 검정",
+ "kw": [
+  "계측기",
+  "교정",
+  "검교정",
+  "ISO",
+  "자재생산"
+ ],
+ "note": "계측기 교정 관리대장. 주기·성적서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-calibration.xlsx",
+   "size": 9956,
+   "filename": "jp-calibration.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-change",
+ "name": "공정 변경 요청서",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 — 변경 관리",
+ "kw": [
+  "공정변경",
+  "변경요청",
+  "ECR",
+  "품질",
+  "자재생산"
+ ],
+ "note": "공정 변경 요청서. 영향 검토·시험.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-change.xlsx",
+   "size": 9237,
+   "filename": "jp-change.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-trial",
+ "name": "시생산 결과 보고서",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 — 설계·개발 검증",
+ "kw": [
+  "시생산",
+  "양산",
+  "검증",
+  "품질",
+  "자재생산"
+ ],
+ "note": "시생산 결과 보고서. 양산 판단.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/jaje/jp-trial.docx",
+   "size": 39360,
+   "filename": "jp-trial.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-line-balance",
+ "name": "라인 편성표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "생산관리 — 라인 밸런싱",
+ "kw": [
+  "라인편성",
+  "밸런싱",
+  "병목",
+  "생산",
+  "자재생산"
+ ],
+ "note": "라인 편성표. 공정별 시간·인원·병목.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-line-balance.xlsx",
+   "size": 9771,
+   "filename": "jp-line-balance.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-5s",
+ "name": "5S 현장 점검표(라인)",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제5조",
+ "kw": [
+  "5S",
+  "정리정돈",
+  "현장",
+  "안전",
+  "자재생산"
+ ],
+ "note": "5S 점검표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-5s.xlsx",
+   "size": 9398,
+   "filename": "jp-5s.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-safety",
+ "name": "제조 안전 점검표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제5조",
+ "kw": [
+  "안전점검",
+  "제조",
+  "보호구",
+  "화학물질",
+  "자재생산"
+ ],
+ "note": "제조 안전 점검표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-safety.xlsx",
+   "size": 9895,
+   "filename": "jp-safety.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-shift",
+ "name": "교대 인수인계서",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제5조",
+ "kw": [
+  "교대",
+  "인수인계",
+  "근무조",
+  "생산",
+  "자재생산"
+ ],
+ "note": "교대 인수인계서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-shift.xlsx",
+   "size": 9389,
+   "filename": "jp-shift.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-meeting",
+ "name": "생산 회의록",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 생산관리",
+ "kw": [
+  "생산회의",
+  "회의록",
+  "생산",
+  "관리",
+  "자재생산"
+ ],
+ "note": "생산 회의록. 실적·문제·대책.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/jaje/jp-meeting.docx",
+   "size": 39217,
+   "filename": "jp-meeting.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-kpi",
+ "name": "생산 KPI 관리표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 — 성과 측정",
+ "kw": [
+  "KPI",
+  "생산성",
+  "품질",
+  "납기",
+  "자재생산"
+ ],
+ "note": "생산 KPI 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-kpi.xlsx",
+   "size": 9408,
+   "filename": "jp-kpi.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-improve",
+ "name": "개선 제안서",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 개선활동",
+ "kw": [
+  "개선제안",
+  "제안",
+  "현장개선",
+  "생산",
+  "자재생산"
+ ],
+ "note": "개선 제안서. 기대효과 수치화.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/jaje/jp-improve.docx",
+   "size": 39039,
+   "filename": "jp-improve.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-receiving",
+ "name": "자재 입고 검수 대장",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제580조 — 하자",
+ "kw": [
+  "입고",
+  "검수",
+  "자재",
+  "대장",
+  "자재생산"
+ ],
+ "note": "자재 입고 검수 대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-receiving.xlsx",
+   "size": 10180,
+   "filename": "jp-receiving.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-rework",
+ "name": "재작업·반품 관리대장",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 — 부적합 제품 관리",
+ "kw": [
+  "재작업",
+  "반품",
+  "부적합",
+  "품질",
+  "자재생산"
+ ],
+ "note": "재작업·반품 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-rework.xlsx",
+   "size": 10121,
+   "filename": "jp-rework.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-monthly",
+ "name": "생산 실적 월보",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 생산관리",
+ "kw": [
+  "월보",
+  "생산실적",
+  "보고",
+  "생산",
+  "자재생산"
+ ],
+ "note": "생산 실적 월보.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-monthly.xlsx",
+   "size": 9395,
+   "filename": "jp-monthly.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-material-request",
+ "name": "자재 청구서(생산)",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "생산관리 — 자재 청구",
+ "kw": [
+  "자재청구",
+  "불출",
+  "생산",
+  "자재",
+  "자재생산"
+ ],
+ "note": "생산 자재 청구서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-material-request.xlsx",
+   "size": 9710,
+   "filename": "jp-material-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-inventory",
+ "name": "재고 현황표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제23조 — 재고자산",
+ "kw": [
+  "재고현황",
+  "재고",
+  "회전율",
+  "자재생산"
+ ],
+ "note": "재고 현황표. 장기 재고 표시.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-inventory.xlsx",
+   "size": 10516,
+   "filename": "jp-inventory.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-lot-trace",
+ "name": "LOT 추적표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "식품위생법 — 이력추적(해당 시)",
+ "kw": [
+  "LOT추적",
+  "이력추적",
+  "추적성",
+  "품질",
+  "자재생산"
+ ],
+ "note": "LOT 추적표. 완제품↔자재·출하처.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-lot-trace.xlsx",
+   "size": 10061,
+   "filename": "jp-lot-trace.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "jp-oee",
+ "name": "설비종합효율(OEE) 관리표",
+ "cat": "회사·자재생산",
+ "agency": "서식왕 자재생산부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "설비관리 — OEE",
+ "kw": [
+  "OEE",
+  "설비효율",
+  "가동률",
+  "생산성",
+  "자재생산"
+ ],
+ "note": "설비종합효율(OEE) 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/jaje/jp-oee.xlsx",
+   "size": 9616,
+   "filename": "jp-oee.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "자재생산부"
+},
+{
+ "id": "pu-request",
+ "name": "구매 품의·요청서(예산 코드)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조 — 손금",
+ "kw": [
+  "구매요청",
+  "품의",
+  "구매",
+  "예산",
+  "자재"
+ ],
+ "note": "구매 품의·요청서. 예산 코드·규격서 첨부.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-request.xlsx",
+   "size": 10371,
+   "filename": "pu-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-rfq",
+ "name": "견적 의뢰서(규격·조건 통보)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조 — 계약 조건",
+ "kw": [
+  "견적의뢰",
+  "견적요청",
+  "RFQ",
+  "구매",
+  "견적"
+ ],
+ "note": "견적 의뢰서. 규격·납기·결제조건·회신기한.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-rfq.xlsx",
+   "size": 9500,
+   "filename": "pu-rfq.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-quote-compare",
+ "name": "구매 견적 비교표(3사 이상)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "견적비교",
+  "구매",
+  "선정",
+  "단가",
+  "업체"
+ ],
+ "note": "구매 견적 비교표. 3사 이상·총비용 비교.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-quote-compare.xlsx",
+   "size": 9677,
+   "filename": "pu-quote-compare.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-order",
+ "name": "발주서(구매)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제563조 — 매매",
+ "kw": [
+  "발주서",
+  "발주",
+  "구매",
+  "납품",
+  "계약"
+ ],
+ "note": "구매 발주서. 규격·검수 기준 포함.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-order.xlsx",
+   "size": 10037,
+   "filename": "pu-order.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-order-track",
+ "name": "구매 발주 추적표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제568조 — 대금 지급",
+ "kw": [
+  "발주추적",
+  "납기",
+  "입고",
+  "구매",
+  "관리"
+ ],
+ "note": "구매 발주 추적표. 납기·검수·지급 상태.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-order-track.xlsx",
+   "size": 10596,
+   "filename": "pu-order-track.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-inspection",
+ "name": "납품 검수서(구매)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제580조 — 하자담보",
+ "kw": [
+  "검수",
+  "납품검수",
+  "구매",
+  "품질",
+  "입고"
+ ],
+ "note": "납품 검수서. 수량·규격·판정.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-inspection.xlsx",
+   "size": 9743,
+   "filename": "pu-inspection.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-price-contract",
+ "name": "단가 계약 관리대장",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "단가계약",
+  "단가",
+  "구매",
+  "계약",
+  "관리"
+ ],
+ "note": "단가 계약 관리대장. 계약단가 vs 실구매단가.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-price-contract.xlsx",
+   "size": 10610,
+   "filename": "pu-price-contract.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-cost-structure",
+ "name": "원가 구성 분석표(재료·가공·관리·이윤)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "원가분석",
+  "단가",
+  "재료비",
+  "이윤",
+  "구매"
+ ],
+ "note": "원가 구성 분석표. 재료·가공·관리·이윤.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-cost-structure.xlsx",
+   "size": 9820,
+   "filename": "pu-cost-structure.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-supplier-register",
+ "name": "협력업체 신규 등록 평가서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "협력업체",
+  "신규등록",
+  "평가",
+  "구매",
+  "공급사"
+ ],
+ "note": "협력업체 신규 등록 평가서. 재무·품질·납기.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-supplier-register.xlsx",
+   "size": 9950,
+   "filename": "pu-supplier-register.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-supplier-performance",
+ "name": "업체별 구매 실적 분석표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "구매실적",
+  "업체",
+  "분석",
+  "비중",
+  "구매"
+ ],
+ "note": "업체별 구매 실적 분석표. 비중·단가 추이.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-supplier-performance.xlsx",
+   "size": 10195,
+   "filename": "pu-supplier-performance.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-budget",
+ "name": "구매 예산 관리표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조",
+ "kw": [
+  "구매예산",
+  "예산",
+  "집행",
+  "구매",
+  "관리"
+ ],
+ "note": "구매 예산 관리표. 품목군별 집행률.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-budget.xlsx",
+   "size": 10194,
+   "filename": "pu-budget.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-urgent",
+ "name": "긴급 구매 사유서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "긴급구매",
+  "사유서",
+  "구매",
+  "승인"
+ ],
+ "note": "긴급 구매 사유서. 대안 검토와 승인.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gumae/pu-urgent.docx",
+   "size": 39125,
+   "filename": "pu-urgent.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-import",
+ "name": "수입 구매 진행표(신용장·관세)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "관세법 — 수입 통관",
+ "kw": [
+  "수입",
+  "L/C",
+  "관세",
+  "통관",
+  "인코텀즈",
+  "구매"
+ ],
+ "note": "수입 구매 진행표. L/C·선적·통관·관세.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-import.xlsx",
+   "size": 10171,
+   "filename": "pu-import.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-price-increase",
+ "name": "단가 인상 요청 검토서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "단가인상",
+  "인상요청",
+  "구매",
+  "협상"
+ ],
+ "note": "단가 인상 요청 검토서. 근거·영향·결정.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gumae/pu-price-increase.docx",
+   "size": 39195,
+   "filename": "pu-price-increase.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-sole-source",
+ "name": "수의계약 사유서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가계약법 시행령 제26조 — 수의계약",
+ "kw": [
+  "수의계약",
+  "사유서",
+  "구매",
+  "계약"
+ ],
+ "note": "수의계약 사유서. 사유·가격 적정성.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gumae/pu-sole-source.docx",
+   "size": 39085,
+   "filename": "pu-sole-source.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-change",
+ "name": "구매 계약 변경 합의서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "계약변경",
+  "합의서",
+  "구매",
+  "단가"
+ ],
+ "note": "구매 계약 변경 합의서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gumae/pu-change.docx",
+   "size": 39278,
+   "filename": "pu-change.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-delay-notice",
+ "name": "입고 지연 독촉장",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제387조 — 이행 지체",
+ "kw": [
+  "납기지연",
+  "독촉",
+  "구매",
+  "계약"
+ ],
+ "note": "입고 지연 독촉장. 사실·기한·불이익 안내.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gumae/pu-delay-notice.docx",
+   "size": 39173,
+   "filename": "pu-delay-notice.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-quote-log",
+ "name": "견적서 접수 대장",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "견적접수",
+  "견적서",
+  "대장",
+  "구매"
+ ],
+ "note": "견적서 접수 대장. 유효기간 관리.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-quote-log.xlsx",
+   "size": 10452,
+   "filename": "pu-quote-log.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-cancel",
+ "name": "발주 취소·변경 요청서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제543조 — 해제",
+ "kw": [
+  "발주취소",
+  "변경",
+  "구매",
+  "계약"
+ ],
+ "note": "발주 취소·변경 요청서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-cancel.xlsx",
+   "size": 8962,
+   "filename": "pu-cancel.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-category",
+ "name": "구매 품목 분류표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 구매관리",
+ "kw": [
+  "품목분류",
+  "구매",
+  "분류",
+  "전략"
+ ],
+ "note": "구매 품목 분류표. 금액 비중·전략.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-category.xlsx",
+   "size": 9901,
+   "filename": "pu-category.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-alternative",
+ "name": "대체 자재 검토서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 — 변경 관리",
+ "kw": [
+  "대체자재",
+  "검토",
+  "품질",
+  "구매"
+ ],
+ "note": "대체 자재 검토서. 성능 비교·고객 승인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-alternative.xlsx",
+   "size": 9438,
+   "filename": "pu-alternative.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-market",
+ "name": "원자재 시황 모니터링표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 구매관리",
+ "kw": [
+  "원자재",
+  "시황",
+  "환율",
+  "구매",
+  "단가"
+ ],
+ "note": "원자재 시황 모니터링표. 가격·환율 추이.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-market.xlsx",
+   "size": 9884,
+   "filename": "pu-market.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-kpi",
+ "name": "구매 KPI 관리표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 구매관리",
+ "kw": [
+  "구매KPI",
+  "지표",
+  "구매",
+  "관리"
+ ],
+ "note": "구매 KPI 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-kpi.xlsx",
+   "size": 9542,
+   "filename": "pu-kpi.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-claim",
+ "name": "공급사 품질 클레임 대장",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제580조 — 하자담보",
+ "kw": [
+  "공급사",
+  "클레임",
+  "품질",
+  "구매"
+ ],
+ "note": "공급사 품질 클레임 대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-claim.xlsx",
+   "size": 10444,
+   "filename": "pu-claim.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-payment-schedule",
+ "name": "구매 대금 지급 예정표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제568조 — 대금 지급",
+ "kw": [
+  "지급예정",
+  "대금",
+  "구매",
+  "자금"
+ ],
+ "note": "구매 대금 지급 예정표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-payment-schedule.xlsx",
+   "size": 10418,
+   "filename": "pu-payment-schedule.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-return",
+ "name": "반품·교환 요청서(구매)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제580조 — 하자담보",
+ "kw": [
+  "반품",
+  "교환",
+  "구매",
+  "품질"
+ ],
+ "note": "반품·교환 요청서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-return.xlsx",
+   "size": 9381,
+   "filename": "pu-return.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-approval-status",
+ "name": "구매 요청 승인 현황표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 구매관리",
+ "kw": [
+  "승인현황",
+  "구매요청",
+  "관리",
+  "구매"
+ ],
+ "note": "구매 요청 승인 현황표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-approval-status.xlsx",
+   "size": 10263,
+   "filename": "pu-approval-status.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-plan-link",
+ "name": "재고 연계 구매 계획표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 구매관리",
+ "kw": [
+  "구매계획",
+  "재고",
+  "발주점",
+  "구매"
+ ],
+ "note": "재고 연계 구매 계획표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-plan-link.xlsx",
+   "size": 10371,
+   "filename": "pu-plan-link.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-sample",
+ "name": "샘플 구매 요청서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제563조",
+ "kw": [
+  "샘플",
+  "구매",
+  "평가",
+  "요청"
+ ],
+ "note": "샘플 구매 요청서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-sample.xlsx",
+   "size": 8887,
+   "filename": "pu-sample.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-meeting",
+ "name": "구매 회의록",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 구매관리",
+ "kw": [
+  "구매회의",
+  "회의록",
+  "구매",
+  "관리"
+ ],
+ "note": "구매 회의록.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gumae/pu-meeting.docx",
+   "size": 39180,
+   "filename": "pu-meeting.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-contract-status",
+ "name": "구매 계약 현황표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "구매계약",
+  "현황",
+  "계약",
+  "구매"
+ ],
+ "note": "구매 계약 현황표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-contract-status.xlsx",
+   "size": 10453,
+   "filename": "pu-contract-status.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-scorecard",
+ "name": "공급사 종합 평가표(분기)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 — 외부공급자 평가",
+ "kw": [
+  "공급사평가",
+  "scorecard",
+  "품질",
+  "납기",
+  "구매"
+ ],
+ "note": "공급사 종합 평가표. 분기 등급.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-scorecard.xlsx",
+   "size": 9643,
+   "filename": "pu-scorecard.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-tco",
+ "name": "총소유비용(TCO) 비교표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조",
+ "kw": [
+  "TCO",
+  "총비용",
+  "비교",
+  "구매"
+ ],
+ "note": "총소유비용(TCO) 비교표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-tco.xlsx",
+   "size": 9655,
+   "filename": "pu-tco.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-bid-notice",
+ "name": "구매 입찰 공고문",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가계약법 — 입찰",
+ "kw": [
+  "입찰공고",
+  "구매",
+  "입찰"
+ ],
+ "note": "구매 입찰 공고문.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gumae/pu-bid-notice.docx",
+   "size": 39236,
+   "filename": "pu-bid-notice.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-bid-eval",
+ "name": "입찰 평가표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가계약법 — 낙찰자 결정",
+ "kw": [
+  "입찰평가",
+  "평가표",
+  "구매",
+  "입찰"
+ ],
+ "note": "입찰 평가표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-bid-eval.xlsx",
+   "size": 9637,
+   "filename": "pu-bid-eval.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-negotiation",
+ "name": "협상 기록지",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "협상",
+  "단가",
+  "구매",
+  "기록"
+ ],
+ "note": "협상 기록지. 합의 내용과 적용일.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-negotiation.xlsx",
+   "size": 9215,
+   "filename": "pu-negotiation.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-spec",
+ "name": "구매 규격서(사양서)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "규격서",
+  "사양서",
+  "구매",
+  "품질"
+ ],
+ "note": "구매 규격서. 성능·시험·검수 기준.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-spec.xlsx",
+   "size": 9441,
+   "filename": "pu-spec.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-invoice-match",
+ "name": "검수·세금계산서 대조표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "부가가치세법 — 세금계산서",
+ "kw": [
+  "세금계산서",
+  "대조",
+  "검수",
+  "구매"
+ ],
+ "note": "검수·세금계산서 3자 대조표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-invoice-match.xlsx",
+   "size": 10040,
+   "filename": "pu-invoice-match.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-annual-plan",
+ "name": "구매 연간 계획서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조",
+ "kw": [
+  "구매계획",
+  "연간",
+  "예산",
+  "구매"
+ ],
+ "note": "구매 연간 계획서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-annual-plan.xlsx",
+   "size": 10176,
+   "filename": "pu-annual-plan.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-ethics",
+ "name": "구매 윤리·이해충돌 확인서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "부정청탁 및 금품등 수수의 금지에 관한 법률",
+ "kw": [
+  "윤리",
+  "이해충돌",
+  "구매",
+  "청탁금지"
+ ],
+ "note": "구매 윤리·이해충돌 확인서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gumae/pu-ethics.docx",
+   "size": 39249,
+   "filename": "pu-ethics.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "qa-inspection-standard",
+ "name": "검사 기준서(수입·공정·출하)",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.6 — 제품·서비스의 방출",
+ "kw": [
+  "검사기준서",
+  "검사",
+  "규격",
+  "판정",
+  "품질"
+ ],
+ "note": "수입·공정·출하 검사 기준서. 항목·공차·샘플링.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-inspection-standard.xlsx",
+   "size": 10398,
+   "filename": "qa-inspection-standard.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-incoming",
+ "name": "수입검사 성적서(품질)",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.4 — 외부 제공 프로세스",
+ "kw": [
+  "수입검사",
+  "입고",
+  "성적서",
+  "품질"
+ ],
+ "note": "수입검사 성적서. 샘플·판정·처리.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-incoming.xlsx",
+   "size": 9708,
+   "filename": "qa-incoming.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-process",
+ "name": "공정검사 성적서(품질팀)",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.5 — 생산·서비스 제공",
+ "kw": [
+  "공정검사",
+  "성적서",
+  "공정",
+  "품질"
+ ],
+ "note": "공정검사 성적서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-process.xlsx",
+   "size": 9563,
+   "filename": "qa-process.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-outgoing",
+ "name": "출하검사 성적서(품질팀)",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.6 — 방출",
+ "kw": [
+  "출하검사",
+  "최종검사",
+  "성적서",
+  "품질"
+ ],
+ "note": "출하검사 성적서(최종). 포장·라벨 확인 포함.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-outgoing.xlsx",
+   "size": 9542,
+   "filename": "qa-outgoing.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-defect-report",
+ "name": "불량 처리 보고서(4M)",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.7 — 부적합 출력 관리",
+ "kw": [
+  "불량",
+  "4M",
+  "부적합",
+  "품질"
+ ],
+ "note": "불량 처리 보고서(4M). 현상·원인·조치·효과.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/pumjil/qa-defect-report.docx",
+   "size": 39233,
+   "filename": "qa-defect-report.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-8d",
+ "name": "8D 개선 보고서",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 10.2 — 시정조치",
+ "kw": [
+  "8D",
+  "개선",
+  "근본원인",
+  "시정조치",
+  "품질"
+ ],
+ "note": "8D 개선 보고서. 8단계 템플릿.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-8d.xlsx",
+   "size": 9444,
+   "filename": "qa-8d.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-claim",
+ "name": "고객 클레임 분석 보고서(파레토)",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "제조물 책임법",
+ "kw": [
+  "클레임",
+  "파레토",
+  "분석",
+  "품질"
+ ],
+ "note": "고객 클레임 파레토 분석. 유형별 건수·누적 비율.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-claim.xlsx",
+   "size": 10308,
+   "filename": "qa-claim.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-capa",
+ "name": "시정·예방조치(CAPA) 요구서",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 10.2 — 시정조치",
+ "kw": [
+  "CAPA",
+  "시정조치",
+  "예방조치",
+  "품질"
+ ],
+ "note": "시정·예방조치(CAPA) 요구서. 이행 확인까지.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-capa.xlsx",
+   "size": 9125,
+   "filename": "qa-capa.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-capa-track",
+ "name": "CAPA 이행 점검표",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 10.2",
+ "kw": [
+  "CAPA",
+  "이행",
+  "점검",
+  "품질"
+ ],
+ "note": "CAPA 이행 점검표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-capa-track.xlsx",
+   "size": 10144,
+   "filename": "qa-capa-track.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-calibration",
+ "name": "계측기 관리대장(교정 주기)",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "계량에 관한 법률 — 검정",
+ "kw": [
+  "계측기",
+  "교정",
+  "검교정",
+  "관리",
+  "품질"
+ ],
+ "note": "계측기 관리대장. 교정 주기·성적서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-calibration.xlsx",
+   "size": 10367,
+   "filename": "qa-calibration.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-cpk",
+ "name": "공정능력지수(Cp·Cpk) 계산표",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.5.1",
+ "kw": [
+  "Cpk",
+  "Cp",
+  "공정능력",
+  "품질",
+  "통계"
+ ],
+ "note": "공정능력지수(Cp·Cpk) 계산표. 자동 계산.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-cpk.xlsx",
+   "size": 10817,
+   "filename": "qa-cpk.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-aql",
+ "name": "샘플링 검사표(AQL)",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "KS Q 2859 — 계수형 샘플링검사",
+ "kw": [
+  "샘플링",
+  "AQL",
+  "검사",
+  "품질"
+ ],
+ "note": "샘플링 검사표(AQL). 로트 크기별 샘플·합격 기준.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-aql.xlsx",
+   "size": 9805,
+   "filename": "qa-aql.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-meeting",
+ "name": "품질 회의록",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 9.3 — 경영검토(연계)",
+ "kw": [
+  "품질회의",
+  "회의록",
+  "품질",
+  "관리"
+ ],
+ "note": "품질 회의록. 지표·불량·결정·담당.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/pumjil/qa-meeting.docx",
+   "size": 39286,
+   "filename": "qa-meeting.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-supplier-eval",
+ "name": "협력사 품질 평가표",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.4 — 외부공급자 평가",
+ "kw": [
+  "협력사",
+  "품질평가",
+  "공급사",
+  "품질"
+ ],
+ "note": "협력사 품질 평가표. 데이터 기반 등급.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-supplier-eval.xlsx",
+   "size": 9647,
+   "filename": "qa-supplier-eval.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-cost",
+ "name": "품질 비용 집계표",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 9.1.3",
+ "kw": [
+  "품질비용",
+  "COQ",
+  "실패비용",
+  "품질"
+ ],
+ "note": "품질 비용 집계표. 예방·평가·실패 비용.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-cost.xlsx",
+   "size": 9711,
+   "filename": "qa-cost.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-sample",
+ "name": "표준샘플 관리대장",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 7.1.5",
+ "kw": [
+  "표준샘플",
+  "한계견본",
+  "검사",
+  "품질"
+ ],
+ "note": "표준샘플 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-sample.xlsx",
+   "size": 9957,
+   "filename": "qa-sample.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-spc",
+ "name": "관리도(SPC) 기록지",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "KS Q ISO 7870 — 관리도",
+ "kw": [
+  "관리도",
+  "SPC",
+  "공정관리",
+  "품질"
+ ],
+ "note": "관리도(SPC) 기록지.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-spc.xlsx",
+   "size": 10914,
+   "filename": "qa-spc.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-msa",
+ "name": "측정시스템 분석(MSA)표",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 7.1.5",
+ "kw": [
+  "MSA",
+  "GRR",
+  "측정",
+  "품질"
+ ],
+ "note": "측정시스템 분석(MSA)표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-msa.xlsx",
+   "size": 10156,
+   "filename": "qa-msa.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-audit-plan",
+ "name": "내부심사 계획서",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 9.2 — 내부심사",
+ "kw": [
+  "내부심사",
+  "심사",
+  "ISO",
+  "품질"
+ ],
+ "note": "내부심사 계획서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-audit-plan.xlsx",
+   "size": 9611,
+   "filename": "qa-audit-plan.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-audit-check",
+ "name": "내부심사 체크리스트",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 — 조항별 요구사항",
+ "kw": [
+  "심사",
+  "체크리스트",
+  "ISO",
+  "품질"
+ ],
+ "note": "내부심사 체크리스트.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-audit-check.xlsx",
+   "size": 10026,
+   "filename": "qa-audit-check.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-audit-report",
+ "name": "내부심사 결과 보고서",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 9.2",
+ "kw": [
+  "심사보고",
+  "부적합",
+  "시정",
+  "품질"
+ ],
+ "note": "내부심사 결과 보고서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/pumjil/qa-audit-report.docx",
+   "size": 39215,
+   "filename": "qa-audit-report.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-customer-req",
+ "name": "고객 요구사항 관리표",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.2 — 요구사항 결정",
+ "kw": [
+  "고객요구",
+  "요구사항",
+  "품질",
+  "관리"
+ ],
+ "note": "고객 요구사항 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-customer-req.xlsx",
+   "size": 9576,
+   "filename": "qa-customer-req.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-4m-change",
+ "name": "4M 변경점 관리표",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.5.6 — 변경 관리",
+ "kw": [
+  "4M",
+  "변경점",
+  "변경관리",
+  "품질"
+ ],
+ "note": "4M 변경점 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-4m-change.xlsx",
+   "size": 9974,
+   "filename": "qa-4m-change.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-hold",
+ "name": "출하 보류·해제 요청서",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.7 — 부적합 출력",
+ "kw": [
+  "출하보류",
+  "보류",
+  "해제",
+  "품질"
+ ],
+ "note": "출하 보류·해제 요청서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-hold.xlsx",
+   "size": 8951,
+   "filename": "qa-hold.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-sorting",
+ "name": "선별검사 작업지시서",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.7",
+ "kw": [
+  "선별",
+  "전수검사",
+  "작업지시",
+  "품질"
+ ],
+ "note": "선별검사 작업지시서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-sorting.xlsx",
+   "size": 9264,
+   "filename": "qa-sorting.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-cert",
+ "name": "품질 인증서 관리대장",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 — 인증 유지",
+ "kw": [
+  "인증서",
+  "ISO",
+  "인증",
+  "품질"
+ ],
+ "note": "품질 인증서 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-cert.xlsx",
+   "size": 9763,
+   "filename": "qa-cert.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-trace",
+ "name": "추적성 관리표",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.5.2 — 추적성",
+ "kw": [
+  "추적성",
+  "LOT",
+  "이력",
+  "품질"
+ ],
+ "note": "추적성 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-trace.xlsx",
+   "size": 10100,
+   "filename": "qa-trace.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-daily",
+ "name": "품질 일보",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 9.1",
+ "kw": [
+  "품질일보",
+  "일보",
+  "불량",
+  "품질"
+ ],
+ "note": "품질 일보.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-daily.xlsx",
+   "size": 9478,
+   "filename": "qa-daily.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-monthly",
+ "name": "품질 월보",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 9.1",
+ "kw": [
+  "품질월보",
+  "월보",
+  "지표",
+  "품질"
+ ],
+ "note": "품질 월보.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-monthly.xlsx",
+   "size": 9558,
+   "filename": "qa-monthly.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-objective",
+ "name": "품질목표 관리표",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 6.2 — 품질목표",
+ "kw": [
+  "품질목표",
+  "목표",
+  "ISO",
+  "품질"
+ ],
+ "note": "품질목표 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-objective.xlsx",
+   "size": 9685,
+   "filename": "qa-objective.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-rework-order",
+ "name": "재작업 지시서",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.7.1",
+ "kw": [
+  "재작업",
+  "부적합",
+  "지시",
+  "품질"
+ ],
+ "note": "재작업 지시서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-rework-order.xlsx",
+   "size": 8814,
+   "filename": "qa-rework-order.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-doc",
+ "name": "품질 문서·기록 관리대장",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 7.5 — 문서화된 정보",
+ "kw": [
+  "문서관리",
+  "품질문서",
+  "개정",
+  "품질"
+ ],
+ "note": "품질 문서·기록 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-doc.xlsx",
+   "size": 10159,
+   "filename": "qa-doc.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-risk",
+ "name": "품질 리스크 평가표",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 6.1 — 리스크와 기회",
+ "kw": [
+  "리스크",
+  "평가",
+  "품질",
+  "관리"
+ ],
+ "note": "품질 리스크 평가표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-risk.xlsx",
+   "size": 9936,
+   "filename": "qa-risk.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-training",
+ "name": "품질교육 일지",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 7.2 — 역량",
+ "kw": [
+  "품질교육",
+  "교육",
+  "역량",
+  "품질"
+ ],
+ "note": "품질교육 일지.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-training.xlsx",
+   "size": 9566,
+   "filename": "qa-training.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-spec-review",
+ "name": "규격 검토서",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.2.3 — 제품 요구사항 검토",
+ "kw": [
+  "규격검토",
+  "도면",
+  "검토",
+  "품질"
+ ],
+ "note": "규격 검토서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-spec-review.xlsx",
+   "size": 9503,
+   "filename": "qa-spec-review.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-pareto-internal",
+ "name": "내부 불량 파레토 분석표",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 10.3 — 지속적 개선",
+ "kw": [
+  "파레토",
+  "불량",
+  "분석",
+  "품질"
+ ],
+ "note": "내부 불량 파레토 분석표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-pareto-internal.xlsx",
+   "size": 10003,
+   "filename": "qa-pareto-internal.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-supplier-audit",
+ "name": "협력사 품질 감사 체크리스트",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.4.2 — 외부공급자 관리",
+ "kw": [
+  "협력사감사",
+  "감사",
+  "품질",
+  "공급사"
+ ],
+ "note": "협력사 품질 감사 체크리스트.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-supplier-audit.xlsx",
+   "size": 9914,
+   "filename": "qa-supplier-audit.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-change",
+ "name": "품질 변경 관리대장",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.5.6",
+ "kw": [
+  "변경관리",
+  "품질",
+  "대장",
+  "관리"
+ ],
+ "note": "품질 변경 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-change.xlsx",
+   "size": 9851,
+   "filename": "qa-change.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-cert-issue",
+ "name": "품질 보증서 발급대장",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.6",
+ "kw": [
+  "품질보증서",
+  "성적서",
+  "발급",
+  "품질"
+ ],
+ "note": "품질 보증서 발급대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/pumjil/qa-cert-issue.xlsx",
+   "size": 9890,
+   "filename": "qa-cert-issue.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "qa-claim-response",
+ "name": "고객 클레임 대응 기록지",
+ "cat": "회사·품질관리",
+ "agency": "서식왕 품질관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "제조물 책임법",
+ "kw": [
+  "클레임",
+  "대응",
+  "고객",
+  "품질"
+ ],
+ "note": "고객 클레임 대응 기록지.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/pumjil/qa-claim-response.docx",
+   "size": 39195,
+   "filename": "qa-claim-response.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "품질관리부"
+},
+{
+ "id": "rd-proposal",
+ "name": "연구개발 과제 제안서",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "기술의 이전 및 사업화 촉진에 관한 법률(참고)",
+ "kw": [
+  "과제제안",
+  "R&D",
+  "연구개발",
+  "제안서"
+ ],
+ "note": "연구개발 과제 제안서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gaebal/rd-proposal.docx",
+   "size": 39119,
+   "filename": "rd-proposal.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-plan",
+ "name": "과제 계획서(목표·일정·인원)",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가연구개발혁신법(국책과제 시)",
+ "kw": [
+  "과제계획",
+  "R&D",
+  "일정",
+  "인원",
+  "개발"
+ ],
+ "note": "과제 계획서. 단계·일정·인원·예산.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-plan.xlsx",
+   "size": 9510,
+   "filename": "rd-plan.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-notebook",
+ "name": "연구노트",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "특허법 제42조 — 발명의 설명",
+ "kw": [
+  "연구노트",
+  "실험노트",
+  "특허",
+  "기록",
+  "개발"
+ ],
+ "note": "연구노트. 연번·날짜·서명(특허 분쟁 증거).",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-notebook.xlsx",
+   "size": 9237,
+   "filename": "rd-notebook.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-prototype-request",
+ "name": "시제품 제작 의뢰서",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "시제품",
+  "제작의뢰",
+  "개발",
+  "양산"
+ ],
+ "note": "시제품 제작 의뢰서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-prototype-request.xlsx",
+   "size": 9320,
+   "filename": "rd-prototype-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-test-request",
+ "name": "연구 시험 의뢰서",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "KS 규격(해당 시)",
+ "kw": [
+  "시험의뢰",
+  "시험",
+  "개발",
+  "검증"
+ ],
+ "note": "시험 의뢰서. 항목·조건·판정 기준.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-test-request.xlsx",
+   "size": 9399,
+   "filename": "rd-test-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-test-report",
+ "name": "시험 성적서(개발)",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO/IEC 17025",
+ "kw": [
+  "시험성적서",
+  "시험",
+  "개발",
+  "검증"
+ ],
+ "note": "시험 성적서(개발). 결과·판정·고찰.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-test-report.xlsx",
+   "size": 9762,
+   "filename": "rd-test-report.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-ecr",
+ "name": "설계 변경 요청서(ECR)",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.3.6 — 설계·개발 변경",
+ "kw": [
+  "ECR",
+  "설계변경",
+  "변경요청",
+  "개발"
+ ],
+ "note": "설계 변경 요청서(ECR). 영향 검토 포함.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-ecr.xlsx",
+   "size": 9405,
+   "filename": "rd-ecr.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-ecn",
+ "name": "설계 변경 통보서(ECN)",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.3.6",
+ "kw": [
+  "ECN",
+  "변경통보",
+  "설계변경",
+  "개발"
+ ],
+ "note": "설계 변경 통보서(ECN). 적용 시점·부서 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-ecn.xlsx",
+   "size": 9375,
+   "filename": "rd-ecn.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-gate",
+ "name": "개발 단계 게이트 리뷰 체크리스트",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.3 — 설계·개발",
+ "kw": [
+  "게이트",
+  "리뷰",
+  "개발단계",
+  "검토"
+ ],
+ "note": "개발 단계 게이트 리뷰 체크리스트.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-gate.xlsx",
+   "size": 10058,
+   "filename": "rd-gate.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-review",
+ "name": "기술 검토 회의록",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.3.4",
+ "kw": [
+  "기술검토",
+  "회의록",
+  "개발",
+  "설계"
+ ],
+ "note": "기술 검토 회의록.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gaebal/rd-review.docx",
+   "size": 39294,
+   "filename": "rd-review.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-invention",
+ "name": "직무발명 신고서(사내)",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "발명진흥법 제2조 — 직무발명",
+ "kw": [
+  "직무발명",
+  "발명신고",
+  "특허",
+  "개발"
+ ],
+ "note": "직무발명 신고서. 특허 출원 전 필수.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-invention.xlsx",
+   "size": 9162,
+   "filename": "rd-invention.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-evaluation",
+ "name": "시제품 평가표",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.3.5 — 설계 검증",
+ "kw": [
+  "시제품",
+  "평가",
+  "양산",
+  "개발"
+ ],
+ "note": "시제품 평가표. 성능·신뢰성·생산성.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-evaluation.xlsx",
+   "size": 9824,
+   "filename": "rd-evaluation.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-transfer",
+ "name": "양산 이관 체크리스트",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.3.6 — 설계·개발 출력",
+ "kw": [
+  "양산이관",
+  "이관",
+  "개발",
+  "생산"
+ ],
+ "note": "양산 이관 체크리스트.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-transfer.xlsx",
+   "size": 10357,
+   "filename": "rd-transfer.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-budget",
+ "name": "개발비 집행 내역표",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제10조 — 연구·인력개발비 세액공제",
+ "kw": [
+  "개발비",
+  "집행",
+  "세액공제",
+  "연구비",
+  "개발"
+ ],
+ "note": "개발비 집행 내역표. 세액공제 증빙.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-budget.xlsx",
+   "size": 9844,
+   "filename": "rd-budget.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-national",
+ "name": "국책과제 연구비 정산서",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가연구개발혁신법 제13조 — 연구비 사용",
+ "kw": [
+  "국책과제",
+  "연구비",
+  "정산",
+  "개발"
+ ],
+ "note": "국책과제 연구비 정산서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-national.xlsx",
+   "size": 9921,
+   "filename": "rd-national.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-roadmap",
+ "name": "기술 로드맵",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 기술기획",
+ "kw": [
+  "로드맵",
+  "기술",
+  "개발",
+  "전략"
+ ],
+ "note": "기술 로드맵.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-roadmap.xlsx",
+   "size": 9709,
+   "filename": "rd-roadmap.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-trend",
+ "name": "기술 동향 조사표",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "특허법 — 선행기술 조사",
+ "kw": [
+  "기술동향",
+  "조사",
+  "선행기술",
+  "개발"
+ ],
+ "note": "기술 동향 조사표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-trend.xlsx",
+   "size": 9567,
+   "filename": "rd-trend.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-patent-search",
+ "name": "선행기술 조사 보고서",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "특허법 제29조 — 신규성·진보성",
+ "kw": [
+  "선행기술",
+  "특허조사",
+  "신규성",
+  "개발"
+ ],
+ "note": "선행기술 조사 보고서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gaebal/rd-patent-search.docx",
+   "size": 39387,
+   "filename": "rd-patent-search.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-ip-ledger",
+ "name": "지식재산 관리대장",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "특허법 — 연차료",
+ "kw": [
+  "지식재산",
+  "특허",
+  "상표",
+  "관리",
+  "개발"
+ ],
+ "note": "지식재산 관리대장. 연차료 관리.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-ip-ledger.xlsx",
+   "size": 10308,
+   "filename": "rd-ip-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-design-input",
+ "name": "설계 입력 검토서",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.3.3 — 설계·개발 입력",
+ "kw": [
+  "설계입력",
+  "요구사항",
+  "설계",
+  "개발"
+ ],
+ "note": "설계 입력 검토서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-design-input.xlsx",
+   "size": 9619,
+   "filename": "rd-design-input.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-design-output",
+ "name": "설계 출력물 목록",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.3.5 — 설계·개발 출력",
+ "kw": [
+  "설계출력",
+  "도면",
+  "BOM",
+  "개발"
+ ],
+ "note": "설계 출력물 목록.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-design-output.xlsx",
+   "size": 9928,
+   "filename": "rd-design-output.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-verification",
+ "name": "설계 검증 기록서",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.3.5",
+ "kw": [
+  "설계검증",
+  "검증",
+  "개발",
+  "시험"
+ ],
+ "note": "설계 검증 기록서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-verification.xlsx",
+   "size": 9697,
+   "filename": "rd-verification.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-validation",
+ "name": "설계 확인(Validation) 기록서",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 8.3.5",
+ "kw": [
+  "설계확인",
+  "validation",
+  "개발",
+  "검증"
+ ],
+ "note": "설계 확인(Validation) 기록서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-validation.xlsx",
+   "size": 9720,
+   "filename": "rd-validation.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-risk",
+ "name": "설계 위험 분석표(FMEA)",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 6.1 — 리스크",
+ "kw": [
+  "FMEA",
+  "위험",
+  "설계",
+  "개발"
+ ],
+ "note": "설계 FMEA. RPN 자동 계산.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-risk.xlsx",
+   "size": 10363,
+   "filename": "rd-risk.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-issue",
+ "name": "개발 이슈 관리대장",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 프로젝트 관리",
+ "kw": [
+  "이슈",
+  "개발",
+  "관리",
+  "프로젝트"
+ ],
+ "note": "개발 이슈 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-issue.xlsx",
+   "size": 10125,
+   "filename": "rd-issue.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-weekly",
+ "name": "개발 주간 보고서",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 프로젝트 관리",
+ "kw": [
+  "주간보고",
+  "개발",
+  "보고",
+  "R&D"
+ ],
+ "note": "개발 주간 보고서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gaebal/rd-weekly.docx",
+   "size": 39252,
+   "filename": "rd-weekly.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-monthly",
+ "name": "개발 월간 보고서",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 프로젝트 관리",
+ "kw": [
+  "월간보고",
+  "개발",
+  "R&D",
+  "보고"
+ ],
+ "note": "개발 월간 보고서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gaebal/rd-monthly.docx",
+   "size": 39082,
+   "filename": "rd-monthly.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-academia",
+ "name": "산학협력 협약 검토서",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업교육진흥 및 산학연협력촉진에 관한 법률",
+ "kw": [
+  "산학",
+  "공동연구",
+  "협약",
+  "개발"
+ ],
+ "note": "산학협력 협약 검토서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gaebal/rd-academia.docx",
+   "size": 39175,
+   "filename": "rd-academia.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-nda",
+ "name": "연구 협력 비밀유지계약서(NDA)",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "부정경쟁방지 및 영업비밀보호에 관한 법률 제2조",
+ "kw": [
+  "NDA",
+  "비밀유지",
+  "연구협력",
+  "개발"
+ ],
+ "note": "연구 협력 NDA.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gaebal/rd-nda.docx",
+   "size": 39207,
+   "filename": "rd-nda.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-equipment",
+ "name": "연구장비 관리대장",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 — 감가상각",
+ "kw": [
+  "연구장비",
+  "장비",
+  "관리",
+  "개발"
+ ],
+ "note": "연구장비 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-equipment.xlsx",
+   "size": 10103,
+   "filename": "rd-equipment.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "rd-material",
+ "name": "연구재료 관리대장",
+ "cat": "회사·개발",
+ "agency": "서식왕 개발부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "화학물질관리법 — MSDS",
+ "kw": [
+  "연구재료",
+  "시약",
+  "관리",
+  "개발"
+ ],
+ "note": "연구재료·시약 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gaebal/rd-material.xlsx",
+   "size": 10342,
+   "filename": "rd-material.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "개발부"
+},
+{
+ "id": "gn-nda",
+ "name": "비밀유지계약서(표준형)",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "부정경쟁방지 및 영업비밀보호에 관한 법률 제2조",
+ "kw": [
+  "NDA",
+  "비밀유지",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "표준 비밀유지계약서. 주요 조항 해설 포함.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-nda.docx",
+   "size": 39589,
+   "filename": "gn-nda.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-mou",
+ "name": "업무협약서(MOU)",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조 — 임의 규정",
+ "kw": [
+  "MOU",
+  "업무협약",
+  "협약서",
+  "기업일반"
+ ],
+ "note": "업무협약서(MOU). 구속력 조항 설계 포함.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-mou.docx",
+   "size": 39424,
+   "filename": "gn-mou.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-service",
+ "name": "용역계약서(표준형)",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제664조 — 도급",
+ "kw": [
+  "용역계약",
+  "도급",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "표준 용역계약서. 과업지시서·검수 기준.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-service.docx",
+   "size": 39462,
+   "filename": "gn-service.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-supply",
+ "name": "물품공급계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제563조 — 매매",
+ "kw": [
+  "공급계약",
+  "물품",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "물품공급계약서. 단가 조정·품질보증 조항.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-supply.docx",
+   "size": 39418,
+   "filename": "gn-supply.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-lease",
+ "name": "부동산 임대차계약서(사무실)",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제618조 — 임대차",
+ "kw": [
+  "임대차",
+  "사무실",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "사무실 임대차계약서. 갱신·원상복구 조항.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-lease.docx",
+   "size": 39431,
+   "filename": "gn-lease.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-license",
+ "name": "기술 라이선스 계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "특허법 제100조 — 전용실시권",
+ "kw": [
+  "라이선스",
+  "특허",
+  "기술",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "기술 라이선스 계약서. 전용·통상실시권 구분.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-license.docx",
+   "size": 39220,
+   "filename": "gn-license.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-joint-dev",
+ "name": "공동개발 계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "특허법 제33조 — 공동발명",
+ "kw": [
+  "공동개발",
+  "지재권",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "공동개발 계약서. 공동발명 지재권 처리.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-joint-dev.docx",
+   "size": 39188,
+   "filename": "gn-joint-dev.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-loan",
+ "name": "금전소비대차계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제598조 — 소비대차",
+ "kw": [
+  "대차",
+  "차용",
+  "이자",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "금전소비대차계약서. 이자제한법 최고이자율 확인.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-loan.docx",
+   "size": 39311,
+   "filename": "gn-loan.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-settlement",
+ "name": "합의서(분쟁 종결)",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제731조 — 화해",
+ "kw": [
+  "합의서",
+  "분쟁",
+  "화해",
+  "기업일반"
+ ],
+ "note": "합의서(분쟁 종결). 종결 범위 문구 포함.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-settlement.docx",
+   "size": 39224,
+   "filename": "gn-settlement.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-memo",
+ "name": "각서(이행 확약)",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "각서",
+  "확약",
+  "기업일반"
+ ],
+ "note": "각서(이행 확약). 공정증서 대안 안내.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-memo.docx",
+   "size": 39100,
+   "filename": "gn-memo.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-official-letter",
+ "name": "공문서(시행문)",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "행정업무의 운영 및 혁신에 관한 규정(참고)",
+ "kw": [
+  "공문",
+  "시행문",
+  "문서",
+  "기업일반"
+ ],
+ "note": "공문서(시행문) 양식.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-official-letter.docx",
+   "size": 39198,
+   "filename": "gn-official-letter.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-report",
+ "name": "업무 보고서(표준 양식)",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 문서관리",
+ "kw": [
+  "보고서",
+  "양식",
+  "문서",
+  "기업일반"
+ ],
+ "note": "업무 보고서 표준 양식.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-report.docx",
+   "size": 39136,
+   "filename": "gn-report.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-bylaws",
+ "name": "취업규칙(표준안)",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 제93조 — 작성·신고(상시 10명 이상)",
+ "kw": [
+  "취업규칙",
+  "사규",
+  "노무",
+  "기업일반"
+ ],
+ "note": "취업규칙 표준안. 작성·신고·의견청취 절차 안내.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-bylaws.docx",
+   "size": 39612,
+   "filename": "gn-bylaws.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-hr-rules",
+ "name": "인사규정(표준안)",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 제17조 — 근로조건 명시",
+ "kw": [
+  "인사규정",
+  "사규",
+  "인사",
+  "기업일반"
+ ],
+ "note": "인사규정 표준안.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-hr-rules.docx",
+   "size": 39310,
+   "filename": "gn-hr-rules.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-accounting-rules",
+ "name": "회계규정(표준안)",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "기업회계기준",
+ "kw": [
+  "회계규정",
+  "사규",
+  "회계",
+  "기업일반"
+ ],
+ "note": "회계규정 표준안.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-accounting-rules.docx",
+   "size": 39272,
+   "filename": "gn-accounting-rules.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-security-rules",
+ "name": "정보보안규정(표준안)",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "개인정보 보호법 제29조 — 안전조치",
+ "kw": [
+  "보안규정",
+  "정보보안",
+  "사규",
+  "기업일반"
+ ],
+ "note": "정보보안규정 표준안.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-security-rules.docx",
+   "size": 39306,
+   "filename": "gn-security-rules.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-power",
+ "name": "위임장(업무 대행)",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제114조 — 대리권",
+ "kw": [
+  "위임장",
+  "대리",
+  "기업일반"
+ ],
+ "note": "위임장(업무 대행). 위임 범위 특정.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-power.docx",
+   "size": 39083,
+   "filename": "gn-power.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-mail-proof",
+ "name": "내용증명 문안",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제387조 — 이행 지체",
+ "kw": [
+  "내용증명",
+  "통지",
+  "해지",
+  "기업일반"
+ ],
+ "note": "내용증명 문안. 사실관계·요구·기한.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-mail-proof.docx",
+   "size": 39113,
+   "filename": "gn-mail-proof.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-termination",
+ "name": "계약 해지 통지서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제543조 — 해지",
+ "kw": [
+  "해지",
+  "통지",
+  "계약",
+  "기업일반"
+ ],
+ "note": "계약 해지 통지서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-termination.docx",
+   "size": 39147,
+   "filename": "gn-termination.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-fact-cert",
+ "name": "거래 사실 확인서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "확인서",
+  "거래",
+  "증명",
+  "기업일반"
+ ],
+ "note": "거래 사실 확인서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/giup/gn-fact-cert.xlsx",
+   "size": 9199,
+   "filename": "gn-fact-cert.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-privacy-consent",
+ "name": "개인정보 수집·이용 동의서(필수·선택)",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "개인정보 보호법 제15조 — 수집·이용 동의",
+ "kw": [
+  "개인정보",
+  "동의서",
+  "보호",
+  "기업일반"
+ ],
+ "note": "개인정보 수집·이용 동의서. 필수·선택 구분.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/giup/gn-privacy-consent.xlsx",
+   "size": 9285,
+   "filename": "gn-privacy-consent.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-articles",
+ "name": "정관(표준안)",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제289조 — 정관의 작성",
+ "kw": [
+  "정관",
+  "법인",
+  "설립",
+  "기업일반"
+ ],
+ "note": "정관 표준안. 상법 조문 대응.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-articles.docx",
+   "size": 39398,
+   "filename": "gn-articles.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-shareholder",
+ "name": "주주명부",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제352조 — 주주명부",
+ "kw": [
+  "주주명부",
+  "주식",
+  "지분",
+  "기업일반"
+ ],
+ "note": "주주명부. 명의개서 관리.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/giup/gn-shareholder.xlsx",
+   "size": 10319,
+   "filename": "gn-shareholder.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-agm-notice",
+ "name": "주주총회 소집통지서(2주 전)",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제363조 — 소집통지(회일 2주 전)",
+ "kw": [
+  "주주총회",
+  "소집",
+  "통지",
+  "기업일반"
+ ],
+ "note": "주주총회 소집통지서(2주 전 발송).",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-agm-notice.docx",
+   "size": 39103,
+   "filename": "gn-agm-notice.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-board-rules",
+ "name": "이사회 운영규정",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제391조 — 소집·결의",
+ "kw": [
+  "이사회",
+  "규정",
+  "운영",
+  "기업일반"
+ ],
+ "note": "이사회 운영규정.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-board-rules.docx",
+   "size": 39258,
+   "filename": "gn-board-rules.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-seal",
+ "name": "법인인감 관리대장",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제107조 — 대리행위",
+ "kw": [
+  "인감",
+  "법인인감",
+  "관리",
+  "기업일반"
+ ],
+ "note": "법인인감 관리대장. 사용 승인·기록.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/giup/gn-seal.xlsx",
+   "size": 10226,
+   "filename": "gn-seal.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-contract-review",
+ "name": "계약 검토 요청서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "계약검토",
+  "검토",
+  "계약",
+  "기업일반"
+ ],
+ "note": "계약 검토 요청서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/giup/gn-contract-review.xlsx",
+   "size": 9216,
+   "filename": "gn-contract-review.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-contract-report",
+ "name": "계약 체결 보고서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "계약체결",
+  "보고",
+  "계약",
+  "기업일반"
+ ],
+ "note": "계약 체결 보고서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/giup/gn-contract-report.xlsx",
+   "size": 9194,
+   "filename": "gn-contract-report.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-contract-register",
+ "name": "계약서 보관 대장",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "계약대장",
+  "보관",
+  "계약",
+  "기업일반"
+ ],
+ "note": "계약서 보관 대장. 만료·갱신 관리.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/giup/gn-contract-register.xlsx",
+   "size": 10532,
+   "filename": "gn-contract-register.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-legal-request",
+ "name": "법률 검토 의뢰서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "변호사법 — 법률사무",
+ "kw": [
+  "법률검토",
+  "자문",
+  "의뢰",
+  "기업일반"
+ ],
+ "note": "법률 검토 의뢰서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-legal-request.docx",
+   "size": 39043,
+   "filename": "gn-legal-request.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-litigation",
+ "name": "소송·분쟁 현황표",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민사소송법 — 소송 절차",
+ "kw": [
+  "소송",
+  "분쟁",
+  "현황",
+  "기업일반"
+ ],
+ "note": "소송·분쟁 현황표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/giup/gn-litigation.xlsx",
+   "size": 10208,
+   "filename": "gn-litigation.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-registry",
+ "name": "등기·인허가 관리대장",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 — 등기",
+ "kw": [
+  "등기",
+  "인허가",
+  "관리",
+  "기업일반"
+ ],
+ "note": "등기·인허가 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/giup/gn-registry.xlsx",
+   "size": 10215,
+   "filename": "gn-registry.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-insurance",
+ "name": "보험 계약 관리대장",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제638조 — 보험",
+ "kw": [
+  "보험",
+  "보장",
+  "관리",
+  "기업일반"
+ ],
+ "note": "보험 계약 관리대장. 면책 범위 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/giup/gn-insurance.xlsx",
+   "size": 10282,
+   "filename": "gn-insurance.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-asset",
+ "name": "비품·자산 관리대장",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 — 감가상각",
+ "kw": [
+  "비품",
+  "자산",
+  "대장",
+  "기업일반"
+ ],
+ "note": "비품·자산 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/giup/gn-asset.xlsx",
+   "size": 10765,
+   "filename": "gn-asset.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-trip-report",
+ "name": "출장 결과 보고서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 — 여비교통비",
+ "kw": [
+  "출장",
+  "보고",
+  "비용",
+  "기업일반"
+ ],
+ "note": "출장 결과 보고서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-trip-report.docx",
+   "size": 39191,
+   "filename": "gn-trip-report.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-consignment",
+ "name": "위탁판매 계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "위탁판매",
+  "계약서",
+  "판매",
+  "기업일반"
+ ],
+ "note": "위탁판매 계약서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-consignment.docx",
+   "size": 39344,
+   "filename": "gn-consignment.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-franchise",
+ "name": "가맹계약 검토서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "가맹사업거래의 공정화에 관한 법률 — 정보공개서(14일 전 제공)",
+ "kw": [
+  "가맹",
+  "프랜차이즈",
+  "검토",
+  "기업일반"
+ ],
+ "note": "가맹계약 검토서. 정보공개서 확인.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-franchise.docx",
+   "size": 39321,
+   "filename": "gn-franchise.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-escrow",
+ "name": "에스크로 합의서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "에스크로",
+  "예치",
+  "합의",
+  "기업일반"
+ ],
+ "note": "에스크로 합의서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-escrow.docx",
+   "size": 39220,
+   "filename": "gn-escrow.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-coop",
+ "name": "동업계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제703조 — 조합",
+ "kw": [
+  "동업",
+  "조합",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "동업계약서. 지분·손익·탈퇴.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-coop.docx",
+   "size": 39315,
+   "filename": "gn-coop.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-trip-rule",
+ "name": "출장·여비 규정",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 — 임금(여비는 임금 아님)",
+ "kw": [
+  "출장",
+  "여비",
+  "규정",
+  "기업일반"
+ ],
+ "note": "출장·여비 규정.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-trip-rule.docx",
+   "size": 39350,
+   "filename": "gn-trip-rule.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-software",
+ "name": "소프트웨어 사용계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "저작권법 제46조 — 프로그램 저작권",
+ "kw": [
+  "소프트웨어",
+  "라이선스",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "소프트웨어 사용계약서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-software.docx",
+   "size": 39177,
+   "filename": "gn-software.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-maint",
+ "name": "유지보수 계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제664조 — 도급",
+ "kw": [
+  "유지보수",
+  "SLA",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "유지보수 계약서. SLA 포함.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-maint.docx",
+   "size": 39333,
+   "filename": "gn-maint.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-ad",
+ "name": "광고대행 계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "표시·광고의 공정화에 관한 법률",
+ "kw": [
+  "광고",
+  "대행",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "광고대행 계약서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-ad.docx",
+   "size": 39379,
+   "filename": "gn-ad.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-logistics",
+ "name": "물류운송 계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제135조 — 운송인 책임",
+ "kw": [
+  "물류",
+  "운송",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "물류운송 계약서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-logistics.docx",
+   "size": 39214,
+   "filename": "gn-logistics.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-security-svc",
+ "name": "시설경비 용역계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "경비업법 — 경비업 허가",
+ "kw": [
+  "경비",
+  "용역",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "시설경비 용역계약서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-security-svc.docx",
+   "size": 39205,
+   "filename": "gn-security-svc.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-cleaning",
+ "name": "청소용역 계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 — 도급·파견 구분",
+ "kw": [
+  "청소",
+  "용역",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "청소용역 계약서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-cleaning.docx",
+   "size": 39238,
+   "filename": "gn-cleaning.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-recruit-agency",
+ "name": "채용대행 계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "직업안정법 — 유료직업소개사업",
+ "kw": [
+  "채용대행",
+  "헤드헌팅",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "채용대행 계약서. 보증 기간·개인정보.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-recruit-agency.docx",
+   "size": 39206,
+   "filename": "gn-recruit-agency.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-consulting",
+ "name": "컨설팅 계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제664조 — 도급",
+ "kw": [
+  "컨설팅",
+  "자문",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "컨설팅 계약서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-consulting.docx",
+   "size": 39174,
+   "filename": "gn-consulting.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-distributor",
+ "name": "총판 계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "총판",
+  "유통",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "총판 계약서. 최소 구매·가격 조항 주의.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-distributor.docx",
+   "size": 39236,
+   "filename": "gn-distributor.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-app-dev",
+ "name": "앱·시스템 개발 계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "저작권법 — 프로그램 저작권",
+ "kw": [
+  "앱개발",
+  "개발계약",
+  "외주",
+  "기업일반"
+ ],
+ "note": "앱·시스템 개발 계약서. 소스코드 귀속.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-app-dev.docx",
+   "size": 39610,
+   "filename": "gn-app-dev.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-content",
+ "name": "콘텐츠 제작 계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "저작권법 제45조 — 저작재산권 양도",
+ "kw": [
+  "콘텐츠",
+  "제작",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "콘텐츠 제작 계약서. 저작권·재사용 권한.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-content.docx",
+   "size": 39242,
+   "filename": "gn-content.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-trademark-license",
+ "name": "상표 사용계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상표법 제89조 — 통상사용권",
+ "kw": [
+  "상표",
+  "라이선스",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "상표 사용계약서. 전용·통상 구분.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-trademark-license.docx",
+   "size": 39204,
+   "filename": "gn-trademark-license.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-realestate",
+ "name": "부동산 매매계약서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제549조 — 매매",
+ "kw": [
+  "부동산",
+  "매매",
+  "계약서",
+  "기업일반"
+ ],
+ "note": "부동산 매매계약서. 특약·등기 일정.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-realestate.docx",
+   "size": 39295,
+   "filename": "gn-realestate.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-guarantee",
+ "name": "지급보증서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제428조 — 보증",
+ "kw": [
+  "보증",
+  "지급보증",
+  "보증서",
+  "기업일반"
+ ],
+ "note": "지급보증서. 독립보증 조건.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-guarantee.docx",
+   "size": 39165,
+   "filename": "gn-guarantee.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-penalty",
+ "name": "위약금 약정서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제398조 — 손해배상액의 예정",
+ "kw": [
+  "위약금",
+  "약정",
+  "계약",
+  "기업일반"
+ ],
+ "note": "위약금 약정서. 감액 규정 안내.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-penalty.docx",
+   "size": 39160,
+   "filename": "gn-penalty.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-whistle",
+ "name": "내부 제보 처리 규정",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "부정청탁 및 금품등 수수의 금지에 관한 법률",
+ "kw": [
+  "제보",
+  "윤리",
+  "규정",
+  "기업일반"
+ ],
+ "note": "내부 제보 처리 규정.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-whistle.docx",
+   "size": 39272,
+   "filename": "gn-whistle.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-ethics",
+ "name": "윤리규정",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "부정청탁 및 금품등 수수의 금지에 관한 법률 제8조 — 금품 수수 금지",
+ "kw": [
+  "윤리",
+  "행동강령",
+  "규정",
+  "기업일반"
+ ],
+ "note": "윤리규정(행동강령).",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-ethics.docx",
+   "size": 39273,
+   "filename": "gn-ethics.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-retention",
+ "name": "기록물 보존 규정",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 제42조 — 3년",
+ "kw": [
+  "기록물",
+  "보존",
+  "규정",
+  "기업일반"
+ ],
+ "note": "기록물 보존 규정. 법정 보존 기간.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/giup/gn-retention.xlsx",
+   "size": 9989,
+   "filename": "gn-retention.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-disaster",
+ "name": "재해·비상 대응 계획서",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "재난 및 안전관리 기본법",
+ "kw": [
+  "재해",
+  "비상",
+  "대응",
+  "기업일반"
+ ],
+ "note": "재해·비상 대응 계획서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-disaster.docx",
+   "size": 39482,
+   "filename": "gn-disaster.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-office-rules",
+ "name": "사무관리 규정",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "행정업무의 운영 및 혁신에 관한 규정(참고)",
+ "kw": [
+  "사무관리",
+  "규정",
+  "문서",
+  "기업일반"
+ ],
+ "note": "사무관리 규정.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-office-rules.docx",
+   "size": 39222,
+   "filename": "gn-office-rules.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "gn-vehicle",
+ "name": "차량운행 규정",
+ "cat": "회사·기업일반",
+ "agency": "서식왕 기업일반",
+ "source": "서식왕 (직접 제작)",
+ "basis": "도로교통법 — 운전자 의무",
+ "kw": [
+  "차량",
+  "운행",
+  "규정",
+  "기업일반"
+ ],
+ "note": "차량운행 규정. 운행일지 의무 안내.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/giup/gn-vehicle.docx",
+   "size": 39285,
+   "filename": "gn-vehicle.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "기업일반"
+},
+{
+ "id": "ex-monthly-result",
+ "name": "월간 경영실적 보고서",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "주식회사 등의 외부감사에 관한 법률 — 재무제표",
+ "kw": [
+  "경영실적",
+  "월간보고",
+  "매출",
+  "영업이익",
+  "수주잔고",
+  "회장보고",
+  "경영"
+ ],
+ "note": "월간 경영실적 1페이지 요약 + 상세 + 추이 그래프. 전월·전년 증감률 자동.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-monthly-result.xlsx",
+   "size": 14210,
+   "filename": "ex-monthly-result.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-weekly",
+ "name": "임원 주간 보고서(1페이지)",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 경영보고",
+ "kw": [
+  "주간보고",
+  "임원보고",
+  "경영",
+  "보고서"
+ ],
+ "note": "주간 업무 보고서. 결론 먼저·지표 3개.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gyeongyeong/ex-weekly.docx",
+   "size": 39288,
+   "filename": "ex-weekly.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-board",
+ "name": "이사회 보고 자료 양식",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제393조 — 이사회 권한",
+ "kw": [
+  "이사회",
+  "보고자료",
+  "안건",
+  "의결",
+  "경영"
+ ],
+ "note": "이사회 보고 자료 양식. 안건 요약·근거·의결 요청.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gyeongyeong/ex-board.docx",
+   "size": 39415,
+   "filename": "ex-board.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-kpi-dash",
+ "name": "경영지표 대시보드",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 경영관리",
+ "kw": [
+  "대시보드",
+  "KPI",
+  "경영지표",
+  "매출",
+  "채권",
+  "재고",
+  "경영"
+ ],
+ "note": "경영지표 대시보드. 핵심 5지표와 추이 그래프.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-kpi-dash.xlsx",
+   "size": 12688,
+   "filename": "ex-kpi-dash.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-pnl-division",
+ "name": "사업부별 손익표",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "기업회계기준 — 손익계산서",
+ "kw": [
+  "손익",
+  "사업부",
+  "매출",
+  "이익",
+  "경영"
+ ],
+ "note": "사업부별 손익표. 매출·변동비·고정비·부문 이익.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-pnl-division.xlsx",
+   "size": 12076,
+   "filename": "ex-pnl-division.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-cashflow",
+ "name": "자금 수지 전망표(13주)",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조",
+ "kw": [
+  "자금수지",
+  "현금흐름",
+  "13주",
+  "자금",
+  "경영"
+ ],
+ "note": "13주 자금 수지 전망표. 주별 잔액과 부족 시점.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-cashflow.xlsx",
+   "size": 12401,
+   "filename": "ex-cashflow.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-investment",
+ "name": "투자 검토 보고서",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 — 감가상각",
+ "kw": [
+  "투자",
+  "ROI",
+  "회수기간",
+  "검토",
+  "경영"
+ ],
+ "note": "투자 검토 보고서. 회수기간·ROI·리스크.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-investment.xlsx",
+   "size": 9880,
+   "filename": "ex-investment.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-newbiz",
+ "name": "신사업 제안서",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 사업기획",
+ "kw": [
+  "신사업",
+  "제안서",
+  "사업계획",
+  "경영"
+ ],
+ "note": "신사업 제안서. 시장·경쟁·수익모델·실행.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gyeongyeong/ex-newbiz.docx",
+   "size": 39322,
+   "filename": "ex-newbiz.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-risk",
+ "name": "리스크 관리 보고서",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제393조 — 이사의 선관주의",
+ "kw": [
+  "리스크",
+  "관리",
+  "경영",
+  "보고"
+ ],
+ "note": "리스크 관리 보고서. 등급·대응·담당.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-risk.xlsx",
+   "size": 10078,
+   "filename": "ex-risk.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-issue",
+ "name": "주요 현안 보고서(경위·현황·대책)",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 경영보고",
+ "kw": [
+  "현안",
+  "보고",
+  "대책",
+  "경영"
+ ],
+ "note": "주요 현안 보고서. 경위·현황·대책·요청.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gyeongyeong/ex-issue.docx",
+   "size": 39100,
+   "filename": "ex-issue.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-instruction",
+ "name": "회장 지시사항 이행 점검표",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 경영보고",
+ "kw": [
+  "지시사항",
+  "이행",
+  "점검",
+  "경영"
+ ],
+ "note": "회장 지시사항 이행 점검표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-instruction.xlsx",
+   "size": 9956,
+   "filename": "ex-instruction.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-onepager",
+ "name": "1페이지 경영 요약 카드",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 경영보고",
+ "kw": [
+  "요약",
+  "1페이지",
+  "경영보고",
+  "카드"
+ ],
+ "note": "1페이지 경영 요약 카드.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-onepager.xlsx",
+   "size": 9523,
+   "filename": "ex-onepager.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-market",
+ "name": "시장 동향 보고서",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 경영기획",
+ "kw": [
+  "시장동향",
+  "동향",
+  "경영",
+  "보고"
+ ],
+ "note": "시장 동향 보고서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gyeongyeong/ex-market.docx",
+   "size": 39050,
+   "filename": "ex-market.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-competitor",
+ "name": "경쟁사 분석표",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "공정거래법 — 부당 표시·광고(비교광고 주의)",
+ "kw": [
+  "경쟁사",
+  "분석",
+  "전략",
+  "경영"
+ ],
+ "note": "경쟁사 분석표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-competitor.xlsx",
+   "size": 9571,
+   "filename": "ex-competitor.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-scenario",
+ "name": "시나리오 분석표",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 경영기획",
+ "kw": [
+  "시나리오",
+  "분석",
+  "손익",
+  "경영"
+ ],
+ "note": "시나리오 분석표. 매출·환율·원가 변동.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-scenario.xlsx",
+   "size": 9210,
+   "filename": "ex-scenario.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-budget-annual",
+ "name": "연간 예산 편성표",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조",
+ "kw": [
+  "예산",
+  "연간예산",
+  "편성",
+  "경영"
+ ],
+ "note": "연간 예산 편성표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-budget-annual.xlsx",
+   "size": 9946,
+   "filename": "ex-budget-annual.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-budget-variance",
+ "name": "예산 대비 실적 분석표",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 경영관리",
+ "kw": [
+  "예산실적",
+  "차이",
+  "분석",
+  "경영"
+ ],
+ "note": "예산 대비 실적 분석표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-budget-variance.xlsx",
+   "size": 9972,
+   "filename": "ex-budget-variance.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-profit-sim",
+ "name": "손익 시뮬레이션표",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조",
+ "kw": [
+  "손익",
+  "시뮬레이션",
+  "손익분기",
+  "경영"
+ ],
+ "note": "손익 시뮬레이션표. 손익분기점 계산.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-profit-sim.xlsx",
+   "size": 9464,
+   "filename": "ex-profit-sim.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-investor",
+ "name": "투자자 보고 자료",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "자본시장법 — 중요 정보 공시(상장사)",
+ "kw": [
+  "투자자",
+  "IR",
+  "보고",
+  "경영"
+ ],
+ "note": "투자자 보고 자료.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gyeongyeong/ex-investor.docx",
+   "size": 39181,
+   "filename": "ex-investor.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-agm",
+ "name": "주주총회 자료",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제363조 — 소집통지(2주 전)",
+ "kw": [
+  "주주총회",
+  "총회",
+  "의결",
+  "경영"
+ ],
+ "note": "주주총회 자료. 안건·의결 요건.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gyeongyeong/ex-agm.docx",
+   "size": 39211,
+   "filename": "ex-agm.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-bod-minutes",
+ "name": "이사회 결의 의사록",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제391조 — 이사회 결의",
+ "kw": [
+  "이사회",
+  "의사록",
+  "결의",
+  "경영"
+ ],
+ "note": "이사회 의사록.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gyeongyeong/ex-bod-minutes.docx",
+   "size": 39254,
+   "filename": "ex-bod-minutes.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-product-pnl",
+ "name": "제품별 손익표",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "기업회계기준",
+ "kw": [
+  "제품손익",
+  "수익성",
+  "원가",
+  "경영"
+ ],
+ "note": "제품별 손익표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-product-pnl.xlsx",
+   "size": 10157,
+   "filename": "ex-product-pnl.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-price-strategy",
+ "name": "가격 전략표",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "공정거래법 — 부당 염매",
+ "kw": [
+  "가격",
+  "할인",
+  "전략",
+  "경영"
+ ],
+ "note": "가격 전략표. 할인 한도와 승인권자.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-price-strategy.xlsx",
+   "size": 9730,
+   "filename": "ex-price-strategy.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-major-contract",
+ "name": "주요 계약 현황표",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "주요계약",
+  "계약현황",
+  "경영"
+ ],
+ "note": "주요 계약 현황표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-major-contract.xlsx",
+   "size": 10214,
+   "filename": "ex-major-contract.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-funding",
+ "name": "자금 조달 계획서",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "은행법 — 대출",
+ "kw": [
+  "자금조달",
+  "대출",
+  "투자",
+  "경영"
+ ],
+ "note": "자금 조달 계획서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-funding.xlsx",
+   "size": 9431,
+   "filename": "ex-funding.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-dividend",
+ "name": "배당 계획표",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제462조 — 배당 가능 이익",
+ "kw": [
+  "배당",
+  "주주",
+  "이익",
+  "경영"
+ ],
+ "note": "배당 계획표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-dividend.xlsx",
+   "size": 9225,
+   "filename": "ex-dividend.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-internal-audit",
+ "name": "내부감사 계획서",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "내부회계관리제도",
+ "kw": [
+  "내부감사",
+  "감사",
+  "계획",
+  "경영"
+ ],
+ "note": "내부감사 계획서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-internal-audit.xlsx",
+   "size": 9646,
+   "filename": "ex-internal-audit.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-esg",
+ "name": "ESG 지표 관리표",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "환경정보 공개법(해당 시)",
+ "kw": [
+  "ESG",
+  "환경",
+  "사회",
+  "지배구조",
+  "경영"
+ ],
+ "note": "ESG 지표 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-esg.xlsx",
+   "size": 10086,
+   "filename": "ex-esg.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-partnership",
+ "name": "제휴 검토서",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "제휴",
+  "협력",
+  "검토",
+  "경영"
+ ],
+ "note": "제휴 검토서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gyeongyeong/ex-partnership.docx",
+   "size": 39101,
+   "filename": "ex-partnership.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-exit",
+ "name": "사업 철수 검토서",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제374조 — 영업 양도(해당 시)",
+ "kw": [
+  "철수",
+  "사업정리",
+  "검토",
+  "경영"
+ ],
+ "note": "사업 철수 검토서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gyeongyeong/ex-exit.docx",
+   "size": 39181,
+   "filename": "ex-exit.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-annual-plan",
+ "name": "연간 경영계획서",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 경영기획",
+ "kw": [
+  "경영계획",
+  "연간",
+  "전략",
+  "예산",
+  "경영"
+ ],
+ "note": "연간 경영계획서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gyeongyeong/ex-annual-plan.docx",
+   "size": 39239,
+   "filename": "ex-annual-plan.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-newsletter",
+ "name": "사내 뉴스레터 기획안",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "개인정보보호법 제15조 — 사진·이름 게재 동의",
+ "kw": [
+  "뉴스레터",
+  "사보",
+  "소식지",
+  "경영"
+ ],
+ "note": "사내 뉴스레터 기획안.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gyeongyeong/ex-newsletter.docx",
+   "size": 39303,
+   "filename": "ex-newsletter.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-annual-settle",
+ "name": "연간 결산 요약표",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "주식회사 등의 외부감사에 관한 법률",
+ "kw": [
+  "결산",
+  "연간",
+  "요약",
+  "경영"
+ ],
+ "note": "연간 결산 요약표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-annual-settle.xlsx",
+   "size": 9627,
+   "filename": "ex-annual-settle.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-dept-scorecard",
+ "name": "부서 성과 스코어카드",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 성과관리",
+ "kw": [
+  "스코어카드",
+  "부서",
+  "성과",
+  "경영"
+ ],
+ "note": "부서 성과 스코어카드.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-dept-scorecard.xlsx",
+   "size": 9794,
+   "filename": "ex-dept-scorecard.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-ma",
+ "name": "M&A 검토서",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제522조 — 합병 절차",
+ "kw": [
+  "M&A",
+  "인수",
+  "합병",
+  "경영"
+ ],
+ "note": "M&A 검토서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gyeongyeong/ex-ma.docx",
+   "size": 39135,
+   "filename": "ex-ma.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-jv",
+ "name": "합작투자(JV) 검토서",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 — 회사 설립",
+ "kw": [
+  "JV",
+  "합작",
+  "투자",
+  "경영"
+ ],
+ "note": "합작투자(JV) 검토서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gyeongyeong/ex-jv.docx",
+   "size": 39170,
+   "filename": "ex-jv.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-strategy",
+ "name": "전략 맵",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 전략기획",
+ "kw": [
+  "전략",
+  "맵",
+  "BSC",
+  "경영"
+ ],
+ "note": "전략 맵(BSC 4관점).",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-strategy.xlsx",
+   "size": 9591,
+   "filename": "ex-strategy.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-board-agenda",
+ "name": "이사회 안건 목록",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제393조 — 이사회 권한",
+ "kw": [
+  "이사회",
+  "안건",
+  "경영"
+ ],
+ "note": "이사회 안건 목록.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-board-agenda.xlsx",
+   "size": 9552,
+   "filename": "ex-board-agenda.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "ex-credit",
+ "name": "신용등급 관리표",
+ "cat": "회사·경영",
+ "agency": "서식왕 경영부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "신용정보의 이용 및 보호에 관한 법률",
+ "kw": [
+  "신용등급",
+  "재무",
+  "경영"
+ ],
+ "note": "신용등급 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gyeongyeong/ex-credit.xlsx",
+   "size": 9518,
+   "filename": "ex-credit.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "경영부"
+},
+{
+ "id": "tr-export-contract",
+ "name": "수출 계약서",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "유엔국제물품매매계약에 관한 협약(CISG)",
+ "kw": [
+  "수출계약",
+  "무역계약",
+  "인코텀즈",
+  "무역",
+  "수출"
+ ],
+ "note": "수출 계약서. 인코텀즈·대금조건·분쟁해결 조항.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/muyeok/tr-export-contract.docx",
+   "size": 39623,
+   "filename": "tr-export-contract.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-incoterms",
+ "name": "인코텀즈 2020 조건표",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "인코텀즈 2020(ICC 간행물 제723호)",
+ "kw": [
+  "인코텀즈",
+  "incoterms",
+  "FOB",
+  "CIF",
+  "무역"
+ ],
+ "note": "인코텀즈 2020 조건표. 비용·위험 이전 지점 비교.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-incoterms.xlsx",
+   "size": 10050,
+   "filename": "tr-incoterms.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-invoice",
+ "name": "상업송장(Commercial Invoice)",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "관세법 — 과세가격 신고",
+ "kw": [
+  "송장",
+  "invoice",
+  "상업송장",
+  "무역",
+  "통관"
+ ],
+ "note": "상업송장(Commercial Invoice). L/C 조건과 문자 일치 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-invoice.xlsx",
+   "size": 9837,
+   "filename": "tr-invoice.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-packing",
+ "name": "패킹리스트(Packing List)",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "UCP600 제14조 — 서류 심사",
+ "kw": [
+  "패킹리스트",
+  "packing",
+  "포장",
+  "무역",
+  "선적"
+ ],
+ "note": "패킹리스트. 포장 단위·중량·용적.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-packing.xlsx",
+   "size": 10000,
+   "filename": "tr-packing.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-co",
+ "name": "원산지증명 신청서",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "대외무역법 제35조 — 원산지 증명",
+ "kw": [
+  "원산지",
+  "C/O",
+  "FTA",
+  "무역",
+  "증명"
+ ],
+ "note": "원산지증명 신청서. FTA 협정별 원산지 판정.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-co.xlsx",
+   "size": 9580,
+   "filename": "tr-co.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-lc-apply",
+ "name": "신용장 개설 신청서",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "UCP600 — 신용장통일규칙",
+ "kw": [
+  "신용장",
+  "L/C",
+  "개설",
+  "무역",
+  "수입"
+ ],
+ "note": "신용장 개설 신청서. 서류 조건·유효기간.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-lc-apply.xlsx",
+   "size": 9640,
+   "filename": "tr-lc-apply.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-lc-check",
+ "name": "신용장 서류 검토 체크리스트",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "UCP600 제14조 — 서류 심사 기준(5 은행영업일)",
+ "kw": [
+  "L/C검토",
+  "서류심사",
+  "UCP600",
+  "무역"
+ ],
+ "note": "L/C 서류 검토 체크리스트. 조건-서류 일치 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-lc-check.xlsx",
+   "size": 10185,
+   "filename": "tr-lc-check.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-bl",
+ "name": "선하증권 확인표(BL)",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "해상법 제852조 — 선하증권 기재사항",
+ "kw": [
+  "선하증권",
+  "B/L",
+  "해상운송",
+  "무역"
+ ],
+ "note": "선하증권(B/L) 확인표. 기재사항·원본 매수.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-bl.xlsx",
+   "size": 9410,
+   "filename": "tr-bl.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-customs-check",
+ "name": "수출입 통관 서류 체크리스트",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "관세법 제241조 — 수입 신고",
+ "kw": [
+  "통관",
+  "수출입",
+  "서류",
+  "체크리스트",
+  "무역"
+ ],
+ "note": "수출입 통관 서류 체크리스트.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-customs-check.xlsx",
+   "size": 10171,
+   "filename": "tr-customs-check.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-duty",
+ "name": "관세·부가세 계산표",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "관세법 제30조 — 과세가격(실제지급가격)",
+ "kw": [
+  "관세",
+  "부가세",
+  "통관",
+  "무역",
+  "수입"
+ ],
+ "note": "관세·부가세 계산표. CIF 과세가격 기준.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-duty.xlsx",
+   "size": 9671,
+   "filename": "tr-duty.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-fx",
+ "name": "환율 관리표",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "외국환거래법 — 외환 거래",
+ "kw": [
+  "환율",
+  "외환",
+  "환차",
+  "무역"
+ ],
+ "note": "환율 관리표. 외화 노출과 환차 영향.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-fx.xlsx",
+   "size": 9541,
+   "filename": "tr-fx.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-claim",
+ "name": "무역 클레임 대응 기록지",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "CISG 제35조 — 계약 적합성",
+ "kw": [
+  "클레임",
+  "무역",
+  "하자",
+  "대응"
+ ],
+ "note": "무역 클레임 대응 기록지. CISG 하자 통지 기간.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/muyeok/tr-claim.docx",
+   "size": 39222,
+   "filename": "tr-claim.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-insurance",
+ "name": "적하보험 부보 신청서",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제694조 — 적하보험",
+ "kw": [
+  "적하보험",
+  "보험",
+  "ICC",
+  "무역"
+ ],
+ "note": "적하보험 부보 신청서. ICC A/B/C 담보 조건.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-insurance.xlsx",
+   "size": 8813,
+   "filename": "tr-insurance.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-shipping-inst",
+ "name": "선적 지시서(Shipping Instruction)",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "UCP600 — 선적 서류",
+ "kw": [
+  "선적지시",
+  "shipping",
+  "포워더",
+  "무역"
+ ],
+ "note": "선적 지시서(Shipping Instruction).",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-shipping-inst.xlsx",
+   "size": 9477,
+   "filename": "tr-shipping-inst.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-forwarder",
+ "name": "포워더 견적 비교표",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "포워더",
+  "운임",
+  "견적",
+  "무역"
+ ],
+ "note": "포워더 견적 비교표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-forwarder.xlsx",
+   "size": 9354,
+   "filename": "tr-forwarder.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-hs",
+ "name": "HS코드 분류표",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "관세협력이사회 HS 협약",
+ "kw": [
+  "HS코드",
+  "품목분류",
+  "관세",
+  "무역"
+ ],
+ "note": "HS코드 분류표. 관세율·규제 요건.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-hs.xlsx",
+   "size": 9800,
+   "filename": "tr-hs.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-import-contract",
+ "name": "수입 계약서",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "CISG",
+ "kw": [
+  "수입계약",
+  "무역",
+  "구매",
+  "계약"
+ ],
+ "note": "수입 계약서. 검사 조건·대금 지급 시점.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/muyeok/tr-import-contract.docx",
+   "size": 39546,
+   "filename": "tr-import-contract.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-export-perf",
+ "name": "수출입 실적 집계표",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "대외무역법 — 무역 통계",
+ "kw": [
+  "수출실적",
+  "무역",
+  "실적",
+  "집계"
+ ],
+ "note": "수출입 실적 집계표. 국가·품목별.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-export-perf.xlsx",
+   "size": 10122,
+   "filename": "tr-export-perf.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-quote",
+ "name": "수출 견적서(Offer Sheet)",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "CISG 제14조 — 청약",
+ "kw": [
+  "수출견적",
+  "견적서",
+  "offer",
+  "무역"
+ ],
+ "note": "수출 견적서(Offer Sheet). 유효기간·인코텀즈.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-quote.xlsx",
+   "size": 9745,
+   "filename": "tr-quote.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-po-ack",
+ "name": "주문 확인서(Order Acknowledgement)",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "CISG 제18조 — 승낙",
+ "kw": [
+  "주문확인",
+  "order",
+  "수출",
+  "무역"
+ ],
+ "note": "주문 확인서(Order Acknowledgement).",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-po-ack.xlsx",
+   "size": 9275,
+   "filename": "tr-po-ack.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-proforma",
+ "name": "프로포마 인보이스",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "UCP600 — 신용장 개설",
+ "kw": [
+  "프로포마",
+  "proforma",
+  "송장",
+  "무역"
+ ],
+ "note": "프로포마 인보이스.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-proforma.xlsx",
+   "size": 9627,
+   "filename": "tr-proforma.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-co-review",
+ "name": "원산지 사후검증 대응표",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "FTA 협정 원산지 검증 조항",
+ "kw": [
+  "원산지검증",
+  "FTA",
+  "소명",
+  "무역"
+ ],
+ "note": "원산지 사후검증 대응표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-co-review.xlsx",
+   "size": 9829,
+   "filename": "tr-co-review.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-airway",
+ "name": "항공운송장(AWB) 확인표",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "UCP600 제23조 — 항공운송서류",
+ "kw": [
+  "AWB",
+  "항공",
+  "운송장",
+  "무역"
+ ],
+ "note": "항공운송장(AWB) 확인표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-airway.xlsx",
+   "size": 9153,
+   "filename": "tr-airway.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-inspection-cert",
+ "name": "검사증명서 발급 요청서",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "대외무역법 — 수출입 검사",
+ "kw": [
+  "검사증명",
+  "검사",
+  "무역",
+  "수출"
+ ],
+ "note": "검사증명서 발급 요청서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-inspection-cert.xlsx",
+   "size": 9199,
+   "filename": "tr-inspection-cert.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-ship-schedule",
+ "name": "선적 일정 관리표",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "UCP600 — 선적기일",
+ "kw": [
+  "선적일정",
+  "선적",
+  "무역",
+  "관리"
+ ],
+ "note": "선적 일정 관리표. 서류 제시 기한 역산.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-ship-schedule.xlsx",
+   "size": 10033,
+   "filename": "tr-ship-schedule.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-exchange",
+ "name": "외화 수취 지급 관리대장",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "외국환거래법 — 외환 거래",
+ "kw": [
+  "외화",
+  "수취",
+  "지급",
+  "환율",
+  "무역"
+ ],
+ "note": "외화 수취·지급 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-exchange.xlsx",
+   "size": 10447,
+   "filename": "tr-exchange.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-nda",
+ "name": "수출입 비밀유지계약서",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "부정경쟁방지법 — 영업비밀",
+ "kw": [
+  "NDA",
+  "비밀유지",
+  "무역",
+  "계약"
+ ],
+ "note": "수출입 비밀유지계약서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/muyeok/tr-nda.docx",
+   "size": 39098,
+   "filename": "tr-nda.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-dispute",
+ "name": "무역 분쟁 대응 경과표",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "CISG — 분쟁 해결",
+ "kw": [
+  "분쟁",
+  "무역",
+  "중재",
+  "대응"
+ ],
+ "note": "무역 분쟁 대응 경과표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-dispute.xlsx",
+   "size": 9976,
+   "filename": "tr-dispute.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-license",
+ "name": "수출입 승인 신청서",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "대외무역법 제11조 — 수출입 승인",
+ "kw": [
+  "수출승인",
+  "승인",
+  "무역",
+  "허가"
+ ],
+ "note": "수출입 승인 신청서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-license.xlsx",
+   "size": 8778,
+   "filename": "tr-license.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-agent",
+ "name": "해외 에이전트 계약 검토서",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제89조 — 상업사용인",
+ "kw": [
+  "에이전트",
+  "대리점",
+  "계약",
+  "무역"
+ ],
+ "note": "해외 에이전트 계약 검토서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/muyeok/tr-agent.docx",
+   "size": 39370,
+   "filename": "tr-agent.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-credit",
+ "name": "바이어 신용조사표",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "신용정보의 이용 및 보호에 관한 법률",
+ "kw": [
+  "바이어",
+  "신용조사",
+  "거래처",
+  "무역"
+ ],
+ "note": "바이어 신용조사표. 신용한도 설정.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-credit.xlsx",
+   "size": 9424,
+   "filename": "tr-credit.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-payment-terms",
+ "name": "대금 결제 조건표",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "UCP600 — 신용장",
+ "kw": [
+  "결제조건",
+  "T/T",
+  "D/P",
+  "D/A",
+  "무역"
+ ],
+ "note": "대금 결제 조건표. 위험도 비교.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-payment-terms.xlsx",
+   "size": 9597,
+   "filename": "tr-payment-terms.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-sample",
+ "name": "수출 샘플 발송 대장",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "관세법 — 소액 면세(해당 시)",
+ "kw": [
+  "샘플",
+  "발송",
+  "수출",
+  "무역"
+ ],
+ "note": "수출 샘플 발송 대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-sample.xlsx",
+   "size": 10287,
+   "filename": "tr-sample.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-trade-show",
+ "name": "해외 전시회 참가 계획서",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 — 판촉비",
+ "kw": [
+  "전시회",
+  "해외",
+  "판촉",
+  "무역"
+ ],
+ "note": "해외 전시회 참가 계획서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-trade-show.xlsx",
+   "size": 9742,
+   "filename": "tr-trade-show.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-buyer-visit",
+ "name": "바이어 방문 일지",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 영업 기록",
+ "kw": [
+  "바이어",
+  "방문",
+  "무역",
+  "기록"
+ ],
+ "note": "바이어 방문 일지.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/muyeok/tr-buyer-visit.docx",
+   "size": 39079,
+   "filename": "tr-buyer-visit.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-price-list",
+ "name": "수출 가격표(Price List)",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "공정거래법 — 부당 차별(해당 시)",
+ "kw": [
+  "가격표",
+  "수출",
+  "단가",
+  "무역"
+ ],
+ "note": "수출 가격표. 인코텀즈·유효기간 표기.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-price-list.xlsx",
+   "size": 10001,
+   "filename": "tr-price-list.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-oem",
+ "name": "OEM 계약 검토서",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상표법 — 사용권",
+ "kw": [
+  "OEM",
+  "계약",
+  "상표",
+  "무역"
+ ],
+ "note": "OEM 계약 검토서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/muyeok/tr-oem.docx",
+   "size": 39329,
+   "filename": "tr-oem.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-logistics-cost",
+ "name": "물류비 정산표",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조 — 손금",
+ "kw": [
+  "물류비",
+  "정산",
+  "운송",
+  "무역"
+ ],
+ "note": "물류비 정산표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-logistics-cost.xlsx",
+   "size": 10224,
+   "filename": "tr-logistics-cost.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-vat-refund",
+ "name": "수출 부가세 환급 신청 내역",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "부가가치세법 제21조 — 영세율",
+ "kw": [
+  "부가세",
+  "환급",
+  "수출",
+  "무역"
+ ],
+ "note": "수출 부가세 환급 신청 내역.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-vat-refund.xlsx",
+   "size": 9923,
+   "filename": "tr-vat-refund.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
+},
+{
+ "id": "tr-market-analysis",
+ "name": "수출 시장 분석표",
+ "cat": "회사·무역",
+ "agency": "서식왕 무역부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 수출전략",
+ "kw": [
+  "수출시장",
+  "시장분석",
+  "무역",
+  "전략"
+ ],
+ "note": "수출 시장 분석표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/muyeok/tr-market-analysis.xlsx",
+   "size": 9478,
+   "filename": "tr-market-analysis.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "무역부"
 }
 ];
