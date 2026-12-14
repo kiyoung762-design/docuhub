@@ -165,16 +165,19 @@ def _band(ws, spec, r, title, hint):
 
 
 def _kv(ws, r, items):
+    """(라벨, 너비) 또는 (라벨, 너비, {"fmt": "#,##0"}) — 세 번째 값이 있으면 숫자 서식 칸이 됩니다."""
     used = 0
-    for label, w in items:
+    for item in items:
+        label, w = item[0], item[1]
+        opt = item[2] if len(item) > 2 and isinstance(item[2], dict) else {}
         lw = 4 if len(label) <= 7 else 5
         if used + lw + w > U:
             r += 1
             used = 0
         _cell(ws, r, used, used + lw - 1, label, f=Font(name=FONT, size=8.8, bold=True, color="44506A"),
               fill=FILL_LABEL, height=24)
-        _cell(ws, r, used + lw, min(U - 1, used + lw - 1 + w), None, fill=FILL_VALUE,
-              align="left", height=24)
+        _cell(ws, r, used + lw, min(U - 1, used + lw - 1 + w), opt.get("v"), fill=FILL_VALUE,
+              align="right" if opt.get("fmt") else "left", height=24, fmt=opt.get("fmt"))
         used += lw + w
     return r + 1
 
@@ -219,12 +222,21 @@ def _table(ws, r, cols, rows, total, rowh, dv, note):
               fill=FILL_HEAD, height=26)
     r += 1
     first = r
+
+    def coll(label):
+        """표 머리글 이름 → 그 칸이 시작하는 실제 열 글자 (병합 격자에 맞춘 값)."""
+        for (c1, _c2), col in zip(spans, cols):
+            if col[0] == label:
+                return get_column_letter(c1 + 1)
+        raise KeyError(f"표에 없는 열 이름: {label}")
+
     for k in range(rows):
         for (c1, c2), col in zip(spans, cols):
             opt = col[2] if len(col) > 2 else {}
             value = None
             if opt.get("f"):
-                value = opt["f"].replace("{r}", str(r))
+                value = re.sub(r"\{c:([^}]+)\}", lambda m: coll(m.group(1)), opt["f"])
+                value = value.replace("{r}", str(r))
             _cell(ws, r, c1, c2, value,
                   f=Font(name=FONT, size=opt.get("size", 9.4), bold=opt.get("b", False),
                          color=opt.get("color", INK)),
@@ -489,11 +501,14 @@ def _dtable(doc, cols, rows=5, total=None, dv=None):
 
 def _dkv(doc, items):
     rows = []
+    def val(item):
+        v = item[1] if len(item) > 1 else ""
+        return "" if isinstance(v, dict) else v
     for i in range(0, len(items), 2):
         pair = items[i:i + 2]
-        row = [pair[0][0], pair[0][1] if len(pair[0]) > 1 else ""]
+        row = [pair[0][0], val(pair[0])]
         if len(pair) > 1:
-            row += [pair[1][0], pair[1][1] if len(pair[1]) > 1 else ""]
+            row += [pair[1][0], val(pair[1])]
         else:
             row += ["", ""]
         rows.append(row)

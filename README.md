@@ -30,6 +30,8 @@ bundles/                가이드별 서식 한 번에 받기 ZIP(한글+PDF·�
 forms.js                서식 색인 데이터 (window.DOCUHUB_FORMS, 공식 818 + 자유 8 + 민간·회사 171 + 회사·경리 94)
 forms/                  자유 양식 파일 (xlsx·docx, 빌드 산출물)
 forms/civil/            민간·회사 양식 파일 171종 (xlsx·docx, 빌드 산출물)
+forms/service/          서비스부(설치·AS·유지보수) 양식 39종 (tools/build_service.py)
+forms/essential/        실생활·실무 필수 양식 23종 (tools/build_service.py)
 forms/kyungri/          경리부 양식 파일 94종 (xlsx·docx, tools/build_kyungri.py 산출물)
 forms/premium/          프리미엄 자동계산 6종 (xlsx 5·docx 1, 빌드 산출물)
 manifest.webmanifest    PWA 설치 정보 (name: 서식왕)

@@ -38,6 +38,7 @@
     '회사·영업':        { fg: '#0b5c8a', bg: '#eaf6fd', bd: '#b3ddf3', solid: '#0d8fc9' },
     '회사·기획비서':    { fg: '#4a3a8a', bg: '#f2f0ff', bd: '#cbc3f7', solid: '#6b55d9' },
     '회사·경리':        { fg: '#0b6b52', bg: '#e9fbf4', bd: '#a9e9d3', solid: '#0f9d76' },
+    '회사·서비스':      { fg: '#0e7490', bg: '#ecfeff', bd: '#a5f3fc', solid: '#06b6d4' },
     '민간·회사':        { fg: '#b3401c', bg: '#fff0ea', bd: '#ffc0ad', solid: '#ff6b4a' },
     '자유 양식':        { fg: '#b3401c', bg: '#fff0ea', bd: '#ffc0ad', solid: '#ff6b4a' },
     '프리미엄·연말 필수': { fg: '#7a5a1c', bg: '#fff6df', bd: '#e8c46a', solid: '#c9a227' }

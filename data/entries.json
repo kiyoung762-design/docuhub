@@ -73599,5 +73599,1765 @@
   "type": "civil",
   "xlsxTier": null,
   "dept": "경영부"
+ },
+ {
+  "id": "svc-install-precheck",
+  "name": "설치 전 현장 확인서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "설치전확인",
+   "현장확인",
+   "사전점검",
+   "에어컨설치",
+   "배관",
+   "양중"
+  ],
+  "note": "설치 전 현장 확인서. 냉방 면적·전원·배관·양중.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-install-precheck.xlsx",
+    "size": 10808,
+    "filename": "svc-install-precheck.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-install-complete",
+  "name": "설치 완료 확인서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "설치완료",
+   "완료확인",
+   "시운전",
+   "납품",
+   "에어컨"
+  ],
+  "note": "설치 완료 확인서. 기기 정보·시운전·냉매·고객 서명.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-install-complete.xlsx",
+    "size": 10720,
+    "filename": "svc-install-complete.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-test-run",
+  "name": "시운전 점검표",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "시운전",
+   "운전점검",
+   "냉방",
+   "소음",
+   "설치"
+  ],
+  "note": "시운전 점검표. 냉방·난방·소음·배수.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-test-run.xlsx",
+    "size": 10281,
+    "filename": "svc-test-run.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-pipe-pressure",
+  "name": "배관 압력시험 기록서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "압력시험",
+   "기밀시험",
+   "누설",
+   "질소",
+   "배관"
+  ],
+  "note": "배관 압력시험 기록서. 압력 강하·판정.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-pipe-pressure.xlsx",
+    "size": 10192,
+    "filename": "svc-pipe-pressure.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-ground-check",
+  "name": "전원·접지 확인서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "접지",
+   "전원",
+   "차단기",
+   "누설",
+   "전기"
+  ],
+  "note": "전원·접지 확인서. 전압·차단기·접지저항.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-ground-check.xlsx",
+    "size": 10228,
+    "filename": "svc-ground-check.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-carry-inout",
+  "name": "자재 반입·반출 확인서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "반입",
+   "반출",
+   "자재",
+   "관리사무소",
+   "공동주택"
+  ],
+  "note": "자재 반입·반출 확인서. 관리주체 제출용.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-carry-inout.xlsx",
+    "size": 10373,
+    "filename": "svc-carry-inout.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-extra-work",
+  "name": "추가 공사 견적서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "추가공사",
+   "추가견적",
+   "현장추가",
+   "견적서",
+   "설치"
+  ],
+  "note": "추가 공사 견적서. 항목·금액·고객 승인.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-extra-work.xlsx",
+    "size": 10425,
+    "filename": "svc-extra-work.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-install-reject",
+  "name": "설치 불가·보류 사유서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "설치불가",
+   "보류",
+   "사유서",
+   "재방문",
+   "현장"
+  ],
+  "note": "설치 불가·보류 사유서. 사유·대안·재방문 조건.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/service/svc-install-reject.docx",
+    "size": 39549,
+    "filename": "svc-install-reject.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-drill-consent",
+  "name": "천장·벽체 천공 동의서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "천공",
+   "동의서",
+   "타공",
+   "복구",
+   "벽체"
+  ],
+  "note": "천장·벽체 천공 동의서. 위치·복구 범위 합의.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/service/svc-drill-consent.docx",
+    "size": 39475,
+    "filename": "svc-drill-consent.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-hoa-notice",
+  "name": "공동주택 설치 협의 요청서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "관리사무소",
+   "공동주택",
+   "실외기",
+   "협의",
+   "아파트"
+  ],
+  "note": "공동주택 설치 협의 요청서. 위치·소음·일정.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/service/svc-hoa-notice.docx",
+    "size": 39473,
+    "filename": "svc-hoa-notice.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-install-warranty",
+  "name": "설치 하자보증서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "하자보증",
+   "보증서",
+   "설치",
+   "보증기간",
+   "AS"
+  ],
+  "note": "설치 하자보증서. 기간·범위·제외 사항.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/service/svc-install-warranty.docx",
+    "size": 39450,
+    "filename": "svc-install-warranty.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-call-intake",
+  "name": "서비스 접수 기록지",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "AS접수",
+   "서비스접수",
+   "수리요청",
+   "출동",
+   "고장"
+  ],
+  "note": "서비스 접수 기록지. 증상·방문 조건·접수번호.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-call-intake.xlsx",
+    "size": 10203,
+    "filename": "svc-call-intake.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-field-report",
+  "name": "현장 서비스 보고서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "서비스보고",
+   "현장보고",
+   "수리",
+   "진단",
+   "AS"
+  ],
+  "note": "현장 서비스 보고서. 증상·원인·조치·측정값.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-field-report.xlsx",
+    "size": 10309,
+    "filename": "svc-field-report.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-repair-quote",
+  "name": "수리 견적서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "수리견적",
+   "견적서",
+   "공임",
+   "출장비",
+   "AS"
+  ],
+  "note": "수리 견적서. 부품·공임·출장비·승인.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-repair-quote.xlsx",
+    "size": 10668,
+    "filename": "svc-repair-quote.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-free-paid",
+  "name": "무상·유상 판정표",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "무상수리",
+   "유상수리",
+   "보증기간",
+   "판정",
+   "AS"
+  ],
+  "note": "무상·유상 판정표. 보증기간·원인별 자동 판정.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-free-paid.xlsx",
+    "size": 11069,
+    "filename": "svc-free-paid.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-service-confirm",
+  "name": "서비스 완료 확인서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "서비스완료",
+   "완료확인",
+   "수리확인",
+   "고객서명",
+   "AS"
+  ],
+  "note": "서비스 완료 확인서. 작업·비용·고객 서명.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/service/svc-service-confirm.docx",
+    "size": 39427,
+    "filename": "svc-service-confirm.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-maint-contract",
+  "name": "기기 유지보수 계약서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "유지보수계약",
+   "점검계약",
+   "보수계약",
+   "설비",
+   "계약서"
+  ],
+  "note": "기기 유지보수 계약서. 주기·범위·요금·해지.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/service/svc-maint-contract.docx",
+    "size": 40049,
+    "filename": "svc-maint-contract.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-maint-check",
+  "name": "정기점검 체크리스트",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "정기점검",
+   "체크리스트",
+   "점검표",
+   "유지보수",
+   "설비"
+  ],
+  "note": "정기점검 체크리스트. 기기·배관·전기·배수.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-maint-check.xlsx",
+    "size": 10740,
+    "filename": "svc-maint-check.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-maint-report",
+  "name": "정기점검 결과 보고서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "점검결과",
+   "보고서",
+   "유지보수",
+   "설비",
+   "조치"
+  ],
+  "note": "정기점검 결과 보고서. 이상 항목·조치 제안.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-maint-report.xlsx",
+    "size": 10824,
+    "filename": "svc-maint-report.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-indoor-clean",
+  "name": "실내기 세척 기록지",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "세척",
+   "실내기",
+   "분해청소",
+   "청소",
+   "에어컨"
+  ],
+  "note": "실내기 세척 기록지. 범위·약품·건조·시운전.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-indoor-clean.xlsx",
+    "size": 9846,
+    "filename": "svc-indoor-clean.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-refrigerant-recover",
+  "name": "냉매 회수·충전 기록서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "냉매",
+   "회수",
+   "충전",
+   "프레온",
+   "가스"
+  ],
+  "note": "냉매 회수·충전 기록서. 회수량·충전량·누설 확인.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-refrigerant-recover.xlsx",
+    "size": 10437,
+    "filename": "svc-refrigerant-recover.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-machine-card",
+  "name": "설비 이력 카드",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "이력카드",
+   "설비",
+   "기기",
+   "이력",
+   "관리"
+  ],
+  "note": "설비 이력 카드. 기본 정보·수리 이력·교체 권고.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-machine-card.xlsx",
+    "size": 10850,
+    "filename": "svc-machine-card.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-guide-notice",
+  "name": "서비스 이용 안내문",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "안내문",
+   "이용안내",
+   "사용법",
+   "고객",
+   "서비스"
+  ],
+  "note": "서비스 이용 안내문. 사용법·증상·연락처·보증.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/service/svc-guide-notice.docx",
+    "size": 39577,
+    "filename": "svc-guide-notice.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-privacy-consent",
+  "name": "서비스 개인정보 수집·이용 동의서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "개인정보",
+   "동의서",
+   "수집이용",
+   "방문",
+   "고객"
+  ],
+  "note": "서비스 개인정보 수집·이용 동의서. 항목·기간·파기.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/service/svc-privacy-consent.docx",
+    "size": 39687,
+    "filename": "svc-privacy-consent.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-defect-confirm",
+  "name": "하자 담보 책임 확인서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "하자",
+   "담보",
+   "책임",
+   "보수",
+   "확인서"
+  ],
+  "note": "하자 담보 책임 확인서. 원인·범위·처리 기한.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/service/svc-defect-confirm.docx",
+    "size": 39493,
+    "filename": "svc-defect-confirm.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-quote-standard",
+  "name": "설치 견적서(표준형)",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "설치견적",
+   "견적서",
+   "에어컨",
+   "공임",
+   "철거"
+  ],
+  "note": "설치 견적서(표준형). 기기·자재·공임·철거.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-quote-standard.xlsx",
+    "size": 11377,
+    "filename": "svc-quote-standard.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-price-table",
+  "name": "서비스 단가표",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "단가표",
+   "요금",
+   "출동비",
+   "점검비",
+   "서비스"
+  ],
+  "note": "서비스 단가표. 출동·점검·부품 요금.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-price-table.xlsx",
+    "size": 11001,
+    "filename": "svc-price-table.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-partner-install-contract",
+  "name": "위탁 설치 계약서(협력기사)",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "위탁",
+   "협력기사",
+   "도급",
+   "설치",
+   "계약서"
+  ],
+  "note": "위탁 설치 계약서. 범위·단가·안전·하자.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/service/svc-partner-install-contract.docx",
+    "size": 39774,
+    "filename": "svc-partner-install-contract.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-terms-consent",
+  "name": "서비스 이용약관 동의서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "이용약관",
+   "동의서",
+   "취소",
+   "환불",
+   "서비스"
+  ],
+  "note": "서비스 이용약관 동의서. 요금·취소·환불 기준.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/service/svc-terms-consent.docx",
+    "size": 39463,
+    "filename": "svc-terms-consent.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-travel-fee",
+  "name": "출장비·교통비 기준표",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "출장비",
+   "교통비",
+   "거리",
+   "요금",
+   "기준"
+  ],
+  "note": "출장비·교통비 기준표. 지역별 요금.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-travel-fee.xlsx",
+    "size": 10525,
+    "filename": "svc-travel-fee.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-cancel-transfer",
+  "name": "해지·양도 신청서",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "해지",
+   "양도",
+   "신청서",
+   "계약",
+   "고객"
+  ],
+  "note": "해지·양도 신청서. 사유·정산·정보 변경.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/service/svc-cancel-transfer.docx",
+    "size": 39509,
+    "filename": "svc-cancel-transfer.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-material-price",
+  "name": "설치 자재 단가표",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "자재",
+   "단가표",
+   "동관",
+   "전선",
+   "설치"
+  ],
+  "note": "설치 자재 단가표. 규격별 매입·판매 단가.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-material-price.xlsx",
+    "size": 10869,
+    "filename": "svc-material-price.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-refrigerant-cylinder",
+  "name": "냉매 용기 보관·검사 대장",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "냉매",
+   "용기",
+   "보관",
+   "검사",
+   "고압가스"
+  ],
+  "note": "냉매 용기 보관·검사 대장. 검사 기한·보관 상태.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-refrigerant-cylinder.xlsx",
+    "size": 10683,
+    "filename": "svc-refrigerant-cylinder.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-material-calc",
+  "name": "배관·전선 자재 소요량 계산표",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "소요량",
+   "배관",
+   "전선",
+   "자재",
+   "계산"
+  ],
+  "note": "배관·전선 자재 소요량 계산표. 여유율 포함.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-material-calc.xlsx",
+    "size": 10499,
+    "filename": "svc-material-calc.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-safety-check",
+  "name": "설치 현장 안전 점검표",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "안전점검",
+   "현장안전",
+   "설치",
+   "위험",
+   "점검"
+  ],
+  "note": "설치 현장 안전 점검표. 작업 전·중·후.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-safety-check.xlsx",
+    "size": 10723,
+    "filename": "svc-safety-check.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-safety-briefing",
+  "name": "출동 전 안전 브리핑 기록지",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "브리핑",
+   "TBM",
+   "안전회의",
+   "위험요인",
+   "출동"
+  ],
+  "note": "출동 전 안전 브리핑 기록지. 위험 요인·서명.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-safety-briefing.xlsx",
+    "size": 9980,
+    "filename": "svc-safety-briefing.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-safety-edu",
+  "name": "서비스 안전교육 일지",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "안전교육",
+   "교육일지",
+   "정기교육",
+   "기사",
+   "기록"
+  ],
+  "note": "서비스 안전교육 일지. 주제·시간·참석자.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-safety-edu.xlsx",
+    "size": 10025,
+    "filename": "svc-safety-edu.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-work-quality",
+  "name": "시공 품질 점검표",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "시공",
+   "품질",
+   "마감",
+   "단열",
+   "점검"
+  ],
+  "note": "시공 품질 점검표. 배관·단열·전선·배수.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-work-quality.xlsx",
+    "size": 10474,
+    "filename": "svc-work-quality.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "svc-job-profit",
+  "name": "출동 건별 손익 계산표",
+  "cat": "회사·서비스",
+  "agency": "서식왕 서비스부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(설치·서비스 현장 실무)",
+  "kw": [
+   "손익",
+   "이익",
+   "마진",
+   "출동",
+   "원가"
+  ],
+  "note": "출동 건별 손익 계산표. 수입·비용·마진.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/service/svc-job-profit.xlsx",
+    "size": 10462,
+    "filename": "svc-job-profit.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "서비스부"
+ },
+ {
+  "id": "ess-will",
+  "name": "유언장(자필증서)",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "유언",
+   "유언장",
+   "자필유언",
+   "상속",
+   "재산"
+  ],
+  "note": "유언장(자필증서). 전문 자필·연월일·주소·성명·날인.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-will.docx",
+    "size": 40014,
+    "filename": "ess-will.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "법률·분쟁"
+ },
+ {
+  "id": "ess-inheritance-agreement",
+  "name": "상속재산분할협의서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "상속",
+   "재산분할",
+   "협의서",
+   "상속등기",
+   "유산"
+  ],
+  "note": "상속재산분할협의서. 상속인 전원 서명·날인.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-inheritance-agreement.docx",
+    "size": 40152,
+    "filename": "ess-inheritance-agreement.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "법률·분쟁"
+ },
+ {
+  "id": "ess-criminal-complaint",
+  "name": "고소장",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "고소",
+   "고소장",
+   "형사",
+   "경찰",
+   "피해"
+  ],
+  "note": "고소장. 인적사항·범죄사실·증거 목록.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-criminal-complaint.docx",
+    "size": 40303,
+    "filename": "ess-criminal-complaint.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "법률·분쟁"
+ },
+ {
+  "id": "ess-grievance",
+  "name": "진정서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "진정",
+   "진정서",
+   "민원",
+   "기관",
+   "요구"
+  ],
+  "note": "진정서. 사실·요구 사항·증거.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-grievance.docx",
+    "size": 39472,
+    "filename": "ess-grievance.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "법률·분쟁"
+ },
+ {
+  "id": "ess-clemency",
+  "name": "탄원서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "탄원",
+   "탄원서",
+   "선처",
+   "재판",
+   "양형"
+  ],
+  "note": "탄원서. 관계·탄원 사유·서명.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-clemency.docx",
+    "size": 39266,
+    "filename": "ess-clemency.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "법률·분쟁"
+ },
+ {
+  "id": "ess-reflection-letter",
+  "name": "반성문",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "반성문",
+   "반성",
+   "선처",
+   "사과",
+   "재판"
+  ],
+  "note": "반성문. 사실 인정·반성·개선 계획.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-reflection-letter.docx",
+    "size": 39198,
+    "filename": "ess-reflection-letter.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "법률·분쟁"
+ },
+ {
+  "id": "ess-accident-settlement",
+  "name": "사고 처리 합의서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "합의서",
+   "사고",
+   "합의금",
+   "위자료",
+   "교통사고"
+  ],
+  "note": "사고 처리 합의서. 손해 항목·합의금·부제소.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-accident-settlement.docx",
+    "size": 39944,
+    "filename": "ess-accident-settlement.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "법률·분쟁"
+ },
+ {
+  "id": "ess-fact-confirmation",
+  "name": "사실확인서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "사실확인",
+   "확인서",
+   "진술",
+   "증명",
+   "확인"
+  ],
+  "note": "사실확인서. 확인 사실·근거·서명.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-fact-confirmation.docx",
+    "size": 39415,
+    "filename": "ess-fact-confirmation.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "생활·가족"
+ },
+ {
+  "id": "ess-minor-consent",
+  "name": "미성년자 보호자 동의서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "보호자",
+   "동의서",
+   "미성년",
+   "체험",
+   "참가"
+  ],
+  "note": "미성년자 보호자 동의서. 참가·응급·촬영 동의.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-minor-consent.docx",
+    "size": 39538,
+    "filename": "ess-minor-consent.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "생활·가족"
+ },
+ {
+  "id": "ess-portrait-consent",
+  "name": "초상권·사진 사용 동의서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "초상권",
+   "사진",
+   "동의서",
+   "촬영",
+   "홍보"
+  ],
+  "note": "초상권·사진 사용 동의서. 목적·매체·기간.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-portrait-consent.docx",
+    "size": 39538,
+    "filename": "ess-portrait-consent.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "생활·가족"
+ },
+ {
+  "id": "ess-noise-request",
+  "name": "층간소음 배려 요청서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "층간소음",
+   "소음",
+   "이웃",
+   "요청서",
+   "배려"
+  ],
+  "note": "층간소음 배려 요청서. 발생 기록·요청 사항.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-noise-request.docx",
+    "size": 39892,
+    "filename": "ess-noise-request.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "생활·가족"
+ },
+ {
+  "id": "ess-house-lease",
+  "name": "주택 임대차 계약서(일반형)",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "임대차",
+   "전세",
+   "월세",
+   "계약서",
+   "보증금"
+  ],
+  "note": "주택 임대차 계약서(일반형). 보증금·차임·특약.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-house-lease.docx",
+    "size": 39768,
+    "filename": "ess-house-lease.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "주거·임대차"
+ },
+ {
+  "id": "ess-lease-termination",
+  "name": "임대차 계약 해지 통보서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "해지",
+   "통보서",
+   "임대차",
+   "퇴거",
+   "내용증명"
+  ],
+  "note": "임대차 계약 해지 통보서. 사유·효력일·정산.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-lease-termination.docx",
+    "size": 39524,
+    "filename": "ess-lease-termination.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "주거·임대차"
+ },
+ {
+  "id": "ess-rent-receipt",
+  "name": "월세 납입 확인서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "월세",
+   "납입",
+   "확인서",
+   "임대료",
+   "증빙"
+  ],
+  "note": "월세 납입 확인서. 납입 내역·임대인 확인.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/essential/ess-rent-receipt.xlsx",
+    "size": 9906,
+    "filename": "ess-rent-receipt.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "주거·임대차"
+ },
+ {
+  "id": "ess-deposit-claim",
+  "name": "임대차 보증금 반환 청구서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "보증금",
+   "반환",
+   "청구",
+   "임대차",
+   "지급명령"
+  ],
+  "note": "임대차 보증금 반환 청구서. 금액·기한·절차.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-deposit-claim.docx",
+    "size": 39868,
+    "filename": "ess-deposit-claim.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "주거·임대차"
+ },
+ {
+  "id": "ess-used-car",
+  "name": "중고차 매매 계약서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "중고차",
+   "매매",
+   "자동차",
+   "계약서",
+   "이전등록"
+  ],
+  "note": "중고차 매매 계약서. 차량 상태·대금·이전등록.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-used-car.docx",
+    "size": 39722,
+    "filename": "ess-used-car.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "거래·계약"
+ },
+ {
+  "id": "ess-freelance-contract",
+  "name": "프리랜서 용역계약서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "프리랜서",
+   "외주",
+   "용역",
+   "계약서",
+   "도급"
+  ],
+  "note": "프리랜서 용역계약서. 업무·대금·저작권·해지.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-freelance-contract.docx",
+    "size": 40133,
+    "filename": "ess-freelance-contract.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "거래·계약"
+ },
+ {
+  "id": "ess-privacy-entrust",
+  "name": "개인정보 처리 위탁 계약서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "개인정보",
+   "위탁",
+   "수탁",
+   "계약서",
+   "보안"
+  ],
+  "note": "개인정보 처리 위탁 계약서. 범위·안전조치·파기.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-privacy-entrust.docx",
+    "size": 39743,
+    "filename": "ess-privacy-entrust.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "거래·계약"
+ },
+ {
+  "id": "ess-receipt",
+  "name": "수기 영수증 양식",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "영수증",
+   "수기",
+   "현금",
+   "교부",
+   "증빙"
+  ],
+  "note": "수기 영수증 양식. 품목·금액·서명.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/essential/ess-receipt.xlsx",
+    "size": 10446,
+    "filename": "ess-receipt.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "거래·계약"
+ },
+ {
+  "id": "ess-deposit-received",
+  "name": "입금 확인서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "입금",
+   "확인서",
+   "이체",
+   "대금",
+   "수금"
+  ],
+  "note": "입금 확인서. 금액·일시·용도·잔액.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-deposit-received.docx",
+    "size": 39302,
+    "filename": "ess-deposit-received.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "거래·계약"
+ },
+ {
+  "id": "ess-gift-contract",
+  "name": "증여 계약서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "증여",
+   "증여계약",
+   "재산",
+   "증여세",
+   "가족"
+  ],
+  "note": "증여 계약서. 재산·가액·조건·세무 신고.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-gift-contract.docx",
+    "size": 39870,
+    "filename": "ess-gift-contract.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "거래·계약"
+ },
+ {
+  "id": "ess-income-confirm",
+  "name": "급여 지급 확인서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "급여",
+   "확인서",
+   "소득",
+   "재직",
+   "증빙"
+  ],
+  "note": "급여 지급 확인서. 재직·지급 내역·용도.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/essential/ess-income-confirm.xlsx",
+    "size": 9951,
+    "filename": "ess-income-confirm.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "일·소득"
+ },
+ {
+  "id": "ess-retirement-confirm",
+  "name": "퇴직 확인서",
+  "cat": "민간·회사",
+  "agency": "서식왕 ",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+  "kw": [
+   "퇴직",
+   "확인서",
+   "재직기간",
+   "경력",
+   "이직"
+  ],
+  "note": "퇴직 확인서. 재직 기간·직위·퇴직 사유.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/essential/ess-retirement-confirm.docx",
+    "size": 39350,
+    "filename": "ess-retirement-confirm.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "",
+  "subcat": "일·소득"
  }
 ]
