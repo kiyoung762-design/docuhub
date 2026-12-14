@@ -599,9 +599,104 @@
       $('req-body').value = '';
       $('req-submit').textContent = '보냈어요';
       if (isNew) $('req-submit').disabled = true;
+      // 보낸 요청을 '내 요청'에 남긴다(로그인했으면 계정에도)
+      try {
+        logRequest(isNew ? name : ((f && f.name) || name || '서식 요청'),
+          requestKindLabel(REQ.kind), body || (isNew ? ('검색어: ' + (REQ.query || name)) : ''));
+      } catch (e) { }
     }, 1200);
   }
   window.submitRequest = submitRequest;
+
+  /* ── 내 요청 기록 + 구글 로그인(선택) ────────────────────────────────
+     보낸 요청을 이 기기에 남기고, 로그인하면 계정과 기기 사이에 잇는다.
+     로그인하지 않아도 지금처럼 요청만 보내고 끝난다. */
+  var REQ_LOG_KEY = 'seosikwang_requests_v1';
+  var REQ_COL = 'requests';
+
+  function loadReqLog() {
+    try { var a = JSON.parse(localStorage.getItem(REQ_LOG_KEY) || '[]'); return Array.isArray(a) ? a : []; }
+    catch (e) { return []; }
+  }
+  function saveReqLog(a) {
+    try { localStorage.setItem(REQ_LOG_KEY, JSON.stringify(a.slice(0, 200))); } catch (e) { }
+  }
+  function reqCountPaint() {
+    var n = loadReqLog().length;
+    var el = document.getElementById('reqCount');
+    if (!el) return n;
+    el.textContent = n > 99 ? '99+' : String(n);
+    el.style.display = n ? '' : 'none';
+    return n;
+  }
+  function reqDateText(ms) {
+    try {
+      var d = new Date(ms);
+      return (d.getMonth() + 1) + '.' + d.getDate() + ' ' + ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2);
+    } catch (e) { return ''; }
+  }
+  function logRequest(title, kind, body) {
+    var id = 'r' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    var item = { id: id, title: title, kind: kind || '', body: body || '', at: Date.now() };
+    var list = loadReqLog();
+    list.unshift(item);
+    saveReqLog(list);
+    reqCountPaint();
+    try { if (window.PKL && window.PKL.user()) window.PKL.put(REQ_COL, id, item); } catch (e) { }
+  }
+  function openMyRequests() {
+    if (!window.PKL) {
+      shareToast('내 요청 기록을 불러오지 못했어요');
+      return;
+    }
+    window.PKL.sheet(function () {
+      var list = loadReqLog();
+      return {
+        title: '📋 내 요청',
+        subtitle: window.PKL.user() ? '로그인한 계정과 이어지는 중' : '이 기기에만 저장돼요',
+        accent: '#ffb200',
+        empty: '아직 보낸 요청이 없어요.\n찾는 서식이 없으면 앱에서 요청을 보내 보세요.',
+        items: list.map(function (it) {
+          return {
+            id: it.id,
+            title: it.title || '(제목 없음)',
+            sub: (it.kind ? it.kind + ' · ' : '') + reqDateText(it.at),
+            removeLabel: '지우기',
+            onRemove: function () {
+              var rest = loadReqLog().filter(function (x) { return x.id !== it.id; });
+              saveReqLog(rest);
+              reqCountPaint();
+              try { if (window.PKL && window.PKL.user()) window.PKL.del(REQ_COL, it.id); } catch (e) { }
+            }
+          };
+        })
+      };
+    });
+  }
+  window.openMyRequests = openMyRequests;
+
+  function mergeReqFromCloud() {
+    try { if (!window.PKL || !window.PKL.user()) return; } catch (e) { return; }
+    window.PKL.pull(REQ_COL).then(function (remote) {
+      var list = loadReqLog();
+      var have = {};
+      list.forEach(function (x) { have[x.id] = true; });
+      var added = 0;
+      Object.keys(remote).forEach(function (id) {
+        var d = remote[id] || {};
+        if (!have[id]) { d.id = id; list.push(d); added += 1; }
+      });
+      var push = list.filter(function (x) { return !remote[x.id]; })
+        .map(function (x) { return { id: x.id, data: x }; });
+      if (added) {
+        list.sort(function (a, b) { return (b.at || 0) - (a.at || 0); });
+        saveReqLog(list);
+        reqCountPaint();
+        shareToast('계정의 요청 ' + added + '건을 이 기기에 담았어요');
+      }
+      if (push.length) window.PKL.putMany(REQ_COL, push);
+    }).catch(function () { });
+  }
 
   function requestBtn(f, kind) {
     var excel = kind === 'excel';
@@ -1141,6 +1236,13 @@
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') { closeInfo(); closeRequest(); }
     });
+
+    // 구글 로그인(선택) — 내 요청 기록을 계정과 기기 사이에 잇는다
+    if (window.PKL) {
+      window.PKL.mount(document.getElementById('pklAuth'), { key: 'docuhub', toast: shareToast });
+      window.PKL.onUser(function (u) { if (u) mergeReqFromCloud(); });
+    }
+    reqCountPaint();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

@@ -166,6 +166,12 @@
           <a href="#sources" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-bold text-[#7a6448] hover:bg-[#fff3d9] transition">
             <i class="fa-solid fa-link text-[11px] text-[#d0a860]"></i> 출처
           </a>
+          <button type="button" onclick="openMyRequests()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-white border-2 border-[#ffe0a8] text-[#8a5a00] text-xs font-extrabold transition active:scale-95" title="내가 보낸 서식 요청" aria-label="내가 보낸 서식 요청">
+            <i class="fa-solid fa-clipboard-list text-[11px]"></i>
+            <span class="hidden sm:inline">내 요청</span>
+            <b id="reqCount" style="display:none;background:#ffb200;color:#fff;border-radius:999px;padding:0 5px;font-size:10px;line-height:15px">0</b>
+          </button>
+          <div id="pklAuth" class="flex items-center"></div>
           <button type="button" onclick="shareApp()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border-2 border-[#ffe0a8] text-[#8a5a00] text-xs font-extrabold transition active:scale-95" aria-label="서식왕을 카카오톡으로 공유" title="카톡으로 서식왕 보내기">
             <i class="fa-solid fa-share-nodes text-[11px]"></i>
             <span class="hidden sm:inline">공유</span>
@@ -457,8 +463,9 @@
   <!-- 공유 결과 알림 (짧게 떠 있다 사라짐) -->
   <div id="share-toast" class="hidden fixed left-1/2 -translate-x-1/2 bottom-24 z-[60] max-w-[86vw] px-4 py-2.5 rounded-full text-white text-[12px] font-bold shadow-lg text-center" style="background:rgba(36,28,20,.92)"></div>
 
-  <script src="forms.js?v=202612141406"></script>
-  <script src="app.js?v=202612141406"></script>
+  <script src="pkl-auth.js"></script>
+  <script src="forms.js?v=202612141445"></script>
+  <script src="app.js?v=202612141445"></script>
   <script>
     // 인앱(카톡·네이버·인스타) 브라우저 판정 — 세 앱(급똥·산타박스·서식왕)이 같은 규칙을 쓴다.
     function getInAppEnv() {

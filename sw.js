@@ -1,6 +1,6 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v9'; // v9: 법인·등기 본점·주사무소 이전 16 (법인·등기 33, 총 997종)
-const SHELL = ['./', './index.html', './app.js', './forms.js', './manifest.webmanifest'];
+const CACHE = 'seosikwang-v10'; // v10: 구글 로그인(선택) + 내 요청 기록을 기기 사이에 잇기
+const SHELL = ['./', './index.html', './app.js', './pkl-auth.js', './forms.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
