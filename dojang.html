@@ -863,12 +863,12 @@
       g.save();
       g.textAlign = 'center';
       g.textBaseline = 'middle';
-      g.font = '900 ' + fs + 'px "Noto Serif KR", "Nanum Myeongjo", "Malgun Gothic", serif';
+      g.font = '900 ' + fs + 'px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Serif KR", serif';
       if (sealState.ink === 'solid') g.globalCompositeOperation = 'destination-out';
       g.fillStyle = color;
       g.strokeStyle = color;
       g.lineJoin = 'round';
-      g.lineWidth = Math.max(1.5, fs * 0.028);
+      g.lineWidth = Math.max(2, fs * 0.035);
       for (var k = 0; k < chars.length; k++) {
         var pt = L.pts[k];
         var jx = (k % 2 ? 1 : -1) * S * 0.0025;
@@ -891,7 +891,7 @@
       g.globalAlpha = 0.16;
       g.drawImage(copy, S * 0.0016, S * 0.0016);
       g.restore();
-      applyTexture(sealCv, 0.34);
+      applyTexture(sealCv, 0.42);
     }
     if (sealState.withQr) paintQr();
   }
@@ -1339,7 +1339,7 @@
       document.fonts.ready.then(function () { renderTxtSig(); renderSeal(); });
     }
     if (document.fonts && document.fonts.load) {
-      document.fonts.load('900 100px "Noto Serif KR"', '김기영印').then(function () { renderSeal(); }).catch(function () {});
+      document.fonts.load('900 100px "Malgun Gothic"', '김기영印').then(function () { renderSeal(); }).catch(function () {});
       document.fonts.load('100px "Nanum Brush Script"', '김기영').then(function () { renderTxtSig(); }).catch(function () {});
       document.fonts.load('100px "Nanum Pen Script"', '김기영').then(function () { renderTxtSig(); }).catch(function () {});
     }
