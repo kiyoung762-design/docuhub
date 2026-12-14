@@ -1,7 +1,7 @@
 // 서식왕 서식 색인 (자유 양식은 tools/build_forms.py 가 만든 forms/ 파일을 가리킵니다)
 // 마지막 링크 확인: 2026-12-14 KST
 window.DOCUHUB_VERIFIED = "2026-12-14";
-window.DOCUHUB_CATEGORIES = ["전체", "회사·영업", "회사·기획비서", "회사·경리", "프리미엄·연말 필수", "부동산·임대차", "세무·사업자", "법인·등기", "인사·노무", "4대보험", "근로복지·산재", "복지·사회서비스", "보건·의료", "병원·진료", "교육·학교", "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권", "민원·증명", "환경·에너지", "농림·수산·식품", "교통·자동차·물류", "관세·무역", "특허·지식재산", "문화·관광·체육", "금융·은행", "보험금 청구", "회사·인사", "회사·총무", "민간·회사", "자유 양식"];
+window.DOCUHUB_CATEGORIES = ["전체", "회사·영업", "회사·기획비서", "회사·경리", "프리미엄·연말 필수", "부동산·임대차", "세무·사업자", "법인·등기", "인사·노무", "4대보험", "근로복지·산재", "복지·사회서비스", "보건·의료", "병원·진료", "교육·학교", "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권", "민원·증명", "환경·에너지", "농림·수산·식품", "교통·자동차·물류", "관세·무역", "특허·지식재산", "문화·관광·체육", "금융·은행", "보험금 청구", "회사·인사", "회사·총무", "회사·관리", "민간·회사", "자유 양식"];
 window.DOCUHUB_FORMS = [
 {
  "id": "bid-apply",
@@ -43732,7 +43732,7 @@ window.DOCUHUB_FORMS = [
   {
    "type": "docx",
    "url": "forms/차용증.docx",
-   "size": 40054,
+   "size": 40059,
    "filename": "차용증.docx",
    "label": "DOCX"
   }
@@ -62284,5 +62284,1678 @@ window.DOCUHUB_FORMS = [
  "type": "civil",
  "xlsxTier": null,
  "dept": "총무부"
+},
+{
+ "id": "gm-client-ledger",
+ "name": "거래처 관리대장(등급·담당)",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "개인정보보호법 제15조 — 거래처 담당자 정보 수집",
+ "kw": [
+  "거래처",
+  "거래처대장",
+  "등급",
+  "담당자",
+  "관리",
+  "영업관리"
+ ],
+ "note": "거래처 기본정보·등급·담당자·거래조건 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-client-ledger.xlsx",
+   "size": 11016,
+   "filename": "gm-client-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-client-visit",
+ "name": "거래처 방문 결과 보고서",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 영업·거래 관리",
+ "kw": [
+  "거래처방문",
+  "방문보고",
+  "영업",
+  "상담",
+  "관리"
+ ],
+ "note": "거래처 방문 결과 보고서. 확인 내용·요청·후속 조치.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gwalli/gm-client-visit.docx",
+   "size": 39194,
+   "filename": "gm-client-visit.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-client-grade",
+ "name": "거래처 등급 평가표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 거래처 관리",
+ "kw": [
+  "거래처등급",
+  "평가",
+  "신용",
+  "관리",
+  "거래처"
+ ],
+ "note": "거래처 등급 평가표. 매출·수금·성장성·리스크 배점.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-client-grade.xlsx",
+   "size": 9534,
+   "filename": "gm-client-grade.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-credit-limit",
+ "name": "거래처 여신 한도 관리표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 신용 관리",
+ "kw": [
+  "여신",
+  "한도",
+  "채권",
+  "신용",
+  "거래처",
+  "관리"
+ ],
+ "note": "거래처 여신 한도·잔액 관리표. 초과 위험 표시.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-credit-limit.xlsx",
+   "size": 11051,
+   "filename": "gm-credit-limit.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-claim-ledger",
+ "name": "고객 클레임 처리 대장",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "제조물 책임법 — 제조물 결함 책임",
+ "kw": [
+  "클레임",
+  "고객불만",
+  "처리대장",
+  "A/S",
+  "관리"
+ ],
+ "note": "고객 클레임 접수·처리 추적 대장. 원인 분류와 재발 방지.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-claim-ledger.xlsx",
+   "size": 10750,
+   "filename": "gm-claim-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-claim-analysis",
+ "name": "클레임 원인 분석 보고서",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "제조물 책임법 — 결함 원인 규명",
+ "kw": [
+  "클레임분석",
+  "원인분석",
+  "4M",
+  "재발방지",
+  "관리"
+ ],
+ "note": "클레임 원인 분석(4M)과 재발 방지 대책.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gwalli/gm-claim-analysis.docx",
+   "size": 39352,
+   "filename": "gm-claim-analysis.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-quote-pick",
+ "name": "구매 견적 비교·선정표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조 — 계약 자유",
+ "kw": [
+  "견적비교",
+  "구매",
+  "선정",
+  "단가",
+  "발주",
+  "관리"
+ ],
+ "note": "3사 이상 견적 비교·선정표. 총비용 기준 비교.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-quote-pick.xlsx",
+   "size": 9642,
+   "filename": "gm-quote-pick.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-order-ledger",
+ "name": "수주·계약 진행 대장",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제563조 — 매매",
+ "kw": [
+  "수주",
+  "계약진행",
+  "납품",
+  "수금",
+  "관리"
+ ],
+ "note": "수주·계약 진행 대장. 견적부터 수금까지 상태 추적.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-order-ledger.xlsx",
+   "size": 10602,
+   "filename": "gm-order-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-po-track",
+ "name": "발주·납품 추적 대장",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제568조 — 대금 지급",
+ "kw": [
+  "발주",
+  "납품",
+  "추적",
+  "입고",
+  "검수",
+  "관리"
+ ],
+ "note": "발주·납품 추적 대장. 납기·입고·검수 상태.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-po-track.xlsx",
+   "size": 10695,
+   "filename": "gm-po-track.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-delivery",
+ "name": "납기 관리표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제568조 — 납기",
+ "kw": [
+  "납기",
+  "납기관리",
+  "일정",
+  "생산",
+  "관리"
+ ],
+ "note": "납기 일정·진척 관리표. 지연 위험 표시.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-delivery.xlsx",
+   "size": 10485,
+   "filename": "gm-delivery.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-ar-aging",
+ "name": "매출채권 연령 분석표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제163조 — 상사채권 소멸시효 5년",
+ "kw": [
+  "매출채권",
+  "연령분석",
+  "미수금",
+  "회수",
+  "관리"
+ ],
+ "note": "매출채권 연령 분석표. 30·60·90일 구간과 회수 계획.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-ar-aging.xlsx",
+   "size": 10745,
+   "filename": "gm-ar-aging.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-collection",
+ "name": "수금 계획·실적 대장",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제568조 — 대금 지급",
+ "kw": [
+  "수금",
+  "입금",
+  "미수",
+  "자금",
+  "관리"
+ ],
+ "note": "수금 계획·실적 대장. 예정일 대비 실제 입금.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-collection.xlsx",
+   "size": 10608,
+   "filename": "gm-collection.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-price-history",
+ "name": "거래처별 단가·조건 이력표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조 — 거래 조건",
+ "kw": [
+  "단가",
+  "단가이력",
+  "거래처",
+  "조건",
+  "관리"
+ ],
+ "note": "거래처별 단가·조건 변경 이력표. 적용일 관리.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-price-history.xlsx",
+   "size": 10570,
+   "filename": "gm-price-history.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-client-risk",
+ "name": "거래처 신용·리스크 점검표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "신용",
+  "리스크",
+  "거래처",
+  "점검",
+  "관리"
+ ],
+ "note": "거래처 신용·리스크 점검표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-client-risk.xlsx",
+   "size": 9743,
+   "filename": "gm-client-risk.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-purchase-plan",
+ "name": "구매 계획서",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제563조 — 매매",
+ "kw": [
+  "구매계획",
+  "구매",
+  "예산",
+  "발주",
+  "관리"
+ ],
+ "note": "구매 계획서. 소요량·단가·예산 대조.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-purchase-plan.xlsx",
+   "size": 10470,
+   "filename": "gm-purchase-plan.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-purchase-contract",
+ "name": "구매 계약 관리대장",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제563조",
+ "kw": [
+  "구매계약",
+  "계약",
+  "단가",
+  "관리"
+ ],
+ "note": "구매 계약 관리대장. 단가·수량·지급 조건.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-purchase-contract.xlsx",
+   "size": 10470,
+   "filename": "gm-purchase-contract.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-supplier-eval",
+ "name": "협력사 평가표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "하도급법 — 공정한 거래",
+ "kw": [
+  "협력사",
+  "평가",
+  "공급사",
+  "품질",
+  "납기",
+  "관리"
+ ],
+ "note": "협력사 평가표. 품질·납기·가격·대응 배점.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-supplier-eval.xlsx",
+   "size": 9675,
+   "filename": "gm-supplier-eval.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-supplier-register",
+ "name": "협력사 등록 신청서",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "협력사등록",
+  "공급사",
+  "신규등록",
+  "관리"
+ ],
+ "note": "협력사 등록 신청서. 사업자·품질·재무 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-supplier-register.xlsx",
+   "size": 9054,
+   "filename": "gm-supplier-register.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-price-analysis",
+ "name": "단가 분석표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "단가분석",
+  "원가",
+  "구매",
+  "협상",
+  "관리"
+ ],
+ "note": "단가 분석표. 재료비·가공비·관리비·이윤 구조.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-price-analysis.xlsx",
+   "size": 9814,
+   "filename": "gm-price-analysis.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-purchase-history",
+ "name": "구매 실적 분석표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제563조",
+ "kw": [
+  "구매실적",
+  "분석",
+  "단가",
+  "업체",
+  "관리"
+ ],
+ "note": "구매 실적 분석표. 품목·업체별 단가 추이.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-purchase-history.xlsx",
+   "size": 10218,
+   "filename": "gm-purchase-history.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-subcontract",
+ "name": "외주·하도급 관리대장",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "하도급법 제3조 — 서면 계약",
+ "kw": [
+  "외주",
+  "하도급",
+  "관리대장",
+  "대금",
+  "관리"
+ ],
+ "note": "외주·하도급 관리대장. 계약·납기·대금 지급.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-subcontract.xlsx",
+   "size": 10555,
+   "filename": "gm-subcontract.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-supplier-audit",
+ "name": "협력사 현장 점검표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제5조",
+ "kw": [
+  "협력사",
+  "현장점검",
+  "품질",
+  "안전",
+  "관리"
+ ],
+ "note": "협력사 현장 점검표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-supplier-audit.xlsx",
+   "size": 9889,
+   "filename": "gm-supplier-audit.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-monthly-result",
+ "name": "월간 경영 실적 집계표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조 — 손금",
+ "kw": [
+  "경영실적",
+  "월간실적",
+  "매출",
+  "이익",
+  "관리"
+ ],
+ "note": "월간 경영 실적 집계표. 전월·전년 비교와 증감률.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-monthly-result.xlsx",
+   "size": 9941,
+   "filename": "gm-monthly-result.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-kpi",
+ "name": "경영 KPI 관리대장",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 성과관리",
+ "kw": [
+  "KPI",
+  "지표",
+  "성과관리",
+  "목표",
+  "관리"
+ ],
+ "note": "경영 KPI 관리대장. 목표·실적·달성률 자동 계산.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-kpi.xlsx",
+   "size": 10237,
+   "filename": "gm-kpi.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-dept-plan",
+ "name": "부서별 월간 운영계획표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 운영관리",
+ "kw": [
+  "운영계획",
+  "월간계획",
+  "부서",
+  "관리"
+ ],
+ "note": "부서별 월간 운영계획표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-dept-plan.xlsx",
+   "size": 9346,
+   "filename": "gm-dept-plan.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-stock-month",
+ "name": "월말 재고·자산 집계표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제23조",
+ "kw": [
+  "재고",
+  "월말",
+  "자산",
+  "집계",
+  "관리"
+ ],
+ "note": "월말 재고·자산 집계표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-stock-month.xlsx",
+   "size": 10725,
+   "filename": "gm-stock-month.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-cost-month",
+ "name": "월별 원가·비용 집계표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조 — 손금",
+ "kw": [
+  "원가",
+  "비용",
+  "집계",
+  "손익",
+  "관리"
+ ],
+ "note": "월별 원가·비용 집계표. 비목별 구조.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-cost-month.xlsx",
+   "size": 9874,
+   "filename": "gm-cost-month.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-productivity",
+ "name": "생산성 지표 관리표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 운영관리",
+ "kw": [
+  "생산성",
+  "지표",
+  "가동률",
+  "불량률",
+  "관리"
+ ],
+ "note": "생산성 지표 관리표. 월별 추이와 목표 대비.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-productivity.xlsx",
+   "size": 9630,
+   "filename": "gm-productivity.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-equipment-run",
+ "name": "설비 가동 현황표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 — 설비 안전",
+ "kw": [
+  "설비",
+  "가동률",
+  "정지",
+  "관리"
+ ],
+ "note": "설비 가동 현황표. 가동률과 정지 사유.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-equipment-run.xlsx",
+   "size": 9850,
+   "filename": "gm-equipment-run.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-quality-issue",
+ "name": "품질 이슈 관리대장",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "제조물 책임법",
+ "kw": [
+  "품질이슈",
+  "불량",
+  "클레임",
+  "관리"
+ ],
+ "note": "품질 이슈 관리대장. 처리·재발 방지·종결.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-quality-issue.xlsx",
+   "size": 10562,
+   "filename": "gm-quality-issue.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-risk",
+ "name": "부서 리스크 관리대장",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 리스크 관리",
+ "kw": [
+  "리스크",
+  "위험",
+  "관리대장",
+  "대응"
+ ],
+ "note": "부서 리스크 관리대장. 영향·가능성·대응.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-risk.xlsx",
+   "size": 10219,
+   "filename": "gm-risk.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-improve",
+ "name": "개선 과제 관리표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 개선활동",
+ "kw": [
+  "개선",
+  "과제",
+  "관리",
+  "효과"
+ ],
+ "note": "개선 과제 관리표. 담당·기한·효과.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-improve.xlsx",
+   "size": 10124,
+   "filename": "gm-improve.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-safety-round",
+ "name": "현장 안전 순회일지",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제5조",
+ "kw": [
+  "안전순회",
+  "현장점검",
+  "위험",
+  "일지",
+  "관리"
+ ],
+ "note": "현장 안전 순회일지. 위험 발견과 즉시 조치.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-safety-round.xlsx",
+   "size": 10242,
+   "filename": "gm-safety-round.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-safety-edu",
+ "name": "안전보건 교육일지",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제29조 — 정기 안전보건교육",
+ "kw": [
+  "안전교육",
+  "교육일지",
+  "TBM",
+  "산업안전",
+  "관리"
+ ],
+ "note": "안전보건 교육일지. 참석자 서명과 교육 내용.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-safety-edu.xlsx",
+   "size": 9770,
+   "filename": "gm-safety-edu.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-accident",
+ "name": "재해 발생 보고서(사내)",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제54조 — 중대재해 보고",
+ "kw": [
+  "재해",
+  "산업재해",
+  "사고보고",
+  "안전",
+  "관리"
+ ],
+ "note": "재해 발생 사내 보고서. 경위·원인·대책.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gwalli/gm-accident.docx",
+   "size": 39242,
+   "filename": "gm-accident.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-environment",
+ "name": "환경 관리 점검표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "환경정책기본법",
+ "kw": [
+  "환경",
+  "점검",
+  "폐기물",
+  "대기",
+  "수질",
+  "관리"
+ ],
+ "note": "환경 관리 점검표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-environment.xlsx",
+   "size": 9939,
+   "filename": "gm-environment.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-waste",
+ "name": "폐기물 배출 관리대장",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "폐기물관리법 제17조 — 배출자 신고",
+ "kw": [
+  "폐기물",
+  "배출",
+  "처리",
+  "환경",
+  "관리"
+ ],
+ "note": "폐기물 배출·처리 관리대장. 인계서 보관.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-waste.xlsx",
+   "size": 10143,
+   "filename": "gm-waste.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-key",
+ "name": "열쇠·출입 권한 관리대장",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "개인정보보호법 제29조 — 접근 통제",
+ "kw": [
+  "열쇠",
+  "출입권한",
+  "보안",
+  "관리대장",
+  "관리"
+ ],
+ "note": "열쇠·출입 권한 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-key.xlsx",
+   "size": 10240,
+   "filename": "gm-key.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-weekly-report",
+ "name": "주간 운영 보고서",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 운영관리",
+ "kw": [
+  "주간보고",
+  "운영보고",
+  "실적",
+  "관리"
+ ],
+ "note": "주간 운영 보고서. 실적·문제·계획·요청.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gwalli/gm-weekly-report.docx",
+   "size": 39070,
+   "filename": "gm-weekly-report.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-monthly-report",
+ "name": "월간 운영 보고서",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 운영관리",
+ "kw": [
+  "월간보고",
+  "운영보고",
+  "실적",
+  "경영",
+  "관리"
+ ],
+ "note": "월간 운영 보고서. 요약·지표·이슈·계획.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gwalli/gm-monthly-report.docx",
+   "size": 39148,
+   "filename": "gm-monthly-report.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-action",
+ "name": "회의 결정사항 이행 점검표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 회의 운영",
+ "kw": [
+  "회의",
+  "결정사항",
+  "이행",
+  "점검",
+  "관리"
+ ],
+ "note": "회의 결정사항 이행 점검표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-action.xlsx",
+   "size": 10152,
+   "filename": "gm-action.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-instruction",
+ "name": "지시사항 전달·확인서",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 제23조 — 징계의 정당성",
+ "kw": [
+  "지시",
+  "전달",
+  "확인서",
+  "업무",
+  "관리"
+ ],
+ "note": "지시사항 전달·확인서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-instruction.xlsx",
+   "size": 8997,
+   "filename": "gm-instruction.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-approval",
+ "name": "전결 권한표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "상법 제393조 — 이사의 직무",
+ "kw": [
+  "전결",
+  "결재권한",
+  "권한",
+  "결재",
+  "관리"
+ ],
+ "note": "전결 권한표. 금액 구간별 결재자.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-approval.xlsx",
+   "size": 10013,
+   "filename": "gm-approval.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-delegation",
+ "name": "업무 권한 위임서",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제126조 — 대리권",
+ "kw": [
+  "권한위임",
+  "대결",
+  "위임서",
+  "결재",
+  "관리"
+ ],
+ "note": "업무 권한 위임서. 범위·기간 특정.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gwalli/gm-delegation.docx",
+   "size": 39127,
+   "filename": "gm-delegation.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-file-list",
+ "name": "문서·자료 보관 목록",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 제42조",
+ "kw": [
+  "문서목록",
+  "자료보관",
+  "기록물",
+  "관리"
+ ],
+ "note": "문서·자료 보관 목록.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-file-list.xlsx",
+   "size": 10177,
+   "filename": "gm-file-list.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-report-standard",
+ "name": "보고서 작성 기준표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 문서관리",
+ "kw": [
+  "보고서",
+  "작성기준",
+  "문서",
+  "관리"
+ ],
+ "note": "보고서 작성 기준표. 유형별 구성·분량.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-report-standard.xlsx",
+   "size": 9482,
+   "filename": "gm-report-standard.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-project",
+ "name": "프로젝트 단계별 진척 관리표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 프로젝트 관리",
+ "kw": [
+  "프로젝트",
+  "진행현황",
+  "일정",
+  "이슈",
+  "관리"
+ ],
+ "note": "프로젝트 진행 현황표. 단계·진척·이슈.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-project.xlsx",
+   "size": 9831,
+   "filename": "gm-project.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-partner-meeting",
+ "name": "협력사 간담회 결과 보고서",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "하도급법 — 공정 거래",
+ "kw": [
+  "협력사",
+  "간담회",
+  "소통",
+  "보고",
+  "관리"
+ ],
+ "note": "협력사 간담회 결과 보고서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gwalli/gm-partner-meeting.docx",
+   "size": 39132,
+   "filename": "gm-partner-meeting.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-bid-result",
+ "name": "입찰·견적 결과 분석표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "입찰",
+  "견적",
+  "낙찰",
+  "분석",
+  "관리"
+ ],
+ "note": "입찰·견적 결과 분석표. 낙찰가와 차이.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-bid-result.xlsx",
+   "size": 9920,
+   "filename": "gm-bid-result.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-contract-renew",
+ "name": "계약 갱신 검토서",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제639조 — 갱신",
+ "kw": [
+  "계약갱신",
+  "검토",
+  "계약",
+  "관리"
+ ],
+ "note": "계약 갱신 검토서. 이행 평가와 갱신 조건.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gwalli/gm-contract-renew.docx",
+   "size": 39196,
+   "filename": "gm-contract-renew.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-visit-plan",
+ "name": "방문 계획표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 영업 관리",
+ "kw": [
+  "방문계획",
+  "일정",
+  "영업",
+  "관리"
+ ],
+ "note": "방문 계획표. 목적·준비물·결과.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-visit-plan.xlsx",
+   "size": 9920,
+   "filename": "gm-visit-plan.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-sample-ledger",
+ "name": "샘플·시제품 제공 대장",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "샘플",
+  "시제품",
+  "제공",
+  "대장",
+  "관리"
+ ],
+ "note": "샘플·시제품 제공 대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-sample-ledger.xlsx",
+   "size": 10217,
+   "filename": "gm-sample-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-return",
+ "name": "반품·교환 처리 대장",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제580조 — 하자담보",
+ "kw": [
+  "반품",
+  "교환",
+  "환불",
+  "대장",
+  "관리"
+ ],
+ "note": "반품·교환 처리 대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-return.xlsx",
+   "size": 10373,
+   "filename": "gm-return.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-sales-forecast",
+ "name": "매출 예측표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 경영관리",
+ "kw": [
+  "매출예측",
+  "예측",
+  "매출",
+  "자금",
+  "관리"
+ ],
+ "note": "매출 예측표. 수주 잔고·예상·실적 비교.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-sales-forecast.xlsx",
+   "size": 10213,
+   "filename": "gm-sales-forecast.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-capacity",
+ "name": "가동률·능력 분석표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 생산관리",
+ "kw": [
+  "가동률",
+  "능력",
+  "부하",
+  "생산",
+  "관리"
+ ],
+ "note": "가동률·능력 분석표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-capacity.xlsx",
+   "size": 9821,
+   "filename": "gm-capacity.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-defect-cost",
+ "name": "손실 비용 집계표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "제조물 책임법",
+ "kw": [
+  "손실",
+  "불량",
+  "비용",
+  "품질",
+  "관리"
+ ],
+ "note": "손실 비용 집계표. 유형별 금액과 비율.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-defect-cost.xlsx",
+   "size": 9888,
+   "filename": "gm-defect-cost.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-inspection",
+ "name": "내부 점검 결과 보고서",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 내부통제",
+ "kw": [
+  "내부점검",
+  "감사",
+  "점검",
+  "보고",
+  "관리"
+ ],
+ "note": "내부 점검 결과 보고서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gwalli/gm-inspection.docx",
+   "size": 39332,
+   "filename": "gm-inspection.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-task-assign",
+ "name": "업무 분장표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 조직관리",
+ "kw": [
+  "업무분장",
+  "분장표",
+  "조직",
+  "담당",
+  "관리"
+ ],
+ "note": "업무 분장표. 주담당·부담당·소요시간.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-task-assign.xlsx",
+   "size": 10041,
+   "filename": "gm-task-assign.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-dept-handover",
+ "name": "부서 업무 인수인계 목록",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 제42조 — 서류 보존",
+ "kw": [
+  "인수인계",
+  "부서",
+  "업무",
+  "관리"
+ ],
+ "note": "부서 업무 인수인계 목록.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-dept-handover.xlsx",
+   "size": 10245,
+   "filename": "gm-dept-handover.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
+},
+{
+ "id": "gm-year-plan",
+ "name": "연간 운영계획표",
+ "cat": "회사·관리",
+ "agency": "서식왕 관리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 운영관리",
+ "kw": [
+  "연간계획",
+  "운영계획",
+  "목표",
+  "예산",
+  "관리"
+ ],
+ "note": "연간 운영계획표. 목표·분기계획·예산.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gwalli/gm-year-plan.xlsx",
+   "size": 9829,
+   "filename": "gm-year-plan.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "관리부"
 }
 ];

@@ -1,7 +1,7 @@
 // 서식왕 서식 색인 (자유 양식은 tools/build_forms.py 가 만든 forms/ 파일을 가리킵니다)
 // 마지막 링크 확인: 2026-12-14 KST
 window.DOCUHUB_VERIFIED = "2026-12-14";
-window.DOCUHUB_CATEGORIES = ["전체", "회사·영업", "회사·기획비서", "회사·경리", "프리미엄·연말 필수", "부동산·임대차", "세무·사업자", "법인·등기", "인사·노무", "4대보험", "근로복지·산재", "복지·사회서비스", "보건·의료", "병원·진료", "교육·학교", "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권", "민원·증명", "환경·에너지", "농림·수산·식품", "교통·자동차·물류", "관세·무역", "특허·지식재산", "문화·관광·체육", "금융·은행", "보험금 청구", "회사·인사", "회사·총무", "회사·관리", "민간·회사", "자유 양식"];
+window.DOCUHUB_CATEGORIES = ["전체", "회사·영업", "회사·기획비서", "회사·경리", "프리미엄·연말 필수", "부동산·임대차", "세무·사업자", "법인·등기", "인사·노무", "4대보험", "근로복지·산재", "복지·사회서비스", "보건·의료", "병원·진료", "교육·학교", "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권", "민원·증명", "환경·에너지", "농림·수산·식품", "교통·자동차·물류", "관세·무역", "특허·지식재산", "문화·관광·체육", "금융·은행", "보험금 청구", "회사·인사", "회사·총무", "회사·관리", "회사·건설", "민간·회사", "자유 양식"];
 window.DOCUHUB_FORMS = [
 {
  "id": "bid-apply",
@@ -63957,5 +63957,1407 @@ window.DOCUHUB_FORMS = [
  "type": "civil",
  "xlsxTier": null,
  "dept": "관리부"
+},
+{
+ "id": "cs-contract-ledger",
+ "name": "공사 계약 관리대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조 — 건설공사 계약",
+ "kw": [
+  "공사계약",
+  "계약대장",
+  "도급",
+  "하자",
+  "현장",
+  "건설"
+ ],
+ "note": "공사 계약 관리대장. 도급금액·기간·보증·하자담보기간.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-contract-ledger.xlsx",
+   "size": 10506,
+   "filename": "cs-contract-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-gantt",
+ "name": "공정표(간트형)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조 — 공사 계약",
+ "kw": [
+  "공정표",
+  "간트",
+  "공정관리",
+  "일정",
+  "건설"
+ ],
+ "note": "공종별 월간 공정표(간트형). 실적 비교 칸 포함.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-gantt.xlsx",
+   "size": 11029,
+   "filename": "cs-gantt.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-daily-report",
+ "name": "현장 일보",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조 — 공사 기록",
+ "kw": [
+  "현장일보",
+  "일보",
+  "기상",
+  "투입인원",
+  "자재",
+  "안전",
+  "건설"
+ ],
+ "note": "현장 일보. 기상·작업조별 인원(대공/보조공)·자재 반입반출·안전사고 유무.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-daily-report.xlsx",
+   "size": 11044,
+   "filename": "cs-daily-report.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-weekly-report",
+ "name": "현장 주보",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조 — 공사 기록",
+ "kw": [
+  "주보",
+  "주간보고",
+  "현장보고",
+  "공정",
+  "건설"
+ ],
+ "note": "현장 주보. 주간 공정·인력·자재·안전·대책.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-weekly-report.xlsx",
+   "size": 9828,
+   "filename": "cs-weekly-report.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-manpower",
+ "name": "일별 인력 투입 대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 제41조 — 근로자 명부",
+ "kw": [
+  "인력투입",
+  "노무비",
+  "일용직",
+  "출역",
+  "퇴직공제",
+  "건설"
+ ],
+ "note": "일별 인력 투입·노무비 대장. 퇴직공제 신고 근거.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-manpower.xlsx",
+   "size": 10880,
+   "filename": "cs-manpower.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-material-inout",
+ "name": "자재 입출고 대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조 — 자재 관리",
+ "kw": [
+  "자재입출고",
+  "반입",
+  "반출",
+  "검수",
+  "자재",
+  "건설"
+ ],
+ "note": "자재 입출고 대장. 반입·반출 구분과 검수자.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-material-inout.xlsx",
+   "size": 10542,
+   "filename": "cs-material-inout.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-material-request",
+ "name": "자재 청구서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조",
+ "kw": [
+  "자재청구",
+  "자재요청",
+  "구매",
+  "현장",
+  "건설"
+ ],
+ "note": "현장 자재 청구서. 규격·필요일·납품 장소.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-material-request.xlsx",
+   "size": 9888,
+   "filename": "cs-material-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-equipment",
+ "name": "장비 투입 대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설기계관리법 — 건설기계 등록·검사",
+ "kw": [
+  "장비",
+  "건설기계",
+  "임대",
+  "가동",
+  "건설"
+ ],
+ "note": "장비 투입·임대료 대장. 가동·대기 구분.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-equipment.xlsx",
+   "size": 10287,
+   "filename": "cs-equipment.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-progress-claim",
+ "name": "기성금 청구 내역서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제34조 — 공사대금 지급",
+ "kw": [
+  "기성",
+  "기성금",
+  "청구",
+  "선급금",
+  "하도급공제",
+  "건설"
+ ],
+ "note": "기성금 청구 내역서. 도급금액−선급금−전회차 누계−당회차−하도급 공제 흐름.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-progress-claim.xlsx",
+   "size": 10109,
+   "filename": "cs-progress-claim.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-progress-basis",
+ "name": "기성 산출 근거표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제34조 — 공사대금",
+ "kw": [
+  "기성산출",
+  "물량",
+  "기성",
+  "공종",
+  "건설"
+ ],
+ "note": "공종별 계약·기시공 물량 대조표. 기성액 산출 근거.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-progress-basis.xlsx",
+   "size": 10889,
+   "filename": "cs-progress-basis.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-subcontract-pay",
+ "name": "하도급 대금 지급 관리대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "하도급법 제13조 — 목적물 수령 후 60일 이내 지급",
+ "kw": [
+  "하도급",
+  "대금지급",
+  "60일",
+  "지연이자",
+  "건설"
+ ],
+ "note": "하도급 대금 지급 관리대장. 수령일 기준 60일 기한 관리.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-subcontract-pay.xlsx",
+   "size": 10933,
+   "filename": "cs-subcontract-pay.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-subcontract-report",
+ "name": "하도급 계약 체결 보고서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제31조 — 하도급 통보",
+ "kw": [
+  "하도급계약",
+  "통보",
+  "보고",
+  "건설"
+ ],
+ "note": "하도급 계약 체결 보고서. 발주자 통보 근거.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-subcontract-report.xlsx",
+   "size": 9342,
+   "filename": "cs-subcontract-report.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-safety-check",
+ "name": "현장 안전점검 체크리스트",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제5조 — 안전 조치",
+ "kw": [
+  "안전점검",
+  "추락",
+  "체크리스트",
+  "현장",
+  "건설"
+ ],
+ "note": "현장 안전점검 체크리스트. 추락·낙하·감전·붕괴 항목.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-safety-check.xlsx",
+   "size": 10411,
+   "filename": "cs-safety-check.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-tbm",
+ "name": "TBM 활동일지(작업 전 안전점검)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제29조 — 안전보건교육",
+ "kw": [
+  "TBM",
+  "작업전점검",
+  "안전교육",
+  "현장",
+  "건설"
+ ],
+ "note": "TBM 활동일지. 당일 위험 요인·전달 사항·참석자 서명.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-tbm.xlsx",
+   "size": 10071,
+   "filename": "cs-tbm.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-worker-roster",
+ "name": "현장 근로자 명부",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 제41조 — 근로자 명부",
+ "kw": [
+  "근로자명부",
+  "현장인력",
+  "퇴직공제",
+  "출역",
+  "건설"
+ ],
+ "note": "현장 근로자 명부. 입·퇴장일과 안전교육 이수.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-worker-roster.xlsx",
+   "size": 10601,
+   "filename": "cs-worker-roster.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-work-permit",
+ "name": "작업허가서(화기·고소·밀폐)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제38조 — 위험작업",
+ "kw": [
+  "작업허가",
+  "화기",
+  "고소",
+  "밀폐공간",
+  "안전",
+  "건설"
+ ],
+ "note": "위험작업 허가서. 안전조치 확인과 감시자 지정.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-work-permit.xlsx",
+   "size": 9164,
+   "filename": "cs-work-permit.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-risk-assess",
+ "name": "공종별 위험성 평가표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제36조 — 위험성 평가",
+ "kw": [
+  "위험성평가",
+  "위험도",
+  "안전",
+  "공종",
+  "건설"
+ ],
+ "note": "공종별 위험성 평가표. 빈도·강도·위험도와 감소 대책.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-risk-assess.xlsx",
+   "size": 10183,
+   "filename": "cs-risk-assess.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-accident",
+ "name": "현장 사고 보고서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제54조 — 중대재해 보고",
+ "kw": [
+  "사고보고",
+  "재해",
+  "현장",
+  "중대재해",
+  "건설"
+ ],
+ "note": "현장 사고 보고서. 경위·피해·신고·재발 방지.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/geonseol/cs-accident.docx",
+   "size": 39364,
+   "filename": "cs-accident.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-completion-checklist",
+ "name": "준공 서류 체크리스트",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제35조 — 준공",
+ "kw": [
+  "준공",
+  "준공서류",
+  "체크리스트",
+  "검사",
+  "건설"
+ ],
+ "note": "준공 서류 체크리스트. 준공도면·성적서·보증증권·폐기물 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-completion-checklist.xlsx",
+   "size": 10622,
+   "filename": "cs-completion-checklist.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-completion-inspect",
+ "name": "준공 전 검사 예정표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제35조 — 준공검사",
+ "kw": [
+  "준공검사",
+  "검사",
+  "일정",
+  "보완",
+  "건설"
+ ],
+ "note": "준공 전 검사 예정표. 지적사항과 보완 계획.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-completion-inspect.xlsx",
+   "size": 9635,
+   "filename": "cs-completion-inspect.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-defect-request",
+ "name": "하자 접수·보수 요청서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제28조 — 하자담보책임",
+ "kw": [
+  "하자",
+  "하자보수",
+  "보수요청",
+  "AS",
+  "건설"
+ ],
+ "note": "하자보수 요청서. 하자 내용·사진·보수 일정.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-defect-request.xlsx",
+   "size": 9170,
+   "filename": "cs-defect-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-defect-history",
+ "name": "하자보수 이력표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제28조 — 하자담보책임",
+ "kw": [
+  "하자이력",
+  "보수",
+  "이력",
+  "하자",
+  "건설"
+ ],
+ "note": "하자보수 이력표. 반복 하자와 비용 관리.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-defect-history.xlsx",
+   "size": 10211,
+   "filename": "cs-defect-history.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-warranty",
+ "name": "하자담보책임기간 확인표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제28조",
+ "kw": [
+  "하자담보",
+  "담보기간",
+  "보증",
+  "준공",
+  "건설"
+ ],
+ "note": "시설물·공종별 하자담보책임기간(1~10년) 확인표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-warranty.xlsx",
+   "size": 10258,
+   "filename": "cs-warranty.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-design-change",
+ "name": "설계 변경 내역서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조 — 계약 변경",
+ "kw": [
+  "설계변경",
+  "변경내역",
+  "증감",
+  "공기",
+  "건설"
+ ],
+ "note": "설계 변경 내역서. 증감액과 공기 영향.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-design-change.xlsx",
+   "size": 9778,
+   "filename": "cs-design-change.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-change-order",
+ "name": "변경 계약 요청서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가계약법 제19조",
+ "kw": [
+  "계약변경",
+  "물가변동",
+  "공기연장",
+  "건설"
+ ],
+ "note": "변경 계약 요청서. 근거·금액·기간.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/geonseol/cs-change-order.docx",
+   "size": 39222,
+   "filename": "cs-change-order.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-estimate",
+ "name": "견적 내역서(공종별)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조",
+ "kw": [
+  "견적",
+  "내역서",
+  "물량",
+  "단가",
+  "공종",
+  "건설"
+ ],
+ "note": "공종별 견적 내역서. 물량·단가·노무비 구성.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-estimate.xlsx",
+   "size": 10970,
+   "filename": "cs-estimate.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-cost-total",
+ "name": "총괄 원가표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조 — 손금",
+ "kw": [
+  "원가",
+  "총괄원가",
+  "손익",
+  "실행예산",
+  "건설"
+ ],
+ "note": "총괄 원가표. 비목별 실행예산·실적·손익.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-cost-total.xlsx",
+   "size": 9924,
+   "filename": "cs-cost-total.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-site-layout",
+ "name": "현장 배치·안전시설 계획",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건기준에 관한 규칙 — 통로·안전시설",
+ "kw": [
+  "현장배치",
+  "가설",
+  "안전시설",
+  "동선",
+  "건설"
+ ],
+ "note": "현장 배치·안전시설 계획서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/geonseol/cs-site-layout.docx",
+   "size": 39328,
+   "filename": "cs-site-layout.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-attendance",
+ "name": "현장 출퇴근 대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "근로기준법 제48조 — 근로시간 기록",
+ "kw": [
+  "출퇴근",
+  "출역",
+  "근로시간",
+  "현장",
+  "건설"
+ ],
+ "note": "현장 출퇴근·작업시간 대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-attendance.xlsx",
+   "size": 10501,
+   "filename": "cs-attendance.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-supervisor-log",
+ "name": "감독일지(발주처·감리 대응)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설기술진흥법 제39조 — 감리",
+ "kw": [
+  "감독일지",
+  "감리",
+  "지시",
+  "현장",
+  "건설"
+ ],
+ "note": "감독일지. 발주처·감리 지시와 조치 기록.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-supervisor-log.xlsx",
+   "size": 9918,
+   "filename": "cs-supervisor-log.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-inspection-request",
+ "name": "검사 요청서(중간·은폐)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설기술진흥법 — 품질시험·검사",
+ "kw": [
+  "검사요청",
+  "은폐",
+  "중간검사",
+  "품질",
+  "건설"
+ ],
+ "note": "중간·은폐 공정 검사 요청서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-inspection-request.xlsx",
+   "size": 9472,
+   "filename": "cs-inspection-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-asbuilt",
+ "name": "준공도면 관리대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설기술진흥법 제66조 — 준공도서",
+ "kw": [
+  "준공도면",
+  "asbuilt",
+  "도면",
+  "준공",
+  "건설"
+ ],
+ "note": "준공도면 작성·제출 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-asbuilt.xlsx",
+   "size": 10017,
+   "filename": "cs-asbuilt.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-payment-request",
+ "name": "공사비 지급 청구서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제34조 — 대금 지급",
+ "kw": [
+  "공사비",
+  "청구",
+  "기성",
+  "세금계산서",
+  "건설"
+ ],
+ "note": "공사비 지급 청구서. 공제 내역과 실지급액.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-payment-request.xlsx",
+   "size": 9583,
+   "filename": "cs-payment-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-advance",
+ "name": "선급금·보증 관리표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가계약법 — 선급금",
+ "kw": [
+  "선급금",
+  "보증",
+  "이행보증",
+  "하자보증",
+  "건설"
+ ],
+ "note": "선급금·각종 보증 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-advance.xlsx",
+   "size": 9582,
+   "filename": "cs-advance.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-insurance",
+ "name": "보증보험·산재 관리표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업재해보상보험법 — 가입",
+ "kw": [
+  "보증보험",
+  "산재",
+  "퇴직공제",
+  "보험",
+  "건설"
+ ],
+ "note": "보증보험·산재·퇴직공제 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-insurance.xlsx",
+   "size": 9641,
+   "filename": "cs-insurance.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-permit",
+ "name": "인허가·신고 관리표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건축법 — 착공신고·사용승인",
+ "kw": [
+  "인허가",
+  "착공신고",
+  "사용승인",
+  "신고",
+  "건설"
+ ],
+ "note": "인허가·신고 일정 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-permit.xlsx",
+   "size": 9922,
+   "filename": "cs-permit.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-complaint",
+ "name": "현장 민원 접수·처리 대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "소음·진동관리법",
+ "kw": [
+  "민원",
+  "소음",
+  "분진",
+  "현장",
+  "건설"
+ ],
+ "note": "현장 민원 접수·처리 대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-complaint.xlsx",
+   "size": 9912,
+   "filename": "cs-complaint.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-waste",
+ "name": "건설폐기물 처리 대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "폐기물관리법 제17조 — 배출자 신고",
+ "kw": [
+  "건설폐기물",
+  "폐기물",
+  "처리",
+  "준공",
+  "건설"
+ ],
+ "note": "건설폐기물 배출·처리 대장. 처리 확인서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-waste.xlsx",
+   "size": 10357,
+   "filename": "cs-waste.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-quality",
+ "name": "검사·시험 성적서 대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설기술진흥법 제55조 — 품질시험",
+ "kw": [
+  "시험성적서",
+  "품질",
+  "검사",
+  "준공",
+  "건설"
+ ],
+ "note": "검사·시험 성적서 관리대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-quality.xlsx",
+   "size": 10456,
+   "filename": "cs-quality.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-material-approval",
+ "name": "자재 승인 요청서(시료)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설기술진흥법 — 품질관리",
+ "kw": [
+  "자재승인",
+  "시료",
+  "승인요청",
+  "품질",
+  "건설"
+ ],
+ "note": "자재 승인 요청서. 시료·성적서 첨부.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-material-approval.xlsx",
+   "size": 9404,
+   "filename": "cs-material-approval.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-submittal",
+ "name": "시공 제출물 관리표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설기술진흥법 — 시공 관리",
+ "kw": [
+  "제출물",
+  "시공계획서",
+  "승인",
+  "건설"
+ ],
+ "note": "시공 제출물 관리표. 승인 상태 추적.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-submittal.xlsx",
+   "size": 9802,
+   "filename": "cs-submittal.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-site-meeting",
+ "name": "현장 회의록",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제22조 — 공사 수행",
+ "kw": [
+  "현장회의",
+  "회의록",
+  "감리",
+  "발주처",
+  "건설"
+ ],
+ "note": "현장 회의록. 결정·조치·담당.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/geonseol/cs-site-meeting.docx",
+   "size": 39326,
+   "filename": "cs-site-meeting.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-work-order",
+ "name": "현장 작업 지시서(작업조)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "산업안전보건법 제5조",
+ "kw": [
+  "작업지시",
+  "지시서",
+  "현장",
+  "건설"
+ ],
+ "note": "작업 지시서. 범위·수량·기한·안전 주의.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-work-order.xlsx",
+   "size": 9552,
+   "filename": "cs-work-order.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-delay",
+ "name": "공기 지연 사유 보고서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가계약법 — 공기 연장",
+ "kw": [
+  "공기지연",
+  "지연",
+  "만회",
+  "공기연장",
+  "건설"
+ ],
+ "note": "공기 지연 사유 보고서. 원인과 만회 계획.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/geonseol/cs-delay.docx",
+   "size": 39155,
+   "filename": "cs-delay.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-extension",
+ "name": "공기 연장 요청서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가계약법 시행령 제73조 — 공기 연장",
+ "kw": [
+  "공기연장",
+  "연장요청",
+  "공기",
+  "건설"
+ ],
+ "note": "공기 연장 요청서. 사유·기간 산정 근거.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/geonseol/cs-extension.docx",
+   "size": 39185,
+   "filename": "cs-extension.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-closeout",
+ "name": "준공 정산서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제34조 — 대금 지급",
+ "kw": [
+  "준공정산",
+  "정산",
+  "잔금",
+  "준공",
+  "건설"
+ ],
+ "note": "준공 정산서. 최종 계약금액·기지급·잔금.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-closeout.xlsx",
+   "size": 9520,
+   "filename": "cs-closeout.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-handover",
+ "name": "준공 인수인계서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제35조 — 준공",
+ "kw": [
+  "인수인계",
+  "준공",
+  "인계",
+  "건설"
+ ],
+ "note": "준공 인수인계서. 열쇠·도면·매뉴얼 목록.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-handover.xlsx",
+   "size": 9472,
+   "filename": "cs-handover.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-photo",
+ "name": "현장 사진 대장",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설기술진흥법 — 공사 기록",
+ "kw": [
+  "현장사진",
+  "사진대장",
+  "공정",
+  "기록",
+  "건설"
+ ],
+ "note": "현장 사진 대장. 촬영 위치·공종·일자.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-photo.xlsx",
+   "size": 10040,
+   "filename": "cs-photo.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-weather",
+ "name": "기상 기록부",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가계약법 — 공기 산정",
+ "kw": [
+  "기상",
+  "강수",
+  "공기산정",
+  "날씨",
+  "건설"
+ ],
+ "note": "일별 기상 기록부. 강수량과 작업 불가 판단.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-weather.xlsx",
+   "size": 10879,
+   "filename": "cs-weather.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-daily-cost",
+ "name": "일일 원가 기록표",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조 — 손금",
+ "kw": [
+  "원가",
+  "일일원가",
+  "노무비",
+  "실행예산",
+  "건설"
+ ],
+ "note": "일일 원가 기록표. 노무·자재·장비 누계.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/geonseol/cs-daily-cost.xlsx",
+   "size": 9729,
+   "filename": "cs-daily-cost.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
 }
 ];
