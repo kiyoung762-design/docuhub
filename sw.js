@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v17'; // v17: 도장·싸인 메이커(dojang.html) + QR 사용기록(verify.html) + vendor/qrcode.js
+const CACHE = 'seosikwang-v18'; // v18: 프리미엄·연말 필수 팩 6종(급여·시간외수당·연차·인사평가·플래너·사업계획서) + 도장·싸인 메이커·사용기록
 const SHELL = ['./', './index.html', './app.js', './guides.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {

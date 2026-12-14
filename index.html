@@ -211,7 +211,7 @@
           <div class="min-w-0 flex-1">
             <span class="hidden sm:inline-flex items-center gap-1.5 text-[11px] font-extrabold text-[#8a5a00] bg-[#fff1cf]/90 border border-[#ffd37a] rounded-full px-3 py-1 shadow-sm">
               <i class="fa-solid fa-stamp text-[10px]"></i>
-              법령 별지서식 · 부처 표준서식 · 법원 양식 · 은행 서식 · 자유 양식
+              법령 별지서식 · 부처 표준서식 · 법원 양식 · 은행 서식 · 자유 양식 · 프리미엄 자동계산
             </span>
             <h1 class="mt-2 sm:mt-3 text-[27px] leading-[1.2] sm:text-[40px] sm:leading-[1.16] lg:text-[46px] font-black tracking-tight text-[#241c14]">
               <span class="text-[#ff6b4a]">원서식</span>을<br class="sm:hidden" />
@@ -256,6 +256,7 @@
         </div>
 
         <div class="mt-4 flex flex-wrap items-center gap-1.5 text-[11px] sm:text-xs">
+          <span id="stat-premium-wrap" class="hidden"><span class="inline-flex items-center gap-1.5 font-bold bg-white border border-[#e8c46a] text-[#7a5a1c] rounded-full px-3 py-1.5 shadow-sm"><i class="fa-solid fa-gem text-[#c9a227]"></i>프리미엄 <strong class="text-[#241c14]" id="stat-premium">0</strong>종</span></span>
           <span class="inline-flex items-center gap-1.5 font-bold bg-white border border-[#ffe0a8] text-[#8a5a00] rounded-full px-3 py-1.5 shadow-sm"><i class="fa-solid fa-database text-[#12b8a6]"></i>공식 서식 <strong class="text-[#241c14]" id="stat-count">0</strong>종</span>
           <span id="stat-free-wrap" class="hidden"><span class="inline-flex items-center gap-1.5 font-bold bg-white border border-[#ffc0ad] text-[#b3401c] rounded-full px-3 py-1.5 shadow-sm"><i class="fa-solid fa-pen-ruler text-[#ff6b4a]"></i>자유 양식 <strong class="text-[#241c14]" id="stat-free">0</strong>종</span></span>
           <span id="stat-civil-wrap" class="hidden"><span class="inline-flex items-center gap-1.5 font-bold bg-white border border-[#ffc0ad] text-[#b3401c] rounded-full px-3 py-1.5 shadow-sm"><i class="fa-solid fa-briefcase text-[#ff6b4a]"></i>민간·회사 <strong class="text-[#241c14]" id="stat-civil">0</strong>종</span></span>
@@ -418,13 +419,14 @@
         <div class="rounded-2xl bg-[#fff5ee] border-2 border-[#ffc0ad] p-3.5">
           <p class="font-black text-[#b3401c] text-[13px]">자유 양식 8종 · 민간·회사 양식 171종은 서식왕이 직접 만들었습니다.</p>
           <p class="mt-1 text-[#a3452a]">견적서·거래명세표·내용증명 같은 <strong>자유 양식</strong>과, 휴가신청서·지출결의서·회의록·급여명세서·재고관리대장·직원 근무표·일일 매출 마감표 같은 <strong>민간·회사 양식</strong>을 엑셀·워드로 열어 바로 고칠 수 있게 만들었습니다. 법정 서식이 아니므로, 제출처가 정한 서식이 있으면 그것을 먼저 쓰세요.</p>
+          <p class="mt-1 text-[#a3452a]"><strong>프리미엄</strong>은 급여·연차·시간외수당·인사평가처럼 계산이 필요한 일을 엑셀 프로그램으로 만든 것입니다. 직원명부와 요율만 채우면 나머지가 자동으로 계산되고, 대시보드에서 한눈에 볼 수 있습니다.</p>
           <p class="mt-1.5 text-[#a3452a]/85 text-[12px]">양식을 고쳐야 하면 카드의 <strong>‘이 양식 다시 만들기 요청’</strong> 버튼을 눌러 요청을 남겨 주세요. 다음 업데이트에 반영합니다.</p>
         </div>
         <div>
           <p class="font-bold text-[#241c14] mb-1.5">쓰는 방법</p>
           <ol class="space-y-1.5 list-none">
             <li class="flex gap-2"><span class="shrink-0 w-5 h-5 rounded-lg bg-[#fff1cf] text-[#8a5a00] text-[11px] font-black flex items-center justify-center">1</span>서식명을 검색합니다 (예: 임대차 신고, 퇴직금, 지급명령).</li>
-            <li class="flex gap-2"><span class="shrink-0 w-5 h-5 rounded-lg bg-[#fff1cf] text-[#8a5a00] text-[11px] font-black flex items-center justify-center">2</span><span>카드에서 소관 기관과 근거(법령·별지 번호)를 확인합니다. <strong class="text-[#b3401c]">‘자유 양식 · 참고용’</strong> 배지가 붙은 카드는 서식왕이 만든 양식입니다.</span></li>
+            <li class="flex gap-2"><span class="shrink-0 w-5 h-5 rounded-lg bg-[#fff1cf] text-[#8a5a00] text-[11px] font-black flex items-center justify-center">2</span><span>카드에서 소관 기관과 근거(법령·별지 번호)를 확인합니다. <strong class="text-[#b3401c]">‘자유 양식 · 참고용’</strong> 배지나 <strong class="text-[#7a5a1c]">‘프리미엄 · 직접 제작’</strong> 배지가 붙은 카드는 서식왕이 만든 양식입니다.</span></li>
             <li class="flex gap-2"><span class="shrink-0 w-5 h-5 rounded-lg bg-[#fff1cf] text-[#8a5a00] text-[11px] font-black flex items-center justify-center">3</span>PDF로 바로 확인하고, 고쳐 쓸 때는 HWP(한글)나 엑셀 참고본을 내려받습니다.</li>
           </ol>
         </div>
@@ -443,6 +445,7 @@
             <li>기관 사이트 개편으로 링크가 끊기면 ‘원본 페이지’에서 검색해 주세요.</li>
             <li>법정 서식의 제출용은 HWP·PDF 원본을 쓰세요. 엑셀판은 입력·정리용 편집본입니다(자동 변환·검증, 「엑셀(참고용)」은 서체·여백이 원본과 다름).</li>
             <li>자유 양식은 법정 서식이 아닌 참고용입니다. 금액·기한·권리관계가 걸린 문서는 공증·전문가 확인을 함께 받으세요.</li>
+            <li>프리미엄 자동계산 양식은 2026년 고시 요율을 기본값으로 넣었습니다. 2027년 요율·최저임금이 고시되면 파일 안 ‘요율·기준’ 시트에서 바꾸세요.</li>
           </ul>
         </div>
       </div>
@@ -487,7 +490,7 @@
   </div>
 
   <script src="pkl-auth.js"></script>
-  <script src="forms.js?v=202612141445"></script>
+  <script src="forms.js?v=202612142144"></script>
   <script src="bundles/manifest.js?v=202612141905"></script>
   <script src="guides.js?v=202612141905"></script>
   <script src="app.js?v=202612141735"></script>

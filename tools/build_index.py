@@ -16,7 +16,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 VERIFIED = "2026-12-14"
-CATEGORIES = ["전체", "부동산·임대차", "세무·사업자", "법인·등기", "인사·노무", "4대보험",
+CATEGORIES = ["전체", "프리미엄·연말 필수", "부동산·임대차", "세무·사업자", "법인·등기", "인사·노무", "4대보험",
               "근로복지·산재",
               "복지·사회서비스", "보건·의료", "병원·진료", "교육·학교",
               "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권",
@@ -588,7 +588,7 @@ def main():
     court = {r["title"]: r for r in json.load(open(os.path.join(ROOT, "data/court.json"), encoding="utf-8"))}
     old = load_js_entries()
 
-    free = [e for e in old if e.get("type") == "free"]
+    free = [e for e in old if e.get("type") in ("free", "premium")]
     # 공단·보험사 서식은 별도 파일에서 그대로 읽습니다 (링크는 verify_links 로 검증)
     extra_groups = []
     for fname in ("nhis.json", "insurers.json", "hira.json", "adm.json", "startbiz.json"):
@@ -601,7 +601,7 @@ def main():
     else:
         civil = [e for e in old if e.get("type") == "civil"]
     old_official = {e["id"]: e for e in old
-                    if e.get("type") not in ("free", "civil", "nhis", "ins", "hira", "adm", "startbiz")}
+                    if e.get("type") not in ("free", "civil", "premium", "nhis", "ins", "hira", "adm", "startbiz")}
 
     selection = list(SELECTION)
     ext = os.path.join(ROOT, "data/selection_ext2.json")

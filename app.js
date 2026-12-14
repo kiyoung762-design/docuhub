@@ -36,7 +36,8 @@
     '민원·증명':        { fg: '#0b6b86', bg: '#e9f8fd', bd: '#aee2f2', solid: '#0891b2' },
     '금융·은행':        { fg: '#44536b', bg: '#f1f4f9', bd: '#cfd8e6', solid: '#64748b' },
     '민간·회사':        { fg: '#b3401c', bg: '#fff0ea', bd: '#ffc0ad', solid: '#ff6b4a' },
-    '자유 양식':        { fg: '#b3401c', bg: '#fff0ea', bd: '#ffc0ad', solid: '#ff6b4a' }
+    '자유 양식':        { fg: '#b3401c', bg: '#fff0ea', bd: '#ffc0ad', solid: '#ff6b4a' },
+    '프리미엄·연말 필수': { fg: '#7a5a1c', bg: '#fff6df', bd: '#e8c46a', solid: '#c9a227' }
   };
   function theme(cat) { return THEME[cat] || THEME['전체']; }
 
@@ -350,7 +351,7 @@
     } else if (plan.nq && score === 0) {
       return -1;
     }
-    if (plan.freeBias && f.type === 'free') score += 40;
+    if (plan.freeBias && (f.type === 'free' || f.type === 'premium')) score += 40;
     return score;
   }
 
@@ -470,7 +471,7 @@
     docx: { cls: '', icon: 'fa-file-word', label: 'DOCX', bg: '#2f80ff' }
   };
 
-  function fileBtn(fmt) {
+  function fileBtn(fmt, form) {
     var st = FILE_STYLE[fmt.type] || FILE_STYLE.hwp;
     var url = String(fmt.url || '');
     var isLocal = url.indexOf('http') !== 0;
@@ -478,7 +479,11 @@
       ? ' download="' + escapeHtml(fmt.filename || '') + '"'
       : ' target="_blank" rel="noopener"';
     var title = (fmt.filename ? fmt.filename + ' 내려받기' : '원본 내려받기');
-    if (fmt.type === 'xlsx') title = (fmt.label && fmt.label.indexOf('참고') >= 0
+    if (fmt.type === 'xlsx' && form && form.type === 'premium') {
+      title = '자동계산 프로그램 내려받기 — 노란 칸만 채우면 계산됩니다';
+    } else if (fmt.type === 'docx' && form && form.type === 'premium') {
+      title = '문서 내려받기 — 예시 값과 ○○를 우리 회사 것으로 바꿔 쓰세요';
+    } else if (fmt.type === 'xlsx') title = (fmt.label && fmt.label.indexOf('참고') >= 0
       ? '엑셀 참고본 내려받기 — 서체·여백이 원본과 다릅니다. 제출은 HWP·PDF 원본'
       : '엑셀 편집본 내려받기 — 표 구조를 그대로 옮겼습니다. 제출은 HWP·PDF 원본');
     var style = st.cls ? '' : 'background:' + st.bg + ';color:' + (st.fg || '#fff') + ';';
@@ -831,6 +836,7 @@
     var bits = [];
     if (f.type === 'free') bits.push('자유 양식 · 참고용');
     if (f.type === 'civil') bits.push('민간·회사 양식 · 참고용');
+    if (f.type === 'premium') bits.push('프리미엄 자동계산 · 직접 제작');
     if (f.basis) bits.push(clip(f.basis, 60));
     if (f.agency) bits.push(clip(f.agency, 30));
     bits.push(IOS_HINT);
@@ -875,12 +881,13 @@
   }
 
   function card(f) {
-    var isFree = f.type === 'free' || f.type === 'civil';
+    var isPremium = f.type === 'premium';
+    var isFree = f.type === 'free' || f.type === 'civil' || isPremium;
     var t = theme(f.cat);
     var formats = (f.formats || []).slice().sort(function (a, b) {
       var order = { pdf: 0, hwp: 1, xlsx: 2, docx: 3 };
       return (order[a.type] == null ? 9 : order[a.type]) - (order[b.type] == null ? 9 : order[b.type]);
-    }).map(fileBtn).join('');
+    }).map(function (x) { return fileBtn(x, f); }).join('');
     var pageLabel = f.pageLabel || (f.type === 'bank' ? '서식함 열기' : '원본 페이지');
     var pageBtn = f.page
       ? '<a href="' + escapeHtml(f.page) + '" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl bg-white hover:bg-[#fff8ea] text-[#7a6448] border-2 border-[#f0e3ca] text-[11px] font-bold transition">' +
@@ -888,18 +895,23 @@
       : '';
     var hasHwp = (f.formats || []).some(function (x) { return x.type === 'hwp'; });
     var hasXlsx = (f.formats || []).some(function (x) { return x.type === 'xlsx'; });
-    var head = isFree
+    var head = isPremium
+      ? '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-extrabold" style="background:#fff6df;color:#7a5a1c;border:1.5px solid #e8c46a">' +
+        '<i class="fa-solid fa-gem text-[9px] text-[#c9a227]"></i>프리미엄 · 직접 제작</span>'
+      : isFree
       ? '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-extrabold" style="background:#fff0ea;color:#b3401c;border:1.5px solid #ffc0ad">' +
         '<i class="fa-solid fa-pen-ruler text-[9px]"></i>' + (f.type === 'civil' ? '민간·회사 · 참고용' : '자유 양식 · 참고용') + '</span>'
       : '<span class="badge-cat inline-flex items-center px-2.5 py-1 rounded-full text-[10px] font-extrabold" style="background:' + t.bg + ';color:' + t.fg + ';border:1.5px solid ' + t.bd + '">' +
         escapeHtml(f.cat) + '</span>';
     return '<article id="form-' + escapeHtml(f.id) + '" class="card fade-in p-3.5 sm:p-4 flex flex-col gap-2 ' + (isFree ? 'card-free' : '') + '"' +
-        (isFree ? '' : ' style="border-color:' + t.bd + '"') + '>' +
+        (isPremium ? ' style="border-color:#e8c46a"' : (isFree ? '' : ' style="border-color:' + t.bd + '"')) + '>' +
       '<div class="flex items-center justify-between gap-2">' + head +
         '<span class="text-[10.5px] font-bold text-[#a6926f] truncate max-w-[55%]" title="' + escapeHtml(f.agency) + '">' + escapeHtml(f.agency) + (f.subcat ? ' · ' + escapeHtml(f.subcat) : '') + '</span>' +
       '</div>' +
       '<h3 class="text-[15px] sm:text-[15.5px] font-black text-[#241c14] leading-snug clamp-2">' + escapeHtml(f.name) + '</h3>' +
-      (isFree
+      (isPremium
+        ? '<p class="text-[11px] font-bold text-[#7a5a1c] leading-snug"><i class="fa-solid fa-wand-magic-sparkles text-[#c9a227] mr-1"></i>' + escapeHtml(f.basis || '법정 서식 아님 · 서식왕 직접 제작') + '</p>'
+        : isFree
         ? '<p class="text-[11px] font-bold text-[#b3401c] leading-snug"><i class="fa-solid fa-triangle-exclamation text-[#ff9c7a] mr-1"></i>' + (f.type === 'civil' ? escapeHtml(f.basis || '법정 서식 아님 · 회사·직장 관용 양식') + '입니다' : '법정 양식이 아닌 통용 양식으로, 내용은 직접 확인하세요') + '</p>'
         : '<p class="text-[11px] text-[#8a7860] leading-snug clamp-2" title="' + escapeHtml(f.basis) + '"><i class="fa-solid fa-scale-balanced text-[#d8c6a4] mr-1"></i>' + escapeHtml(f.basis) + '</p>') +
       (f.note ? '<p class="text-[11.5px] text-[#6b5a45] leading-snug clamp-2">' + escapeHtml(f.note) + '</p>' : '') +
@@ -967,7 +979,7 @@
         if (hi !== -1) { sc += 0.78 - hi * 0.12; hintHit = true; }
       }
       // 자유 양식 성격(견적서·계약서 등)이면 자유 양식을 조금 더 앞에
-      if (f.type === 'free') sc += (plan.freeBias && dice(plan.hintWord || q, name) >= 0.25) ? 0.45 : 0.08;
+      if (f.type === 'free' || f.type === 'premium') sc += (plan.freeBias && dice(plan.hintWord || q, name) >= 0.25) ? 0.45 : 0.08;
       if (sc > (strict ? 0.62 : 0.42) && (!strict || hintHit || cover(q, name) >= 0.3)) {
         scored.push({ f: f, s: sc });
       }
@@ -985,7 +997,7 @@
   function renderSimilar(q, sim, count) {
     var wrap = $('similar-wrap');
     if (!q || !sim.length) { wrap.classList.add('hidden'); return; }
-    var onlyBasics = sim.every(function (f) { return f.type === 'free'; }) && !count;
+    var onlyBasics = sim.every(function (f) { return f.type === 'free' || f.type === 'premium'; }) && !count;
     $('similar-title').textContent = onlyBasics
       ? '이런 기본 양식은 바로 받으실 수 있어요'
       : '‘' + q + '’ — 이런 서식은 어떠세요';
@@ -1017,8 +1029,8 @@
     $('result-title').textContent = q
       ? (list.length ? '‘' + q + '’ 검색 결과' : '‘' + q + '’ 공식 서식 없음')
       : (state.cat === '전체' ? '전체 서식' : state.cat + ' 서식');
-    var anyFree = list.some(function (f) { return f.type === 'free'; });
-    var onlyFree = anyFree && list.every(function (f) { return f.type === 'free'; });
+    var anyFree = list.some(function (f) { return f.type === 'free' || f.type === 'premium'; });
+    var onlyFree = anyFree && list.every(function (f) { return f.type === 'free' || f.type === 'premium'; });
     $('result-sub').textContent = q
       ? (list.length
         ? (onlyFree
@@ -1203,13 +1215,18 @@
   }
 
   function init() {
-    var official = FORMS.filter(function (f) { return f.type !== 'free' && f.type !== 'civil'; }).length;
+    var official = FORMS.filter(function (f) { return f.type !== 'free' && f.type !== 'civil' && f.type !== 'premium'; }).length;
     var free = FORMS.filter(function (f) { return f.type === 'free'; }).length;
+    var premium = FORMS.filter(function (f) { return f.type === 'premium'; }).length;
     var civil = FORMS.filter(function (f) { return f.type === 'civil'; }).length;
     $('stat-count').textContent = official;
     if (free) {
       $('stat-free').textContent = free;
       $('stat-free-wrap').classList.remove('hidden');
+    }
+    if (premium && $('stat-premium-wrap')) {
+      $('stat-premium').textContent = premium;
+      $('stat-premium-wrap').classList.remove('hidden');
     }
     if (civil) {
       $('stat-civil').textContent = civil;
