@@ -1,7 +1,7 @@
 // 서식왕 서식 색인 (자유 양식은 tools/build_forms.py 가 만든 forms/ 파일을 가리킵니다)
 // 마지막 링크 확인: 2026-12-14 KST
 window.DOCUHUB_VERIFIED = "2026-12-14";
-window.DOCUHUB_CATEGORIES = ["전체", "회사·영업", "회사·기획비서", "회사·경리", "프리미엄·연말 필수", "부동산·임대차", "세무·사업자", "법인·등기", "인사·노무", "4대보험", "근로복지·산재", "복지·사회서비스", "보건·의료", "병원·진료", "교육·학교", "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권", "민원·증명", "환경·에너지", "농림·수산·식품", "교통·자동차·물류", "관세·무역", "특허·지식재산", "문화·관광·체육", "금융·은행", "보험금 청구", "회사·인사", "회사·총무", "회사·관리", "회사·건설", "회사·자재생산", "민간·회사", "자유 양식"];
+window.DOCUHUB_CATEGORIES = ["전체", "회사·영업", "회사·기획비서", "회사·경리", "프리미엄·연말 필수", "부동산·임대차", "세무·사업자", "법인·등기", "인사·노무", "4대보험", "근로복지·산재", "복지·사회서비스", "보건·의료", "병원·진료", "교육·학교", "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권", "민원·증명", "환경·에너지", "농림·수산·식품", "교통·자동차·물류", "관세·무역", "특허·지식재산", "문화·관광·체육", "금융·은행", "보험금 청구", "회사·인사", "회사·총무", "회사·관리", "회사·건설", "회사·자재생산", "회사·구매", "민간·회사", "자유 양식"];
 window.DOCUHUB_FORMS = [
 {
  "id": "bid-apply",
@@ -66730,5 +66730,1099 @@ window.DOCUHUB_FORMS = [
  "type": "civil",
  "xlsxTier": null,
  "dept": "자재생산부"
+},
+{
+ "id": "pu-request",
+ "name": "구매 품의·요청서(예산 코드)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조 — 손금",
+ "kw": [
+  "구매요청",
+  "품의",
+  "구매",
+  "예산",
+  "자재"
+ ],
+ "note": "구매 품의·요청서. 예산 코드·규격서 첨부.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-request.xlsx",
+   "size": 10371,
+   "filename": "pu-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-rfq",
+ "name": "견적 의뢰서(규격·조건 통보)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조 — 계약 조건",
+ "kw": [
+  "견적의뢰",
+  "견적요청",
+  "RFQ",
+  "구매",
+  "견적"
+ ],
+ "note": "견적 의뢰서. 규격·납기·결제조건·회신기한.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-rfq.xlsx",
+   "size": 9500,
+   "filename": "pu-rfq.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-quote-compare",
+ "name": "구매 견적 비교표(3사 이상)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "견적비교",
+  "구매",
+  "선정",
+  "단가",
+  "업체"
+ ],
+ "note": "구매 견적 비교표. 3사 이상·총비용 비교.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-quote-compare.xlsx",
+   "size": 9677,
+   "filename": "pu-quote-compare.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-order",
+ "name": "발주서(구매)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제563조 — 매매",
+ "kw": [
+  "발주서",
+  "발주",
+  "구매",
+  "납품",
+  "계약"
+ ],
+ "note": "구매 발주서. 규격·검수 기준 포함.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-order.xlsx",
+   "size": 10037,
+   "filename": "pu-order.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-order-track",
+ "name": "구매 발주 추적표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제568조 — 대금 지급",
+ "kw": [
+  "발주추적",
+  "납기",
+  "입고",
+  "구매",
+  "관리"
+ ],
+ "note": "구매 발주 추적표. 납기·검수·지급 상태.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-order-track.xlsx",
+   "size": 10596,
+   "filename": "pu-order-track.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-inspection",
+ "name": "납품 검수서(구매)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제580조 — 하자담보",
+ "kw": [
+  "검수",
+  "납품검수",
+  "구매",
+  "품질",
+  "입고"
+ ],
+ "note": "납품 검수서. 수량·규격·판정.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-inspection.xlsx",
+   "size": 9743,
+   "filename": "pu-inspection.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-price-contract",
+ "name": "단가 계약 관리대장",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "단가계약",
+  "단가",
+  "구매",
+  "계약",
+  "관리"
+ ],
+ "note": "단가 계약 관리대장. 계약단가 vs 실구매단가.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-price-contract.xlsx",
+   "size": 10610,
+   "filename": "pu-price-contract.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-cost-structure",
+ "name": "원가 구성 분석표(재료·가공·관리·이윤)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "원가분석",
+  "단가",
+  "재료비",
+  "이윤",
+  "구매"
+ ],
+ "note": "원가 구성 분석표. 재료·가공·관리·이윤.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-cost-structure.xlsx",
+   "size": 9820,
+   "filename": "pu-cost-structure.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-supplier-register",
+ "name": "협력업체 신규 등록 평가서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "협력업체",
+  "신규등록",
+  "평가",
+  "구매",
+  "공급사"
+ ],
+ "note": "협력업체 신규 등록 평가서. 재무·품질·납기.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-supplier-register.xlsx",
+   "size": 9950,
+   "filename": "pu-supplier-register.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-supplier-performance",
+ "name": "업체별 구매 실적 분석표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "구매실적",
+  "업체",
+  "분석",
+  "비중",
+  "구매"
+ ],
+ "note": "업체별 구매 실적 분석표. 비중·단가 추이.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-supplier-performance.xlsx",
+   "size": 10195,
+   "filename": "pu-supplier-performance.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-budget",
+ "name": "구매 예산 관리표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조",
+ "kw": [
+  "구매예산",
+  "예산",
+  "집행",
+  "구매",
+  "관리"
+ ],
+ "note": "구매 예산 관리표. 품목군별 집행률.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-budget.xlsx",
+   "size": 10194,
+   "filename": "pu-budget.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-urgent",
+ "name": "긴급 구매 사유서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "긴급구매",
+  "사유서",
+  "구매",
+  "승인"
+ ],
+ "note": "긴급 구매 사유서. 대안 검토와 승인.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gumae/pu-urgent.docx",
+   "size": 39125,
+   "filename": "pu-urgent.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-import",
+ "name": "수입 구매 진행표(신용장·관세)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "관세법 — 수입 통관",
+ "kw": [
+  "수입",
+  "L/C",
+  "관세",
+  "통관",
+  "인코텀즈",
+  "구매"
+ ],
+ "note": "수입 구매 진행표. L/C·선적·통관·관세.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-import.xlsx",
+   "size": 10171,
+   "filename": "pu-import.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-price-increase",
+ "name": "단가 인상 요청 검토서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "단가인상",
+  "인상요청",
+  "구매",
+  "협상"
+ ],
+ "note": "단가 인상 요청 검토서. 근거·영향·결정.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gumae/pu-price-increase.docx",
+   "size": 39195,
+   "filename": "pu-price-increase.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-sole-source",
+ "name": "수의계약 사유서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가계약법 시행령 제26조 — 수의계약",
+ "kw": [
+  "수의계약",
+  "사유서",
+  "구매",
+  "계약"
+ ],
+ "note": "수의계약 사유서. 사유·가격 적정성.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gumae/pu-sole-source.docx",
+   "size": 39085,
+   "filename": "pu-sole-source.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-change",
+ "name": "구매 계약 변경 합의서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "계약변경",
+  "합의서",
+  "구매",
+  "단가"
+ ],
+ "note": "구매 계약 변경 합의서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gumae/pu-change.docx",
+   "size": 39278,
+   "filename": "pu-change.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-delay-notice",
+ "name": "입고 지연 독촉장",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제387조 — 이행 지체",
+ "kw": [
+  "납기지연",
+  "독촉",
+  "구매",
+  "계약"
+ ],
+ "note": "입고 지연 독촉장. 사실·기한·불이익 안내.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gumae/pu-delay-notice.docx",
+   "size": 39173,
+   "filename": "pu-delay-notice.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-quote-log",
+ "name": "견적서 접수 대장",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "견적접수",
+  "견적서",
+  "대장",
+  "구매"
+ ],
+ "note": "견적서 접수 대장. 유효기간 관리.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-quote-log.xlsx",
+   "size": 10452,
+   "filename": "pu-quote-log.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-cancel",
+ "name": "발주 취소·변경 요청서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제543조 — 해제",
+ "kw": [
+  "발주취소",
+  "변경",
+  "구매",
+  "계약"
+ ],
+ "note": "발주 취소·변경 요청서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-cancel.xlsx",
+   "size": 8962,
+   "filename": "pu-cancel.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-category",
+ "name": "구매 품목 분류표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 구매관리",
+ "kw": [
+  "품목분류",
+  "구매",
+  "분류",
+  "전략"
+ ],
+ "note": "구매 품목 분류표. 금액 비중·전략.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-category.xlsx",
+   "size": 9901,
+   "filename": "pu-category.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-alternative",
+ "name": "대체 자재 검토서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 — 변경 관리",
+ "kw": [
+  "대체자재",
+  "검토",
+  "품질",
+  "구매"
+ ],
+ "note": "대체 자재 검토서. 성능 비교·고객 승인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-alternative.xlsx",
+   "size": 9438,
+   "filename": "pu-alternative.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-market",
+ "name": "원자재 시황 모니터링표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 구매관리",
+ "kw": [
+  "원자재",
+  "시황",
+  "환율",
+  "구매",
+  "단가"
+ ],
+ "note": "원자재 시황 모니터링표. 가격·환율 추이.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-market.xlsx",
+   "size": 9884,
+   "filename": "pu-market.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-kpi",
+ "name": "구매 KPI 관리표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 구매관리",
+ "kw": [
+  "구매KPI",
+  "지표",
+  "구매",
+  "관리"
+ ],
+ "note": "구매 KPI 관리표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-kpi.xlsx",
+   "size": 9542,
+   "filename": "pu-kpi.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-claim",
+ "name": "공급사 품질 클레임 대장",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제580조 — 하자담보",
+ "kw": [
+  "공급사",
+  "클레임",
+  "품질",
+  "구매"
+ ],
+ "note": "공급사 품질 클레임 대장.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-claim.xlsx",
+   "size": 10444,
+   "filename": "pu-claim.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-payment-schedule",
+ "name": "구매 대금 지급 예정표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제568조 — 대금 지급",
+ "kw": [
+  "지급예정",
+  "대금",
+  "구매",
+  "자금"
+ ],
+ "note": "구매 대금 지급 예정표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-payment-schedule.xlsx",
+   "size": 10418,
+   "filename": "pu-payment-schedule.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-return",
+ "name": "반품·교환 요청서(구매)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제580조 — 하자담보",
+ "kw": [
+  "반품",
+  "교환",
+  "구매",
+  "품질"
+ ],
+ "note": "반품·교환 요청서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-return.xlsx",
+   "size": 9381,
+   "filename": "pu-return.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-approval-status",
+ "name": "구매 요청 승인 현황표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 구매관리",
+ "kw": [
+  "승인현황",
+  "구매요청",
+  "관리",
+  "구매"
+ ],
+ "note": "구매 요청 승인 현황표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-approval-status.xlsx",
+   "size": 10263,
+   "filename": "pu-approval-status.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-plan-link",
+ "name": "재고 연계 구매 계획표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 구매관리",
+ "kw": [
+  "구매계획",
+  "재고",
+  "발주점",
+  "구매"
+ ],
+ "note": "재고 연계 구매 계획표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-plan-link.xlsx",
+   "size": 10371,
+   "filename": "pu-plan-link.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-sample",
+ "name": "샘플 구매 요청서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제563조",
+ "kw": [
+  "샘플",
+  "구매",
+  "평가",
+  "요청"
+ ],
+ "note": "샘플 구매 요청서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-sample.xlsx",
+   "size": 8887,
+   "filename": "pu-sample.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-meeting",
+ "name": "구매 회의록",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 — 구매관리",
+ "kw": [
+  "구매회의",
+  "회의록",
+  "구매",
+  "관리"
+ ],
+ "note": "구매 회의록.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gumae/pu-meeting.docx",
+   "size": 39180,
+   "filename": "pu-meeting.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-contract-status",
+ "name": "구매 계약 현황표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "구매계약",
+  "현황",
+  "계약",
+  "구매"
+ ],
+ "note": "구매 계약 현황표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-contract-status.xlsx",
+   "size": 10453,
+   "filename": "pu-contract-status.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-scorecard",
+ "name": "공급사 종합 평가표(분기)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "ISO 9001 — 외부공급자 평가",
+ "kw": [
+  "공급사평가",
+  "scorecard",
+  "품질",
+  "납기",
+  "구매"
+ ],
+ "note": "공급사 종합 평가표. 분기 등급.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-scorecard.xlsx",
+   "size": 9643,
+   "filename": "pu-scorecard.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-tco",
+ "name": "총소유비용(TCO) 비교표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조",
+ "kw": [
+  "TCO",
+  "총비용",
+  "비교",
+  "구매"
+ ],
+ "note": "총소유비용(TCO) 비교표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-tco.xlsx",
+   "size": 9655,
+   "filename": "pu-tco.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-bid-notice",
+ "name": "구매 입찰 공고문",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가계약법 — 입찰",
+ "kw": [
+  "입찰공고",
+  "구매",
+  "입찰"
+ ],
+ "note": "구매 입찰 공고문.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gumae/pu-bid-notice.docx",
+   "size": 39236,
+   "filename": "pu-bid-notice.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-bid-eval",
+ "name": "입찰 평가표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가계약법 — 낙찰자 결정",
+ "kw": [
+  "입찰평가",
+  "평가표",
+  "구매",
+  "입찰"
+ ],
+ "note": "입찰 평가표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-bid-eval.xlsx",
+   "size": 9637,
+   "filename": "pu-bid-eval.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-negotiation",
+ "name": "협상 기록지",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "협상",
+  "단가",
+  "구매",
+  "기록"
+ ],
+ "note": "협상 기록지. 합의 내용과 적용일.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-negotiation.xlsx",
+   "size": 9215,
+   "filename": "pu-negotiation.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-spec",
+ "name": "구매 규격서(사양서)",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민법 제105조",
+ "kw": [
+  "규격서",
+  "사양서",
+  "구매",
+  "품질"
+ ],
+ "note": "구매 규격서. 성능·시험·검수 기준.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-spec.xlsx",
+   "size": 9441,
+   "filename": "pu-spec.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-invoice-match",
+ "name": "검수·세금계산서 대조표",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "부가가치세법 — 세금계산서",
+ "kw": [
+  "세금계산서",
+  "대조",
+  "검수",
+  "구매"
+ ],
+ "note": "검수·세금계산서 3자 대조표.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-invoice-match.xlsx",
+   "size": 10040,
+   "filename": "pu-invoice-match.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-annual-plan",
+ "name": "구매 연간 계획서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법인세법 제19조",
+ "kw": [
+  "구매계획",
+  "연간",
+  "예산",
+  "구매"
+ ],
+ "note": "구매 연간 계획서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/gumae/pu-annual-plan.xlsx",
+   "size": 10176,
+   "filename": "pu-annual-plan.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
+},
+{
+ "id": "pu-ethics",
+ "name": "구매 윤리·이해충돌 확인서",
+ "cat": "회사·구매",
+ "agency": "서식왕 구매부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "부정청탁 및 금품등 수수의 금지에 관한 법률",
+ "kw": [
+  "윤리",
+  "이해충돌",
+  "구매",
+  "청탁금지"
+ ],
+ "note": "구매 윤리·이해충돌 확인서.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/gumae/pu-ethics.docx",
+   "size": 39249,
+   "filename": "pu-ethics.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "구매부"
 }
 ];
