@@ -54,6 +54,9 @@ def build_entry(sel, row):
 
 def main():
     sel = json.load(open(os.path.join(ROOT, "data/selection_adm.json"), encoding="utf-8"))
+    extra = os.path.join(ROOT, "data/selection_adm_corp.json")
+    if os.path.isfile(extra):
+        sel += json.load(open(extra, encoding="utf-8"))
     pool = {(r["bylSeq"], r["admRulSeq"]): r for r in
             json.load(open(os.path.join(ROOT, "data/candidates_adm_pool.json"), encoding="utf-8"))}
     out, missing = [], []

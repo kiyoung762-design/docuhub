@@ -1,0 +1,170 @@
+[
+ {
+  "id": "startbiz-jusik",
+  "name": "주식회사 기본정관",
+  "cat": "법인·등기",
+  "agency": "중소벤처기업부 온라인법인설립시스템",
+  "source": "온라인법인설립시스템(startbiz.go.kr) 기본정관 배포",
+  "basis": "온라인법인설립시스템 배포 기본정관",
+  "kw": [
+   "정관",
+   "기본정관",
+   "법인설립",
+   "설립",
+   "회사설립",
+   "상법"
+  ],
+  "note": "발기설립으로 주식회사를 세울 때 쓰는 표준 정관입니다. 상호·목적·주식·주주총회·이사·계산 조항이 모두 들어 있습니다.",
+  "page": "https://www.startbiz.go.kr/board/notice/noticeView.do?key=125&noticeSn=44",
+  "pageLabel": "기본정관 배포 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.startbiz.go.kr/html/jusik_basic.hwp",
+    "size": 76288,
+    "filename": "jusik_basic.hwp"
+   }
+  ],
+  "type": "startbiz"
+ },
+ {
+  "id": "startbiz-jusik-sang",
+  "name": "주식회사 기본정관 (예비사회적기업)",
+  "cat": "법인·등기",
+  "agency": "중소벤처기업부 온라인법인설립시스템",
+  "source": "온라인법인설립시스템(startbiz.go.kr) 기본정관 배포",
+  "basis": "온라인법인설립시스템 배포 기본정관",
+  "kw": [
+   "정관",
+   "기본정관",
+   "법인설립",
+   "설립",
+   "회사설립",
+   "상법"
+  ],
+  "note": "예비사회적기업 인증을 목표로 하는 주식회사의 기본정관입니다. 사회적 목적 조항이 더해져 있습니다.",
+  "page": "https://www.startbiz.go.kr/board/notice/noticeView.do?key=125&noticeSn=44",
+  "pageLabel": "기본정관 배포 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.startbiz.go.kr/html/jusik01_basic.hwp",
+    "size": 79360,
+    "filename": "jusik01_basic.hwp"
+   }
+  ],
+  "type": "startbiz"
+ },
+ {
+  "id": "startbiz-uhan",
+  "name": "유한회사 기본정관",
+  "cat": "법인·등기",
+  "agency": "중소벤처기업부 온라인법인설립시스템",
+  "source": "온라인법인설립시스템(startbiz.go.kr) 기본정관 배포",
+  "basis": "온라인법인설립시스템 배포 기본정관",
+  "kw": [
+   "정관",
+   "기본정관",
+   "법인설립",
+   "설립",
+   "회사설립",
+   "상법"
+  ],
+  "note": "유한회사를 세울 때 쓰는 표준 정관입니다.",
+  "page": "https://www.startbiz.go.kr/board/notice/noticeView.do?key=125&noticeSn=44",
+  "pageLabel": "기본정관 배포 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.startbiz.go.kr/html/uhan_basic.hwp",
+    "size": 67072,
+    "filename": "uhan_basic.hwp"
+   }
+  ],
+  "type": "startbiz"
+ },
+ {
+  "id": "startbiz-uhanch",
+  "name": "유한책임회사 기본정관",
+  "cat": "법인·등기",
+  "agency": "중소벤처기업부 온라인법인설립시스템",
+  "source": "온라인법인설립시스템(startbiz.go.kr) 기본정관 배포",
+  "basis": "온라인법인설립시스템 배포 기본정관",
+  "kw": [
+   "정관",
+   "기본정관",
+   "법인설립",
+   "설립",
+   "회사설립",
+   "상법"
+  ],
+  "note": "유한책임회사를 세울 때 쓰는 표준 정관입니다.",
+  "page": "https://www.startbiz.go.kr/board/notice/noticeView.do?key=125&noticeSn=44",
+  "pageLabel": "기본정관 배포 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.startbiz.go.kr/html/uhanch_basic.hwp",
+    "size": 72192,
+    "filename": "uhanch_basic.hwp"
+   }
+  ],
+  "type": "startbiz"
+ },
+ {
+  "id": "startbiz-habmyeong",
+  "name": "합명회사 기본정관",
+  "cat": "법인·등기",
+  "agency": "중소벤처기업부 온라인법인설립시스템",
+  "source": "온라인법인설립시스템(startbiz.go.kr) 기본정관 배포",
+  "basis": "온라인법인설립시스템 배포 기본정관",
+  "kw": [
+   "정관",
+   "기본정관",
+   "법인설립",
+   "설립",
+   "회사설립",
+   "상법"
+  ],
+  "note": "합명회사를 세울 때 쓰는 표준 정관입니다.",
+  "page": "https://www.startbiz.go.kr/board/notice/noticeView.do?key=125&noticeSn=44",
+  "pageLabel": "기본정관 배포 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.startbiz.go.kr/html/habmueng_basic.hwp",
+    "size": 69120,
+    "filename": "habmueng_basic.hwp"
+   }
+  ],
+  "type": "startbiz"
+ },
+ {
+  "id": "startbiz-habja",
+  "name": "합자회사 기본정관",
+  "cat": "법인·등기",
+  "agency": "중소벤처기업부 온라인법인설립시스템",
+  "source": "온라인법인설립시스템(startbiz.go.kr) 기본정관 배포",
+  "basis": "온라인법인설립시스템 배포 기본정관",
+  "kw": [
+   "정관",
+   "기본정관",
+   "법인설립",
+   "설립",
+   "회사설립",
+   "상법"
+  ],
+  "note": "합자회사를 세울 때 쓰는 표준 정관입니다.",
+  "page": "https://www.startbiz.go.kr/board/notice/noticeView.do?key=125&noticeSn=44",
+  "pageLabel": "기본정관 배포 안내 열기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.startbiz.go.kr/html/habja_basic.hwp",
+    "size": 76800,
+    "filename": "habja_basic.hwp"
+   }
+  ],
+  "type": "startbiz"
+ }
+]
