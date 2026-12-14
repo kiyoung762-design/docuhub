@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v24'; // v24: 영업부·기획비서 서식 118종 추가
+const CACHE = 'seosikwang-v25'; // v25: 회사·경리 서식 94종(회계장부·세무회계·재무제표·급여·전표·매입매출·대금청구·비품·출장)
 const SHELL = ['./', './index.html', './app.js', './guides.js', './dept.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {

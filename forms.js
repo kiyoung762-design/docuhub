@@ -1,7 +1,7 @@
 // 서식왕 서식 색인 (자유 양식은 tools/build_forms.py 가 만든 forms/ 파일을 가리킵니다)
 // 마지막 링크 확인: 2026-12-14 KST
 window.DOCUHUB_VERIFIED = "2026-12-14";
-window.DOCUHUB_CATEGORIES = ["전체", "회사·영업", "회사·기획비서", "프리미엄·연말 필수", "부동산·임대차", "세무·사업자", "법인·등기", "인사·노무", "4대보험", "근로복지·산재", "복지·사회서비스", "보건·의료", "병원·진료", "교육·학교", "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권", "민원·증명", "환경·에너지", "농림·수산·식품", "교통·자동차·물류", "관세·무역", "특허·지식재산", "문화·관광·체육", "금융·은행", "보험금 청구", "회사·인사", "민간·회사", "자유 양식"];
+window.DOCUHUB_CATEGORIES = ["전체", "회사·영업", "회사·기획비서", "회사·경리", "프리미엄·연말 필수", "부동산·임대차", "세무·사업자", "법인·등기", "인사·노무", "4대보험", "근로복지·산재", "복지·사회서비스", "보건·의료", "병원·진료", "교육·학교", "건설·설비·안전", "계약·하도급", "조달·국가계약", "법원·채권", "민원·증명", "환경·에너지", "농림·수산·식품", "교통·자동차·물류", "관세·무역", "특허·지식재산", "문화·관광·체육", "금융·은행", "보험금 청구", "회사·인사", "민간·회사", "자유 양식"];
 window.DOCUHUB_FORMS = [
 {
  "id": "bid-apply",
@@ -57822,6 +57822,2652 @@ window.DOCUHUB_FORMS = [
    "url": "forms/sales/exec-annual.xlsx",
    "size": 7170,
    "filename": "exec-annual.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-cash-daybook",
+ "name": "현금출납일계표",
+ "cat": "회사·경리",
+ "subcat": "회계장부",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "현금출납",
+  "일계표",
+  "현금출납부",
+  "현금출납장",
+  "시재",
+  "일보",
+  "금일계"
+ ],
+ "note": "현금이 오간 날의 수입·지출을 시간 순서대로 적고 전일 이월·차일 이월까지 맞추는 일계표입니다. 수입·지출을 적으면 잔액이 자동으로 따라오고, 12개월 월계표로 이어집니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/cash-daybook.xlsx",
+   "size": 15251,
+   "filename": "cash-daybook.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-bank-book",
+ "name": "보통예금 입출금 대장",
+ "cat": "회사·경리",
+ "subcat": "회계장부",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "보통예금",
+  "통장",
+  "입출금",
+  "예금출납",
+  "통장정리",
+  "계좌"
+ ],
+ "note": "통장 하나에 대한 입출금 장부입니다. 거래처·증빙·계정과목을 함께 적어 두면 통장 대사와 부가세 신고 때 그대로 씁니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/bank-book.xlsx",
+   "size": 13297,
+   "filename": "bank-book.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-check-account",
+ "name": "당좌예금 출납장",
+ "cat": "회사·경리",
+ "subcat": "회계장부",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "당좌예금",
+  "수표",
+  "수표발행",
+  "출납장",
+  "당좌"
+ ],
+ "note": "수표를 발행하는 계좌의 출납장입니다. 수표번호와 결제일을 함께 적어 두면 부도·분실 때 바로 확인할 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/check-account.xlsx",
+   "size": 13004,
+   "filename": "check-account.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-purchase-book",
+ "name": "매입장(거래처별)",
+ "cat": "회사·경리",
+ "subcat": "회계장부",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "매입장",
+  "매입대장",
+  "외상매입금",
+  "매입처",
+  "지급",
+  "거래처원장"
+ ],
+ "note": "거래처 하나의 매입과 대금 지급을 한 줄씩 적는 장부입니다. 공급가액을 적으면 부가세(10%)와 합계·미지급 잔액이 자동으로 계산됩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/purchase-book.xlsx",
+   "size": 13406,
+   "filename": "purchase-book.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-sales-book",
+ "name": "매출장(거래처별)",
+ "cat": "회사·경리",
+ "subcat": "회계장부",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "매출장",
+  "매출대장",
+  "외상매출금",
+  "매출처",
+  "수금",
+  "거래처원장"
+ ],
+ "note": "거래처 하나의 매출과 수금을 한 줄씩 적는 장부입니다. 공급가액을 적으면 부가세·합계·미수 잔액이 자동으로 계산됩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/sales-book.xlsx",
+   "size": 13366,
+   "filename": "sales-book.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-expense-daily",
+ "name": "경비일보",
+ "cat": "회사·경리",
+ "subcat": "회계장부",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "경비일보",
+  "경비",
+  "지출일보",
+  "일일경비",
+  "법인카드",
+  "지출내역"
+ ],
+ "note": "그날 쓴 경비를 계정과목·증빙·지급수단별로 적는 일보입니다. 현금·법인카드·계좌이체 지출이 자동으로 나뉘어, 전표를 끊을 때 그대로 옮겨 적을 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/expense-daily.xlsx",
+   "size": 12569,
+   "filename": "expense-daily.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-expense-monthly",
+ "name": "경비월보(계정과목별)",
+ "cat": "회사·경리",
+ "subcat": "회계장부",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "경비월보",
+  "월보",
+  "경비집계",
+  "계정과목별",
+  "월별경비",
+  "판관비"
+ ],
+ "note": "한 해 경비를 계정과목 × 월로 펼친 표입니다. 달마다 금액만 적으면 월 합계와 계정별 연간 합계가 자동으로 잡혀 손익표·예산 대비에 바로 씁니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/expense-monthly.xlsx",
+   "size": 12900,
+   "filename": "expense-monthly.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-account-ledger",
+ "name": "계정별원장",
+ "cat": "회사·경리",
+ "subcat": "회계장부",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "계정별원장",
+  "원장",
+  "총계정원장",
+  "차변",
+  "대변",
+  "잔액"
+ ],
+ "note": "계정 하나를 골라 차변·대변·잔액을 따라가는 원장입니다. 이월만 적어 두면 거래를 넣을 때마다 잔액이 자동으로 이어집니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/account-ledger.xlsx",
+   "size": 12953,
+   "filename": "account-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-cash-count",
+ "name": "현금 시재조사표",
+ "cat": "회사·경리",
+ "subcat": "회계장부",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "시재",
+  "현금시재",
+  "시재표",
+  "과부족",
+  "현금조사",
+  "금고"
+ ],
+ "note": "권종별 수량을 세어 장부상 현금 잔액과 맞추는 표입니다. 수량만 적으면 권종별 금액과 과부족이 자동으로 계산됩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/cash-count.xlsx",
+   "size": 7051,
+   "filename": "cash-count.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-journal",
+ "name": "분개장(차변·대변)",
+ "cat": "회사·경리",
+ "subcat": "회계장부",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "분개장",
+  "분개",
+  "차변",
+  "대변",
+  "대차",
+  "전표",
+  "회계전표"
+ ],
+ "note": "차변과 대변을 나란히 적는 분개장입니다. 아래에 차변 합계·대변 합계와 차액이 자동으로 나와, 전표를 묶기 전에 대차가 맞는지 바로 확인됩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/journal.xlsx",
+   "size": 12721,
+   "filename": "journal.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-bank-summary",
+ "name": "통장별 자금 현황표",
+ "cat": "회사·경리",
+ "subcat": "회계장부",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "통장",
+  "자금현황",
+  "계좌현황",
+  "자금",
+  "통장잔액",
+  "자금관리"
+ ],
+ "note": "회사가 가진 통장을 한 장에 모아 전일 잔액과 오늘 입출금, 잔액을 보는 표입니다. 주간 자금 회의나 대표 보고에 그대로 씁니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/bank-summary.xlsx",
+   "size": 7113,
+   "filename": "bank-summary.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-vat-summary",
+ "name": "부가세 매출·매입 집계표",
+ "cat": "회사·경리",
+ "subcat": "세무회계",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "부가세",
+  "부가가치세",
+  "매출세액",
+  "매입세액",
+  "신고",
+  "과세표준",
+  "VAT"
+ ],
+ "note": "부가세 신고서를 쓰기 전에 매출·매입을 종류별로 모으는 표입니다. 공급가액만 적으면 세액(10%)과 매출 합계·공제 매입세액·납부할 세액이 자동으로 계산됩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/vat-summary.xlsx",
+   "size": 7306,
+   "filename": "vat-summary.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-vat-checklist",
+ "name": "부가세 신고 준비 체크리스트",
+ "cat": "회사·경리",
+ "subcat": "세무회계",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "부가세신고",
+  "체크리스트",
+  "신고준비",
+  "부가세서류",
+  "증빙",
+  "신고"
+ ],
+ "note": "신고 전에 챙길 서류와 확인 사항을 순서대로 점검하는 표입니다. 담당과 확인 상태를 적어 두면 신고철을 만들 때 빠진 것이 없습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/vat-checklist.xlsx",
+   "size": 7981,
+   "filename": "vat-checklist.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-tax-invoice-in",
+ "name": "세금계산서 수취 대장",
+ "cat": "회사·경리",
+ "subcat": "세무회계",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "세금계산서",
+  "수취",
+  "매입세금계산서",
+  "계산서",
+  "증빙",
+  "매입"
+ ],
+ "note": "매입분 세금계산서를 받은 순서대로 적는 대장입니다. 작성일과 발급일을 따로 두어 매입세액 공제 시점을 놓치지 않게 했습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/tax-invoice-in.xlsx",
+   "size": 7968,
+   "filename": "tax-invoice-in.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-entertainment",
+ "name": "접대비 관리대장",
+ "cat": "회사·경리",
+ "subcat": "세무회계",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "접대비",
+  "접대",
+  "거래처대접",
+  "한도",
+  "경조사비",
+  "증빙"
+ ],
+ "note": "접대비를 건별로 적는 대장입니다. 참석자·목적·증빙을 함께 남겨야 비용으로 인정받고 한도 계산도 됩니다. 법인카드·현금 지출이 자동으로 나뉩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/entertainment.xlsx",
+   "size": 12762,
+   "filename": "entertainment.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-withholding",
+ "name": "원천세 관리대장",
+ "cat": "회사·경리",
+ "subcat": "세무회계",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "원천세",
+  "원천징수",
+  "소득세",
+  "지방소득세",
+  "납부",
+  "신고"
+ ],
+ "note": "급여·상여·사업소득에서 뗀 원천세를 월별로 정리하는 대장입니다. 지급일을 적으면 납부기한(다음 달 10일)과 지방소득세(소득세의 10%)가 자동으로 계산됩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/withholding.xlsx",
+   "size": 12841,
+   "filename": "withholding.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-card-sales",
+ "name": "카드매출 집계표",
+ "cat": "회사·경리",
+ "subcat": "세무회계",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "카드매출",
+  "카드수수료",
+  "카드정산",
+  "매출",
+  "입금",
+  "수수료"
+ ],
+ "note": "카드 매출을 승인일별로 모아 수수료와 입금액을 계산하는 표입니다. 수수료율만 적으면 수수료·입금액이 자동으로 나와 카드사 정산서와 맞춰 볼 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/card-sales.xlsx",
+   "size": 7689,
+   "filename": "card-sales.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-cash-receipt",
+ "name": "현금영수증 발행 대장",
+ "cat": "회사·경리",
+ "subcat": "세무회계",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "현금영수증",
+  "발행",
+  "현금영수증발행",
+  "취소",
+  "증빙",
+  "매출"
+ ],
+ "note": "현금영수증 발행·취소 내역을 적는 대장입니다. 사업자용으로 발행하면 거래처가 매입세액 공제를 받을 수 있어, 발행 누락이 곧 불만으로 이어집니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/cash-receipt.xlsx",
+   "size": 7344,
+   "filename": "cash-receipt.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-vat-nondeduct",
+ "name": "매입세액 불공제 관리대장",
+ "cat": "회사·경리",
+ "subcat": "세무회계",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "불공제",
+  "매입세액",
+  "접대비",
+  "승용차",
+  "부가세",
+  "공제"
+ ],
+ "note": "접대비·비영업용 승용차처럼 매입세액을 공제받지 못하는 거래를 모으는 대장입니다. 사유별 합계가 자동으로 나와 부가세 신고 때 그대로 차감하면 됩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/vat-nondeduct.xlsx",
+   "size": 12538,
+   "filename": "vat-nondeduct.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-vat-payment",
+ "name": "부가세 납부 대장",
+ "cat": "회사·경리",
+ "subcat": "세무회계",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "부가세납부",
+  "납부",
+  "가산세",
+  "예정신고",
+  "확정신고",
+  "부가세"
+ ],
+ "note": "예정·확정 신고별로 납부세액과 납부일을 기록하는 대장입니다. 가산세까지 한눈에 보여 연말에 납부 내역을 정리할 때 그대로 씁니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/vat-payment.xlsx",
+   "size": 7228,
+   "filename": "vat-payment.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-tax-invoice-out-check",
+ "name": "세금계산서 발행 체크표",
+ "cat": "회사·경리",
+ "subcat": "세무회계",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "세금계산서발행",
+  "발행",
+  "전송",
+  "미발행",
+  "청구",
+  "마감"
+ ],
+ "note": "월말에 청구할 건을 모아 발행 여부와 전송 결과를 확인하는 표입니다. 미발행·오류 건수가 자동으로 세어져 마감 전에 정리할 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/tax-invoice-out-check.xlsx",
+   "size": 7597,
+   "filename": "tax-invoice-out-check.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-tax-invoice-fix",
+ "name": "수정세금계산서 발급 관리대장",
+ "cat": "회사·경리",
+ "subcat": "세무회계",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "수정세금계산서",
+  "수정발급",
+  "환입",
+  "에누리",
+  "계약해지",
+  "착오"
+ ],
+ "note": "환입·에누리·계약해지·착오로 세금계산서를 다시 끊을 때 쓰는 대장입니다. 원 발급일과 사유를 함께 남겨 두면 신고 때 매출·매입 조정이 쉽습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/tax-invoice-fix.xlsx",
+   "size": 7625,
+   "filename": "tax-invoice-fix.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-pl-monthly",
+ "name": "월별 손익관리표",
+ "cat": "회사·경리",
+ "subcat": "재무제표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "손익",
+  "손익관리",
+  "월별손익",
+  "매출총이익",
+  "영업이익",
+  "경상이익",
+  "손익표"
+ ],
+ "note": "매출에서 경상이익까지 12개월 흐름을 보는 표입니다. 판관비는 '판관비 상세' 시트의 월 합계를 그대로 불러와, 계정을 바꾸면 손익표가 따라 바뀝니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/pl-monthly.xlsx",
+   "size": 15278,
+   "filename": "pl-monthly.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-cashflow-plan",
+ "name": "자금수지표(월별)",
+ "cat": "회사·경리",
+ "subcat": "재무제표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "자금수지",
+  "자금계획",
+  "수입지출",
+  "자금관리",
+  "월별자금",
+  "예산"
+ ],
+ "note": "한 해 동안 들어올 돈과 나갈 돈을 월별로 미리 짜 보는 표입니다. 수입 계·지출 계와 그 달의 차액, 기말 자금이 자동으로 계산됩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/cashflow-plan.xlsx",
+   "size": 8223,
+   "filename": "cashflow-plan.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-closing-adjust",
+ "name": "결산 정리 분개표",
+ "cat": "회사·경리",
+ "subcat": "재무제표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "결산",
+  "정리분개",
+  "감가상각",
+  "대손충당금",
+  "선급비용",
+  "미지급비용",
+  "결산분개"
+ ],
+ "note": "결산 때 꼭 해야 하는 정리 분개(감가상각·대손·선급·미지급·재고평가 등)를 항목별로 모아 두는 표입니다. 차변·대변 합계가 맞는지 자동으로 확인됩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/closing-adjust.xlsx",
+   "size": 12682,
+   "filename": "closing-adjust.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-cash-weekly",
+ "name": "자금주보",
+ "cat": "회사·경리",
+ "subcat": "재무제표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "자금주보",
+  "주보",
+  "주간자금",
+  "자금계획",
+  "주차"
+ ],
+ "note": "주 단위로 자금이 어떻게 움직였는지 이어서 보는 표입니다. 주차별 잔액이 자동으로 이어져 월중 자금 부족을 미리 알 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/cash-weekly.xlsx",
+   "size": 6938,
+   "filename": "cash-weekly.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-cash-monthly",
+ "name": "자금월보",
+ "cat": "회사·경리",
+ "subcat": "재무제표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "자금월보",
+  "월보",
+  "월별자금",
+  "자금흐름",
+  "연간자금"
+ ],
+ "note": "월 단위 수입·지출과 월말 잔액을 12개월 이어서 보는 표입니다. 연간 자금 흐름과 자금이 가장 빠듯한 달을 한눈에 찾을 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/cash-monthly.xlsx",
+   "size": 7281,
+   "filename": "cash-monthly.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-budget-actual",
+ "name": "예산 대비 실적표",
+ "cat": "회사·경리",
+ "subcat": "재무제표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "예산",
+  "예산대비실적",
+  "집행률",
+  "예산관리",
+  "실적",
+  "차이"
+ ],
+ "note": "항목별 예산과 실제 집행액을 나란히 놓고 차이와 집행률을 보는 표입니다. 집행률이 100%를 넘는 항목이 바로 눈에 띄어 다음 분기 조정 근거가 됩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/budget-actual.xlsx",
+   "size": 12507,
+   "filename": "budget-actual.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-trial-balance",
+ "name": "시산표(합계잔액시산표)",
+ "cat": "회사·경리",
+ "subcat": "재무제표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "시산표",
+  "합계잔액시산표",
+  "대차",
+  "결산",
+  "차변",
+  "대변",
+  "잔액"
+ ],
+ "note": "모든 계정의 차변·대변 합계와 잔액을 한 장에 모은 시산표입니다. 아래 줄에서 차변과 대변이 맞는지 자동으로 확인해 주고, 이 표에서 재무제표를 만듭니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/trial-balance.xlsx",
+   "size": 12769,
+   "filename": "trial-balance.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-bep",
+ "name": "손익분기점 분석표",
+ "cat": "회사·경리",
+ "subcat": "재무제표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "손익분기점",
+  "BEP",
+  "공헌이익",
+  "변동비",
+  "고정비",
+  "목표이익"
+ ],
+ "note": "매출·변동비·고정비만 넣으면 변동비율, 공헌이익, 손익분기점 매출, 목표이익 매출이 자동으로 나옵니다. 가격·원가를 바꿀 때 얼마나 팔아야 하는지 바로 보입니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/bep.xlsx",
+   "size": 6903,
+   "filename": "bep.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-financial-ratio",
+ "name": "재무비율 분석표",
+ "cat": "회사·경리",
+ "subcat": "재무제표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "재무비율",
+  "유동비율",
+  "부채비율",
+  "ROE",
+  "ROA",
+  "재무분석",
+  "이익률"
+ ],
+ "note": "재무제표 숫자만 넣으면 유동비율·부채비율·이익률·회전율이 자동으로 계산됩니다. 당기와 전기를 나란히 두어 회사가 나아지는지 바로 비교할 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/financial-ratio.xlsx",
+   "size": 7277,
+   "filename": "financial-ratio.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-closing-checklist",
+ "name": "월말 결산 체크리스트",
+ "cat": "회사·경리",
+ "subcat": "재무제표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "결산",
+  "월말",
+  "마감",
+  "체크리스트",
+  "결산절차",
+  "마감일"
+ ],
+ "note": "매달 마감 때 빠뜨리기 쉬운 열여덟 가지를 순서대로 점검하는 표입니다. 담당과 상태를 적으면 마감 회의에서 그대로 진행 상황을 보고할 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/closing-checklist.xlsx",
+   "size": 8385,
+   "filename": "closing-checklist.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-payroll-detail",
+ "name": "월별 급여 산출표",
+ "cat": "회사·경리",
+ "subcat": "급여/퇴직금",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "급여",
+  "급여산출",
+  "급여계산",
+  "급여대장",
+  "4대보험",
+  "실지급액",
+  "원천징수"
+ ],
+ "note": "직원별 지급액·공제액·실지급액을 한 장에 계산하는 표입니다. 4대보험·소득세를 넣으면 공제 계와 실지급액이 자동으로 나오고, 이체 명세표로 그대로 넘어갑니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/payroll-detail.xlsx",
+   "size": 13820,
+   "filename": "payroll-detail.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-bonus-ledger",
+ "name": "상여금 관리대장",
+ "cat": "회사·경리",
+ "subcat": "급여/퇴직금",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "상여",
+  "상여금",
+  "성과급",
+  "보너스",
+  "지급률",
+  "특별상여"
+ ],
+ "note": "정기·성과 상여를 직원별로 계산해 두는 대장입니다. 기준금액과 지급률만 넣으면 지급액·소득세·실지급액이 자동으로 나옵니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/bonus-ledger.xlsx",
+   "size": 12978,
+   "filename": "bonus-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-severance-estimate",
+ "name": "퇴직금 추계표",
+ "cat": "회사·경리",
+ "subcat": "급여/퇴직금",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "퇴직금",
+  "퇴직금계산",
+  "추계",
+  "평균임금",
+  "근속",
+  "퇴직"
+ ],
+ "note": "직원별 퇴직금을 미리 계산해 두는 표입니다. 입사일·퇴사예정일과 최근 3개월 급여만 넣으면 근속일수·평균임금·퇴직금이 자동으로 나옵니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/severance-estimate.xlsx",
+   "size": 7809,
+   "filename": "severance-estimate.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-yearend-checklist",
+ "name": "연말정산 서류 체크리스트",
+ "cat": "회사·경리",
+ "subcat": "급여/퇴직금",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "연말정산",
+  "서류",
+  "소득공제",
+  "세액공제",
+  "체크리스트",
+  "지급명세서"
+ ],
+ "note": "직원에게 받아야 할 연말정산 서류와 회사가 확인할 일을 한 표에 모았습니다. 제출 여부를 표시하면 빠진 서류를 바로 알 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/yearend-checklist.xlsx",
+   "size": 8249,
+   "filename": "yearend-checklist.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-insurance-settle",
+ "name": "4대보험 보험료 정산표",
+ "cat": "회사·경리",
+ "subcat": "급여/퇴직금",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "4대보험",
+  "보험료",
+  "건강보험",
+  "국민연금",
+  "고용보험",
+  "산재보험",
+  "보수월액"
+ ],
+ "note": "월별 보수월액으로 국민연금·건강·장기요양·고용·산재 보험료를 계산하는 표입니다. 요율 칸에 그해 고시 요율을 넣으면 근로자·회사 부담이 자동으로 나옵니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/insurance-settle.xlsx",
+   "size": 14331,
+   "filename": "insurance-settle.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-daily-worker-payroll",
+ "name": "일용직 급여대장",
+ "cat": "회사·경리",
+ "subcat": "급여/퇴직금",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "일용직",
+  "일용근로",
+  "일당",
+  "원천징수",
+  "노무비",
+  "잡급"
+ ],
+ "note": "일용근로자 급여와 원천징수를 한 줄씩 계산하는 대장입니다. 일당과 근무일수만 넣으면 지급액, 소득세(일 15만원 공제·6%·55% 감면), 실지급액이 자동으로 나옵니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/daily-worker-payroll.xlsx",
+   "size": 13541,
+   "filename": "daily-worker-payroll.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-payroll-transfer",
+ "name": "급여 이체 명세표",
+ "cat": "회사·경리",
+ "subcat": "급여/퇴직금",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "급여이체",
+  "이체명세",
+  "계좌이체",
+  "급여지급",
+  "은행",
+  "명세"
+ ],
+ "note": "은행에 이체를 걸 때 쓰는 명세표입니다. 산출표의 실지급액을 옮겨 적고, 이체 후 은행 결과와 대조해 실패 건을 바로 처리할 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/payroll-transfer.xlsx",
+   "size": 7552,
+   "filename": "payroll-transfer.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-payslip-log",
+ "name": "급여명세서 교부대장",
+ "cat": "회사·경리",
+ "subcat": "급여/퇴직금",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "급여명세서",
+  "교부",
+  "명세서",
+  "임금명세서",
+  "수령",
+  "근로기준법"
+ ],
+ "note": "급여명세서를 언제 누구에게 어떻게 줬는지 남기는 대장입니다. 근로기준법상 명세서 교부 의무를 확인받는 자료로 씁니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/payslip-log.xlsx",
+   "size": 7487,
+   "filename": "payslip-log.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-pension-dc",
+ "name": "퇴직연금(DC) 부담금 관리대장",
+ "cat": "회사·경리",
+ "subcat": "급여/퇴직금",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "퇴직연금",
+  "DC",
+  "부담금",
+  "납입",
+  "퇴직연금납입",
+  "적립금"
+ ],
+ "note": "DC형 퇴직연금 부담금(연간 임금총액의 1/12 이상)을 월별로 확인하는 대장입니다. 납입액과 부담금을 비교해 미납·과납을 바로 찾을 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/pension-dc.xlsx",
+   "size": 7581,
+   "filename": "pension-dc.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-wage-increase",
+ "name": "임금 인상률 관리표",
+ "cat": "회사·경리",
+ "subcat": "급여/퇴직금",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "임금인상",
+  "인상률",
+  "연봉인상",
+  "인건비",
+  "급여인상",
+  "최저임금"
+ ],
+ "note": "직원별 전년 기본급과 인상률을 넣으면 인상액·인상 후 급여·월 증가액이 자동으로 나옵니다. 인상 총액과 평균 인상률을 미리 보며 인건비 예산을 맞출 때 씁니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/wage-increase.xlsx",
+   "size": 7765,
+   "filename": "wage-increase.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-receipt-voucher",
+ "name": "입금표",
+ "cat": "회사·경리",
+ "subcat": "입출금/전표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "입금표",
+  "입금전표",
+  "전표",
+  "현금입금",
+  "통장입금",
+  "차변",
+  "대변"
+ ],
+ "note": "현금이나 통장으로 돈이 들어왔을 때 끊는 전표입니다. 차변(보통예금·현금)과 대변(외상매출금 등)을 나눠 적고, 아래에서 대차가 맞는지 바로 확인합니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/receipt-voucher.xlsx",
+   "size": 11993,
+   "filename": "receipt-voucher.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-payment-voucher",
+ "name": "출금표",
+ "cat": "회사·경리",
+ "subcat": "입출금/전표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "출금표",
+  "출금전표",
+  "전표",
+  "지출",
+  "계좌이체",
+  "차변",
+  "대변"
+ ],
+ "note": "현금·계좌이체로 돈이 나갔을 때 끊는 전표입니다. 차변(비용·외상매입금)과 대변(보통예금·현금)을 적고, 지급수단과 수령인을 함께 남깁니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/payment-voucher.xlsx",
+   "size": 12010,
+   "filename": "payment-voucher.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-transfer-voucher",
+ "name": "대체전표",
+ "cat": "회사·경리",
+ "subcat": "입출금/전표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "대체전표",
+  "전표",
+  "대체",
+  "계정대체",
+  "분개",
+  "차변",
+  "대변"
+ ],
+ "note": "현금이 오가지 않고 계정끼리만 옮길 때(미지급금→외상매입금, 선급금→비용 등) 끊는 전표입니다. 차변·대변 계정과 금액만 적습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/transfer-voucher.xlsx",
+   "size": 12001,
+   "filename": "transfer-voucher.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-voucher-log",
+ "name": "전표 관리대장",
+ "cat": "회사·경리",
+ "subcat": "입출금/전표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "전표",
+  "전표대장",
+  "전표관리",
+  "전표철",
+  "입금표",
+  "출금표",
+  "대체전표"
+ ],
+ "note": "한 달에 끊은 전표를 번호 순서대로 모으는 대장입니다. 구분별 건수와 금액 합계가 자동으로 나와, 전표철과 장부를 대조할 때 그대로 씁니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/voucher-log.xlsx",
+   "size": 12904,
+   "filename": "voucher-log.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-suspense-receipt",
+ "name": "가수금 관리대장",
+ "cat": "회사·경리",
+ "subcat": "입출금/전표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "가수금",
+  "임시수입",
+  "상계",
+  "정리",
+  "예수금",
+  "잔액"
+ ],
+ "note": "임시로 받은 돈(가수금)을 정리하는 대장입니다. 입금액과 상계액을 적으면 잔액이 자동으로 이어져, 오래 남은 가수금이 바로 보입니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/suspense-receipt.xlsx",
+   "size": 12553,
+   "filename": "suspense-receipt.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-advance-payment",
+ "name": "가지급금 관리대장",
+ "cat": "회사·경리",
+ "subcat": "입출금/전표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "가지급금",
+  "가지급",
+  "정산",
+  "가불금",
+  "미정산",
+  "잔액"
+ ],
+ "note": "용도만 정하고 먼저 준 돈(가지급금)과 정산 내역을 적는 대장입니다. 미정산 잔액이 자동으로 남아 누가 얼마를 아직 정산하지 않았는지 바로 보입니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/advance-payment.xlsx",
+   "size": 12559,
+   "filename": "advance-payment.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-cash-handover",
+ "name": "현금 출납 인수인계서",
+ "cat": "회사·경리",
+ "subcat": "입출금/전표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "인수인계",
+  "인수인계서",
+  "현금",
+  "통장",
+  "전표",
+  "업무이전"
+ ],
+ "note": "경리 담당자가 바뀔 때 현금·통장·전표·인감을 넘기고 받는 확인서입니다. 미결 사항을 함께 적어 두면 나중에 책임 소재가 분명해집니다.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/kyungri/cash-handover.docx",
+   "size": 39376,
+   "filename": "cash-handover.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-transfer-request",
+ "name": "계좌 이체 신청서",
+ "cat": "회사·경리",
+ "subcat": "입출금/전표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "계좌이체",
+  "이체신청",
+  "이체",
+  "은행",
+  "송금",
+  "지급"
+ ],
+ "note": "은행에 계좌 이체를 요청할 때 내는 신청서입니다. 이체할 곳과 금액을 여러 건 적고 합계를 확인할 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/transfer-request.xlsx",
+   "size": 7056,
+   "filename": "transfer-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-bank-reconcile",
+ "name": "통장·장부 대사표",
+ "cat": "회사·경리",
+ "subcat": "입출금/전표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "대사",
+  "통장대사",
+  "잔액",
+  "조정",
+  "미기장",
+  "결산"
+ ],
+ "note": "통장 잔액과 장부 잔액이 왜 다른지 맞춰 보는 표입니다. 미기장 입금·출금을 넣으면 조정 후 차이가 0인지 자동으로 판정합니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/bank-reconcile.xlsx",
+   "size": 6691,
+   "filename": "bank-reconcile.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-loan-ledger",
+ "name": "차입금·대여금 관리대장",
+ "cat": "회사·경리",
+ "subcat": "입출금/전표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "차입금",
+  "대여금",
+  "대출",
+  "이자",
+  "상환",
+  "만기"
+ ],
+ "note": "은행 차입금과 회사가 빌려준 돈을 한 표에 관리합니다. 금액·금리·상환 누계를 적으면 월 이자와 남은 잔액이 자동으로 계산됩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/loan-ledger.xlsx",
+   "size": 12714,
+   "filename": "loan-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-deposit-clear",
+ "name": "예수금 정리대장",
+ "cat": "회사·경리",
+ "subcat": "입출금/전표",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "예수금",
+  "4대보험",
+  "원천세",
+  "납부",
+  "정리",
+  "공제"
+ ],
+ "note": "급여에서 뗀 원천세·4대보험료를 납부할 때까지 잠시 맡아 둔 돈(예수금)을 월별로 정리하는 대장입니다. 납부액과 차액이 자동으로 맞춰집니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/deposit-clear.xlsx",
+   "size": 12494,
+   "filename": "deposit-clear.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-customer-sales-collection",
+ "name": "거래처별 매출·수금 관리대장",
+ "cat": "회사·경리",
+ "subcat": "매입매출",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "매출수금",
+  "거래처별",
+  "수금",
+  "미수",
+  "매출관리",
+  "어음",
+  "잔액"
+ ],
+ "note": "거래처마다 이월 미수와 이번 매출, 수금 수단별 금액, 남은 잔액을 한 줄로 보는 표입니다. 현금·통장·카드·어음으로 나눠 적어 통장 대사와 어음 관리에 바로 씁니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/customer-sales-collection.xlsx",
+   "size": 8032,
+   "filename": "customer-sales-collection.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-ar-ledger",
+ "name": "매출채권 관리대장",
+ "cat": "회사·경리",
+ "subcat": "매입매출",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "매출채권",
+  "외상매출금",
+  "회수",
+  "연체",
+  "잔액",
+  "채권"
+ ],
+ "note": "외상·어음으로 생긴 매출채권을 건별로 관리하는 대장입니다. 회수 예정일과 잔액으로 연체일수를 계산해, 오래된 채권부터 독촉할 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/ar-ledger.xlsx",
+   "size": 8661,
+   "filename": "ar-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-ap-ledger",
+ "name": "매입채무 관리대장",
+ "cat": "회사·경리",
+ "subcat": "매입매출",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "매입채무",
+  "외상매입금",
+  "지급",
+  "지급예정",
+  "잔액",
+  "채무"
+ ],
+ "note": "외상·어음으로 생긴 매입채무와 지급 일정을 건별로 관리하는 대장입니다. 지급예정일이 지난 건이 자동으로 표시되어 자금 계획을 세울 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/ap-ledger.xlsx",
+   "size": 8604,
+   "filename": "ap-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-collection-log",
+ "name": "수금 관리표",
+ "cat": "회사·경리",
+ "subcat": "매입매출",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "수금",
+  "입금",
+  "수금표",
+  "통장",
+  "현금",
+  "어음",
+  "수납"
+ ],
+ "note": "들어온 돈을 수금일·거래처·입금 수단별로 적는 표입니다. 수단별 합계가 자동으로 나와 통장·현금·카드·어음 합계를 한 번에 확인할 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/collection-log.xlsx",
+   "size": 7410,
+   "filename": "collection-log.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-credit-limit",
+ "name": "여신한도 관리대장",
+ "cat": "회사·경리",
+ "subcat": "매입매출",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "여신",
+  "한도",
+  "외상한도",
+  "신용",
+  "거래처",
+  "담보"
+ ],
+ "note": "거래처별로 외상 거래 한도와 남은 한도를 관리하는 대장입니다. 한도 초과 거래처가 자동으로 표시되어 추가 외상 거래를 막을 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/credit-limit.xlsx",
+   "size": 7842,
+   "filename": "credit-limit.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-ar-aging",
+ "name": "미수금 연령표",
+ "cat": "회사·경리",
+ "subcat": "매입매출",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "미수금",
+  "연령",
+  "30일",
+  "60일",
+  "90일",
+  "대손",
+  "채권"
+ ],
+ "note": "받지 못한 돈을 30·60·90일로 나눠 보는 표입니다. 발생일과 회수액만 적으면 경과일과 연령구간이 자동으로 계산되고, 90일 초과분은 대손 검토 대상으로 잡힙니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/ar-aging.xlsx",
+   "size": 10383,
+   "filename": "ar-aging.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-notes-receivable",
+ "name": "받을어음 관리대장",
+ "cat": "회사·경리",
+ "subcat": "매입매출",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "받을어음",
+  "어음",
+  "만기",
+  "할인",
+  "추심",
+  "은행",
+  "어음관리"
+ ],
+ "note": "어음으로 받은 돈의 만기일·은행·할인 여부를 관리하는 대장입니다. 오늘부터 만기까지 남은 날(D-day)이 자동으로 표시되어 만기 전에 자금을 준비할 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/notes-receivable.xlsx",
+   "size": 7948,
+   "filename": "notes-receivable.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-notes-payable",
+ "name": "지급어음 관리대장",
+ "cat": "회사·경리",
+ "subcat": "매입매출",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "지급어음",
+  "어음발행",
+  "만기",
+  "결제",
+  "부도",
+  "은행"
+ ],
+ "note": "회사가 발행한 어음의 만기와 결제 여부를 관리하는 대장입니다. 만기일이 다가오는 어음이 자동으로 표시되어 결제 자금을 미리 준비할 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/notes-payable.xlsx",
+   "size": 7730,
+   "filename": "notes-payable.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-returns-discounts",
+ "name": "반품·에누리 관리대장",
+ "cat": "회사·경리",
+ "subcat": "매입매출",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "반품",
+  "에누리",
+  "할인",
+  "수정세금계산서",
+  "매출차감",
+  "환입"
+ ],
+ "note": "물건이 돌아오거나 값을 깎아 줄 때 처리 내역을 적는 대장입니다. 수정세금계산서 발급 여부까지 함께 남겨 부가세 신고 때 매출을 정확히 줄일 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/returns-discounts.xlsx",
+   "size": 7871,
+   "filename": "returns-discounts.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-sales-daily",
+ "name": "매출 일계표",
+ "cat": "회사·경리",
+ "subcat": "매입매출",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "매출일계",
+  "일계표",
+  "매출",
+  "판매",
+  "부가세",
+  "세금계산서"
+ ],
+ "note": "거래처별 판매를 하루 단위로 모으는 표입니다. 수량과 단가를 적으면 공급가액·부가세·합계가 자동으로 계산되어 매출장과 세금계산서 발행에 그대로 씁니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/sales-daily.xlsx",
+   "size": 12843,
+   "filename": "sales-daily.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-price-list",
+ "name": "거래처별 단가 관리표",
+ "cat": "회사·경리",
+ "subcat": "매입매출",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "단가",
+  "단가표",
+  "거래처단가",
+  "가격",
+  "견적",
+  "적용기간"
+ ],
+ "note": "거래처마다 적용하는 품목 단가와 적용 기간을 관리하는 표입니다. 단가가 바뀌면 기간을 나눠 적어, 청구할 때 어느 단가를 써야 하는지 헷갈리지 않습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/price-list.xlsx",
+   "size": 7493,
+   "filename": "price-list.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-billing-statement",
+ "name": "대금 청구서",
+ "cat": "회사·경리",
+ "subcat": "대금청구",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "청구서",
+  "대금청구",
+  "청구",
+  "세금계산서",
+  "입금",
+  "거래명세"
+ ],
+ "note": "거래처에 보내는 청구서입니다. 수량과 단가로 공급가액·부가세·청구금액이 자동 계산되고, 세금계산서 번호와 입금 계좌를 함께 적어 입금 확인이 빠릅니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/billing-statement.xlsx",
+   "size": 7303,
+   "filename": "billing-statement.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-dunning-letter",
+ "name": "수금 독촉 안내문",
+ "cat": "회사·경리",
+ "subcat": "대금청구",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "독촉",
+  "수금",
+  "미수금",
+  "안내문",
+  "입금요청",
+  "채권"
+ ],
+ "note": "입금이 늦어진 거래처에 보내는 독촉 안내문입니다. 미수금 내역과 입금 기한을 표로 정리해, 감정적이지 않고 사실만 전달합니다.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/kyungri/dunning-letter.docx",
+   "size": 39083,
+   "filename": "dunning-letter.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-ar-statement",
+ "name": "미수금 명세표",
+ "cat": "회사·경리",
+ "subcat": "대금청구",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "미수금",
+  "명세표",
+  "미수",
+  "청구",
+  "잔액",
+  "경과일"
+ ],
+ "note": "거래처별 미수금을 청구 건별로 정리한 명세표입니다. 청구금액과 입금액으로 잔액과 경과일수가 자동 계산되어, 독촉·대손 검토의 근거가 됩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/ar-statement.xlsx",
+   "size": 7432,
+   "filename": "ar-statement.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-billing-log",
+ "name": "대금 청구 관리대장",
+ "cat": "회사·경리",
+ "subcat": "대금청구",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "청구",
+  "청구대장",
+  "대금",
+  "입금",
+  "잔액",
+  "수금"
+ ],
+ "note": "청구한 건을 순서대로 모으는 대장입니다. 청구금액, 입금예정일, 입금액과 잔액이 한 줄에 보여 어떤 청구가 아직 안 들어왔는지 바로 알 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/billing-log.xlsx",
+   "size": 8173,
+   "filename": "billing-log.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-delivery-confirm",
+ "name": "납품 확인서",
+ "cat": "회사·경리",
+ "subcat": "대금청구",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "납품",
+  "납품확인서",
+  "인수",
+  "검수",
+  "납품서",
+  "확인"
+ ],
+ "note": "물건을 납품하고 받는 쪽에서 확인을 받는 서류입니다. 납품일·품목·수량을 적고 수령 확인을 받아 두면 대금 청구의 근거가 됩니다.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/kyungri/delivery-confirm.docx",
+   "size": 38933,
+   "filename": "delivery-confirm.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-advance-received",
+ "name": "선수금 관리대장",
+ "cat": "회사·경리",
+ "subcat": "대금청구",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "선수금",
+  "선수",
+  "계약금",
+  "상계",
+  "매출전환",
+  "잔액"
+ ],
+ "note": "물건을 주기 전에 먼저 받은 돈(선수금)을 매출로 바꿔 가는 대장입니다. 입금과 상계를 적으면 남은 선수금이 자동으로 이어집니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/advance-received.xlsx",
+   "size": 12414,
+   "filename": "advance-received.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-payment-schedule",
+ "name": "지급기일 관리표",
+ "cat": "회사·경리",
+ "subcat": "대금청구",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "지급",
+  "지급기일",
+  "지급일정",
+  "자금계획",
+  "결제조건",
+  "거래처"
+ ],
+ "note": "이번 달에 갚아야 할 돈을 거래처·지급일별로 모으는 표입니다. 지급액 합계와 지급일이 한눈에 보여 자금이 몰리는 날을 미리 알 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/payment-schedule.xlsx",
+   "size": 7449,
+   "filename": "payment-schedule.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-payment-request",
+ "name": "대금 지급 요청서",
+ "cat": "회사·경리",
+ "subcat": "대금청구",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "지급요청",
+  "대금지급",
+  "품의",
+  "지급",
+  "이체",
+  "승인"
+ ],
+ "note": "거래처 대금을 지급해 달라고 회사 안에서 올리는 요청서입니다. 지급 내역과 계좌를 함께 적어 승인 후 바로 이체할 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/payment-request.xlsx",
+   "size": 7143,
+   "filename": "payment-request.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-settlement-agreement",
+ "name": "대금 정산 합의서",
+ "cat": "회사·경리",
+ "subcat": "대금청구",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "정산",
+  "합의서",
+  "분할상환",
+  "미수금",
+  "채권",
+  "약정"
+ ],
+ "note": "미수금을 한 번에 갚기 어려운 거래처와 분할 상환을 합의할 때 쓰는 서류입니다. 금액과 일정을 서면으로 남겨 두면 나중에 분쟁이 줄어듭니다.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/kyungri/settlement-agreement.docx",
+   "size": 39273,
+   "filename": "settlement-agreement.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-credit-application",
+ "name": "외상거래 승인 신청서",
+ "cat": "회사·경리",
+ "subcat": "대금청구",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "외상",
+  "거래처",
+  "신용",
+  "여신",
+  "승인",
+  "한도"
+ ],
+ "note": "새 거래처와 외상 거래를 시작하기 전에 신용을 확인하고 여신 한도를 정하는 신청서입니다. 결제 조건과 담보를 함께 정해 두면 미수금 위험을 줄일 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/credit-application.xlsx",
+   "size": 6724,
+   "filename": "credit-application.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-equipment-by-dept",
+ "name": "부서별 비품 보유 현황표",
+ "cat": "회사·경리",
+ "subcat": "비품/자산",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "비품",
+  "부서별",
+  "보유현황",
+  "재물조사",
+  "자산",
+  "관리번호"
+ ],
+ "note": "부서마다 어떤 비품을 몇 개 보유했는지 모아 보는 표입니다. 재물조사 전에 장부상 보유 현황을 정리하거나, 부서 이동·정리 때 그대로 씁니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/equipment-by-dept.xlsx",
+   "size": 7609,
+   "filename": "equipment-by-dept.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-fixed-asset-dep",
+ "name": "고정자산 대장(정액법)",
+ "cat": "회사·경리",
+ "subcat": "비품/자산",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "고정자산",
+  "감가상각",
+  "정액법",
+  "내용연수",
+  "장부가액",
+  "자산"
+ ],
+ "note": "취득가액·내용연수·잔존가치로 감가상각을 계산하는 고정자산 대장입니다. 상각 개월을 넣으면 상각누계와 장부가액이 자동으로 계산됩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/fixed-asset-dep.xlsx",
+   "size": 13493,
+   "filename": "fixed-asset-dep.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-supplies-stock",
+ "name": "소모품 입출고대장",
+ "cat": "회사·경리",
+ "subcat": "비품/자산",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "소모품",
+  "재고",
+  "입출고",
+  "재고카드",
+  "사무용품",
+  "비품"
+ ],
+ "note": "품목 하나의 입고·출고와 남은 수량을 재고카드처럼 관리하는 대장입니다. 이월 수량만 적으면 입출고 때마다 재고가 자동으로 이어집니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/supplies-stock.xlsx",
+   "size": 7557,
+   "filename": "supplies-stock.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-equipment-repair",
+ "name": "비품 수리·유지보수 대장",
+ "cat": "회사·경리",
+ "subcat": "비품/자산",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "수리",
+  "유지보수",
+  "비품",
+  "수선",
+  "A/S",
+  "보증"
+ ],
+ "note": "사무기기·비품의 고장과 수리 내역을 적는 대장입니다. 수리비 누계가 보여, 고칠지 새로 살지 판단하는 근거가 됩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/equipment-repair.xlsx",
+   "size": 7364,
+   "filename": "equipment-repair.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-asset-disposal",
+ "name": "불용품·폐기 처리 대장",
+ "cat": "회사·경리",
+ "subcat": "비품/자산",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "불용",
+  "폐기",
+  "처분",
+  "매각",
+  "자산",
+  "손익"
+ ],
+ "note": "더 쓰지 않는 비품·자산을 처분할 때 남기는 대장입니다. 장부가액과 처분가액의 차이를 손익으로 계산해, 자산 대장에서 빼는 근거로 씁니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/asset-disposal.xlsx",
+   "size": 7714,
+   "filename": "asset-disposal.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-asset-count",
+ "name": "자산 실사표(재물조사)",
+ "cat": "회사·경리",
+ "subcat": "비품/자산",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "재물조사",
+  "실사",
+  "자산실사",
+  "재고조사",
+  "차이",
+  "비품"
+ ],
+ "note": "연말 재물조사 때 장부 수량과 실제 수량을 맞춰 보는 표입니다. 차이가 난 자산이 자동으로 표시되어 원인을 적고 정리할 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/asset-count.xlsx",
+   "size": 7711,
+   "filename": "asset-count.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-depreciation-schedule",
+ "name": "감가상각비 명세표",
+ "cat": "회사·경리",
+ "subcat": "비품/자산",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "감가상각",
+  "감가상각비",
+  "상각",
+  "명세표",
+  "전표",
+  "자산"
+ ],
+ "note": "이번 달 감가상각비를 자산별로 계산해 전표 근거로 쓰는 명세표입니다. 부서·계정별로 나눠 적으면 제조원가와 판관비 배분까지 한 번에 정리됩니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/depreciation-schedule.xlsx",
+   "size": 12283,
+   "filename": "depreciation-schedule.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-office-equipment-lease",
+ "name": "사무기기 임대차 관리대장",
+ "cat": "회사·경리",
+ "subcat": "비품/자산",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "임대차",
+  "복합기",
+  "정수기",
+  "렌탈",
+  "임대료",
+  "계약"
+ ],
+ "note": "복합기·정수기처럼 빌려 쓰는 사무기기의 계약과 월 임대료를 관리하는 대장입니다. 계약 만기와 해지일을 적어 두면 자동 갱신으로 새는 돈을 막을 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/office-equipment-lease.xlsx",
+   "size": 7147,
+   "filename": "office-equipment-lease.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-vehicle-ledger",
+ "name": "차량운반구 관리대장",
+ "cat": "회사·경리",
+ "subcat": "비품/자산",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "차량",
+  "차량운반구",
+  "자동차세",
+  "보험",
+  "운행",
+  "감가상각"
+ ],
+ "note": "업무용 차량의 취득가액·보험·자동차세·운전자를 관리하는 대장입니다. 차량 관련 비용과 감가상각을 한 곳에서 볼 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/vehicle-ledger.xlsx",
+   "size": 7038,
+   "filename": "vehicle-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-lease-asset",
+ "name": "리스 자산 관리대장",
+ "cat": "회사·경리",
+ "subcat": "비품/자산",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "리스",
+  "리스료",
+  "렌탈",
+  "만기",
+  "잔존가치",
+  "자산"
+ ],
+ "note": "리스로 들인 차량·기기의 계약과 월 리스료를 관리하는 대장입니다. 만기와 잔존가치를 적어 두면 반환·인수·재리스 결정을 미리 준비할 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/lease-asset.xlsx",
+   "size": 7468,
+   "filename": "lease-asset.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-trip-plan",
+ "name": "출장 계획서",
+ "cat": "회사·경리",
+ "subcat": "출장관리",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "출장",
+  "출장계획",
+  "계획서",
+  "출장비",
+  "일정",
+  "승인"
+ ],
+ "note": "출장을 가기 전에 목적·일정·예상 경비를 정리해 승인을 받는 계획서입니다. 비용을 미리 정해 두면 정산할 때 차이가 줄어듭니다.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/kyungri/trip-plan.docx",
+   "size": 39352,
+   "filename": "trip-plan.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-trip-itinerary",
+ "name": "출장 일정표",
+ "cat": "회사·경리",
+ "subcat": "출장관리",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "출장",
+  "일정표",
+  "출장일정",
+  "방문",
+  "이동",
+  "일정"
+ ],
+ "note": "출장 기간의 방문 일정을 시간 순서로 정리한 표입니다. 방문처·담당자·이동수단을 함께 적어 현지에서 바로 확인할 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/trip-itinerary.xlsx",
+   "size": 7198,
+   "filename": "trip-itinerary.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-trip-order",
+ "name": "출장 명령서",
+ "cat": "회사·경리",
+ "subcat": "출장관리",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "출장명령",
+  "출장",
+  "명령서",
+  "여비",
+  "발령",
+  "근태"
+ ],
+ "note": "회사가 직원에게 출장을 명하는 공식 문서입니다. 출장 기간·장소·용무를 명시해 여비 지급과 근태 처리의 근거로 삼습니다.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/kyungri/trip-order.docx",
+   "size": 38786,
+   "filename": "trip-order.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-trip-advance",
+ "name": "출장비 가지급·정산 대장",
+ "cat": "회사·경리",
+ "subcat": "출장관리",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "출장비",
+  "가지급",
+  "정산",
+  "출장",
+  "반납",
+  "여비"
+ ],
+ "note": "여러 건의 출장을 한 표에서 관리하는 대장입니다. 가지급액과 정산액의 차이를 계산해 돌려받을 돈(반납)과 더 줄 돈(추가지급)을 바로 알 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/trip-advance.xlsx",
+   "size": 7697,
+   "filename": "trip-advance.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-trip-settlement",
+ "name": "출장 경비 정산서(증빙 상세)",
+ "cat": "회사·경리",
+ "subcat": "출장관리",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "출장비",
+  "정산서",
+  "출장정산",
+  "증빙",
+  "여비교통비",
+  "경비"
+ ],
+ "note": "출장에서 쓴 경비를 증빙번호까지 붙여 정산하는 서식입니다. 교통·숙박·식비를 구분해 적으면 여비교통비·복리후생비로 나눠 전표를 끊기 쉽습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/trip-settlement.xlsx",
+   "size": 12688,
+   "filename": "trip-settlement.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-trip-report-overseas",
+ "name": "해외 출장 보고서",
+ "cat": "회사·경리",
+ "subcat": "출장관리",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "해외출장",
+  "출장보고",
+  "보고서",
+  "환율",
+  "외화",
+  "출장"
+ ],
+ "note": "해외 출장을 다녀온 뒤 결과를 보고하는 서식입니다. 외화 비용은 환율과 함께 적어 원화 환산 금액을 남깁니다.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/kyungri/trip-report-overseas.docx",
+   "size": 39375,
+   "filename": "trip-report-overseas.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-trip-booking",
+ "name": "출장 예약 관리표",
+ "cat": "회사·경리",
+ "subcat": "출장관리",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "출장",
+  "예약",
+  "항공",
+  "숙박",
+  "취소",
+  "예약번호"
+ ],
+ "note": "출장 교통·숙박 예약 내역을 한 표에 모은 표입니다. 예약번호와 취소 기한을 적어 두면 일정이 바뀔 때 위약금 없이 처리할 수 있습니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/trip-booking.xlsx",
+   "size": 7280,
+   "filename": "trip-booking.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-travel-allowance",
+ "name": "여비 지급 기준표",
+ "cat": "회사·경리",
+ "subcat": "출장관리",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "여비",
+  "지급기준",
+  "일비",
+  "숙박비",
+  "식비",
+  "출장비"
+ ],
+ "note": "직급·지역별로 숙박비 상한과 일비·식비 기준을 정리한 내부 기준표입니다. 같은 출장에 사람마다 다른 비용을 청구하는 일을 막아 줍니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/travel-allowance.xlsx",
+   "size": 6879,
+   "filename": "travel-allowance.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-trip-cancel",
+ "name": "출장 취소·변경 신청서",
+ "cat": "회사·경리",
+ "subcat": "출장관리",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "출장취소",
+  "출장변경",
+  "취소",
+  "변경신청",
+  "위약금",
+  "출장"
+ ],
+ "note": "출장 일정이 바뀌거나 취소될 때 내는 신청서입니다. 변경 내용과 위약금 등 비용 영향을 함께 적어, 예약 취소와 정산을 한 번에 처리합니다.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/kyungri/trip-cancel.docx",
+   "size": 38976,
+   "filename": "trip-cancel.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil"
+},
+{
+ "id": "kyungri-trip-followup",
+ "name": "출장 후속조치 관리표",
+ "cat": "회사·경리",
+ "subcat": "출장관리",
+ "agency": "서식왕 자체 양식 · 경리부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 회사 회계·경리 실무 관용 양식",
+ "kw": [
+  "출장",
+  "후속조치",
+  "실행",
+  "담당",
+  "기한",
+  "관리"
+ ],
+ "note": "출장에서 정한 일을 담당·기한과 함께 따라가는 표입니다. 출장 보고서에만 남고 실행되지 않는 일을 막기 위해, 완료 여부를 한눈에 봅니다.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/kyungri/trip-followup.xlsx",
+   "size": 7265,
+   "filename": "trip-followup.xlsx",
    "label": "엑셀"
   }
  ],
