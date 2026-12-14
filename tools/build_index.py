@@ -577,7 +577,7 @@ def main():
     free = [e for e in old if e.get("type") == "free"]
     # 공단·보험사 서식은 별도 파일에서 그대로 읽습니다 (링크는 verify_links 로 검증)
     extra_groups = []
-    for fname in ("nhis.json", "insurers.json"):
+    for fname in ("nhis.json", "insurers.json", "hira.json"):
         path = os.path.join(ROOT, "data", fname)
         if os.path.isfile(path):
             extra_groups.append(json.load(open(path, encoding="utf-8")))
@@ -587,7 +587,7 @@ def main():
     else:
         civil = [e for e in old if e.get("type") == "civil"]
     old_official = {e["id"]: e for e in old
-                    if e.get("type") not in ("free", "civil", "nhis", "ins")}
+                    if e.get("type") not in ("free", "civil", "nhis", "ins", "hira")}
 
     selection = list(SELECTION)
     ext = os.path.join(ROOT, "data/selection_ext2.json")

@@ -2184,8 +2184,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "임대차 신고제로 보증금·월세 계약을 30일 안에 신고할 때 씁니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17973319",
@@ -2227,8 +2227,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17973321",
@@ -2270,8 +2270,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17973299",
@@ -2308,8 +2308,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "집·땅을 사고팔 때 30일 안에 거래 신고할 때 씁니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17973309",
@@ -2346,8 +2346,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17973303",
@@ -2385,8 +2385,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "투기과열지구 등에서 집을 살 때 자금 출처를 함께 내는 서류입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18568069",
@@ -2426,8 +2426,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "등록임대사업자가 임대차계약을 맺을 때 쓰는 법정 표준 양식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18568061",
@@ -2466,8 +2466,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18567631",
@@ -2506,8 +2506,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "주택 임대사업자로 등록해 세제 혜택을 받을 때 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18567637",
@@ -2546,8 +2546,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18568013",
@@ -2587,8 +2587,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18568071",
@@ -2627,8 +2627,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18024271",
@@ -2668,8 +2668,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "전세·상가 계약 전에 집주인 세금 체납을 확인할 때 씁니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18185215",
@@ -2709,8 +2709,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17484909",
@@ -2748,8 +2748,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17484907",
@@ -2787,8 +2787,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17484895",
@@ -2826,8 +2826,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17484923",
@@ -2863,8 +2863,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18161411",
@@ -2902,8 +2902,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18161431",
@@ -2943,8 +2943,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "직원별 원천징수 내역을 사업장에서 기록해 두는 장부입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18161531",
@@ -2982,8 +2982,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "매년 5월 종합소득세 신고할 때 쓰는 주 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18161515",
@@ -3022,8 +3022,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "직원이 연말정산 때 회사에 내는 공제 신고서입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18161533",
@@ -3062,8 +3062,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18161427",
@@ -3100,8 +3100,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18161573",
@@ -3137,8 +3137,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "기부금을 받은 단체가 기부자에게 발급하는 영수증 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18044671",
@@ -3176,8 +3176,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "부가세 신고 때 매출 세금계산서를 모아 적는 표입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18044673",
@@ -3215,8 +3215,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "부가세 신고 때 매입 세금계산서를 모아 적는 표입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18044683",
@@ -3255,8 +3255,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18044613",
@@ -3293,8 +3293,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18044607",
@@ -3333,8 +3333,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "거래처가 세금계산서를 안 끊어 줄 때 매입자가 발행하기 위해 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18044635",
@@ -3370,8 +3370,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건물 임대료를 받는 사업자가 부가세 신고 때 함께 내는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18410577",
@@ -3408,8 +3408,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18410845",
@@ -3447,8 +3447,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "법인을 새로 만들고 사업자등록까지 한 번에 할 때 씁니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18410719",
@@ -3485,8 +3485,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18045797",
@@ -3523,8 +3523,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18045799",
@@ -3561,8 +3561,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18045811",
@@ -3601,8 +3601,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "세금을 여러 해에 나눠 낼 수 있게 해 달라고 신청할 때 씁니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18068001",
@@ -3642,8 +3642,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "세금이 과하게 나왔을 때 돌려 달라고 청구하는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18068011",
@@ -3678,8 +3678,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18068141",
@@ -3715,8 +3715,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "세무조사 결과에 이의가 있을 때 과세 전에 다투는 절차 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18191291",
@@ -3756,8 +3756,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "집·차를 사고 60일 안에 취득세를 신고할 때 씁니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18191309",
@@ -3795,8 +3795,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18191545",
@@ -3834,8 +3834,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18502899",
@@ -3872,8 +3872,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18502531",
@@ -3912,8 +3912,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18438063",
@@ -3951,8 +3951,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "일하는 저소득 가구가 장려금을 받기 위해 신청하는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18437691",
@@ -3991,8 +3991,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "중소기업에 취업한 청년·경력단절자 등이 감면을 받을 때 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18438173",
@@ -4032,8 +4032,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18437947",
@@ -4072,8 +4072,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18437889",
@@ -4110,8 +4110,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18438239",
@@ -4147,8 +4147,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17288035",
@@ -4188,8 +4188,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "외국인 근로자를 고용할 때 쓰는 고용노동부 표준 양식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18680679",
@@ -4228,8 +4228,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18680643",
@@ -4270,8 +4270,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "정리해고를 하려면 노동청에 미리 신고할 때 쓰는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18680645",
@@ -4310,8 +4310,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "부당하게 해고됐을 때 노동위원회에 구제를 신청하는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-14674039",
@@ -4350,8 +4350,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "직원 퇴직연금 제도를 도입할 때 관할청에 신고하는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-14674041",
@@ -4389,8 +4389,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18001627",
@@ -4428,8 +4428,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18001661",
@@ -4464,8 +4464,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18001667",
@@ -4500,8 +4500,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18679875",
@@ -4538,8 +4538,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "회사가 임금을 못 주고 문을 닫았을 때 근로자가 대신 받는 청구서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18680675",
@@ -4573,8 +4573,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "직원별 임금을 적어 두는 법정 장부입니다. 3년간 보관해야 합니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-16618221",
@@ -4609,8 +4609,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건설 일용직 근로자가 직종별 근무 이력을 증명받을 때 씁니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-16618229",
@@ -4649,8 +4649,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건설현장 일용근로자를 퇴직공제에 가입시킬 때 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18275193",
@@ -4688,8 +4688,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "직원을 처음 채용해 사업장을 4대보험에 가입할 때 내는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18275199",
@@ -4728,8 +4728,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "사업을 접거나 직원이 없어 보험관계를 끝낼 때 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18275297",
@@ -4768,8 +4768,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "해마다 직원 보수 총액을 신고해 보험료를 정산할 때 씁니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18275413",
@@ -4808,8 +4808,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "직원 없이 혼자 일하는 사업자가 실업급여를 대비해 가입할 때 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18479369",
@@ -4849,8 +4849,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18479379",
@@ -4887,8 +4887,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17981109",
@@ -4924,8 +4924,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17981107",
@@ -4963,8 +4963,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17981267",
@@ -5003,8 +5003,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18482129",
@@ -5042,8 +5042,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18482059",
@@ -5081,8 +5081,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17981103",
@@ -5121,8 +5121,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17995153",
@@ -5162,8 +5162,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건물을 새로 짓거나 크게 고칠 때 구청에 내는 주 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17995167",
@@ -5201,8 +5201,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17995171",
@@ -5239,8 +5239,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "공사용 임시 건물(가설 사무소·창고)을 세울 때 신고합니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17995183",
@@ -5276,8 +5276,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "허가받은 건물 공사를 시작할 때 구청에 내는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17995185",
@@ -5312,8 +5312,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17995191",
@@ -5352,8 +5352,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "공사를 마치고 건물을 쓸 수 있게 승인을 받을 때 냅니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17995201",
@@ -5389,8 +5389,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17995205",
@@ -5429,8 +5429,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17897249",
@@ -5470,8 +5470,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건설업 등록·면허에 필요한 공사 실적을 증명받을 때 냅니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17897243",
@@ -5508,8 +5508,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "공사 현장마다 도급·하도급 내역을 기록하는 법정 장부입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17897239",
@@ -5545,8 +5545,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17897297",
@@ -5581,8 +5581,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17653783",
@@ -5619,8 +5619,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "전기공사업을 하려면 시·도에 등록할 때 내는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17653805",
@@ -5657,8 +5657,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17653811",
@@ -5694,8 +5694,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17653849",
@@ -5731,8 +5731,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18430041",
@@ -5770,8 +5770,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "전기설비를 새로 설치·변경할 때 한국전기안전공사에 내는 신고서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18430039",
@@ -5809,8 +5809,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18560409",
@@ -5848,8 +5848,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "소방시설 공사업을 하려면 소방청에 등록할 때 내는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18560425",
@@ -5887,8 +5887,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18560429",
@@ -5928,8 +5928,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18560443",
@@ -5968,8 +5968,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "소방시설 공사를 시작할 때 소방서에 내는 신고서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18560457",
@@ -6007,8 +6007,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18560489",
@@ -6045,8 +6045,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18682203",
@@ -6086,8 +6086,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건물 소방시설을 스스로 점검하고 결과를 소방서에 보고할 때 씁니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18682205",
@@ -6126,8 +6126,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18682199",
@@ -6167,8 +6167,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18646233",
@@ -6206,8 +6206,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "가스설비 공사를 하기 전에 구청·가스공사에 내는 신고서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18646231",
@@ -6244,8 +6244,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18646243",
@@ -6283,8 +6283,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18098205",
@@ -6322,8 +6322,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "냉난방·급배수 같은 기계설비 공사를 시작하기 전에 확인을 받을 때 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18098217",
@@ -6362,8 +6362,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건물 기계설비 관리자를 선임하거나 바꿀 때 신고합니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18098243",
@@ -6399,8 +6399,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18344295",
@@ -6438,8 +6438,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "엘리베이터를 설치할 때 구청에 내는 신고서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18344299",
@@ -6479,8 +6479,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18344315",
@@ -6518,8 +6518,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17280171",
@@ -6559,8 +6559,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건물을 철거하기 전에 구청 허가나 신고를 할 때 씁니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17280177",
@@ -6598,8 +6598,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18339283",
@@ -6637,8 +6637,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "아파트·건물 하자 보증기간이 끝났음을 확인하는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18339289",
@@ -6676,8 +6676,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "새로 산 집·건물 하자 분쟁을 하자심사분리위원회에 신청할 때 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18339291",
@@ -6713,8 +6713,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18679687",
@@ -6752,8 +6752,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "일정 규모 이상 공사 전에 안전 계획을 노동청에 내는 서류입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18679719",
@@ -6792,8 +6792,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "위험한 작업을 하도급할 때 노동청 승인을 받는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18679859",
@@ -6830,8 +6830,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "산업안전보건관리비 사용계획과 함께 내는 공사 개요 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17897271",
@@ -6868,8 +6868,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17897273",
@@ -6906,8 +6906,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17897281",
@@ -6944,8 +6944,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18687649",
@@ -6980,8 +6980,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18687653",
@@ -7016,8 +7016,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18687667",
@@ -7055,8 +7055,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "court-1670305572723-144612-hwp",
@@ -7132,8 +7132,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "court-1670305126539-143846-hwp",
@@ -7175,8 +7175,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "court-1670304837871-143357-hwp",
@@ -7218,8 +7218,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "court-1791192466379-182746-hwp",
@@ -7260,8 +7260,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "민사소송을 시작할 때 법원에 내는 기본 서류입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "court-1759283292109-104812-hwp",
@@ -7300,8 +7300,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "보증금을 못 받고 이사해야 할 때 임차권을 등기로 남기는 신청서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "court-1791192544149-182904-hwp",
@@ -7340,8 +7340,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "소송 전에 조정으로 합의를 시도할 때 냅니다(인지대 부담이 적습니다).",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "court-1670407132199-185852-hwp",
@@ -7373,8 +7373,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "court-1769937396096-181636-hwp",
@@ -7408,8 +7408,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "판결·지급명령을 받은 뒤 상대 계좌·급여를 압류할 때 씁니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "court-1733727123493-155203-hwp",
@@ -7442,8 +7442,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "상대가 재산을 처분하기 전에 묶어 두고 싶을 때 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "court-1670395686734-154806-hwp",
@@ -7481,8 +7481,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "집이 경매로 넘어갔을 때 보증금을 배당받기 위해 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "court-1671438179522-172259-hwp",
@@ -7516,8 +7516,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18105537",
@@ -7557,8 +7557,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18105519",
@@ -7595,8 +7595,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18105587",
@@ -7635,8 +7635,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18105593",
@@ -7675,8 +7675,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18105599",
@@ -7714,8 +7714,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18105591",
@@ -7756,8 +7756,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18503949",
@@ -7795,8 +7795,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18504019",
@@ -7835,8 +7835,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18503999",
@@ -7877,8 +7877,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "가족·직원 대신 등본을 떼러 갈 때 쓰는 위임용 신청서입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18504003",
@@ -7920,8 +7920,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-16765597",
@@ -7961,8 +7961,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "인감도장을 새로 신고하거나 바꿀 때 주민센터에 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-16765615",
@@ -7999,8 +7999,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-16765623",
@@ -8039,8 +8039,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18173943",
@@ -8077,8 +8077,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18173951",
@@ -8115,8 +8115,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18173947",
@@ -8153,8 +8153,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18002329",
@@ -8191,8 +8191,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "초·중등학교를 새로 세울 때 교육청에 내는 인가 신청서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18002331",
@@ -8228,8 +8228,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18002333",
@@ -8265,8 +8265,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18002337",
@@ -8305,8 +8305,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "중학교를 다니지 못했을 때 검정고시로 학력을 인정받는 원서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18002339",
@@ -8344,8 +8344,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18002357",
@@ -8383,8 +8383,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18002367",
@@ -8422,8 +8422,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18002353",
@@ -8461,8 +8461,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18002363",
@@ -8500,8 +8500,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18002403",
@@ -8538,8 +8538,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "학교에 장학금·발전기금을 내고 기탁 증서를 받을 때 씁니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-13268565",
@@ -8576,8 +8576,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18292917",
@@ -8614,8 +8614,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "학원을 차릴 때 교육청에 등록하는 신청서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18292961",
@@ -8651,8 +8651,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18292973",
@@ -8688,8 +8688,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18292981",
@@ -8727,8 +8727,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18293007",
@@ -8765,8 +8765,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "과외교습을 신고하고 증명서를 받을 때 씁니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18293017",
@@ -8803,8 +8803,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18611283",
@@ -8841,8 +8841,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "어린이집을 새로 열 때 지자체에 내는 인가 신청서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18611287",
@@ -8878,8 +8878,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18611317",
@@ -8918,8 +8918,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18611297",
@@ -8959,8 +8959,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "보육교사 자격증을 새로 받거나 다시 발급받을 때 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18678903",
@@ -8998,8 +8998,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "배움 수강료를 지원받는 평생교육이용권(바우처) 신청서입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18679039",
@@ -9035,8 +9035,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18679021",
@@ -9073,8 +9073,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18678911",
@@ -9110,8 +9110,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17336899",
@@ -9150,8 +9150,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "자녀의 특수교육 대상 여부를 심사받을 때 내는 청구서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18685479",
@@ -9188,8 +9188,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "의원·치과·한의원을 열 때 보건소에 내는 신고서입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18685489",
@@ -9226,8 +9226,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "병원·요양병원처럼 허가가 필요한 의료기관을 열 때 냅니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18685495",
@@ -9265,8 +9265,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18685499",
@@ -9306,8 +9306,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18685549",
@@ -9343,8 +9343,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18685553",
@@ -9381,8 +9381,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18618343",
@@ -9421,8 +9421,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "응급상황에서 수술·처치에 동의를 받을 때 쓰는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18618367",
@@ -9458,8 +9458,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18618437",
@@ -9498,8 +9498,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18618379",
@@ -9536,8 +9536,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18658681",
@@ -9576,8 +9576,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "감염병 환자가 발생했을 때 의료기관·학교가 보건소에 신고하는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18658747",
@@ -9613,8 +9613,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "예방접종 이력을 증명받을 때 쓰는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18658687",
@@ -9651,8 +9651,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18658753",
@@ -9691,8 +9691,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "직원 예방접종 유급휴가 비용을 지원받을 때 사업주가 냅니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18652457",
@@ -9729,8 +9729,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "해외여행·유학에 필요한 국제 예방접종증명서를 받을 때 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17998085",
@@ -9768,8 +9768,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "임산부·영유아 신고와 모자보건수첩 재발급을 함께 하는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17998111",
@@ -9806,8 +9806,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17998145",
@@ -9846,8 +9846,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18617737",
@@ -9886,8 +9886,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18617799",
@@ -9926,8 +9926,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18105039",
@@ -9964,8 +9964,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17414607",
@@ -10004,8 +10004,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "장기기증 희망 등록을 할 때 쓰는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17414605",
@@ -10041,8 +10041,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18284281",
@@ -10081,8 +10081,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "의료급여 수급자가 진료받을 병원을 바꿀 때 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18482103",
@@ -10124,8 +10124,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17902467",
@@ -10164,8 +10164,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "장애인 등록을 신청할 때 주민센터에 내는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17902491",
@@ -10201,8 +10201,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "장애인 등록 사실을 증명하는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17902481",
@@ -10239,8 +10239,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17902487",
@@ -10278,8 +10278,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17902507",
@@ -10317,8 +10317,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17902599",
@@ -10355,8 +10355,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17902517",
@@ -10394,8 +10394,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18497099",
@@ -10434,8 +10434,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "장애인 의무고용 사업장이 부담금을 신고하거나 장려금을 청구할 때 씁니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18497117",
@@ -10472,8 +10472,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18497033",
@@ -10512,8 +10512,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18497035",
@@ -10552,8 +10552,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18687503",
@@ -10590,8 +10590,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "한부모가족 지원을 받을 때 필요한 증명서를 신청하는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18687505",
@@ -10626,8 +10626,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18687511",
@@ -10663,8 +10663,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18687509",
@@ -10702,8 +10702,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18453491",
@@ -10740,8 +10740,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18453493",
@@ -10779,8 +10779,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18453501",
@@ -10818,8 +10818,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18453505",
@@ -10858,8 +10858,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18453497",
@@ -10897,8 +10897,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17831953",
@@ -10937,8 +10937,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "부모님 돌봄(장기요양등급)을 신청할 때 내는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17832001",
@@ -10978,8 +10978,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17832025",
@@ -11019,8 +11019,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18177011",
@@ -11056,8 +11056,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18421811",
@@ -11095,8 +11095,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18421857",
@@ -11134,8 +11134,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18421835",
@@ -11172,8 +11172,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-16959215",
@@ -11209,8 +11209,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18499581",
@@ -11247,8 +11247,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18596067",
@@ -11285,8 +11285,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "공장·사업장에서 폐기물이 나올 때 구청에 배출자 신고를 하는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18596079",
@@ -11323,8 +11323,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18596029",
@@ -11362,8 +11362,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18596267",
@@ -11401,8 +11401,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18596055",
@@ -11444,8 +11444,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "음식점·급식소가 음식물 쓰레기 처리 계획을 신고할 때 냅니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18578279",
@@ -11484,8 +11484,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18578351",
@@ -11522,8 +11522,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18578305",
@@ -11559,8 +11559,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18615343",
@@ -11597,8 +11597,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "주유소 등 토양오염 우려 시설을 설치할 때 신고하는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18615349",
@@ -11634,8 +11634,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18615373",
@@ -11671,8 +11671,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17648941",
@@ -11709,8 +11709,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "화학물질을 제조·수입할 때 제출하는 확인명세서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17648943",
@@ -11746,8 +11746,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17649065",
@@ -11785,8 +11785,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17649087",
@@ -11824,8 +11824,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17649083",
@@ -11862,8 +11862,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18201173",
@@ -11900,8 +11900,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18199503",
@@ -11939,8 +11939,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건물 하수 배관(배수설비)을 설치할 때 구청에 신고하는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18201239",
@@ -11977,8 +11977,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18201261",
@@ -12016,8 +12016,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18699553",
@@ -12053,8 +12053,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18699575",
@@ -12090,8 +12090,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18699685",
@@ -12129,8 +12129,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18689519",
@@ -12167,8 +12167,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18689571",
@@ -12207,8 +12207,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18054727",
@@ -12245,8 +12245,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17796693",
@@ -12285,8 +12285,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18522547",
@@ -12322,8 +12322,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "농지를 살 때 필요한 농지취득자격증명을 신청하는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18522779",
@@ -12359,8 +12359,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "농지를 집·공장 등 다른 용도로 바꿀 때 허가를 신청하는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18522795",
@@ -12395,8 +12395,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18522801",
@@ -12433,8 +12433,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18522877",
@@ -12470,8 +12470,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18219717",
@@ -12509,8 +12509,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "보조금·직불금을 받으려면 먼저 하는 농업경영체 등록 신청서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18221497",
@@ -12546,8 +12546,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18221489",
@@ -12583,8 +12583,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18221555",
@@ -12620,8 +12620,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18390607",
@@ -12658,8 +12658,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "소·돼지·닭 등을 일정 규모 이상 기를 때 등록하는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18390611",
@@ -12698,8 +12698,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18390567",
@@ -12735,8 +12735,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18390631",
@@ -12773,8 +12773,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18390535",
@@ -12810,8 +12810,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18390643",
@@ -12848,8 +12848,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18484059",
@@ -12885,8 +12885,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18484125",
@@ -12922,8 +12922,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "반려동물·가축을 수입할 때 동물검역을 신청하는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18484049",
@@ -12960,8 +12960,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18698155",
@@ -12998,8 +12998,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18698219",
@@ -13035,8 +13035,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18698271",
@@ -13072,8 +13072,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18443241",
@@ -13110,8 +13110,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18443255",
@@ -13149,8 +13149,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "식당·카페 등 식품접객업을 열 때 구청에 내는 신고서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18443271",
@@ -13187,8 +13187,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18181635",
@@ -13224,8 +13224,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18181653",
@@ -13261,8 +13261,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18525725",
@@ -13298,8 +13298,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18187703",
@@ -13335,8 +13335,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18605485",
@@ -13372,8 +13372,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18187747",
@@ -13410,8 +13410,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18139283",
@@ -13449,8 +13449,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18676633",
@@ -13490,8 +13490,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "면허증 갱신·재발급, 영문·국제·모바일 면허증 발급을 한 장으로 신청합니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18676653",
@@ -13532,8 +13532,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "면허 갱신 때 받는 적성검사 신청서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18676651",
@@ -13574,8 +13574,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18676703",
@@ -13613,8 +13613,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "면허 정지·취소 처분에 이의가 있을 때 내는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18676463",
@@ -13650,8 +13650,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18681935",
@@ -13687,8 +13687,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18681929",
@@ -13725,8 +13725,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18681891",
@@ -13762,8 +13762,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18681977",
@@ -13802,8 +13802,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18681993",
@@ -13841,8 +13841,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18682021",
@@ -13881,8 +13881,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18681807",
@@ -13918,8 +13918,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18637841",
@@ -13956,8 +13956,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "버스·택시 등 여객운송사업을 시작할 때 내는 면허 신청서입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18637847",
@@ -13993,8 +13993,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18637901",
@@ -14033,8 +14033,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18637863",
@@ -14072,8 +14072,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18637853",
@@ -14111,8 +14111,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18171193",
@@ -14148,8 +14148,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18341277",
@@ -14186,8 +14186,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18341365",
@@ -14224,8 +14224,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18341379",
@@ -14262,8 +14262,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18341393",
@@ -14300,8 +14300,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18458071",
@@ -14338,8 +14338,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "가게 앞 도로를 공사·적치로 빌려 쓸 때 도로관리청에 내는 허가 신청서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18458043",
@@ -14377,8 +14377,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18458045",
@@ -14415,8 +14415,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18613015",
@@ -14455,8 +14455,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "드론을 비행금지구역 등에서 띄우려면 받는 비행허가 신청서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18613005",
@@ -14493,8 +14493,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18413233",
@@ -14530,8 +14530,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17287411",
@@ -14566,8 +14566,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17287439",
@@ -14604,8 +14604,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18413379",
@@ -14642,8 +14642,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18343613",
@@ -14680,8 +14680,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "수입 물품의 관세를 냈음을 증명하는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18343615",
@@ -14719,8 +14719,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "물품을 수출하거나 되돌려 보낼 때 세관에 내는 신고서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18131179",
@@ -14758,8 +14758,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "FTA 협정세율을 적용받을 때 세관에 내는 신청서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18131187",
@@ -14797,8 +14797,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "수입자에게 원산지를 확인해 주는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18131183",
@@ -14838,8 +14838,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "수출 물품의 원산지증명서를 발급받을 때 내는 신청서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18131251",
@@ -14877,8 +14877,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18131259",
@@ -14916,8 +14916,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18131257",
@@ -14955,8 +14955,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18131275",
@@ -14992,8 +14992,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18131279",
@@ -15031,8 +15031,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18343627",
@@ -15071,8 +15071,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18343659",
@@ -15110,8 +15110,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18131201",
@@ -15148,8 +15148,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18131211",
@@ -15186,8 +15186,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18131225",
@@ -15224,8 +15224,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18131205",
@@ -15262,8 +15262,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18131221",
@@ -15300,8 +15300,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18137733",
@@ -15337,8 +15337,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "아이디어·기술을 특허로 출원할 때 내는 기본 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18137877",
@@ -15374,8 +15374,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "소형·단순한 고안을 실용신안으로 등록할 때 냅니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18194829",
@@ -15411,8 +15411,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "가게·제품 이름이나 로고를 상표로 등록할 때 내는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18194379",
@@ -15448,8 +15448,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "제품 디자인을 디자인권으로 등록할 때 냅니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18194385",
@@ -15484,8 +15484,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18194389",
@@ -15521,8 +15521,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18137111",
@@ -15557,8 +15557,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18137807",
@@ -15594,8 +15594,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18137803",
@@ -15632,8 +15632,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18194837",
@@ -15670,8 +15670,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18194907",
@@ -15708,8 +15708,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18570723",
@@ -15746,8 +15746,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "여행사·호텔 등 관광사업을 시작할 때 시·도에 등록하는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18570737",
@@ -15783,8 +15783,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18570773",
@@ -15822,8 +15822,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18570771",
@@ -15861,8 +15861,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18570767",
@@ -15899,8 +15899,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18570819",
@@ -15939,8 +15939,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18570817",
@@ -15977,8 +15977,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18570831",
@@ -16015,8 +16015,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18570835",
@@ -16054,8 +16054,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18570783",
@@ -16093,8 +16093,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18136459",
@@ -16131,8 +16131,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18136475",
@@ -16169,8 +16169,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18136491",
@@ -16208,8 +16208,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18684421",
@@ -16247,8 +16247,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18684427",
@@ -16284,8 +16284,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18569749",
@@ -16321,8 +16321,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "내가 만든 저작물(책·음악·앱)을 저작권으로 등록할 때 냅니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18570485",
@@ -16358,8 +16358,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18570559",
@@ -16395,8 +16395,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18570555",
@@ -16433,8 +16433,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18560445",
@@ -16471,8 +16471,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18560499",
@@ -16509,8 +16509,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18560461",
@@ -16548,8 +16548,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18560451",
@@ -16585,8 +16585,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18560449",
@@ -16623,8 +16623,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18560471",
@@ -16661,8 +16661,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18560421",
@@ -16699,8 +16699,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18560431",
@@ -16737,8 +16737,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18560433",
@@ -16775,8 +16775,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18560497",
@@ -16812,8 +16812,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18682227",
@@ -16849,8 +16849,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18682215",
@@ -16887,8 +16887,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18682217",
@@ -16926,8 +16926,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18682233",
@@ -16964,8 +16964,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18682237",
@@ -17003,8 +17003,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18682225",
@@ -17041,8 +17041,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18682239",
@@ -17080,8 +17080,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18682241",
@@ -17119,8 +17119,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18682245",
@@ -17158,8 +17158,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18682223",
@@ -17195,8 +17195,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18257837",
@@ -17234,8 +17234,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18257835",
@@ -17272,8 +17272,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18257833",
@@ -17312,8 +17312,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18257829",
@@ -17350,8 +17350,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18698755",
@@ -17389,8 +17389,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18698795",
@@ -17427,8 +17427,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18698745",
@@ -17466,8 +17466,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18698761",
@@ -17505,8 +17505,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18698757",
@@ -17543,8 +17543,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18698715",
@@ -17583,8 +17583,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18698753",
@@ -17621,8 +17621,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18698823",
@@ -17658,8 +17658,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18698773",
@@ -17698,8 +17698,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18698681",
@@ -17737,8 +17737,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18698117",
@@ -17776,8 +17776,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18698113",
@@ -17815,8 +17815,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18698817",
@@ -17856,8 +17856,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18698749",
@@ -17896,8 +17896,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18698109",
@@ -17935,8 +17935,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18698815",
@@ -17976,8 +17976,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18443149",
@@ -18016,8 +18016,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18443293",
@@ -18055,8 +18055,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18443269",
@@ -18093,8 +18093,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18443265",
@@ -18130,8 +18130,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18443263",
@@ -18168,8 +18168,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18443253",
@@ -18206,8 +18206,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18443277",
@@ -18245,8 +18245,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18443299",
@@ -18284,8 +18284,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18443285",
@@ -18322,8 +18322,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18443249",
@@ -18361,8 +18361,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18443247",
@@ -18400,8 +18400,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18390577",
@@ -18440,8 +18440,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18390639",
@@ -18477,8 +18477,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18390551",
@@ -18514,8 +18514,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18390569",
@@ -18554,8 +18554,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18390571",
@@ -18592,8 +18592,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18637861",
@@ -18631,8 +18631,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18637869",
@@ -18668,8 +18668,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18637871",
@@ -18707,8 +18707,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18637903",
@@ -18746,8 +18746,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18637945",
@@ -18784,8 +18784,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18637985",
@@ -18822,8 +18822,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18637873",
@@ -18860,8 +18860,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18637829",
@@ -18897,8 +18897,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18637827",
@@ -18934,8 +18934,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18637849",
@@ -18974,8 +18974,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18637857",
@@ -19014,8 +19014,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18637925",
@@ -19053,8 +19053,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18637927",
@@ -19092,8 +19092,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18637923",
@@ -19130,8 +19130,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18596257",
@@ -19168,8 +19168,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18596161",
@@ -19206,8 +19206,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18596163",
@@ -19244,8 +19244,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18596207",
@@ -19282,8 +19282,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18596051",
@@ -19319,8 +19319,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18596147",
@@ -19356,8 +19356,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18596175",
@@ -19394,8 +19394,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18596173",
@@ -19433,8 +19433,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18596169",
@@ -19470,8 +19470,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18596073",
@@ -19507,8 +19507,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18596069",
@@ -19545,8 +19545,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18596053",
@@ -19583,8 +19583,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18479325",
@@ -19622,8 +19622,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18479247",
@@ -19660,8 +19660,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18479141",
@@ -19700,8 +19700,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18479163",
@@ -19740,8 +19740,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18479167",
@@ -19781,8 +19781,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18479135",
@@ -19820,8 +19820,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18479129",
@@ -19859,8 +19859,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18479387",
@@ -19899,8 +19899,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18478913",
@@ -19942,8 +19942,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18190933",
@@ -19982,8 +19982,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17830551",
@@ -20020,8 +20020,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17830435",
@@ -20058,8 +20058,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17830447",
@@ -20098,8 +20098,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17830443",
@@ -20137,8 +20137,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17830445",
@@ -20176,8 +20176,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17830459",
@@ -20214,8 +20214,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17830461",
@@ -20253,8 +20253,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17830549",
@@ -20295,8 +20295,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17830545",
@@ -20335,8 +20335,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17830411",
@@ -20375,8 +20375,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17830409",
@@ -20413,8 +20413,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18502963",
@@ -20451,8 +20451,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18502965",
@@ -20491,8 +20491,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18502967",
@@ -20532,8 +20532,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18503715",
@@ -20571,8 +20571,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18502887",
@@ -20610,8 +20610,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18502881",
@@ -20653,8 +20653,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18502879",
@@ -20691,8 +20691,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18502455",
@@ -20729,8 +20729,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18502457",
@@ -20768,8 +20768,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18502475",
@@ -20806,8 +20806,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18131181",
@@ -20843,8 +20843,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18131263",
@@ -20880,8 +20880,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18131191",
@@ -20917,8 +20917,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18679019",
@@ -20956,8 +20956,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18679027",
@@ -20994,8 +20994,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18679025",
@@ -21033,8 +21033,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18679037",
@@ -21071,8 +21071,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18679035",
@@ -21109,8 +21109,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18679033",
@@ -21149,8 +21149,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18570837",
@@ -21188,8 +21188,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18570805",
@@ -21227,8 +21227,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18136451",
@@ -21267,8 +21267,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18136479",
@@ -21306,8 +21306,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18684391",
@@ -21345,8 +21345,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18570471",
@@ -21384,8 +21384,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18679649",
@@ -21424,8 +21424,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18679653",
@@ -21464,8 +21464,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18679865",
@@ -21500,8 +21500,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18679851",
@@ -21537,8 +21537,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18679855",
@@ -21578,8 +21578,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18679853",
@@ -21619,8 +21619,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18679797",
@@ -21660,8 +21660,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18568063",
@@ -21700,8 +21700,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18568067",
@@ -21741,8 +21741,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18568065",
@@ -21783,8 +21783,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18568047",
@@ -21820,8 +21820,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18568053",
@@ -21859,8 +21859,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18568057",
@@ -21896,8 +21896,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18105509",
@@ -21935,8 +21935,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18105515",
@@ -21973,8 +21973,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18504023",
@@ -22010,8 +22010,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18504025",
@@ -22051,8 +22051,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18685439",
@@ -22093,8 +22093,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "병원에서 발급받는 일반 진단서. 회사·학교·보험사에 제출할 때 씁니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18685441",
@@ -22135,8 +22135,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "다치거나 사고가 났을 때 발급받는 진단서. 보험 청구·소송 자료로 씁니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18685443",
@@ -22178,8 +22178,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "사망 원인을 의사가 확인해 적는 서류. 장례·상속·보험 처리에 필요합니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18685451",
@@ -22218,8 +22218,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "병원에서 약을 처방받을 때 의사가 발급하는 처방전 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18685449",
@@ -22260,8 +22260,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "가족이 대신 약을 받으러 갈 때 약국에 내는 신청서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18685453",
@@ -22304,8 +22304,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "내 진료기록을 가족이나 보험사가 받아 볼 때 내는 동의서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18685455",
@@ -22348,8 +22348,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "가족·지인이 대신 진료기록 사본을 받으러 갈 때 쓰는 위임장입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18685507",
@@ -22389,8 +22389,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "MRI·CT 같은 영상 자료 사본(CD)을 달라고 병원에 요청할 때 씁니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18685509",
@@ -22430,8 +22430,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "영상 자료를 다른 병원이나 가족에게 넘길 때 내는 동의서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18601591",
@@ -22474,8 +22474,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "외래 진료 후 병원에서 받는 진료비 영수증. 실손보험 청구에 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18601593",
@@ -22518,8 +22518,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "입원·퇴원할 때 병원에서 받는 진료비 영수증. 실손보험 청구에 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18601603",
@@ -22562,8 +22562,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "소액 외래 진료에 쓰는 간이 영수증 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18601605",
@@ -22606,8 +22606,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "병원비를 냈다는 확인서. 회사·보험사 제출용으로 씁니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18601609",
@@ -22648,8 +22648,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "받으려는 치료가 건강보험 적용인지 미리 확인해 달라고 낼 때 씁니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18482077",
@@ -22689,8 +22689,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건강보험 적용 여부를 공단에 확인 요청할 때 쓰는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18601587",
@@ -22727,8 +22727,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "다른 병원으로 진료를 의뢰할 때 병원이 발급하는 진료의뢰서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18601589",
@@ -22764,8 +22764,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "진료를 마치고 결과를 원래 병원으로 보낼 때 쓰는 회송서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18618345",
@@ -22801,8 +22801,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "응급실에서 다른 병원으로 환자를 옮길 때 쓰는 의뢰서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18658773",
@@ -22843,8 +22843,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "감염병으로 입원·격리했다는 사실을 확인받아 회사·학교에 낼 때 씁니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18105077",
@@ -22887,8 +22887,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "본인 의사로 정신건강의학과에 입원할 때 내는 신청서입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18105079",
@@ -22928,8 +22928,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "보호자가 정신건강의학과 입원을 신청할 때 쓰는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18105085",
@@ -22969,8 +22969,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "정신과 응급상황에서 입원을 의뢰할 때 쓰는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18585933",
@@ -23008,8 +23008,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "연명의료를 받지 않겠다는 뜻을 미리 등록할 때 쓰는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18585923",
@@ -23048,8 +23048,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "말기 환자가 연명의료 중단 등을 의사와 함께 정해 적는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18585961",
@@ -23087,8 +23087,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "호스피스·완화의료를 받기로 동의할 때 내는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18585963",
@@ -23127,8 +23127,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "호스피스 이용을 그만두겠다고 철회할 때 내는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18585941",
@@ -23171,8 +23171,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "환자 본인이 연명의료 중단 의사를 확인하는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17831955",
@@ -23210,8 +23210,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "노인장기요양 인정을 신청할 때 병원이 작성하는 의사소견서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17831957",
@@ -23249,8 +23249,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "장기요양 의사소견서 작성을 병원에 의뢰할 때 쓰는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17621759",
@@ -23287,8 +23287,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "병원비가 형편에 벅찰 때 국가 지원을 신청하는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17621765",
@@ -23327,8 +23327,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "재난적의료비 지원 대상인지 먼저 확인받을 때 내는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17945353",
@@ -23368,8 +23368,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "약 부작용으로 다쳤을 때 피해구제 급여를 신청하는 서식입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-16959227",
@@ -23411,8 +23411,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "기초생활보장 근로능력 평가를 받을 때 병원에서 발급받는 진단서입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18574609",
@@ -23453,8 +23453,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "병역판정검사 때 병원에서 발급받는 진단서입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-17830423",
@@ -23496,8 +23496,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "국가유공자 장해 등급 판정을 받을 때 병원에서 발급받는 진단서입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-17902477",
@@ -23540,8 +23540,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "장애인 등록 심사를 받을 때 병원에서 발급받는 진단서입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18679821",
@@ -23578,8 +23578,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "사업장 일반 건강진단 결과를 적는 결과표 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18679823",
@@ -23619,8 +23619,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "유해물질 취급 등 특수 건강진단 결과를 적는 결과표입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18484373",
@@ -23659,8 +23659,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "식품위생업에 종사할 때 받는 건강진단 결과서입니다.",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "law-18482101",
@@ -23703,8 +23703,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건강보험으로 보조기를 살 때 병원에서 발급받는 처방전입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18482105",
@@ -23746,8 +23746,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건강보험으로 보청기를 살 때 병원에서 발급받는 처방전입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18482107",
@@ -23790,8 +23790,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "건강보험으로 저시력 보조안경·의안을 살 때 쓰는 처방전입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18284291",
@@ -23831,8 +23831,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "의료급여증을 새로 만들거나 다시 발급받을 때 내는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18284289",
@@ -23868,8 +23868,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "의료급여 수급권자임을 증명하는 서류입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "law-18284277",
@@ -23905,8 +23905,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "law",
  "note": "의료급여 수급자가 다른 병원으로 진료를 의뢰할 때 쓰는 서식입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "court-1792116373468-110613-hwp",
@@ -23947,8 +23947,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "협의이혼이 안 될 때 법원에 내는 이혼 소장입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "court-1792116458343-110738-hwp",
@@ -23990,8 +23990,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "court-1792399344520-174224-hwp",
@@ -24065,8 +24065,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "양육비를 안 주는 상대방 급여에서 바로 받아내는 절차입니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "court-1671587585160-105305-hwp",
@@ -24137,8 +24137,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "court-1791185924397-163844-hwp",
@@ -24178,8 +24178,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "1심 판결에 불복해 2심에 다시 다툴 때 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "court-1791093433348-145713-hwp",
@@ -24219,8 +24219,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "상대가 건 소송에 맞소송으로 되받을 때 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "court-1670306561325-150241-hwp",
@@ -24259,8 +24259,8 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "court",
  "note": "이긴 소송의 변호사비·인지대를 상대에게 청구할 때 냅니다.",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "court-1671411875276-100435-hwp",
@@ -24354,8 +24354,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "court",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "court-1752631672024-110752-hwp",
@@ -24463,8 +24463,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "지자체가 공급하는 임대주택 입주를 신청할 때 쓰는 조례 별지입니다. 관할 시·군·구 조례에 따라 서식이 조금씩 다릅니다.",
  "region": "포항시",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-1716873",
@@ -24497,8 +24497,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "영구임대주택 입주 신청 조례 별지입니다. 신청 자격·소득 기준은 지자체마다 다릅니다.",
  "region": "통영시",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-1786109",
@@ -24532,8 +24532,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "화재로 집이 피해를 입었을 때 지자체에 복구 지원을 신청하는 조례 별지입니다.",
  "region": "태백시",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2129879",
@@ -24592,8 +24592,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "시·군·구 소유 토지·건물을 빌려 쓰는 대부계약 조례 별지입니다.",
  "region": "인천광역시 부평구",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-1330039",
@@ -24654,8 +24654,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "공유재산 사용료·대부료를 나눠 내고 싶을 때 내는 조례 별지입니다.",
  "region": "고양시",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2042215",
@@ -24688,8 +24688,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "도시계획시설 안에서 공작물 설치·토지 형질변경을 할 때 지자체 허가를 받는 서식입니다.",
  "region": "대구광역시",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2134675",
@@ -24724,8 +24724,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "음식점·급식소가 음식물류 폐기물을 공동으로 배출하려고 계획을 신고할 때 냅니다.",
  "region": "인천광역시 서해구",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-1307471",
@@ -24760,8 +24760,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "다량배출사업장이 음식물류 폐기물 감량 계획을 지자체에 신고할 때 씁니다.",
  "region": "양양군",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "ordin-2043853",
@@ -24795,8 +24795,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "공사장에서 나오는 생활폐기물을 배출·처리하려고 지자체에 신고할 때 냅니다.",
  "region": "양구군",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-1548837",
@@ -24831,8 +24831,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "대형폐기물(가구·가전) 배출 수수료를 잘못 냈거나 배출을 취소할 때 환불받는 서식입니다.",
  "region": "밀양시",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-1198053",
@@ -24867,8 +24867,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "침대·장롱 같은 대형폐기물을 버릴 때 필요한 배출 필증을 신청하는 조례 별지입니다.",
  "region": "양주시",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2072279",
@@ -24927,8 +24927,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "분뇨 수집·운반업을 하려고 지자체 허가를 받을 때 내는 조례 별지입니다.",
  "region": "제주특별자치도",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-1714241",
@@ -24963,8 +24963,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "일정 규모 이상 축사를 지을 때 가축분뇨 배출시설 설치허가를 받는 서식입니다.",
  "region": "제주특별자치도",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "ordin-1911229",
@@ -24999,8 +24999,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "농사를 짓는 땅을 잠시 다른 용도로 쓰려고 지자체 허가를 받을 때 냅니다.",
  "region": "강원특별자치도",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "ordin-1834015",
@@ -25034,8 +25034,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "귀농·귀촌 사실을 지자체에 신고해 지원사업 대상에 오를 때 쓰는 조례 별지입니다.",
  "region": "옥천군",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2107055",
@@ -25095,8 +25095,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "공설시장 안의 점포·자리를 쓰려고 지자체 허가를 받는 조례 별지입니다.",
  "region": "지방자치단체",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2132547",
@@ -25155,8 +25155,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "낮에 비는 주차 공간을 이웃에게 개방하고 지원금을 받을 때 내는 조례 별지입니다.",
  "region": "부산광역시 북구",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2064709",
@@ -25190,8 +25190,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "자전거를 등록하거나 소유자·주소가 바뀌었을 때 지자체에 신고하는 서식입니다.",
  "region": "부산광역시 연제구",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-1931085",
@@ -25226,8 +25226,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "불법 화물운송·과적 같은 위반행위를 지자체에 신고하고 포상금을 받을 때 씁니다.",
  "region": "전라남도",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2121843",
@@ -25261,8 +25261,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "지자체 공공도서관 회원으로 가입할 때 쓰는 조례 별지 서식입니다.",
  "region": "고성군",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "ordin-2133101",
@@ -25297,8 +25297,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "도서관 강당·회의실 같은 시설을 단체 행사로 빌릴 때 내는 서식입니다.",
  "region": "서울특별시 영등포구",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2173445",
@@ -25332,8 +25332,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "지자체 체육관·운동장을 대관하려고 사용허가를 받을 때 쓰는 조례 별지입니다.",
  "region": "서울특별시 구로구",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2110461",
@@ -25367,8 +25367,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "청소년수련관·수련원을 단체 활동으로 빌릴 때 내는 조례 별지입니다.",
  "region": "포항시",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-1973445",
@@ -25402,8 +25402,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "노인복지관의 강당·프로그램실을 단체로 이용하려고 허가를 받는 서식입니다.",
  "region": "예천군",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-1490351",
@@ -25437,8 +25437,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "청소년 출입·고용 금지 위반 같은 유해환경을 지자체에 신고할 때 쓰는 서식입니다.",
  "region": "산청군",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2100543",
@@ -25473,8 +25473,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "지자체 갑질 근절 조례에 따라 피해 사실을 신고하고 지원을 요청할 때 냅니다.",
  "region": "보령시",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2120453",
@@ -25510,8 +25510,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "청소년수련시설을 잠시 닫거나 다시 열거나 없앨 때 지자체에 신고하는 서식입니다.",
  "region": "제주특별자치도",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "ordin-2189571",
@@ -25544,8 +25544,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "민간이 유료 공중화장실을 설치·운영하려고 지자체에 신고할 때 냅니다.",
  "region": "인천광역시 서해구",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2137261",
@@ -25606,8 +25606,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "도로 무단점용 과태료 부과·징수 내역을 기록하는 지자체 서식입니다.",
  "region": "안양시",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2060379",
@@ -25642,8 +25642,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "전통시장·상점가로 인정받아 지원을 받으려고 지자체에 신고하는 서식입니다.",
  "region": "영암군",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2074577",
@@ -25676,8 +25676,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "전통시장 상인회를 구성해 지자체에 등록할 때 내는 조례 별지입니다.",
  "region": "서울특별시 중구",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2177323",
@@ -25710,8 +25710,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "마을 작은도서관을 지자체에 등록해 운영 지원을 받을 때 내는 서식입니다.",
  "region": "평창군",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-1866795",
@@ -25746,8 +25746,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "작은도서관 등록 사항(장소·운영자)이 바뀌었을 때 변경등록하는 조례 별지입니다.",
  "region": "보령시",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ordin-2137699",
@@ -25780,8 +25780,8 @@ window.DOCUHUB_FORMS = [
  "type": "ordin",
  "note": "공무원·공공기관 직원이 직무 중 발명한 내용을 신고하고 보상받을 때 쓰는 서식입니다.",
  "region": "전남광주통합특별시",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "free-quote",
@@ -27756,8 +27756,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-11004579-368871",
@@ -27801,8 +27801,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-131363-354680",
@@ -27846,8 +27846,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "nhis-10805878-366176",
@@ -27891,8 +27891,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-101678-314958",
@@ -27936,8 +27936,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-11004580-368869",
@@ -27981,8 +27981,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-130900-358480",
@@ -28026,8 +28026,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "nhis-130830-357880",
@@ -28071,8 +28071,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-135248-367194",
@@ -28116,8 +28116,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-10805952-365625",
@@ -28161,8 +28161,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-10814582-324259",
@@ -28206,8 +28206,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-130598-354292",
@@ -28251,8 +28251,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-101688-365621",
@@ -28296,8 +28296,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "nhis-135947-370796",
@@ -28341,8 +28341,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-129956-351147",
@@ -28385,8 +28385,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-130832-367188",
@@ -28430,8 +28430,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-129950-370776",
@@ -28537,8 +28537,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-129966-343336",
@@ -28582,8 +28582,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "nhis-129960-370788",
@@ -28658,8 +28658,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-135956-338718",
@@ -28703,8 +28703,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "nhis-10803137-342588",
@@ -28748,8 +28748,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "nhis-130838-367196",
@@ -28793,8 +28793,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-10828707-338720",
@@ -28838,8 +28838,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "nhis-130853-346570",
@@ -28882,8 +28882,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-135950-338712",
@@ -28927,8 +28927,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "nhis-10847196-357174",
@@ -28972,8 +28972,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-11010865-367107",
@@ -29110,8 +29110,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-11011958-368006",
@@ -29155,8 +29155,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-130884-366347",
@@ -29200,8 +29200,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "rough",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "rough"
 },
 {
  "id": "nhis-131900-366353",
@@ -29245,8 +29245,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-10809433-341957",
@@ -29290,8 +29290,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-10847195-357170",
@@ -29335,8 +29335,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "nhis-10847207-357172",
@@ -29380,8 +29380,8 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "nhis",
- "xlsxTier": "clean",
- "xlsxOk": true
+ "xlsxOk": true,
+ "xlsxTier": "clean"
 },
 {
  "id": "ins-samsung-claim",
@@ -29564,6 +29564,197 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "ins",
+ "xlsxTier": null
+},
+{
+ "id": "hira-npay-1-1",
+ "name": "요양급여 대상 여부 확인 요청서 (국민)",
+ "cat": "병원·진료",
+ "agency": "건강보험심사평가원",
+ "source": "건강보험심사평가원 진료비 확인 서류서식",
+ "basis": "심평원 진료비 확인 서류서식 [서식1-1]",
+ "kw": [
+  "요양급여",
+  "대상",
+  "여부",
+  "확인",
+  "요청서",
+  "국민",
+  "진료비",
+  "병원",
+  "병원서류"
+ ],
+ "note": "병원에서 낸 비급여·전액본인부담금이 건강보험 대상인지 심평원에 확인 요청할 때 씁니다.",
+ "page": "https://www.hira.or.kr/rb/npay/index.do?pgmid=HIRAA030009100000",
+ "pageLabel": "심평원 진료비 확인 안내 열기",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "https://www.hira.or.kr/cms/file/13/01/01/1_1.docx",
+   "filename": "1_1.docx",
+   "size": 20616
+  }
+ ],
+ "type": "hira",
+ "xlsxTier": null
+},
+{
+ "id": "hira-npay-1-2",
+ "name": "진료비 확인 요청 동의서",
+ "cat": "병원·진료",
+ "agency": "건강보험심사평가원",
+ "source": "건강보험심사평가원 진료비 확인 서류서식",
+ "basis": "심평원 진료비 확인 서류서식 [서식1-2]",
+ "kw": [
+  "진료비",
+  "확인",
+  "요청",
+  "동의서",
+  "병원",
+  "병원서류",
+  "비급여",
+  "심평원",
+  "건강보험"
+ ],
+ "note": "가족이 대신 진료비 확인을 요청할 때 환자가 서명하는 동의서입니다.",
+ "page": "https://www.hira.or.kr/rb/npay/index.do?pgmid=HIRAA030009100000",
+ "pageLabel": "심평원 진료비 확인 안내 열기",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "https://www.hira.or.kr/cms/file/13/01/01/1_2.docx",
+   "filename": "1_2.docx",
+   "size": 15476
+  }
+ ],
+ "type": "hira",
+ "xlsxTier": null
+},
+{
+ "id": "hira-npay-1-3",
+ "name": "진료비 확인 요청 위임장",
+ "cat": "병원·진료",
+ "agency": "건강보험심사평가원",
+ "source": "건강보험심사평가원 진료비 확인 서류서식",
+ "basis": "심평원 진료비 확인 서류서식 [서식1-3]",
+ "kw": [
+  "진료비",
+  "확인",
+  "요청",
+  "위임장",
+  "병원",
+  "병원서류",
+  "비급여",
+  "심평원",
+  "건강보험"
+ ],
+ "note": "진료비 확인 요청을 다른 사람에게 맡길 때 쓰는 위임장입니다.",
+ "page": "https://www.hira.or.kr/rb/npay/index.do?pgmid=HIRAA030009100000",
+ "pageLabel": "심평원 진료비 확인 안내 열기",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "https://www.hira.or.kr/cms/file/13/01/01/1_3.docx",
+   "filename": "1_3.docx",
+   "size": 16251
+  }
+ ],
+ "type": "hira",
+ "xlsxTier": null
+},
+{
+ "id": "hira-npay-3",
+ "name": "환불금 지급계좌 통보서",
+ "cat": "병원·진료",
+ "agency": "건강보험심사평가원",
+ "source": "건강보험심사평가원 진료비 확인 서류서식",
+ "basis": "심평원 진료비 확인 서류서식 [서식3]",
+ "kw": [
+  "환불금",
+  "지급계좌",
+  "통보서",
+  "병원",
+  "병원서류",
+  "진료비",
+  "비급여",
+  "심평원",
+  "건강보험"
+ ],
+ "note": "진료비 확인 결과 돌려받을 환불금 계좌를 통보할 때 씁니다.",
+ "page": "https://www.hira.or.kr/rb/npay/index.do?pgmid=HIRAA030009100000",
+ "pageLabel": "심평원 진료비 확인 안내 열기",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "https://www.hira.or.kr/cms/file/13/01/01/%5BTemplate3%5D.docx",
+   "filename": "Template3.docx",
+   "size": 14501
+  }
+ ],
+ "type": "hira",
+ "xlsxTier": null
+},
+{
+ "id": "hira-npay-4",
+ "name": "환불금 수령 위임장",
+ "cat": "병원·진료",
+ "agency": "건강보험심사평가원",
+ "source": "건강보험심사평가원 진료비 확인 서류서식",
+ "basis": "심평원 진료비 확인 서류서식 [서식4]",
+ "kw": [
+  "환불금",
+  "수령",
+  "위임장",
+  "병원",
+  "병원서류",
+  "진료비",
+  "비급여",
+  "심평원",
+  "건강보험"
+ ],
+ "note": "환불금 수령을 다른 사람에게 맡길 때 쓰는 위임장입니다.",
+ "page": "https://www.hira.or.kr/rb/npay/index.do?pgmid=HIRAA030009100000",
+ "pageLabel": "심평원 진료비 확인 안내 열기",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "https://www.hira.or.kr/cms/file/13/01/01/%5BTemplate4%5D.docx",
+   "filename": "Template4.docx",
+   "size": 15183
+  }
+ ],
+ "type": "hira",
+ "xlsxTier": null
+},
+{
+ "id": "hira-npay-5",
+ "name": "진료비 확인 이의신청서",
+ "cat": "병원·진료",
+ "agency": "건강보험심사평가원",
+ "source": "건강보험심사평가원 진료비 확인 서류서식",
+ "basis": "심평원 진료비 확인 서류서식 [서식5]",
+ "kw": [
+  "진료비",
+  "확인",
+  "이의신청서",
+  "병원",
+  "병원서류",
+  "비급여",
+  "심평원",
+  "건강보험"
+ ],
+ "note": "진료비 확인 결과에 이의가 있을 때 다시 심사해 달라고 내는 서식입니다.",
+ "page": "https://www.hira.or.kr/rb/npay/index.do?pgmid=HIRAA030009100000",
+ "pageLabel": "심평원 진료비 확인 안내 열기",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "https://www.hira.or.kr/cms/file/13/01/01/%5BTemplate5%5D.docx",
+   "filename": "Template5.docx",
+   "size": 14982
+  }
+ ],
+ "type": "hira",
  "xlsxTier": null
 }
 ];
