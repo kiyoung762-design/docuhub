@@ -72,28 +72,31 @@ def _title(ws, r, s, n):
 
 
 def _info(ws, r, pairs, n):
-    """라벨·값 쌍을 한 줄에 두 쌍씩 배치합니다. 칸 수는 열 수에 맞춰 자동."""
+    """라벨·값 쌍을 한 줄에 두 쌍씩, 남는 칸은 값칸에 붙여 배치합니다."""
     if not pairs:
         return r
-    span = (n - 1) if n < 5 else max(1, (n - 2) // 2)
+    per_row = 1 if n < 4 else 2
+    base, rem = divmod(n, per_row)
+    widths = [base + (1 if i < rem else 0) for i in range(per_row)]
     x = 0
     for i, item in enumerate(pairs):
         label = item[0] if isinstance(item, (list, tuple)) else item
-        if x + 1 + span > n:
-            r += 1
+        k = i % per_row
+        if k == 0:
             x = 0
+        span = widths[k] - 1
         put(ws, f"{L(x)}{r}", label, f=font(9, True, GRAY), a=align("left"), border=INNER,
             fill=FILL_BAND)
         v = x + 1
+        if span <= 0:
+            span = 1
         put(ws, f"{L(v)}{r}", None, f=font(10), a=align("left"), border=INNER,
             merge_to=f"{L(min(n - 1, v + span - 1))}{r}")
         x = v + span
         ws.row_dimensions[r].height = 22
-        if x >= n or i == len(pairs) - 1:
-            if x >= n:
-                r += 1
-                x = 0
-    return r + (0 if x == 0 else 1)
+        if k == per_row - 1 or i == len(pairs) - 1:
+            r += 1
+    return r
 
 
 def _table(ws, r, s, n):
