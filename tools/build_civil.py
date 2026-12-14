@@ -162,9 +162,12 @@ def _summary(ws, r, s, first, last, n):
             a=align("right"), border=INNER, fill=item.get("fill", FILL_BAND), merge_to=f"{L(label_end)}{r}")
         for c in cells:
             cell = ws[f"{L(c['col'])}{r}"]
+            refs_sum = "{s" in c["f"]
             f2 = fx(c["f"], first, last)
             for k in range(6):
                 f2 = f2.replace("{s%d}" % k, str(sum_start + k))
+            if refs_sum:
+                f2 = "=IFERROR(" + f2[1:] + ',"")' 
             mm = re.match(r"^=SUM\(([A-Z]+\d+:[A-Z]+\d+)\)$", f2)
             if mm:
                 f2 = f'=IF(COUNT({mm.group(1)})=0,"",SUM({mm.group(1)}))'
