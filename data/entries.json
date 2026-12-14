@@ -34011,6 +34011,443 @@
   "note": "가게를 닫을 때 사업자등록과 인허가를 한 장으로 함께 폐업 신고합니다."
  },
  {
+  "id": "adm-2957615",
+  "name": "주식회사 본점이전 등기 신청서 (같은 등기관할 안에서 이전)",
+  "cat": "법인·등기",
+  "agency": "대법원 등기소",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「상업등기신청서의 양식에 관한 예규」 [양식 66의1]",
+  "kw": [
+   "주식회사",
+   "본점이전",
+   "등기",
+   "신청서",
+   "같은",
+   "등기관할",
+   "안에서",
+   "이전"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2957615&admRulSeq=2200000106061",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146330905"
+   }
+  ],
+  "type": "adm",
+  "note": "같은 등기관할 안에서 본점을 옮길 때 등기소에 내는 신청서입니다. 공증받은 이사회·주주총회 의사록과 정관을 첨부합니다(양식 제66-1호)."
+ },
+ {
+  "id": "adm-2957617",
+  "name": "주식회사 본점이전 등기 신청서 (다른 등기관할로 이전)",
+  "cat": "법인·등기",
+  "agency": "대법원 등기소",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「상업등기신청서의 양식에 관한 예규」 [양식 66의2]",
+  "kw": [
+   "주식회사",
+   "본점이전",
+   "등기",
+   "신청서",
+   "다른",
+   "등기관할로",
+   "이전"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2957617&admRulSeq=2200000106061",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146330909"
+   }
+  ],
+  "type": "adm",
+  "note": "본점을 다른 등기관할로 옮길 때 종전 본점 소재지 등기소에 내는 신청서입니다. 공증받은 주주총회·이사회 의사록과 정관을 첨부합니다(양식 제66-2호)."
+ },
+ {
+  "id": "adm-2957521",
+  "name": "합명회사 본점이전 등기 신청서 (같은 등기관할 안에서 이전)",
+  "cat": "법인·등기",
+  "agency": "대법원 등기소",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「상업등기신청서의 양식에 관한 예규」 [양식 29의1]",
+  "kw": [
+   "합명회사",
+   "본점이전",
+   "등기",
+   "신청서",
+   "같은",
+   "등기관할",
+   "안에서",
+   "이전"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2957521&admRulSeq=2200000106061",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146330713"
+   }
+  ],
+  "type": "adm",
+  "note": "합명회사의 본점을 같은 등기관할 안에서 옮길 때 내는 신청서입니다(양식 제29-1호)."
+ },
+ {
+  "id": "adm-2957523",
+  "name": "합명회사 본점이전 등기 신청서 (다른 등기관할로 이전)",
+  "cat": "법인·등기",
+  "agency": "대법원 등기소",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「상업등기신청서의 양식에 관한 예규」 [양식 29의2]",
+  "kw": [
+   "합명회사",
+   "본점이전",
+   "등기",
+   "신청서",
+   "다른",
+   "등기관할로",
+   "이전"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2957523&admRulSeq=2200000106061",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146330717"
+   }
+  ],
+  "type": "adm",
+  "note": "합명회사의 본점을 다른 등기관할로 옮길 때 종전 본점 소재지 등기소에 내는 신청서입니다(양식 제29-2호)."
+ },
+ {
+  "id": "adm-2957553",
+  "name": "합자회사 본점이전 등기 신청서 (같은 등기관할 안에서 이전)",
+  "cat": "법인·등기",
+  "agency": "대법원 등기소",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「상업등기신청서의 양식에 관한 예규」 [양식 42의1]",
+  "kw": [
+   "합자회사",
+   "본점이전",
+   "등기",
+   "신청서",
+   "같은",
+   "등기관할",
+   "안에서",
+   "이전"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2957553&admRulSeq=2200000106061",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146330777"
+   }
+  ],
+  "type": "adm",
+  "note": "합자회사의 본점을 같은 등기관할 안에서 옮길 때 내는 신청서입니다(양식 제42-1호)."
+ },
+ {
+  "id": "adm-2957555",
+  "name": "합자회사 본점이전 등기 신청서 (다른 등기관할로 이전)",
+  "cat": "법인·등기",
+  "agency": "대법원 등기소",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「상업등기신청서의 양식에 관한 예규」 [양식 42의2]",
+  "kw": [
+   "합자회사",
+   "본점이전",
+   "등기",
+   "신청서",
+   "다른",
+   "등기관할로",
+   "이전"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2957555&admRulSeq=2200000106061",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146330781"
+   }
+  ],
+  "type": "adm",
+  "note": "합자회사의 본점을 다른 등기관할로 옮길 때 종전 본점 소재지 등기소에 내는 신청서입니다(양식 제42-2호)."
+ },
+ {
+  "id": "adm-2957583",
+  "name": "유한책임회사 본점이전 등기 신청서 (같은 등기관할 안에서 이전)",
+  "cat": "법인·등기",
+  "agency": "대법원 등기소",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「상업등기신청서의 양식에 관한 예규」 [양식 54의1]",
+  "kw": [
+   "유한책임회사",
+   "본점이전",
+   "등기",
+   "신청서",
+   "같은",
+   "등기관할",
+   "안에서",
+   "이전"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2957583&admRulSeq=2200000106061",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146330837"
+   }
+  ],
+  "type": "adm",
+  "note": "유한책임회사의 본점을 같은 등기관할 안에서 옮길 때 내는 신청서입니다(양식 제54-1호)."
+ },
+ {
+  "id": "adm-2957585",
+  "name": "유한책임회사 본점이전 등기 신청서 (다른 등기관할로 이전)",
+  "cat": "법인·등기",
+  "agency": "대법원 등기소",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「상업등기신청서의 양식에 관한 예규」 [양식 54의2]",
+  "kw": [
+   "유한책임회사",
+   "본점이전",
+   "등기",
+   "신청서",
+   "다른",
+   "등기관할로",
+   "이전"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2957585&admRulSeq=2200000106061",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146330841"
+   }
+  ],
+  "type": "adm",
+  "note": "유한책임회사의 본점을 다른 등기관할로 옮길 때 종전 본점 소재지 등기소에 내는 신청서입니다(양식 제54-2호)."
+ },
+ {
+  "id": "adm-2957711",
+  "name": "유한회사 본점이전 등기 신청서 (같은 등기관할 안에서 이전)",
+  "cat": "법인·등기",
+  "agency": "대법원 등기소",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「상업등기신청서의 양식에 관한 예규」 [양식 92의1]",
+  "kw": [
+   "유한회사",
+   "본점이전",
+   "등기",
+   "신청서",
+   "같은",
+   "등기관할",
+   "안에서",
+   "이전"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2957711&admRulSeq=2200000106061",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146331103"
+   }
+  ],
+  "type": "adm",
+  "note": "유한회사의 본점을 같은 등기관할 안에서 옮길 때 내는 신청서입니다(양식 제92-1호)."
+ },
+ {
+  "id": "adm-2957713",
+  "name": "유한회사 본점이전 등기 신청서 (다른 등기관할로 이전)",
+  "cat": "법인·등기",
+  "agency": "대법원 등기소",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「상업등기신청서의 양식에 관한 예규」 [양식 92의2]",
+  "kw": [
+   "유한회사",
+   "본점이전",
+   "등기",
+   "신청서",
+   "다른",
+   "등기관할로",
+   "이전"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2957713&admRulSeq=2200000106061",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146331107"
+   }
+  ],
+  "type": "adm",
+  "note": "유한회사의 본점을 다른 등기관할로 옮길 때 종전 본점 소재지 등기소에 내는 신청서입니다(양식 제92-2호)."
+ },
+ {
+  "id": "adm-2957467",
+  "name": "상호가등기 신청서 (회사 본점이전에 따른 상호 가등기)",
+  "cat": "법인·등기",
+  "agency": "대법원 등기소",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「상업등기신청서의 양식에 관한 예규」 [양식 5의3]",
+  "kw": [
+   "상호가등기",
+   "신청서",
+   "회사",
+   "본점이전에",
+   "따른",
+   "상호",
+   "가등기"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2957467&admRulSeq=2200000106061",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146330567"
+   }
+  ],
+  "type": "adm",
+  "note": "본점을 옮기면서 상호도 바꾸려 할 때 새 상호를 미리 잡아 두는 가등기 신청서입니다. 공탁서 사본을 첨부합니다(양식 제5-3호)."
+ },
+ {
+  "id": "adm-2957791",
+  "name": "사단·재단법인 주사무소 이전 등기 신청서 (같은 등기관할 안에서 이전)",
+  "cat": "법인·등기",
+  "agency": "대법원 등기소",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「민법법인 등기신청서의 양식에 관한 예규」 [양식 2의1]",
+  "kw": [
+   "사단",
+   "재단법인",
+   "주사무소",
+   "이전",
+   "등기",
+   "신청서",
+   "같은",
+   "등기관할"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2957791&admRulSeq=2200000106069",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146331525"
+   }
+  ],
+  "type": "adm",
+  "note": "사단·재단법인의 주사무소를 같은 등기관할 안에서 옮길 때 내는 신청서입니다. 정관과 공증받은 총회·이사회 의사록, 주무관청 허가서를 첨부합니다(양식 제2-1호)."
+ },
+ {
+  "id": "adm-2957793",
+  "name": "사단·재단법인 주사무소 이전 등기 신청서 (다른 등기관할로 이전)",
+  "cat": "법인·등기",
+  "agency": "대법원 등기소",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「민법법인 등기신청서의 양식에 관한 예규」 [양식 2의2]",
+  "kw": [
+   "사단",
+   "재단법인",
+   "주사무소",
+   "이전",
+   "등기",
+   "신청서",
+   "다른",
+   "등기관할로"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2957793&admRulSeq=2200000106069",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146331529"
+   }
+  ],
+  "type": "adm",
+  "note": "사단·재단법인의 주사무소를 다른 등기관할로 옮길 때 내는 신청서입니다. 정관과 공증받은 총회·이사회 의사록, 주무관청 허가서를 첨부합니다(양식 제2-2호)."
+ },
+ {
+  "id": "adm-2957797",
+  "name": "사단·재단법인 분사무소 이전 등기 신청서",
+  "cat": "법인·등기",
+  "agency": "대법원 등기소",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「민법법인 등기신청서의 양식에 관한 예규」 [양식 4]",
+  "kw": [
+   "사단",
+   "재단법인",
+   "분사무소",
+   "이전",
+   "등기",
+   "신청서"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2957797&admRulSeq=2200000106069",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146331537"
+   }
+  ],
+  "type": "adm",
+  "note": "사단·재단법인의 분사무소를 옮길 때 내는 신청서입니다(양식 제4호)."
+ },
+ {
+  "id": "adm-2957817",
+  "name": "비영리 외국법인 분사무소 이전 등기 신청서 (종전 분사무소)",
+  "cat": "법인·등기",
+  "agency": "대법원 등기소",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「민법법인 등기신청서의 양식에 관한 예규」 [양식 14의1]",
+  "kw": [
+   "비영리",
+   "외국법인",
+   "분사무소",
+   "이전",
+   "등기",
+   "신청서",
+   "종전"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2957817&admRulSeq=2200000106069",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146331577"
+   }
+  ],
+  "type": "adm",
+  "note": "비영리 외국법인의 분사무소를 같은 관할 안에서 옮기거나 다른 관할로 옮길 때, 종전 분사무소 소재지 등기소에 내는 신청서입니다(양식 제14-1호)."
+ },
+ {
+  "id": "adm-2957819",
+  "name": "비영리 외국법인 분사무소 이전 등기 신청서 (새 분사무소)",
+  "cat": "법인·등기",
+  "agency": "대법원 등기소",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「민법법인 등기신청서의 양식에 관한 예규」 [양식 14의2]",
+  "kw": [
+   "비영리",
+   "외국법인",
+   "분사무소",
+   "이전",
+   "등기",
+   "신청서"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2957819&admRulSeq=2200000106069",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146331581"
+   }
+  ],
+  "type": "adm",
+  "note": "비영리 외국법인의 분사무소를 다른 관할로 옮길 때, 새 분사무소 소재지 등기소에 내는 신청서입니다(양식 제14-2호)."
+ },
+ {
   "id": "startbiz-jusik",
   "name": "주식회사 기본정관",
   "cat": "법인·등기",

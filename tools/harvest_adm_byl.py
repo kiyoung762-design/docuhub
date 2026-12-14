@@ -25,7 +25,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def fetch(query, pg=1, outmax=150, sleep=0.8):
     params = {
         "menuId": "9", "subMenuId": "57", "tabMenuId": "267", "tabMenuIdx": "1",
-        "section": "bylNm", "outmax": str(outmax), "pg": str(pg), "query": query,
+        # 2026-12 화면 개편 후 검색 필드명(예전 bylNm 은 늘 0건)
+        "section": "admBylNm",
+        "outmax": str(outmax), "pg": str(pg), "query": query,
     }
     url = BASE + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -42,8 +44,9 @@ def clean(s):
 
 
 def parse(body):
-    m = re.search(r'class="total">\s*총<span>\s*([\d,]+)\s*</span>', body)
-    total = int(m.group(1).replace(",", "")) if m else 0
+    # 총건수 표시는 화면에서 스크립트로 채워져 HTML 에는 0 으로만 남습니다.
+    # 행 수(파싱 건수)를 그대로 보고합니다.
+    total = -1
     rows = []
     for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", body, re.S):
         tds = re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)
@@ -85,7 +88,7 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"!! {q}: {e}")
             continue
-        total, rows = parse(body)
+        _, rows = parse(body)
         new = 0
         for r in rows:
             key = (r["bylSeq"], r["title"])
@@ -96,7 +99,7 @@ def main():
             seen[key] = r
             out.append(r)
             new += 1
-        print(f"{q:12s} 총 {total:5,d}건 · 파싱 {len(rows):3d} · 신규 {new:3d} · 누적 {len(out)}")
+        print(f"{q:12s} 파싱 {len(rows):3d} · 신규 {new:3d} · 누적 {len(out)}")
 
     path = os.path.join(ROOT, args.out)
     os.makedirs(os.path.dirname(path), exist_ok=True)

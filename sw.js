@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v8'; // v8: 근로복지·산재 64 + 법인·등기 17·법인설립 양식 9 (총 981종)
+const CACHE = 'seosikwang-v9'; // v9: 법인·등기 본점·주사무소 이전 16 (법인·등기 33, 총 997종)
 const SHELL = ['./', './index.html', './app.js', './forms.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
