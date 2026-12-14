@@ -799,7 +799,7 @@
       '</div>' +
       '<h3 class="text-[15px] sm:text-[15.5px] font-black text-[#241c14] leading-snug clamp-2">' + escapeHtml(f.name) + '</h3>' +
       (isFree
-        ? '<p class="text-[11px] font-bold text-[#b3401c] leading-snug"><i class="fa-solid fa-triangle-exclamation text-[#ff9c7a] mr-1"></i>' + (f.type === 'civil' ? '법정 양식이 아닌 회사·직장 관용 양식입니다' : '법정 양식이 아닌 통용 양식으로, 내용은 직접 확인하세요') + '</p>'
+        ? '<p class="text-[11px] font-bold text-[#b3401c] leading-snug"><i class="fa-solid fa-triangle-exclamation text-[#ff9c7a] mr-1"></i>' + (f.type === 'civil' ? escapeHtml(f.basis || '법정 서식 아님 · 회사·직장 관용 양식') + '입니다' : '법정 양식이 아닌 통용 양식으로, 내용은 직접 확인하세요') + '</p>'
         : '<p class="text-[11px] text-[#8a7860] leading-snug clamp-2" title="' + escapeHtml(f.basis) + '"><i class="fa-solid fa-scale-balanced text-[#d8c6a4] mr-1"></i>' + escapeHtml(f.basis) + '</p>') +
       (f.note ? '<p class="text-[11.5px] text-[#6b5a45] leading-snug clamp-2">' + escapeHtml(f.note) + '</p>' : '') +
       '<div class="mt-auto pt-2 flex flex-wrap items-center gap-1.5">' + (formats + pageBtn + shareBtn(f)) + '</div>' +
