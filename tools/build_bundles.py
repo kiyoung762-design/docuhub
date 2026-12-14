@@ -176,11 +176,12 @@ def build(guide, entries):
                 raise RuntimeError("PDF 아님")
             if primary != "pdf":
                 if len(pdf_data) > 3_000_000:
-                    raise RuntimeError("%d쪽·%.1fMB로 커서 ZIP에는 HWP만" % (0, len(pdf_data) / 1e6))
+                    raise RuntimeError("PDF가 %.1fMB라 ZIP에는 HWP만 넣었습니다(인쇄·열람은 한글에서)" % (len(pdf_data) / 1e6))
                 files.append((prefix + ".pdf", pdf_data))
                 got.append("PDF")
         except Exception as exc:  # noqa: BLE001
-            note = "한글파일만 (PDF 변환 실패: %s)" % str(exc)[:80]
+            msg = str(exc)
+            note = msg if msg.startswith("PDF가") else "한글파일만 (PDF 변환 실패: %s)" % msg[:80]
         rows.append({
             "name": e["name"],
             "source": e.get("source", ""),
