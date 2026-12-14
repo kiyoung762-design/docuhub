@@ -70620,5 +70620,1041 @@
   "type": "civil",
   "xlsxTier": null,
   "dept": "개발부"
+ },
+ {
+  "id": "tr-export-contract",
+  "name": "수출 계약서",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "유엔국제물품매매계약에 관한 협약(CISG)",
+  "kw": [
+   "수출계약",
+   "무역계약",
+   "인코텀즈",
+   "무역",
+   "수출"
+  ],
+  "note": "수출 계약서. 인코텀즈·대금조건·분쟁해결 조항.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/muyeok/tr-export-contract.docx",
+    "size": 39623,
+    "filename": "tr-export-contract.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-incoterms",
+  "name": "인코텀즈 2020 조건표",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "인코텀즈 2020(ICC 간행물 제723호)",
+  "kw": [
+   "인코텀즈",
+   "incoterms",
+   "FOB",
+   "CIF",
+   "무역"
+  ],
+  "note": "인코텀즈 2020 조건표. 비용·위험 이전 지점 비교.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-incoterms.xlsx",
+    "size": 10050,
+    "filename": "tr-incoterms.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-invoice",
+  "name": "상업송장(Commercial Invoice)",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "관세법 — 과세가격 신고",
+  "kw": [
+   "송장",
+   "invoice",
+   "상업송장",
+   "무역",
+   "통관"
+  ],
+  "note": "상업송장(Commercial Invoice). L/C 조건과 문자 일치 확인.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-invoice.xlsx",
+    "size": 9838,
+    "filename": "tr-invoice.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-packing",
+  "name": "패킹리스트(Packing List)",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "UCP600 제14조 — 서류 심사",
+  "kw": [
+   "패킹리스트",
+   "packing",
+   "포장",
+   "무역",
+   "선적"
+  ],
+  "note": "패킹리스트. 포장 단위·중량·용적.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-packing.xlsx",
+    "size": 10000,
+    "filename": "tr-packing.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-co",
+  "name": "원산지증명 신청서",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "대외무역법 제35조 — 원산지 증명",
+  "kw": [
+   "원산지",
+   "C/O",
+   "FTA",
+   "무역",
+   "증명"
+  ],
+  "note": "원산지증명 신청서. FTA 협정별 원산지 판정.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-co.xlsx",
+    "size": 9581,
+    "filename": "tr-co.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-lc-apply",
+  "name": "신용장 개설 신청서",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "UCP600 — 신용장통일규칙",
+  "kw": [
+   "신용장",
+   "L/C",
+   "개설",
+   "무역",
+   "수입"
+  ],
+  "note": "신용장 개설 신청서. 서류 조건·유효기간.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-lc-apply.xlsx",
+    "size": 9640,
+    "filename": "tr-lc-apply.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-lc-check",
+  "name": "신용장 서류 검토 체크리스트",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "UCP600 제14조 — 서류 심사 기준(5 은행영업일)",
+  "kw": [
+   "L/C검토",
+   "서류심사",
+   "UCP600",
+   "무역"
+  ],
+  "note": "L/C 서류 검토 체크리스트. 조건-서류 일치 확인.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-lc-check.xlsx",
+    "size": 10186,
+    "filename": "tr-lc-check.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-bl",
+  "name": "선하증권 확인표(BL)",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "해상법 제852조 — 선하증권 기재사항",
+  "kw": [
+   "선하증권",
+   "B/L",
+   "해상운송",
+   "무역"
+  ],
+  "note": "선하증권(B/L) 확인표. 기재사항·원본 매수.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-bl.xlsx",
+    "size": 9410,
+    "filename": "tr-bl.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-customs-check",
+  "name": "수출입 통관 서류 체크리스트",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "관세법 제241조 — 수입 신고",
+  "kw": [
+   "통관",
+   "수출입",
+   "서류",
+   "체크리스트",
+   "무역"
+  ],
+  "note": "수출입 통관 서류 체크리스트.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-customs-check.xlsx",
+    "size": 10171,
+    "filename": "tr-customs-check.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-duty",
+  "name": "관세·부가세 계산표",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "관세법 제30조 — 과세가격(실제지급가격)",
+  "kw": [
+   "관세",
+   "부가세",
+   "통관",
+   "무역",
+   "수입"
+  ],
+  "note": "관세·부가세 계산표. CIF 과세가격 기준.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-duty.xlsx",
+    "size": 9671,
+    "filename": "tr-duty.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-fx",
+  "name": "환율 관리표",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "외국환거래법 — 외환 거래",
+  "kw": [
+   "환율",
+   "외환",
+   "환차",
+   "무역"
+  ],
+  "note": "환율 관리표. 외화 노출과 환차 영향.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-fx.xlsx",
+    "size": 9541,
+    "filename": "tr-fx.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-claim",
+  "name": "무역 클레임 대응 기록지",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "CISG 제35조 — 계약 적합성",
+  "kw": [
+   "클레임",
+   "무역",
+   "하자",
+   "대응"
+  ],
+  "note": "무역 클레임 대응 기록지. CISG 하자 통지 기간.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/muyeok/tr-claim.docx",
+    "size": 39222,
+    "filename": "tr-claim.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-insurance",
+  "name": "적하보험 부보 신청서",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "상법 제694조 — 적하보험",
+  "kw": [
+   "적하보험",
+   "보험",
+   "ICC",
+   "무역"
+  ],
+  "note": "적하보험 부보 신청서. ICC A/B/C 담보 조건.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-insurance.xlsx",
+    "size": 8813,
+    "filename": "tr-insurance.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-shipping-inst",
+  "name": "선적 지시서(Shipping Instruction)",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "UCP600 — 선적 서류",
+  "kw": [
+   "선적지시",
+   "shipping",
+   "포워더",
+   "무역"
+  ],
+  "note": "선적 지시서(Shipping Instruction).",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-shipping-inst.xlsx",
+    "size": 9480,
+    "filename": "tr-shipping-inst.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-forwarder",
+  "name": "포워더 견적 비교표",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "민법 제105조",
+  "kw": [
+   "포워더",
+   "운임",
+   "견적",
+   "무역"
+  ],
+  "note": "포워더 견적 비교표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-forwarder.xlsx",
+    "size": 9355,
+    "filename": "tr-forwarder.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-hs",
+  "name": "HS코드 분류표",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "관세협력이사회 HS 협약",
+  "kw": [
+   "HS코드",
+   "품목분류",
+   "관세",
+   "무역"
+  ],
+  "note": "HS코드 분류표. 관세율·규제 요건.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-hs.xlsx",
+    "size": 9800,
+    "filename": "tr-hs.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-import-contract",
+  "name": "수입 계약서",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "CISG",
+  "kw": [
+   "수입계약",
+   "무역",
+   "구매",
+   "계약"
+  ],
+  "note": "수입 계약서. 검사 조건·대금 지급 시점.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/muyeok/tr-import-contract.docx",
+    "size": 39546,
+    "filename": "tr-import-contract.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-export-perf",
+  "name": "수출입 실적 집계표",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "대외무역법 — 무역 통계",
+  "kw": [
+   "수출실적",
+   "무역",
+   "실적",
+   "집계"
+  ],
+  "note": "수출입 실적 집계표. 국가·품목별.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-export-perf.xlsx",
+    "size": 10123,
+    "filename": "tr-export-perf.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-quote",
+  "name": "수출 견적서(Offer Sheet)",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "CISG 제14조 — 청약",
+  "kw": [
+   "수출견적",
+   "견적서",
+   "offer",
+   "무역"
+  ],
+  "note": "수출 견적서(Offer Sheet). 유효기간·인코텀즈.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-quote.xlsx",
+    "size": 9745,
+    "filename": "tr-quote.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-po-ack",
+  "name": "주문 확인서(Order Acknowledgement)",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "CISG 제18조 — 승낙",
+  "kw": [
+   "주문확인",
+   "order",
+   "수출",
+   "무역"
+  ],
+  "note": "주문 확인서(Order Acknowledgement).",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-po-ack.xlsx",
+    "size": 9274,
+    "filename": "tr-po-ack.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-proforma",
+  "name": "프로포마 인보이스",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "UCP600 — 신용장 개설",
+  "kw": [
+   "프로포마",
+   "proforma",
+   "송장",
+   "무역"
+  ],
+  "note": "프로포마 인보이스.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-proforma.xlsx",
+    "size": 9630,
+    "filename": "tr-proforma.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-co-review",
+  "name": "원산지 사후검증 대응표",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "FTA 협정 원산지 검증 조항",
+  "kw": [
+   "원산지검증",
+   "FTA",
+   "소명",
+   "무역"
+  ],
+  "note": "원산지 사후검증 대응표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-co-review.xlsx",
+    "size": 9830,
+    "filename": "tr-co-review.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-airway",
+  "name": "항공운송장(AWB) 확인표",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "UCP600 제23조 — 항공운송서류",
+  "kw": [
+   "AWB",
+   "항공",
+   "운송장",
+   "무역"
+  ],
+  "note": "항공운송장(AWB) 확인표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-airway.xlsx",
+    "size": 9153,
+    "filename": "tr-airway.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-inspection-cert",
+  "name": "검사증명서 발급 요청서",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "대외무역법 — 수출입 검사",
+  "kw": [
+   "검사증명",
+   "검사",
+   "무역",
+   "수출"
+  ],
+  "note": "검사증명서 발급 요청서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-inspection-cert.xlsx",
+    "size": 9200,
+    "filename": "tr-inspection-cert.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-ship-schedule",
+  "name": "선적 일정 관리표",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "UCP600 — 선적기일",
+  "kw": [
+   "선적일정",
+   "선적",
+   "무역",
+   "관리"
+  ],
+  "note": "선적 일정 관리표. 서류 제시 기한 역산.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-ship-schedule.xlsx",
+    "size": 10033,
+    "filename": "tr-ship-schedule.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-exchange",
+  "name": "외화 수취 지급 관리대장",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "외국환거래법 — 외환 거래",
+  "kw": [
+   "외화",
+   "수취",
+   "지급",
+   "환율",
+   "무역"
+  ],
+  "note": "외화 수취·지급 관리대장.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-exchange.xlsx",
+    "size": 10447,
+    "filename": "tr-exchange.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-nda",
+  "name": "수출입 비밀유지계약서",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "부정경쟁방지법 — 영업비밀",
+  "kw": [
+   "NDA",
+   "비밀유지",
+   "무역",
+   "계약"
+  ],
+  "note": "수출입 비밀유지계약서.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/muyeok/tr-nda.docx",
+    "size": 39098,
+    "filename": "tr-nda.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-dispute",
+  "name": "무역 분쟁 대응 경과표",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "CISG — 분쟁 해결",
+  "kw": [
+   "분쟁",
+   "무역",
+   "중재",
+   "대응"
+  ],
+  "note": "무역 분쟁 대응 경과표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-dispute.xlsx",
+    "size": 9979,
+    "filename": "tr-dispute.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-license",
+  "name": "수출입 승인 신청서",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "대외무역법 제11조 — 수출입 승인",
+  "kw": [
+   "수출승인",
+   "승인",
+   "무역",
+   "허가"
+  ],
+  "note": "수출입 승인 신청서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-license.xlsx",
+    "size": 8778,
+    "filename": "tr-license.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-agent",
+  "name": "해외 에이전트 계약 검토서",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "민법 제89조 — 상업사용인",
+  "kw": [
+   "에이전트",
+   "대리점",
+   "계약",
+   "무역"
+  ],
+  "note": "해외 에이전트 계약 검토서.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/muyeok/tr-agent.docx",
+    "size": 39370,
+    "filename": "tr-agent.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-credit",
+  "name": "바이어 신용조사표",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "신용정보의 이용 및 보호에 관한 법률",
+  "kw": [
+   "바이어",
+   "신용조사",
+   "거래처",
+   "무역"
+  ],
+  "note": "바이어 신용조사표. 신용한도 설정.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-credit.xlsx",
+    "size": 9424,
+    "filename": "tr-credit.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-payment-terms",
+  "name": "대금 결제 조건표",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "UCP600 — 신용장",
+  "kw": [
+   "결제조건",
+   "T/T",
+   "D/P",
+   "D/A",
+   "무역"
+  ],
+  "note": "대금 결제 조건표. 위험도 비교.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-payment-terms.xlsx",
+    "size": 9597,
+    "filename": "tr-payment-terms.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-sample",
+  "name": "수출 샘플 발송 대장",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "관세법 — 소액 면세(해당 시)",
+  "kw": [
+   "샘플",
+   "발송",
+   "수출",
+   "무역"
+  ],
+  "note": "수출 샘플 발송 대장.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-sample.xlsx",
+    "size": 10288,
+    "filename": "tr-sample.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-trade-show",
+  "name": "해외 전시회 참가 계획서",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법인세법 — 판촉비",
+  "kw": [
+   "전시회",
+   "해외",
+   "판촉",
+   "무역"
+  ],
+  "note": "해외 전시회 참가 계획서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-trade-show.xlsx",
+    "size": 9742,
+    "filename": "tr-trade-show.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-buyer-visit",
+  "name": "바이어 방문 일지",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 영업 기록",
+  "kw": [
+   "바이어",
+   "방문",
+   "무역",
+   "기록"
+  ],
+  "note": "바이어 방문 일지.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/muyeok/tr-buyer-visit.docx",
+    "size": 39079,
+    "filename": "tr-buyer-visit.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-price-list",
+  "name": "수출 가격표(Price List)",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "공정거래법 — 부당 차별(해당 시)",
+  "kw": [
+   "가격표",
+   "수출",
+   "단가",
+   "무역"
+  ],
+  "note": "수출 가격표. 인코텀즈·유효기간 표기.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-price-list.xlsx",
+    "size": 10005,
+    "filename": "tr-price-list.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-oem",
+  "name": "OEM 계약 검토서",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "상표법 — 사용권",
+  "kw": [
+   "OEM",
+   "계약",
+   "상표",
+   "무역"
+  ],
+  "note": "OEM 계약 검토서.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/muyeok/tr-oem.docx",
+    "size": 39329,
+    "filename": "tr-oem.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
+ },
+ {
+  "id": "tr-logistics-cost",
+  "name": "물류비 정산표",
+  "cat": "회사·무역",
+  "agency": "서식왕 무역부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법인세법 제19조 — 손금",
+  "kw": [
+   "물류비",
+   "정산",
+   "운송",
+   "무역"
+  ],
+  "note": "물류비 정산표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/muyeok/tr-logistics-cost.xlsx",
+    "size": 10225,
+    "filename": "tr-logistics-cost.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "무역부"
  }
 ]
