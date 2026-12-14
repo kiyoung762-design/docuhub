@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# ※ 2026-12: 이 파일의 서식 내용은 tools/premium_upgrade.py 가 기준입니다(결재란·문서번호·작성요령·칸 보강).
+#    이 스크립트를 다시 돌리면 옛 양식으로 되돌아갑니다.
 """'민간·회사 서식' — 회사·직장에서 관용적으로 쓰는 양식을 직접 만들어 forms/civil/ 에 넣습니다.
 
     python3 tools/build_civil.py            # 56종 생성 + data/civil.json

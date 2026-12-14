@@ -1229,7 +1229,21 @@ BUILDERS = {
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", help="하나만 다시 만들 때 (예: 견적서)")
+    ap.add_argument("--legacy", action="store_true", help="2026-12 이전 양식으로 만들기")
     args = ap.parse_args()
+    if not args.legacy:
+        # 자유 양식은 premium_free.py 의 실무형 양식이 기준입니다(문서번호·조건·작성요령 포함).
+        try:
+            import premium_free
+        except ImportError:
+            premium_free = None
+        if premium_free is not None:
+            argv = [sys.argv[0]] + (["--only", args.only] if args.only else [])
+            old, sys.argv = sys.argv, argv
+            try:
+                return premium_free.main()
+            finally:
+                sys.argv = old
 
     os.makedirs(OUT, exist_ok=True)
     made = []

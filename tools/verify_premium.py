@@ -1,108 +1,104 @@
 #!/usr/bin/env python3
-"""프리미엄 팩 품질 게이트 — 값·수식·구조를 실제로 계산해 확인합니다.
+"""다시 만든 서식의 수식이 실제로 맞는지 표본 값을 넣어 계산해 봅니다 (빌드 도구).
 
-    python3 tools/verify_premium.py
+    python3 tools/verify_premium.py            # 계산 + 결과 표
+    python3 tools/verify_premium.py --png      # 계산값을 채운 사본 PNG 도 tmp/ 에
 
-openpyxl 은 수식을 계산하지 않으므로 formulas 엔진으로 계산한 값과 기대값을
-비교합니다. 하나라도 다르면 종료 코드 1. 배포 파일은 건드리지 않습니다.
+openpyxl 은 수식을 계산하지 않으므로 formulas 엔진으로 계산한 뒤 기대값과 비교합니다.
+합계·잔액·판정이 하나라도 틀리면 종료 코드 1.
 """
+import argparse
 import os
+import shutil
 import sys
 
 import formulas
 import openpyxl
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "forms/premium")
+OUT = os.path.join(ROOT, "forms/civil")
+TMP = os.path.join(ROOT, "tmp/premium-check")
 
-# (파일, 시트, 셀, 기대값) — 숫자는 ±0.6, 문자열은 정확히
-CHECKS = [
-    # ① 급여관리
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "E7", 3200000),
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "F7", 0),
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "L7", 3400000),
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "M7", 152000),
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "N7", 115040),
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "O7", 15116),
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "P7", 28800),
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "S7", 310956),
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "T7", 3089044),
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "E9", 896808),
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "F9", 179362),
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "L9", 1176170),
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "M9", 51118),
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "V12", 0),   # 2026년 퇴사자 → 2027년 지급 없음
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "M12", 0),   # 지급 없는 달은 보험료 0
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "S12", 0),
-    ("2027-급여관리-프로그램.xlsx", "급여대장", "T12", 0),
-    ("2027-급여관리-프로그램.xlsx", "대시보드", "A7", 146799564),
-    ("2027-급여관리-프로그램.xlsx", "대시보드", "C7", 13390452),
-    ("2027-급여관리-프로그램.xlsx", "대시보드", "E7", 133409112),
-    ("2027-급여관리-프로그램.xlsx", "대시보드", "G7", 14699544),
-    ("2027-급여관리-프로그램.xlsx", "대시보드", "I7", 5),
-    ("2027-급여관리-프로그램.xlsx", "대시보드", "C23", 146799564),
-    # ② 시간외근무수당
-    ("2027-시간외근무수당-관리대장.xlsx", "근무기록", "H8", 3),
-    ("2027-시간외근무수당-관리대장.xlsx", "근무기록", "K8", 73206),
-    ("2027-시간외근무수당-관리대장.xlsx", "근무기록", "H9", 7),   # 22:00~06:00 휴게 1시간
-    ("2027-시간외근무수당-관리대장.xlsx", "근무기록", "K9", 48566),
-    ("2027-시간외근무수당-관리대장.xlsx", "근무기록", "K10", 92880),
-    ("2027-시간외근무수당-관리대장.xlsx", "근무기록", "K11", 405262),
-    ("2027-시간외근무수당-관리대장.xlsx", "근무기록", "K12", 162680),
-    ("2027-시간외근무수당-관리대장.xlsx", "근무기록", "K13", 0),  # 정규(소정 내)
-    ("2027-시간외근무수당-관리대장.xlsx", "근무기록", "K16", 36842),
-    ("2027-시간외근무수당-관리대장.xlsx", "대시보드", "A7", 1194376),
-    ("2027-시간외근무수당-관리대장.xlsx", "대시보드", "C7", 12),
-    ("2027-시간외근무수당-관리대장.xlsx", "대시보드", "E7", 20),
-    ("2027-시간외근무수당-관리대장.xlsx", "대시보드", "H7", 16),
-    ("2027-시간외근무수당-관리대장.xlsx", "대시보드", "J7", 23),
-    # ③ 연차
-    ("2027-연차휴가-관리대장.xlsx", "직원별연차", "F7", 6),
-    ("2027-연차휴가-관리대장.xlsx", "직원별연차", "H7", 17),
-    ("2027-연차휴가-관리대장.xlsx", "직원별연차", "M7", 14),
-    ("2027-연차휴가-관리대장.xlsx", "직원별연차", "H8", 16),
-    ("2027-연차휴가-관리대장.xlsx", "직원별연차", "M8", 13.5),
-    ("2027-연차휴가-관리대장.xlsx", "직원별연차", "H13", 9),   # 2027-03-02 입사 → 9일
-    ("2027-연차휴가-관리대장.xlsx", "직원별연차", "H14", 3),   # 2027-09-01 입사 → 3일
-    ("2027-연차휴가-관리대장.xlsx", "대시보드", "A7", 109),
-    ("2027-연차휴가-관리대장.xlsx", "대시보드", "C7", 12.25),
-    ("2027-연차휴가-관리대장.xlsx", "대시보드", "E7", 96.75),
-    ("2027-연차휴가-관리대장.xlsx", "대시보드", "J7", 1),
-    # ④ 인사평가
-    ("2027-인사평가-관리프로그램.xlsx", "종합", "J8", 87.2),
-    ("2027-인사평가-관리프로그램.xlsx", "종합", "K8", "A"),
-    ("2027-인사평가-관리프로그램.xlsx", "종합", "J11", 96),
-    ("2027-인사평가-관리프로그램.xlsx", "종합", "K11", "S"),
-    ("2027-인사평가-관리프로그램.xlsx", "종합", "J14", 60),
-    ("2027-인사평가-관리프로그램.xlsx", "종합", "K14", "C"),
-    ("2027-인사평가-관리프로그램.xlsx", "종합", "J18", 75.7),
-    ("2027-인사평가-관리프로그램.xlsx", "대시보드", "A7", 8),
-    ("2027-인사평가-관리프로그램.xlsx", "대시보드", "C7", 75.7),
-    ("2027-인사평가-관리프로그램.xlsx", "대시보드", "H7", 0.375),
-    # ⑤ 플래너 (2027년 달력)
-    ("2027-월간플래너-업무일지.xlsx", "1월", "F6", 1),    # 2027-01-01 금요일
-    ("2027-월간플래너-업무일지.xlsx", "1월", "A16", 31),
-    ("2027-월간플래너-업무일지.xlsx", "2월", "B6", 1),    # 2027-02-01 월요일
-    ("2027-월간플래너-업무일지.xlsx", "12월", "D6", 1),   # 2027-12-01 수요일
-    ("2027-월간플래너-업무일지.xlsx", "2027 개요", "B12", 31),
-    ("2027-월간플래너-업무일지.xlsx", "2027 개요", "C12", 1),
-    ("2027-월간플래너-업무일지.xlsx", "2027 개요", "C13", 4),   # 설 연휴 4일
-    ("2027-월간플래너-업무일지.xlsx", "2027 개요", "B20", 30),  # 9월
-    ("2027-월간플래너-업무일지.xlsx", "2027 개요", "C20", 3),   # 추석 연휴 3일
+# file, 머리글 첫 칸, 채울 값(행 dict: 머리글→값), 기대값(머리글 또는 라벨→값)
+CASES = [
+    dict(file="cash-book", head="일자", skip=1,
+         rows=[{"일자": "2026-12-01", "적요": "매출", "수입": 500000},
+               {"일자": "2026-12-02", "적요": "소모품", "지출": 120000},
+               {"일자": "2026-12-03", "적요": "매출", "수입": 300000, "지출": 50000}],
+         prev={"잔액": 100000},          # 전월 이월 줄
+         expect={"잔액": [600000, 480000, 730000], "기말 잔액": 730000,
+                 "수입 합계": 800000, "지출 합계": 170000}),
+    dict(file="payroll-statement", head="지급 항목", start=1,
+         labels={"기본급": 3000000, "식대": 200000},
+         right={"국민연금": 135000, "소득세": 52000},
+         expect={"지급 합계": 3200000, "공제 합계": 187000, "실지급액": 3013000}),
+    dict(file="severance-calc", head="구분", start=1,
+         labels={"최근 3개월 임금 총액": 9000000, "최근 3개월 상여금": 1500000,
+                 "최근 3개월 연차수당": 500000, "재직일수": 1826},
+         expect={"3개월 임금 합계": 11000000, "1일 평균임금": 119565,
+                 "퇴직금": 17944577, "예상 퇴직금": 17944577}),
+    dict(file="stock-ledger", head="품목코드", start=1,
+         rows=[{"품목코드": "A-01", "품명": "볼트", "전월 재고": 100, "입고": 50,
+                "출고": 30, "실사 수량": 118, "단가": 1000}],
+         expect={"재고": [120], "차이": [-2], "재고금액": [120000],
+                 "재고금액 합계": 120000}),
+    dict(file="fixed-asset-ledger", head="자산번호", start=1,
+         rows=[{"자산번호": "FA-01", "자산명": "노트북", "취득가액": 1200000,
+                "내용연수": 5, "상각누계액": 480000}],
+         expect={"연 감가상각": [240000], "장부가액": [720000],
+                 "취득가액 합계": 1200000, "장부가액 합계": 720000}),
+    dict(file="expense-voucher", head="계정과목", start=1,
+         rows=[{"계정과목": "소모품비", "적요": "원두", "공급가액": 100000, "부가세": 10000}],
+         expect={"합계": [110000], "공급가액 합계": 100000,
+                 "부가세 합계": 10000, "지출 합계": 110000}),
+    dict(file="weekly-report", head="구분", start=1,
+         rows=[{"구분": "영업", "업무": "A", "진행 상태": "완료"},
+               {"구분": "영업", "업무": "B", "진행 상태": "진행중"},
+               {"구분": "총무", "업무": "C", "진행 상태": "완료"}],
+         expect={"완료": 2, "진행중": 1}),
+    dict(file="quote-request", head="번호", start=1,
+         rows=[{"번호": 1, "품명": "A4", "수량": 10}, {"번호": 2, "품명": "볼펜", "수량": 5}],
+         expect={"총 수량": 15}),
 ]
 
 
-def cell_map(path):
+def header_row(ws, head):
+    for r in range(1, ws.max_row + 1):
+        if ws.cell(row=r, column=1).value == head:
+            return r
+    raise RuntimeError(f"머리글 '{head}' 없음")
+
+
+def find_label(ws, label):
+    """라벨이 적힌 (행, 열). 왼쪽 라벨과 오른쪽 라벨(지급/공제 2단) 모두 찾습니다.
+
+    합계 줄은 표 아래에 있으므로 아래에서 위로 찾습니다(입력값과 헷갈리지 않게).
+    """
+    for r in range(ws.max_row, 0, -1):
+        for c in range(1, ws.max_column + 1):
+            v = ws.cell(row=r, column=c).value
+            if isinstance(v, str) and v.strip() == label:
+                return r, c
+    raise RuntimeError(f"'{label}' 줄 없음")
+
+
+def formula_cell(ws, r, c):
+    """라벨 오른쪽에서 수식이 들어 있는 첫 칸."""
+    for cc in range(c + 1, ws.max_column + 1):
+        v = ws.cell(row=r, column=cc).value
+        if isinstance(v, str) and v.startswith("="):
+            return cc
+    return None
+
+
+def calc(path):
     xl = formulas.ExcelModel().loads(path).finish()
     out = {}
     for key, val in xl.calculate().items():
         s = str(key)
         if "!" not in s:
             continue
-        book, rest = s.split("]", 1) if "]" in s else ("", s)
-        sheet, cell = rest.rsplit("!", 1)
-        sheet = sheet.strip("'")
-        cell = cell.strip("'")
+        cell = s.rsplit("!", 1)[1].strip("'")
         if ":" in cell:
             continue
         v = getattr(val, "value", val)
@@ -110,79 +106,81 @@ def cell_map(path):
             v = v[0][0]
         except Exception:  # noqa: BLE001
             pass
-        out[(sheet, cell)] = v
+        out[cell] = v
     return out
 
 
 def main():
-    results = []
-    cache = {}
-    for fname, sheet, cell, expect in CHECKS:
-        path = os.path.join(OUT, fname)
-        if fname not in cache:
-            cache[fname] = cell_map(path)
-        got = cache[fname].get((sheet, cell))
-        if isinstance(expect, str):
-            ok = str(got) == expect
-        else:
-            try:
-                ok = got is not None and abs(float(got) - float(expect)) < 0.6
-            except (TypeError, ValueError):
-                ok = False
-        results.append(ok)
-        print(f"{'OK  ' if ok else 'FAIL'} {fname:34s} {sheet}!{cell:5s} = {got!r}  (기대 {expect!r})")
-
-    # 오류값 점검
-    for fname in cache:
-        bad = [(k, v) for k, v in cache[fname].items()
-               if isinstance(v, str) and v.startswith("#")]
-        if bad:
-            results.append(False)
-            print(f"FAIL {fname}: 오류값 {bad[:5]}")
-        else:
-            print(f"OK   {fname}: #N/A·#VALUE! 없음")
-
-    # 정의된 이름
-    names = {
-        "2027-급여관리-프로그램.xlsx": ["NP_RATE", "HI_RATE", "LTC_RATE", "EI_RATE", "WEEKS", "BASE_DATE"],
-        "2027-시간외근무수당-관리대장.xlsx": ["RATE_TABLE", "PAY_TABLE"],
-        "2027-연차휴가-관리대장.xlsx": ["LEAVE_DATE", "LEAVE_TYPE"],
-        "2027-인사평가-관리프로그램.xlsx": ["SELF_W", "BOSS_W", "GRADE_TABLE"],
-        "2027-월간플래너-업무일지.xlsx": ["HOLIDAY_RANGE"],
-    }
-    for fname, wants in names.items():
-        wb = openpyxl.load_workbook(os.path.join(OUT, fname))
-        have = set(wb.defined_names.keys())
-        missing = [w for w in wants if w not in have]
-        results.append(not missing)
-        print(f"{'OK  ' if not missing else 'FAIL'} {fname}: 이름 정의 {len(wants) - len(missing)}/{len(wants)}")
-
-    # 사업계획서 구조
-    from docx import Document
-    doc = Document(os.path.join(OUT, "2027-신년도-사업계획서.docx"))
-    heads = [p.text for p in doc.paragraphs if p.style.name == "Heading 1"]
-    want_heads = ["사업 개요", "결산", "시장", "핵심 전략", "로드맵", "예산", "리스크", "부록"]
-    missing = [w for w in want_heads if not any(w in h for h in heads)]
-    results.append(not missing and len(doc.tables) >= 8)
-    print(f"{'OK  ' if not missing else 'FAIL'} 2027-신년도-사업계획서.docx: 제목 {len(heads)}개, 표 {len(doc.tables)}개, 빠진 제목 {missing}")
-    budget = None
-    for t in doc.tables:
-        cells = [c.text.strip() for r in t.rows for c in r.cells]
-        if "인건비" in cells and "합계" in cells:
-            budget = t
-            break
-    if budget:
-        rows = {r.cells[0].text.strip(): r.cells[1].text.strip() for r in budget.rows}
-        total = rows.get("합계")
-        ok = total == "240,000,000"
-        results.append(ok)
-        print(f"{'OK  ' if ok else 'FAIL'} 사업계획서 예산 합계 = {total} (기대 240,000,000)")
-    else:
-        results.append(False)
-        print("FAIL 사업계획서 예산 표를 찾지 못함")
-
-    print(f"\n점검 {len(results)}항목 · 통과 {sum(results)} · 실패 {len(results) - sum(results)}")
-    return 0 if all(results) else 1
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--png", action="store_true")
+    ap.add_argument("--only", nargs="*", help="서식 파일 이름만 골라 확인")
+    args = ap.parse_args()
+    os.makedirs(TMP, exist_ok=True)
+    bad = 0
+    for case in CASES:
+        if args.only and case["file"] not in args.only:
+            continue
+        src = os.path.join(OUT, case["file"] + ".xlsx")
+        work = os.path.join(TMP, case["file"] + ".xlsx")
+        shutil.copy(src, work)
+        wb = openpyxl.load_workbook(work)
+        ws = wb.active
+        head = header_row(ws, case["head"])
+        heads = {}
+        for c in range(1, ws.max_column + 1):
+            v = ws.cell(row=head, column=c).value
+            if v:
+                heads[str(v)] = c
+        first = head + 1
+        skip = case.get("skip", 0)          # 표 첫 줄이 '전월 이월' 이면 1
+        for i, row in enumerate(case.get("rows", [])):
+            for h, v in row.items():
+                ws.cell(row=first + skip + i, column=heads[h]).value = v
+        for label, v in (case.get("labels") or {}).items():
+            r, c = find_label(ws, label)
+            ws.cell(row=r, column=c + 1).value = v
+        for label, v in (case.get("right") or {}).items():
+            r, c = find_label(ws, label)
+            ws.cell(row=r, column=c + 1).value = v
+        for h, v in (case.get("prev") or {}).items():
+            ws.cell(row=first, column=heads[h]).value = v
+        wb.save(work)
+        vals = calc(work)
+        print(case["file"])
+        for label, expect in case["expect"].items():
+            if isinstance(expect, list):
+                got = [vals.get(f"{openpyxl.utils.get_column_letter(heads[label])}{first + skip + i}")
+                       for i in range(len(expect))]
+                ok = all(g not in (None, "") and abs(float(g) - float(e)) < 1
+                         for g, e in zip(got, expect))
+            else:
+                r, c = find_label(ws, label)
+                col = formula_cell(ws, r, c)
+                got = vals.get(f"{openpyxl.utils.get_column_letter(col)}{r}") if col else None
+                try:
+                    ok = abs(float(got) - float(expect)) < 1
+                except (TypeError, ValueError):
+                    ok = False
+            bad += 0 if ok else 1
+            print(f"   {'OK ' if ok else 'X  '} {label}: {got} (기대 {expect})")
+        errors = [f"{k}={v}" for k, v in vals.items() if isinstance(v, str) and v.startswith("#")]
+        if errors:
+            bad += 1
+            print("   X  수식 오류:", errors[:6])
+        if args.png:
+            wb2 = openpyxl.load_workbook(work)
+            ws2 = wb2.active
+            for row in ws2.iter_rows():
+                for c in row:
+                    if isinstance(c.value, str) and c.value.startswith("="):
+                        v = vals.get(c.coordinate)
+                        c.value = "" if v is None else (int(v) if isinstance(v, float) and v.is_integer() else v)
+            filled = os.path.join(TMP, case["file"] + "-값.xlsx")
+            wb2.save(filled)
+            os.system(f"python3 {os.path.join(ROOT, 'tools/preview_xlsx.py')} "
+                      f"{filled} {os.path.join(TMP, case['file'] + '-값.png')} >/dev/null 2>&1")
+    print(("모두 통과" if not bad else f"확인 필요 {bad}건"))
+    return 0 if not bad else 1
 
 
 if __name__ == "__main__":
