@@ -1,0 +1,119 @@
+[
+ {
+  "bylSeq": "18479307",
+  "lsiSeq": "288723",
+  "title": "[서식 75] 수급자격 인정(국민연금 가입기간 추가 산입)신청서",
+  "law": "고용보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 18.] [고용노동부령 제479호, 2026. 8. 19., 일부개정]",
+  "hwpFl": "169482645",
+  "pdfFl": "169482647",
+  "queries": [
+   "수급자격 신청서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%88%98%EA%B8%89%EC%9E%90%EA%B2%A9%20%EC%8B%A0%EC%B2%AD%EC%84%9C"
+ },
+ {
+  "bylSeq": "18479325",
+  "lsiSeq": "288723",
+  "title": "[서식 79] 수급자격증 기재사항 변경ㆍ정정 신고서, 실업인정일 변경 신청서",
+  "law": "고용보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 18.] [고용노동부령 제479호, 2026. 8. 19., 일부개정]",
+  "hwpFl": "169482709",
+  "pdfFl": "169482711",
+  "queries": [
+   "수급자격 신청서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%88%98%EA%B8%89%EC%9E%90%EA%B2%A9%20%EC%8B%A0%EC%B2%AD%EC%84%9C"
+ },
+ {
+  "bylSeq": "18479323",
+  "lsiSeq": "288723",
+  "title": "[서식 78] 수급자격증 재발급 신청서",
+  "law": "고용보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 18.] [고용노동부령 제479호, 2026. 8. 19., 일부개정]",
+  "hwpFl": "169482703",
+  "pdfFl": "169482705",
+  "queries": [
+   "수급자격 신청서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%88%98%EA%B8%89%EC%9E%90%EA%B2%A9%20%EC%8B%A0%EC%B2%AD%EC%84%9C"
+ },
+ {
+  "bylSeq": "18479309",
+  "lsiSeq": "288723",
+  "title": "[서식 75의2] 자영업자 수급자격 인정(국민연금 가입기간 추가 산입)신청서",
+  "law": "고용보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 18.] [고용노동부령 제479호, 2026. 8. 19., 일부개정]",
+  "hwpFl": "169482655",
+  "pdfFl": "169482657",
+  "queries": [
+   "수급자격 신청서"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%88%98%EA%B8%89%EC%9E%90%EA%B2%A9%20%EC%8B%A0%EC%B2%AD%EC%84%9C"
+ },
+ {
+  "bylSeq": "18479349",
+  "lsiSeq": "288723",
+  "title": "[서식 90] 미지급 실업급여 청구서",
+  "law": "고용보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 18.] [고용노동부령 제479호, 2026. 8. 19., 일부개정]",
+  "hwpFl": "169482793",
+  "pdfFl": "169482795",
+  "queries": [
+   "실업급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%8B%A4%EC%97%85%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18479305",
+  "lsiSeq": "288723",
+  "title": "[서식 74] 실업급여 (지급, 부지급) 결정 통지서",
+  "law": "고용보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 18.] [고용노동부령 제479호, 2026. 8. 19., 일부개정]",
+  "hwpFl": "169482639",
+  "pdfFl": "169482641",
+  "queries": [
+   "실업급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%8B%A4%EC%97%85%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18479357",
+  "lsiSeq": "288723",
+  "title": "[서식 94] 실업급여 과오급반환 결정 통지서",
+  "law": "고용보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 18.] [고용노동부령 제479호, 2026. 8. 19., 일부개정]",
+  "hwpFl": "169482817",
+  "pdfFl": "169482819",
+  "queries": [
+   "실업급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%8B%A4%EC%97%85%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18479355",
+  "lsiSeq": "288723",
+  "title": "[서식 93] 실업급여 지급제한, 반환명령 및 추가징수 결정 통지서",
+  "law": "고용보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 18.] [고용노동부령 제479호, 2026. 8. 19., 일부개정]",
+  "hwpFl": "169482811",
+  "pdfFl": "169482813",
+  "queries": [
+   "실업급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%8B%A4%EC%97%85%EA%B8%89%EC%97%AC"
+ },
+ {
+  "bylSeq": "18478909",
+  "lsiSeq": "288723",
+  "title": "[별표 2의4] 자영업자 실업급여 지급이 제한되는 보험료 체납 횟수",
+  "law": "고용보험법 시행규칙",
+  "lawMeta": "[시행 2026. 9. 18.] [고용노동부령 제479호, 2026. 8. 19., 일부개정]",
+  "hwpFl": "169481969",
+  "pdfFl": "169481971",
+  "queries": [
+   "실업급여"
+  ],
+  "searchUrl": "https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&query=%EC%8B%A4%EC%97%85%EA%B8%89%EC%97%AC"
+ }
+]

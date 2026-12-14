@@ -1,0 +1,609 @@
+[
+ {
+  "id": "adm-2674075",
+  "name": "퇴직연금사업자 등록 신청서",
+  "cat": "근로복지·산재",
+  "agency": "금융위원회",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「퇴직연금감독규정」 [별지 1]",
+  "kw": [
+   "퇴직연금사업자",
+   "등록",
+   "신청서",
+   "퇴직금",
+   "퇴사"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2674075&admRulSeq=2100000231486",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=134732789"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=134732775"
+   }
+  ],
+  "type": "adm",
+  "note": "은행·증권사 등이 퇴직연금을 취급하려고 금융위원회에 등록할 때 냅니다."
+ },
+ {
+  "id": "adm-2959189",
+  "name": "퇴직연금 취급실적 제출서식",
+  "cat": "근로복지·산재",
+  "agency": "고용노동부",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「퇴직연금제도 취급실적 제출주기와 제출서식에 관한 규정」 [서식 2]",
+  "kw": [
+   "퇴직연금",
+   "취급실적",
+   "제출서식",
+   "퇴직금",
+   "퇴사"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2959189&admRulSeq=2100000251042",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146416709"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146416639"
+   }
+  ],
+  "type": "adm",
+  "note": "퇴직연금사업자가 고용노동부장관에게 취급실적을 보고할 때 씁니다."
+ },
+ {
+  "id": "adm-2040575",
+  "name": "퇴직연금제도 모집인 등록신청서",
+  "cat": "근로복지·산재",
+  "agency": "고용노동부",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「퇴직연금제도 모집인의 등록 등에 관한 규정」 [별지 2]",
+  "kw": [
+   "퇴직연금제도",
+   "모집인",
+   "등록신청서",
+   "퇴직금",
+   "퇴사"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2040575&admRulSeq=2100000185374",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=55353231"
+   }
+  ],
+  "type": "adm",
+  "note": "퇴직연금 모집인으로 등록할 때 내는 서식입니다."
+ },
+ {
+  "id": "adm-3051251",
+  "name": "체불근로자 생계비 융자 신청서",
+  "cat": "근로복지·산재",
+  "agency": "고용노동부",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「임금등 체불 근로자 생계비 융자사업 고시」 [별지 1]",
+  "kw": [
+   "체불근로자",
+   "생계비",
+   "융자",
+   "신청서"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=3051251&admRulSeq=2100000262668",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155231969"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155231953"
+   }
+  ],
+  "type": "adm",
+  "note": "임금을 못 받은 근로자가 생활비를 무이자로 빌릴 때 신청합니다."
+ },
+ {
+  "id": "adm-3276737",
+  "name": "생활안정자금 융자신청서",
+  "cat": "근로복지·산재",
+  "agency": "근로복지공단",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「근로복지사업 운영규정」 [별지 1]",
+  "kw": [
+   "생활안정자금",
+   "융자신청서"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=3276737&admRulSeq=2100000283222",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167566561"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167566549"
+   }
+  ],
+  "type": "adm",
+  "note": "월급이 적은 근로자가 의료비·혼례비·전세자금 등을 빌릴 때 냅니다."
+ },
+ {
+  "id": "adm-3276739",
+  "name": "생계지원비 융자신청서",
+  "cat": "근로복지·산재",
+  "agency": "근로복지공단",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「근로복지사업 운영규정」 [별지 1의2]",
+  "kw": [
+   "생계지원비",
+   "융자신청서"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=3276739&admRulSeq=2100000283222",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167566571"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167566563"
+   }
+  ],
+  "type": "adm",
+  "note": "소득이 끊긴 근로자가 생계비를 빌릴 때 신청합니다."
+ },
+ {
+  "id": "adm-3276741",
+  "name": "생활안정자금 이차보전 융자 추천신청서",
+  "cat": "근로복지·산재",
+  "agency": "근로복지공단",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「근로복지사업 운영규정」 [별지 1의3]",
+  "kw": [
+   "생활안정자금",
+   "이차보전",
+   "융자",
+   "추천신청서"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=3276741&admRulSeq=2100000283222",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167566581"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167566573"
+   }
+  ],
+  "type": "adm",
+  "note": "회사가 직원의 생활안정자금 대출 이자를 지원하려고 추천할 때 냅니다."
+ },
+ {
+  "id": "adm-3323797",
+  "name": "산업재해예방시설자금 융자·보조금 신청서",
+  "cat": "근로복지·산재",
+  "agency": "한국산업안전보건공단",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「산업재해예방시설자금 융자금 지원사업 및 클린사업장 조성지원사업 운영규정」 [별지 1]",
+  "kw": [
+   "산업재해예방시설자금",
+   "융자",
+   "보조금",
+   "신청서"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=3323797&admRulSeq=2100000286788",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170461739"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170461695"
+   }
+  ],
+  "type": "adm",
+  "note": "안전시설을 새로 들이거나 바꿀 때 융자·보조금을 신청합니다."
+ },
+ {
+  "id": "adm-3323799",
+  "name": "산업재해예방설비 투자계획서",
+  "cat": "근로복지·산재",
+  "agency": "한국산업안전보건공단",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「산업재해예방시설자금 융자금 지원사업 및 클린사업장 조성지원사업 운영규정」 [별지 2]",
+  "kw": [
+   "산업재해예방설비",
+   "투자계획서"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=3323799&admRulSeq=2100000286788",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170461751"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170461741"
+   }
+  ],
+  "type": "adm",
+  "note": "안전시설자금을 신청할 때 함께 내는 투자계획서입니다."
+ },
+ {
+  "id": "adm-2970303",
+  "name": "장애인고용사업주 융자·지원신청서",
+  "cat": "근로복지·산재",
+  "agency": "한국장애인고용공단",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「사업주 및 장애인 등에 대한 융자ㆍ지원규정」 [별지 1]",
+  "kw": [
+   "장애인고용사업주",
+   "융자",
+   "지원신청서"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2970303&admRulSeq=2100000252270",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=148169009"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=148169003"
+   }
+  ],
+  "type": "adm",
+  "note": "장애인을 고용한 사업주가 시설·장비 자금을 융자받을 때 신청합니다."
+ },
+ {
+  "id": "adm-2970323",
+  "name": "자영업창업자금 융자·영업장소전대 지원신청서",
+  "cat": "근로복지·산재",
+  "agency": "한국장애인고용공단",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「사업주 및 장애인 등에 대한 융자ㆍ지원규정」 [별지 10]",
+  "kw": [
+   "자영업창업자금",
+   "융자",
+   "영업장소전대",
+   "지원신청서"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2970323&admRulSeq=2100000252270",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=148169089"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=148169079"
+   }
+  ],
+  "type": "adm",
+  "note": "장애인이 자영업을 시작할 때 창업자금을 빌리거나 영업장소를 제공받을 때 냅니다."
+ },
+ {
+  "id": "adm-3198825",
+  "name": "공동근로복지기금 지원신청서",
+  "cat": "근로복지·산재",
+  "agency": "고용노동부",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「공동근로복지기금 지원사업 운영규정」 [별지 1]",
+  "kw": [
+   "공동근로복지기금",
+   "지원신청서"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=3198825&admRulSeq=2100000276904",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163058051"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163058045"
+   }
+  ],
+  "type": "adm",
+  "note": "여러 사업장이 함께 근로복지기금을 만들어 지원받을 때 신청합니다."
+ },
+ {
+  "id": "adm-2381081",
+  "name": "근로자 건강증진활동 지원신청서",
+  "cat": "근로복지·산재",
+  "agency": "한국산업안전보건공단",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「근로자 건강증진활동 지침」 [별지]",
+  "kw": [
+   "근로자",
+   "건강증진활동",
+   "지원신청서"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2381081&admRulSeq=2100000210460",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=114754619"
+   }
+  ],
+  "type": "adm",
+  "note": "회사가 직원 건강관리 프로그램을 운영하며 지원을 신청할 때 씁니다."
+ },
+ {
+  "id": "adm-2922017",
+  "name": "소상공인 고용·산재보험료 지원신청서",
+  "cat": "근로복지·산재",
+  "agency": "근로복지공단",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「소상공인 고용보험료 및 산업재해보상보험료 지원에 관한 고시」 [별지 1]",
+  "kw": [
+   "소상공인",
+   "고용",
+   "산재보험료",
+   "지원신청서"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2922017&admRulSeq=2100000249978",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145925079"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145925075"
+   }
+  ],
+  "type": "adm",
+  "note": "소상공인이 고용·산재보험료를 지원받을 때 신청합니다."
+ },
+ {
+  "id": "adm-2922019",
+  "name": "소상공인 고용보험료 지원신청서",
+  "cat": "근로복지·산재",
+  "agency": "근로복지공단",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「소상공인 고용보험료 및 산업재해보상보험료 지원에 관한 고시」 [별지 2]",
+  "kw": [
+   "소상공인",
+   "고용보험료",
+   "지원신청서",
+   "실업급여"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2922019&admRulSeq=2100000249978",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145925085"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145925081"
+   }
+  ],
+  "type": "adm",
+  "note": "소상공인이 고용보험료 지원을 새로 신청할 때 씁니다."
+ },
+ {
+  "id": "adm-3120837",
+  "name": "가사근로자 고용·국민연금 보험료 지원신청서",
+  "cat": "근로복지·산재",
+  "agency": "근로복지공단",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「가사근로자 사회보험료 지원에 관한 고시」 [별지 1]",
+  "kw": [
+   "가사근로자",
+   "고용",
+   "국민연금",
+   "보험료",
+   "지원신청서"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=3120837&admRulSeq=2100000271296",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160584867"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160584861"
+   }
+  ],
+  "type": "adm",
+  "note": "가사근로자를 둔 가정이 사회보험료 지원을 신청할 때 냅니다."
+ },
+ {
+  "id": "adm-3292463",
+  "name": "고용촉진장려금 지급 신청서",
+  "cat": "근로복지·산재",
+  "agency": "고용노동부",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「고용창출장려금ㆍ고용안정장려금의 신청 및 지급에 관한 규정」 [별지 17]",
+  "kw": [
+   "고용촉진장려금",
+   "지급",
+   "신청서"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=3292463&admRulSeq=2100000281720",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168598507"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168598501"
+   }
+  ],
+  "type": "adm",
+  "note": "취업이 어려운 사람을 채용한 사업주가 장려금을 신청합니다."
+ },
+ {
+  "id": "adm-3292483",
+  "name": "출산육아기 고용안정장려금 신청서 (육아휴직·근로시간 단축)",
+  "cat": "근로복지·산재",
+  "agency": "고용노동부",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「고용창출장려금ㆍ고용안정장려금의 신청 및 지급에 관한 규정」 [별지 25]",
+  "kw": [
+   "출산육아기",
+   "고용안정장려금",
+   "신청서",
+   "육아휴직",
+   "근로시간",
+   "단축",
+   "육아휴직급여"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=3292483&admRulSeq=2100000281720",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168598589"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168598583"
+   }
+  ],
+  "type": "adm",
+  "note": "육아휴직이나 육아기 근로시간 단축을 준 사업주가 지원금을 신청합니다."
+ },
+ {
+  "id": "adm-3292485",
+  "name": "출산육아기 고용안정장려금 신청서 (대체인력지원금)",
+  "cat": "근로복지·산재",
+  "agency": "고용노동부",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「고용창출장려금ㆍ고용안정장려금의 신청 및 지급에 관한 규정」 [별지 26]",
+  "kw": [
+   "출산육아기",
+   "고용안정장려금",
+   "신청서",
+   "대체인력지원금"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=3292485&admRulSeq=2100000281720",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168598597"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168598591"
+   }
+  ],
+  "type": "adm",
+  "note": "출산·육아휴직 대체인력을 채용했을 때 지원금을 신청합니다."
+ },
+ {
+  "id": "adm-3292487",
+  "name": "출산육아기 고용안정장려금 신청서 (업무분담 지원금)",
+  "cat": "근로복지·산재",
+  "agency": "고용노동부",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「고용창출장려금ㆍ고용안정장려금의 신청 및 지급에 관한 규정」 [별지 26의2]",
+  "kw": [
+   "출산육아기",
+   "고용안정장려금",
+   "신청서",
+   "업무분담",
+   "지원금"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=3292487&admRulSeq=2100000281720",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168598607"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168598599"
+   }
+  ],
+  "type": "adm",
+  "note": "출산·육아휴직자의 업무를 나눠 맡은 사업주가 지원금을 신청합니다."
+ },
+ {
+  "id": "adm-3292473",
+  "name": "워라밸일자리 장려금 신청서 (소정근로시간 단축제)",
+  "cat": "근로복지·산재",
+  "agency": "고용노동부",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「고용창출장려금ㆍ고용안정장려금의 신청 및 지급에 관한 규정」 [별지 22]",
+  "kw": [
+   "워라밸일자리",
+   "장려금",
+   "신청서",
+   "소정근로시간",
+   "단축제"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=3292473&admRulSeq=2100000281720",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168598551"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168598545"
+   }
+  ],
+  "type": "adm",
+  "note": "근로시간을 줄여 일·생활 균형을 돕는 사업주가 장려금을 신청합니다."
+ },
+ {
+  "id": "adm-3292479",
+  "name": "일·가정양립 환경개선 지원금 신청서 (유연근무)",
+  "cat": "근로복지·산재",
+  "agency": "고용노동부",
+  "source": "법제처 국가법령정보센터 행정규칙 별지서식",
+  "basis": "「고용창출장려금ㆍ고용안정장려금의 신청 및 지급에 관한 규정」 [별지 24]",
+  "kw": [
+   "가정양립",
+   "환경개선",
+   "지원금",
+   "신청서",
+   "유연근무"
+  ],
+  "page": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=3292479&admRulSeq=2100000281720",
+  "pageLabel": "별지서식 원문·내려받기",
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168598573"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168598567"
+   }
+  ],
+  "type": "adm",
+  "note": "시차출퇴근·재택근무 등 유연근무를 도입한 사업주가 지원금을 신청합니다."
+ }
+]

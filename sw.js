@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v6'; // v6: 민간·회사 162종(2차 100종) + 병원·진료 84종
+const CACHE = 'seosikwang-v7'; // v7: 근로복지·산재 64종(총 952종)
 const SHELL = ['./', './index.html', './app.js', './forms.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
