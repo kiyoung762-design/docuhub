@@ -1,6 +1,6 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v40'; // v40: 관공서별 탭 · 첫 화면 버튼 정리 (v39: 서비스부 39종 + 실생활 23종)
-const SHELL = ['./', './index.html', './app.js', './guides.js', './dept.js', './agency.js', './agency-ui.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
+const CACHE = 'seosikwang-v41'; // v41: 바로 다시 만들기(remake.js) — 고르는 창 없이 새 문서 초안
+const SHELL = ['./', './index.html', './app.js', './guides.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

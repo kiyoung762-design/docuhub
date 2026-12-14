@@ -720,6 +720,15 @@
 
   function requestBtn(f, kind) {
     var excel = kind === 'excel';
+    // 자유·민간 양식은 창을 띄우지 않고 [바로 다시 만들기] — 누르면 새 문서 초안이 바로 나온다.
+    // (프리미엄 자동계산 양식은 계산 구조가 달라 기존 요청 흐름을 그대로 둔다)
+    if (!excel && window.REMAKE && f.type !== 'premium') {
+      return '<button type="button" data-remake="' + escapeHtml(f.id) + '"' +
+        ' style="background:#f2edff;border-color:#cfc1ff;color:#4b31b8"' +
+        ' class="w-full inline-flex items-center justify-center gap-1.5 px-2.5 py-2 rounded-xl border-2 text-[11px] font-extrabold transition hover:brightness-[.98] active:scale-[.99]"' +
+        ' title="고르는 창 없이 바로 새 문서를 만들어 드립니다">' +
+        '<i class="fa-solid fa-wand-magic-sparkles text-[10px]"></i>바로 다시 만들기</button>';
+    }
     var label = excel ? '엑셀판 요청' : '이 양식 다시 만들기 요청';
     var icon = excel ? 'fa-file-excel' : 'fa-pen-to-square';
     var style = excel
