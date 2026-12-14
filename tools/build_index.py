@@ -351,7 +351,7 @@ def _unwrap_groups(text):
             if inner.count(",") + inner.count("·") + inner.count("ㆍ") >= 2:
                 piece = " "
             else:
-                piece = inner
+                piece = " " + inner + " " if inner else " "
             if stack:
                 stack[-1][1].append(piece)
             else:
@@ -473,13 +473,22 @@ def entry_from_court(row, cat, name_override, note):
 def region_of(ordin):
     """조례명에서 지자체 이름만 뽑습니다 (부산광역시연제구… → 부산광역시 연제구)."""
     text = clean_title(ordin)
-    m = re.match(r"^([가-힣]+?(?:특별시|광역시|특별자치시|특별자치도|도))\s*([가-힣]+?[시군구])?", text)
-    if not m:
-        return "지방자치단체"
-    region = m.group(1)
-    if m.group(2) and not re.match(r"^(조례|규칙|관리|운영|설치|지원)", m.group(2)):
-        region += " " + m.group(2)
-    return region
+    m = re.match(r"^([가-힣]*?(?:특별시|광역시|특별자치시|특별자치도|도))", text)
+    if m:
+        region = m.group(1)
+        rest = text[m.end():].strip()
+        m2 = re.match(r"^([가-힣]{1,4}(?:시|군|구))", rest)
+        if (m2 and m2.group(1) not in ("도시", "시장", "시설", "시민")
+                and not re.match(r"^(조례|규칙|관리|운영|설치|지원)", m2.group(1))):
+            region += " " + m2.group(1)
+        return region
+    m = re.match(r"^([가-힣]{1,4}(?:시|군|구))", text)
+    if m:
+        after = text[m.end():m.end() + 1]
+        if m.group(1).endswith("시") and after in ("장", "설"):
+            return "지방자치단체"
+        return m.group(1)
+    return "지방자치단체"
 
 
 def entry_from_ordin(row, cat, name, note):
