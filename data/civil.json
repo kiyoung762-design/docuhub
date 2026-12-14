@@ -16603,5 +16603,846 @@
   "type": "civil",
   "xlsxTier": null,
   "dept": "품질관리부"
+ },
+ {
+  "id": "rd-proposal",
+  "name": "연구개발 과제 제안서",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "기술의 이전 및 사업화 촉진에 관한 법률(참고)",
+  "kw": [
+   "과제제안",
+   "R&D",
+   "연구개발",
+   "제안서"
+  ],
+  "note": "연구개발 과제 제안서.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/gaebal/rd-proposal.docx",
+    "size": 39119,
+    "filename": "rd-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-plan",
+  "name": "과제 계획서(목표·일정·인원)",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "국가연구개발혁신법(국책과제 시)",
+  "kw": [
+   "과제계획",
+   "R&D",
+   "일정",
+   "인원",
+   "개발"
+  ],
+  "note": "과제 계획서. 단계·일정·인원·예산.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-plan.xlsx",
+    "size": 9510,
+    "filename": "rd-plan.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-notebook",
+  "name": "연구노트",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "특허법 제42조 — 발명의 설명",
+  "kw": [
+   "연구노트",
+   "실험노트",
+   "특허",
+   "기록",
+   "개발"
+  ],
+  "note": "연구노트. 연번·날짜·서명(특허 분쟁 증거).",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-notebook.xlsx",
+    "size": 9237,
+    "filename": "rd-notebook.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-prototype-request",
+  "name": "시제품 제작 의뢰서",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "민법 제105조",
+  "kw": [
+   "시제품",
+   "제작의뢰",
+   "개발",
+   "양산"
+  ],
+  "note": "시제품 제작 의뢰서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-prototype-request.xlsx",
+    "size": 9320,
+    "filename": "rd-prototype-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-test-request",
+  "name": "연구 시험 의뢰서",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "KS 규격(해당 시)",
+  "kw": [
+   "시험의뢰",
+   "시험",
+   "개발",
+   "검증"
+  ],
+  "note": "시험 의뢰서. 항목·조건·판정 기준.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-test-request.xlsx",
+    "size": 9399,
+    "filename": "rd-test-request.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-test-report",
+  "name": "시험 성적서(개발)",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO/IEC 17025",
+  "kw": [
+   "시험성적서",
+   "시험",
+   "개발",
+   "검증"
+  ],
+  "note": "시험 성적서(개발). 결과·판정·고찰.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-test-report.xlsx",
+    "size": 9762,
+    "filename": "rd-test-report.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-ecr",
+  "name": "설계 변경 요청서(ECR)",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.3.6 — 설계·개발 변경",
+  "kw": [
+   "ECR",
+   "설계변경",
+   "변경요청",
+   "개발"
+  ],
+  "note": "설계 변경 요청서(ECR). 영향 검토 포함.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-ecr.xlsx",
+    "size": 9405,
+    "filename": "rd-ecr.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-ecn",
+  "name": "설계 변경 통보서(ECN)",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.3.6",
+  "kw": [
+   "ECN",
+   "변경통보",
+   "설계변경",
+   "개발"
+  ],
+  "note": "설계 변경 통보서(ECN). 적용 시점·부서 확인.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-ecn.xlsx",
+    "size": 9375,
+    "filename": "rd-ecn.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-gate",
+  "name": "개발 단계 게이트 리뷰 체크리스트",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.3 — 설계·개발",
+  "kw": [
+   "게이트",
+   "리뷰",
+   "개발단계",
+   "검토"
+  ],
+  "note": "개발 단계 게이트 리뷰 체크리스트.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-gate.xlsx",
+    "size": 10058,
+    "filename": "rd-gate.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-review",
+  "name": "기술 검토 회의록",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.3.4",
+  "kw": [
+   "기술검토",
+   "회의록",
+   "개발",
+   "설계"
+  ],
+  "note": "기술 검토 회의록.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/gaebal/rd-review.docx",
+    "size": 39294,
+    "filename": "rd-review.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-invention",
+  "name": "직무발명 신고서(사내)",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "발명진흥법 제2조 — 직무발명",
+  "kw": [
+   "직무발명",
+   "발명신고",
+   "특허",
+   "개발"
+  ],
+  "note": "직무발명 신고서. 특허 출원 전 필수.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-invention.xlsx",
+    "size": 9162,
+    "filename": "rd-invention.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-evaluation",
+  "name": "시제품 평가표",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.3.5 — 설계 검증",
+  "kw": [
+   "시제품",
+   "평가",
+   "양산",
+   "개발"
+  ],
+  "note": "시제품 평가표. 성능·신뢰성·생산성.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-evaluation.xlsx",
+    "size": 9824,
+    "filename": "rd-evaluation.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-transfer",
+  "name": "양산 이관 체크리스트",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.3.6 — 설계·개발 출력",
+  "kw": [
+   "양산이관",
+   "이관",
+   "개발",
+   "생산"
+  ],
+  "note": "양산 이관 체크리스트.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-transfer.xlsx",
+    "size": 10357,
+    "filename": "rd-transfer.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-budget",
+  "name": "개발비 집행 내역표",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법인세법 제10조 — 연구·인력개발비 세액공제",
+  "kw": [
+   "개발비",
+   "집행",
+   "세액공제",
+   "연구비",
+   "개발"
+  ],
+  "note": "개발비 집행 내역표. 세액공제 증빙.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-budget.xlsx",
+    "size": 9844,
+    "filename": "rd-budget.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-national",
+  "name": "국책과제 연구비 정산서",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "국가연구개발혁신법 제13조 — 연구비 사용",
+  "kw": [
+   "국책과제",
+   "연구비",
+   "정산",
+   "개발"
+  ],
+  "note": "국책과제 연구비 정산서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-national.xlsx",
+    "size": 9921,
+    "filename": "rd-national.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-roadmap",
+  "name": "기술 로드맵",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 기술기획",
+  "kw": [
+   "로드맵",
+   "기술",
+   "개발",
+   "전략"
+  ],
+  "note": "기술 로드맵.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-roadmap.xlsx",
+    "size": 9709,
+    "filename": "rd-roadmap.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-trend",
+  "name": "기술 동향 조사표",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "특허법 — 선행기술 조사",
+  "kw": [
+   "기술동향",
+   "조사",
+   "선행기술",
+   "개발"
+  ],
+  "note": "기술 동향 조사표.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-trend.xlsx",
+    "size": 9567,
+    "filename": "rd-trend.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-patent-search",
+  "name": "선행기술 조사 보고서",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "특허법 제29조 — 신규성·진보성",
+  "kw": [
+   "선행기술",
+   "특허조사",
+   "신규성",
+   "개발"
+  ],
+  "note": "선행기술 조사 보고서.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/gaebal/rd-patent-search.docx",
+    "size": 39387,
+    "filename": "rd-patent-search.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-ip-ledger",
+  "name": "지식재산 관리대장",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "특허법 — 연차료",
+  "kw": [
+   "지식재산",
+   "특허",
+   "상표",
+   "관리",
+   "개발"
+  ],
+  "note": "지식재산 관리대장. 연차료 관리.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-ip-ledger.xlsx",
+    "size": 10308,
+    "filename": "rd-ip-ledger.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-design-input",
+  "name": "설계 입력 검토서",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.3.3 — 설계·개발 입력",
+  "kw": [
+   "설계입력",
+   "요구사항",
+   "설계",
+   "개발"
+  ],
+  "note": "설계 입력 검토서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-design-input.xlsx",
+    "size": 9619,
+    "filename": "rd-design-input.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-design-output",
+  "name": "설계 출력물 목록",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.3.5 — 설계·개발 출력",
+  "kw": [
+   "설계출력",
+   "도면",
+   "BOM",
+   "개발"
+  ],
+  "note": "설계 출력물 목록.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-design-output.xlsx",
+    "size": 9928,
+    "filename": "rd-design-output.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-verification",
+  "name": "설계 검증 기록서",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.3.5",
+  "kw": [
+   "설계검증",
+   "검증",
+   "개발",
+   "시험"
+  ],
+  "note": "설계 검증 기록서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-verification.xlsx",
+    "size": 9697,
+    "filename": "rd-verification.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-validation",
+  "name": "설계 확인(Validation) 기록서",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 8.3.5",
+  "kw": [
+   "설계확인",
+   "validation",
+   "개발",
+   "검증"
+  ],
+  "note": "설계 확인(Validation) 기록서.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-validation.xlsx",
+    "size": 9720,
+    "filename": "rd-validation.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-risk",
+  "name": "설계 위험 분석표(FMEA)",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "ISO 9001 6.1 — 리스크",
+  "kw": [
+   "FMEA",
+   "위험",
+   "설계",
+   "개발"
+  ],
+  "note": "설계 FMEA. RPN 자동 계산.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-risk.xlsx",
+    "size": 10363,
+    "filename": "rd-risk.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-issue",
+  "name": "개발 이슈 관리대장",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 프로젝트 관리",
+  "kw": [
+   "이슈",
+   "개발",
+   "관리",
+   "프로젝트"
+  ],
+  "note": "개발 이슈 관리대장.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-issue.xlsx",
+    "size": 10125,
+    "filename": "rd-issue.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-weekly",
+  "name": "개발 주간 보고서",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 프로젝트 관리",
+  "kw": [
+   "주간보고",
+   "개발",
+   "보고",
+   "R&D"
+  ],
+  "note": "개발 주간 보고서.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/gaebal/rd-weekly.docx",
+    "size": 39252,
+    "filename": "rd-weekly.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-monthly",
+  "name": "개발 월간 보고서",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 — 프로젝트 관리",
+  "kw": [
+   "월간보고",
+   "개발",
+   "R&D",
+   "보고"
+  ],
+  "note": "개발 월간 보고서.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/gaebal/rd-monthly.docx",
+    "size": 39082,
+    "filename": "rd-monthly.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-academia",
+  "name": "산학협력 협약 검토서",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "산업교육진흥 및 산학연협력촉진에 관한 법률",
+  "kw": [
+   "산학",
+   "공동연구",
+   "협약",
+   "개발"
+  ],
+  "note": "산학협력 협약 검토서.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/gaebal/rd-academia.docx",
+    "size": 39175,
+    "filename": "rd-academia.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-nda",
+  "name": "연구 협력 비밀유지계약서(NDA)",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "부정경쟁방지 및 영업비밀보호에 관한 법률 제2조",
+  "kw": [
+   "NDA",
+   "비밀유지",
+   "연구협력",
+   "개발"
+  ],
+  "note": "연구 협력 NDA.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/gaebal/rd-nda.docx",
+    "size": 39207,
+    "filename": "rd-nda.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-equipment",
+  "name": "연구장비 관리대장",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법인세법 — 감가상각",
+  "kw": [
+   "연구장비",
+   "장비",
+   "관리",
+   "개발"
+  ],
+  "note": "연구장비 관리대장.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-equipment.xlsx",
+    "size": 10103,
+    "filename": "rd-equipment.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
+ },
+ {
+  "id": "rd-material",
+  "name": "연구재료 관리대장",
+  "cat": "회사·개발",
+  "agency": "서식왕 개발부",
+  "source": "서식왕 (직접 제작)",
+  "basis": "화학물질관리법 — MSDS",
+  "kw": [
+   "연구재료",
+   "시약",
+   "관리",
+   "개발"
+  ],
+  "note": "연구재료·시약 관리대장.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/gaebal/rd-material.xlsx",
+    "size": 10342,
+    "filename": "rd-material.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "개발부"
  }
 ]
