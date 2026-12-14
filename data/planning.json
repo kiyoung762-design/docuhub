@@ -1,0 +1,1337 @@
+[
+ {
+  "id": "plan-business-plan",
+  "name": "사업 기획서",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "사업기획",
+   "기획서",
+   "사업계획",
+   "신사업",
+   "기획안",
+   "businessplan"
+  ],
+  "note": "새 사업·서비스의 계획을 한 권으로 정리하는 표준 기획서. 시장·경쟁·수익모델·일정·조직·리스크를 담습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/business-plan.docx",
+    "size": 40397,
+    "filename": "business-plan.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-feasibility",
+  "name": "신규사업 타당성 검토서",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "타당성",
+   "사업성",
+   "검토서",
+   "신규사업",
+   "투자판단",
+   "feasibility"
+  ],
+  "note": "새 사업을 시작해도 되는지 시장성·기술성·재무성·조직 역량을 나눠 검토하는 문서입니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/feasibility.docx",
+    "size": 39668,
+    "filename": "feasibility.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-project-proposal",
+  "name": "프로젝트 제안서",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "프로젝트",
+   "제안서",
+   "기획제안",
+   "프로젝트제안",
+   "과제제안"
+  ],
+  "note": "부서·외부 파트너에게 프로젝트를 제안할 때 쓰는 문서. 목표·범위·일정·자원·기대효과를 정리합니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/project-proposal.docx",
+    "size": 39525,
+    "filename": "project-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-rfp-analysis",
+  "name": "RFP 분석표",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "RFP",
+   "제안요청서",
+   "요구사항",
+   "입찰",
+   "제안",
+   "분석표"
+  ],
+  "note": "제안요청서(RFP)의 요구사항을 항목별로 분해해 대응 가능 여부·담당·일정을 정리합니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/rfp-analysis.xlsx",
+    "size": 7852,
+    "filename": "rfp-analysis.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-milestone",
+  "name": "마일스톤 관리표",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "마일스톤",
+   "일정관리",
+   "프로젝트일정",
+   "단계",
+   "지연",
+   "milestone"
+  ],
+  "note": "프로젝트 주요 마일스톤의 계획·실제 일정과 산출물, 승인 여부를 관리합니다. 지연일수가 자동 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/milestone.xlsx",
+    "size": 7837,
+    "filename": "milestone.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-exec-brief",
+  "name": "경영진 보고 프레젠테이션 개요서",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "경영진보고",
+   "프레젠테이션",
+   "발표자료",
+   "보고개요",
+   "임원보고"
+  ],
+  "note": "경영진 보고용 슬라이드의 뼈대를 잡는 개요서. 장표별 메시지와 근거를 미리 정해 두면 발표가 흔들리지 않습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/exec-brief.docx",
+    "size": 39502,
+    "filename": "exec-brief.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-benchmarking",
+  "name": "벤치마킹 보고서",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "벤치마킹",
+   "비교분석",
+   "모범사례",
+   "경쟁사",
+   "개선"
+  ],
+  "note": "잘하는 회사·제품을 골라 무엇이 다른지 비교하고 우리에게 옮길 것을 정리하는 보고서입니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/benchmarking.docx",
+    "size": 39401,
+    "filename": "benchmarking.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-idea-screening",
+  "name": "기획 아이디어 스크리닝 표",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "아이디어",
+   "스크리닝",
+   "평가표",
+   "우선순위",
+   "기획",
+   "선별"
+  ],
+  "note": "여러 기획 아이디어를 같은 기준으로 점수화해 우선순위를 정합니다. 가중 총점이 자동 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/idea-screening.xlsx",
+    "size": 8084,
+    "filename": "idea-screening.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-business-checklist",
+  "name": "사업성 검토 체크리스트",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "사업성",
+   "체크리스트",
+   "검토항목",
+   "리스크",
+   "사전점검"
+  ],
+  "note": "사업을 시작하기 전에 시장·재무·법무·운영 측면에서 빠진 것이 없는지 확인하는 체크리스트입니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/business-checklist.docx",
+    "size": 39701,
+    "filename": "business-checklist.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-market-sizing",
+  "name": "시장 규모(TAM·SAM·SOM) 추정표",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "TAM",
+   "SAM",
+   "SOM",
+   "시장규모",
+   "시장추정",
+   "규모산정"
+  ],
+  "note": "전체 시장·유효 시장·획득 가능 시장을 단계별로 추정합니다. 각 단계의 근거와 비율을 함께 적습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/market-sizing.xlsx",
+    "size": 6654,
+    "filename": "market-sizing.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-revenue-model",
+  "name": "수익 모델 설계표",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "수익모델",
+   "비즈니스모델",
+   "매출구조",
+   "객단가",
+   "구독",
+   "revenue"
+  ],
+  "note": "누구에게 무엇을 얼마에, 얼마나 자주 파는지 정리해 매출 구조를 설계합니다. 월·연 매출이 자동 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/revenue-model.xlsx",
+    "size": 7472,
+    "filename": "revenue-model.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-wbs",
+  "name": "프로젝트 WBS",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "WBS",
+   "작업분해",
+   "일정표",
+   "프로젝트관리",
+   "진척",
+   "간트"
+  ],
+  "note": "프로젝트 작업을 단계·세부 작업으로 나눠 일정·담당·진척을 관리합니다. 가중 진행률이 자동 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/wbs.xlsx",
+    "size": 8275,
+    "filename": "wbs.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-risk-register",
+  "name": "리스크 관리대장",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "리스크",
+   "위험관리",
+   "대장",
+   "대응계획",
+   "등급",
+   "risk"
+  ],
+  "note": "프로젝트·사업의 리스크를 등록하고 가능성·영향·대응·담당을 관리합니다. 리스크 등급이 자동 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/risk-register.xlsx",
+    "size": 8126,
+    "filename": "risk-register.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-stakeholder-map",
+  "name": "이해관계자 분석표",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "이해관계자",
+   "스테이크홀더",
+   "관계자",
+   "설득",
+   "협의",
+   "stakeholder"
+  ],
+  "note": "프로젝트에 영향을 주고받는 사람·조직을 정리합니다. 영향력·관심도에 따라 대응 전략이 달라집니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/stakeholder-map.xlsx",
+    "size": 7730,
+    "filename": "stakeholder-map.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-decision-log",
+  "name": "회의 안건·결정사항 관리표",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "회의",
+   "안건",
+   "결정사항",
+   "액션아이템",
+   "회의록",
+   "decision"
+  ],
+  "note": "회의 안건별 논의와 결정, 후속 조치를 기록합니다. 결정이 실행으로 이어졌는지 추적할 수 있습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/decision-log.xlsx",
+    "size": 7552,
+    "filename": "decision-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-strategy-tasks",
+  "name": "전략 과제 관리표",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "전략과제",
+   "과제관리",
+   "중장기",
+   "로드맵",
+   "성과",
+   "initiative"
+  ],
+  "note": "중장기 전략 과제의 목표·일정·진척·성과지표를 관리합니다. 진척률과 지연 여부가 자동 계산됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/strategy-tasks.xlsx",
+    "size": 7757,
+    "filename": "strategy-tasks.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-roadmap",
+  "name": "중장기 로드맵 표",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "로드맵",
+   "중장기",
+   "연간계획",
+   "분기",
+   "전략",
+   "roadmap"
+  ],
+  "note": "3~5년 로드맵을 연도·분기별로 정리합니다. 과제별 목표 시점과 선행 조건을 함께 적습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/roadmap.xlsx",
+    "size": 6726,
+    "filename": "roadmap.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-budget-request",
+  "name": "예산 편성 요청서",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "예산",
+   "예산요청",
+   "편성",
+   "비용",
+   "투자",
+   "budget"
+  ],
+  "note": "기획 과제에 필요한 예산을 요청할 때 쓰는 문서. 항목별 산출 근거와 우선순위를 함께 냅니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/budget-request.docx",
+    "size": 39346,
+    "filename": "budget-request.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-investment-review",
+  "name": "투자 검토 요약서",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "투자",
+   "투자검토",
+   "회수기간",
+   "IRR",
+   "NPV",
+   "의사결정"
+  ],
+  "note": "투자 건을 한 장으로 요약해 의사결정권자에게 올리는 문서. 투자액·회수기간·민감도를 담습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/investment-review.docx",
+    "size": 39478,
+    "filename": "investment-review.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-pilot-plan",
+  "name": "파일럿 테스트 계획서",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "파일럿",
+   "테스트",
+   "시범운영",
+   "검증",
+   "PoC",
+   "실험"
+  ],
+  "note": "본격 도입 전에 소규모로 시험할 때 쓰는 계획서. 검증 항목과 성공 기준을 미리 정합니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/pilot-plan.docx",
+    "size": 39561,
+    "filename": "pilot-plan.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-kpi-definition",
+  "name": "성과 지표(KPI) 정의서",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "KPI",
+   "지표정의",
+   "성과지표",
+   "측정",
+   "계산식",
+   "definition"
+  ],
+  "note": "KPI를 말이 아니라 정의로 고정합니다. 계산식·출처·주기·담당을 함께 적어 지표 해석 차이를 없앱니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/kpi-definition.xlsx",
+    "size": 6915,
+    "filename": "kpi-definition.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-exit-review",
+  "name": "사업 중단·철수 검토서",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "철수",
+   "중단",
+   "사업정리",
+   "손실",
+   "exit",
+   "구조조정"
+  ],
+  "note": "더 이상 이어 가기 어려운 사업을 정리할 때 쓰는 검토서. 철수 이유·비용·고객·직원 처리를 정합니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/exit-review.docx",
+    "size": 39528,
+    "filename": "exit-review.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-partnership-review",
+  "name": "제휴(MOU) 검토서",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "제휴",
+   "MOU",
+   "협약",
+   "파트너십",
+   "검토서",
+   "협력"
+  ],
+  "note": "다른 회사와 제휴·MOU를 맺기 전에 목적·역할·이익·리스크를 검토하는 문서입니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/partnership-review.docx",
+    "size": 39277,
+    "filename": "partnership-review.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-planning-report-template",
+  "name": "기획 보고서 표준 서식",
+  "cat": "회사·기획비서",
+  "subcat": "기획",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "기획보고서",
+   "표준서식",
+   "보고서양식",
+   "문서구조",
+   "템플릿"
+  ],
+  "note": "기획 보고서를 쓸 때마다 같은 구조로 쓰기 위한 표준 서식. 표지·요약·본문·부록 순서를 맞춥니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/planning-report-template.docx",
+    "size": 39359,
+    "filename": "planning-report-template.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-exec-weekly-schedule",
+  "name": "임원 주간 일정표",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "임원일정",
+   "주간일정",
+   "일정표",
+   "수행",
+   "동선",
+   "schedule"
+  ],
+  "note": "임원의 한 주 일정을 시간대별로 관리합니다. 요일별 일정과 이동 동선, 준비물을 함께 적습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/exec-weekly-schedule.xlsx",
+    "size": 6953,
+    "filename": "exec-weekly-schedule.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-exec-daily-card",
+  "name": "임원 일일 일정 카드",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "일일일정",
+   "일정카드",
+   "아침보고",
+   "수행",
+   "데일리"
+  ],
+  "note": "아침에 임원 책상에 올리는 하루 일정 카드. 시간·장소·상대·목적·준비물을 한 장에 담습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/exec-daily-card.docx",
+    "size": 39391,
+    "filename": "exec-daily-card.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-meeting-room",
+  "name": "회의실 운영표",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "회의실",
+   "예약",
+   "회의실운영",
+   "시설",
+   "장비",
+   "meeting"
+  ],
+  "note": "회의실 사용 현황과 준비 상태를 관리합니다. 예약 겹침과 장비 미비로 회의가 늦는 일을 줄입니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/meeting-room.xlsx",
+    "size": 7566,
+    "filename": "meeting-room.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-meeting-prep",
+  "name": "회의 준비 체크리스트",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "회의준비",
+   "체크리스트",
+   "미팅준비",
+   "회의",
+   "준비물"
+  ],
+  "note": "회의 전날과 당일 준비 사항을 빠짐없이 확인하는 체크리스트. 자료·장비·좌석·다과까지 담았습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/meeting-prep.docx",
+    "size": 39393,
+    "filename": "meeting-prep.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-protocol-checklist",
+  "name": "의전 체크리스트",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "의전",
+   "방문객",
+   "수행",
+   "좌석",
+   "차량",
+   "protocol"
+  ],
+  "note": "외부 인사가 회사를 방문할 때 직급별로 좌석·차량·수행·안내를 정하는 의전 체크리스트입니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/protocol-checklist.docx",
+    "size": 39630,
+    "filename": "protocol-checklist.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-vip-manual",
+  "name": "VIP 응대 매뉴얼표",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "VIP",
+   "응대",
+   "매뉴얼",
+   "등급",
+   "접대",
+   "고객관리"
+  ],
+  "note": "중요 인사(VIP) 응대 기준을 등급별로 정한 매뉴얼. 누가 응대하고 어디까지 비용을 쓸지 미리 정합니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/vip-manual.docx",
+    "size": 39417,
+    "filename": "vip-manual.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-trip-prep",
+  "name": "임원 출장 준비 체크리스트",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "출장준비",
+   "출장",
+   "항공",
+   "숙소",
+   "여권",
+   "체크리스트"
+  ],
+  "note": "국내·해외 출장 전에 항공·숙소·서류·현지 연락을 빠짐없이 확인하는 체크리스트입니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/trip-prep.docx",
+    "size": 39543,
+    "filename": "trip-prep.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-trip-itinerary",
+  "name": "출장 일정·동선표",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "출장일정",
+   "동선",
+   "이동",
+   "항공",
+   "숙소",
+   "itinerary"
+  ],
+  "note": "출장 일자별 이동 구간과 예약 정보를 정리합니다. 항공·호텔·차량 정보를 한 표에 모읍니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/trip-itinerary.xlsx",
+    "size": 7356,
+    "filename": "trip-itinerary.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-gift-ledger",
+  "name": "선물 관리대장",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "선물",
+   "선물대장",
+   "명절선물",
+   "기념품",
+   "답례",
+   "gift"
+  ],
+  "note": "명절·경조사·방문 선물을 사람별로 관리합니다. 금액과 전달 방법, 예산 구분이 자동 집계됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/gift-ledger.xlsx",
+    "size": 8437,
+    "filename": "gift-ledger.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-family-event",
+  "name": "경조사 관리대장",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "경조사",
+   "조의금",
+   "축의금",
+   "화환",
+   "부고",
+   "결혼"
+  ],
+  "note": "거래처·임직원의 경조사를 접수해 조의·축의금과 화환, 전달 여부를 관리합니다. 금액이 자동 집계됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/family-event.xlsx",
+    "size": 7719,
+    "filename": "family-event.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-call-record",
+  "name": "전화 응대 기록지",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "전화응대",
+   "전화기록",
+   "메모",
+   "전달",
+   "비서",
+   "call"
+  ],
+  "note": "임원·비서실로 걸려온 전화를 기록하고 전달 결과까지 관리합니다. 긴급 전화를 놓치지 않게 합니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/call-record.xlsx",
+    "size": 7769,
+    "filename": "call-record.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-visitor-log",
+  "name": "방문객 접수대장",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "방문객",
+   "접수",
+   "출입",
+   "방명록",
+   "보안",
+   "visitor"
+  ],
+  "note": "방문객의 출입 기록과 안내 담당을 관리합니다. 화재·보안 점검과 방문 이력 확인에 쓰입니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/visitor-log.xlsx",
+    "size": 7617,
+    "filename": "visitor-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-instruction-confirm",
+  "name": "임원 지시 전달 확인서",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "지시",
+   "전달",
+   "확인서",
+   "업무지시",
+   "비서",
+   "instruction"
+  ],
+  "note": "임원의 지시를 담당 부서에 전달하고 확인·완료까지 추적합니다. 말이 달라지는 일을 막습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/instruction-confirm.xlsx",
+    "size": 7748,
+    "filename": "instruction-confirm.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-daily-briefing",
+  "name": "비서실 일일 브리핑 양식",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "브리핑",
+   "일일브리핑",
+   "아침보고",
+   "비서실",
+   "보고"
+  ],
+  "note": "아침에 임원께 올리는 브리핑. 오늘 일정·확인 사항·전달 사항·미결 건을 한 장으로 정리합니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/daily-briefing.docx",
+    "size": 39435,
+    "filename": "daily-briefing.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-secretary-weekly",
+  "name": "비서실 주간 업무 보고",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "주간보고",
+   "비서실",
+   "업무보고",
+   "수행",
+   "주간업무"
+  ],
+  "note": "비서실이 한 주 동안 처리한 일과 다음 주 계획을 보고하는 서식입니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/secretary-weekly.docx",
+    "size": 39260,
+    "filename": "secretary-weekly.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-document-log",
+  "name": "문서 수발 대장",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "문서수발",
+   "접수",
+   "발송",
+   "문서대장",
+   "우편",
+   "document"
+  ],
+  "note": "접수·발송 문서를 기록하고 처리 결과를 관리합니다. 기한이 있는 문서를 추적할 수 있습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/document-log.xlsx",
+    "size": 7740,
+    "filename": "document-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-confidential-log",
+  "name": "비밀문서 관리대장",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "비밀문서",
+   "보안",
+   "대외비",
+   "열람",
+   "문서관리",
+   "confidential"
+  ],
+  "note": "비밀 등급 문서의 보관·열람·반납·파기를 기록합니다. 열람 이력을 남겨 유출 시 추적할 수 있습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/confidential-log.xlsx",
+    "size": 7697,
+    "filename": "confidential-log.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-corp-card",
+  "name": "법인카드 사용 내역 정리표",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "법인카드",
+   "카드사용",
+   "경비",
+   "정산",
+   "증빙",
+   "expense"
+  ],
+  "note": "법인카드 사용 내역을 목적·참석자와 함께 정리합니다. 용도별 합계가 자동 집계됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/corp-card.xlsx",
+    "size": 7768,
+    "filename": "corp-card.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-secretary-manual",
+  "name": "임원 비서 업무 매뉴얼",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "비서",
+   "업무매뉴얼",
+   "수행",
+   "인수인계",
+   "비서실",
+   "manual"
+  ],
+  "note": "새 비서가 와도 바로 일할 수 있게 임원 수행·일정·문서·의전 업무를 정리한 매뉴얼입니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/secretary-manual.docx",
+    "size": 39594,
+    "filename": "secretary-manual.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-event-checklist",
+  "name": "행사 준비 체크리스트",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "행사",
+   "행사준비",
+   "이벤트",
+   "체크리스트",
+   "간담회",
+   "세미나"
+  ],
+  "note": "창립기념일·세미나·간담회 같은 행사를 준비할 때 장소부터 정리까지 확인하는 체크리스트입니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/event-checklist.docx",
+    "size": 39461,
+    "filename": "event-checklist.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-dining-reservation",
+  "name": "접대·식사 예약 관리표",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "접대",
+   "식사",
+   "예약",
+   "레스토랑",
+   "저녁",
+   "dining"
+  ],
+  "note": "접대·식사 예약을 관리합니다. 장소·인원·상대·비용과 결제 방법을 함께 기록합니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/dining-reservation.xlsx",
+    "size": 7737,
+    "filename": "dining-reservation.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-business-card",
+  "name": "명함·인맥 관리대장",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "명함",
+   "명함관리",
+   "인맥",
+   "연락처",
+   "네트워크",
+   "contact"
+  ],
+  "note": "받은 명함을 디지털로 정리합니다. 만난 자리·관심사·후속 연락을 함께 기록합니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/business-card.xlsx",
+    "size": 7371,
+    "filename": "business-card.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-seating-chart",
+  "name": "좌석 배치도(회의·행사)",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "좌석",
+   "배치도",
+   "상석",
+   "의전",
+   "행사",
+   "seating"
+  ],
+  "note": "회의·행사 좌석을 정하는 서식. 상석 기준과 직급·관계에 따른 배치 원칙, 실제 좌석표를 담았습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/sales/seating-chart.docx",
+    "size": 39609,
+    "filename": "seating-chart.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "plan-exec-annual",
+  "name": "임원 연간 일정표",
+  "cat": "회사·기획비서",
+  "subcat": "비서",
+  "agency": "서식왕 자체 양식 · 기획비서실",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 기획·비서 실무 관용 양식",
+  "kw": [
+   "연간일정",
+   "임원일정",
+   "연간계획",
+   "이사회",
+   "주주총회",
+   "calendar"
+  ],
+  "note": "임원의 연간 주요 일정을 월별로 정리합니다. 반복 일정과 준비 사항을 미리 알 수 있습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/sales/exec-annual.xlsx",
+    "size": 7170,
+    "filename": "exec-annual.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ }
+]
