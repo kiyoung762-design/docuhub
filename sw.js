@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v15'; // v15: 가이드 34종(연말정산·실손·청약·운전면허·알뜰폰·전기차·정책자금) + ZIP 26개
+const CACHE = 'seosikwang-v16'; // v16: 가이드 34종(연말정산·실손·청약·운전면허·알뜰폰·전기차·정책자금) + ZIP 26개
 const SHELL = ['./', './index.html', './app.js', './guides.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
