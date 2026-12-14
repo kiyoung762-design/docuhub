@@ -23,6 +23,7 @@
 ```
 index.html              화면 (Tailwind CDN + Font Awesome + Noto Sans KR)
 app.js                  검색·렌더링 (의존성 없음)
+guides.js               혼자하기 가이드 6종(준비물·단계·기관 링크) + 등록면허세 계산기 (window.SEOGUIDE)
 forms.js                서식 색인 데이터 (window.DOCUHUB_FORMS, 공식 818 + 자유 8 + 민간·회사 171)
 forms/                  자유 양식 파일 (xlsx·docx, 빌드 산출물)
 forms/civil/            민간·회사 양식 파일 162종 (xlsx·docx, 빌드 산출물)
