@@ -109,7 +109,7 @@
     'free-quote', 'free-statement', 'free-content-cert', 'free-attorney', 'free-resignation',
     'civil-leave-request', 'civil-expense-voucher', 'civil-meeting-minutes', 'civil-payroll-statement'];
 
-  var state = { q: '', cat: '전체' };
+  var state = { q: '', cat: '전체', dept: '' };
   var LAST_PLAN = null;
 
   var $ = function (id) { return document.getElementById(id); };
@@ -442,7 +442,7 @@
   function renderTabs() {
     var counts = {};
     FORMS.forEach(function (f) { counts[f.cat] = (counts[f.cat] || 0) + 1; });
-    $('category-tabs').innerHTML = CATS.map(function (c) {
+    $('category-tabs').innerHTML = deptChipHtml() + CATS.map(function (c) {
       var n = c === '전체' ? FORMS.length : (counts[c] || 0);
       if (!n && c !== '전체') return '';
       var t = theme(c);
@@ -458,10 +458,21 @@
     Array.prototype.forEach.call($('category-tabs').querySelectorAll('.tab, [data-cat]'), function (b) {
       b.addEventListener('click', function () {
         state.cat = b.getAttribute('data-cat');
+        state.q = '';
+        var input = $('search-input');
+        if (input && input.value) { input.value = ''; }
+        var clear = $('clear-btn');
+        if (clear) clear.classList.add('hidden');
+        state.dept = '';
         renderTabs();
         render();
+        renderDeptMode();
       });
     });
+    var dtab = $('category-tabs').querySelector('[data-dept-tab]');
+    if (dtab) {
+      dtab.addEventListener('click', function () { enterDept(state.dept || ''); });
+    }
   }
 
   var FILE_STYLE = {
@@ -1104,17 +1115,240 @@
   function pickCat(c) {
     state.q = '';
     state.cat = c;
+    state.dept = '';
     var input = $('search-input');
     if (input) input.value = '';
     var clear = $('clear-btn');
     if (clear) clear.classList.add('hidden');
     renderTabs();
     render();
+    renderDeptMode();
     window.scrollTo({ top: Math.max(0, document.querySelector('#category-tabs').getBoundingClientRect().top + window.scrollY - 130), behavior: 'smooth' });
   }
   window.pickCat = pickCat;
 
+  // ---------- 부서별 보기 ----------
+  // dept.js(tools/build_dept.py 생성)의 부서·하위 분류·서식 id 를 그대로 씁니다.
+  // entries.json 에 새 서식이 들어오면 dept.js 의 rules 로 그 자리에서 분류합니다(빌드 다시 안 해도 됨).
+  var DEPT = window.DOCUHUB_DEPT || null;
+  var DEPT_INDEX = null;   // { 서식id: 부서key } — 이미 분류된 서식
+  var DEPT_EXTRA = null;   // { 부서key: [{id, sub}] } — 규칙으로 새로 분류한 서식
+  var DEPT_CACHE = {};     // { 부서key: [{name, items}] }
+  var DEPT_LIMIT = 24;     // 하위 분류마다 처음 보여 줄 카드 수
+  var deptShown = {};      // '부서|분류' -> 보여 줄 카드 수
 
+  function deptNorm(s) { return String(s == null ? '' : s).toLowerCase().replace(/\s+/g, ''); }
+  function deptList() { return (DEPT && DEPT.depts) || []; }
+  function deptByKey(key) {
+    var list = deptList();
+    for (var i = 0; i < list.length; i++) if (list[i].key === key) return list[i];
+    return null;
+  }
+
+  // 이름 키워드로 부서·하위 분류 고르기 — build_dept.py 와 같은 규칙·같은 순서
+  function deptMatchName(name) {
+    var rules = (DEPT && DEPT.rules) || [];
+    var n = deptNorm(name), best = {};
+    for (var i = 0; i < rules.length; i++) {
+      var r = rules[i];
+      if (best[r.d]) continue;                 // 부서 안에서는 첫 규칙이 이깁니다
+      for (var j = 0; j < r.k.length; j++) {
+        var k = deptNorm(r.k[j]);
+        if (k && n.indexOf(k) !== -1) { best[r.d] = { s: r.s, len: k.length }; break; }
+      }
+    }
+    var tie = (DEPT && DEPT.tie) || [], pick = null;
+    Object.keys(best).forEach(function (d) {
+      var b = best[d], t = tie.indexOf(d);
+      if (t < 0) t = 99;
+      if (!pick || b.len > pick.len || (b.len === pick.len && t < pick.t)) {
+        pick = { d: d, s: b.s, len: b.len, t: t };
+      }
+    });
+    return pick;
+  }
+
+  function deptBuildIndex() {
+    if (DEPT_INDEX) return;
+    DEPT_INDEX = {}; DEPT_EXTRA = {};
+    deptList().forEach(function (d) {
+      (d.subs || []).forEach(function (s) {
+        (s.items || []).forEach(function (id) { DEPT_INDEX[id] = d.key; });
+      });
+    });
+    if (!DEPT || !DEPT.rules) return;
+    var cats = DEPT.cats || null;
+    FORMS.forEach(function (f) {
+      if (DEPT_INDEX[f.id]) return;
+      if (cats && cats.indexOf(f.cat) === -1) return;   // 개인 민원·의료·복지 서식은 부서 업무가 아님
+      var m = deptMatchName(f.name);
+      if (!m) return;
+      DEPT_INDEX[f.id] = m.d;
+      (DEPT_EXTRA[m.d] = DEPT_EXTRA[m.d] || []).push({ id: f.id, sub: m.s });
+    });
+  }
+
+  function deptSections(key) {
+    if (DEPT_CACHE[key]) return DEPT_CACHE[key];
+    deptBuildIndex();
+    var d = deptByKey(key);
+    if (!d) return [];
+    var used = {}, order = [], bucket = {};
+    function put(sub, f) {
+      if (!bucket[sub]) { bucket[sub] = []; order.push(sub); }
+      bucket[sub].push(f);
+    }
+    (d.subs || []).forEach(function (s) {
+      if (!bucket[s.name]) { bucket[s.name] = []; order.push(s.name); }
+    });
+    (d.subs || []).forEach(function (s) {
+      (s.items || []).forEach(function (id) {
+        if (used[id]) return;
+        var f = idOf(id);
+        if (!f) return;
+        used[id] = 1; put(s.name, f);
+      });
+    });
+    (DEPT_EXTRA[key] || []).forEach(function (x) {
+      if (used[x.id]) return;
+      var f = idOf(x.id);
+      if (!f) return;
+      used[x.id] = 1; put(x.sub, f);
+    });
+    DEPT_CACHE[key] = order.map(function (n) { return { name: n, items: bucket[n] }; })
+      .filter(function (s) { return s.items.length; });
+    return DEPT_CACHE[key];
+  }
+
+  function deptCount(key) {
+    return deptSections(key).reduce(function (a, s) { return a + s.items.length; }, 0);
+  }
+
+  function deptTotal() {
+    deptBuildIndex();
+    return Object.keys(DEPT_INDEX).length;
+  }
+
+  function deptChipHtml() {
+    if (!DEPT || !deptList().length) return '';
+    var on = !!state.dept;
+    var style = on
+      ? 'background:#7c5cff;color:#fff;border-color:#7c5cff;box-shadow:0 8px 18px -12px #7c5cff'
+      : 'background:#f2edff;color:#4b31b8;border-color:#cfc1ff';
+    return '<button type="button" role="tab" aria-selected="' + on + '" data-dept-tab="1" ' +
+      'class="shrink-0 px-3 sm:px-3.5 py-2 rounded-full text-[11.5px] sm:text-[12.5px] font-extrabold border-2 transition active:scale-95" ' +
+      'style="' + style + '">🏢 부서별 <span style="opacity:.72;font-weight:800">' + deptTotal() + '</span></button>';
+  }
+
+  function renderDeptTabs() {
+    $('dept-tabs').innerHTML = deptList().map(function (d) {
+      var n = deptCount(d.key), on = d.key === state.dept;
+      return '<button type="button" role="tab" aria-selected="' + on + '" data-dept-key="' + escapeHtml(d.key) + '" ' +
+        'class="shrink-0 inline-flex items-center gap-1 px-3 sm:px-3.5 py-2 rounded-full text-[11.5px] sm:text-[12.5px] font-extrabold border-2 transition active:scale-95" ' +
+        'style="' + (on ? 'background:#7c5cff;color:#fff;border-color:#7c5cff;box-shadow:0 8px 18px -12px #7c5cff'
+                      : 'background:#fff;color:#4b31b8;border-color:#ddd2ff') + '">' +
+        '<span aria-hidden="true">' + escapeHtml(d.icon || '🏢') + '</span>' + escapeHtml(d.name) +
+        ' <span style="opacity:.72;font-weight:800">' + n + '</span></button>';
+    }).join('');
+  }
+
+  function renderDeptBody() {
+    var d = deptByKey(state.dept);
+    var secs = deptSections(state.dept);
+    var chips = $('dept-subchips'), body = $('dept-body');
+    if (!d) { body.innerHTML = ''; chips.innerHTML = ''; return; }
+    chips.innerHTML = secs.map(function (s, i) {
+      return '<button type="button" data-dept-jump="dept-sec-' + i + '" ' +
+        'class="shrink-0 px-2.5 py-1 rounded-full bg-[#f7f3ff] border-2 border-[#ddd2ff] text-[11px] font-extrabold text-[#4b31b8] active:scale-95">' +
+        escapeHtml(s.name) + ' <span class="opacity-60">' + s.items.length + '</span></button>';
+    }).join('');
+    if (!secs.length) {
+      body.innerHTML = '<p class="text-[12.5px] font-bold text-[#8a7860] py-6 text-center">이 부서로 분류된 서식이 아직 없어요. 검색창에 이름을 치면 전체 서식에서 찾아 드립니다.</p>';
+      return;
+    }
+    body.innerHTML = secs.map(function (s, i) {
+      var key = state.dept + '|' + s.name;
+      var limit = deptShown[key] || DEPT_LIMIT;
+      var shown = s.items.slice(0, limit);
+      var more = s.items.length - shown.length;
+      return '<div id="dept-sec-' + i + '" class="scroll-mt-[130px]' + (i ? ' mt-6' : '') + '">' +
+        '<div class="flex items-center justify-between gap-2 border-b-2 border-[#f0e9ff] pb-1.5 mb-2.5">' +
+        '<h3 class="text-[13.5px] sm:text-[15px] font-black text-[#2f2159] min-w-0 truncate">' +
+        '<span class="inline-block w-1.5 h-1.5 rounded-full bg-[#7c5cff] mr-1.5 align-middle"></span>' + escapeHtml(s.name) + '</h3>' +
+        '<span class="text-[11px] font-bold text-[#8a7860] shrink-0">' + s.items.length + '종</span></div>' +
+        '<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-3.5 lg:gap-4">' +
+        shown.map(card).join('') + '</div>' +
+        (more > 0 ? '<button type="button" data-dept-more="' + escapeHtml(key) + '" class="mt-2.5 w-full py-2.5 rounded-2xl bg-[#f7f3ff] border-2 border-[#ddd2ff] text-[12px] font-extrabold text-[#4b31b8] active:scale-95">' +
+          more + '종 더 보기</button>' : '') +
+        '</div>';
+    }).join('');
+  }
+
+  function renderDeptMode() {
+    var panel = $('dept-panel'), res = $('result-section');
+    if (!panel || !res) return;
+    var on = !!state.dept && !!DEPT;
+    panel.classList.toggle('hidden', !on);
+    res.classList.toggle('hidden', on);
+    if (!on) return;
+    renderDeptTabs();
+    renderDeptBody();
+  }
+
+  function enterDept(key) {
+    var list = deptList();
+    if (!list.length) return;
+    var target = list[0];
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].key === key || list[i].name === key) target = list[i];
+    }
+    state.dept = target.key;
+    state.q = '';
+    state.cat = '전체';
+    var input = $('search-input');
+    if (input && input.value) input.value = '';
+    var clear = $('clear-btn');
+    if (clear) clear.classList.add('hidden');
+    renderTabs();
+    renderDeptMode();
+    var panel = $('dept-panel');
+    if (panel) window.scrollTo({ top: Math.max(0, panel.getBoundingClientRect().top + window.scrollY - 130), behavior: 'smooth' });
+  }
+  window.enterDept = enterDept;
+
+  function exitDept() {
+    if (!state.dept) return;
+    state.dept = '';
+    renderTabs();
+    renderDeptMode();
+  }
+  window.exitDept = exitDept;
+
+  // 부서 패널 클릭 — 부서 탭·하위 분류 바로가기·더 보기
+  function bindDeptPanel() {
+    var panel = $('dept-panel');
+    if (!panel || panel.dataset.bound) return;
+    panel.dataset.bound = '1';
+    panel.addEventListener('click', function (e) {
+      var el = e.target.closest ? e.target.closest('[data-dept-key],[data-dept-jump],[data-dept-more],[data-dept-close]') : null;
+      if (!el) return;
+      if (el.hasAttribute('data-dept-close')) { exitDept(); window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+      if (el.hasAttribute('data-dept-key')) { enterDept(el.getAttribute('data-dept-key')); return; }
+      if (el.hasAttribute('data-dept-jump')) {
+        var sec = $(el.getAttribute('data-dept-jump'));
+        if (sec) {
+          e.preventDefault();
+          window.scrollTo({ top: Math.max(0, sec.getBoundingClientRect().top + window.scrollY - 120), behavior: 'smooth' });
+        }
+        return;
+      }
+      if (el.hasAttribute('data-dept-more')) {
+        var k = el.getAttribute('data-dept-more');
+        deptShown[k] = (deptShown[k] || DEPT_LIMIT) + 24;
+        renderDeptBody();
+      }
+    });
+  }
 
   function idOf(id) {
     for (var i = 0; i < FORMS.length; i++) if (FORMS[i].id === id) return FORMS[i];
@@ -1154,11 +1388,13 @@
   var timer = null;
   function setQuery(q) {
     state.q = q;
+    state.dept = '';
     if (String(q).trim()) { state.cat = '전체'; renderTabs(); }
     var input = $('search-input');
     if (input.value !== q) input.value = q;
     $('clear-btn').classList.toggle('hidden', !q);
     render();
+    renderDeptMode();
     if (q) window.scrollTo({ top: Math.max(0, document.querySelector('#category-tabs').getBoundingClientRect().top + window.scrollY - 130), behavior: 'smooth' });
   }
   window.setQuery = setQuery;
@@ -1166,6 +1402,7 @@
   function onInput() {
     var v = $('search-input').value;
     state.q = v;
+    if (state.dept) { state.dept = ''; renderTabs(); renderDeptMode(); }
     if (v.trim() && state.cat !== '전체') { state.cat = '전체'; renderTabs(); }
     $('clear-btn').classList.toggle('hidden', !v);
     clearTimeout(timer);
@@ -1251,6 +1488,14 @@
     }
     render();
     if (shared.id) setTimeout(function () { revealSharedForm(shared.id); }, 60);
+
+    // 부서별 패널 (칩을 눌렀을 때) + ?dept=경리부 링크
+    bindDeptPanel();
+    renderDeptMode();
+    var deptParam = '';
+    try { deptParam = String(new URLSearchParams(location.search).get('dept') || '').trim(); } catch (e) {}
+    if (!deptParam && location.hash === '#dept') deptParam = 'all';
+    if (deptParam) enterDept(deptParam === 'all' ? '' : deptParam);
 
     $('search-input').addEventListener('input', onInput);
     $('search-input').addEventListener('keydown', function (e) {
