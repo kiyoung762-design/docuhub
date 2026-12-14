@@ -35,6 +35,8 @@
     '법원·채권':        { fg: '#b3134a', bg: '#ffeef3', bd: '#ffc2d3', solid: '#e11d48' },
     '민원·증명':        { fg: '#0b6b86', bg: '#e9f8fd', bd: '#aee2f2', solid: '#0891b2' },
     '금융·은행':        { fg: '#44536b', bg: '#f1f4f9', bd: '#cfd8e6', solid: '#64748b' },
+    '회사·영업':        { fg: '#0b5c8a', bg: '#eaf6fd', bd: '#b3ddf3', solid: '#0d8fc9' },
+    '회사·기획비서':    { fg: '#4a3a8a', bg: '#f2f0ff', bd: '#cbc3f7', solid: '#6b55d9' },
     '민간·회사':        { fg: '#b3401c', bg: '#fff0ea', bd: '#ffc0ad', solid: '#ff6b4a' },
     '자유 양식':        { fg: '#b3401c', bg: '#fff0ea', bd: '#ffc0ad', solid: '#ff6b4a' },
     '프리미엄·연말 필수': { fg: '#7a5a1c', bg: '#fff6df', bd: '#e8c46a', solid: '#c9a227' }
