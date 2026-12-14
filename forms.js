@@ -29637,7 +29637,7 @@ window.DOCUHUB_FORMS = [
 },
 {
  "id": "law-18556399",
- "name": "전기설비 공사계획 인가신청서",
+ "name": "전기사업용 전기설비 공사계획 인가신청서",
  "cat": "건설·설비·안전",
  "agency": "법제처",
  "source": "법제처 국가법령정보센터",
@@ -30597,46 +30597,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18596057",
- "name": "음식물류 폐기물 발생억제·처리계획 신고서",
- "cat": "환경·에너지",
- "agency": "환경부",
- "source": "법제처 국가법령정보센터",
- "basis": "「폐기물관리법 시행규칙」 [서식 4의12]",
- "kw": [
-  "음식물류",
-  "폐기물",
-  "발생억제",
-  "처리계획",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18596057&lsiSeq=291947",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391887",
-   "filename": "[별지 제4호의12서식] 음식물류 폐기물 발생 억제 및 처리 계획(신고서¸ 변경신고서)(폐기물관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171391885",
-   "filename": "[별지 제4호의12서식] 음식물류 폐기물 발생 억제 및 처리 계획(신고서¸ 변경신고서)(폐기물관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18596057.xlsx",
-   "size": 11854,
-   "filename": "law-18596057.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": true
-},
-{
  "id": "law-18596033",
  "name": "폐기물 재활용업자 임시보관시설 설치승인 신청서",
  "cat": "환경·에너지",
@@ -30832,7 +30792,7 @@ window.DOCUHUB_FORMS = [
 },
 {
  "id": "law-18201241",
- "name": "배수설비 설치 승인 신청서",
+ "name": "배수설비 설치·변경 승인 신청서",
  "cat": "환경·에너지",
  "agency": "환경부",
  "source": "법제처 국가법령정보센터",
@@ -37762,40 +37722,6 @@ window.DOCUHUB_FORMS = [
  ],
  "type": "ordin",
  "region": "전북특별자치도",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "ordin-2145651",
- "name": "공유주차장 지원 신청서",
- "cat": "교통·자동차·물류",
- "agency": "전남광주통합특별시 광산구",
- "source": "법제처 국가법령정보센터 자치법규 별표·서식",
- "basis": "「전남광주통합특별시 광산구 공유주차장 지원에 관한 조례」 [별지 서식]",
- "kw": [
-  "공유주차장",
-  "지원",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/ordinBylInfoPLinkR.do?ordinSeq=22078827&bylSeq=2145651",
- "pageLabel": "조례 원문·서식 보기",
- "formats": [
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=ELIS&flSeq=166813133",
-   "filename": "[별지 서식] 광산구 공유주차장 지원 신청서(전남광주통합특별시 광산구 공유주차장 지원에 관한 조례).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/ordin-2145651.xlsx",
-   "size": 7853,
-   "filename": "ordin-2145651.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "ordin",
- "region": "전남광주통합특별시 광산구",
  "xlsxTier": "clean",
  "xlsxOk": true
 },
