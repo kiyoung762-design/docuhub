@@ -966,8 +966,10 @@
     return 'seal-' + s;
   }
   function sealTitle() { return sealState.name + (sealState.withIn ? '인' : ''); }
+  var sealIdName = '';
   function currentVerifyUrl() {
-    if (!sealId) sealId = newSealId();
+    // 이름이 바뀌면 다른 도장이므로 QR ID도 새로 발급한다
+    if (!sealId || sealIdName !== sealState.name) { sealId = newSealId(); sealIdName = sealState.name; }
     return VERIFY_BASE + sealId;
   }
   function paintQr() {
