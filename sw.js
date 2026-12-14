@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v13'; // v13: 혼자하기 가이드 27종 + 가이드별 서식 ZIP·방문처 안내
+const CACHE = 'seosikwang-v14'; // v14: 가이드 27종 + 서식 ZIP·방문처 안내(인라인 방문처 집계 수정)
 const SHELL = ['./', './index.html', './app.js', './guides.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {

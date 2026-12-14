@@ -2660,8 +2660,9 @@
 
   /* 가이드에서 실제로 가야 하는 곳 (방문·은행만) */
   function visitPlaces(g) {
-    var out = [], seen = {};
-    (VISITS[g.id] || []).forEach(function (v) {
+    var out = [], seen = {}, list = (VISITS[g.id] || []).slice();
+    (g.steps || []).forEach(function (s) { if (s.where && s.where.mode) list.push(s.where); });
+    list.forEach(function (v) {
       if (v.mode !== 'visit' && v.mode !== 'bank') return;
       var key = v.place + '|' + (v.lookup ? v.lookup.u : '');
       if (seen[key]) return;
