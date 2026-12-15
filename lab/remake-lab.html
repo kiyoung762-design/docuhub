@@ -38,6 +38,7 @@
     var id = p.get('id') || 'f5';
     var want = parseInt(p.get('v') || '1', 10);
     var f = FORMS[id];
+    try { localStorage.clear(); } catch (e) { }
     for (var i = 0; i < want; i++) window.REMAKE.open(f);
     document.getElementById('info').textContent = id + ' · v' + want + ' · ' + JSON.stringify(window.REMAKE.quota(id));
   });
