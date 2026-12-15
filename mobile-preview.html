@@ -1,49 +1,22 @@
 <!DOCTYPE html>
-<html lang="ko">
-<head>
-<meta charset="utf-8" />
-<title>mobile preview — 서식왕 흰색 테마</title>
+<html lang="ko"><head><meta charset="utf-8" /><title>mobile preview 2</title>
 <style>
-  body { margin: 0; background: #d7dbe2; font: 12px system-ui, sans-serif; }
-  .row { display: flex; gap: 14px; padding: 14px; align-items: flex-start; }
-  .pane { width: 390px; height: 820px; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 6px 20px rgba(15,23,42,.18); position: relative; }
-  .pane iframe { width: 390px; height: 820px; border: 0; display: block; }
-  .cap { position: absolute; top: 0; left: 0; z-index: 5; background: #111; color: #fff; font-size: 10px; padding: 2px 6px; }
-</style>
-</head>
-<body>
+ body{margin:0;background:#d7dbe2;font:12px system-ui,sans-serif}
+ .row{display:flex;gap:12px;padding:10px;align-items:flex-start}
+ .pane{width:360px;height:800px;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 6px 20px rgba(15,23,42,.18);position:relative}
+ .pane iframe{width:360px;height:800px;border:0;display:block}
+ .cap{position:absolute;top:0;left:0;z-index:5;background:#111;color:#fff;font-size:10px;padding:2px 6px}
+</style></head><body>
 <div class="row">
-  <div class="pane"><span class="cap">홈</span><iframe id="f1" src="https://raw.githack.com/kiyoung762-design/docuhub/theme-white/index.html"></iframe></div>
-  <div class="pane"><span class="cap">검색 · 견적서</span><iframe id="f2" src="https://raw.githack.com/kiyoung762-design/docuhub/theme-white/index.html?q=%EA%B2%AC%EC%A0%81%EC%84%9C"></iframe></div>
-  <div class="pane"><span class="cap">부서별</span><iframe id="f3" src="https://raw.githack.com/kiyoung762-design/docuhub/theme-white/index.html?dept=gyeongni"></iframe></div>
-  <div class="pane"><span class="cap">가이드 시트</span><iframe id="f4" src="https://raw.githack.com/kiyoung762-design/docuhub/theme-white/index.html"></iframe></div>
-</div>
-<div class="row">
-  <div class="pane"><span class="cap">미리보기 창</span><iframe id="f5" src="https://raw.githack.com/kiyoung762-design/docuhub/theme-white/index.html?q=%ED%87%B4%EC%A7%81%EA%B8%88"></iframe></div>
-  <div class="pane"><span class="cap">도장·싸인</span><iframe id="f6" src="https://raw.githack.com/kiyoung762-design/docuhub/theme-white/dojang.html"></iframe></div>
-  <div class="pane"><span class="cap">요청 게시판</span><iframe id="f7" src="https://raw.githack.com/kiyoung762-design/docuhub/theme-white/requests.html"></iframe></div>
-  <div class="pane"><span class="cap">도장 확인</span><iframe id="f8" src="https://raw.githack.com/kiyoung762-design/docuhub/theme-white/verify.html"></iframe></div>
+ <div class="pane"><span class="cap">도장 만들기</span><iframe id="a" src="https://raw.githack.com/kiyoung762-design/docuhub/theme-white/dojang.html?v=2"></iframe></div>
+ <div class="pane"><span class="cap">도장 보관함</span><iframe id="b" src="https://raw.githack.com/kiyoung762-design/docuhub/theme-white/dojang.html?v=3"></iframe></div>
+ <div class="pane"><span class="cap">요청 게시판</span><iframe id="c" src="https://raw.githack.com/kiyoung762-design/docuhub/theme-white/requests.html?v=2"></iframe></div>
+ <div class="pane"><span class="cap">도장 확인</span><iframe id="d" src="https://raw.githack.com/kiyoung762-design/docuhub/theme-white/verify.html?v=2"></iframe></div>
+ <div class="pane"><span class="cap">미리보기 창</span><iframe id="e" src="https://raw.githack.com/kiyoung762-design/docuhub/theme-white/index.html?q=%ED%87%B4%EC%A7%81%EA%B8%88&v=3"></iframe></div>
 </div>
 <script>
-  function when(id, fn) {
-    var f = document.getElementById(id);
-    f.addEventListener('load', function () { setTimeout(function () { try { fn(f.contentWindow, f.contentDocument); } catch (e) { console.log(id, e); } }, 1400); });
-  }
-  // 가이드 시트 펴기
-  when('f4', function (w, d) {
-    var b = d.querySelector('[data-guide-open]');
-    if (b) b.click();
-  });
-  // 미리보기 창 펴기
-  when('f5', function (w, d) {
-    var b = d.querySelector('#result-grid .card-btn-main');
-    if (b) b.click();
-  });
-  // 도장 만들기 탭
-  when('f6', function (w, d) {
-    var b = d.getElementById('tabbtn-seal');
-    if (b) b.click();
-  });
-</script>
-</body>
-</html>
+ function when(id,fn){var f=document.getElementById(id);f.addEventListener('load',function(){setTimeout(function(){try{fn(f.contentWindow,f.contentDocument)}catch(e){console.log(id,e)}},1500)})}
+ when('a',function(w,d){var b=d.getElementById('tabbtn-seal'); if(b)b.click();});
+ when('b',function(w,d){var b=d.getElementById('tabbtn-box'); if(b)b.click();});
+ when('e',function(w,d){var b=d.querySelector('#result-grid .card-btn-main'); if(b)b.click();});
+</script></body></html>
