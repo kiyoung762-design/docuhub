@@ -3741,7 +3741,7 @@
     var label = big
       ? '서식 한꺼번에 받기 · 한글+PDF ' + b.files + '개 · ' + mb(b.bytes)
       : '서식 한꺼번에 받기';
-    return '<a href="' + esc(b.file) + '" download data-sw-dl="zip" title="' + esc(g.title + ' 단계별 서식 ' + b.files + '개를 ZIP 하나로') + '" class="inline-flex items-center justify-center gap-1.5 ' + (big ? 'w-full px-4 py-3' : 'px-3.5 py-2.5') + ' rounded-full bg-[#241c14] text-white ' + (big ? 'text-[12.5px]' : 'text-[12px]') + ' font-black active:scale-95 shadow-sm">' +
+    return '<a href="' + esc(b.file) + '" download title="' + esc(g.title + ' 단계별 서식 ' + b.files + '개를 ZIP 하나로') + '" class="inline-flex items-center justify-center gap-1.5 ' + (big ? 'w-full px-4 py-3' : 'px-3.5 py-2.5') + ' rounded-full bg-[#241c14] text-white ' + (big ? 'text-[12.5px]' : 'text-[12px]') + ' font-black active:scale-95 shadow-sm">' +
       '<i class="fa-solid fa-box-archive text-[11px]"></i>' + label + '</a>';
   }
 
@@ -3749,7 +3749,7 @@
   function zipChip(g) {
     var b = bundleOf(g);
     if (!b) return '';
-    return '<a href="' + esc(b.file) + '" download data-sw-dl="zip" title="' + esc(g.title + ' 서식 ' + b.files + '개를 ZIP으로') + '" class="shrink-0 self-center inline-flex flex-col items-center justify-center gap-0.5 w-[52px] py-2 rounded-xl bg-[#241c14] text-white active:scale-95">' +
+    return '<a href="' + esc(b.file) + '" download title="' + esc(g.title + ' 서식 ' + b.files + '개를 ZIP으로') + '" class="shrink-0 self-center inline-flex flex-col items-center justify-center gap-0.5 w-[52px] py-2 rounded-xl bg-[#241c14] text-white active:scale-95">' +
       '<i class="fa-solid fa-box-archive text-[13px]"></i><span class="text-[9.5px] font-black leading-none">ZIP</span><span class="text-[8.5px] font-bold leading-none text-white/70">' + b.files + '개</span></a>';
   }
 
