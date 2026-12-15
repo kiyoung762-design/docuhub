@@ -1,18 +1,18 @@
 {
  "biz-reg": {
-  "filled": 170,
+  "filled": 25,
   "name": "사업자등록 신청서 (개인·법인사업자)",
-  "pages": 13,
+  "pages": 2,
   "path": "forms/examples/biz-reg.pdf"
  },
  "ecommerce-report": {
-  "filled": 14,
+  "filled": 12,
   "name": "통신판매업 신고서",
   "pages": 2,
   "path": "forms/examples/ecommerce-report.pdf"
  },
  "labor-contract": {
-  "filled": 52,
+  "filled": 21,
   "name": "표준근로계약서 (2025년 개정)",
   "pages": 7,
   "path": "forms/examples/labor-contract.pdf"

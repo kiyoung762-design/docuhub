@@ -941,15 +941,6 @@
     return pXml(runs, o);
   }
 
-  function metaXml(meta) {
-    var out = '';
-    for (var n = meta.firstElementChild; n; n = n.nextElementSibling) {
-      var runs = collect(n, false, []);
-      if (runs.length) out += pXml(runs, { sz: 17, after: 10, line: 240 });
-    }
-    return out || '<w:p/>';
-  }
-
   // 작성 시 유의사항 박스
   function noteXml(el) {
     var inner = '', head = '';
@@ -1132,8 +1123,7 @@
     for (var n = root.firstElementChild; n; n = n.nextElementSibling) {
       var tag = n.tagName, cls = String(n.className || '');
       if (tag === 'TABLE') {
-        if (/(^|\s)d-meta(\s|$)/.test(cls)) out.push(htmlTableXml(n));
-        else out.push(htmlTableXml(n));
+        out.push(htmlTableXml(n));
       } else if (tag === 'DIV') {
         if (/(^|\s)d-head(\s|$)/.test(cls)) out.push(headXml(n));
         else if (/(^|\s)d-rule(\s|$)/.test(cls)) out.push(ruleXml(root));
@@ -1141,7 +1131,6 @@
         else if (/(^|\s)d-note(\s|$)/.test(cls)) out.push(noteXml(n));
         else if (/(^|\s)d-send(\s|$)/.test(cls)) out.push(sendXml(n));
         else if (/(^|\s)d-foot(\s|$)/.test(cls)) out.push(pXml(collect(n, false, []), { sz: 14, color: '6B7280', jc: 'center', before: 140, border: '<w:top w:val="single" w:sz="4" w:space="1" w:color="E5E7EB"/>' }));
-        else if (/(^|\s)d-meta(\s|$)/.test(cls)) out.push(metaXml(n));
         else walkBlocks(n, out);
       } else if (tag === 'P') {
         out.push(pFromEl(n));
