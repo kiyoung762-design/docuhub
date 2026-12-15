@@ -54,6 +54,12 @@
     '회사·구매': '구매부', '회사·품질관리': '품질관리부', '회사·개발': '개발부', '회사·무역': '무역부',
     '회사·경영': '경영부', '회사·기업일반': '기업일반', '회사·서비스': '서비스부'
   };
+  var DEPT_WORDS = [
+    ['인사', '인사부'], ['총무', '총무부'], ['경리', '경리부'], ['회계', '경리부'], ['영업', '영업부'],
+    ['구매', '구매부'], ['자재', '자재생산부'], ['생산', '자재생산부'], ['품질', '품질관리부'], ['개발', '개발부'],
+    ['건설', '건설부'], ['관리', '관리부'], ['기획', '기획비서실'], ['비서', '기획비서실'], ['무역', '무역부'],
+    ['서비스', '서비스부'], ['경영', '경영부'], ['법무', '법무팀'], ['홍보', '홍보팀'], ['노무', '인사부']
+  ];
   function deptOf(f) {
     var a = String(f.agency || '');
     var m = a.match(/·\s*([^\s·]+부|[^\s·]+실|[^\s·]+팀)/);
@@ -63,10 +69,10 @@
     if (a.indexOf('총무부') >= 0) return '총무부';
     if (a.indexOf('서비스부') >= 0) return '서비스부';
     if (DEPT_BY_CAT[f.cat]) return DEPT_BY_CAT[f.cat];
+    for (var i = 0; i < DEPT_WORDS.length; i++) if (a.indexOf(DEPT_WORDS[i][0]) >= 0) return DEPT_WORDS[i][1];
     return '담당부서';
   }
-  function has(name, words) {
-    for (var i = 0; i < words.length; i++) if (name.indexOf(words[i]) >= 0) return true;
+  function has(name, words) {    for (var i = 0; i < words.length; i++) if (name.indexOf(words[i]) >= 0) return true;
     return false;
   }
   function cleanName(f) { return String(f.name || '').replace(/\s*\(.*?\)\s*/g, '') || '문 서'; }
@@ -181,7 +187,6 @@
   // ---------- 하단 ----------
   function noteBox(vv, f, extra) {
     var lines = (extra || []).slice();
-    if (f.note) lines.push(f.note);
     lines.push('표의 빈 칸은 ○○로 두었습니다. 실제 내용으로 바꿔 쓰세요.');
     lines.push('금액·기한·권리관계가 걸린 문서는 상대방과 한 번 더 확인한 뒤 서명하세요.');
     var items = lines.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
