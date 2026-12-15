@@ -921,8 +921,8 @@
       ? '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded text-[10px] font-semibold" style="background:#fffbeb;color:#92400e;border:1px solid #fcd34d">' +
         '<i class="fa-solid fa-gem text-[9px] text-[#ca8a04]"></i>프리미엄</span>'
       : isFree
-      ? '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded text-[10px] font-semibold" style="background:#fff1f2;color:#be123c;border:1px solid #fecdd3">' +
-        '<i class="fa-solid fa-pen-ruler text-[9px]"></i>' + (f.type === 'civil' ? '민간·회사' : '자유 양식') + '</span>'
+      ? '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded text-[10px] font-semibold" style="background:#f8fafc;color:#475569;border:1px solid #e5e7eb">' +
+        '<i class="fa-solid fa-file-lines text-[9px] text-[#94a3b8]"></i>' + (f.type === 'civil' ? '민간·회사' : '자유 양식') + '</span>'
       : '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded text-[10px] font-semibold" style="background:#ffffff;color:#475569;border:1px solid #e5e7eb">' +
         '<i class="fa-solid fa-circle text-[4px] text-[#94a3b8]" aria-hidden="true"></i>' + escapeHtml(f.cat) + '</span>';
 
@@ -964,9 +964,9 @@
       '</div>' +
       '<h3 class="text-[15px] sm:text-[15.5px] font-bold text-[#0f172a] leading-snug clamp-2">' + escapeHtml(f.name) + '</h3>' +
       (isPremium
-        ? '<p class="text-[11px] font-bold text-[#92400e] leading-snug clamp-1"><i class="fa-solid fa-table-cells text-[#ca8a04] mr-1"></i>' + escapeHtml(f.basis || '법정 서식 아님 · 서식왕 직접 제작') + '</p>'
+        ? '<p class="text-[11px] font-semibold text-[#92400e] leading-snug clamp-1"><i class="fa-solid fa-table-cells text-[#ca8a04] mr-1"></i>' + escapeHtml(f.basis || '법정 서식 아님 · 서식왕 직접 제작') + '</p>'
         : isFree
-        ? '<p class="text-[11px] font-bold text-[#be123c] leading-snug clamp-1"><i class="fa-solid fa-circle-info text-[#be123c] mr-1"></i>' + (f.type === 'civil' ? escapeHtml(f.basis || '법정 서식 아님 · 회사·직장 관용 양식') : '법정 양식이 아닌 참고용 양식') + '</p>'
+        ? '<p class="text-[11px] font-semibold text-[#334155] leading-snug clamp-1"><i class="fa-solid fa-circle-info text-[#94a3b8] mr-1"></i>' + (f.type === 'civil' ? escapeHtml(f.basis || '법정 서식 아님 · 회사·직장 관용 양식') : '법정 양식이 아닌 참고용 양식') + '</p>'
         : '<p class="text-[11px] text-[#64748b] leading-snug clamp-1" title="' + escapeHtml(f.basis) + '"><i class="fa-solid fa-scale-balanced text-[#cbd5e1] mr-1"></i>' + escapeHtml(f.basis) + '</p>') +
       (f.note ? '<p class="text-[11.5px] text-[#475569] leading-snug clamp-1">' + escapeHtml(f.note) + '</p>' : '') +
       '<div class="mt-auto pt-2 flex items-center gap-1.5">' + primary + '</div>' +
