@@ -1707,13 +1707,19 @@
       '</div>';
   }
 
+  // 구글 문서 뷰어 — 기관 PDF는 'attachment'(내려받기)로 내려와 브라우저 창에 바로 그려지지 않습니다.
+  // 뷰어가 서버에서 받아 그려 주므로 창 안에서 볼 수 있습니다(파일 주소만 넘어가고 개인정보는 없음).
+  function pdfViewerUrl(url) {
+    return 'https://docs.google.com/viewer?url=' + encodeURIComponent(url) + '&embedded=true';
+  }
+
   function pvPdf(f, fmt) {
     var s = pvStage();
     s.innerHTML =
-      '<iframe src="' + escapeHtml(fmt.url) + '" title="' + escapeHtml(f.name + ' PDF 미리보기') + '" ' +
+      '<iframe src="' + escapeHtml(pdfViewerUrl(fmt.url)) + '" title="' + escapeHtml(f.name + ' PDF 미리보기") + '" ' +
       'style="width:100%;height:100%;border:0;background:#fff;display:block"></iframe>' +
       '<div class="absolute left-0 right-0 bottom-0 px-3 py-2 bg-[#fffdf8]/95 border-t border-[#ffe9c7] text-[10.5px] text-[#8a7860] leading-snug">' +
-        '<i class="fa-solid fa-circle-info text-[#e59b00] mr-1"></i>휴대폰에서는 PDF가 안 보일 수 있어요. 그때는 아래 <b>새 창에서 열기</b>나 <b>PDF</b>를 눌러 주세요.</div>';
+        '<i class="fa-solid fa-circle-info text-[#e59b00] mr-1"></i>PDF는 구글 문서 뷰어로 보여 줍니다. 화면이 비어 있으면 아래 <b>새 창에서 열기</b>나 <b>PDF</b>를 눌러 주세요.</div>';
   }
 
   function pvHwp(f, plan) {

@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v51'; // v51: 평점 팝업 순서 정리(나중에 버튼 하단) — rating.js 갱신
+const CACHE = 'seosikwang-v52'; // v52: PDF 미리보기 = 구글 문서 뷰어 + 사업보고 식순 — app.js 갱신
 const SHELL = ['./', './index.html', './app.js', './rating.js', './guides.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {

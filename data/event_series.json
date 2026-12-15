@@ -336,8 +336,43 @@
    {
     "type": "xlsx",
     "url": "forms/event/ev-toast-collection.xlsx",
-    "size": 12868,
+    "size": 12872,
     "filename": "ev-toast-collection.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil",
+  "xlsxTier": null,
+  "dept": "행사·의전",
+  "subcat": "행사·의전"
+ },
+ {
+  "id": "ev-business-report-order",
+  "name": "사업보고 식순",
+  "cat": "민간·회사",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 서식왕이 직접 만든 참고 양식",
+  "kw": [
+   "사업보고",
+   "식순",
+   "사업보고회",
+   "정기총회",
+   "총회",
+   "보고회",
+   "행사",
+   "의전",
+   "사회자",
+   "시상",
+   "연차보고"
+  ],
+  "note": "사업보고(정기총회) 진행 순서표. 개회→국민의례→내빈 소개→사업보고→시상→인사말·격려사→기념 촬영→폐회.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/event/ev-business-report-order.xlsx",
+    "size": 13241,
+    "filename": "ev-business-report-order.xlsx",
     "label": "엑셀"
    }
   ],
