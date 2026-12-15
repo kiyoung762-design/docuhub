@@ -75777,5 +75777,704 @@
   "xlsxTier": null,
   "dept": "생활·예절",
   "subcat": "생활·예절"
+ },
+ {
+  "id": "proposal-business-proposal",
+  "name": "사업 제안서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "사업제안서",
+   "제안서",
+   "사업제안",
+   "제안서양식",
+   "businessproposal"
+  ],
+  "note": "거래처·발주처에 사업을 제안할 때 쓰는 기본 제안서. 배경·범위·일정·비용·기대효과를 한 권으로 정리합니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/business-proposal.docx",
+    "size": 41833,
+    "filename": "business-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-new-business-proposal",
+  "name": "신규사업 제안서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "신규사업",
+   "신사업",
+   "사업제안",
+   "신규사업제안서",
+   "사업화",
+   "newbusiness"
+  ],
+  "note": "새로 시작할 사업을 사내 의사결정권자나 투자·제휴 상대에게 제안하는 문서. 시장·실행·자금·리스크를 함께 담습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/new-business-proposal.docx",
+    "size": 41467,
+    "filename": "new-business-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-product-proposal",
+  "name": "제품·서비스 제안서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "제품제안서",
+   "서비스제안서",
+   "제품소개",
+   "납품제안",
+   "도입제안",
+   "productproposal"
+  ],
+  "note": "특정 제품이나 서비스를 거래처에 소개하고 구매·도입을 제안하는 문서. 사양·비교·견적·납기를 담습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/product-proposal.docx",
+    "size": 41395,
+    "filename": "product-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-service-proposal",
+  "name": "용역 제안서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "용역제안서",
+   "용역",
+   "도급제안",
+   "위탁제안",
+   "유지보수제안",
+   "serviceproposal"
+  ],
+  "note": "인력·기술을 제공하는 용역(청소·경비·유지보수·컨설팅 등)을 제안하는 문서. 범위·인력·단가·관리 방법을 담습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/service-proposal.docx",
+    "size": 41218,
+    "filename": "service-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-si-proposal",
+  "name": "시스템 구축 제안서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "시스템구축",
+   "SI제안서",
+   "구축제안",
+   "정보시스템",
+   "개발제안",
+   "si"
+  ],
+  "note": "정보시스템·홈페이지·앱 구축을 제안하는 문서. 요구사항 대응·구성도·방법론·투입 인력·일정·유지보수를 담습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/si-proposal.docx",
+    "size": 42201,
+    "filename": "si-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-marketing-proposal",
+  "name": "마케팅·광고 대행 제안서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "마케팅제안서",
+   "광고대행",
+   "대행제안",
+   "홍보제안",
+   "퍼포먼스",
+   "marketing"
+  ],
+  "note": "광고·홍보·SNS·퍼포먼스 마케팅 대행을 제안하는 문서. 진단·전략·매체·예산·성과 지표를 담습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/marketing-proposal.docx",
+    "size": 41708,
+    "filename": "marketing-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-technical-proposal",
+  "name": "기술 제안서(입찰)",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "기술제안서",
+   "입찰제안서",
+   "입찰",
+   "공고",
+   "제안서",
+   "technicalproposal"
+  ],
+  "note": "공공·민간 입찰에 기술 제안서를 낼 때 쓰는 문서. 공고 확인부터 요구사항 대응·기술 방안·인력·일정·제출 서류까지 담습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/technical-proposal.docx",
+    "size": 42257,
+    "filename": "technical-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-rfp-form",
+  "name": "제안요청서(RFP)",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "RFP",
+   "제안요청서",
+   "제안요청",
+   "입찰공고",
+   "요구사항정의",
+   "rfp"
+  ],
+  "note": "발주자가 제안서를 받기 전에 배포하는 RFP 양식. 사업 개요·요구사항·평가 기준·제출 방법을 정해 줍니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/rfp-form.docx",
+    "size": 41677,
+    "filename": "rfp-form.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-partnership-proposal",
+  "name": "협력·제휴 제안서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "제휴제안서",
+   "협력제안",
+   "업무제휴",
+   "MOU",
+   "파트너십",
+   "partnership"
+  ],
+  "note": "다른 회사·기관과 업무 제휴·판매 협력을 제안하는 문서. 서로 주고받을 것과 역할·수익 배분을 정합니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/partnership-proposal.docx",
+    "size": 41026,
+    "filename": "partnership-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-investment-proposal",
+  "name": "투자 유치 제안서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "투자제안서",
+   "투자유치",
+   "IR",
+   "사업계획",
+   "지분투자",
+   "investment"
+  ],
+  "note": "개인투자자·기관·지원사업에 투자를 요청하는 문서. 사업 구조·시장·자금 사용·회수 계획을 담습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/investment-proposal.docx",
+    "size": 41466,
+    "filename": "investment-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-sponsorship-proposal",
+  "name": "후원·협찬 제안서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "후원제안서",
+   "협찬제안",
+   "스폰서",
+   "후원요청",
+   "행사협찬",
+   "sponsorship"
+  ],
+  "note": "행사·단체·프로젝트에 후원이나 협찬을 요청하는 문서. 후원사가 얻는 노출과 비용, 정산 방식을 담습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/sponsorship-proposal.docx",
+    "size": 41092,
+    "filename": "sponsorship-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-public-task-proposal",
+  "name": "공공기관 과업 제안서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "과업제안서",
+   "공공제안",
+   "용역과업",
+   "지자체사업",
+   "수행계획",
+   "publictask"
+  ],
+  "note": "공공기관·지자체 사업의 과업 수행 계획을 제안하는 문서. 과업 이해·추진 체계·산출물·정산·보안을 담습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/public-task-proposal.docx",
+    "size": 41352,
+    "filename": "public-task-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-research-proposal",
+  "name": "연구용역 제안서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "연구용역",
+   "연구제안서",
+   "정책연구",
+   "조사용역",
+   "연구계획",
+   "research"
+  ],
+  "note": "정책연구·조사·평가 같은 연구용역을 제안하는 문서. 연구 설계·방법·일정·인력·윤리를 담습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/research-proposal.docx",
+    "size": 41264,
+    "filename": "research-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-construction-proposal",
+  "name": "인테리어·공사 견적 제안서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "공사견적",
+   "인테리어견적",
+   "공사제안서",
+   "견적제안",
+   "시공제안",
+   "construction"
+  ],
+  "note": "인테리어·설비 공사를 수주하기 위해 공사 범위·자재·일정·금액을 제시하는 문서. 변경·추가 조건을 함께 둡니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/construction-proposal.docx",
+    "size": 41825,
+    "filename": "construction-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-training-proposal",
+  "name": "교육과정 제안서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "교육과정",
+   "교육제안서",
+   "연수제안",
+   "직무교육",
+   "사내교육",
+   "training"
+  ],
+  "note": "기업·기관에 사내교육·직무교육 과정을 제안하는 문서. 교육 목표·과목·강사·운영·평가를 담습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/training-proposal.docx",
+    "size": 41142,
+    "filename": "training-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-event-proposal",
+  "name": "이벤트·행사 기획 제안서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "행사기획",
+   "이벤트제안서",
+   "행사제안",
+   "기획제안",
+   "운영대행",
+   "eventplan"
+  ],
+  "note": "행사·이벤트 기획과 운영을 제안하는 문서. 기획 의도·프로그램·동선·인력·예산·안전을 담습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/event-proposal.docx",
+    "size": 41597,
+    "filename": "event-proposal.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-proposal-accept-notice",
+  "name": "제안 수락 통지서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "제안수락",
+   "수락통지",
+   "채택통지",
+   "낙찰통지",
+   "선정통지",
+   "acceptance"
+  ],
+  "note": "제출받은 제안을 채택한다는 사실과 다음 절차를 알리는 통지서. 조건·일정·연락처를 함께 적습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/proposal-accept-notice.docx",
+    "size": 40180,
+    "filename": "proposal-accept-notice.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-proposal-reject-notice",
+  "name": "제안 거절 통지서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "제안거절",
+   "거절통지",
+   "미채택",
+   "탈락통지",
+   "결과통지",
+   "rejection"
+  ],
+  "note": "제출받은 제안을 채택하지 않기로 했음을 알리는 통지서. 사유·자료 반환·향후 거래 가능성을 담습니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/proposal-reject-notice.docx",
+    "size": 39901,
+    "filename": "proposal-reject-notice.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-proposal-summary",
+  "name": "제안서 요약서",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "제안요약",
+   "요약서",
+   "제안서표지",
+   "제안개요",
+   "executivesummary",
+   "summary"
+  ],
+  "note": "두꺼운 제안서 앞에 붙이는 1~2장 요약. 의사결정권자가 이것만 읽어도 판단할 수 있게 만듭니다.",
+  "formats": [
+   {
+    "type": "docx",
+    "url": "forms/proposal/proposal-summary.docx",
+    "size": 40388,
+    "filename": "proposal-summary.docx",
+    "label": "워드(DOCX)"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-proposal-ledger",
+  "name": "제안서 관리대장",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "제안관리",
+   "제안서대장",
+   "제안목록",
+   "입찰관리",
+   "수주관리",
+   "proposallog"
+  ],
+  "note": "제안 건별 접수·마감·제출·결과를 한 장에 모아 관리합니다. 건수·수락률·수락 금액이 자동 집계됩니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/proposal/proposal-ledger.xlsx",
+    "size": 8611,
+    "filename": "proposal-ledger.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-proposal-score",
+  "name": "제안서 평가표",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "제안평가",
+   "평가표",
+   "내부검토",
+   "제안서검토",
+   "배점",
+   "scoring"
+  ],
+  "note": "우리가 낼 제안서를 내부에서 미리 평가하는 표. 항목별 배점과 착안점, 득점률을 한 장으로 봅니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/proposal/proposal-score.xlsx",
+    "size": 11027,
+    "filename": "proposal-score.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-proposal-compare",
+  "name": "제안 비교 평가표",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "제안비교",
+   "업체평가",
+   "비교평가",
+   "업체선정",
+   "제안서비교",
+   "comparison"
+  ],
+  "note": "여러 업체의 제안을 같은 항목·배점으로 비교합니다. 받은 제안을 고를 때 쓰는 표입니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/proposal/proposal-compare.xlsx",
+    "size": 7393,
+    "filename": "proposal-compare.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-proposal-quote-calc",
+  "name": "제안 견적 산출표",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "견적산출",
+   "원가계산",
+   "제안가격",
+   "견적서",
+   "노무비",
+   "costsheet"
+  ],
+  "note": "제안 금액을 항목별로 쌓아 올리는 산출표. 직접비에 요율을 적용해 공급가액과 총액까지 계산합니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/proposal/proposal-quote-calc.xlsx",
+    "size": 9522,
+    "filename": "proposal-quote-calc.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-proposal-staffing",
+  "name": "제안서 투입인력·일정 계획표",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "투입인력",
+   "MM",
+   "맨먼스",
+   "인력계획",
+   "인건비",
+   "staffing"
+  ],
+  "note": "제안 사업에 누가 몇 개월 들어가는지(MM)와 인건비를 계산합니다. 월별 투입 계획 시트가 함께 있습니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/proposal/proposal-staffing.xlsx",
+    "size": 9554,
+    "filename": "proposal-staffing.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
+ },
+ {
+  "id": "proposal-proposal-presentation",
+  "name": "제안서 발표·질의응답 준비표",
+  "cat": "민간·회사",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식 · 제안서 시리즈",
+  "source": "서식왕 (직접 제작)",
+  "basis": "법정 서식 아님 · 제안·입찰 실무 관용 양식",
+  "kw": [
+   "제안발표",
+   "질의응답",
+   "예상질문",
+   "PT준비",
+   "발표준비",
+   "qna"
+  ],
+  "note": "제안 발표 순서와 예상 질문·답변을 미리 정리합니다. 준비 여부와 담당을 함께 관리합니다.",
+  "formats": [
+   {
+    "type": "xlsx",
+    "url": "forms/proposal/proposal-presentation.xlsx",
+    "size": 7826,
+    "filename": "proposal-presentation.xlsx",
+    "label": "엑셀"
+   }
+  ],
+  "type": "civil"
  }
 ]
