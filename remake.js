@@ -1070,10 +1070,16 @@
       if (sw > 3600) sw = 3600;
       sideWidth = side ? 1600 : 0;
       leftWidth = CW - sw - sideWidth;
-      var colW = side ? [leftWidth, sideWidth, sw] : [leftWidth, sw];
-      var cells = '';
-      cells += tcXml({ w: leftWidth, borders: 'none', valign: 'top' }, co ? coXml(co) : '<w:p/>');
-      if (side) cells += tcXml({ w: sideWidth, borders: 'none', valign: 'top' }, sideXml(side));
+      var colW, cells = '';
+      if (!co) {
+        // 간결형(3판)은 회사 머리글이 없으니 문서 정보를 왼쪽 칸이 차지한다.
+        colW = [CW - sw, sw];
+        cells += tcXml({ w: CW - sw, borders: 'none', valign: 'top' }, side ? sideXml(side) : '<w:p/>');
+      } else {
+        colW = side ? [leftWidth, sideWidth, sw] : [leftWidth, sw];
+        cells += tcXml({ w: leftWidth, borders: 'none', valign: 'top' }, coXml(co));
+        if (side) cells += tcXml({ w: sideWidth, borders: 'none', valign: 'top' }, sideXml(side));
+      }
       cells += tcXml({ w: sw, borders: 'none', valign: 'top' }, signXml(sign, sw) + '<w:p><w:pPr><w:spacing w:after="0"/></w:pPr></w:p>');
       return tblXml(colW, trXml(cells, 0), { borders: 'none' }) + '<w:p><w:pPr><w:spacing w:after="0"/></w:pPr></w:p>';
     }
