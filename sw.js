@@ -1,6 +1,6 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v55'; // v55: 공사 가이드 하자보증 조문 보강 — guides.js 갱신
-const SHELL = ['./', './index.html', './app.js', './rating.js', './guides.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
+const CACHE = 'seosikwang-v56'; // v56: 서식 요청 게시판(requests.html·requests.js) 추가 · v55 하자보증 조문 보강 포함
+const SHELL = ['./', './index.html', './requests.html', './app.js', './requests.js', './rating.js', './guides.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

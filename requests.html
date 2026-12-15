@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>서식 요청 게시판 — 서식왕</title>
+  <meta name="description" content="없는 서식, 원하는 서식 이름으로 올려 주세요. 서식팀이 검토 후 서식왕 앱에 바로 반영합니다 — 보통 하루 안에." />
+  <meta name="theme-color" content="#FFB200" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&family=Inter:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    :root {
+      --cream: #fff8ec;
+      --gold: #ffb200;
+      --gold-deep: #b8791a;
+      --coral: #ff6b4a;
+      --purple: #7c5cff;
+      --teal: #12b8a6;
+      --ink: #2a2118;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: 'Noto Sans KR', 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page-bg {
+      background-image:
+        radial-gradient(circle at 12% -4%, rgba(255, 196, 92, .38), rgba(255, 248, 236, 0) 46%),
+        radial-gradient(circle at 92% 2%, rgba(124, 92, 255, .16), rgba(255, 248, 236, 0) 42%),
+        radial-gradient(circle at 60% 30%, rgba(18, 184, 166, .10), rgba(255, 248, 236, 0) 55%);
+    }
+    .btn-coral {
+      background: linear-gradient(180deg, #ff8a6b 0%, #ff5f3c 100%);
+      color: #fff;
+      box-shadow: 0 10px 22px -12px rgba(255, 95, 60, .9);
+    }
+    .panel {
+      background: #fff;
+      border: 2px solid #ffe4b0;
+      border-radius: 24px;
+      box-shadow: 0 18px 34px -30px rgba(184, 121, 26, .8);
+    }
+    .field {
+      width: 100%;
+      border: 2px solid #f0e3ca;
+      border-radius: 16px;
+      padding: 11px 13px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #241c14;
+      outline: none;
+      background: #fffdf8;
+      transition: border-color .15s ease, box-shadow .15s ease;
+    }
+    .field::placeholder { color: #c0ac8a; font-weight: 500; }
+    .field:focus { border-color: var(--gold); box-shadow: 0 0 0 4px rgba(255, 178, 0, .16); background: #fff; }
+
+    .badge {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 3px 9px; border-radius: 999px;
+      font-size: 10.5px; font-weight: 900; letter-spacing: -.2px; line-height: 1.5;
+      border: 1.5px solid transparent; white-space: nowrap;
+    }
+    .badge i { font-size: 9.5px; }
+    .badge-requested { background: #fff4e0; border-color: #ffd37a; color: #8a5a00; }
+    .badge-reviewing { background: #f1ecff; border-color: #cfc1ff; color: #4b31b8; }
+    .badge-applied { background: #e9fbf3; border-color: #9ae3c4; color: #0f7a55; }
+    .badge-rejected { background: #f4f2ef; border-color: #e2dbd1; color: #8a7f70; }
+
+    .req-card {
+      background: #fff; border: 2px solid #f2e3c8; border-radius: 20px;
+      padding: 13px 14px;
+    }
+    .req-card.is-applied { border-color: #b7ead4; background: linear-gradient(180deg, #f7fffb 0%, #ffffff 62%); }
+    .req-title { margin-top: 6px; font-size: 14px; font-weight: 900; color: #241c14; line-height: 1.4; letter-spacing: -.3px; }
+    .req-desc { margin-top: 3px; font-size: 12px; font-weight: 500; color: #6b5a45; line-height: 1.6; white-space: pre-line; }
+    .req-meta { margin-top: 7px; display: flex; flex-wrap: wrap; align-items: center; gap: 5px; font-size: 10.5px; font-weight: 700; color: #a6926f; }
+    .req-meta .dot { color: #d9c9ac; }
+    .req-open {
+      display: inline-flex; align-items: center; gap: 5px; margin-top: 9px;
+      padding: 6px 11px; border-radius: 999px;
+      background: #e9fbf3; border: 1.5px solid #9ae3c4; color: #0f7a55;
+      font-size: 11.5px; font-weight: 900; text-decoration: none;
+    }
+    .req-open i { font-size: 10px; }
+    .mine-dot {
+      display: inline-flex; align-items: center; padding: 2px 7px; border-radius: 999px;
+      background: #fff0ea; border: 1.5px solid #ffc0ad; color: #b3401c;
+      font-size: 9.5px; font-weight: 900;
+    }
+    .req-empty {
+      padding: 26px 14px; text-align: center; color: #8d8d96;
+      font-size: 12.5px; font-weight: 600; line-height: 1.65; white-space: pre-line;
+    }
+    .req-status { font-size: 12px; font-weight: 800; padding: 8px 10px; border-radius: 12px; line-height: 1.5; }
+    .req-ok { background: #e9fbf3; color: #0f7a55; }
+    .req-warn { background: #fff0ea; color: #b3401c; }
+
+    .tab {
+      flex: none; padding: 6px 13px; border-radius: 999px;
+      border: 2px solid #ffe3b0; background: #fff; color: #8a5a00;
+      font-size: 11.5px; font-weight: 900; line-height: 1.2;
+    }
+    .tab.is-on { background: #ffb200; border-color: #ffb200; color: #4a3200; box-shadow: 0 6px 14px -10px rgba(255, 178, 0, .95); }
+    .step { display: flex; gap: 8px; align-items: flex-start; }
+    .step-n {
+      flex: none; width: 18px; height: 18px; border-radius: 999px;
+      background: #fff1cf; border: 1.5px solid #ffd37a; color: #8a5a00;
+      font-size: 10px; font-weight: 900; display: flex; align-items: center; justify-content: center;
+    }
+    #req-left.is-full { color: #b3401c; }
+    #req-submit:disabled { opacity: .55; box-shadow: none; }
+  </style>
+</head>
+<body class="page-bg min-h-screen flex flex-col">
+
+  <!-- ===================== 헤더 ===================== -->
+  <header class="sticky top-0 z-40 bg-[#fffdf8]/92 backdrop-blur border-b-2 border-[#ffe4b0]">
+    <div class="max-w-3xl mx-auto px-3 sm:px-5">
+      <div class="h-14 sm:h-16 flex items-center gap-2">
+        <a href="index.html" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-white border-2 border-[#ffe0a8] text-[#8a5a00] text-[11.5px] font-extrabold active:scale-95" aria-label="서식왕으로 돌아가기">
+          <i class="fa-solid fa-chevron-left text-[10px]"></i>서식왕
+        </a>
+        <div class="flex items-center gap-2 min-w-0">
+          <img src="icons/seosikwang-face.png" alt="" class="w-8 h-8 object-contain" />
+          <div class="min-w-0">
+            <strong class="block text-[15px] font-black tracking-tight text-[#2a2118] leading-tight">서식 요청 게시판</strong>
+            <span class="block text-[10.5px] font-bold text-[#8a7860] truncate">올리면 서식팀이 검토 후 앱에 바로 반영</span>
+          </div>
+        </div>
+        <div class="ml-auto flex items-center gap-1.5">
+          <div id="pklAuth" class="flex items-center"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 w-full max-w-3xl mx-auto px-3.5 sm:px-5 py-4 sm:py-6 space-y-3.5">
+
+    <!-- 안내 -->
+    <section class="panel p-4 sm:p-5">
+      <div class="flex items-start gap-3">
+        <span class="shrink-0 w-10 h-10 rounded-2xl bg-[#fff1cf] border-2 border-[#ffd37a] flex items-center justify-center text-[#e59b00]"><i class="fa-solid fa-envelope-open-text"></i></span>
+        <div class="min-w-0">
+          <h1 class="text-[16px] sm:text-lg font-black text-[#241c14] leading-tight">원하는 서식을 올려 주세요</h1>
+          <p class="mt-1 text-[12px] sm:text-[13px] font-semibold text-[#6b5a45] leading-relaxed">
+            서식팀이 검토 후 반영해요 — <strong class="text-[#b3401c]">보통 하루 안에</strong>. 반영되면 카드에서 바로 내려받으실 수 있어요.
+          </p>
+        </div>
+      </div>
+      <div class="mt-3.5 grid gap-2 sm:grid-cols-3">
+        <div class="step"><span class="step-n">1</span><p class="text-[11.5px] font-bold text-[#6b5a45] leading-snug">서식 이름과 쓰임을 적어 올리기</p></div>
+        <div class="step"><span class="step-n">2</span><p class="text-[11.5px] font-bold text-[#6b5a45] leading-snug">서식팀이 원본을 찾아 검토</p></div>
+        <div class="step"><span class="step-n">3</span><p class="text-[11.5px] font-bold text-[#6b5a45] leading-snug">✅ 적용 완료 → 카드에서 내려받기</p></div>
+      </div>
+    </section>
+
+    <!-- 작성 -->
+    <section id="req-login-gate" class="panel p-4 sm:p-5">
+      <div class="flex items-start gap-2.5">
+        <i class="fa-solid fa-lock text-[#c9a86a] text-sm mt-0.5"></i>
+        <div>
+          <p class="text-[13px] font-black text-[#241c14]">로그인하면 요청을 올릴 수 있어요</p>
+          <p class="mt-1 text-[11.5px] font-semibold text-[#6b5a45] leading-relaxed">
+            구글 계정으로 로그인하면 요청이 게시판에 공개되고, <strong class="text-[#8a5a00]">내 요청</strong>에서 진행 상태를 볼 수 있어요. 이름은 <strong>김*영</strong>처럼 마스킹되어 표시됩니다.
+          </p>
+          <button type="button" id="gate-login" class="mt-2.5 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full btn-coral text-[12px] font-black active:scale-95">
+            <i class="fa-solid fa-right-to-bracket text-[11px]"></i>구글 계정으로 로그인
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="req-write" class="panel p-4 sm:p-5 hidden">
+      <div class="flex items-center justify-between gap-2">
+        <h2 class="text-[13.5px] font-black text-[#241c14]"><i class="fa-solid fa-pen-to-square text-[#ffb200] mr-1"></i>요청 올리기</h2>
+        <span id="req-who" class="text-[10.5px] font-bold text-[#a6926f]"></span>
+      </div>
+      <form id="req-form" class="mt-2.5 space-y-2.5" novalidate>
+        <p id="req-context" class="hidden text-[11px] font-bold text-[#8a5a00] bg-[#fff8ea] border border-[#ffe0a8] rounded-xl px-2.5 py-1.5"></p>
+        <div>
+          <label for="req-title-input" class="block text-[11.5px] font-black text-[#5a4a35] mb-1">어떤 서식인가요? <span class="text-[#b3401c]">*</span></label>
+          <input id="req-title-input" type="text" maxlength="80" autocomplete="off" placeholder="예: 임대차 계약 해지 통지서" class="field" />
+          <p class="mt-1 text-[10px] text-[#a6926f] text-right"><span id="req-count-title">0</span>/80</p>
+        </div>
+        <div>
+          <label for="req-desc-input" class="block text-[11.5px] font-black text-[#5a4a35] mb-1">어디에 쓰시나요? <span class="text-[#b3401c]">*</span></label>
+          <textarea id="req-desc-input" rows="3" maxlength="500" placeholder="예: 집주인에게 보낼 거예요. 계약 만료 3개월 전에 보내야 해서요." class="field resize-none"></textarea>
+          <p class="mt-1 text-[10px] text-[#a6926f] text-right"><span id="req-count-desc">0</span>/500</p>
+        </div>
+        <p id="req-form-status" class="req-status hidden"></p>
+        <div class="flex items-center gap-2">
+          <span id="req-left" class="text-[10.5px] font-bold text-[#a6926f]"></span>
+          <button id="req-submit" type="submit" class="ml-auto inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full btn-coral text-[12.5px] font-black transition active:scale-95">
+            <i class="fa-solid fa-paper-plane text-[11px]"></i>요청 올리기
+          </button>
+        </div>
+        <p class="text-[10.5px] text-[#a6926f] leading-relaxed">올린 요청은 게시판에 공개됩니다. 회신이 필요한 내용(개인 연락처 등)은 적지 마세요.</p>
+      </form>
+    </section>
+
+    <!-- 서식팀 모드 (?admin=1 · 관리자 계정만 보임) -->
+    <section id="admin-box" class="panel p-4 sm:p-5 hidden" style="border-color:#ffc0ad;background:#fff9f6"></section>
+
+    <!-- 목록 -->
+    <section class="panel p-4 sm:p-5">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <h2 class="text-[13.5px] font-black text-[#241c14]"><i class="fa-solid fa-clipboard-list text-[#8a5a00] mr-1"></i>요청 목록</h2>
+          <p id="req-summary" class="mt-0.5 text-[10.5px] font-bold text-[#a6926f]">불러오는 중…</p>
+        </div>
+        <button type="button" id="req-refresh" class="shrink-0 w-8 h-8 rounded-full bg-white border-2 border-[#ffe0a8] text-[#8a5a00] text-[11px] active:scale-95" aria-label="새로고침">
+          <i class="fa-solid fa-rotate"></i>
+        </button>
+      </div>
+      <div class="mt-2.5 flex gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+        <button type="button" class="tab is-on" data-filter="all">전체</button>
+        <button type="button" class="tab" data-filter="mine">내 요청</button>
+        <button type="button" class="tab" data-filter="applied">✅ 적용 완료</button>
+      </div>
+      <div id="req-list" class="mt-3 space-y-2.5"></div>
+    </section>
+
+    <p class="text-center text-[10.5px] font-semibold text-[#a6926f] leading-relaxed pb-4">
+      서식왕 — 원서식은 원본 그대로, 찾는 건 3초<br />
+      <a href="index.html" class="text-[#8a5a00] underline">서식왕으로 돌아가기</a>
+    </p>
+  </main>
+
+  <div id="board-toast" class="hidden fixed left-1/2 -translate-x-1/2 bottom-8 z-[60] max-w-[86vw] px-4 py-2.5 rounded-full text-white text-[12px] font-bold shadow-lg text-center" style="background:rgba(36,28,20,.92)"></div>
+
+  <script src="pkl-auth.js"></script>
+  <script src="requests.js?v=202612151130"></script>
+  <script>
+    (function () {
+      function boot() {
+        if (window.PKL) {
+          window.PKL.mount(document.getElementById("pklAuth"), {
+            key: "docuhub",
+            toast: function (m) {
+              var t = document.getElementById("board-toast");
+              if (!t) return;
+              t.textContent = m;
+              t.classList.remove("hidden");
+              setTimeout(function () { t.classList.add("hidden"); }, 2600);
+            }
+          });
+        }
+        var gate = document.getElementById("gate-login");
+        if (gate) gate.addEventListener("click", function () {
+          if (window.PKL) window.PKL.signIn();
+        });
+        if (window.REQBOARD) window.REQBOARD.init();
+      }
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+      else boot();
+    })();
+  </script>
+</body>
+</html>

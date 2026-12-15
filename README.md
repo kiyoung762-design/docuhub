@@ -304,6 +304,26 @@ python3 tools/check_links.py --only xlsx
 요청이 새 서식(예: 영수증·합의서)이면 위 절차에 더해 `forms.js` 에 `type: "free"` 항목을 추가하고
 카테고리 집계·안내 모달의 자유 양식 개수 문구도 갱신합니다.
 
+## 서식 요청 게시판 (2026-12-15)
+
+없는 서식을 요청하던 구글 폼을 앱 안 **공개 게시판**으로 옮겼습니다 (`requests.html` + `requests.js`).
+
+- **어디서 들어가나** — 메뉴의 「서식 요청 게시판」, 검색 결과 아래 안내 카드, 검색이 없을 때 「서식 추가 요청하기」.
+  카드의 「엑셀판 요청 / 이 양식 다시 만들기 요청」도 게시판으로 넘어가며 서식 이름이 미리 채워집니다.
+- **누가 올리나** — 구글 로그인한 사람만. 이름은 `김*영`처럼 **마스킹**해서 공개됩니다. 비로그인은 목록만 봅니다.
+- **하루 5건** — 올리기 직전에 그 사람의 오늘 요청 수를 다시 세어 막습니다(`DAILY_LIMIT`).
+- **상태** — `requested`(접수됨) → `reviewing`(검토 중) → `applied`(✅ 적용 완료) / `rejected`(보류).
+  적용 완료 카드에는 「서식 받으러 가기」가 붙고, `appliedFormId` 가 있으면 `index.html?id=<서식ID>` 로 바로 열립니다(없으면 이름으로 검색).
+- **서식팀 모드** — 관리자(`kiyoung762@gmail.com`)로 로그인한 뒤 `requests.html?admin=1` 을 열면 각 요청에 상태 버튼과 서식 ID 칸이 나옵니다.
+  버튼을 누르면 Firestore `form_requests/{id}` 의 `status`·`appliedAt`·`appliedFormId` 만 바뀝니다.
+- **데이터** — 컬렉션 `form_requests` (이름 고정, 후속 자동화가 이 컬렉션을 읽습니다)
+  `title, desc, uid, nickname, status, kind, createdAt` (+ 관리자가 넣는 `appliedAt, appliedFormId`, 요청 출처 `formId, formName`).
+- **보안 규칙** — `firestore.rules` 의 `form_requests` 블록. 읽기는 누구나, 만들기는 로그인 본인만·상태는 `requested` 로 시작,
+  상태 변경·삭제는 관리자 이메일만. 게시는 Firebase 콘솔(Firestore → 규칙)에서 하며, 다른 앱이 쓰는 `users/...` 블록은 그대로 두고 이 블록만 더합니다.
+- 게시판이 아직 규칙을 못 받은 상태(권한 오류)에서는 요청을 잃지 않도록 **예비 요청서(기존 구글 폼)** 링크가 뜽니다.
+
+요청이 들어오면: `requests.html?admin=1` 에서 「검토 중」으로 바꾸고 → 서식을 `forms/…` 에 추가한 뒤 서식 ID를 적고 「✅ 적용」을 누릅니다.
+
 ## 색인 출처
 
 | 출처 | 무엇을 |

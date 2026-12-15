@@ -1,0 +1,55 @@
+rules_version = '2';
+/* ============================================================================
+ * 서식왕 · Firestore 보안 규칙 (giyeong-apps)
+ * ----------------------------------------------------------------------------
+ * ▣ 이 파일은 '의도한 최종 규칙'의 기준본입니다. 실제 게시는 Firebase 콘솔
+ *   (Firestore → 규칙)이나 Firebase Rules API 로 하며, 게시할 때는 기존 규칙의
+ *   다른 블록(다른 앱이 쓰는 컬렉션)을 지우지 말고 이 블록만 더해야 합니다.
+ *
+ * ▣ form_requests — 서식 요청 게시판 (requests.html / requests.js)
+ *   · 읽기: 누구나 (비로그인 방문자도 게시판을 본다)
+ *   · 만들기: 로그인한 본인 문서만, 상태는 반드시 'requested' 로 시작
+ *   · 상태 변경·삭제: 서식팀(관리자 이메일)만 — 작성자·본문은 못 바꾼다
+ * ==========================================================================*/
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    /* 앱 데이터 — 로그인한 본인 것만 (급똥·산타박스·서식왕·사건파일 공통) */
+    match /users/{uid}/{document=**} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    /* 서식 요청 게시판 */
+    match /form_requests/{docId} {
+      function isAdmin() {
+        return request.auth != null
+          && request.auth.token.email != null
+          && request.auth.token.email.lower() == 'kiyoung762@gmail.com';
+      }
+
+      allow read: if true;
+
+      allow create: if request.auth != null
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.status == 'requested'
+        && request.resource.data.nickname is string
+        && request.resource.data.nickname.size() <= 20
+        && request.resource.data.title is string
+        && request.resource.data.title.size() >= 2
+        && request.resource.data.title.size() <= 80
+        && request.resource.data.desc is string
+        && request.resource.data.desc.size() >= 2
+        && request.resource.data.desc.size() <= 500
+        && request.resource.data.createdAt is timestamp;
+
+      // 서식팀이 상태만 바꾼다 (접수됨 → 검토 중 → ✅ 적용 완료 / 보류)
+      allow update: if isAdmin()
+        && request.resource.data.uid == resource.data.uid
+        && request.resource.data.title == resource.data.title
+        && request.resource.data.desc == resource.data.desc
+        && request.resource.data.status in ['requested', 'reviewing', 'applied', 'rejected'];
+
+      allow delete: if isAdmin();
+    }
+  }
+}

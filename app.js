@@ -508,8 +508,22 @@
       (fmt.size ? '<span style="opacity:.72" class="font-bold">' + kb(fmt.size) + '</span>' : '') + '</a>';
   }
 
-  // ---------- 수정·엑셀판 요청 시트 (앱 안에서 바로 보냅니다) ----------
+  // ---------- 서식 요청 → 요청 게시판(requests.html) ----------
+  // 2026-12-15: 구글 폼으로 보내던 요청을 앱 안 공개 게시판으로 옮겼다.
+  //   · 게시판이 Firestore form_requests 에 기록하고, 서식팀이 검토해 status 를 바꾼다.
+  //   · 아래 REQ/modal/submitRequest 코드는 이전 구글 폼 경로(버튼에서 떼어 냄) — 기록용으로 남긴다.
   var REQ = { open: false, form: null, kind: 'free' };
+
+  // 게시판 주소 만들기 (요청 내용을 미리 채워 넘긴다)
+  function boardUrl(params) {
+    var parts = [];
+    Object.keys(params || {}).forEach(function (k) {
+      var v = params[k];
+      if (v == null || v === '') return;
+      parts.push(encodeURIComponent(k) + '=' + encodeURIComponent(v));
+    });
+    return 'requests.html' + (parts.length ? '?' + parts.join('&') : '');
+  }
 
   function requestKindLabel(kind) {
     if (kind === 'excel') return '엑셀판 요청';
@@ -520,22 +534,9 @@
   function openRequest(id, kind) {
     var f = idOf(id);
     if (!f) return;
-    REQ.open = true;
-    REQ.form = f;
-    REQ.kind = kind || (f.type === 'free' ? 'free' : 'excel');
-    $('req-title').textContent = requestKindLabel(REQ.kind);
-    $('req-name').readOnly = true;
-    $('req-name-label').textContent = '서식명';
-    $('req-body-label').textContent = REQ.kind === 'excel' ? '어떤 점이 아쉬웠나요?' : '어떻게 바꾸면 좋을까요?';
-    $('req-name').value = f.name;
-    $('req-basis').textContent = f.basis || '';
-    $('req-body').value = '';
-    $('req-status').classList.add('hidden');
-    $('req-submit').disabled = false;
-    $('req-submit').textContent = '보내기';
-    $('request-modal').classList.remove('hidden');
-    document.body.style.overflow = 'hidden';
-    setTimeout(function () { $('req-body').focus(); }, 60);
+    // 게시판에서 이 서식 이름·종류를 미리 채워 연다
+    var k = kind || (f.type === 'free' ? 'free' : 'excel');
+    location.href = boardUrl({ title: f.name, kind: k, formid: f.id, formname: f.name });
   }
   window.openRequest = openRequest;
 
@@ -549,23 +550,8 @@
   // 검색 결과가 없을 때 — 검색어를 그대로 요청서에 채워 한 번에 보냅니다.
   function openNewRequest(query) {
     var q = String(query == null ? (state.q || state.cat) : query).trim();
-    REQ.open = true;
-    REQ.form = null;
-    REQ.kind = 'new';
-    REQ.query = q;
-    $('req-title').textContent = '새 서식 요청';
-    $('req-name-label').textContent = '어떤 서식인가요?';
-    $('req-name').readOnly = false;
-    $('req-name').value = q;
-    $('req-basis').textContent = '찾는 서식이 없으면 서식왕 팀이 직접 찾아 올려 드려요 (보통 하루 안에).';
-    $('req-body-label').textContent = '어디에 쓰시나요? (선택)';
-    $('req-body').value = '';
-    $('req-status').classList.add('hidden');
-    $('req-submit').disabled = false;
-    $('req-submit').textContent = '요청 보내기';
-    $('request-modal').classList.remove('hidden');
-    document.body.style.overflow = 'hidden';
-    setTimeout(function () { $('req-name').focus(); }, 60);
+    // 검색어를 그대로 채워 게시판으로 넘긴다 (게시판이 요청을 받는다)
+    location.href = boardUrl({ title: q, kind: 'new' });
   }
   window.openNewRequest = openNewRequest;
 
@@ -665,33 +651,9 @@
     try { if (window.PKL && window.PKL.user()) window.PKL.put(REQ_COL, id, item); } catch (e) { }
   }
   function openMyRequests() {
-    if (!window.PKL) {
-      shareToast('내 요청 기록을 불러오지 못했어요');
-      return;
-    }
-    window.PKL.sheet(function () {
-      var list = loadReqLog();
-      return {
-        title: '📋 내 요청',
-        subtitle: window.PKL.user() ? '로그인한 계정과 이어지는 중' : '이 기기에만 저장돼요',
-        accent: '#ffb200',
-        empty: '아직 보낸 요청이 없어요.\n찾는 서식이 없으면 앱에서 요청을 보내 보세요.',
-        items: list.map(function (it) {
-          return {
-            id: it.id,
-            title: it.title || '(제목 없음)',
-            sub: (it.kind ? it.kind + ' · ' : '') + reqDateText(it.at),
-            removeLabel: '지우기',
-            onRemove: function () {
-              var rest = loadReqLog().filter(function (x) { return x.id !== it.id; });
-              saveReqLog(rest);
-              reqCountPaint();
-              try { if (window.PKL && window.PKL.user()) window.PKL.del(REQ_COL, it.id); } catch (e) { }
-            }
-          };
-        })
-      };
-    });
+    // 게시판의 '내 요청' 탭이 이 기기 기록까지 대신한다
+    location.href = 'requests.html#mine';
+    return;
   }
   window.openMyRequests = openMyRequests;
 

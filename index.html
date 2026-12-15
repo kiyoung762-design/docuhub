@@ -194,6 +194,7 @@
       <div class="p-3 grid grid-cols-2 gap-1.5">
         <button type="button" data-guide-list="1" onclick="closeMenu()" class="menu-item"><i class="fa-solid fa-route text-[#e59b00]"></i>혼자하기 가이드</button>
         <button type="button" onclick="closeMenu();openMyRequests()" class="menu-item"><i class="fa-solid fa-clipboard-list text-[#8a5a00]"></i>내 요청 <b id="reqCount" style="display:none;background:#ffb200;color:#fff;border-radius:999px;padding:0 5px;font-size:10px;line-height:15px">0</b></button>
+        <a href="requests.html" class="menu-item"><i class="fa-solid fa-envelope-open-text text-[#b3401c]"></i>서식 요청 게시판</a>
         <a href="dojang.html" class="menu-item"><i class="fa-solid fa-stamp text-[#8a5a00]"></i>도장·싸인 만들기</a>
         <button type="button" onclick="closeMenu();shareApp()" class="menu-item"><i class="fa-solid fa-share-nodes text-[#8a5a00]"></i>카톡으로 공유</button>
         <a href="#sources" onclick="closeMenu()" class="menu-item"><i class="fa-solid fa-link text-[#d0a860]"></i>서식 원본 배포처</a>
@@ -368,7 +369,7 @@
             <button type="button" id="empty-req-btn" onclick="openNewRequest()" class="mt-2.5 w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full btn-coral text-[12.5px] font-black transition active:scale-95">
               <i class="fa-solid fa-paper-plane text-[11px]"></i><span id="empty-req-label">요청 보내기</span>
             </button>
-            <p class="mt-1.5 text-[10.5px] text-[#a6926f]">검색어가 요청서에 그대로 채워집니다. 한 번만 눌러 주세요.</p>
+            <p class="mt-1.5 text-[10.5px] text-[#a6926f]">요청 게시판에 검색어가 그대로 채워집니다. 한 번만 눌러 주세요.</p>
           </div>
 
           <div id="related-wrap" class="hidden mt-5 text-left max-w-2xl mx-auto">
@@ -388,6 +389,16 @@
           <p class="mt-3 text-[11px] text-[#a6926f]">회사·직장에서 쓰는 사무용 양식(민간·회사 171종, <strong class="text-[#b3401c]">회사·경리 94종</strong>)은 서식왕이 직접 만들어 두었습니다. 없는 양식은 카드의 요청 버튼으로 알려 주세요.</p>
         </div>
       </div>
+
+      <!-- 서식 요청 게시판 안내 -->
+      <a href="requests.html" class="mt-5 flex items-center gap-3 rounded-[22px] border-2 border-[#ffd9a3] bg-gradient-to-r from-[#fff8ea] to-[#fffdf8] p-3.5 sm:p-4 active:scale-[.99] transition">
+        <span class="shrink-0 w-10 h-10 rounded-2xl bg-[#fff1cf] border-2 border-[#ffd37a] flex items-center justify-center text-[#e59b00]"><i class="fa-solid fa-envelope-open-text"></i></span>
+        <span class="min-w-0 flex-1">
+          <strong class="block text-[12.5px] sm:text-[13.5px] font-black text-[#241c14]">원하는 서식, 요청 게시판에 올려 주세요</strong>
+          <span class="block mt-0.5 text-[11px] sm:text-[11.5px] font-semibold text-[#8a6a3a] leading-snug">서식팀이 검토 후 반영해요 — <b class="text-[#b3401c]">보통 하루 안에</b>. 다른 분들이 올린 요청도 볼 수 있어요.</span>
+        </span>
+        <i class="fa-solid fa-arrow-right text-[#c9a86a] text-xs shrink-0"></i>
+      </a>
 
       <!-- 안내 스트립 -->
       <div class="mt-6 rounded-[22px] border-2 border-[#d9f2ec] bg-[#f2fbf8] p-3.5 sm:p-4 flex items-start gap-2.5">
@@ -541,7 +552,7 @@
   <script src="guides.js?v=202612151125"></script>
   <script src="dept.js?v=202612142235"></script>
   <script src="agency.js?v=202612150745"></script>
-  <script src="app.js?v=202612151050"></script>
+  <script src="app.js?v=202612151130"></script>
   <script src="rating.js?v=202612151005"></script>
   <script src="agency-ui.js?v=202612150745"></script>
   <script src="remake.js?v=202612150800"></script>
