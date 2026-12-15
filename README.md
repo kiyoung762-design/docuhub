@@ -38,7 +38,7 @@ dept.js                 부서별 분류 12개 부서 (tools/build_dept.py 생�
 agency.js               관공서별 분류 10개 기관 묶음 (tools/build_agency.py 생성)
 agency-ui.js            관공서별 보기 + 분류 진입 탭(주제별·부서별·관공서별)
 rating.js               앱 평점 부탁 — 설치 앱을 '날짜가 다른 두 번째'로 열면 구글 플레이 평점 팝업 (PLAY_PACKAGE 상수)
-previews/               미리보기용 정적 HTML 2,155개 (forms/ 의 xlsx·docx 를 표·문단으로 구운 것, tools/build_previews.py)
+previews/               미리보기용 정적 HTML 2,158개 (forms/ 의 xlsx·docx 를 표·문단으로 구운 것, tools/build_previews.py)
 guides.js               혼자하기 가이드 27종(준비물·단계·방문처·기관 링크) + 등록면허세·인지대·상표료·취득세 계산기 (window.SEOGUIDE)
 bundles/                가이드별 서식 한 번에 받기 ZIP(한글+PDF·출처 목록) + manifest.js (tools/build_bundles.py)
 forms.js                서식 색인 데이터 (window.DOCUHUB_FORMS, 공식 818 + 자유 8 + 민간·회사 171 + 회사·경리 94)
