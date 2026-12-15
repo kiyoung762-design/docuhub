@@ -138,7 +138,7 @@
   }
 
   function headBlock(f, no, vv, title) {
-    var side;
+    var side = '';
     if (vv === 2) {
       side = '<div class="d-side">' +
         '<div>문서번호 : ' + esc(no) + '</div>' +
@@ -146,22 +146,21 @@
         '<div>보존기간 : ' + esc(keepOf(f)) + '</div>' +
         '<div>담당부서 : ' + esc(deptOf(f)) + '</div></div>';
     } else if (vv === 3) {
-      side = '<div class="d-side">' +
-        '<div>문서번호 ' + esc(no) + '</div>' +
-        '<div>작성일 ' + esc(today()) + '</div>' +
-        '<div>담당 ' + esc(deptOf(f)) + ' ○○○</div>' +
-        '<div>보존연한 ' + esc(keepOf(f)) + '</div></div>';
-    } else {
-      side = '';
+      side = '<div class="d-side v3side">' +
+        '<span>문서번호 ' + esc(no) + '</span>' +
+        '<span>작성일 ' + esc(today()) + '</span>' +
+        '<span>담당 ' + esc(deptOf(f)) + ' ○○○</span>' +
+        '<span>보존연한 ' + esc(keepOf(f)) + '</span></div>';
     }
     var head = '<div class="d-head">' +
       (vv === 3 ? '' : coBlock()) +
-      (vv === 2 ? side : '') +
+      (side || '') +
       signBox(vv) + '</div>';
     return head + metaGrid(f, no, vv) + titleBox(title, vv);
   }
 
   function metaGrid(f, no, vv) {
+    if (vv === 3) return '';
     var dept = deptOf(f), person = '○○○';
     var cells;
     if (vv === 2) {
@@ -532,7 +531,8 @@
     '#remake-sheet .d-coline{font-size:15px;font-weight:800;letter-spacing:.06em;color:#0f172a;line-height:1.35}' +
     '#remake-sheet .d-co-sub{font-size:9.5px;color:#4b5563;line-height:1.65}' +
     '#remake-sheet .d-side{font-size:9.5px;color:#374151;line-height:1.85;padding-right:2px;white-space:nowrap}' +
-    '#remake-sheet .d-side1{flex:0 0 auto}' +
+    '#remake-sheet .d-side.v3side{display:flex;flex-wrap:wrap;gap:2px 16px;white-space:normal;padding:0 10px 0 0}' +
+    '#remake-sheet .d-side.v3side span{white-space:nowrap}' +
     '#remake-sheet .d-sign{border-collapse:collapse;table-layout:fixed;flex:none}' +
     '#remake-sheet .d-sign th,#remake-sheet .d-sign td{border:1px solid #38414d;text-align:center;font-size:9px;padding:1px 0;font-weight:700;color:#111827}' +
     '#remake-sheet .d-sign th.cap{font-size:9.5px;letter-spacing:.32em;text-indent:.32em;background:#fbfcfd;padding:2px 0}' +
@@ -568,11 +568,11 @@
     '#remake-sheet .d-note ul{margin:1px 0 0;padding-left:11px;list-style:none}' +
     '#remake-sheet .d-note li{position:relative;margin:1px 0}' +
     '#remake-sheet .d-note li:before{content:"·";position:absolute;left:-8px;color:#6b7280}' +
-    '#remake-sheet .d-note.n3{border:none;border-top:1px dashed #d5dae2;background:#fff;padding:7px 0 0;margin-top:12px}' +
-    '#remake-sheet .d-note.n3 b{font-weight:700;color:#4b5563;margin-right:4px}' +
-    '#remake-sheet .d-note.n3 ul{display:inline;padding-left:0}' +
-    '#remake-sheet .d-note.n3 li{display:inline;margin-right:8px}' +
-    '#remake-sheet .d-note.n3 li:before{content:""}' +
+    '#remake-sheet .d-note.n3{display:block;border:none;border-top:1px dashed #d5dae2;background:#fff;padding:7px 0 0;margin-top:12px}' +
+    '#remake-sheet .d-note.n3 b{font-weight:700;color:#4b5563;margin-right:6px}' +
+    '#remake-sheet .d-note.n3 ul{display:block;padding-left:11px;margin-top:3px}' +
+    '#remake-sheet .d-note.n3 li{display:block;margin:0}' +
+    '#remake-sheet .d-note.n3 li:before{content:"·";position:absolute;left:-8px;color:#6b7280}' +
     '#remake-sheet .d-send{display:flex;justify-content:space-between;gap:8px;font-size:9px;color:#374151;border-top:1px solid #9ca3af;padding-top:5px;margin-top:13px}' +
     '#remake-sheet .d-foot{margin-top:12px;padding-top:6px;border-top:1px solid #e5e7eb;font-size:8.5px;color:#6b7280;text-align:center;letter-spacing:.01em;line-height:1.6}' +
     '#remake-sheet .v2 .d-foot{border-top:none;padding-top:2px}' +
@@ -1083,6 +1083,10 @@
   }
   function sideXml(side) {
     var out = '';
+    if (/(^|\s)v3side(\s|$)/.test(String(side.className || ''))) {
+      var parts = [].concat(collect(side, false, []));
+      return pXml(parts, { sz: 15, color: '374151', after: 20, line: 240 }) || '<w:p/>';
+    }
     for (var n = side.firstElementChild; n; n = n.nextElementSibling) {
       out += pXml(collect(n, false, []), { sz: 15, color: '374151', after: 0, line: 240 });
     }
