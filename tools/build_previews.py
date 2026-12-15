@@ -34,7 +34,7 @@ html,body{margin:0;padding:0;background:#efeadd;font-family:"Malgun Gothic","맑
 .tab.on{background:#ffb200;border-color:#ffb200;color:#3a2a00}
 table{border-collapse:collapse;table-layout:fixed;width:100%}
 td{border:1px solid #b6becf;padding:2px 4px;font-size:11px;line-height:1.45;vertical-align:middle;word-break:break-all;overflow-wrap:anywhere}
-td.l{text-align:left}td.c{text-align:center}td.r{text-align:right}
+td.l{text-align:left}td.c{text-align:center}td.r{text-align:right}td.e{border:0}
 h2{font-size:13px;margin:0 0 8px;color:#1f2a44}
 p.para{margin:0 0 5px;font-size:12px;line-height:1.65;word-break:keep-all}
 p.pc{text-align:center}p.pr{text-align:right}
@@ -80,7 +80,7 @@ def style_of(cell):
             st.append(f"color:{fc}")
     if fill:
         st.append(f"background:{fill}")
-    return cls, ";".join(st)
+    return cls, ";".join(st), bool(fill)
 
 
 def sheet_html(ws, wide):
@@ -120,9 +120,11 @@ def sheet_html(ws, wide):
             val = cell.value
             if isinstance(val, str) and val.startswith("="):
                 val = ""
-            cls, st = style_of(cell)
+            cls, st, has_fill = style_of(cell)
             span = merged.get((r, c))
-            attrs = f' class="{cls}"' if cls else ""
+            empty = val in (None, "") and not has_fill and not span
+            classes = ([cls] if cls else []) + (["e"] if empty else [])
+            attrs = f' class="{" ".join(classes)}"' if classes else ""
             if st:
                 attrs += f' style="{st}"'
             if span:
