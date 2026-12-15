@@ -61,7 +61,7 @@
     ['서비스', '서비스부'], ['경영', '경영부'], ['법무', '법무팀'], ['홍보', '홍보팀'], ['노무', '인사부']
   ];
   function deptOf(f) {
-    var a = String(f.agency || '');
+    var a = [f.agency, f.subcat, f.cat].filter(Boolean).join(' · ');
     var m = a.match(/·\s*([^\s·]+부|[^\s·]+실|[^\s·]+팀)/);
     if (m) return m[1];
     if (a.indexOf('인사부') >= 0) return '인사부';
@@ -72,7 +72,8 @@
     for (var i = 0; i < DEPT_WORDS.length; i++) if (a.indexOf(DEPT_WORDS[i][0]) >= 0) return DEPT_WORDS[i][1];
     return '담당부서';
   }
-  function has(name, words) {    for (var i = 0; i < words.length; i++) if (name.indexOf(words[i]) >= 0) return true;
+  function has(name, words) {
+    for (var i = 0; i < words.length; i++) if (name.indexOf(words[i]) >= 0) return true;
     return false;
   }
   function cleanName(f) { return String(f.name || '').replace(/\s*\(.*?\)\s*/g, '') || '문 서'; }
