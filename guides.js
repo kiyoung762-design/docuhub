@@ -3847,7 +3847,7 @@
         '<div class="flex items-start gap-3">' +
           '<div class="shrink-0 w-11 h-11 sm:w-12 sm:h-12 rounded-md bg-[#fffbeb] border border-[#e5e7eb] flex items-center justify-center text-xl">' + (window.SW_ICON ? SW_ICON(g.emoji) : '') + '</div>' +
           '<div class="min-w-0 flex-1">' +
-            '<span class="inline-flex items-center gap-1 text-[10.5px] font-bold text-[#be123c]"><i class="fa-solid fa-route text-[10px]"></i> 혼자하기 가이드</span>' +
+            '<span class="inline-flex items-center gap-1 text-[10.5px] font-semibold text-[#1d4ed8]"><i class="fa-solid fa-route text-[10px]"></i> 혼자하기 가이드</span>' +
             '<h3 class="text-[17px] sm:text-[19px] font-bold text-[#0f172a] leading-tight mt-0.5">' + esc(g.title) + '</h3>' +
             '<p class="mt-1 text-[11.5px] sm:text-[12.5px] text-[#475569] leading-snug">' + esc(g.tagline) + '</p>' +
           '</div>' +
@@ -4210,7 +4210,7 @@
     var html = '<div class="bg-white w-full sm:max-w-2xl rounded-t-lg sm:rounded-lg shadow-2xl border border-[#e5e7eb] max-h-[92vh] flex flex-col overflow-hidden">' +
       '<div class="px-4 sm:px-5 py-3.5 border-b border-[#e5e7eb] flex items-start justify-between gap-2 shrink-0 bg-[#ffffff]">' +
         '<div class="min-w-0">' +
-          '<span class="inline-flex items-center gap-1 text-[10px] font-bold text-[#be123c]"><i class="fa-solid fa-route text-[9px]"></i> 혼자하기 가이드</span>' +
+          '<span class="inline-flex items-center gap-1 text-[10px] font-semibold text-[#1d4ed8]"><i class="fa-solid fa-route text-[9px]"></i> 혼자하기 가이드</span>' +
           '<h3 class="text-[16px] sm:text-[18px] font-bold text-[#0f172a] leading-tight flex items-center gap-1.5"><span>' + (window.SW_ICON ? SW_ICON(g.emoji) : '') + '</span>' + esc(g.title) + '</h3>' +
         '</div>' +
         '<div class="shrink-0 flex items-center gap-1.5">' + (bundleOf(g) ? zipChip(g) : '') +
