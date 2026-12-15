@@ -271,6 +271,11 @@ def fill_form(ws, fid):
                 ta = g.text(*a2)
                 if ta is None or not ta.strip():
                     target = a2
+        # 값이 한 글자 폭짜리 칸에 세로로 쌓이지 않도록, 아주 좁은 칸은 쓰지 않는다
+        if target and len(norm(v)) >= 4:
+            tmr, tmc = g.span.get(target, (1, 1))
+            if width_pt(ws, target[1], tmc) < 24:
+                target = None
         if target:
             out[target] = (v, "value")
             pairs.append((t.replace("\n", " "), v))
@@ -357,6 +362,114 @@ def border_style(b):
     return (w, color, s in ("dashed", "dotted", "dashDot"))
 
 
+def cell_size(cell):
+    return max(6.0, min(11.5, float(cell.font.sz or 9.5) * 0.92))
+
+
+def est_w(text, size):
+    """글자 폭 어림 — 한글·한자 1.0em, 라틴·숫자 0.56em."""
+    return sum(size * (1.0 if ord(ch) > 0x2000 else 0.56) for ch in str(text))
+
+
+def alloc_widths(ws, g, out_map, usable, last_row=None):
+    """칸에 든 글자를 가로로 읽을 수 있게 열 폭을 정한다.
+
+    xlsx 복제본의 열 폭은 원본을 그대로 옮긴 값이라 아주 좁은 열이 흔하다. 그 비율만 따라가면
+    라벨이 한 글자씩 세로로 쌓인다. 그래서 칸마다 '가로로 읽히는 데 필요한 폭'(hard)과
+    '있으면 좋은 폭'(soft)을 재어, 모자라면 좁은 열을 살리고 넓은 열을 양보하게 나눈다.
+    """
+    ncol = ws.max_column
+    raw = [max(7.0, (ws.column_dimensions[get_column_letter(c)].width or 8.43) * 5.4)
+           for c in range(1, ncol + 1)]
+    k = usable / sum(raw)
+    base = [w * k for w in raw]
+
+    hard = [0.0] * ncol
+    soft = [0.0] * ncol
+    last = last_row or ws.max_row
+    for (r, c) in g.anchors:
+        if r > last:
+            continue
+        got = out_map.get((r, c))
+        text = str(got[0] if got else (g.text(r, c) or "")).replace("\x00", "\n")
+        if not text.strip():
+            continue
+        mr, mc = g.span.get((r, c), (1, 1))
+        size = cell_size(ws.cell(row=r, column=c))
+        widest = max([est_w(ln, size) for ln in text.split("\n")] or [0.0])
+        short = mr <= 2 and len(norm(text)) <= 20
+        span = range(c - 1, min(c - 1 + mc, ncol))
+        if short:                                   # 라벨·값: 두 줄 안에 들어가면 된다
+            req = widest + 5.0
+            if mc == 1 and req > 46:                # 한 열짜리 긴 라벨은 한 줄을 고집하지 않는다
+                req = min(req, max(24.0, req * 0.62))
+            for i in span:
+                hard[i] = max(hard[i], req / mc)
+        else:                                       # 긴 문장: 접히는 건 괜찮다
+            req = min(widest, 170.0) + 5.0
+            for i in span:
+                soft[i] = max(soft[i], req / mc)
+
+    MIN = 11.0
+    want = [max(base[i], hard[i], min(soft[i], 46.0), MIN) for i in range(ncol)]
+    total = sum(want)
+    if total > usable:
+        # 넘치면 필요한 폭을 그대로 비례해 줄이면 좁은 라벨 열만 학대당한다.
+        # 제곱근 쪽으로 눌러 담아 폭의 격차를 줄인다(넓은 열이 먼저 양보).
+        squeeze = [max(soft[i], hard[i], MIN) ** 0.55 for i in range(ncol)]
+        f = usable / sum(squeeze)
+        widths = [w * f for w in squeeze]
+        # 한 열이 필요 폭의 1.8배를 넘게 차지하지는 않게
+        widths = [min(widths[i], max(want[i] * 1.8, MIN)) for i in range(ncol)]
+        total = sum(widths)
+        if total > usable:
+            widths = [w * usable / total for w in widths]
+    else:
+        widths = list(want)
+        extra = usable - total                     # 남으면 원본 비율대로 조금씩 나누어 준다
+        pool = sum(base) or 1.0
+        for i in range(ncol):
+            widths[i] += extra * base[i] / pool
+
+    # 마무리: 한 글자도 못 들어가는 열을 만들지 않는다 — 넓은 열에서 덜어 채운다
+    # (열이 너무 많아 바닥 폭을 다 줄 수 없으면 포기하고 비례 축소를 유지한다)
+    FLOOR = min(12.0, usable / max(1, ncol) * 0.9)
+    thin = [i for i in range(ncol) if widths[i] < FLOOR - 0.05]
+    if thin:
+        need_total = sum(FLOOR if widths[i] < FLOOR else widths[i] for i in range(ncol))
+        if need_total <= usable + 0.5:
+            add = sum(FLOOR - widths[i] for i in thin)
+            for i in thin:
+                widths[i] = FLOOR
+            donors = sorted(range(ncol), key=lambda i: -widths[i])
+            while add > 0.01:
+                pool = sum(max(0.0, widths[i] - FLOOR) for i in donors)
+                if pool <= 0.01:
+                    break
+                for i in donors:
+                    take = min(add * (widths[i] - FLOOR) / pool, widths[i] - FLOOR)
+                    widths[i] -= take
+                    add -= take
+    total = sum(widths)
+    if total > usable + 0.5:                  # 쪽 밖으로 넘치지 않게 마지막으로 맞춘다
+        widths = [w * usable / total for w in widths]
+    return widths
+
+
+def fit_font(text, wpt, size, max_lines=3):
+    """칸 폭에 맞게 글자 크기를 줄인다(6pt까지). 세로로 한 글자씩 쌓이는 칸을 막는다."""
+    def lines_at(sz):
+        n = 0
+        for line in str(text).replace("\x00", "\n").split("\n"):
+            n += max(1, -(-int(est_w(line, sz) * 100) // int(wpt * 100)))
+        return n
+    sz = size
+    while sz > 5.4 and lines_at(sz) > max_lines:
+        sz = round(sz - 0.4, 2)
+    return sz
+
+
+
 def render(ws, out_map, name, out_path, nrows=None, max_pages=4):
     g = Grid(ws)
     orient = str(ws.page_setup.orientation or "").lower()
@@ -366,36 +479,10 @@ def render(ws, out_map, name, out_path, nrows=None, max_pages=4):
     usable_h = pagesize[1] - 2 * margin - 11 * mm - 12
     cap = usable_h * 0.85
 
-    ws_w = [max(7.0, (ws.column_dimensions[get_column_letter(c)].width or 8.43) * 5.4)
-            for c in range(1, ws.max_column + 1)]
-    scale = usable / sum(ws_w)
-    widths = [w * scale for w in ws_w]
-    # 너무 좁은 열은 최소 폭을 주고, 그만큼 넓은 열에서 덜어낸다 (세로로 한 글자씩 쌓이는 것 방지)
-    FLOOR = 15.0
-    for _ in range(3):
-        short = [i for i, w in enumerate(widths) if w < FLOOR]
-        if not short:
-            break
-        extra = sum(FLOOR - widths[i] for i in short)
-        for i in short:
-            widths[i] = FLOOR
-        donor = [i for i, w in enumerate(widths) if w > FLOOR + 0.5]
-        pool = sum(widths[i] - FLOOR for i in donor)
-        if pool <= 0:
-            break
-        for i in donor:
-            widths[i] = max(FLOOR, widths[i] - extra * (widths[i] - FLOOR) / pool)
-    total = sum(widths)
-    if total > usable:
-        widths = [max(6.0, w * usable / total) for w in widths]
-        k = usable / sum(widths)
-        widths = [w * k for w in widths]
-
-    def cell_size(cell):
-        return max(6.0, min(11.5, float(cell.font.sz or 9.5) * 0.92))
+    widths = alloc_widths(ws, g, out_map, usable, nrows)
 
     # ---- 줄마다 필요한 높이를 재어 고정한다 (원본 여백은 살리되 글자가 잘리지 않게)
-    plan, heights = [], []
+    plan, heights, needs = [], [], []
     for r in range(1, ws.max_row + 1):
         cells, need, has = [], 6.0, False
         for c in range(1, ws.max_column + 1):
@@ -411,24 +498,34 @@ def render(ws, out_map, name, out_path, nrows=None, max_pages=4):
                   "justify": TA_LEFT}.get(al, TA_CENTER)
             if mode == "label" and len(text) > 24:
                 ta = TA_LEFT
-            size = cell_size(cell)
+            size = fit_font(text, max(8.0, sum(widths[c - 1:c - 1 + mc]) - 3.2), cell_size(cell),
+                            2 if len(norm(text)) <= 5 else 3)
             if text:
                 has = True
-                wpt = sum(widths[c - 1:c - 1 + mc]) - 3
-                per = max(1, int(wpt / (size * 0.95)))
+                wpt = max(8.0, sum(widths[c - 1:c - 1 + mc]) - 3.2)
                 lines = 0
                 for line in str(text).replace("\x00", "\n").split("\n"):
-                    lines += max(1, -(-max(1, len(line)) // per))
-                need = max(need, lines * size * 1.2 + 2.4)
+                    lines += max(1, -(-int(est_w(line, size) * 100) // int(wpt * 100)))
+                need = max(need, lines * size * 1.25 + 2.6)
             cells.append((c, (mr, mc, text, mode, size, ta)))
         h = (ws.row_dimensions[r].height or 16.8) * 0.92
+        if has and need > 4:
+            h = min(h, need * 1.7 + 16)   # 원본에서 지나치게 높게 잡힌 빈 여백은 줄인다
         plan.append(cells)
-        heights.append(max(h, need) if has else 3.0)
+        minimal = min(usable_h - 4, need) if has else 3.0
+        heights.append(min(usable_h - 4, max(h, need)) if has else 3.0)
+        needs.append(minimal)
 
     last = ws.max_row
     if nrows:
         last = min(last, nrows)
-    plan, heights = plan[:last], heights[:last]
+    plan, heights, needs = plan[:last], heights[:last], needs[:last]
+
+    # 들어갈 수 있으면 한 쪽에 눌러 담는다 — 원본 여백만 줄이고 글자가 필요한 높이는 지킨다
+    if sum(heights) > usable_h >= sum(needs):
+        extra = sum(heights) - sum(needs)
+        take = (sum(heights) - usable_h) / extra if extra else 0.0
+        heights = [n + (h - n) * (1 - take) for h, n in zip(heights, needs)]
 
     def page_table(top, end, shrink=1.0):
         data, cmds = [], []
@@ -465,7 +562,7 @@ def render(ws, out_map, name, out_path, nrows=None, max_pages=4):
                     if bs:
                         w, col, dash = bs
                         cmds.append((cmd, span, w, col, 1 if dash else 0))
-                if (mr > 1 or mc > 1) and y1 > y0:
+                if mr > 1 or mc > 1:
                     cmds.append(("SPAN", (x0, y0), (x1, y1)))
                 try:
                     if cell.fill is not None and cell.fill.patternType == "solid":
@@ -547,10 +644,7 @@ def render(ws, out_map, name, out_path, nrows=None, max_pages=4):
 def badness(ws, out_map):
     """좁은 칸에 긴 글자가 세로로 쌓이는 칸의 수 — 많으면 정리표로 대신한다."""
     g = Grid(ws)
-    ws_w = [max(7.0, (ws.column_dimensions[get_column_letter(c)].width or 8.43) * 5.4)
-            for c in range(1, ws.max_column + 1)]
-    scale = 539 / sum(ws_w)
-    W = [w * scale for w in ws_w]
+    W = alloc_widths(ws, g, out_map, 539)
     bad = 0
     for (r, c) in g.anchors:
         got = out_map.get((r, c))
@@ -683,10 +777,12 @@ def main():
             except Exception:  # noqa: BLE001
                 pages = 0
         manifest[fid] = {"name": f["name"], "path": "forms/examples/%s.pdf" % fid,
-                         "pages": pages, "filled": filled}
+                         "pages": pages, "filled": filled,
+                         "method": "summary" if summary else "grid"}
         report.append((fid, f["name"], filled, pages, sorted(set(missed))))
-        print("%-34s %-36s 채움 %3d · %d쪽 · 못채움 %2d" % (
-            fid, f["name"][:34], filled, pages, len(set(missed))))
+        print("%-34s %-36s 채움 %3d · %d쪽 · %s · 못채움 %2d" % (
+            fid, f["name"][:34], filled, pages, "정리표" if summary else "격자",
+            len(set(missed))))
 
     if not args.report:
         with open(os.path.join(OUT, "manifest.json"), "w", encoding="utf-8") as fh:
