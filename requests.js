@@ -458,6 +458,8 @@
           st.classList.remove("hidden");
           $("req-title-input").value = "";
           $("req-desc-input").value = "";
+          $("req-count-title").textContent = "0";
+          $("req-count-desc").textContent = "0";
           state.prefill = { title: "", desc: "", kind: "new", formId: "", formName: "" };
           $("req-context").classList.add("hidden");
           btn.textContent = "요청 올리기";
