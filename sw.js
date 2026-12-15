@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v66'; // v60: 흰색 테마 전면 개편(색·타이포·아이콘) · v59 가이드 ZIP · v58 부서별 분류 정정
+const CACHE = 'seosikwang-v67'; // v67: 바로 다시 만들기 — 예스폼·비즈폼식 구성 3판 + 하루 3회 제한 · v66 흰색 테마 · v59 가이드 ZIP
 const SHELL = ['./', './index.html', './requests.html', './app.js', './requests.js', './rating.js', './guides.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './pkl-auth.js', './sw-sub.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
