@@ -37,12 +37,15 @@ app.js                  검색·렌더링 (의존성 없음)
 dept.js                 부서별 분류 12개 부서 (tools/build_dept.py 생성)
 agency.js               관공서별 분류 10개 기관 묶음 (tools/build_agency.py 생성)
 agency-ui.js            관공서별 보기 + 분류 진입 탭(주제별·부서별·관공서별)
+rating.js               앱 평점 부탁 — 설치 앱을 '날짜가 다른 두 번째'로 열면 구글 플레이 평점 팝업 (PLAY_PACKAGE 상수)
+previews/               미리보기용 정적 HTML 2,155개 (forms/ 의 xlsx·docx 를 표·문단으로 구운 것, tools/build_previews.py)
 guides.js               혼자하기 가이드 27종(준비물·단계·방문처·기관 링크) + 등록면허세·인지대·상표료·취득세 계산기 (window.SEOGUIDE)
 bundles/                가이드별 서식 한 번에 받기 ZIP(한글+PDF·출처 목록) + manifest.js (tools/build_bundles.py)
 forms.js                서식 색인 데이터 (window.DOCUHUB_FORMS, 공식 818 + 자유 8 + 민간·회사 171 + 회사·경리 94)
 forms/                  자유 양식 파일 (xlsx·docx, 빌드 산출물)
 forms/civil/            민간·회사 양식 파일 171종 (xlsx·docx, 빌드 산출물)
 forms/service/          서비스부(설치·AS·유지보수) 양식 39종 (tools/build_service.py)
+forms/event/            행사·의전 시리즈 12종 — 식순·안내 멘트·건배사·소감문 (tools/build_event_series.py)
 forms/essential/        실생활·실무 필수 양식 23종 (tools/build_service.py)
 forms/kyungri/          경리부 양식 파일 94종 (xlsx·docx, tools/build_kyungri.py 산출물)
 forms/premium/          프리미엄 자동계산 6종 (xlsx 5·docx 1, 빌드 산출물)
@@ -56,6 +59,8 @@ tools/build_civil.py    민간·회사 양식 1차 62종 생성 스크립트
 tools/build_civil2.py   민간·회사 양식 2차 100종 생성 + data/civil.json(162종) 색인
 tools/build_icons.py    앱 아이콘 생성 스크립트 (원본 PNG → 32·180·192·512·maskable)
 tools/verify_forms.py   만든 파일을 다시 읽어 구조·글자 확인
+tools/build_event_series.py 행사·의전 시리즈 12종 생성 + hrlib.write_index 로 색인 반영
+tools/build_previews.py xlsx·docx → previews/ HTML (미리보기 창이 fetch 해 iframe 에 넣음)
 tools/hwp_to_xlsx.py    법정 서식 HWP → XLSX 변환 + 자동 품질 게이트 (data/quality/, data/xlsx-report.json)
 tools/preview_xlsx.py   변환본을 PNG 로 그려 눈으로 확인 (빌드 도구, 배포물 아님)
 tools/check_links.py    배포 후 링크·내부 파일 재확인 스크립트
@@ -65,6 +70,28 @@ tools/build_startbiz.py 온라인법인설립시스템 기본정관 6종 색인 
 tools/build_corp_docs.py 법인 설립 자체 양식 9종 생성 (정관·의사록·주주명부 등)
 screens/                검증 캡처 (01~04 기존 화면, 05~10 서식왕·자유 양식)
 ```
+
+## 미리보기 창 (2026-12-15)
+
+카드의 **[미리보기]** 는 파일을 내려받지 않고 창(모달)에서 먼저 보여 줍니다. 형식별 처리:
+
+| 형식 | 처리 | 이유 |
+|---|---|---|
+| PDF (기관 배포) | `docs.google.com/viewer` 임베드 | 법제처·법원 PDF는 `Content-Disposition: attachment` 로 내려와 브라우저 창에 바로 그려지지 않습니다(내려받기로 빠짐). 뷰어가 서버에서 받아 그려 줍니다. |
+| 자체 제작 XLSX·DOCX | `previews/<경로>.html` 을 fetch 해 iframe 에 | 병합·열너비·글꼴·채우기·시트 탭을 살린 정적 HTML (라이브러리 없음, 오프라인 동작) |
+| HWP 원본 | 창 안 안내 + 내려받기 | 브라우저가 HWP 를 그릴 수 없습니다 |
+| 원본 페이지만 있는 서식 | 새 창으로 원본 페이지 | 미리보기할 파일이 없습니다 |
+
+`previews/` 는 `python3 tools/build_previews.py` 로 다시 굽습니다(바뀐 파일만, `--force` 전부). 어느 형식이든 창 아래에서 원본 파일을 바로 내려받을 수 있고, 로딩 실패 시에는 내려받기 폴백이 뜹니다.
+
+## 앱 평점 부탁 (rating.js)
+
+설치한 앱을 **날짜가 다른 두 번째**로 열면 「구글플레이에서 평점 남기기」 팝업을 한 번 띄웁니다.
+
+- `localStorage['sk_rate_v1']` 에 첫 실행일·실행 횟수·방문 날짜(days)를 남겨 두 번째 날을 판정합니다.
+- `rating.js` 위쪽 **`PLAY_PACKAGE`** 한 곳에 패키지명을 넣으면 `market://details?id=…` 로 열리고, 앱이 없으면 `play.google.com` 웹으로 넘어갑니다. **비어 있으면 팝업을 띄우지 않습니다**(출시 전 UX 보호).
+- 아쉬운 점은 한 줄 의견으로 기존 요청 구글 폼에 보냅니다. 한 번 답하면 다시 묻지 않습니다(`RETRY_DAYS=0` — 30일 뒤 한 번 더 원하면 30).
+- 확인용: 주소에 `?rate=1` 을 붙이면 강제로 띄웁니다.
 
 ## 아이콘
 
