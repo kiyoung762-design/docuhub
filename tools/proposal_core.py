@@ -12,6 +12,7 @@ sales_core.py 의 표·시트 규격(A4·맑은 고딕·머리글 음영·인쇄
 파일을 쓰지 않았고, 표 구성은 제안·입찰 실무 관행을 바탕으로 새로 짰습니다.
 """
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -80,7 +81,8 @@ def write_guide(doc, s):
         for r in p.runs:
             r.font.bold = True
         for i, g in enumerate(guide):
-            para(doc, f"{i + 1}. {g}", size=8.2, color="4A5568", after=1, indent=0.0)
+            text = re.sub(r"^\s*\d+\.\s*", "", g)   # spec 에 번호를 적어 둔 경우 중복 방지
+            para(doc, f"{i + 1}. {text}", size=8.2, color="4A5568", after=1, indent=0.0)
     if notes:
         para(doc, "유 의 사 항", size=8.8, bold=True, color="3F4A5F", before=9, after=2)
         section_note(doc, notes)
