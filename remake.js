@@ -570,9 +570,9 @@
     '#remake-sheet .d-note li:before{content:"·";position:absolute;left:-8px;color:#6b7280}' +
     '#remake-sheet .d-note.n3{display:block;border:none;border-top:1px dashed #d5dae2;background:#fff;padding:7px 0 0;margin-top:12px}' +
     '#remake-sheet .d-note.n3 b{font-weight:700;color:#4b5563;margin-right:6px}' +
-    '#remake-sheet .d-note.n3 ul{display:block;padding-left:11px;margin-top:3px}' +
-    '#remake-sheet .d-note.n3 li{display:block;margin:0}' +
-    '#remake-sheet .d-note.n3 li:before{content:"·";position:absolute;left:-8px;color:#6b7280}' +
+    '#remake-sheet .d-note.n3 ul{display:block;padding-left:0;margin-top:3px}' +
+    '#remake-sheet .d-note.n3 li{display:block;margin:0;padding-left:9px}' +
+    '#remake-sheet .d-note.n3 li:before{content:"·";position:absolute;left:0;color:#6b7280}' +
     '#remake-sheet .d-send{display:flex;justify-content:space-between;gap:8px;font-size:9px;color:#374151;border-top:1px solid #9ca3af;padding-top:5px;margin-top:13px}' +
     '#remake-sheet .d-foot{margin-top:12px;padding-top:6px;border-top:1px solid #e5e7eb;font-size:8.5px;color:#6b7280;text-align:center;letter-spacing:.01em;line-height:1.6}' +
     '#remake-sheet .v2 .d-foot{border-top:none;padding-top:2px}' +
@@ -1058,20 +1058,39 @@
       try { sw = px2tw(sign.getBoundingClientRect().width) || 2600; } catch (e) { sw = 2600; }
       if (sw < 1600) sw = 1600;
       if (sw > 3600) sw = 3600;
-      sideWidth = side ? 1500 : 0;
+      sideWidth = side ? 1600 : 0;
       leftWidth = CW - sw - sideWidth;
       var colW = side ? [leftWidth, sideWidth, sw] : [leftWidth, sw];
       var cells = '';
       cells += tcXml({ w: leftWidth, borders: 'none', valign: 'top' }, co ? coXml(co) : '<w:p/>');
       if (side) cells += tcXml({ w: sideWidth, borders: 'none', valign: 'top' }, sideXml(side));
-      var signInner = htmlTableXml(sign);
-      cells += tcXml({ w: sw, borders: 'none', valign: 'top' }, signInner + '<w:p><w:pPr><w:spacing w:after="0"/></w:pPr></w:p>');
+      cells += tcXml({ w: sw, borders: 'none', valign: 'top' }, signXml(sign, sw) + '<w:p><w:pPr><w:spacing w:after="0"/></w:pPr></w:p>');
       return tblXml(colW, trXml(cells, 0), { borders: 'none' }) + '<w:p><w:pPr><w:spacing w:after="0"/></w:pPr></w:p>';
     }
     var out = '';
     if (co) out += coXml(co);
     if (side) out += sideXml(side);
     return out;
+  }
+
+  // 결재란 — 셀 안에 들어갈 폭(width)에 맞춰 따로 만듭니다(중첩 표는 전체 폭을 쓰면 넘침).
+  function signXml(el, width) {
+    var rows = el.rows;
+    if (!rows || !rows.length) return '';
+    var head = rows[0].cells[0] ? (rows[0].cells[0].textContent || '결　재') : '결　재';
+    var labels = [], i;
+    if (rows[1]) for (i = 0; i < rows[1].cells.length; i++) labels.push((rows[1].cells[i].textContent || '').trim());
+    if (!labels.length) labels = ['담당', '부서장', '대표'];
+    var n = labels.length, per = width / n, cols = [];
+    for (i = 0; i < n; i++) cols.push(per);
+    var r1 = trXml(tcXml({ w: width, span: n, borders: CELL_B, valign: 'center' },
+      pXml([{ t: head }], { sz: 16, bold: true, jc: 'center', after: 0 })), 0);
+    var r2 = '';
+    for (i = 0; i < n; i++) r2 += tcXml({ w: per, borders: CELL_B, valign: 'center' },
+      pXml([{ t: labels[i] }], { sz: 14, bold: true, jc: 'center', after: 0 }));
+    var r3 = '';
+    for (i = 0; i < n; i++) r3 += tcXml({ w: per, borders: CELL_B }, '<w:p/>');
+    return tblXml(cols, r1 + trXml(r2, 0) + trXml(r3, 500), {});
   }
 
   function coXml(co) {
