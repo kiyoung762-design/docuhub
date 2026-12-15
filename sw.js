@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v72'; // v72: 작성 예시 3차 배치 154종(건설·설비 115·세무 39) + 기존 36종 보강 · v71 140종 · v70 전량 재생성 · v69 66종
+const CACHE = 'seosikwang-v73'; // v73: 작성 예시 4차 배치 152종(복지·사회서비스 87·농림·수산·식품 65) · v72 154종 · v71 140종 · v70 전량 재생성 · v69 66종
 const SHELL = ['./', './index.html', './requests.html', './app.js', './requests.js', './rating.js', './guides.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './pkl-auth.js', './sw-sub.js', './forms.js', './examples.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {

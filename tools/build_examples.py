@@ -288,6 +288,9 @@ def fill_form(ws, fid):
             continue
         if HEADING.match(norm_ko(t)):
             continue
+        # ①②… 여러 줄에 걸친 묶음 머리글('② 대표자')은 아래 칸의 라벨이 아니다
+        if mr > 1 and re.match(r"^[①-⑳]", norm_ko(t)):
+            continue
         v = rule_value(fid, t)
         if not v:
             if len(norm_ko(t)) <= 10:
@@ -378,15 +381,27 @@ def fill_form(ws, fid):
                 lab = (a, lt)
                 break
         if lab is None:
-            for rr in range(r - 1, max(0, r - 6), -1):
-                a = g.anchor(rr, c)
+            # 바로 위 줄이 이 빈 칸의 열 범위 안에 라벨을 두고 있으면 그 라벨을 쓴다
+            # ('주소' 라벨이 한 열 옆에 있고 값 칸은 여러 열에 걸친 경우)
+            for cc in range(c, min(c + mc, g.max_col + 1)) if r > 1 else ():
+                a = g.anchor(r - 1, cc)
                 amr, amc = g.span.get(a, (1, 1))
-                if a[0] + amr - 1 != r - 1:
-                    continue
+                if amr > 1 or a[0] + amr - 1 != r - 1:
+                    continue        # 여러 줄에 걸친 묶음 머리글은 이 줄의 라벨이 아니다
                 lt = g.text(*a)
                 if lt and lt.strip() and not is_date_placeholder(lt):
                     lab = (a, lt)
                     break
+            if lab is None:
+                for rr in range(r - 1, max(0, r - 6), -1):
+                    a = g.anchor(rr, c)
+                    amr, amc = g.span.get(a, (1, 1))
+                    if a[0] + amr - 1 != r - 1:
+                        continue
+                    lt = g.text(*a)
+                    if lt and lt.strip() and not is_date_placeholder(lt):
+                        lab = (a, lt)
+                        break
         if not lab:
             continue
         a, lt = lab
