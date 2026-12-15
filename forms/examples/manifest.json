@@ -1,7 +1,7 @@
 {
  "biz-fix": {
   "filled": 27,
-  "method": "summary",
+  "method": "grid",
   "name": "사업자등록 정정신고서",
   "pages": 1,
   "path": "forms/examples/biz-fix.pdf"
@@ -190,16 +190,16 @@
  },
  "law-18161427": {
   "filled": 15,
-  "method": "summary",
+  "method": "grid",
   "name": "간이지급명세서 (근로소득)",
   "pages": 1,
   "path": "forms/examples/law-18161427.pdf"
  },
  "law-18161515": {
   "filled": 10,
-  "method": "summary",
+  "method": "grid",
   "name": "소득·세액 공제신고서 (연말정산)",
-  "pages": 1,
+  "pages": 2,
   "path": "forms/examples/law-18161515.pdf"
  },
  "law-18161531": {
@@ -267,7 +267,7 @@
  },
  "law-18479129": {
   "filled": 7,
-  "method": "summary",
+  "method": "grid",
   "name": "국민연금·건강보험 자격취득 신고서",
   "pages": 1,
   "path": "forms/examples/law-18479129.pdf"
@@ -449,9 +449,9 @@
  },
  "withholding-report": {
   "filled": 11,
-  "method": "summary",
+  "method": "grid",
   "name": "원천징수이행상황신고서",
-  "pages": 1,
+  "pages": 2,
   "path": "forms/examples/withholding-report.pdf"
  },
  "work-rules-standard": {

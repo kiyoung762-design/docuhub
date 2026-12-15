@@ -641,20 +641,26 @@ def render(ws, out_map, name, out_path, nrows=None, max_pages=4):
     doc.build(story, onFirstPage=decorate, onLaterPages=decorate)
 
 
-def badness(ws, out_map):
-    """좁은 칸에 긴 글자가 세로로 쌓이는 칸의 수 — 많으면 정리표로 대신한다."""
+def badness(ws, out_map, cut=None):
+    """한 글자씩 세로로 쌓이는 칸의 수 — 많으면 정리표로 대신한다.
+
+    기준은 tools/qa_examples.py 와 같다: 한 줄에 한 자 남짓밖에 못 들어가는 칸에
+    네 자 이상이 들어 있으면 세로 쌓임으로 센다. (본문이 시작되는 줄 뒤는 보지 않는다)
+    """
     g = Grid(ws)
     W = alloc_widths(ws, g, out_map, 539)
     bad = 0
     for (r, c) in g.anchors:
+        if cut and r >= cut:
+            continue
         got = out_map.get((r, c))
         t = (got[0] if got else (g.text(r, c) or "")).replace("\x00", " ")
         if not t.strip():
             continue
         mr, mc = g.span.get((r, c), (1, 1))
-        w = sum(W[c - 1:c - 1 + mc])
-        sz = max(6.0, min(11.5, float(ws.cell(row=r, column=c).font.sz or 9.5) * 0.9))
-        if w / (sz * 0.95) < 2.6 and len(t.strip()) >= 6:
+        w = max(8.0, sum(W[c - 1:c - 1 + mc]) - 3.2)
+        sz = max(5.4, min(11.5, float(ws.cell(row=r, column=c).font.sz or 9.5) * 0.92))
+        if len(norm(t)) >= 4 and w / sz < 1.4:
             bad += 1
     return bad
 
@@ -765,7 +771,7 @@ def main():
                 print("%-34s %-36s 건너뜀 (채울 칸 %d)" % (fid, f["name"][:34], filled))
                 continue
         pages = 0
-        summary = summary or (ws.max_column >= 45 and ws.max_row >= 120) or badness(ws, out_map) >= 5
+        summary = summary or (ws.max_column >= 45 and ws.max_row >= 120) or badness(ws, out_map, cut) >= 5
         if not args.report:
             if summary:
                 render_summary(SPEC.SUMMARY_PAIRS.get(fid) or pairs, f["name"], out)
