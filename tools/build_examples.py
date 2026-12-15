@@ -42,10 +42,6 @@ LINE = colors.HexColor("#5b6676")
 STAMP = "작성 예시"
 NOTE = "※ 서식왕이 만든 작성 예시입니다. 실제 제출용이 아닙니다. 예시 값은 모두 가상(홍길동·(주)서식상회·010-0000-0000)"
 
-PROSE_HEAD = re.compile(r"(작성방법|작성\s*요령|기재요령|유의사항|작성\s*시\s*유의)")
-HEADING = re.compile(r"^\d+\.|^[■□◦○]|^※|^\[별지|^<")
-INLINE_OK = re.compile(r"상호|성명|대표자|주민등록번호|등록번호|개업일|설립일|명칭|사업장명|소재지|주소|생년월일|전화|팩스|전자우편|업태|종목|자본금|종업원|인원|대지위치|공사명|금액")
-
 TITLE_TAIL = re.compile(r"(신청서|신고서|확인서|계약서|통보서|조서|영수증|정관|취업규칙|명세서)$")
 
 
@@ -86,25 +82,11 @@ def norm(s):
     return re.sub(r"\s+", "", str(s).replace("\n", " "))
 
 
-PRIORITY = [
-    (r"전자우편|이메일|전자메일|메일주소", SPEC.CORP["mail"]),
-    (r"우편번호", SPEC.PERSON["zip"]),
-    (r"휴대전화|휴대폰|이동전화", SPEC.PERSON["tel_cell"]),
-    (r"팩스", SPEC.PERSON["fax"]),
-    (r"주민등록번호|주민번호", SPEC.PERSON["rrn"]),
-    (r"법인등록번호|부동산등기용등록번호", SPEC.CORP["corpno"]),
-    (r"사업자등록번호|사업자번호", SPEC.CORP["bizno"]),
-]
-
-
 def rule_value(fid, text):
     full = norm(text)
     main = re.sub(r"\[[^\]]*\]", "", re.sub(r"\([^)]*\)", "", full))
     if not full:
         return None
-    for pat, val in PRIORITY:
-        if re.search(pat, full) or re.search(pat, main):
-            return val
     for pat, val in SPEC.PER_FORM.get(fid, []):
         if re.search(pat, full) or re.search(pat, main):
             return val
@@ -158,21 +140,6 @@ class Grid:
         return None if v is None else str(v)
 
 
-def prose_start(g):
-    """안내문(작성방법·유의사항)이 시작되는 줄 — 그 뒤는 빈 칸이어도 채우지 않는다."""
-    for r in range(3, g.max_row + 1):
-        for c in range(1, g.max_col + 1):
-            t = g.text(r, c)
-            if not t:
-                continue
-            n = norm(t)
-            if len(n) < 40 and PROSE_HEAD.search(n):
-                return r
-            if n in ("(뒤쪽)", "뒷쪽", "(뒷쪽)"):
-                return r
-    return g.max_row + 1
-
-
 def fill_form(ws, fid):
     """빈 칸(또는 칸이 라벨에 먹힌 곳)에 예시 값."""
     g = Grid(ws)
@@ -184,12 +151,9 @@ def fill_form(ws, fid):
     out = {}
     missed = []
     done_labels = set()
-    cut = prose_start(g)
 
     # ---- 1) 라벨 칸: 오른쪽 → 아래쪽 빈 칸, 없으면 라벨 칸 안에 값을 덧붙인다
     for (r, c) in g.anchors:
-        if r >= cut:
-            continue
         raw = g.text(r, c)
         if raw is None or not raw.strip():
             continue
@@ -197,11 +161,9 @@ def fill_form(ws, fid):
         if is_date_placeholder(t) or HINT.match(t):
             continue
         mr, mc = g.span.get((r, c), (1, 1))
-        if mc > 20 or len(norm(t)) > 22:
+        if mc > 8 or len(norm(t)) > 22:
             continue
         if TITLE_TAIL.search(norm(t)) and len(norm(t)) > 8:
-            continue
-        if HEADING.match(norm(t)):
             continue
         v = rule_value(fid, t)
         if not v:
@@ -226,14 +188,12 @@ def fill_form(ws, fid):
                     target = a2
         if target:
             out[target] = (v, "value")
-        elif INLINE_OK.search(norm(t)) and mr <= 3:
+        else:
             sep = "\n" if ("\n" in t or mr > 1) else "  "
             out[(r, c)] = (t + sep + "\x00" + v, "inline")
 
     # ---- 2) 힌트·날짜·괄호빈칸 칸
     for (r, c) in g.anchors:
-        if r >= cut:
-            continue
         if (r, c) in out:
             continue
         raw = g.text(r, c)
@@ -253,8 +213,6 @@ def fill_form(ws, fid):
 
     # ---- 3) 왼쪽·위 라벨이 바로 붙어 있는 빈 칸
     for (r, c) in g.anchors:
-        if r >= cut:
-            continue
         if (r, c) in out:
             continue
         raw = g.text(r, c)
@@ -292,7 +250,7 @@ def fill_form(ws, fid):
             continue
         done_labels.add(a)
         out[(r, c)] = (v, "value")
-    return out, missed, cut
+    return out, missed
 
 
 # ---------------------------------------------------------------- 그리기
@@ -307,9 +265,8 @@ def border_style(b):
     return (w, color, s in ("dashed", "dotted", "dashDot"))
 
 
-def render(ws, out_map, name, out_path, nrows=None):
+def render(ws, out_map, name, out_path):
     g = Grid(ws)
-    max_row = min(g.max_row, nrows) if nrows else g.max_row
     orient = str(ws.page_setup.orientation or "").lower()
     pagesize = landscape(A4) if orient.startswith("land") else A4
     margin = 13 * mm
@@ -321,7 +278,7 @@ def render(ws, out_map, name, out_path, nrows=None):
     widths = [w * scale for w in ws_w]
 
     data, cmds = [], []
-    for r in range(1, max_row + 1):
+    for r in range(1, ws.max_row + 1):
         row = []
         for c in range(1, ws.max_column + 1):
             if (r, c) in g.covered:
@@ -372,7 +329,7 @@ def render(ws, out_map, name, out_path, nrows=None):
         data.append(row)
 
     heights = []
-    for r in range(1, max_row + 1):
+    for r in range(1, ws.max_row + 1):
         h = (ws.row_dimensions[r].height or 16.8) * 0.92
         need, has = 6.0, False
         for c in range(1, ws.max_column + 1):
@@ -470,13 +427,12 @@ def main():
         fid = f["id"]
         wb = openpyxl.load_workbook(os.path.join(ROOT, "forms/xlsx", fid + ".xlsx"))
         ws = wb["서식"] if "서식" in wb.sheetnames else wb.worksheets[0]
-        out_map, missed, cut = fill_form(ws, fid)
-        nrows = cut - 1 if 20 <= cut - 1 < ws.max_row else None
+        out_map, missed = fill_form(ws, fid)
         filled = len(out_map)
         out = os.path.join(OUT, fid + ".pdf")
         pages = 0
         if not args.report:
-            render(ws, out_map, f["name"], out, nrows)
+            render(ws, out_map, f["name"], out)
             try:
                 from pypdf import PdfReader
                 pages = len(PdfReader(out).pages)
