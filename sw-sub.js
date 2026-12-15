@@ -182,7 +182,7 @@
         var tp = window.TossPayments(CONFIG.TOSS_CLIENT_KEY);
         var pay = tp.payment({ customerKey: u.uid });   // uid는 충분히 긴 무작위 값이라 customerKey 조건에 맞는다
         var base = location.origin + location.pathname;
-        pay.requestBillingAuth({
+        var p = pay.requestBillingAuth({
           method: "CARD",
           successUrl: base + "?swpay=success",
           failUrl: base + "?swpay=fail",
@@ -191,6 +191,12 @@
         });
         // 성공·실패는 리다이렉트로 돌아오고, 돌아오면 handleRedirect()가 처리한다.
         // 실제 자동청구는 서버(Functions)가 authKey→빌링키 발급·매월 승인까지 맡은 뒤 연결한다.
+        // 테스트 키가 자동결제 계약이 없으면 SDK가 거부한다(NOT_SUPPORTED_METHOD 등) — 사용자에게 알려 준다.
+        if (p && typeof p.catch === "function") p.catch(function (err) {
+          showToast("결제창이 열리지 않았어요 — " +
+            ((err && (err.message || err.code)) || "키·계약 상태 확인 필요") +
+            (CONFIG.TEST_MODE ? " · 테스트 키를 개발자 센터 내 키로 바꾸면 해결돼요" : ""));
+        });
       } catch (err) {
         showToast("결제창을 열지 못했어요 — " + (err && err.message ? err.message : "키·계약 상태 확인 필요"));
       }
