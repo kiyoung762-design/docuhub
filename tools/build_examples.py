@@ -90,6 +90,14 @@ def norm(s):
     return re.sub(r"\s+", "", str(s).replace("\n", " "))
 
 
+ENGLISH = re.compile(r"[A-Za-z]{2,}[A-Za-z\s.,()\-·/]*")
+
+
+def norm_ko(s):
+    """한글 라벨의 길이를 잴 때 쓰는 정규화 — '성명(법인명)\nResident Name …'의 영어 병기 제거."""
+    return norm(ENGLISH.sub("", norm(s)))
+
+
 PRIORITY = [
     (r"전자우편|이메일|전자메일|메일주소", SPEC.CORP["mail"]),
     (r"우편번호", SPEC.PERSON["zip"]),
@@ -181,19 +189,22 @@ def apply_edits(ws, g, fid):
             if cell.value is None or not isinstance(cell.value, str):
                 continue
             t = cell.value
-            if len(t) > 400:
+            # 서식별 문장 치환(TEXT_EDIT)이 있는 서식은 한 칸에 문장이 통째로 들어 있어 길다
+            if len(t) > (3000 if fid in SPEC.TEXT_EDIT else 400):
                 continue
             out_lines = []
+            k = 0
             for line in t.split("\n"):
                 if line.strip().startswith("※"):
                     out_lines.append(line)
                     continue
                 for pat, repl in edits:
-                    line = re.sub(pat, repl, line)
+                    line, n = re.subn(pat, repl, line)
+                    k += n
                 out_lines.append(line)
             new = "\n".join(out_lines)
             if new != t:
-                n_edit += 1
+                n_edit += max(1, k)      # 채운 자리 수로 센다(한 칸에 여러 군데면 그만큼)
                 cell.value = new
     return n_edit
 
@@ -222,6 +233,19 @@ def prose_start(g, fid=None):
     return g.max_row + 1
 
 
+def form_start(g, fid):
+    """원본 앞머리에 조례 전문이 붙은 서식은 서식 본문이 시작되는 줄부터 그립니다."""
+    mark = SPEC.START_MARK.get(fid)
+    if not mark:
+        return 1
+    for r in range(1, g.max_row + 1):
+        for c in range(1, g.max_col + 1):
+            t = g.text(r, c)
+            if t and norm(t).startswith(norm(mark)):
+                return r
+    return 1
+
+
 def width_pt(ws, c, mc):
     total = sum(max(7.0, (ws.column_dimensions[get_column_letter(i)].width or 8.43) * 5.4)
                 for i in range(1, ws.max_column + 1))
@@ -243,6 +267,7 @@ def fill_form(ws, fid):
     pairs = []
     done_labels = set()
     n_edit = apply_edits(ws, g, fid)
+    n_edit += mark_checks(ws, fid)
     g = Grid(ws)
     cut = prose_start(g, fid)
 
@@ -257,15 +282,15 @@ def fill_form(ws, fid):
         if is_date_placeholder(t) or HINT.match(t):
             continue
         mr, mc = g.span.get((r, c), (1, 1))
-        if mc > 20 or len(norm(t)) > 22:
+        if mc > 20 or len(norm_ko(t)) > 22:
             continue
-        if TITLE_TAIL.search(norm(t)) and len(norm(t)) > 8:
+        if TITLE_TAIL.search(norm_ko(t)) and len(norm_ko(t)) > 8:
             continue
-        if HEADING.match(norm(t)):
+        if HEADING.match(norm_ko(t)):
             continue
         v = rule_value(fid, t)
         if not v:
-            if len(norm(t)) <= 10:
+            if len(norm_ko(t)) <= 10:
                 missed.append(t.replace("\n", " "))
             continue
         if (r, c) in done_labels:
@@ -365,17 +390,37 @@ def fill_form(ws, fid):
         if not lab:
             continue
         a, lt = lab
-        if len(norm(lt)) > 14 or a in done_labels:
+        if len(norm_ko(lt)) > 14 or a in done_labels:
             continue
         v = rule_value(fid, lt)
         if not v:
-            if len(norm(lt)) <= 10:
+            if len(norm_ko(lt)) <= 10:
                 missed.append(lt.replace("\n", " "))
             continue
         done_labels.add(a)
         out[(r, c)] = (v, "value")
         pairs.append((lt.replace("\n", " "), v))
     return out, missed, cut, pairs, n_edit
+
+
+def mark_checks(ws, fid):
+    """체크박스 표시 — 서식별로 정한 '고르는 칸'의 한 항목에 √ (희박한 예시 살찌우기)."""
+    rules = SPEC.CHECKS.get(fid)
+    if not rules:
+        return 0
+    n = 0
+    for row in ws.iter_rows():
+        for cell in row:
+            v = cell.value
+            if not isinstance(v, str) or len(v) > 400:
+                continue
+            new = v
+            for pat, repl in rules:
+                new, k = re.subn(pat, repl, new)
+                n += k
+            if new != v:
+                cell.value = new
+    return n
 
 
 # ---------------------------------------------------------------- 그리기
@@ -509,7 +554,7 @@ def page_size_of(ws):
     return landscape(A4) if (orient.startswith("land") or wide) else A4
 
 
-def render(ws, out_map, name, out_path, nrows=None, max_pages=4):
+def render(ws, out_map, name, out_path, nrows=None, max_pages=10, from_row=1):
     g = Grid(ws)
     pagesize = page_size_of(ws)
     margin = 13 * mm
@@ -538,8 +583,14 @@ def render(ws, out_map, name, out_path, nrows=None, max_pages=4):
                   "justify": TA_LEFT}.get(al, TA_CENTER)
             if mode == "label" and len(text) > 24:
                 ta = TA_LEFT
+            # 줄 수 한도: 보통은 2~3줄이지만, 원본이 높은 칸(확인서·계약서의 문장 칸)은
+            # 그 높이만큼 여러 줄을 허용해야 글자가 5pt까지 줄어들지 않는다
+            rowh = (ws.row_dimensions[r].height or 16.8) * 0.92
+            cap_lines = 2 if len(norm(text)) <= 5 else 3
+            if rowh > 40:
+                cap_lines = max(cap_lines, min(80, int(rowh / (cell_size(cell) * 1.25))))
             size = fit_font(text, max(8.0, sum(widths[c - 1:c - 1 + mc]) - 3.2), cell_size(cell),
-                            2 if len(norm(text)) <= 5 else 3)
+                            cap_lines)
             if text:
                 has = True
                 wpt = max(8.0, sum(widths[c - 1:c - 1 + mc]) - 3.2)
@@ -628,7 +679,7 @@ def render(ws, out_map, name, out_path, nrows=None, max_pages=4):
         return t
 
     # ---- 쪽 나누기
-    pages, start = [], 0
+    pages, start = [], max(0, from_row - 1)
     while start < last:
         end, tot = start, 0.0
         while end < last and tot + heights[end] <= usable_h:
@@ -820,6 +871,7 @@ def main():
         wb = openpyxl.load_workbook(os.path.join(ROOT, "forms/xlsx", fid + ".xlsx"))
         ws = wb["서식"] if "서식" in wb.sheetnames else wb.worksheets[0]
         out_map, missed, cut, pairs, n_edit = fill_form(ws, fid)
+        start = form_start(Grid(ws), fid)
         nrows = cut - 1 if 20 <= cut - 1 < ws.max_row else None
         filled = len(out_map) + n_edit
         out = os.path.join(OUT, fid + ".pdf")
@@ -839,7 +891,7 @@ def main():
             if summary:
                 render_summary(SPEC.SUMMARY_PAIRS.get(fid) or pairs, f["name"], out)
             else:
-                render(ws, out_map, f["name"], out, nrows)
+                render(ws, out_map, f["name"], out, nrows, from_row=start)
             try:
                 from pypdf import PdfReader
                 pages = len(PdfReader(out).pages)
