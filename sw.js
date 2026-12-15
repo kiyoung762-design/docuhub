@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v54'; // v54: 혼자하기 가이드 「공사 착공부터 준공·납품까지」 추가 — guides.js 갱신
+const CACHE = 'seosikwang-v55'; // v55: 공사 가이드 하자보증 조문 보강 — guides.js 갱신
 const SHELL = ['./', './index.html', './app.js', './rating.js', './guides.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './pkl-auth.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
