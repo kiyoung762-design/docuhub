@@ -119,10 +119,6 @@
           '<button type="button" id="rate-bad" class="w-full py-2.5 rounded-full bg-white border-2 border-[#f0e3ca] text-[12px] font-extrabold text-[#7a6448]">' +
             '아쉬운 점이 있어요 — 한 줄만 들려주세요</button>' +
         '</div>' +
-        '<div class="px-5 pb-4 pt-1 flex items-center justify-between">' +
-          '<button type="button" id="rate-later" class="text-[11.5px] font-bold text-[#a6926f] px-1 py-1">나중에 할게요</button>' +
-          '<span id="rate-msg" class="text-[11px] font-extrabold text-[#0b7a6e]"></span>' +
-        '</div>' +
         // 한 줄 의견 (1~3점 대신 — 아쉬운 점만 받습니다)
         '<div id="rate-fb" class="hidden px-5 pb-4">' +
           '<label for="rate-text" class="block text-[11.5px] font-black text-[#5a4a35] mb-1">어떤 점이 아쉬웠나요?</label>' +
@@ -130,6 +126,10 @@
             'class="w-full rounded-2xl border-2 border-[#f0e3ca] focus:border-[#ffb200] outline-none p-3 text-[12.5px] leading-relaxed text-[#241c14] placeholder:text-[#c0ac8a] resize-none"></textarea>' +
           '<button type="button" id="rate-send" class="mt-2 w-full py-2.5 rounded-full btn-coral text-[12.5px] font-black">보내기</button>' +
           '<p class="mt-1.5 text-[10.5px] text-[#a6926f] leading-relaxed">보낸 의견은 서식왕 팀 메일로 전달됩니다. 연락처는 받지 않습니다.</p>' +
+        '</div>' +
+        '<div class="px-5 pb-4 pt-1 flex items-center justify-between">' +
+          '<button type="button" id="rate-later" class="text-[11.5px] font-bold text-[#a6926f] px-1 py-1">나중에 할게요</button>' +
+          '<span id="rate-msg" class="text-[11px] font-extrabold text-[#0b7a6e]"></span>' +
         '</div>' +
       '</div>';
     document.body.appendChild(d);
@@ -153,6 +153,7 @@
     ensure();
     el.classList.remove('hidden');
     document.body.style.overflow = 'hidden';
+    if (!PLAY_PACKAGE) $('rate-store').style.display = 'none';
     if (force && !PLAY_PACKAGE) {
       // 출시 전 확인용 — 실제 링크가 없으니 안내만
       $('rate-copy').innerHTML = '아직 플레이 스토어에 출시 전이라 평점을 받을 수 없어요. ' +
