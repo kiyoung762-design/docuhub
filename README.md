@@ -93,6 +93,37 @@ screens/                검증 캡처 (01~04 기존 화면, 05~10 서식왕·자
 - 아쉬운 점은 한 줄 의견으로 기존 요청 구글 폼에 보냅니다. 한 번 답하면 다시 묻지 않습니다(`RETRY_DAYS=0` — 30일 뒤 한 번 더 원하면 30).
 - 확인용: 주소에 `?rate=1` 을 붙이면 강제로 띄웁니다.
 
+## 구독·결제 뼈대 (sw-sub.js, 2026-12-15 · 테스트)
+
+「3일 무료 체험 → 월 1,000원 자동결제」 흐름을 토스페이먼츠 **테스트 키**로 미리 만들어 둔 것입니다.
+검색·미리보기는 무료, **다운로드(원본·엑셀·docx)가 구독 대상**입니다. 실제 결제는 아직 일어나지 않습니다.
+
+- **게이트**: `sw-sub.js` 가 `data-sw-dl` 속성이 붙은 내려받기 버튼을 문서 전체에서 가로채서, 미구독이면
+  구독 안내 창을 띄웁니다 — "3일 무료로 모든 서식 다운로드, 이후 월 1,000원". 버튼에 속성 하나만 붙이면 감시는 이 파일이 담당합니다.
+- **체험 로직**: 로그인한 사용자가 첫 「무료 체험 3일 시작하기」를 누르면 Firestore `users/{uid}/subscription/state` 에
+  `trialStartedAt` 을 기록하고 72시간 동안 프리미엄을 해금합니다. 상단 배너에 남은 시간을 표시하고,
+  비로그인이면 체험 시작 전 구글 로그인을 유도합니다. `SWPAY.status()` 는 `trialing / active / none` 입니다.
+- **결제 단계**: 토스페이먼츠 결제창 SDK(v2)의 `payment({customerKey}).requestBillingAuth({method:'CARD'})` 로
+  카드 등록창(빌링키 발급 첫 단계)을 띄우고, 성공·실패 리다이렉트(`?swpay=success/fail`)를 받아
+  구독 상태를 바꿉니다. **테스트 환경이라 실제로 돈이 나가지 않습니다.**
+- **구독·결제 내역**: 메뉴 → 「구독·결제」 — 상태·남은 시간·다음 결제일·해지 버튼(테스트에서는 상태만 변경).
+
+### 사업자 등록 후 바꿀 것 (체크리스트)
+
+1. `sw-sub.js` 맨 위 **`CONFIG`**: `TOSS_CLIENT_KEY` — 지금은 토스페이먼츠 문서의 공개 테스트 키(`test_ck_D5Fw…`).
+   자동결제(빌링)는 결제위젯 키(`test_gck`)가 아니라 **API 개별 연동 키**가 필요하니, 개발자 센터
+   (https://developers.tosspayments.com) 가입 후 API 키 메뉴에서 발급받은 `test_ck` 로 교체할 것.
+   공개 테스트 키로는 카드 등록창이 `NOT_SUPPORTED_METHOD` 로 거부될 수 있습니다.
+2. `CONFIG.TEST_MODE = false` — "테스트" 문구가 사라지고 실결제 문구로 바뀝니다.
+3. `PRICE_MONTHLY`(1,000원)·`PRODUCT_NAME`·`TRIAL_HOURS`(72)·`BILLING_CYCLE_DAYS`(30) 확인.
+4. **PG 계약(사업자등록 필요) → 시크릿 키는 Firebase Functions(Blaze 필요)에서만 사용**:
+   ① `successUrl` 로 돌아온 `authKey` → `POST /v1/billing/authorizations/issue` 로 빌링키 발급·저장
+   ② 매월 자동결제 승인 스케줄러(Functions scheduled)
+   ③ 웹훅으로 결제 성공·실패 상태 동기화 → `users/{uid}/subscription/state` 갱신.
+   현재 클라이언트는 등록 성공 여부만 확인하고 상태를 바꾸므로, 실서비스에서는 서버 검증으로 대체해야 합니다.
+5. 체험 시작 시각을 클라이언트 시계로 기록하고 있으므로, 서버 연결 후 Firestore `serverTimestamp` 로 바꿀 것.
+6. 워드(docx)·HTML 「바로 다시 만들기」의 **인쇄·PDF 저장 버튼은 아직 게이트 밖**입니다(화면 인쇄라 처리가 별개).
+
 ## 아이콘
 
 ```bash

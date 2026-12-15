@@ -194,6 +194,7 @@
       <div class="p-3 grid grid-cols-2 gap-1.5">
         <button type="button" data-guide-list="1" onclick="closeMenu()" class="menu-item"><i class="fa-solid fa-route text-[#e59b00]"></i>혼자하기 가이드</button>
         <button type="button" onclick="closeMenu();openMyRequests()" class="menu-item"><i class="fa-solid fa-clipboard-list text-[#8a5a00]"></i>내 요청 <b id="reqCount" style="display:none;background:#ffb200;color:#fff;border-radius:999px;padding:0 5px;font-size:10px;line-height:15px">0</b></button>
+        <button type="button" onclick="closeMenu();SWPAY.openAccount()" class="menu-item"><i class="fa-solid fa-wallet text-[#c9a227]"></i>구독·결제</button>
         <a href="requests.html" class="menu-item"><i class="fa-solid fa-envelope-open-text text-[#b3401c]"></i>서식 요청 게시판</a>
         <a href="dojang.html" class="menu-item"><i class="fa-solid fa-stamp text-[#8a5a00]"></i>도장·싸인 만들기</a>
         <button type="button" onclick="closeMenu();shareApp()" class="menu-item"><i class="fa-solid fa-share-nodes text-[#8a5a00]"></i>카톡으로 공유</button>
@@ -547,15 +548,16 @@
   </div>
 
   <script src="pkl-auth.js"></script>
+  <script src="sw-sub.js?v=202612151045"></script>
   <script src="forms.js?v=202612150918"></script>
   <script src="bundles/manifest.js?v=202612141905"></script>
   <script src="guides.js?v=202612151125"></script>
   <script src="dept.js?v=202612142235"></script>
   <script src="agency.js?v=202612150745"></script>
-  <script src="app.js?v=202612151130"></script>
+  <script src="app.js?v=202612151200"></script>
   <script src="rating.js?v=202612151005"></script>
   <script src="agency-ui.js?v=202612150745"></script>
-  <script src="remake.js?v=202612150800"></script>
+  <script src="remake.js?v=202612151200"></script>
   <script>
     // 인앱(카톡·네이버·인스타) 브라우저 판정 — 세 앱(급똥·산타박스·서식왕)이 같은 규칙을 쓴다.
     function getInAppEnv() {

@@ -292,9 +292,9 @@
         '<div class="rm-top"><div class="rm-title" id="rm-title">새로 만든 문서</div>' +
           '<button type="button" class="rm-btn" data-rm-close><i class="fa-solid fa-xmark"></i>닫기</button></div>' +
         '<div class="rm-tools">' +
-          '<button type="button" class="rm-btn main" data-rm-docx><i class="fa-solid fa-file-lines"></i>한글로 받기 (.docx)</button>' +
+          '<button type="button" class="rm-btn main" data-rm-docx data-sw-dl="docx"><i class="fa-solid fa-file-lines"></i>한글로 받기 (.docx)</button>' +
           '<button type="button" class="rm-btn" data-rm-print><i class="fa-solid fa-print"></i>인쇄 · PDF로 저장</button>' +
-          '<button type="button" class="rm-btn" data-rm-html><i class="fa-solid fa-code"></i>HTML로 받기</button>' +
+          '<button type="button" class="rm-btn" data-rm-html data-sw-dl="html"><i class="fa-solid fa-code"></i>HTML로 받기</button>' +
           '<button type="button" class="rm-btn" data-rm-again><i class="fa-solid fa-rotate"></i>새 번호로 다시</button>' +
         '</div>' +
         '<div class="rm-hint">.docx 파일을 한글에서 [파일 → 불러오기]로 열면 바로 고칠 수 있습니다. 한글 2010 이상 · MS워드에서 열립니다.</div>' +

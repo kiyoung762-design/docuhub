@@ -502,7 +502,7 @@
       ? '엑셀 참고본 내려받기 — 서체·여백이 원본과 다릅니다. 제출은 HWP·PDF 원본'
       : '엑셀 편집본 내려받기 — 표 구조를 그대로 옮겼습니다. 제출은 HWP·PDF 원본');
     var style = st.cls ? '' : 'background:' + st.bg + ';color:' + (st.fg || '#fff') + ';';
-    return '<a href="' + escapeHtml(url) + '"' + attrs + ' style="' + style + '"' +
+    return '<a href="' + escapeHtml(url) + '"' + attrs + ' style="' + style + '" data-sw-dl="' + escapeHtml(fmt.type || '') + '"' +
       ' class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl ' + st.cls + ' text-[11.5px] sm:text-xs font-extrabold shadow-sm transition active:scale-95" title="' + escapeHtml(title) + '">' +
       '<i class="fa-solid ' + st.icon + ' text-[10px]"></i>' + escapeHtml(fmt.label || st.label) +
       (fmt.size ? '<span style="opacity:.72" class="font-bold">' + kb(fmt.size) + '</span>' : '') + '</a>';
@@ -919,7 +919,7 @@
         : '') +
       (dlFmt
         ? '<a href="' + escapeHtml(dlFmt.url) + '"' + (dlExternal ? ' target="_blank" rel="noopener"' : ' download="' + escapeHtml(dlFmt.filename || '') + '"') +
-          ' class="card-btn card-btn-dl" title="' + escapeHtml(dlTitle) + '"><i class="fa-solid fa-download"></i>다운로드</a>'
+          ' class="card-btn card-btn-dl" data-sw-dl="' + escapeHtml(dlFmt.type || '') + '" title="' + escapeHtml(dlTitle) + '"><i class="fa-solid fa-download"></i>다운로드</a>'
         : '') +
       '<button type="button" data-card-more="1" aria-expanded="false" class="card-btn card-btn-more" title="파일 형식·공유·요청 보기">' +
         '<i class="fa-solid fa-chevron-down"></i>자세히</button>';
@@ -1038,7 +1038,7 @@
       var dl = first && String(first.url).indexOf('http') !== 0
         ? ' download="' + escapeHtml(first.filename || '') + '"'
         : ' target="_blank" rel="noopener"';
-      return '<a href="' + escapeHtml(href) + '"' + dl + ' class="flex items-center justify-between gap-2 px-3 py-2 rounded-2xl bg-white hover:bg-[#f3ecff] border-2 border-[#e2d8ff] transition">' +
+      return '<a href="' + escapeHtml(href) + '"' + dl + ' data-sw-dl="' + escapeHtml(first && first.type || '') + '" class="flex items-center justify-between gap-2 px-3 py-2 rounded-2xl bg-white hover:bg-[#f3ecff] border-2 border-[#e2d8ff] transition">' +
         '<span class="min-w-0"><span class="block text-[12px] font-black text-[#241c14] truncate">' + escapeHtml(f.name) + '</span>' +
         '<span class="block text-[10.5px] text-[#8a7860] truncate">' + escapeHtml(f.agency) + (f.basis ? ' · ' + escapeHtml(f.basis) : '') + '</span></span>' +
         '<span class="shrink-0 inline-flex items-center gap-1 px-2 py-1 rounded-xl bg-[#f0e9ff] text-[10.5px] font-extrabold text-[#4b31b8]"><i class="fa-solid fa-download text-[9px]"></i>' + escapeHtml(label) + '</span></a>';
@@ -1091,7 +1091,7 @@
         $('related-wrap').classList.remove('hidden');
         $('related-list').innerHTML = relForms.map(function (f) {
           var fm = (f.formats || [])[0];
-          return '<a href="' + escapeHtml(fm ? fm.url : f.page) + '" target="_blank" rel="noopener" class="flex items-center justify-between gap-2 px-3 py-2 rounded-2xl bg-[#fff8ea] hover:bg-[#fff1cf] border-2 border-[#ffe0a8] transition">' +
+          return '<a href="' + escapeHtml(fm ? fm.url : f.page) + '" target="_blank" rel="noopener" data-sw-dl="' + escapeHtml(fm ? fm.type : '') + '" class="flex items-center justify-between gap-2 px-3 py-2 rounded-2xl bg-[#fff8ea] hover:bg-[#fff1cf] border-2 border-[#ffe0a8] transition">' +
             '<span class="min-w-0"><span class="block text-xs font-black text-[#241c14] truncate">' + escapeHtml(f.name) + '</span>' +
             '<span class="block text-[10.5px] text-[#8a7860] truncate">' + escapeHtml(f.agency) + ' · ' + escapeHtml(f.basis) + '</span></span>' +
             '<i class="fa-solid fa-download text-[11px] text-[#e59b00] shrink-0"></i></a>';
@@ -1526,6 +1526,8 @@
       window.PKL.mount(document.getElementById('pklAuth'), { key: 'docuhub', toast: shareToast });
       window.PKL.onUser(function (u) { if (u) mergeReqFromCloud(); });
     }
+    // 구독·결제(테스트) — 다운로드 게이트는 sw-sub.js 가 알아서 하고, 토스트만 앱 것을 물려준다
+    try { if (window.SWPAY) window.SWPAY.setToast(shareToast); } catch (e) {}
     reqCountPaint();
   }
 
