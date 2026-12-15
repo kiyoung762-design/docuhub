@@ -22,8 +22,7 @@ def check(fid, detail=False):
     ws = wb["서식"] if "서식" in wb.sheetnames else wb.worksheets[0]
     out_map, missed, cut, pairs, n_edit = B.fill_form(ws, fid)
     g = B.Grid(ws)
-    orient = str(ws.page_setup.orientation or "").lower()
-    pagesize = landscape(A4) if orient.startswith("land") else A4
+    pagesize = B.page_size_of(ws)
     usable = pagesize[0] - 2 * 13 * mm
     nrows = cut - 1 if 20 <= cut - 1 < ws.max_row else None
     widths = B.alloc_widths(ws, g, out_map, usable, nrows)
@@ -36,7 +35,7 @@ def check(fid, detail=False):
             continue
         got = out_map.get((r, c))
         text = str(got[0] if got else (g.text(r, c) or "")).replace("\x00", "\n").strip()
-        if not text:
+        if not text or B.is_page_mark(text):
             continue
         mr, mc = g.span.get((r, c), (1, 1))
         wpt = max(8.0, sum(widths[c - 1:c - 1 + mc]) - 3.2)
@@ -58,11 +57,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--detail", action="store_true")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--scope", default="all", choices=["guide", "nonguide", "all"])
     args = ap.parse_args()
     B.register_fonts()
     man = json.load(open(os.path.join(B.OUT, "manifest.json")))
     rows = []
-    for f in B.targets_of():
+    for f in B.targets_of(scope=args.scope):
         fid = f["id"]
         path = os.path.join(B.OUT, fid + ".pdf")
         if not os.path.exists(path):

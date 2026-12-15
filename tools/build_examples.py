@@ -42,7 +42,7 @@ LINE = colors.HexColor("#5b6676")
 STAMP = "작성 예시"
 NOTE = "※ 서식왕이 만든 작성 예시입니다. 실제 제출용이 아닙니다. 예시 값은 모두 가상(홍길동·(주)서식상회·010-0000-0000)"
 
-PROSE_HEAD = re.compile(r"(작성방법|작성\s*요령|기재요령|유의사항|작성\s*시\s*유의)")
+PROSE_HEAD = re.compile(r"^(작성방법|작성요령|기재요령|유의사항|작성시유의)")
 HEADING = re.compile(r"^\d+\.|^[■□◦○]|^※|^\[별지|^<")
 INLINE_OK = re.compile(r"상호|성명|대표자|주민등록번호|등록번호|개업일|설립일|명칭|사업장명|소재지|주소|생년월일|전화|팩스|전자우편|업태|종목|자본금|종업원|인원|대지위치|공사명|금액")
 
@@ -115,15 +115,22 @@ def rule_value(fid, text):
 
 
 DATE_LINE = re.compile(r"^[\s.·년월일]*년[\s.·]*월[\s.·]*일[\s.·]*$")
-DOTS_ONLY = re.compile(r"^[\s.·\-]+$")
+DOTS_ONLY = re.compile(r"^[\s.·]+$")
+SEP_ONLY = re.compile(r"^[\s.·/\\~\-‐–—]+$")
 HINT = re.compile(r"^\([^)]{1,20}\)$")
+PAGE_MARK = re.compile(r"^\([^)]{0,10}쪽[^)]{0,10}\)$")   # '(앞쪽)' '(3쪽 중 1쪽)' — 쪽 표시
+
+
+def is_page_mark(t):
+    return bool(PAGE_MARK.match(str(t).strip()))
 
 
 def is_date_placeholder(t):
     t = str(t).strip()
     if not t:
         return False
-    return bool(DATE_LINE.match(t) or (DOTS_ONLY.match(t) and ("." in t or "-" in t or "·" in t)))
+    # '-' 하나짜리 칸은 날짜가 아니라 번호 구분선(주민번호 앞-뒤)인 경우가 많다
+    return bool(DATE_LINE.match(t) or DOTS_ONLY.match(t))
 
 
 def date_text(t):
@@ -202,7 +209,9 @@ def prose_start(g, fid=None):
             if not t:
                 continue
             n = norm(t)
-            if len(n) < 40 and PROSE_HEAD.search(n):
+            head = re.sub(r"^[※■□◦○*ㆍ·\-\d.\s\[\]【】<>()]+", "", n)
+            # 한 줄짜리 안내문('※ 뒤쪽의 작성방법을 읽고…')은 본문 시작이 아니다
+            if len(n) < 40 and len(head) <= 12 and PROSE_HEAD.match(head):
                 return r
             if n in ("(뒤쪽)", "뒷쪽", "(뒷쪽)"):
                 return r
@@ -260,11 +269,26 @@ def fill_form(ws, fid):
         done_labels.add((r, c))
 
         target = None
-        a = g.anchor(r, c + mc) if c + mc <= g.max_col else None
-        if a and a[0] == r and a not in out:
+        cc, hops = c + mc, 0
+        while cc <= g.max_col and hops < 3:
+            a = g.anchor(r, cc)
+            if a[0] != r or a in out:
+                break
             ta = g.text(*a)
-            if ta is None or not ta.strip():
+            if ta is None or not ta.strip() or is_date_placeholder(ta):
+                # 날짜 자리(년 월 일)라도 라벨에 맞는 값이 있으면 그 값을 적는다
                 target = a
+                break
+            if SEP_ONLY.match(str(ta)) and len(str(ta).strip()) <= 2:
+                amr, amc = g.span.get(a, (1, 1))
+                if amc >= 2:            # 넓은 칸 가운데 '-' 하나 — 그 자리에 값을 적는다
+                    target = a
+                    break
+                # '-' '/' 같은 구분선 칸은 건너뛰고 그 오른쪽 빈 칸에 적는다
+                cc = a[1] + amc
+                hops += 1
+                continue
+            break
         if target is None and r + mr <= g.max_row:
             a2 = g.anchor(r + mr, c)
             if a2[1] == c and a2 not in out:
@@ -470,10 +494,20 @@ def fit_font(text, wpt, size, max_lines=3):
 
 
 
+def page_size_of(ws):
+    """원본이 가로로 넓으면 가로 A4 — 세로로 밀어 넣으면 라벨이 한 글자씩 쌓인다."""
+    orient = str(ws.page_setup.orientation or "").lower()
+    wide = ws.max_column >= 30
+    if not wide:
+        total = sum((ws.column_dimensions[get_column_letter(i)].width or 8.43)
+                    for i in range(1, ws.max_column + 1))
+        wide = total >= 118
+    return landscape(A4) if (orient.startswith("land") or wide) else A4
+
+
 def render(ws, out_map, name, out_path, nrows=None, max_pages=4):
     g = Grid(ws)
-    orient = str(ws.page_setup.orientation or "").lower()
-    pagesize = landscape(A4) if orient.startswith("land") else A4
+    pagesize = page_size_of(ws)
     margin = 13 * mm
     usable = pagesize[0] - 2 * margin
     usable_h = pagesize[1] - 2 * margin - 11 * mm - 12
@@ -492,6 +526,8 @@ def render(ws, out_map, name, out_path, nrows=None, max_pages=4):
             mr, mc = g.span.get((r, c), (1, 1))
             got = out_map.get((r, c))
             text, mode = got if got else ((g.text(r, c) or ""), "label")
+            if mode == "label" and is_page_mark(text):
+                text = ""
             cell = ws.cell(row=r, column=c)
             al = cell.alignment.horizontal or ""
             ta = {"center": TA_CENTER, "right": TA_RIGHT, "left": TA_LEFT,
@@ -655,7 +691,7 @@ def badness(ws, out_map, cut=None):
             continue
         got = out_map.get((r, c))
         t = (got[0] if got else (g.text(r, c) or "")).replace("\x00", " ")
-        if not t.strip():
+        if not t.strip() or is_page_mark(t):
             continue
         mr, mc = g.span.get((r, c), (1, 1))
         w = max(8.0, sum(W[c - 1:c - 1 + mc]) - 3.2)
@@ -726,12 +762,26 @@ def render_summary(pairs, name, out_path, pagesize=A4):
 
 
 # ---------------------------------------------------------------- main
-def targets_of(only=None, limit=None):
+# 가이드 밖 후속 배치의 우선순위 — 생활 민원 → 인사·노무(근로·고용) → 세무, 그 뒤 나머지
+def cat_rank(cat):
+    order = ["민원·증명", "인사·노무", "4대보험", "근로복지·산재", "세무·사업자",
+             "복지·사회서비스", "부동산·임대차", "교통·자동차·물류", "보건·의료", "교육·학교"]
+    return order.index(cat) if cat in order else len(order)
+
+
+def targets_of(only=None, limit=None, scope="guide"):
+    """scope: guide(혼자하기 가이드에 연결된 관공서 서식) · nonguide(가이드 밖) · all"""
     forms = load_forms()
     gids = guide_form_ids()
-    out = [f for f in forms if f["id"] in gids and is_gov(f) and f["id"] not in SPEC.SKIP
+    out = [f for f in forms if is_gov(f) and f["id"] not in SPEC.SKIP
            and os.path.exists(os.path.join(ROOT, "forms/xlsx", f["id"] + ".xlsx"))]
-    out.sort(key=lambda f: (f["cat"], f["name"]))
+    if scope == "guide":
+        out = [f for f in out if f["id"] in gids]
+        out.sort(key=lambda f: (f["cat"], f["name"]))
+    else:
+        if scope == "nonguide":
+            out = [f for f in out if f["id"] not in gids]
+        out.sort(key=lambda f: (cat_rank(f["cat"]), f["name"]))
     if only:
         out = [f for f in out if f["id"] in only]
     if limit:
@@ -744,13 +794,22 @@ def main():
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--report", action="store_true", help="PDF 는 만들지 않고 채움 현황만")
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--scope", default="guide", choices=["guide", "nonguide", "all"],
+                    help="guide(기본) · nonguide(가이드 밖 후속 배치) · all")
+    ap.add_argument("--merge", action="store_true",
+                    help="이미 만든 예시 색인을 지우지 않고 이번 대상만 더한다(후속 배치용)")
     args = ap.parse_args()
 
     register_fonts()
     os.makedirs(OUT, exist_ok=True)
-    targets = targets_of(args.only, args.limit)
+    targets = targets_of(args.only, args.limit, args.scope)
+    if args.merge and os.path.exists(os.path.join(OUT, "manifest.json")):
+        with open(os.path.join(OUT, "manifest.json"), encoding="utf-8") as fh:
+            before = json.load(fh)
+    else:
+        before = {}
 
-    manifest, report, weak = {}, [], []
+    manifest, report, weak = dict(before), [], []
     for f in targets:
         fid = f["id"]
         summary = False
@@ -783,7 +842,7 @@ def main():
             except Exception:  # noqa: BLE001
                 pages = 0
         manifest[fid] = {"name": f["name"], "path": "forms/examples/%s.pdf" % fid,
-                         "pages": pages, "filled": filled,
+                         "pages": pages, "filled": filled, "cat": f["cat"],
                          "method": "summary" if summary else "grid"}
         report.append((fid, f["name"], filled, pages, sorted(set(missed))))
         print("%-34s %-36s 채움 %3d · %d쪽 · %s · 못채움 %2d" % (
@@ -803,7 +862,7 @@ def main():
         for fid, name, k, p, missed in report:
             if missed:
                 print(fid, "|", ", ".join(missed[:30]))
-    print("대상 %d종" % len(targets))
+    print("대상 %d종 · 예시 색인 %d종" % (len(targets), len(manifest)))
 
 
 if __name__ == "__main__":
