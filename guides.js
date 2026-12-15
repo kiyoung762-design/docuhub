@@ -4213,7 +4213,8 @@
           '<span class="inline-flex items-center gap-1 text-[10px] font-black text-[#b3401c]"><i class="fa-solid fa-route text-[9px]"></i> 혼자하기 가이드</span>' +
           '<h3 class="text-[16px] sm:text-[18px] font-black text-[#241c14] leading-tight flex items-center gap-1.5"><span>' + g.emoji + '</span>' + esc(g.title) + '</h3>' +
         '</div>' +
-        '<button type="button" data-guide-close="1" class="shrink-0 p-1.5 rounded-full text-[#a6926f] hover:text-[#5a4a35] hover:bg-[#fff3d9]" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>' +
+        '<div class="shrink-0 flex items-center gap-1.5">' + (bundleOf(g) ? zipChip(g) : '') +
+        '<button type="button" data-guide-close="1" class="shrink-0 p-1.5 rounded-full text-[#a6926f] hover:text-[#5a4a35] hover:bg-[#fff3d9]" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button></div>' +
       '</div>' +
       '<div class="p-4 sm:p-5 overflow-y-auto">' +
         '<p class="text-[12.5px] text-[#5a4a35] leading-relaxed">' + esc(g.intro) + '</p>' +
