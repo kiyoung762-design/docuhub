@@ -24,7 +24,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import Paragraph, SimpleDocTemplate, Table, TableStyle
+from reportlab.platypus import PageBreak, Paragraph, SimpleDocTemplate, Table, TableStyle
 from xml.sax.saxutils import escape
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -41,6 +41,10 @@ LINE = colors.HexColor("#5b6676")
 
 STAMP = "작성 예시"
 NOTE = "※ 서식왕이 만든 작성 예시입니다. 실제 제출용이 아닙니다. 예시 값은 모두 가상(홍길동·(주)서식상회·010-0000-0000)"
+
+PROSE_HEAD = re.compile(r"(작성방법|작성\s*요령|기재요령|유의사항|작성\s*시\s*유의)")
+HEADING = re.compile(r"^\d+\.|^[■□◦○]|^※|^\[별지|^<")
+INLINE_OK = re.compile(r"상호|성명|대표자|주민등록번호|등록번호|개업일|설립일|명칭|사업장명|소재지|주소|생년월일|전화|팩스|전자우편|업태|종목|자본금|종업원|인원|대지위치|공사명|금액")
 
 TITLE_TAIL = re.compile(r"(신청서|신고서|확인서|계약서|통보서|조서|영수증|정관|취업규칙|명세서)$")
 
@@ -82,11 +86,25 @@ def norm(s):
     return re.sub(r"\s+", "", str(s).replace("\n", " "))
 
 
+PRIORITY = [
+    (r"전자우편|이메일|전자메일|메일주소", SPEC.CORP["mail"]),
+    (r"우편번호", SPEC.PERSON["zip"]),
+    (r"휴대전화|휴대폰|이동전화", SPEC.PERSON["tel_cell"]),
+    (r"팩스", SPEC.PERSON["fax"]),
+    (r"주민등록번호|주민번호", SPEC.PERSON["rrn"]),
+    (r"법인등록번호|부동산등기용등록번호", SPEC.CORP["corpno"]),
+    (r"사업자등록번호|사업자번호", SPEC.CORP["bizno"]),
+]
+
+
 def rule_value(fid, text):
     full = norm(text)
     main = re.sub(r"\[[^\]]*\]", "", re.sub(r"\([^)]*\)", "", full))
     if not full:
         return None
+    for pat, val in PRIORITY:
+        if re.search(pat, full) or re.search(pat, main):
+            return val
     for pat, val in SPEC.PER_FORM.get(fid, []):
         if re.search(pat, full) or re.search(pat, main):
             return val
@@ -140,6 +158,65 @@ class Grid:
         return None if v is None else str(v)
 
 
+def apply_edits(ws, g, fid):
+    """문장 속 빈칸(년 월 일, 사업체명 등)을 예시 값으로 채운다. 값은 <v>…</v> 로 표시."""
+    n_edit = 0
+    edits = SPEC.TEXT_EDIT.get(fid, []) + SPEC.GENERIC_EDITS
+    for r in range(1, g.max_row + 1):
+        for c in range(1, g.max_col + 1):
+            if (r, c) in g.covered:
+                continue
+            cell = ws.cell(row=r, column=c)
+            if cell.value is None or not isinstance(cell.value, str):
+                continue
+            t = cell.value
+            if len(t) > 400:
+                continue
+            out_lines = []
+            for line in t.split("\n"):
+                if line.strip().startswith("※"):
+                    out_lines.append(line)
+                    continue
+                for pat, repl in edits:
+                    line = re.sub(pat, repl, line)
+                out_lines.append(line)
+            new = "\n".join(out_lines)
+            if new != t:
+                n_edit += 1
+                cell.value = new
+    return n_edit
+
+
+def prose_start(g, fid=None):
+    """안내문(작성방법·유의사항)이 시작되는 줄 — 그 뒤는 빈 칸이어도 채우지 않는다."""
+    mark = SPEC.CUT_MARK.get(fid or "")
+    if mark:
+        for r in range(3, g.max_row + 1):
+            for c in range(1, g.max_col + 1):
+                t = g.text(r, c)
+                if t and norm(t).startswith(norm(mark)):
+                    return r
+    for r in range(3, g.max_row + 1):
+        for c in range(1, g.max_col + 1):
+            t = g.text(r, c)
+            if not t:
+                continue
+            n = norm(t)
+            if len(n) < 40 and PROSE_HEAD.search(n):
+                return r
+            if n in ("(뒤쪽)", "뒷쪽", "(뒷쪽)"):
+                return r
+    return g.max_row + 1
+
+
+def width_pt(ws, c, mc):
+    total = sum(max(7.0, (ws.column_dimensions[get_column_letter(i)].width or 8.43) * 5.4)
+                for i in range(1, ws.max_column + 1))
+    scale = 539 / total if total else 1
+    return sum(max(7.0, (ws.column_dimensions[get_column_letter(i)].width or 8.43) * 5.4)
+               for i in range(c, min(c + mc, ws.max_column + 1))) * scale
+
+
 def fill_form(ws, fid):
     """빈 칸(또는 칸이 라벨에 먹힌 곳)에 예시 값."""
     g = Grid(ws)
@@ -150,10 +227,16 @@ def fill_form(ws, fid):
 
     out = {}
     missed = []
+    pairs = []
     done_labels = set()
+    n_edit = apply_edits(ws, g, fid)
+    g = Grid(ws)
+    cut = prose_start(g, fid)
 
     # ---- 1) 라벨 칸: 오른쪽 → 아래쪽 빈 칸, 없으면 라벨 칸 안에 값을 덧붙인다
     for (r, c) in g.anchors:
+        if r >= cut:
+            continue
         raw = g.text(r, c)
         if raw is None or not raw.strip():
             continue
@@ -161,9 +244,11 @@ def fill_form(ws, fid):
         if is_date_placeholder(t) or HINT.match(t):
             continue
         mr, mc = g.span.get((r, c), (1, 1))
-        if mc > 8 or len(norm(t)) > 22:
+        if mc > 20 or len(norm(t)) > 22:
             continue
         if TITLE_TAIL.search(norm(t)) and len(norm(t)) > 8:
+            continue
+        if HEADING.match(norm(t)):
             continue
         v = rule_value(fid, t)
         if not v:
@@ -188,12 +273,16 @@ def fill_form(ws, fid):
                     target = a2
         if target:
             out[target] = (v, "value")
-        else:
+            pairs.append((t.replace("\n", " "), v))
+        elif INLINE_OK.search(norm(t)) and mr <= 3 and width_pt(ws, c, mc) >= 62:
             sep = "\n" if ("\n" in t or mr > 1) else "  "
             out[(r, c)] = (t + sep + "\x00" + v, "inline")
+            pairs.append((t.replace("\n", " "), v))
 
     # ---- 2) 힌트·날짜·괄호빈칸 칸
     for (r, c) in g.anchors:
+        if r >= cut:
+            continue
         if (r, c) in out:
             continue
         raw = g.text(r, c)
@@ -213,6 +302,8 @@ def fill_form(ws, fid):
 
     # ---- 3) 왼쪽·위 라벨이 바로 붙어 있는 빈 칸
     for (r, c) in g.anchors:
+        if r >= cut:
+            continue
         if (r, c) in out:
             continue
         raw = g.text(r, c)
@@ -250,7 +341,8 @@ def fill_form(ws, fid):
             continue
         done_labels.add(a)
         out[(r, c)] = (v, "value")
-    return out, missed
+        pairs.append((lt.replace("\n", " "), v))
+    return out, missed, cut, pairs, n_edit
 
 
 # ---------------------------------------------------------------- 그리기
@@ -265,105 +357,160 @@ def border_style(b):
     return (w, color, s in ("dashed", "dotted", "dashDot"))
 
 
-def render(ws, out_map, name, out_path):
+def render(ws, out_map, name, out_path, nrows=None, max_pages=4):
     g = Grid(ws)
     orient = str(ws.page_setup.orientation or "").lower()
     pagesize = landscape(A4) if orient.startswith("land") else A4
     margin = 13 * mm
     usable = pagesize[0] - 2 * margin
+    usable_h = pagesize[1] - 2 * margin - 11 * mm - 12
+    cap = usable_h * 0.85
 
     ws_w = [max(7.0, (ws.column_dimensions[get_column_letter(c)].width or 8.43) * 5.4)
             for c in range(1, ws.max_column + 1)]
     scale = usable / sum(ws_w)
     widths = [w * scale for w in ws_w]
+    # 너무 좁은 열은 최소 폭을 주고, 그만큼 넓은 열에서 덜어낸다 (세로로 한 글자씩 쌓이는 것 방지)
+    FLOOR = 15.0
+    for _ in range(3):
+        short = [i for i, w in enumerate(widths) if w < FLOOR]
+        if not short:
+            break
+        extra = sum(FLOOR - widths[i] for i in short)
+        for i in short:
+            widths[i] = FLOOR
+        donor = [i for i, w in enumerate(widths) if w > FLOOR + 0.5]
+        pool = sum(widths[i] - FLOOR for i in donor)
+        if pool <= 0:
+            break
+        for i in donor:
+            widths[i] = max(FLOOR, widths[i] - extra * (widths[i] - FLOOR) / pool)
+    total = sum(widths)
+    if total > usable:
+        widths = [max(6.0, w * usable / total) for w in widths]
+        k = usable / sum(widths)
+        widths = [w * k for w in widths]
 
-    data, cmds = [], []
+    def cell_size(cell):
+        return max(6.0, min(11.5, float(cell.font.sz or 9.5) * 0.92))
+
+    # ---- 줄마다 필요한 높이를 재어 고정한다 (원본 여백은 살리되 글자가 잘리지 않게)
+    plan, heights = [], []
     for r in range(1, ws.max_row + 1):
-        row = []
+        cells, need, has = [], 6.0, False
         for c in range(1, ws.max_column + 1):
             if (r, c) in g.covered:
-                row.append("")
+                cells.append((c, None))
                 continue
             mr, mc = g.span.get((r, c), (1, 1))
-            cell = ws.cell(row=r, column=c)
             got = out_map.get((r, c))
             text, mode = got if got else ((g.text(r, c) or ""), "label")
-            size = max(6.0, min(11.5, float(cell.font.sz or 9.5) * 0.9))
+            cell = ws.cell(row=r, column=c)
             al = cell.alignment.horizontal or ""
             ta = {"center": TA_CENTER, "right": TA_RIGHT, "left": TA_LEFT,
                   "justify": TA_LEFT}.get(al, TA_CENTER)
             if mode == "label" and len(text) > 24:
                 ta = TA_LEFT
-            if mode == "inline":
-                head, _, val = text.partition("\x00")
-                body = escape(head).replace("\n", "<br/>") + '<br/><font color="%s">%s</font>' % (
-                    NAVY_HEX, escape(val))
-            elif mode in ("value", "hint"):
-                body = '<font color="%s">%s</font>' % (NAVY_HEX, escape(text).replace("\n", "<br/>"))
-            else:
-                body = escape(text).replace("\n", "<br/>")
-            st = ParagraphStyle("c%d_%d" % (r, c), fontName=FONT, fontSize=size,
-                                leading=size * 1.18, alignment=ta,
-                                textColor=INK, wordWrap="CJK")
-            row.append(Paragraph(body, st) if body else "")
-
-            x0, x1 = c - 1, c + mc - 2
-            y0, y1 = r - 1, r + mr - 2
-            for side, cmd, span in (("top", "LINEABOVE", ((x0, y0), (x1, y0))),
-                                    ("bottom", "LINEBELOW", ((x0, y1), (x1, y1))),
-                                    ("left", "LINEBEFORE", ((x0, y0), (x0, y1))),
-                                    ("right", "LINEAFTER", ((x1, y0), (x1, y1)))):
-                bs = border_style(getattr(cell.border, side))
-                if bs:
-                    w, col, dash = bs
-                    cmds.append((cmd, span, w, col, 1 if dash else 0))
-            if mr > 1 or mc > 1:
-                cmds.append(("SPAN", (x0, y0), (x1, y1)))
-            try:
-                if cell.fill is not None and cell.fill.patternType == "solid":
-                    rgb = cell.fill.fgColor.rgb
-                    if isinstance(rgb, str) and len(rgb) >= 6 and str(rgb)[-6:].upper() != "FFFFFF":
-                        cmds.append(("BACKGROUND", (x0, y0), (x1, y1), colors.HexColor("#" + str(rgb)[-6:])))
-            except Exception:  # noqa: BLE001
-                pass
-        data.append(row)
-
-    heights = []
-    for r in range(1, ws.max_row + 1):
+            size = cell_size(cell)
+            if text:
+                has = True
+                wpt = sum(widths[c - 1:c - 1 + mc]) - 3
+                per = max(1, int(wpt / (size * 0.95)))
+                lines = 0
+                for line in str(text).replace("\x00", "\n").split("\n"):
+                    lines += max(1, -(-max(1, len(line)) // per))
+                need = max(need, lines * size * 1.2 + 2.4)
+            cells.append((c, (mr, mc, text, mode, size, ta)))
         h = (ws.row_dimensions[r].height or 16.8) * 0.92
-        need, has = 6.0, False
-        for c in range(1, ws.max_column + 1):
-            if (r, c) in g.covered:
-                continue
-            mr, mc = g.span.get((r, c), (1, 1))
-            got = out_map.get((r, c))
-            text = got[0] if got else (g.text(r, c) or "")
-            if not text:
-                continue
-            has = True
-            cell = ws.cell(row=r, column=c)
-            size = max(6.0, min(11.5, float(cell.font.sz or 9.5) * 0.9))
-            wpt = sum(widths[c - 1:c - 1 + mc]) - 3
-            per = max(1, int(wpt / (size * 0.95)))
-            lines = 0
-            for line in str(text).replace("\x00", " ").split("\n"):
-                lines += max(1, -(-max(1, len(line)) // per))
-            need = max(need, lines * size * 1.18 + 2.2)
+        plan.append(cells)
         heights.append(max(h, need) if has else 3.0)
 
-    spans = [x for x in cmds if x[0] == "SPAN"]
-    others = [x for x in cmds if x[0] != "SPAN"]
-    tstyle = ([("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
-               ("LEFTPADDING", (0, 0), (-1, -1), 1.4),
-               ("RIGHTPADDING", (0, 0), (-1, -1), 1.4),
-               ("TOPPADDING", (0, 0), (-1, -1), 1.0),
-               ("BOTTOMPADDING", (0, 0), (-1, -1), 1.0)]
-              + spans
-              + [(c, sp[0], sp[1], w, col, {"dash": (2, 2)} if dash else None)
-                 for c, sp, w, col, dash in others])
+    last = ws.max_row
+    if nrows:
+        last = min(last, nrows)
+    plan, heights = plan[:last], heights[:last]
 
-    table = Table(data, colWidths=widths, rowHeights=heights, repeatRows=0, splitByRow=1)
-    table.setStyle(TableStyle(tstyle))
+    def page_table(top, end, shrink=1.0):
+        data, cmds = [], []
+        for r in range(top + 1, end + 1):
+            row = []
+            for c, info in plan[r - 1]:
+                if info is None:
+                    row.append("")
+                    continue
+                mr, mc, text, mode, size, ta = info
+                cell = ws.cell(row=r, column=c)
+                if mode == "inline":
+                    head, _, val = text.partition("\x00")
+                    body = escape(head).replace("\n", "<br/>") + '<br/><font color="%s">%s</font>' % (
+                        NAVY_HEX, escape(val))
+                elif mode in ("value", "hint"):
+                    body = '<font color="%s">%s</font>' % (NAVY_HEX, escape(text).replace("\n", "<br/>"))
+                else:
+                    body = escape(text).replace("\n", "<br/>")
+                body = (body.replace("&lt;v&gt;", '<font color="%s">' % NAVY_HEX)
+                            .replace("&lt;/v&gt;", "</font>"))
+                st = ParagraphStyle("c%d_%d" % (r, c), fontName=FONT, fontSize=size * shrink,
+                                    leading=size * shrink * 1.2, alignment=ta,
+                                    textColor=INK, wordWrap="CJK")
+                row.append(Paragraph(body, st) if body else "")
+                x0, x1 = c - 1, c + mc - 2
+                y0 = r - 1 - top
+                y1 = min(r + mr - 2, end - 1) - top
+                for side, cmd, span in (("top", "LINEABOVE", ((x0, y0), (x1, y0))),
+                                        ("bottom", "LINEBELOW", ((x0, y1), (x1, y1))),
+                                        ("left", "LINEBEFORE", ((x0, y0), (x0, y1))),
+                                        ("right", "LINEAFTER", ((x1, y0), (x1, y1)))):
+                    bs = border_style(getattr(cell.border, side))
+                    if bs:
+                        w, col, dash = bs
+                        cmds.append((cmd, span, w, col, 1 if dash else 0))
+                if (mr > 1 or mc > 1) and y1 > y0:
+                    cmds.append(("SPAN", (x0, y0), (x1, y1)))
+                try:
+                    if cell.fill is not None and cell.fill.patternType == "solid":
+                        rgb = cell.fill.fgColor.rgb
+                        if isinstance(rgb, str) and len(rgb) >= 6 and str(rgb)[-6:].upper() != "FFFFFF":
+                            cmds.append(("BACKGROUND", (x0, y0), (x1, y1),
+                                         colors.HexColor("#" + str(rgb)[-6:])))
+                except Exception:  # noqa: BLE001
+                    pass
+            data.append(row)
+        spans = [x for x in cmds if x[0] == "SPAN"]
+        others = [x for x in cmds if x[0] != "SPAN"]
+        tstyle = ([("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+                   ("LEFTPADDING", (0, 0), (-1, -1), 1.4),
+                   ("RIGHTPADDING", (0, 0), (-1, -1), 1.4),
+                   ("TOPPADDING", (0, 0), (-1, -1), 1.2),
+                   ("BOTTOMPADDING", (0, 0), (-1, -1), 1.2)]
+                  + spans
+                  + [(c, sp[0], sp[1], w, col, {"dash": (2, 2)} if dash else None)
+                     for c, sp, w, col, dash in others])
+        t = Table(data, colWidths=widths, rowHeights=[h * shrink for h in heights[top:end]], repeatRows=0)
+        t.setStyle(TableStyle(tstyle))
+        return t
+
+    # ---- 쪽 나누기
+    pages, start = [], 0
+    while start < last:
+        end, tot = start, 0.0
+        while end < last and tot + heights[end] <= usable_h:
+            tot += heights[end]
+            end += 1
+        if end == start:
+            end = start + 1
+        pages.append((start, end))
+        start = end
+    if len(pages) > max_pages:
+        pages = pages[:max_pages]
+
+    story = []
+    for i, (top, end) in enumerate(pages):
+        if i:
+            story.append(PageBreak())
+        t = page_table(top, end)
+        _, h = t.wrap(usable, usable_h)
+        story.append(t)
 
     doc = SimpleDocTemplate(out_path, pagesize=pagesize, leftMargin=margin, rightMargin=margin,
                             topMargin=margin, bottomMargin=margin + 11 * mm,
@@ -394,14 +541,95 @@ def render(ws, out_map, name, out_path):
                              "%s · %d쪽" % (STAMP, canv.getPageNumber()))
         canv.restoreState()
 
-    doc.build([table], onFirstPage=decorate, onLaterPages=decorate)
+    doc.build(story, onFirstPage=decorate, onLaterPages=decorate)
+
+
+def badness(ws, out_map):
+    """좁은 칸에 긴 글자가 세로로 쌓이는 칸의 수 — 많으면 정리표로 대신한다."""
+    g = Grid(ws)
+    ws_w = [max(7.0, (ws.column_dimensions[get_column_letter(c)].width or 8.43) * 5.4)
+            for c in range(1, ws.max_column + 1)]
+    scale = 539 / sum(ws_w)
+    W = [w * scale for w in ws_w]
+    bad = 0
+    for (r, c) in g.anchors:
+        got = out_map.get((r, c))
+        t = (got[0] if got else (g.text(r, c) or "")).replace("\x00", " ")
+        if not t.strip():
+            continue
+        mr, mc = g.span.get((r, c), (1, 1))
+        w = sum(W[c - 1:c - 1 + mc])
+        sz = max(6.0, min(11.5, float(ws.cell(row=r, column=c).font.sz or 9.5) * 0.9))
+        if w / (sz * 0.95) < 2.6 and len(t.strip()) >= 6:
+            bad += 1
+    return bad
+
+
+def render_summary(pairs, name, out_path, pagesize=A4):
+    """격자가 심하게 깨진 서식(넓은 세무신고서)은 항목-예시 값 정리표로 대신 그립니다."""
+    from reportlab.platypus import Spacer
+    margin = 16 * mm
+    doc = SimpleDocTemplate(out_path, pagesize=pagesize, leftMargin=margin, rightMargin=margin,
+                            topMargin=margin, bottomMargin=margin + 12 * mm,
+                            title=name + " 작성 예시", author="서식왕",
+                            subject="작성 예시(가상 정보)")
+    title_style = ParagraphStyle("t", fontName=FONT, fontSize=15, leading=20, alignment=TA_CENTER)
+    sub_style = ParagraphStyle("s", fontName=FONT, fontSize=8.6, leading=12, alignment=TA_CENTER,
+                               textColor=colors.HexColor("#4b5563"))
+    lab_style = ParagraphStyle("l", fontName=FONT, fontSize=9, leading=12.5, alignment=TA_LEFT,
+                               wordWrap="CJK")
+    val_style = ParagraphStyle("v", fontName=FONT, fontSize=9, leading=12.5, alignment=TA_LEFT,
+                               textColor=NAVY, wordWrap="CJK")
+    story = [Paragraph(escape(name), title_style),
+             Spacer(1, 3 * mm),
+             Paragraph("서식 원본의 기재 항목에 예시 값을 적은 정리표입니다. 실제 신고서 작성 시 항목 이름을 참고하세요.", sub_style),
+             Spacer(1, 5 * mm)]
+    rows = [[Paragraph("기재 항목", ParagraphStyle("h", fontName=FONT, fontSize=9, alignment=TA_CENTER)),
+             Paragraph("예시 값", ParagraphStyle("h2", fontName=FONT, fontSize=9, alignment=TA_CENTER))]]
+    for lab, val in pairs:
+        rows.append([Paragraph(escape(lab), lab_style), Paragraph(escape(str(val)), val_style)])
+    if len(rows) == 1:
+        rows.append([Paragraph("(이 서식은 원본 격자에서 항목을 읽지 못했습니다)", lab_style),
+                     Paragraph("", val_style)])
+    t = Table(rows, colWidths=[usable_w * 0.42 for usable_w in [pagesize[0] - 2 * margin]] * 2,
+              repeatRows=1)
+    t.setStyle(TableStyle([("GRID", (0, 0), (-1, -1), 0.45, LINE),
+                           ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#eef2f7")),
+                           ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+                           ("LEFTPADDING", (0, 0), (-1, -1), 4),
+                           ("RIGHTPADDING", (0, 0), (-1, -1), 4),
+                           ("TOPPADDING", (0, 0), (-1, -1), 3),
+                           ("BOTTOMPADDING", (0, 0), (-1, -1), 3)]))
+    story.append(t)
+
+    def decorate(canv, d):
+        canv.saveState()
+        canv.setFont(FONT, 40)
+        canv.setFillColor(NAVY)
+        canv.setFillAlpha(0.09)
+        canv.translate(pagesize[0] / 2 + 40, pagesize[1] / 2 - 30)
+        canv.rotate(26)
+        canv.drawCentredString(0, 0, STAMP)
+        canv.restoreState()
+        canv.saveState()
+        canv.setStrokeColor(colors.HexColor("#c3cad4"))
+        canv.setLineWidth(0.5)
+        canv.line(margin, margin + 8 * mm, pagesize[0] - margin, margin + 8 * mm)
+        canv.setFont(FONT, 6.4)
+        canv.setFillColor(colors.HexColor("#6b7280"))
+        canv.drawString(margin, margin + 4.6 * mm, NOTE)
+        canv.drawRightString(pagesize[0] - margin, margin + 4.6 * mm,
+                             "%s · %d쪽" % (STAMP, canv.getPageNumber()))
+        canv.restoreState()
+
+    doc.build(story, onFirstPage=decorate, onLaterPages=decorate)
 
 
 # ---------------------------------------------------------------- main
 def targets_of(only=None, limit=None):
     forms = load_forms()
     gids = guide_form_ids()
-    out = [f for f in forms if f["id"] in gids and is_gov(f)
+    out = [f for f in forms if f["id"] in gids and is_gov(f) and f["id"] not in SPEC.SKIP
            and os.path.exists(os.path.join(ROOT, "forms/xlsx", f["id"] + ".xlsx"))]
     out.sort(key=lambda f: (f["cat"], f["name"]))
     if only:
@@ -422,17 +650,33 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     targets = targets_of(args.only, args.limit)
 
-    manifest, report = {}, []
+    manifest, report, weak = {}, [], []
     for f in targets:
         fid = f["id"]
+        summary = False
         wb = openpyxl.load_workbook(os.path.join(ROOT, "forms/xlsx", fid + ".xlsx"))
         ws = wb["서식"] if "서식" in wb.sheetnames else wb.worksheets[0]
-        out_map, missed = fill_form(ws, fid)
-        filled = len(out_map)
+        out_map, missed, cut, pairs, n_edit = fill_form(ws, fid)
+        nrows = cut - 1 if 20 <= cut - 1 < ws.max_row else None
+        filled = len(out_map) + n_edit
         out = os.path.join(OUT, fid + ".pdf")
+        if filled < 3:
+            extra = SPEC.SUMMARY_PAIRS.get(fid)
+            if extra:                        # 격자 대신 항목별 정리표로 예시를 만든다
+                pairs = list(extra)
+                filled = len(pairs)
+                summary = True
+            else:
+                weak.append((fid, f["name"]))
+                print("%-34s %-36s 건너뜀 (채울 칸 %d)" % (fid, f["name"][:34], filled))
+                continue
         pages = 0
+        summary = summary or (ws.max_column >= 45 and ws.max_row >= 120) or badness(ws, out_map) >= 5
         if not args.report:
-            render(ws, out_map, f["name"], out)
+            if summary:
+                render_summary(SPEC.SUMMARY_PAIRS.get(fid) or pairs, f["name"], out)
+            else:
+                render(ws, out_map, f["name"], out, nrows)
             try:
                 from pypdf import PdfReader
                 pages = len(PdfReader(out).pages)
@@ -451,6 +695,8 @@ def main():
               "window.DOCUHUB_EXAMPLES = " + json.dumps(
                   {k: v["path"] for k, v in manifest.items()}, ensure_ascii=False, indent=0) + ";\n")
         open(os.path.join(ROOT, "examples.js"), "w", encoding="utf-8").write(js)
+    if weak:
+        print("\n예시를 만들지 못한 서식 %d종: %s" % (len(weak), ", ".join(w[0] for w in weak)))
     if args.report:
         for fid, name, k, p, missed in report:
             if missed:

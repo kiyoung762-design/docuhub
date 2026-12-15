@@ -1628,7 +1628,14 @@
     return 'previews/' + String(url).replace(/^forms\//, '') + '.html';
   }
 
-  var PV = { el: null, form: null, token: 0 };
+  // 작성 예시 — 관공서 서식은 빈 칸을 예시 값으로 채운 PDF(forms/examples/…)를 함께 둡니다.
+  // 카드 행동은 지금처럼 미리보기·다운로드 둘만 두고, 이 창 안에서 '빈 서식 / 작성 예시' 로 갈아 봅니다.
+  function exampleOf(f) {
+    var m = window.DOCUHUB_EXAMPLES || {};
+    return (f && m[f.id]) || '';
+  }
+
+  var PV = { el: null, form: null, token: 0, mode: 'blank' };
 
   function pvEl(id) { return PV.el ? PV.el.querySelector(id) : null; }
 
@@ -1685,8 +1692,43 @@
         'class="inline-flex items-center gap-1.5 px-3 py-2 rounded-md bg-white border border-[#e5e7eb] text-[11.5px] font-semibold text-[#92400e]">' +
         '<i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>' + escapeHtml(f.pageLabel || '원본 페이지') + '</a>';
     }
-    box.innerHTML = '<span class="text-[10.5px] font-bold text-[#64748b] mr-auto">내려받기도 여기서</span>' +
+    var ex = exampleOf(f);
+    var tab = '';
+    if (ex) {
+      var onEx = PV.mode === 'ex';
+      var cls = 'px-2.5 py-1.5 rounded-md text-[11px] font-bold border ';
+      tab = '<div class="flex items-center gap-1 mr-auto">' +
+        '<button type="button" data-pvmode="blank" class="' + cls +
+          (onEx ? 'bg-white border-[#e5e7eb] text-[#92400e]' : 'bg-[#1d4ed8] border-[#1d4ed8] text-white') + '">빈 서식</button>' +
+        '<button type="button" data-pvmode="ex" class="' + cls +
+          (onEx ? 'bg-[#1d4ed8] border-[#1d4ed8] text-white' : 'bg-white border-[#e5e7eb] text-[#92400e]') +
+          '"><i class="fa-solid fa-pen-to-square text-[10px] mr-1"></i>작성 예시</button></div>';
+    }
+    box.innerHTML = (tab || '<span class="text-[10.5px] font-bold text-[#64748b] mr-auto">내려받기도 여기서</span>') +
+      (ex ? '<a href="' + escapeHtml(ex) + '" download class="inline-flex items-center gap-1.5 px-3 py-2 rounded-md bg-white border border-[#e5e7eb] text-[11.5px] font-semibold text-[#1d4ed8]">' +
+        '<i class="fa-solid fa-file-arrow-down text-[10px]"></i>예시 PDF</a>' : '') +
       fmts.map(function (x) { return fileBtn(x, f); }).join('') + extra;
+    var tb = box.querySelectorAll('[data-pvmode]');
+    for (var i = 0; i < tb.length; i++) {
+      tb[i].addEventListener('click', function () {
+        PV.mode = this.getAttribute('data-pvmode');
+        if (PV.form) pvBody(PV.form);
+      });
+    }
+  }
+
+  // 예시 PDF — 우리 서버의 PDF라 창 안에 바로 그립니다(모바일은 새 창 안내 함께).
+  function pvExample(f) {
+    var s = pvStage();
+    var url = exampleOf(f);
+    if (!url) return;
+    s.innerHTML =
+      '<iframe src="' + escapeHtml(url) + '" title="' + escapeHtml(f.name) + ' 작성 예시 PDF"' +
+      ' style="width:100%;height:100%;border:0;background:#fff;display:block"></iframe>' +
+      '<div class="absolute left-0 right-0 bottom-0 px-3 py-2 bg-[#1d4ed8]/95 text-white text-[10.5px] leading-snug flex items-center justify-between gap-2">' +
+        '<span><i class="fa-solid fa-pen-to-square mr-1"></i>예시 값(홍길동·(주)서식상회 등)으로 채운 <b>작성 예시</b>입니다. 실제 제출용이 아닙니다.</span>' +
+        '<a href="' + escapeHtml(url) + '" target="_blank" rel="noopener" class="shrink-0 underline font-bold">새 창에서 열기</a>' +
+      '</div>';
   }
 
   function pvFail(f) {
@@ -1733,18 +1775,30 @@
     var f = idOf(id);
     if (!f) return;
     var plan = previewPlan(f);
-    if (plan.kind === 'page') { window.open(plan.url, '_blank', 'noopener'); return; }
-    if (plan.kind === 'none') return;
+    var hasEx = !!exampleOf(f);
+    if (!hasEx) {
+      if (plan.kind === 'page') { window.open(plan.url, '_blank', 'noopener'); return; }
+      if (plan.kind === 'none') return;
+    }
+    PV.mode = (plan.kind === 'page' || plan.kind === 'none') ? 'ex' : 'blank';
     pvEnsure();
     PV.form = f;
-    PV.token += 1;
-    var token = PV.token;
     pvEl('#pv-title').textContent = f.name;
     var labels = (f.formats || []).map(function (x) { return FILE_LABEL[x.type] || String(x.type).toUpperCase(); });
     pvEl('#pv-sub').textContent = [f.agency, f.subcat, labels.join(' · ')].filter(Boolean).join(' · ');
-    pvFoot(f);
     PV.el.classList.remove('hidden');
     document.body.style.overflow = 'hidden';
+    pvBody(f);
+  }
+
+  function pvBody(f) {
+    var plan = previewPlan(f);
+    PV.token += 1;
+    var token = PV.token;
+    pvFoot(f);
+    if (PV.mode === 'ex') { pvExample(f); return; }
+    if (plan.kind === 'page') { pvExample(f); return; }
+    if (plan.kind === 'none') { pvExample(f); return; }
 
     if (plan.kind === 'pdf') { pvPdf(f, plan.fmt); return; }
     if (plan.kind === 'hwp') { pvHwp(f, plan); return; }
@@ -1775,6 +1829,7 @@
     if (s) s.innerHTML = '';       // iframe 안의 PDF·HTML 을 내려 메모리를 돌려준다
     PV.form = null;
     PV.token += 1;
+    PV.mode = 'blank';
     document.body.style.overflow = '';
   }
 
