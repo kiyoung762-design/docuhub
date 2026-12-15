@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """관공서 서식 '작성 예시' PDF 만들기.
 
-    python3 tools/build_examples.py                 # 대상 전체
+    python3 tools/build_examples.py                 # 가이드 연결 관공서 서식 전체
     python3 tools/build_examples.py --only biz-reg  # 한 서식만
     python3 tools/build_examples.py --report        # 칸 채움 현황만 (PDF 는 그대로)
+
+가이드 밖 후속 배치는 --scope nonguide --merge 로 만듭니다(이미 만든 예시 색인을 지우지 않음).
+    python3 tools/build_examples.py --scope nonguide --merge --limit 40
+    python3 tools/qa_examples.py --scope nonguide
 
 - 원본: forms/xlsx/<id>.xlsx (법제처 별지서식을 옮긴 '서식 그대로의 격자')
 - 결과: forms/examples/<id>.pdf — 모든 쪽에 '작성 예시' 워터마크와 안내줄
