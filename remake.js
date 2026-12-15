@@ -582,12 +582,17 @@
     '#remake-sheet .d-sheet{padding:18px 13px 14px;font-size:10px}' +
     '#remake-sheet .d-title{font-size:17px;letter-spacing:.2em;text-indent:.2em;margin:16px 0 5px}' +
     '#remake-sheet .d-tbl{table-layout:auto}' +
-    '#remake-sheet .d-tbl th,#remake-sheet .d-tbl td{padding:3px 3px;font-size:8.5px;height:auto}' +
-    '#remake-sheet .d-meta th,#remake-sheet .d-meta td{font-size:8px;padding:3px 2px}' +
+    '#remake-sheet .d-tbl th[style]{width:auto!important}' +
+    '#remake-sheet .d-tbl th,#remake-sheet .d-tbl td{padding:3px 3px;font-size:8.5px;height:auto;word-break:break-all}' +
+    '#remake-sheet .d-meta,#remake-sheet .d-meta tbody{display:block}' +
+    '#remake-sheet .d-meta tr{display:flex;flex-wrap:wrap}' +
+    '#remake-sheet .d-meta th{flex:0 0 32%;width:32%!important;font-size:8.5px;border-right:none;align-self:stretch}' +
+    '#remake-sheet .d-meta td{flex:1 1 68%;font-size:8.5px;white-space:normal;padding:3px 4px}' +
     '#remake-sheet .d-sign{width:104px!important}' +
     '#remake-sheet .d-co-sub{font-size:8px}' +
     '#remake-sheet .d-coline{font-size:12px}' +
     '#remake-sheet .d-side{font-size:8px}' +
+    '#remake-sheet .d-side.v3side{gap:1px 10px}' +
     '#remake-sheet .d-note{font-size:8.5px}' +
     '}';
 
