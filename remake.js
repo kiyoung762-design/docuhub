@@ -5,7 +5,7 @@
 // 문서번호 · 결재란 · 제목 · 격자 표 · 작성요령 · 붙임)
 // 만든 문서는 화면에서 인쇄/PDF 저장, 한글·워드로 받기(.docx)·HTML 내려받기, 새 번호로 다시 만들기.
 //
-// 서버·AI 호출 없이 브라우저 안에서만 만듭니다(법정 서식은 대상이 아님 — 자유/민간 양식만).
+// 서버 호출 없이 브라우저 안에서만 만듭니다(법정 서식은 대상이 아님 — 자유/민간 양식만).
 (function () {
   'use strict';
 
@@ -244,33 +244,33 @@
 
   // ---------- 화면(시트) ----------
   var CSS = '' +
-    '#remake-sheet{position:fixed;inset:0;z-index:70;display:flex;align-items:flex-end;justify-content:center;background:rgba(42,33,24,.55)}' +
+    '#remake-sheet{position:fixed;inset:0;z-index:70;display:flex;align-items:flex-end;justify-content:center;background:rgba(15,23,42,.42)}' +
     '@media(min-width:640px){#remake-sheet{align-items:center;padding:16px}}' +
-    '#remake-sheet .rm-box{background:#fff;width:100%;max-width:900px;border-radius:22px 22px 0 0;border:2px solid #ffe0a8;display:flex;flex-direction:column;max-height:94vh;overflow:hidden}' +
-    '@media(min-width:640px){#remake-sheet .rm-box{border-radius:22px}}' +
-    '#remake-sheet .rm-top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;border-bottom:1px solid #ffe9c7;background:#fffdf8;flex:none}' +
-    '#remake-sheet .rm-title{font-size:13.5px;font-weight:900;color:#241c14}' +
-    '#remake-sheet .rm-tools{display:flex;gap:6px;flex-wrap:wrap;padding:10px 16px;border-bottom:1px solid #f0e3ca;background:#fff;flex:none}' +
-    '#remake-sheet .rm-btn{display:inline-flex;align-items:center;gap:5px;padding:8px 12px;border-radius:12px;font-size:11.5px;font-weight:900;border:2px solid #f0e3ca;background:#fff;color:#7a6448}' +
-    '#remake-sheet .rm-btn.main{background:linear-gradient(180deg,#ff8a6b,#ff5f3c);color:#fff;border-color:transparent}' +
+    '#remake-sheet .rm-box{background:#fff;width:100%;max-width:900px;border-radius: 8px 12px 0 0;border: 1px solid #e5e7eb;display:flex;flex-direction:column;max-height:94vh;overflow:hidden}' +
+    '@media(min-width:640px){#remake-sheet .rm-box{border-radius: 12px}}' +
+    '#remake-sheet .rm-top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;border-bottom:1px solid #e5e7eb;background:#ffffff;flex:none}' +
+    '#remake-sheet .rm-title{font-size:13.5px;font-weight:700;color:#0f172a}' +
+    '#remake-sheet .rm-tools{display:flex;gap:6px;flex-wrap:wrap;padding:10px 16px;border-bottom:1px solid #e5e7eb;background:#fff;flex:none}' +
+    '#remake-sheet .rm-btn{display:inline-flex;align-items:center;gap:5px;padding:8px 12px;border-radius: 8px;font-size:11.5px;font-weight:700;border: 1px solid #e5e7eb;background:#fff;color:#475569}' +
+    '#remake-sheet .rm-btn.main{background:linear-gradient(180deg,#3b82f6,#1e40af);color:#fff;border-color:transparent}' +
     '#remake-sheet .rm-btn:active{transform:scale(.97)}' +
-    '#remake-sheet .rm-hint{padding:7px 16px;font-size:10.5px;line-height:1.5;color:#8a7a63;background:#fffaf0;border-bottom:1px solid #f0e3ca;flex:none}' +
-    '#remake-sheet .rm-body{overflow:auto;background:#f3efe6;padding:12px;flex:1}' +
+    '#remake-sheet .rm-hint{padding:7px 16px;font-size:10.5px;line-height:1.5;color:#64748b;background:#ffffff;border-bottom:1px solid #e5e7eb;flex:none}' +
+    '#remake-sheet .rm-body{overflow:auto;background:#eef2f6;padding:12px;flex:1}' +
     '#remake-sheet .d-sheet{background:#fff;margin:0 auto;padding:34px 34px 26px;font-family:"Malgun Gothic","맑은 고딕","Apple SD Gothic Neo",sans-serif;color:#111;font-size:12px;line-height:1.6;max-width:760px;box-shadow:0 6px 18px -12px #00000055}' +
     '#remake-sheet .d-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}' +
     '#remake-sheet .d-meta{font-size:11px;color:#333;line-height:1.9}' +
     '#remake-sheet .d-sign{width:186px;border-collapse:collapse;table-layout:fixed}' +
     '#remake-sheet .d-sign th,#remake-sheet .d-sign td{border:1px solid #444;text-align:center;font-size:10px;padding:3px 0;font-weight:700}' +
     '#remake-sheet .d-sign .box{height:34px}' +
-    '#remake-sheet .d-title{text-align:center;font-size:20px;font-weight:800;letter-spacing:.14em;margin:22px 0 8px}' +
+    '#remake-sheet .d-title{text-align:center;font-size:20px;font-weight:700;letter-spacing:.14em;margin:22px 0 8px}' +
     '#remake-sheet .d-rule{height:2px;background:#222;margin:0 0 16px}' +
     '#remake-sheet .d-tbl{width:100%;border-collapse:collapse;margin:0 0 10px;table-layout:fixed}' +
-    '#remake-sheet .d-tbl th{background:#f5f5f5;border:1px solid #444;font-weight:700;padding:5px 6px;font-size:11px;text-align:center;word-break:keep-all}' +
+    '#remake-sheet .d-tbl th{background:#f1f5f9;border:1px solid #444;font-weight:700;padding:5px 6px;font-size:11px;text-align:center;word-break:keep-all}' +
     '#remake-sheet .d-tbl td{border:1px solid #444;padding:5px 7px;font-size:11.5px;height:24px;vertical-align:top;word-break:keep-all}' +
     '#remake-sheet .d-tbl .tall{height:70px}' +
     '#remake-sheet .d-tbl .tall2{height:120px}' +
     '#remake-sheet .cl{text-align:center}' +
-    '#remake-sheet .d-h{font-weight:800;font-size:12px;margin:12px 0 5px}' +
+    '#remake-sheet .d-h{font-weight:700;font-size:12px;margin:12px 0 5px}' +
     '#remake-sheet .d-p{margin:4px 0;font-size:11.5px}' +
     '#remake-sheet .d-guide{border:1px solid #bbb;background:#fafafa;padding:9px 12px;margin-top:16px;font-size:10.5px;color:#333}' +
     '#remake-sheet .d-guide ul{margin:4px 0 0;padding-left:16px;list-style:disc}' +

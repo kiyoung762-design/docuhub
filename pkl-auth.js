@@ -91,10 +91,10 @@
     if (on) {
       if (user.photoURL) {
         ui.av.src = user.photoURL;
-        ui.av.style.background = "#e9e9ee";
+        ui.av.style.background = "#e5e7eb";
       } else {
         ui.av.src = PERSON;
-        ui.av.style.background = "#e9e9ee no-repeat center/60%";
+        ui.av.style.background = "#e5e7eb no-repeat center/60%";
         ui.av.style.backgroundImage = "url(\"" + PERSON + "\")";
         ui.av.style.backgroundSize = "60%";
         ui.av.style.backgroundPosition = "center";
@@ -122,9 +122,9 @@
     btn.title = "로그인하면 내 목록이 기기 사이에 이어져요";
     btn.innerHTML = G_ICON + '<span>로그인</span>';
     btn.style.cssText = "display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px 0 8px;" +
-      "border-radius:999px;" + (dark
+      "border-radius: 12px;" + (dark
         ? "background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);color:#fff;"
-        : "background:#fff;border:1px solid rgba(0,0,0,.14);color:#333;box-shadow:0 1px 2px rgba(0,0,0,.06);") +
+        : "background:#fff;border:1px solid rgba(15,23,42,.09);color:#333;box-shadow:0 1px 2px rgba(15,23,42,.04);") +
       "font:600 11.5px/1 -apple-system,BlinkMacSystemFont,\"Apple SD Gothic Neo\",\"Malgun Gothic\",system-ui,sans-serif;" +
       "letter-spacing:-.2px;cursor:pointer;white-space:nowrap;vertical-align:middle";
     btn.addEventListener("click", signIn);
@@ -133,7 +133,7 @@
     av.alt = "내 프로필";
     av.title = "내 프로필";
     av.style.cssText = "display:none;width:30px;height:30px;border-radius:50%;object-fit:cover;" +
-      "border:1px solid rgba(0,0,0,.16);background:#e9e9ee;cursor:pointer;vertical-align:middle";
+      "border:1px solid rgba(15,23,42,.10);background:#e5e7eb;cursor:pointer;vertical-align:middle";
     av.addEventListener("click", signOut);
 
     el.appendChild(btn);
@@ -219,16 +219,16 @@
     var wrap = document.createElement("div");
     wrap.id = "pklSheet";
     wrap.style.cssText = "position:fixed;inset:0;z-index:2147483000;display:flex;align-items:flex-end;" +
-      "justify-content:center;background:rgba(0,0,0,.45)";
+      "justify-content:center;background:rgba(15,23,42,.25)";
     wrap.innerHTML =
-      '<div style="background:#fff;width:100%;max-width:520px;border-radius:20px 20px 0 0;max-height:80vh;' +
-        'display:flex;flex-direction:column;overflow:hidden;box-shadow:0 -10px 34px rgba(0,0,0,.28)">' +
+      '<div style="background:#fff;width:100%;max-width:520px;border-radius: 6px 10px 0 0;max-height:80vh;' +
+        'display:flex;flex-direction:column;overflow:hidden;box-shadow:0 -10px 34px rgba(15,23,42,.16)">' +
         '<div style="padding:13px 14px 11px;border-bottom:1px solid #eee;display:flex;align-items:center;gap:7px">' +
-          '<b data-t style="font-size:15px;color:#111;font-weight:800"></b>' +
+          '<b data-t style="font-size:15px;color:#111;font-weight:700"></b>' +
           '<span data-s style="font-size:11px;color:#8a8a92;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"></span>' +
           '<span style="flex:1"></span>' +
           '<button type="button" data-x aria-label="닫기" style="width:28px;height:28px;border-radius:50%;' +
-            'background:#f2f2f5;border:0;color:#666;font-size:13px;cursor:pointer;line-height:1">✕</button>' +
+            'background:#f1f5f9;border:0;color:#666;font-size:13px;cursor:pointer;line-height:1"><i class="fa-solid fa-xmark"></i></button>' +
         '</div>' +
         '<div data-body style="overflow-y:auto;padding:4px 8px calc(14px + env(safe-area-inset-bottom))"></div>' +
       '</div>';
@@ -257,10 +257,10 @@
       }
       items.forEach(function (it) {
         var row = document.createElement("div");
-        row.style.cssText = "display:flex;align-items:center;gap:8px;padding:10px 6px;border-bottom:1px solid #f5f5f7";
+        row.style.cssText = "display:flex;align-items:center;gap:8px;padding:10px 6px;border-bottom:1px solid #f1f5f9";
         var txt = document.createElement("div");
         txt.style.cssText = "flex:1;min-width:0";
-        txt.innerHTML = '<div style="font-size:13px;font-weight:800;color:#1b1b1f;overflow:hidden;' +
+        txt.innerHTML = '<div style="font-size:13px;font-weight:700;color:#1b1b1f;overflow:hidden;' +
           'text-overflow:ellipsis;white-space:nowrap">' + esc(it.title) + "</div>" +
           (it.sub ? '<div style="font-size:11px;font-weight:600;color:#8a8a92;overflow:hidden;' +
             'text-overflow:ellipsis;white-space:nowrap;margin-top:2px">' + esc(it.sub) + "</div>" : "");
@@ -270,8 +270,8 @@
           var open = document.createElement("button");
           open.type = "button";
           open.textContent = it.openLabel || "보기";
-          open.style.cssText = "flex:none;padding:6px 10px;border-radius:9px;border:0;cursor:pointer;" +
-            "background:" + (o.accent || "#2f6fed") + ";color:#fff;font-size:11px;font-weight:800";
+          open.style.cssText = "flex:none;padding:6px 10px;border-radius: 6px;border:0;cursor:pointer;" +
+            "background:" + (o.accent || "#2f6fed") + ";color:#fff;font-size:11px;font-weight:700";
           open.addEventListener("click", function () { try { it.onOpen(it); } catch (e) {} close(); });
           row.appendChild(open);
         }
@@ -279,8 +279,8 @@
           var rm = document.createElement("button");
           rm.type = "button";
           rm.textContent = it.removeLabel || "빼기";
-          rm.style.cssText = "flex:none;padding:6px 9px;border-radius:9px;border:1px solid #e6e6ea;" +
-            "cursor:pointer;background:#fff;color:#8a8a92;font-size:11px;font-weight:800";
+          rm.style.cssText = "flex:none;padding:6px 9px;border-radius: 6px;border:1px solid #e5e7eb;" +
+            "cursor:pointer;background:#fff;color:#8a8a92;font-size:11px;font-weight:700";
           rm.addEventListener("click", function () {
             try { it.onRemove(it); } catch (e) {}
             setTimeout(render, 60);

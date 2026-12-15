@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <title>도장 사용 기록 — 서식왕</title>
   <meta name="description" content="QR로 확인하는 도장 사용 기록. 이 도장이 어느 문서에, 어디에 쓰였는지 확인할 수 있습니다." />
-  <meta name="theme-color" content="#FFB200" />
+  <meta name="theme-color" content="#ffffff" />
   <meta name="robots" content="noindex" />
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="icons/icon-32.png" sizes="32x32" />
@@ -13,49 +13,49 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <style>
-    :root { --cream:#fff8ec; --gold:#ffb200; --ink:#2a2118; --line:#f2e3c8; --soft:#8a7860; }
+    :root { --cream:#ffffff; --gold:#f59e0b; --ink:#0f172a; --line:#e5e7eb; --soft:#64748b; }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     body { margin:0; background:var(--cream); color:var(--ink); font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; -webkit-font-smoothing:antialiased; padding-bottom: 30px; }
-    body::before { content:''; position:fixed; inset:0; z-index:-1; pointer-events:none;
-      background-image: radial-gradient(#f3c978 1.2px, transparent 1.2px); background-size:16px 16px; opacity:.4;
+    body::before { content:none; position:fixed; inset:0; z-index:-1; pointer-events:none;
+      background-image: radial-gradient(#cbd5e1 1.2px, transparent 1.2px); background-size:16px 16px; opacity:.4;
       -webkit-mask-image: radial-gradient(ellipse at 50% 0%, #000 8%, transparent 70%); mask-image: radial-gradient(ellipse at 50% 0%, #000 8%, transparent 70%); }
-    header.top { position: sticky; top:0; z-index:20; background: rgba(255,253,248,.94); backdrop-filter: blur(8px); border-bottom:2px solid #ffe4b0; }
+    header.top { position: sticky; top:0; z-index:20; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); border-bottom: 1px solid #e5e7eb; }
     .top-in { max-width: 640px; margin:0 auto; padding:0 12px; height:56px; display:flex; align-items:center; gap:8px; }
-    .top-in img { width:32px; height:32px; object-fit:contain; filter: drop-shadow(0 6px 10px rgba(184,121,26,.25)); }
-    .top-in b { font-size:15.5px; font-weight:900; letter-spacing:-.4px; }
-    .top-in .badge { font-size:10px; font-weight:800; color:#8a5a00; background:#fff1cf; border:1px solid #ffd37a; border-radius:999px; padding:2px 7px; }
+    .top-in img { width:32px; height:32px; object-fit:contain; filter: drop-shadow(0 6px 10px rgba(15,23,42,.18)); }
+    .top-in b { font-size:15.5px; font-weight:700; letter-spacing:-.4px; }
+    .top-in .badge { font-size:10px; font-weight:700; color:#92400e; background:#fffbeb; border:1px solid #e5e7eb; border-radius: 12px; padding:2px 7px; }
     .wrap { max-width: 640px; margin: 0 auto; padding: 16px 12px 0; }
-    .card { background:#fff; border:2px solid var(--line); border-radius:22px; padding:16px 15px; box-shadow:0 16px 34px -28px rgba(84,60,20,.7); }
+    .card { background:#fff; border: 1px solid var(--line); border-radius: 12px; padding:16px 15px; box-shadow: 0 1px 2px rgba(15,23,42,.30); }
     .sealhead { display:flex; gap:13px; align-items:center; }
     .sealmark { width:74px; height:74px; flex:none; border-radius:50%; display:flex; align-items:center; justify-content:center;
-      background:#fff7f4; border:2px dashed #ffd0bd; font-size:26px; }
+      background:#fff1f2; border: 1px dashed #fecdd3; font-size:26px; }
     .sealhead .who { min-width:0; }
-    .sealhead h1 { margin:0; font-size:20px; font-weight:900; letter-spacing:-.6px; overflow:hidden; text-overflow:ellipsis; }
+    .sealhead h1 { margin:0; font-size:20px; font-weight:700; letter-spacing:-.6px; overflow:hidden; text-overflow:ellipsis; }
     .sealhead p { margin:3px 0 0; font-size:11.5px; font-weight:700; color:var(--soft); }
-    .status { margin-top:13px; border-radius:14px; padding:11px 12px; font-size:12.5px; font-weight:800; line-height:1.6; }
-    .status.ok { background:#e8faf6; color:#0b7a6e; border:1.5px solid #a9e8dc; }
-    .status.warn { background:#fff5ee; color:#b3401c; border:1.5px solid #ffc0ad; }
-    .status.info { background:#fffbf1; color:#8a7452; border:1.5px solid #ffe9c7; }
-    h2.sect { margin:18px 2px 8px; font-size:13px; font-weight:900; color:#5d4a2c; display:flex; align-items:center; gap:6px; }
-    h2.sect span { font-size:11px; font-weight:800; color:#a6926f; }
-    .list { background:#fff; border:2px solid var(--line); border-radius:18px; overflow:hidden; }
-    .use { padding:12px 14px; border-bottom:1px solid #f6efe1; }
+    .status { margin-top:13px; border-radius: 8px; padding:11px 12px; font-size:12.5px; font-weight:700; line-height:1.6; }
+    .status.ok { background:#f0fdfa; color:#0f766e; border:1px solid #99f6e4; }
+    .status.warn { background:#fff1f2; color:#be123c; border:1px solid #fecdd3; }
+    .status.info { background:#f8fafc; color:#64748b; border:1px solid #e5e7eb; }
+    h2.sect { margin:18px 2px 8px; font-size:13px; font-weight:700; color:#334155; display:flex; align-items:center; gap:6px; }
+    h2.sect span { font-size:11px; font-weight:700; color:#64748b; }
+    .list { background:#fff; border: 1px solid var(--line); border-radius: 10px; overflow:hidden; }
+    .use { padding:12px 14px; border-bottom:1px solid #f1f5f9; }
     .use:last-child { border-bottom:0; }
-    .use .d { font-size:13.5px; font-weight:900; color:#3a2f1e; }
-    .use .w { font-size:11.5px; font-weight:800; color:#a08a62; margin-top:3px; }
-    .use .m { font-size:11.5px; font-weight:600; color:#8a7860; margin-top:4px; line-height:1.55; white-space:pre-wrap; }
-    .use .t { font-size:10px; font-weight:800; color:#c0ad8c; margin-top:4px; }
-    .empty { padding:26px 16px; text-align:center; font-size:12.5px; font-weight:700; color:#a6926f; line-height:1.7; }
+    .use .d { font-size:13.5px; font-weight:700; color:#1e293b; }
+    .use .w { font-size:11.5px; font-weight:700; color:#64748b; margin-top:3px; }
+    .use .m { font-size:11.5px; font-weight:600; color:#64748b; margin-top:4px; line-height:1.55; white-space:pre-wrap; }
+    .use .t { font-size:10px; font-weight:700; color:#94a3b8; margin-top:4px; }
+    .empty { padding:26px 16px; text-align:center; font-size:12.5px; font-weight:700; color:#64748b; line-height:1.7; }
     .empty b { display:block; font-size:22px; margin-bottom:6px; }
-    .note { margin-top:14px; font-size:10.5px; font-weight:700; line-height:1.7; color:#9b8459; background:#fffbf1; border:1.5px solid #ffe9c7; border-radius:13px; padding:10px 11px; }
-    .note b { color:#7a5a1c; }
+    .note { margin-top:14px; font-size:10.5px; font-weight:700; line-height:1.7; color:#64748b; background:#f8fafc; border:1px solid #e5e7eb; border-radius: 8px; padding:10px 11px; }
+    .note b { color:#92400e; }
     .go { margin-top:14px; display:flex; gap:8px; }
-    .go a { flex:1; display:inline-flex; align-items:center; justify-content:center; height:44px; border-radius:13px; text-decoration:none; font-size:12.5px; font-weight:900; }
-    .go a.primary { background:linear-gradient(180deg,#ffcf4d,#ffb200); color:#4a3200; box-shadow:0 10px 20px -14px rgba(255,178,0,.95); }
-    .go a.ghost { background:#fff; border:2px solid #ffe0a8; color:#8a5a00; }
-    .spin { width:22px; height:22px; border-radius:50%; border:3px solid #ffe3b0; border-top-color:#ffb200; animation:spin .8s linear infinite; margin:26px auto; }
+    .go a { flex:1; display:inline-flex; align-items:center; justify-content:center; height:44px; border-radius: 8px; text-decoration:none; font-size:12.5px; font-weight:700; }
+    .go a.primary { background:linear-gradient(180deg,#fbbf24,#f59e0b); color:#422006; box-shadow: 0 1px 2px rgba(245,158,11,.45); }
+    .go a.ghost { background:#fff; border: 1px solid #e5e7eb; color:#92400e; }
+    .spin { width:22px; height:22px; border-radius:50%; border:3px solid #e5e7eb; border-top-color:#f59e0b; animation:spin .8s linear infinite; margin:26px auto; }
     @keyframes spin { to { transform: rotate(360deg); } }
-    footer.foot { max-width:640px; margin:16px auto 0; padding:0 14px; font-size:10px; font-weight:600; line-height:1.7; color:#a6926f; }
+    footer.foot { max-width:640px; margin:16px auto 0; padding:0 14px; font-size:10px; font-weight:600; line-height:1.7; color:#64748b; }
   </style>
 </head>
 <body>
@@ -73,7 +73,7 @@
 <main class="wrap">
   <div class="card">
     <div class="sealhead">
-      <div class="sealmark" aria-hidden="true">🔴</div>
+      <div class="sealmark" aria-hidden="true"><i class="fa-solid fa-stamp"></i></div>
       <div class="who">
         <h1 id="sealTitle">도장 기록을 확인하는 중</h1>
         <p id="sealSub">QR로 연결된 도장 사용 기록입니다</p>
@@ -147,7 +147,7 @@
     $('sealTitle').textContent = '도장 ID가 없어요';
     $('sealSub').textContent = 'QR을 다시 찍거나 주소를 확인해 주세요';
     setState('warn', '주소에 도장 ID(?id=seal-…)가 없습니다. 도장 옆에 인쇄된 QR을 다시 찍어 보세요.');
-    $('list').innerHTML = '<div class="empty"><b>🔍</b>보여 줄 기록이 없어요.</div>';
+    $('list').innerHTML = '<div class="empty"><b><i class="fa-solid fa-magnifying-glass"></i></b>보여 줄 기록이 없어요.</div>';
     return;
   }
 
@@ -161,21 +161,21 @@
       $('sealTitle').textContent = '아직 공개된 기록이 없어요';
       $('sealSub').textContent = '도장 주인이 사용 기록을 남기면 여기에 보입니다';
       setState('info', '이 도장(' + id + ')은 아직 사용 기록을 남기지 않았거나, 공개 기록이 삭제된 상태예요.');
-      $('list').innerHTML = '<div class="empty"><b>🧾</b>기록이 없습니다.</div>';
+      $('list').innerHTML = '<div class="empty"><b><i class="fa-solid fa-clipboard-list"></i></b>기록이 없습니다.</div>';
       return;
     }
     if (res.status === 403) {
       $('sealTitle').textContent = '기록을 볼 수 없어요';
       $('sealSub').textContent = '공개 읽기가 아직 열리지 않았어요';
       setState('warn', '지금은 이 도장의 공개 기록을 읽을 수 없습니다. (서식왕 쪽 설정이 필요합니다)');
-      $('list').innerHTML = '<div class="empty"><b>🔒</b>잠시 뒤 다시 시도해 주세요.</div>';
+      $('list').innerHTML = '<div class="empty"><b><i class="fa-solid fa-lock"></i></b>잠시 뒤 다시 시도해 주세요.</div>';
       return;
     }
     if (!res.ok) {
       $('sealTitle').textContent = '기록을 불러오지 못했어요';
       $('sealSub').textContent = '인터넷 연결을 확인해 주세요';
       setState('warn', '기록 서버에 연결하지 못했습니다. 잠시 뒤 다시 시도해 주세요.');
-      $('list').innerHTML = '<div class="empty"><b>📡</b>연결 실패.</div>';
+      $('list').innerHTML = '<div class="empty"><b><i class="fa-solid fa-tower-broadcast"></i></b>연결 실패.</div>';
       return;
     }
     var f = (res.body && res.body.fields) || {};
@@ -191,7 +191,7 @@
       var docs = (r2.body && r2.body.documents) || [];
       $('useCount').textContent = docs.length ? docs.length + '건' : '';
       if (!docs.length) {
-        $('list').innerHTML = '<div class="empty"><b>🧾</b>아직 남긴 기록이 없어요.<br />도장 주인이 기록을 남기면 여기에 보입니다.</div>';
+        $('list').innerHTML = '<div class="empty"><b><i class="fa-solid fa-clipboard-list"></i></b>아직 남긴 기록이 없어요.<br />도장 주인이 기록을 남기면 여기에 보입니다.</div>';
         return;
       }
       var html = '';
@@ -209,7 +209,7 @@
   }).catch(function () {
     $('sealTitle').textContent = '기록을 불러오지 못했어요';
     setState('warn', '인터넷 연결을 확인한 뒤 다시 시도해 주세요.');
-    $('list').innerHTML = '<div class="empty"><b>📡</b>연결 실패.</div>';
+    $('list').innerHTML = '<div class="empty"><b><i class="fa-solid fa-tower-broadcast"></i></b>연결 실패.</div>';
   });
 })();
 </script>

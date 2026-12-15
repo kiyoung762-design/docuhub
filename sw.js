@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v59'; // v59: 가이드 「서식 한꺼번에 받기」 — 남은 가이드 ZIP 번들(공사 59종 등) + 가이드 카드·목록 버튼 · v58 부서별 분류 정정 · v57 구독·결제 뼈대
+const CACHE = 'seosikwang-v60'; // v60: 흰색 테마 전면 개편(색·타이포·아이콘) · v59 가이드 ZIP · v58 부서별 분류 정정
 const SHELL = ['./', './index.html', './requests.html', './app.js', './requests.js', './rating.js', './guides.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './pkl-auth.js', './sw-sub.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {

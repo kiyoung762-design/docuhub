@@ -111,7 +111,7 @@
     var u = PKL.user();
     if (!u) {
       sheet(
-        '<div class="sw-ic">🎁</div>' +
+        '<div class="sw-ic"><i class="fa-solid fa-gift"></i></div>' +
         '<h3>3일 무료 체험이면 전부 내려받을 수 있어요</h3>' +
         '<p>모든 서식 다운로드·엑셀이 3일간 무료, 이후 월 1,000원.</p>' +
         '<p class="sw-sub">체험은 로그인한 분께 드려요 — 구글 계정으로 5초면 충분해요.</p>' +
@@ -124,19 +124,19 @@
     if (s === "none" && doc && doc.trialStartedAt) {
       // 체험 만료 — 결제 단계로
       sheet(
-        '<div class="sw-ic">👑</div>' +
+        '<div class="sw-ic"><i class="fa-solid fa-crown"></i></div>' +
         '<h3>무료 체험이 끝났어요</h3>' +
         '<p>서식왕 구독 <b>월 ' + won(CONFIG.PRICE_MONTHLY) + '</b>이면 모든 서식 다운로드·엑셀을 계속 쓸 수 있어요.</p>' +
         '<p class="sw-sub">카드를 등록하면 첫 결제는 등록 3일 뒤에 도는 구조예요. 언제든 해지 가능' +
         (CONFIG.TEST_MODE ? ' · 지금은 테스트 결제라 돈이 나가지 않아요' : '') + '.</p>' +
-        '<button type="button" class="sw-btn-main" data-act="billing">💳 카드 등록하고 계속 이용</button>' +
+        '<button type="button" class="sw-btn-main" data-act="billing"><i class=\"fa-solid fa-credit-card\"></i> 카드 등록하고 계속 이용</button>' +
         '<button type="button" class="sw-btn-sub" data-act="close">나중에</button>'
       );
       return;
     }
     // 첫 체험 시작
     sheet(
-      '<div class="sw-ic">🎁</div>' +
+      '<div class="sw-ic"><i class="fa-solid fa-gift"></i></div>' +
       '<h3>3일 무료로 모든 서식 다운로드</h3>' +
       '<p>이후 월 ' + won(CONFIG.PRICE_MONTHLY) + ' 자동결제로 계속돼요.</p>' +
       '<p class="sw-sub">지금 누르면 72시간 동안 모든 서식·엑셀이 열려요. 카드 등록은 체험 중에도, 끝나고도 할 수 있어요' +
@@ -157,7 +157,7 @@
       trialStartedAt: t,
       trialEndsAt: t + CONFIG.TRIAL_HOURS * 3600 * 1000
     });
-    showToast("무료 체험 시작! " + (CONFIG.TRIAL_HOURS / 24) + "일 동안 모든 서식이 열려 있어요 🎁");
+    showToast("무료 체험 시작! " + (CONFIG.TRIAL_HOURS / 24) + "일 동안 모든 서식이 열려 있어요");
     if (pendingEl) { var el = pendingEl; pendingEl = null; el.click(); }
   }
 
@@ -221,7 +221,7 @@
         billingAuthAt: now(),
         nextPaymentAt: now() + CONFIG.BILLING_CYCLE_DAYS * 24 * 3600 * 1000
       });
-      showToast("카드 등록 완료! 구독이 활성화됐어요" + (CONFIG.TEST_MODE ? " (테스트)" : "") + " 👑");
+      showToast("카드 등록 완료! 구독이 활성화됐어요" + (CONFIG.TEST_MODE ? " (테스트)" : ""));
     } else if (r === "fail") {
       var code = q.get("code"), msg = q.get("message");
       showToast("카드 등록이 취소됐어요" + (code ? " (" + code + ")" : "") + " — 나중에 다시 시도할 수 있어요");
@@ -254,9 +254,9 @@
         '<div class="sw-row">서식왕 구독 <b>월 ' + won(CONFIG.PRICE_MONTHLY) + '</b> · 모든 서식 다운로드·엑셀 포함</div>' +
         (s === "none"
           ? '<button type="button" class="sw-btn-main" data-act="' + (doc && doc.trialStartedAt ? "billing" : "trial") + '">' +
-            (doc && doc.trialStartedAt ? "💳 카드 등록하고 구독" : "🎁 3일 무료 체험 시작") + '</button>'
+            (doc && doc.trialStartedAt ? "카드 등록하고 구독" : "3일 무료 체험 시작") + '</button>'
           : s === "trialing"
-          ? '<button type="button" class="sw-btn-main" data-act="billing">💳 미리 카드 등록하기</button>' +
+          ? '<button type="button" class="sw-btn-main" data-act="billing"<i class="fa-solid fa-credit-card"></i> 미리 카드 등록하기</button>' +
             '<button type="button" class="sw-btn-sub" data-act="cancel">해지 (테스트 — 상태만 변경)</button>'
           : '<button type="button" class="sw-btn-sub" data-act="cancel">해지하기</button>');
       if (s === "active" && CONFIG.TEST_MODE) {
@@ -264,7 +264,7 @@
       }
     }
     sheet(
-      '<div class="sw-ic">💳</div>' +
+      '<div class="sw-ic"><i class="fa-solid fa-credit-card"></i></div>' +
       '<h3>구독·결제 내역</h3>' +
       rows, true
     );
@@ -285,8 +285,8 @@
     banner.id = "swpay-banner";
     banner.hidden = true;
     banner.style.cssText = "position:sticky;top:56px;z-index:30;display:flex;align-items:center;gap:6px;" +
-      "padding:7px 12px;background:linear-gradient(90deg,#fff8ea,#fff1cf);color:#7a5a1c;" +
-      "border-bottom:1.5px solid #ffe9c7;font:800 11.5px/1.45 -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;" +
+      "padding:7px 12px;background:linear-gradient(90deg,#f8fafc,#fffbeb);color:#92400e;" +
+      "border-bottom:1px solid #e5e7eb;font:800 11.5px/1.45 -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;" +
       "cursor:pointer;justify-content:center;text-align:center;letter-spacing:-.2px";
     banner.addEventListener("click", openAccount);
     if (header && header.parentNode) header.parentNode.insertBefore(banner, header.nextSibling);
@@ -298,10 +298,10 @@
     if (!banner) return;
     var s = status();
     if (s === "trialing") {
-      banner.innerHTML = "🎁 무료 체험 중 — <b>" + leftText(trialEndsAt()) + "</b> 남음 · 모든 서식 다운로드 열려 있어요";
+      banner.innerHTML = "무료 체험 중 — <b>" + leftText(trialEndsAt()) + "</b> 남음 · 모든 서식 다운로드 열려 있어요";
       banner.hidden = false;
     } else if (s === "active") {
-      banner.innerHTML = "👑 서식왕 구독 중" + (doc && doc.nextPaymentAt ? " — 다음 결제일 " + ymd(doc.nextPaymentAt) : "") +
+      banner.innerHTML = "서식왕 구독 중" + (doc && doc.nextPaymentAt ? " — 다음 결제일 " + ymd(doc.nextPaymentAt) : "") +
         (CONFIG.TEST_MODE ? " <span style='font-weight:700;opacity:.7'>(테스트)</span>" : "");
       banner.hidden = false;
     } else {
@@ -330,7 +330,7 @@
       var t = document.createElement("div");
       t.textContent = msg;
       t.style.cssText = "position:fixed;left:50%;bottom:80px;transform:translateX(-50%);z-index:2147483000;" +
-        "background:#241c14;color:#fff;padding:10px 16px;border-radius:999px;font:700 12.5px/1.4 sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.3)";
+        "background:#ffffff;color:#0f172a;border:1px solid #d1d5db;padding:10px 16px;border-radius:8px;font:600 12.5px/1.4 sans-serif;box-shadow: 0 1px 2px rgba(15,23,42,.28)";
       document.body.appendChild(t);
       setTimeout(function () { t.remove(); }, 2600);
     } catch (e) {}
@@ -346,12 +346,12 @@
   function sheet(inner, keepBody) {
     closeSheet();
     overlay = document.createElement("div");
-    overlay.style.cssText = "position:fixed;inset:0;z-index:2147483000;background:rgba(42,33,24,.55);" +
+    overlay.style.cssText = "position:fixed;inset:0;z-index:2147483000;background:rgba(15,23,42,.42);" +
       "display:flex;align-items:flex-end;justify-content:center;backdrop-filter:blur(4px)";
     var box = document.createElement("div");
-    box.style.cssText = "background:#fffdf8;width:100%;max-width:400px;border-radius:26px 26px 0 0;" +
-      "border:2px solid #ffe0a8;border-bottom:0;padding:22px 20px calc(18px + env(safe-area-inset-bottom));" +
-      "box-shadow:0 -10px 34px rgba(0,0,0,.25);text-align:center";
+    box.style.cssText = "background:#ffffff;width:100%;max-width:400px;border-radius: 8px 12px 0 0;" +
+      "border: 1px solid #e5e7eb;border-bottom:0;padding:22px 20px calc(18px + env(safe-area-inset-bottom));" +
+      "box-shadow:0 -10px 34px rgba(15,23,42,.15);text-align:center";
     box.innerHTML = inner;
     overlay.appendChild(box);
     overlay.addEventListener("click", function (e) { if (e.target === overlay && !keepBody) closeSheet(); });
@@ -360,30 +360,30 @@
     closeCb = closeSheet;
 
     // 버튼 스타일·동작
-    var st = box.querySelector("h3"); if (st) st.style.cssText = "font-size:16.5px;font-weight:900;color:#241c14;margin:2px 0 8px;letter-spacing:-.3px";
+    var st = box.querySelector("h3"); if (st) st.style.cssText = "font-size:16.5px;font-weight:700;color:#0f172a;margin:2px 0 8px;letter-spacing:-.3px";
     var ic = box.querySelector(".sw-ic"); if (ic) ic.style.cssText = "font-size:30px;line-height:1";
     Array.prototype.forEach.call(box.querySelectorAll("p"), function (p) {
-      p.style.cssText = "font-size:12.5px;font-weight:700;color:#5a4a35;line-height:1.6;margin:0 0 6px";
-      if (p.className === "sw-sub" || p.className === "sw-note") p.style.cssText += ";color:#a6926f;font-weight:600;font-size:11px";
+      p.style.cssText = "font-size:12.5px;font-weight:700;color:#334155;line-height:1.6;margin:0 0 6px";
+      if (p.className === "sw-sub" || p.className === "sw-note") p.style.cssText += ";color:#64748b;font-weight:600;font-size:11px";
       if (p.className === "sw-note") p.style.marginTop = "8px";
     });
     Array.prototype.forEach.call(box.querySelectorAll(".sw-row"), function (r) {
-      r.style.cssText = "font-size:12.5px;font-weight:700;color:#5a4a35;line-height:1.7;margin:6px 0";
+      r.style.cssText = "font-size:12.5px;font-weight:700;color:#334155;line-height:1.7;margin:6px 0";
     });
     Array.prototype.forEach.call(box.querySelectorAll(".sw-pill"), function (p) {
-      p.style.cssText = "display:inline-block;padding:2px 9px;border-radius:999px;font-size:10.5px;font-weight:900;margin-right:4px";
-      p.className.indexOf("sw-pill-active") >= 0 && (p.style.background = "#fff6df", p.style.color = "#7a5a1c", p.style.border = "1.5px solid #e8c46a");
-      p.className.indexOf("sw-pill-trialing") >= 0 && (p.style.background = "#fff0ea", p.style.color = "#b3401c", p.style.border = "1.5px solid #ffc0ad");
-      p.className.indexOf("sw-pill-none") >= 0 && (p.style.background = "#f2f2f5", p.style.color = "#8a8a92", p.style.border = "1.5px solid #e6e6ea");
+      p.style.cssText = "display:inline-block;padding:2px 9px;border-radius: 12px;font-size:10.5px;font-weight:700;margin-right:4px";
+      p.className.indexOf("sw-pill-active") >= 0 && (p.style.background = "#fffbeb", p.style.color = "#92400e", p.style.border = "1px solid #fcd34d");
+      p.className.indexOf("sw-pill-trialing") >= 0 && (p.style.background = "#fff1f2", p.style.color = "#be123c", p.style.border = "1px solid #fecdd3");
+      p.className.indexOf("sw-pill-none") >= 0 && (p.style.background = "#f1f5f9", p.style.color = "#8a8a92", p.style.border = "1px solid #e5e7eb");
     });
     var tt = box.querySelector(".sw-test");
-    if (tt) tt.style.cssText = "font-size:10px;font-weight:900;color:#8a5a00;background:#fff1cf;border:1px solid #ffd37a;border-radius:999px;padding:1px 6px";
+    if (tt) tt.style.cssText = "font-size:10px;font-weight:700;color:#92400e;background:#fffbeb;border:1px solid #e5e7eb;border-radius: 12px;padding:1px 6px";
     Array.prototype.forEach.call(box.querySelectorAll("[data-act]"), function (b, i) {
       var main = b.className === "sw-btn-main";
-      b.style.cssText = "display:block;width:100%;margin:8px 0 0;padding:12px;border-radius:14px;cursor:pointer;" +
+      b.style.cssText = "display:block;width:100%;margin:8px 0 0;padding:12px;border-radius: 8px;cursor:pointer;" +
         (main
-          ? "border:0;background:linear-gradient(90deg,#ff8a4c,#ef4b2f);color:#fff;font-size:13.5px;font-weight:900;box-shadow:0 2px 8px rgba(239,75,47,.25)"
-          : "border:1.5px solid #ffe0a8;background:#fff;color:#8a5a00;font-size:12px;font-weight:800") +
+          ? "border:0;background:linear-gradient(90deg,#2563eb,#1e3a8a);color:#fff;font-size:13.5px;font-weight:700;box-shadow:0 2px 8px rgba(29,78,216,.22)"
+          : "border:1px solid #e5e7eb;background:#fff;color:#92400e;font-size:12px;font-weight:700") +
         ";letter-spacing:-.2px";
       b.addEventListener("click", function () {
         var act = b.getAttribute("data-act");

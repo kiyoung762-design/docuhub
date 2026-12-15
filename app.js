@@ -10,40 +10,59 @@
   // 요청은 구글 폼으로 전송 (submitRequest 안의 FORM_ID 참고)
 
   // 카테고리별 색 (칩·배지·카드 테두리에 함께 사용)
+  // 분류는 글자로 구분하고, 색은 한 가지(포인트)만 쓴다 — 서식 전문 서비스처럼 정갈하게
   var THEME = {
-    '전체':            { fg: '#7a4d00', bg: '#fff1cf', bd: '#ffd37a', solid: '#ffb200' },
-    '부동산·임대차':    { fg: '#0b7a6e', bg: '#e8faf6', bd: '#a9e8dc', solid: '#12b8a6' },
-    '세무·사업자':      { fg: '#0a7f4f', bg: '#e9fbf2', bd: '#a6ecc8', solid: '#12b981' },
-    '법인·등기':        { fg: '#1e3a8a', bg: '#eef3ff', bd: '#c3d3fb', solid: '#3556d6' },
-    '인사·노무':        { fg: '#5b3ecf', bg: '#f2edff', bd: '#cfc1ff', solid: '#7c5cff' },
-    '4대보험':          { fg: '#1b5fd0', bg: '#ecf3ff', bd: '#bcd6ff', solid: '#2f80ff' },
-    '근로복지·산재':    { fg: '#7c2d12', bg: '#fef6f0', bd: '#fbd5bd', solid: '#b45309' },
-    '복지·사회서비스':  { fg: '#7e22ce', bg: '#faf5ff', bd: '#e9d5ff', solid: '#a855f7' },
-    '보건·의료':        { fg: '#be185d', bg: '#fff1f6', bd: '#fbcfe8', solid: '#ec4899' },
-    '병원·진료':        { fg: '#9d174d', bg: '#fff5f9', bd: '#f9c6dc', solid: '#db2777' },
-    '보험금 청구':      { fg: '#0f766e', bg: '#effcf9', bd: '#b3ece2', solid: '#14b8a6' },
-    '교육·학교':        { fg: '#0369a1', bg: '#eff9ff', bd: '#bae6fd', solid: '#0ea5e9' },
-    '환경·에너지':      { fg: '#15803d', bg: '#f0fdf4', bd: '#bbf7d0', solid: '#22c55e' },
-    '농림·수산·식품':   { fg: '#4d7c0f', bg: '#f7fee7', bd: '#d9f99d', solid: '#84cc16' },
-    '교통·자동차·물류': { fg: '#57534e', bg: '#fafaf9', bd: '#e7e5e4', solid: '#78716c' },
-    '관세·무역':        { fg: '#92400e', bg: '#fffbeb', bd: '#fde68a', solid: '#b45309' },
-    '특허·지식재산':    { fg: '#4338ca', bg: '#eef2ff', bd: '#c7d2fe', solid: '#6366f1' },
-    '문화·관광·체육':   { fg: '#9f1239', bg: '#fff1f2', bd: '#fecdd3', solid: '#be123c' },
-    '건설·설비·안전':   { fg: '#b35100', bg: '#fff2e4', bd: '#ffd0a1', solid: '#f97316' },
-    '계약·하도급':      { fg: '#3b39b8', bg: '#eeedff', bd: '#c6c4fb', solid: '#4f46e5' },
-    '조달·국가계약':    { fg: '#1d4ed8', bg: '#ebf1ff', bd: '#b9cbff', solid: '#2563eb' },
-    '법원·채권':        { fg: '#b3134a', bg: '#ffeef3', bd: '#ffc2d3', solid: '#e11d48' },
-    '민원·증명':        { fg: '#0b6b86', bg: '#e9f8fd', bd: '#aee2f2', solid: '#0891b2' },
-    '금융·은행':        { fg: '#44536b', bg: '#f1f4f9', bd: '#cfd8e6', solid: '#64748b' },
-    '회사·영업':        { fg: '#0b5c8a', bg: '#eaf6fd', bd: '#b3ddf3', solid: '#0d8fc9' },
-    '회사·기획비서':    { fg: '#4a3a8a', bg: '#f2f0ff', bd: '#cbc3f7', solid: '#6b55d9' },
-    '회사·경리':        { fg: '#0b6b52', bg: '#e9fbf4', bd: '#a9e9d3', solid: '#0f9d76' },
-    '회사·서비스':      { fg: '#0e7490', bg: '#ecfeff', bd: '#a5f3fc', solid: '#06b6d4' },
-    '민간·회사':        { fg: '#b3401c', bg: '#fff0ea', bd: '#ffc0ad', solid: '#ff6b4a' },
-    '자유 양식':        { fg: '#b3401c', bg: '#fff0ea', bd: '#ffc0ad', solid: '#ff6b4a' },
-    '프리미엄·연말 필수': { fg: '#7a5a1c', bg: '#fff6df', bd: '#e8c46a', solid: '#c9a227' }
+    '전체':            { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '부동산·임대차':    { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '세무·사업자':      { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '법인·등기':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '인사·노무':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '4대보험':          { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '근로복지·산재':    { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '복지·사회서비스':  { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '보건·의료':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '병원·진료':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '보험금 청구':      { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '교육·학교':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '환경·에너지':      { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '농림·수산·식품':   { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '교통·자동차·물류': { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '관세·무역':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '특허·지식재산':    { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '문화·관광·체육':   { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '건설·설비·안전':   { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '계약·하도급':      { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '조달·국가계약':    { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '법원·채권':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '민원·증명':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '금융·은행':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '회사·영업':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '회사·기획비서':    { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '회사·경리':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '회사·서비스':      { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '민간·회사':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '자유 양식':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '프리미엄·연말 필수': { fg: '#92400e', bg: '#fffbeb', bd: '#fcd34d', solid: '#b45309' }
   };
   function theme(cat) { return THEME[cat] || THEME['전체']; }
+  // 화면 아이콘 — 이모지 대신 선 아이콘 하나로 통일(부서·관공서·가이드 공용)
+  var ICON_MAP = {
+    '🧾':'fa-file-invoice','💰':'fa-coins','📊':'fa-chart-column','🔧':'fa-screwdriver-wrench',
+    '👥':'fa-users','📨':'fa-envelope-open-text','🏠':'fa-house','⚖':'fa-scale-balanced',
+    '🔒':'fa-lock','🔐':'fa-key','💸':'fa-money-bill-transfer','🩺':'fa-stethoscope',
+    '🚗':'fa-car','🛒':'fa-cart-shopping','📜':'fa-scroll','🧮':'fa-calculator',
+    '🔎':'fa-magnifying-glass','🛡':'fa-shield-halved','🎁':'fa-gift','🏥':'fa-hospital',
+    '🪪':'fa-id-card','📱':'fa-mobile-screen','⚡':'fa-bolt','🏦':'fa-building-columns',
+    '🏗':'fa-helmet-safety','🖊':'fa-pen','✍':'fa-signature','🔴':'fa-stamp','💾':'fa-box-archive',
+    '🏢':'fa-building','🏛':'fa-landmark','📄':'fa-file-lines','📝':'fa-pen-to-square'
+  };
+  function swIcon(e) {
+    var key = String(e == null ? '' : e).replace(/\uFE0F/g, '').trim();
+    var cls = ICON_MAP[key] || 'fa-file-lines';
+    return '<i class="fa-solid ' + cls + '" aria-hidden="true"></i>';
+  }
+  window.SW_ICON = swIcon;
+
 
   var SOURCES = [
     { name: '법제처 국가법령정보센터', desc: '법령 별지서식 원본 (HWP·PDF)', url: 'https://www.law.go.kr/LSW/lsBylSc.do?menuId=9&subMenuId=55&tabMenuId=261&tabMenuIdx=1&section=bylNm&outmax=60&pg=1&selSort=30asc&query=' },
@@ -418,24 +437,24 @@
   // ---------- 렌더 ----------
   function renderChips() {
     var chips = [
-      { label: '임대차 신고', q: '임대차', color: '#12b8a6' },
-      { label: '퇴직금', q: '퇴직', color: '#7c5cff' },
+      { label: '임대차 신고', q: '임대차', color: '#0d9488' },
+      { label: '퇴직금', q: '퇴직', color: '#4f46e5' },
       { label: '지급명령', q: '지급명령', color: '#e11d48' },
-      { label: '표준근로계약서', q: '근로계약서', color: '#5b3ecf' },
-      { label: '사업자등록', q: '사업자등록', color: '#12b981' },
-      { label: '정관', q: '정관', color: '#3556d6' },
-      { label: '부가가치세', q: '부가가치세', color: '#0a7f4f' },
-      { label: '4대보험', q: '4대보험', color: '#2f80ff' },
+      { label: '표준근로계약서', q: '근로계약서', color: '#4f46e5' },
+      { label: '사업자등록', q: '사업자등록', color: '#059669' },
+      { label: '정관', q: '정관', color: '#2563eb' },
+      { label: '부가가치세', q: '부가가치세', color: '#047857' },
+      { label: '4대보험', q: '4대보험', color: '#2563eb' },
       { label: '대지급금', q: '대지급금', color: '#b45309' },
       { label: '하도급', q: '하도급', color: '#4f46e5' },
       { label: '장애인 등록', q: '장애인 등록', color: '#a855f7' },
       { label: '예방접종증명', q: '예방접종', color: '#ec4899' },
       { label: '검정고시', q: '검정고시', color: '#0ea5e9' },
       { label: '상표출원', q: '상표등록출원', color: '#6366f1' },
-      { label: '견적서', q: '견적서', color: '#ff6b4a' }
+      { label: '견적서', q: '견적서', color: '#1d4ed8' }
     ];
     $('quick-chips').innerHTML = chips.map(function (c) {
-      return '<button type="button" data-q="' + escapeHtml(c.q) + '" class="chip shrink-0 whitespace-nowrap px-3 py-1.5 rounded-full text-[11.5px] sm:text-xs font-extrabold">' +
+      return '<button type="button" data-q="' + escapeHtml(c.q) + '" class="chip shrink-0 whitespace-nowrap px-3 py-1.5 rounded-full text-[11.5px] sm:text-xs font-semibold">' +
         '<span style="color:' + c.color + '">#</span> ' + escapeHtml(c.label) + '</button>';
     }).join('');
     Array.prototype.forEach.call($('quick-chips').querySelectorAll('.chip'), function (b) {
@@ -452,12 +471,12 @@
       var t = theme(c);
       var active = state.cat === c;
       var style = active
-        ? 'background:' + t.solid + ';color:#fff;border-color:' + t.solid + ';box-shadow:0 8px 18px -12px ' + t.solid
-        : 'background:' + t.bg + ';color:' + t.fg + ';border-color:' + t.bd;
+        ? 'background:#1d4ed8;color:#ffffff;border-color:#1d4ed8'
+        : 'background:#ffffff;color:#334155;border-color:#d1d5db';
       return '<button type="button" role="tab" aria-selected="' + active + '" data-cat="' + escapeHtml(c) + '" ' +
-        'class="shrink-0 px-3 sm:px-3.5 py-2 rounded-full text-[11.5px] sm:text-[12.5px] font-extrabold border-2 transition active:scale-95" ' +
+        'class="shrink-0 px-3 sm:px-3.5 py-2 rounded-full text-[11.5px] sm:text-[12.5px] font-semibold border transition active:scale-95" ' +
         'style="' + style + '">' + escapeHtml(c) +
-        ' <span style="opacity:.72;font-weight:800">' + n + '</span></button>';
+        ' <span style="opacity:.72;font-weight:700">' + n + '</span></button>';
     }).join('');
     Array.prototype.forEach.call($('category-tabs').querySelectorAll('.tab, [data-cat]'), function (b) {
       b.addEventListener('click', function () {
@@ -481,9 +500,9 @@
 
   var FILE_STYLE = {
     pdf: { cls: 'btn-coral', icon: 'fa-file-pdf', label: 'PDF 바로 보기' },
-    hwp: { cls: '', icon: 'fa-file-lines', label: 'HWP 편집', bg: '#12b981' },
-    xlsx: { cls: '', icon: 'fa-file-excel', label: '엑셀', bg: '#ffb200', fg: '#4a3200' },
-    docx: { cls: '', icon: 'fa-file-word', label: 'DOCX', bg: '#2f80ff' }
+    hwp: { cls: '', icon: 'fa-file-lines', label: 'HWP 편집', bg: '#059669' },
+    xlsx: { cls: '', icon: 'fa-file-excel', label: '엑셀', bg: '#f59e0b', fg: '#422006' },
+    docx: { cls: '', icon: 'fa-file-word', label: 'DOCX', bg: '#2563eb' }
   };
 
   function fileBtn(fmt, form) {
@@ -503,7 +522,7 @@
       : '엑셀 편집본 내려받기 — 표 구조를 그대로 옮겼습니다. 제출은 HWP·PDF 원본');
     var style = st.cls ? '' : 'background:' + st.bg + ';color:' + (st.fg || '#fff') + ';';
     return '<a href="' + escapeHtml(url) + '"' + attrs + ' style="' + style + '" data-sw-dl="' + escapeHtml(fmt.type || '') + '"' +
-      ' class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl ' + st.cls + ' text-[11.5px] sm:text-xs font-extrabold shadow-sm transition active:scale-95" title="' + escapeHtml(title) + '">' +
+      ' class="inline-flex items-center gap-1.5 px-3 py-2 rounded-md ' + st.cls + ' text-[11.5px] sm:text-xs font-semibold shadow-sm transition active:scale-95" title="' + escapeHtml(title) + '">' +
       '<i class="fa-solid ' + st.icon + ' text-[10px]"></i>' + escapeHtml(fmt.label || st.label) +
       (fmt.size ? '<span style="opacity:.72" class="font-bold">' + kb(fmt.size) + '</span>' : '') + '</a>';
   }
@@ -686,18 +705,18 @@
     // (프리미엄 자동계산 양식은 계산 구조가 달라 기존 요청 흐름을 그대로 둔다)
     if (!excel && window.REMAKE && f.type !== 'premium') {
       return '<button type="button" data-remake="' + escapeHtml(f.id) + '"' +
-        ' style="background:#f2edff;border-color:#cfc1ff;color:#4b31b8"' +
-        ' class="w-full inline-flex items-center justify-center gap-1.5 px-2.5 py-2 rounded-xl border-2 text-[11px] font-extrabold transition hover:brightness-[.98] active:scale-[.99]"' +
+        ' style="background:#eef2ff;border-color:#c7d2fe;color:#3730a3"' +
+        ' class="w-full inline-flex items-center justify-center gap-1.5 px-2.5 py-2 rounded-md border text-[11px] font-semibold transition hover:brightness-[.98] active:scale-[.99]"' +
         ' title="고르는 창 없이 바로 새 문서를 만들어 드립니다">' +
         '<i class="fa-solid fa-wand-magic-sparkles text-[10px]"></i>바로 다시 만들기</button>';
     }
     var label = excel ? '엑셀판 요청' : '이 양식 다시 만들기 요청';
     var icon = excel ? 'fa-file-excel' : 'fa-pen-to-square';
     var style = excel
-      ? 'background:#fff7e3;border-color:#ffd37a;color:#8a5a00'
-      : 'background:#fff5ee;border-color:#ffc0ad;color:#b3401c';
+      ? 'background:#f8fafc;border-color:#e5e7eb;color:#92400e'
+      : 'background:#fff1f2;border-color:#fecdd3;color:#be123c';
     return '<button type="button" onclick="openRequest(\'' + escapeHtml(f.id) + '\', \'' + (excel ? 'excel' : 'free') + '\')"' +
-      ' style="' + style + '" class="w-full inline-flex items-center justify-center gap-1.5 px-2.5 py-2 rounded-xl border-2 text-[11px] font-extrabold transition hover:brightness-[.98] active:scale-[.99]">' +
+      ' style="' + style + '" class="w-full inline-flex items-center justify-center gap-1.5 px-2.5 py-2 rounded-md border text-[11px] font-semibold transition hover:brightness-[.98] active:scale-[.99]">' +
       '<i class="fa-solid ' + icon + ' text-[10px]"></i>' + label + '</button>';
   }
 
@@ -818,7 +837,7 @@
     var f = idOf(id);
     if (!f) return false;
     var url = appUrl() + '?id=' + encodeURIComponent(f.id);
-    var title = clip('📄 [서식왕] ' + f.name, 90);
+    var title = clip('[서식왕] ' + f.name, 90);
     var bits = [];
     if (f.type === 'free') bits.push('자유 양식 · 참고용');
     if (f.type === 'civil') bits.push('민간·회사 양식 · 참고용');
@@ -846,7 +865,7 @@
   // 앱 자체를 알린다 — 아이폰 설치 동선(카톡 공유 → 카톡에서 열기 → 사파리로 열기)의 첫 단추
   function shareApp() {
     var url = appUrl();
-    var title = '📄 서식왕 — 원서식을 한 곳에서';
+    var title = '서식왕 — 원서식을 한 곳에서';
     var description = '법정 서식은 기관이 배포한 원본 그대로 연결해 드려요. ' + IOS_HINT;
     return sendShare({
       title: title,
@@ -862,7 +881,7 @@
 
   function shareBtn(f) {
     return '<button type="button" onclick="shareForm(\'' + escapeHtml(f.id) + '\')" title="이 서식을 카카오톡으로 공유" ' +
-      'class="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl bg-[#fff8ea] hover:bg-[#fff1cf] text-[#8a5a00] border-2 border-[#ffe0a8] text-[11px] font-extrabold transition active:scale-95">' +
+      'class="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-md bg-[#f8fafc] hover:bg-[#fffbeb] text-[#92400e] border border-[#e5e7eb] text-[11px] font-semibold transition active:scale-95">' +
       '<i class="fa-solid fa-share-nodes text-[10px]"></i>공유</button>';
   }
 
@@ -894,18 +913,18 @@
 
     var pageLabel = f.pageLabel || (f.type === 'bank' ? '서식함 열기' : '원본 페이지');
     var pageBtn = f.page
-      ? '<a href="' + escapeHtml(f.page) + '" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl bg-white hover:bg-[#fff8ea] text-[#7a6448] border-2 border-[#f0e3ca] text-[11px] font-bold transition">' +
-        '<i class="fa-solid fa-arrow-up-right-from-square text-[9px] text-[#c0ac8a]"></i>' + escapeHtml(pageLabel) + '</a>'
+      ? '<a href="' + escapeHtml(f.page) + '" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-md bg-white hover:bg-[#f8fafc] text-[#475569] border border-[#e5e7eb] text-[11px] font-bold transition">' +
+        '<i class="fa-solid fa-arrow-up-right-from-square text-[9px] text-[#94a3b8]"></i>' + escapeHtml(pageLabel) + '</a>'
       : '';
 
     var head = isPremium
-      ? '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-extrabold" style="background:#fff6df;color:#7a5a1c;border:1.5px solid #e8c46a">' +
-        '<i class="fa-solid fa-gem text-[9px] text-[#c9a227]"></i>프리미엄</span>'
+      ? '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded text-[10px] font-semibold" style="background:#fffbeb;color:#92400e;border:1px solid #fcd34d">' +
+        '<i class="fa-solid fa-gem text-[9px] text-[#ca8a04]"></i>프리미엄</span>'
       : isFree
-      ? '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-extrabold" style="background:#fff0ea;color:#b3401c;border:1.5px solid #ffc0ad">' +
+      ? '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded text-[10px] font-semibold" style="background:#fff1f2;color:#be123c;border:1px solid #fecdd3">' +
         '<i class="fa-solid fa-pen-ruler text-[9px]"></i>' + (f.type === 'civil' ? '민간·회사' : '자유 양식') + '</span>'
-      : '<span class="badge-cat inline-flex items-center px-2.5 py-1 rounded-full text-[10px] font-extrabold" style="background:' + t.bg + ';color:' + t.fg + ';border:1.5px solid ' + t.bd + '">' +
-        escapeHtml(f.cat) + '</span>';
+      : '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded text-[10px] font-semibold" style="background:#ffffff;color:#475569;border:1px solid #e5e7eb">' +
+        '<i class="fa-solid fa-circle text-[4px] text-[#94a3b8]" aria-hidden="true"></i>' + escapeHtml(f.cat) + '</span>';
 
     var primary =
       (pv.kind === 'page'
@@ -925,31 +944,31 @@
         '<i class="fa-solid fa-chevron-down"></i>자세히</button>';
 
     var detail =
-      '<div class="card-more hidden mt-2.5 pt-2.5 border-t-2 border-dashed border-[#f2e3c8]">' +
+      '<div class="card-more hidden mt-2.5 pt-2.5 border-t border-dashed border-[#e5e7eb]">' +
         '<div class="flex flex-wrap items-center gap-1.5">' + sorted.map(function (x) { return fileBtn(x, f); }).join('') + pageBtn + shareBtn(f) + '</div>' +
-        (hasHwp && !hasXlsx ? '<p class="mt-1.5 text-[10.5px] text-[#a6926f]">엑셀판은 아직 없어요 · 필요하면 요청해 주세요</p>' : '') +
+        (hasHwp && !hasXlsx ? '<p class="mt-1.5 text-[10.5px] text-[#64748b]">엑셀판은 아직 없어요 · 필요하면 요청해 주세요</p>' : '') +
         (hasHwp && !hasXlsx ? '<div class="mt-1">' + requestBtn(f, 'excel') + '</div>' : '') +
         (hasXlsx && !isFree && f.xlsxTier === 'rough'
-          ? '<p class="mt-1.5 text-[10.5px] text-[#a6926f] leading-snug"><i class="fa-solid fa-circle-info mr-1"></i>엑셀은 참고용 변환본이에요 — 서체·여백이 원본과 달라요</p>'
+          ? '<p class="mt-1.5 text-[10.5px] text-[#64748b] leading-snug"><i class="fa-solid fa-circle-info mr-1"></i>엑셀은 참고용 변환본이에요 — 서체·여백이 원본과 달라요</p>'
           : '') +
         (hasXlsx && !isFree && f.xlsxTier !== 'rough'
-          ? '<p class="mt-1.5 text-[10.5px] text-[#a6926f] leading-snug"><i class="fa-solid fa-circle-check text-[#12b8a6] mr-1"></i>표 구조·한글 검증 통과 — 제출은 HWP·PDF 원본</p>'
+          ? '<p class="mt-1.5 text-[10.5px] text-[#64748b] leading-snug"><i class="fa-solid fa-circle-check text-[#0d9488] mr-1"></i>표 구조·한글 검증 통과 — 제출은 HWP·PDF 원본</p>'
           : '') +
         (isFree ? '<div class="mt-1.5">' + requestBtn(f, 'free') + '</div>' : '') +
       '</div>';
 
     return '<article id="form-' + escapeHtml(f.id) + '" class="card fade-in p-3.5 sm:p-4 flex flex-col gap-1.5 ' + (isFree ? 'card-free' : '') + '"' +
-        (isPremium ? ' style="border-color:#e8c46a"' : (isFree ? '' : ' style="border-color:' + t.bd + '"')) + '>' +
+        (isPremium ? ' style="border-color:#fcd34d"' : '') + '>' +
       '<div class="flex items-center justify-between gap-2">' + head +
-        '<span class="text-[10.5px] font-bold text-[#a6926f] truncate max-w-[55%]" title="' + escapeHtml(f.agency) + '">' + escapeHtml(f.agency) + (f.subcat ? ' · ' + escapeHtml(f.subcat) : '') + '</span>' +
+        '<span class="text-[10.5px] font-bold text-[#64748b] truncate max-w-[55%]" title="' + escapeHtml(f.agency) + '">' + escapeHtml(f.agency) + (f.subcat ? ' · ' + escapeHtml(f.subcat) : '') + '</span>' +
       '</div>' +
-      '<h3 class="text-[15px] sm:text-[15.5px] font-black text-[#241c14] leading-snug clamp-2">' + escapeHtml(f.name) + '</h3>' +
+      '<h3 class="text-[15px] sm:text-[15.5px] font-bold text-[#0f172a] leading-snug clamp-2">' + escapeHtml(f.name) + '</h3>' +
       (isPremium
-        ? '<p class="text-[11px] font-bold text-[#7a5a1c] leading-snug clamp-1"><i class="fa-solid fa-wand-magic-sparkles text-[#c9a227] mr-1"></i>' + escapeHtml(f.basis || '법정 서식 아님 · 서식왕 직접 제작') + '</p>'
+        ? '<p class="text-[11px] font-bold text-[#92400e] leading-snug clamp-1"><i class="fa-solid fa-table-cells text-[#ca8a04] mr-1"></i>' + escapeHtml(f.basis || '법정 서식 아님 · 서식왕 직접 제작') + '</p>'
         : isFree
-        ? '<p class="text-[11px] font-bold text-[#b3401c] leading-snug clamp-1"><i class="fa-solid fa-triangle-exclamation text-[#ff9c7a] mr-1"></i>' + (f.type === 'civil' ? escapeHtml(f.basis || '법정 서식 아님 · 회사·직장 관용 양식') : '법정 양식이 아닌 참고용 양식') + '</p>'
-        : '<p class="text-[11px] text-[#8a7860] leading-snug clamp-1" title="' + escapeHtml(f.basis) + '"><i class="fa-solid fa-scale-balanced text-[#d8c6a4] mr-1"></i>' + escapeHtml(f.basis) + '</p>') +
-      (f.note ? '<p class="text-[11.5px] text-[#6b5a45] leading-snug clamp-1">' + escapeHtml(f.note) + '</p>' : '') +
+        ? '<p class="text-[11px] font-bold text-[#be123c] leading-snug clamp-1"><i class="fa-solid fa-circle-info text-[#be123c] mr-1"></i>' + (f.type === 'civil' ? escapeHtml(f.basis || '법정 서식 아님 · 회사·직장 관용 양식') : '법정 양식이 아닌 참고용 양식') + '</p>'
+        : '<p class="text-[11px] text-[#64748b] leading-snug clamp-1" title="' + escapeHtml(f.basis) + '"><i class="fa-solid fa-scale-balanced text-[#cbd5e1] mr-1"></i>' + escapeHtml(f.basis) + '</p>') +
+      (f.note ? '<p class="text-[11.5px] text-[#475569] leading-snug clamp-1">' + escapeHtml(f.note) + '</p>' : '') +
       '<div class="mt-auto pt-2 flex items-center gap-1.5">' + primary + '</div>' +
       detail +
       '</article>';
@@ -973,8 +992,8 @@
         return { name: s.name, desc: s.desc, url: s.url, icon: 'fa-arrow-up-right-from-square' };
       }));
     $('fallback-links').innerHTML = list.map(function (s) {
-      return '<a href="' + escapeHtml(s.url) + '" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-[#fff8ea] hover:bg-white border-2 border-[#ffe0a8] hover:border-[#ffb200] text-[11.5px] font-extrabold text-[#7a5a1c] transition">' +
-        '<i class="fa-solid ' + s.icon + ' text-[10px] text-[#e59b00]"></i>' + escapeHtml(s.name) + '</a>';
+      return '<a href="' + escapeHtml(s.url) + '" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-[#f8fafc] hover:bg-white border border-[#e5e7eb] hover:border-[#f59e0b] text-[11.5px] font-semibold text-[#92400e] transition">' +
+        '<i class="fa-solid ' + s.icon + ' text-[10px] text-[#d97706]"></i>' + escapeHtml(s.name) + '</a>';
     }).join('');
   }
 
@@ -1038,10 +1057,10 @@
       var dl = first && String(first.url).indexOf('http') !== 0
         ? ' download="' + escapeHtml(first.filename || '') + '"'
         : ' target="_blank" rel="noopener"';
-      return '<a href="' + escapeHtml(href) + '"' + dl + ' data-sw-dl="' + escapeHtml(first && first.type || '') + '" class="flex items-center justify-between gap-2 px-3 py-2 rounded-2xl bg-white hover:bg-[#f3ecff] border-2 border-[#e2d8ff] transition">' +
-        '<span class="min-w-0"><span class="block text-[12px] font-black text-[#241c14] truncate">' + escapeHtml(f.name) + '</span>' +
-        '<span class="block text-[10.5px] text-[#8a7860] truncate">' + escapeHtml(f.agency) + (f.basis ? ' · ' + escapeHtml(f.basis) : '') + '</span></span>' +
-        '<span class="shrink-0 inline-flex items-center gap-1 px-2 py-1 rounded-xl bg-[#f0e9ff] text-[10.5px] font-extrabold text-[#4b31b8]"><i class="fa-solid fa-download text-[9px]"></i>' + escapeHtml(label) + '</span></a>';
+      return '<a href="' + escapeHtml(href) + '"' + dl + ' data-sw-dl="' + escapeHtml(first && first.type || '') + '" class="flex items-center justify-between gap-2 px-3 py-2 rounded-md bg-white hover:bg-[#f8fafc] border border-[#e0e7ff] transition">' +
+        '<span class="min-w-0"><span class="block text-[12px] font-bold text-[#0f172a] truncate">' + escapeHtml(f.name) + '</span>' +
+        '<span class="block text-[10.5px] text-[#64748b] truncate">' + escapeHtml(f.agency) + (f.basis ? ' · ' + escapeHtml(f.basis) : '') + '</span></span>' +
+        '<span class="shrink-0 inline-flex items-center gap-1 px-2 py-1 rounded-md bg-[#f0e9ff] text-[10.5px] font-semibold text-[#3730a3]"><i class="fa-solid fa-download text-[9px]"></i>' + escapeHtml(label) + '</span></a>';
     }).join('');
     wrap.classList.remove('hidden');
   }
@@ -1091,10 +1110,10 @@
         $('related-wrap').classList.remove('hidden');
         $('related-list').innerHTML = relForms.map(function (f) {
           var fm = (f.formats || [])[0];
-          return '<a href="' + escapeHtml(fm ? fm.url : f.page) + '" target="_blank" rel="noopener" data-sw-dl="' + escapeHtml(fm ? fm.type : '') + '" class="flex items-center justify-between gap-2 px-3 py-2 rounded-2xl bg-[#fff8ea] hover:bg-[#fff1cf] border-2 border-[#ffe0a8] transition">' +
-            '<span class="min-w-0"><span class="block text-xs font-black text-[#241c14] truncate">' + escapeHtml(f.name) + '</span>' +
-            '<span class="block text-[10.5px] text-[#8a7860] truncate">' + escapeHtml(f.agency) + ' · ' + escapeHtml(f.basis) + '</span></span>' +
-            '<i class="fa-solid fa-download text-[11px] text-[#e59b00] shrink-0"></i></a>';
+          return '<a href="' + escapeHtml(fm ? fm.url : f.page) + '" target="_blank" rel="noopener" data-sw-dl="' + escapeHtml(fm ? fm.type : '') + '" class="flex items-center justify-between gap-2 px-3 py-2 rounded-md bg-[#f8fafc] hover:bg-[#fffbeb] border border-[#e5e7eb] transition">' +
+            '<span class="min-w-0"><span class="block text-xs font-bold text-[#0f172a] truncate">' + escapeHtml(f.name) + '</span>' +
+            '<span class="block text-[10.5px] text-[#64748b] truncate">' + escapeHtml(f.agency) + ' · ' + escapeHtml(f.basis) + '</span></span>' +
+            '<i class="fa-solid fa-download text-[11px] text-[#d97706] shrink-0"></i></a>';
         }).join('');
       } else {
         $('related-wrap').classList.add('hidden');
@@ -1121,7 +1140,7 @@
     if (!cats.length) { wrap.classList.add('hidden'); return; }
     $('empty-cats').innerHTML = cats.map(function (c) {
       var t = theme(c);
-      return '<button type="button" onclick="pickCat(\'' + escapeHtml(c).replace(/'/g, "\\'") + '\')" class="px-3 py-1.5 rounded-full text-[11.5px] font-extrabold border-2 transition active:scale-95" style="background:' + t.bg +
+      return '<button type="button" onclick="pickCat(\'' + escapeHtml(c).replace(/'/g, "\\'") + '\')" class="px-3 py-1.5 rounded-full text-[11.5px] font-semibold border transition active:scale-95" style="background:' + t.bg +
         ';color:' + t.fg + ';border-color:' + t.bd + '">' + escapeHtml(c) + '</button>';
     }).join('');
     wrap.classList.remove('hidden');
@@ -1259,22 +1278,22 @@
     if (!DEPT || !deptList().length) return '';
     var on = !!state.dept;
     var style = on
-      ? 'background:#7c5cff;color:#fff;border-color:#7c5cff;box-shadow:0 8px 18px -12px #7c5cff'
-      : 'background:#f2edff;color:#4b31b8;border-color:#cfc1ff';
+      ? 'background:#1d4ed8;color:#fff;border-color:#1d4ed8'
+      : 'background:#ffffff;color:#334155;border-color:#d1d5db';
     return '<button type="button" role="tab" aria-selected="' + on + '" data-dept-tab="1" ' +
-      'class="shrink-0 px-3 sm:px-3.5 py-2 rounded-full text-[11.5px] sm:text-[12.5px] font-extrabold border-2 transition active:scale-95" ' +
-      'style="' + style + '">🏢 부서별 <span style="opacity:.72;font-weight:800">' + deptTotal() + '</span></button>';
+      'class="shrink-0 px-3 sm:px-3.5 py-2 rounded text-[11.5px] sm:text-[12.5px] font-bold border transition active:scale-95" ' +
+      'style="' + style + '"><i class="fa-solid fa-building mr-1" aria-hidden="true"></i>부서별 <span style="opacity:.7;font-weight:600">' + deptTotal() + '</span></button>';
   }
 
   function renderDeptTabs() {
     $('dept-tabs').innerHTML = deptList().map(function (d) {
       var n = deptCount(d.key), on = d.key === state.dept;
       return '<button type="button" role="tab" aria-selected="' + on + '" data-dept-key="' + escapeHtml(d.key) + '" ' +
-        'class="shrink-0 inline-flex items-center gap-1 px-3 sm:px-3.5 py-2 rounded-full text-[11.5px] sm:text-[12.5px] font-extrabold border-2 transition active:scale-95" ' +
-        'style="' + (on ? 'background:#7c5cff;color:#fff;border-color:#7c5cff;box-shadow:0 8px 18px -12px #7c5cff'
-                      : 'background:#fff;color:#4b31b8;border-color:#ddd2ff') + '">' +
-        '<span aria-hidden="true">' + escapeHtml(d.icon || '🏢') + '</span>' + escapeHtml(d.name) +
-        ' <span style="opacity:.72;font-weight:800">' + n + '</span></button>';
+        'class="shrink-0 inline-flex items-center gap-1 px-3 sm:px-3.5 py-2 rounded text-[11.5px] sm:text-[12.5px] font-bold border transition active:scale-95" ' +
+        'style="' + (on ? 'background:#1d4ed8;color:#fff;border-color:#1d4ed8'
+                      : 'background:#fff;color:#334155;border-color:#d1d5db') + '">' +
+        '<span aria-hidden="true">' + swIcon(d.icon) + '</span>' + escapeHtml(d.name) +
+        ' <span style="opacity:.72;font-weight:700">' + n + '</span></button>';
     }).join('');
   }
 
@@ -1285,11 +1304,11 @@
     if (!d) { body.innerHTML = ''; chips.innerHTML = ''; return; }
     chips.innerHTML = secs.map(function (s, i) {
       return '<button type="button" data-dept-jump="dept-sec-' + i + '" ' +
-        'class="shrink-0 px-2.5 py-1 rounded-full bg-[#f7f3ff] border-2 border-[#ddd2ff] text-[11px] font-extrabold text-[#4b31b8] active:scale-95">' +
+        'class="shrink-0 px-2.5 py-1 rounded-full bg-[#f8fafc] border border-[#e0e7ff] text-[11px] font-semibold text-[#3730a3] active:scale-95">' +
         escapeHtml(s.name) + ' <span class="opacity-60">' + s.items.length + '</span></button>';
     }).join('');
     if (!secs.length) {
-      body.innerHTML = '<p class="text-[12.5px] font-bold text-[#8a7860] py-6 text-center">이 부서로 분류된 서식이 아직 없어요. 검색창에 이름을 치면 전체 서식에서 찾아 드립니다.</p>';
+      body.innerHTML = '<p class="text-[12.5px] font-bold text-[#64748b] py-6 text-center">이 부서로 분류된 서식이 아직 없어요. 검색창에 이름을 치면 전체 서식에서 찾아 드립니다.</p>';
       return;
     }
     body.innerHTML = secs.map(function (s, i) {
@@ -1298,13 +1317,13 @@
       var shown = s.items.slice(0, limit);
       var more = s.items.length - shown.length;
       return '<div id="dept-sec-' + i + '" class="scroll-mt-[130px]' + (i ? ' mt-6' : '') + '">' +
-        '<div class="flex items-center justify-between gap-2 border-b-2 border-[#f0e9ff] pb-1.5 mb-2.5">' +
-        '<h3 class="text-[13.5px] sm:text-[15px] font-black text-[#2f2159] min-w-0 truncate">' +
-        '<span class="inline-block w-1.5 h-1.5 rounded-full bg-[#7c5cff] mr-1.5 align-middle"></span>' + escapeHtml(s.name) + '</h3>' +
-        '<span class="text-[11px] font-bold text-[#8a7860] shrink-0">' + s.items.length + '종</span></div>' +
+        '<div class="flex items-center justify-between gap-2 border-b border-[#f0e9ff] pb-1.5 mb-2.5">' +
+        '<h3 class="text-[13.5px] sm:text-[15px] font-bold text-[#312e81] min-w-0 truncate">' +
+        '<span class="inline-block w-1.5 h-1.5 rounded-full bg-[#4f46e5] mr-1.5 align-middle"></span>' + escapeHtml(s.name) + '</h3>' +
+        '<span class="text-[11px] font-bold text-[#64748b] shrink-0">' + s.items.length + '종</span></div>' +
         '<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-3.5 lg:gap-4">' +
         shown.map(card).join('') + '</div>' +
-        (more > 0 ? '<button type="button" data-dept-more="' + escapeHtml(key) + '" class="mt-2.5 w-full py-2.5 rounded-2xl bg-[#f7f3ff] border-2 border-[#ddd2ff] text-[12px] font-extrabold text-[#4b31b8] active:scale-95">' +
+        (more > 0 ? '<button type="button" data-dept-more="' + escapeHtml(key) + '" class="mt-2.5 w-full py-2.5 rounded-md bg-[#f8fafc] border border-[#e0e7ff] text-[12px] font-semibold text-[#3730a3] active:scale-95">' +
           more + '종 더 보기</button>' : '') +
         '</div>';
     }).join('');
@@ -1394,8 +1413,8 @@
     $('free-hint-links').innerHTML = relForms.map(function (f) {
       var fm = (f.formats || [])[0];
       var href = fm ? fm.url : f.page;
-      return '<a href="' + escapeHtml(href) + '" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-full bg-white border-2 border-[#cfc1ff] text-[11px] font-extrabold text-[#4b31b8] hover:bg-[#f7f2ff] transition">' +
-        '<i class="fa-solid fa-file-arrow-down text-[10px] text-[#7c5cff]"></i>' + escapeHtml(f.name) + '</a>';
+      return '<a href="' + escapeHtml(href) + '" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-full bg-white border border-[#c7d2fe] text-[11px] font-semibold text-[#3730a3] hover:bg-[#f8fafc] transition">' +
+        '<i class="fa-solid fa-file-arrow-down text-[10px] text-[#4f46e5]"></i>' + escapeHtml(f.name) + '</a>';
     }).join('');
     $('free-hint-links').classList.toggle('hidden', !relForms.length);
     wrap.classList.remove('hidden');
@@ -1403,10 +1422,10 @@
 
   function renderSources() {
     $('source-list').innerHTML = SOURCES.map(function (s) {
-      return '<a href="' + escapeHtml(s.url) + '" target="_blank" rel="noopener" class="flex items-center gap-2.5 px-3 py-2.5 rounded-2xl bg-white hover:bg-[#fff8ea] border-2 border-[#f2e3c8] hover:border-[#ffd37a] transition group">' +
-        '<span class="w-8 h-8 rounded-xl bg-[#fff4dd] border border-[#ffe0a8] flex items-center justify-center shrink-0"><i class="fa-solid fa-landmark text-[11px] text-[#e59b00]"></i></span>' +
-        '<span class="min-w-0"><span class="block text-xs font-black text-[#241c14] truncate">' + escapeHtml(s.name) + '</span>' +
-        '<span class="block text-[10.5px] text-[#8a7860] truncate">' + escapeHtml(s.desc) + '</span></span></a>';
+      return '<a href="' + escapeHtml(s.url) + '" target="_blank" rel="noopener" class="flex items-center gap-2.5 px-3 py-2.5 rounded-md bg-white hover:bg-[#f8fafc] border border-[#e5e7eb] hover:border-[#e5e7eb] transition group">' +
+        '<span class="w-8 h-8 rounded-md bg-[#f8fafc] border border-[#e5e7eb] flex items-center justify-center shrink-0"><i class="fa-solid fa-landmark text-[11px] text-[#d97706]"></i></span>' +
+        '<span class="min-w-0"><span class="block text-xs font-bold text-[#0f172a] truncate">' + escapeHtml(s.name) + '</span>' +
+        '<span class="block text-[10.5px] text-[#64748b] truncate">' + escapeHtml(s.desc) + '</span></span></a>';
     }).join('');
   }
 
@@ -1617,19 +1636,19 @@
     if (PV.el) return PV.el;
     var d = document.createElement('div');
     d.id = 'pv-modal';
-    d.className = 'hidden fixed inset-0 z-[70] bg-[#2a2118]/60 modal-backdrop flex items-end sm:items-center justify-center p-0 sm:p-4';
+    d.className = 'hidden fixed inset-0 z-[70] bg-[#0f172a]/60 modal-backdrop flex items-end sm:items-center justify-center p-0 sm:p-4';
     d.innerHTML =
-      '<div class="bg-white w-full sm:max-w-[880px] rounded-t-[26px] sm:rounded-[26px] shadow-2xl border-2 border-[#ffe0a8] flex flex-col overflow-hidden" style="max-height:94vh">' +
-        '<div class="px-4 sm:px-5 py-2.5 border-b border-[#ffe9c7] flex items-center justify-between gap-2 shrink-0 bg-[#fffdf8]">' +
+      '<div class="bg-white w-full sm:max-w-[880px] rounded-t-lg sm:rounded-lg shadow-2xl border border-[#e5e7eb] flex flex-col overflow-hidden" style="max-height:94vh">' +
+        '<div class="px-4 sm:px-5 py-2.5 border-b border-[#e5e7eb] flex items-center justify-between gap-2 shrink-0 bg-[#ffffff]">' +
           '<div class="min-w-0">' +
-            '<h3 id="pv-title" class="text-[13.5px] font-black text-[#241c14] truncate">미리보기</h3>' +
-            '<p id="pv-sub" class="text-[10.5px] font-bold text-[#a6926f] truncate"></p>' +
+            '<h3 id="pv-title" class="text-[13.5px] font-bold text-[#0f172a] truncate">미리보기</h3>' +
+            '<p id="pv-sub" class="text-[10.5px] font-bold text-[#64748b] truncate"></p>' +
           '</div>' +
-          '<button type="button" id="pv-close" class="shrink-0 w-8 h-8 rounded-full text-[#a6926f] hover:bg-[#fff3d9] flex items-center justify-center" aria-label="미리보기 닫기">' +
+          '<button type="button" id="pv-close" class="shrink-0 w-8 h-8 rounded-full text-[#64748b] hover:bg-[#fffbeb] flex items-center justify-center" aria-label="미리보기 닫기">' +
             '<i class="fa-solid fa-xmark"></i></button>' +
         '</div>' +
-        '<div id="pv-stage" class="relative overflow-hidden bg-[#efeadd]" style="height:70vh;min-height:280px;flex:0 1 auto"></div>' +
-        '<div id="pv-foot" class="px-4 sm:px-5 py-2.5 border-t border-[#ffe9c7] bg-[#fffdf8] flex flex-wrap items-center gap-1.5 shrink-0"></div>' +
+        '<div id="pv-stage" class="relative overflow-hidden bg-[#eef2f6]" style="height:70vh;min-height:280px;flex:0 1 auto"></div>' +
+        '<div id="pv-foot" class="px-4 sm:px-5 py-2.5 border-t border-[#e5e7eb] bg-[#ffffff] flex flex-wrap items-center gap-1.5 shrink-0"></div>' +
       '</div>';
     document.body.appendChild(d);
     d.addEventListener('click', function (e) { if (e.target === d) pvClose(); });
@@ -1643,8 +1662,8 @@
   function pvSpin(text) {
     var s = pvStage();
     s.innerHTML =
-      '<div class="absolute inset-0 flex flex-col items-center justify-center gap-2.5 text-[#8a7860] text-[12px] font-bold text-center px-6">' +
-        '<i class="fa-solid fa-circle-notch fa-spin text-[22px] text-[#e59b00]"></i>' +
+      '<div class="absolute inset-0 flex flex-col items-center justify-center gap-2.5 text-[#64748b] text-[12px] font-bold text-center px-6">' +
+        '<i class="fa-solid fa-circle-notch fa-spin text-[22px] text-[#d97706]"></i>' +
         '<span>' + escapeHtml(text || '여는 중…') + '</span></div>';
   }
 
@@ -1659,14 +1678,14 @@
     var pdf = fmtOf(f, 'pdf');
     if (pdf && pdf.url) {
       extra = '<a href="' + escapeHtml(pdf.url) + '" target="_blank" rel="noopener" ' +
-        'class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white border-2 border-[#ffe0a8] text-[11.5px] font-extrabold text-[#8a5a00]">' +
+        'class="inline-flex items-center gap-1.5 px-3 py-2 rounded-md bg-white border border-[#e5e7eb] text-[11.5px] font-semibold text-[#92400e]">' +
         '<i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>새 창에서 열기</a>';
     } else if (f.page) {
       extra = '<a href="' + escapeHtml(f.page) + '" target="_blank" rel="noopener" ' +
-        'class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white border-2 border-[#ffe0a8] text-[11.5px] font-extrabold text-[#8a5a00]">' +
+        'class="inline-flex items-center gap-1.5 px-3 py-2 rounded-md bg-white border border-[#e5e7eb] text-[11.5px] font-semibold text-[#92400e]">' +
         '<i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>' + escapeHtml(f.pageLabel || '원본 페이지') + '</a>';
     }
-    box.innerHTML = '<span class="text-[10.5px] font-bold text-[#a6926f] mr-auto">내려받기도 여기서</span>' +
+    box.innerHTML = '<span class="text-[10.5px] font-bold text-[#64748b] mr-auto">내려받기도 여기서</span>' +
       fmts.map(function (x) { return fileBtn(x, f); }).join('') + extra;
   }
 
@@ -1675,9 +1694,9 @@
     var dl = fmtOf(f, 'xlsx') || fmtOf(f, 'docx');
     s.innerHTML =
       '<div class="absolute inset-0 flex flex-col items-center justify-center text-center gap-2.5 px-6">' +
-        '<i class="fa-solid fa-triangle-exclamation text-[26px] text-[#ff9c7a]"></i>' +
-        '<p class="text-[13px] font-black text-[#241c14]">미리보기를 불러오지 못했어요</p>' +
-        '<p class="text-[11.5px] text-[#8a7860] leading-relaxed">인터넷이 끊겼거나 파일을 찾지 못했어요.<br>아래에서 원본 파일을 내려받아 열어 주세요.</p>' +
+        '<i class="fa-solid fa-triangle-exclamation text-[26px] text-[#60a5fa]"></i>' +
+        '<p class="text-[13px] font-bold text-[#0f172a]">미리보기를 불러오지 못했어요</p>' +
+        '<p class="text-[11.5px] text-[#64748b] leading-relaxed">인터넷이 끊겼거나 파일을 찾지 못했어요.<br>아래에서 원본 파일을 내려받아 열어 주세요.</p>' +
         (dl ? '<div class="mt-1">' + fileBtn(dl, f) + '</div>' : '') +
       '</div>';
   }
@@ -1693,8 +1712,8 @@
     s.innerHTML =
       '<iframe src="' + escapeHtml(pdfViewerUrl(fmt.url)) + '" title="' + escapeHtml(f.name) + ' PDF 미리보기"' +
       ' style="width:100%;height:100%;border:0;background:#fff;display:block"></iframe>' +
-      '<div class="absolute left-0 right-0 bottom-0 px-3 py-2 bg-[#fffdf8]/95 border-t border-[#ffe9c7] text-[10.5px] text-[#8a7860] leading-snug">' +
-        '<i class="fa-solid fa-circle-info text-[#e59b00] mr-1"></i>PDF는 구글 문서 뷰어로 보여 줍니다. 화면이 비어 있으면 아래 <b>새 창에서 열기</b>나 <b>PDF</b>를 눌러 주세요.</div>';
+      '<div class="absolute left-0 right-0 bottom-0 px-3 py-2 bg-[#ffffff]/95 border-t border-[#e5e7eb] text-[10.5px] text-[#64748b] leading-snug">' +
+        '<i class="fa-solid fa-circle-info text-[#d97706] mr-1"></i>PDF는 구글 문서 뷰어로 보여 줍니다. 화면이 비어 있으면 아래 <b>새 창에서 열기</b>나 <b>PDF</b>를 눌러 주세요.</div>';
   }
 
   function pvHwp(f, plan) {
@@ -1702,10 +1721,10 @@
     var dl = plan.fmt;
     s.innerHTML =
       '<div class="absolute inset-0 flex flex-col items-center justify-center text-center gap-2 px-6">' +
-        '<div class="w-12 h-12 rounded-2xl bg-[#12b981]/12 text-[#12b981] flex items-center justify-center">' +
+        '<div class="w-12 h-12 rounded-md bg-[#059669]/12 text-[#059669] flex items-center justify-center">' +
           '<i class="fa-solid fa-file-lines text-[22px]"></i></div>' +
-        '<p class="text-[13px] font-black text-[#241c14] mt-1">이 서식은 한글 파일이라 받아서 봐야 해요</p>' +
-        '<p class="text-[11.5px] text-[#8a7860] leading-relaxed">한글(HWP)은 브라우저에서 그림으로 그릴 수 없습니다.<br>파일을 내려받아 한글 뷰어·한컴오피스에서 열어 주세요.</p>' +
+        '<p class="text-[13px] font-bold text-[#0f172a] mt-1">이 서식은 한글 파일이라 받아서 봐야 해요</p>' +
+        '<p class="text-[11.5px] text-[#64748b] leading-relaxed">한글(HWP)은 브라우저에서 그림으로 그릴 수 없습니다.<br>파일을 내려받아 한글 뷰어·한컴오피스에서 열어 주세요.</p>' +
         (dl ? '<div class="mt-1.5">' + fileBtn(dl, f) + '</div>' : '') +
       '</div>';
   }
@@ -1740,7 +1759,7 @@
       var s = pvStage();
       var fr = document.createElement('iframe');
       fr.setAttribute('title', f.name + ' 미리보기');
-      fr.style.cssText = 'width:100%;height:100%;border:0;background:#efeadd;display:block';
+      fr.style.cssText = 'width:100%;height:100%;border:0;background:#eef2f6;display:block';
       fr.srcdoc = t;
       s.innerHTML = '';
       s.appendChild(fr);

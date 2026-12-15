@@ -1,4 +1,4 @@
-// 서식왕 — 🏛️ 관공서별 보기 + 분류 진입(주제별·부서별·관공서별) 탭
+// 서식왕 — 관공서별 보기 + 분류 진입(주제별·부서별·관공서별) 탭
 //
 // agency.js(tools/build_agency.py 생성)의 묶음·하위 분류·서식 id 를 그대로 씁니다.
 // 색인에 새 서식이 들어오면 grules(기관 이름)·srules(분류 규칙)로 그 자리에서
@@ -154,11 +154,11 @@
     el.innerHTML = groups().map(function (g) {
       var on = g.key === state.group;
       return '<button type="button" role="tab" aria-selected="' + on + '" data-agency-key="' + esc(g.key) + '" ' +
-        'class="shrink-0 inline-flex items-center gap-1 px-3 py-2 rounded-full text-[11.5px] sm:text-[12.5px] font-extrabold border-2 transition active:scale-95" ' +
-        'style="' + (on ? 'background:#0f766e;color:#fff;border-color:#0f766e;box-shadow:0 8px 18px -12px #0f766e'
-          : 'background:#fff;color:#0b5f57;border-color:#bfe8e2') + '">' +
-        '<span aria-hidden="true">' + esc(g.icon || '🏛️') + '</span>' + esc(g.name) +
-        ' <span style="opacity:.72;font-weight:800">' + countOf(g.key) + '</span></button>';
+        'class="shrink-0 inline-flex items-center gap-1 px-3 py-2 rounded text-[11.5px] sm:text-[12.5px] font-bold border transition active:scale-95" ' +
+        'style="' + (on ? 'background:#1d4ed8;color:#fff;border-color:#1d4ed8'
+          : 'background:#fff;color:#334155;border-color:#d1d5db') + '">' +
+        '<span aria-hidden="true">' + (window.SW_ICON ? SW_ICON(g.icon) : '') + '</span>' + esc(g.name) +
+        ' <span style="opacity:.72;font-weight:700">' + countOf(g.key) + '</span></button>';
     }).join('');
   }
 
@@ -169,17 +169,17 @@
     if (!g || !body) return;
     if (desc) desc.textContent = g.desc || '';
     var head = '<div class="flex items-center gap-1.5 mb-2.5">' +
-      '<span class="text-[12px] font-black text-[#0b5f57]">' + esc(g.icon || '🏛️') + ' ' + esc(g.name) + '</span>' +
-      '<span class="text-[11px] font-bold text-[#8a9a96]">' + secs.reduce(function (a, s) { return a + s.items.length; }, 0) + '종</span></div>';
+      '<span class="text-[12px] font-bold text-[#0f172a]">' + (window.SW_ICON ? SW_ICON(g.icon) : '') + ' ' + esc(g.name) + '</span>' +
+      '<span class="text-[11px] font-bold text-[#94a3b8]">' + secs.reduce(function (a, s) { return a + s.items.length; }, 0) + '종</span></div>';
     if (!secs.length) {
-      body.innerHTML = head + '<p class="text-[12.5px] font-bold text-[#8a7860] py-6 text-center">이 기관으로 분류된 서식이 아직 없어요. 검색창에 이름을 치면 전체 서식에서 찾아 드립니다.</p>';
+      body.innerHTML = head + '<p class="text-[12.5px] font-bold text-[#64748b] py-6 text-center">이 기관으로 분류된 서식이 아직 없어요. 검색창에 이름을 치면 전체 서식에서 찾아 드립니다.</p>';
       if (chips) chips.innerHTML = '';
       return;
     }
     if (chips) {
       chips.innerHTML = secs.map(function (s, i) {
         return '<button type="button" data-agency-jump="agency-sec-' + i + '" ' +
-          'class="shrink-0 px-2.5 py-1 rounded-full bg-[#effcf9] border-2 border-[#bfe8e2] text-[11px] font-extrabold text-[#0b5f57] active:scale-95">' +
+          'class="shrink-0 px-2.5 py-1 rounded-full bg-[#f0fdfa] border border-[#99f6e4] text-[11px] font-semibold text-[#115e59] active:scale-95">' +
           esc(s.name) + ' <span class="opacity-60">' + s.items.length + '</span></button>';
       }).join('');
     }
@@ -189,13 +189,13 @@
       var shown = s.items.slice(0, limit);
       var more = s.items.length - shown.length;
       return '<div id="agency-sec-' + i + '" class="scroll-mt-[140px]' + (i ? ' mt-5' : '') + '">' +
-        '<div class="flex items-center justify-between gap-2 border-b-2 border-[#e6f7f4] pb-1.5 mb-2.5">' +
-        '<h3 class="text-[13px] sm:text-[14.5px] font-black text-[#0b4b45] min-w-0 truncate">' +
-        '<span class="inline-block w-1.5 h-1.5 rounded-full bg-[#12b8a6] mr-1.5 align-middle"></span>' + esc(s.name) + '</h3>' +
-        '<span class="text-[11px] font-bold text-[#8a9a96] shrink-0">' + s.items.length + '종</span></div>' +
+        '<div class="flex items-center justify-between gap-2 border-b border-[#f0fdfa] pb-1.5 mb-2.5">' +
+        '<h3 class="text-[13px] sm:text-[14.5px] font-bold text-[#134e4a] min-w-0 truncate">' +
+        '<span class="inline-block w-1.5 h-1.5 rounded-full bg-[#0d9488] mr-1.5 align-middle"></span>' + esc(s.name) + '</h3>' +
+        '<span class="text-[11px] font-bold text-[#94a3b8] shrink-0">' + s.items.length + '종</span></div>' +
         '<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-3.5 lg:gap-4">' +
         shown.map(cardOf).join('') + '</div>' +
-        (more > 0 ? '<button type="button" data-agency-more="' + esc(key) + '" class="mt-2.5 w-full py-2.5 rounded-2xl bg-[#effcf9] border-2 border-[#bfe8e2] text-[12px] font-extrabold text-[#0b5f57] active:scale-95">' +
+        (more > 0 ? '<button type="button" data-agency-more="' + esc(key) + '" class="mt-2.5 w-full py-2.5 rounded-md bg-[#f0fdfa] border border-[#99f6e4] text-[12px] font-semibold text-[#115e59] active:scale-95">' +
           more + '종 더 보기</button>' : '') +
         '</div>';
     }).join('');
@@ -220,8 +220,8 @@
       var on = b.getAttribute('data-view') === view;
       b.setAttribute('aria-selected', on ? 'true' : 'false');
       b.style.cssText = on
-        ? 'background:#ffb200;color:#4a3200;border-color:#ffb200;box-shadow:0 6px 14px -10px #b8791a'
-        : 'background:#fff;color:#8a5a00;border-color:#ffe3b0';
+        ? 'background:#1d4ed8;color:#ffffff;border-color:#1d4ed8'
+        : 'background:#fff;color:#334155;border-color:#d1d5db';
     });
   }
 

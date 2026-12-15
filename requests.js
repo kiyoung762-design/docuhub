@@ -297,16 +297,16 @@
   function adminRow(it) {
     var st = it.status || "requested";
     function btn(label, key) {
-      var on = st === key ? ' style="background:#ffb200;border-color:#ffb200;color:#4a3200"' : '';
+      var on = st === key ? ' style="background:#f59e0b;border-color:#f59e0b;color:#422006"' : '';
       return '<button type="button" data-st="' + key + '" data-id="' + esc(it.id) + '"' +
-        ' style="padding:4px 8px;border-radius:9px;border:1.5px solid #ffe0a8;background:#fff;color:#8a5a00;font-size:10.5px;font-weight:900"' + on + '>' + label + '</button>';
+        ' style="padding:4px 8px;border-radius: 6px;border:1.5px solid #e5e7eb;background:#fff;color:#92400e;font-size:10.5px;font-weight:700"' + on + '>' + label + '</button>';
     }
-    return '<div style="border:1.5px solid #f0e3ca;border-radius:14px;padding:9px 10px;background:#fffdf8">' +
-      '<div style="font-size:11.5px;font-weight:900;color:#241c14;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' + esc(it.title || "(제목 없음)") + '</div>' +
+    return '<div style="border:1.5px solid #e5e7eb;border-radius: 8px;padding:9px 10px;background:#ffffff">' +
+      '<div style="font-size:11.5px;font-weight:700;color:#0f172a;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' + esc(it.title || "(제목 없음)") + '</div>' +
       '<div style="margin-top:4px;display:flex;flex-wrap:wrap;gap:4px;align-items:center">' +
-        btn("접수", "requested") + btn("검토 중", "reviewing") + btn("✅ 적용", "applied") + btn("보류", "rejected") +
+        btn("접수", "requested") + btn("검토 중", "reviewing") + btn("<i class=\"fa-solid fa-circle-check mr-1\"></i>적용", "applied") + btn("보류", "rejected") +
         '<input data-id="' + esc(it.id) + '" placeholder="서식 ID (선택)" value="' + esc(it.appliedFormId || "") + '"' +
-          ' style="flex:1;min-width:110px;padding:4px 7px;border-radius:9px;border:1.5px solid #f0e3ca;font-size:10.5px" />' +
+          ' style="flex:1;min-width:110px;padding:4px 7px;border-radius: 6px;border:1.5px solid #e5e7eb;font-size:10.5px" />' +
       '</div>' +
     '</div>';
   }
@@ -319,7 +319,7 @@
     box.classList.remove("hidden");
     var list = state.items.slice(0, 60);
     box.innerHTML =
-      '<p style="font-size:11px;font-weight:900;color:#b3401c">서식팀 모드 — 상태를 바로 바꿀 수 있어요</p>' +
+      '<p style="font-size:11px;font-weight:700;color:#be123c">서식팀 모드 — 상태를 바로 바꿀 수 있어요</p>' +
       '<div style="margin-top:6px;display:grid;gap:5px">' + (list.length ? list.map(adminRow).join("") : '<p class="req-empty">요청이 없습니다.</p>') + '</div>';
     box.querySelectorAll("[data-st]").forEach(function (b) {
       b.addEventListener("click", function () {
@@ -453,7 +453,7 @@
         st.classList.add("hidden");
         submit({ title: title, desc: desc }).then(function () {
           toast("요청을 올렸어요 · 서식팀이 하루 안에 검토해요");
-          st.innerHTML = '<i class="fa-solid fa-circle-check"></i>요청이 게시판에 올라갔어요. 적용되면 <b>✅ 적용 완료</b>로 바뀌고 서식 카드가 열립니다.';
+          st.innerHTML = '<i class="fa-solid fa-circle-check"></i>요청이 게시판에 올라갔어요. 적용되면 <b>적용 완료</b>로 바뀌고 서식 카드가 열립니다.';
           st.className = "req-status req-ok";
           st.classList.remove("hidden");
           $("req-title-input").value = "";

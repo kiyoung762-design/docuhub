@@ -3692,28 +3692,28 @@
   };
 
   var MODE_LABEL = {
-    visit: { t: '방문', cls: 'bg-[#fff1cf] text-[#8a5a00] border-[#ffd37a]', icon: 'fa-location-dot' },
+    visit: { t: '방문', cls: 'bg-[#fffbeb] text-[#334155] border-[#e5e7eb]', icon: 'fa-location-dot' },
     bank: { t: '은행 방문', cls: 'bg-[#eef4ff] text-[#1b4f9c] border-[#cfe0fb]', icon: 'fa-building-columns' },
-    online: { t: '방문 불필요', cls: 'bg-[#e9f7f3] text-[#0b7a6e] border-[#a9e8dc]', icon: 'fa-laptop' },
-    internal: { t: '회사·집에서', cls: 'bg-[#f4f1ea] text-[#6b5a45] border-[#e6ddcb]', icon: 'fa-house' }
+    online: { t: '방문 불필요', cls: 'bg-[#f0fdfa] text-[#0f766e] border-[#99f6e4]', icon: 'fa-laptop' },
+    internal: { t: '회사·집에서', cls: 'bg-[#f1f5f9] text-[#475569] border-[#e5e7eb]', icon: 'fa-house' }
   };
 
   function whereHtml(w, v) {
     if (!v) {
       if (!w || (!w.name && !w.url)) return '';
       return w.url
-        ? '<a href="' + esc(w.url) + '" target="_blank" rel="noopener" class="inline-flex items-center gap-1 text-[11px] font-extrabold text-[#1b5fd0] underline-offset-2 hover:underline"><i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>' + esc(w.name) + '</a>'
-        : '<span class="text-[11px] font-bold text-[#8a7860]">' + esc(w.name) + '</span>';
+        ? '<a href="' + esc(w.url) + '" target="_blank" rel="noopener" class="inline-flex items-center gap-1 text-[11px] font-semibold text-[#1d4ed8] underline-offset-2 hover:underline"><i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>' + esc(w.name) + '</a>'
+        : '<span class="text-[11px] font-bold text-[#64748b]">' + esc(w.name) + '</span>';
     }
     var m = MODE_LABEL[v.mode] || MODE_LABEL.internal;
     var link = '';
-    if (w && w.url) link += '<a href="' + esc(w.url) + '" target="_blank" rel="noopener" class="text-[10.5px] font-extrabold text-[#1b5fd0] underline-offset-2 hover:underline">' + esc(w.name || '바로가기') + '</a>';
-    if (v.lookup) link += (link ? ' <span class="text-[#c0ac8a]">·</span> ' : '') + '<a href="' + esc(v.lookup.u) + '" target="_blank" rel="noopener" class="text-[10.5px] font-extrabold text-[#1b5fd0] underline-offset-2 hover:underline"><i class="fa-solid fa-magnifying-glass-location text-[9px]"></i> ' + esc(v.lookup.n) + '</a>';
-    return '<div class="mt-1.5 rounded-xl border border-[#e8e2d5] bg-[#fbf9f4] px-2.5 py-1.5">' +
-      '<span class="inline-flex items-center gap-1 rounded-full border px-1.5 py-0.5 text-[9.5px] font-black ' + m.cls + '"><i class="fa-solid ' + m.icon + ' text-[8.5px]"></i>' + m.t + '</span>' +
-      '<span class="ml-1.5 text-[11px] font-extrabold text-[#3f3327]">' + esc(v.place) + '</span>' +
+    if (w && w.url) link += '<a href="' + esc(w.url) + '" target="_blank" rel="noopener" class="text-[10.5px] font-semibold text-[#1d4ed8] underline-offset-2 hover:underline">' + esc(w.name || '바로가기') + '</a>';
+    if (v.lookup) link += (link ? ' <span class="text-[#94a3b8]">·</span> ' : '') + '<a href="' + esc(v.lookup.u) + '" target="_blank" rel="noopener" class="text-[10.5px] font-semibold text-[#1d4ed8] underline-offset-2 hover:underline"><i class="fa-solid fa-magnifying-glass-location text-[9px]"></i> ' + esc(v.lookup.n) + '</a>';
+    return '<div class="mt-1.5 rounded-md border border-[#e5e7eb] bg-[#f8fafc] px-2.5 py-1.5">' +
+      '<span class="inline-flex items-center gap-1 rounded-full border px-1.5 py-0.5 text-[9.5px] font-bold ' + m.cls + '"><i class="fa-solid ' + m.icon + ' text-[8.5px]"></i>' + m.t + '</span>' +
+      '<span class="ml-1.5 text-[11px] font-semibold text-[#1e293b]">' + esc(v.place) + '</span>' +
       (link ? '<div class="mt-0.5 leading-snug">' + link + '</div>' : '') +
-      (v.note ? '<div class="mt-0.5 text-[10px] text-[#7a6448] leading-snug">' + esc(v.note) + '</div>' : '') +
+      (v.note ? '<div class="mt-0.5 text-[10px] text-[#475569] leading-snug">' + esc(v.note) + '</div>' : '') +
       '</div>';
   }
 
@@ -3741,7 +3741,7 @@
     var label = big
       ? '서식 한꺼번에 받기 · 한글+PDF ' + b.files + '개 · ' + mb(b.bytes)
       : '서식 한꺼번에 받기';
-    return '<a href="' + esc(b.file) + '" download title="' + esc(g.title + ' 단계별 서식 ' + b.files + '개를 ZIP 하나로') + '" class="inline-flex items-center justify-center gap-1.5 ' + (big ? 'w-full px-4 py-3' : 'px-3.5 py-2.5') + ' rounded-full bg-[#241c14] text-white ' + (big ? 'text-[12.5px]' : 'text-[12px]') + ' font-black active:scale-95 shadow-sm">' +
+    return '<a href="' + esc(b.file) + '" download title="' + esc(g.title + ' 단계별 서식 ' + b.files + '개를 ZIP 하나로') + '" class="inline-flex items-center justify-center gap-1.5 ' + (big ? 'w-full px-4 py-3' : 'px-3.5 py-2.5') + ' rounded bg-[#1e3a8a] text-white ' + (big ? 'text-[12.5px]' : 'text-[12px]') + ' font-bold active:scale-95 shadow-sm">' +
       '<i class="fa-solid fa-box-archive text-[11px]"></i>' + label + '</a>';
   }
 
@@ -3749,8 +3749,8 @@
   function zipChip(g) {
     var b = bundleOf(g);
     if (!b) return '';
-    return '<a href="' + esc(b.file) + '" download title="' + esc(g.title + ' 서식 ' + b.files + '개를 ZIP으로') + '" class="shrink-0 self-center inline-flex flex-col items-center justify-center gap-0.5 w-[52px] py-2 rounded-xl bg-[#241c14] text-white active:scale-95">' +
-      '<i class="fa-solid fa-box-archive text-[13px]"></i><span class="text-[9.5px] font-black leading-none">ZIP</span><span class="text-[8.5px] font-bold leading-none text-white/70">' + b.files + '개</span></a>';
+    return '<a href="' + esc(b.file) + '" download title="' + esc(g.title + ' 서식 ' + b.files + '개를 ZIP으로') + '" class="shrink-0 self-center inline-flex flex-col items-center justify-center gap-0.5 w-[52px] py-2 rounded bg-[#1e3a8a] text-white active:scale-95">' +
+      '<i class="fa-solid fa-box-archive text-[13px]"></i><span class="text-[9.5px] font-bold leading-none">ZIP</span><span class="text-[8.5px] font-bold leading-none text-white/70">' + b.files + '개</span></a>';
   }
 
   /* 서식이 없어 번들을 못 만든 가이드 — 왜 버튼이 없는지 알려 준다 */
@@ -3759,22 +3759,22 @@
     var n = 0;
     (g.steps || []).forEach(function (s) { n += (s.forms || []).length; });
     if (n) return '';
-    return '<p class="mt-3 rounded-xl bg-[#fbf7ee] border border-[#f0e3ca] px-2.5 py-1.5 text-[10.5px] text-[#8a7860] leading-snug">' +
-      '<i class="fa-solid fa-circle-info mr-1 text-[#c0ac8a]"></i>준비물에 적힌 서류는 아직 서식왕 색인에 없어요 — 기관 사이트에서 받아 주세요. 색인에 추가되면 여기서 한꺼번에 받을 수 있습니다.</p>';
+    return '<p class="mt-3 rounded-md bg-[#f8fafc] border border-[#e5e7eb] px-2.5 py-1.5 text-[10.5px] text-[#64748b] leading-snug">' +
+      '<i class="fa-solid fa-circle-info mr-1 text-[#94a3b8]"></i>준비물에 적힌 서류는 아직 서식왕 색인에 없어요 — 기관 사이트에서 받아 주세요. 색인에 추가되면 여기서 한꺼번에 받을 수 있습니다.</p>';
   }
 
   function bundleBox(g) {
     var b = bundleOf(g);
     if (!b) return '';
     var list = b.names.map(function (n) {
-      return '<li class="flex items-start gap-1 text-[10.5px] text-[#5a4a35] leading-snug"><i class="fa-solid fa-file-lines text-[8.5px] text-[#d0a860] mt-1"></i><span class="min-w-0 break-all">' + esc(n.split('/').pop()) + '</span></li>';
+      return '<li class="flex items-start gap-1 text-[10.5px] text-[#334155] leading-snug"><i class="fa-solid fa-file-lines text-[8.5px] text-[#cbd5e1] mt-1"></i><span class="min-w-0 break-all">' + esc(n.split('/').pop()) + '</span></li>';
     }).join('');
-    return '<div class="mt-3 rounded-[20px] border-2 border-[#ffd37a] bg-[#fffdf6] p-3.5">' +
-      '<p class="text-[13px] font-black text-[#241c14] flex items-center gap-1.5"><i class="fa-solid fa-box-archive text-[#e59b00]"></i>서식 한꺼번에 받기</p>' +
-      '<p class="mt-1 text-[11px] text-[#7a6448] leading-snug">한글(HWP)·PDF <b class="text-[#241c14]">' + b.files + '개</b> · ' + mb(b.bytes) + ' · 출처 목록 동봉</p>' +
+    return '<div class="mt-3 rounded-lg border border-[#e5e7eb] bg-[#ffffff] p-3.5">' +
+      '<p class="text-[13px] font-bold text-[#0f172a] flex items-center gap-1.5"><i class="fa-solid fa-box-archive text-[#d97706]"></i>서식 한꺼번에 받기</p>' +
+      '<p class="mt-1 text-[11px] text-[#475569] leading-snug">한글(HWP)·PDF <b class="text-[#0f172a]">' + b.files + '개</b> · ' + mb(b.bytes) + ' · 출처 목록 동봉</p>' +
       '<div class="mt-2">' + bundleButton(g, true) + '</div>' +
-      '<details class="mt-2"><summary class="text-[10.5px] font-extrabold text-[#8a5a00] cursor-pointer select-none">무엇이 들어 있나요?</summary><ul class="mt-1.5 space-y-0.5">' + list + '</ul></details>' +
-      '<p class="mt-1.5 text-[10px] text-[#a6926f] leading-snug">공공 서식(법령·행정규칙 별지, 고용노동부, 온라인법인설립시스템)과 서식왕이 직접 만든 양식만 묶었습니다. PDF가 없는 서식은 목록에 그렇게 적었습니다.</p>' +
+      '<details class="mt-2"><summary class="text-[10.5px] font-semibold text-[#334155] cursor-pointer select-none">무엇이 들어 있나요?</summary><ul class="mt-1.5 space-y-0.5">' + list + '</ul></details>' +
+      '<p class="mt-1.5 text-[10px] text-[#64748b] leading-snug">공공 서식(법령·행정규칙 별지, 고용노동부, 온라인법인설립시스템)과 서식왕이 직접 만든 양식만 묶었습니다. PDF가 없는 서식은 목록에 그렇게 적었습니다.</p>' +
       '</div>';
   }
 
@@ -3783,15 +3783,15 @@
     if (!places.length) return '';
     var rows = places.map(function (v) {
       var m = MODE_LABEL[v.mode] || MODE_LABEL.visit;
-      return '<li class="flex items-start gap-1.5 py-1 border-b border-[#f1ece1] last:border-0">' +
-        '<span class="shrink-0 mt-0.5 inline-flex items-center gap-0.5 rounded-full border px-1.5 py-0.5 text-[9px] font-black ' + m.cls + '">' + m.t + '</span>' +
-        '<span class="min-w-0"><span class="block text-[11.5px] font-extrabold text-[#241c14] leading-snug">' + esc(v.place) + '</span>' +
-        (v.lookup ? '<a href="' + esc(v.lookup.u) + '" target="_blank" rel="noopener" class="text-[10.5px] font-bold text-[#1b5fd0] underline-offset-2 hover:underline"><i class="fa-solid fa-magnifying-glass-location text-[8.5px]"></i> ' + esc(v.lookup.n) + '</a>' : '') +
+      return '<li class="flex items-start gap-1.5 py-1 border-b border-[#eef2f6] last:border-0">' +
+        '<span class="shrink-0 mt-0.5 inline-flex items-center gap-0.5 rounded-full border px-1.5 py-0.5 text-[9px] font-bold ' + m.cls + '">' + m.t + '</span>' +
+        '<span class="min-w-0"><span class="block text-[11.5px] font-semibold text-[#0f172a] leading-snug">' + esc(v.place) + '</span>' +
+        (v.lookup ? '<a href="' + esc(v.lookup.u) + '" target="_blank" rel="noopener" class="text-[10.5px] font-bold text-[#1d4ed8] underline-offset-2 hover:underline"><i class="fa-solid fa-magnifying-glass-location text-[8.5px]"></i> ' + esc(v.lookup.n) + '</a>' : '') +
         '</span></li>';
     }).join('');
-    return '<div class="mt-3 rounded-[20px] border-2 border-[#e8e2d5] bg-[#fbf9f4] p-3.5">' +
-      '<p class="text-[13px] font-black text-[#241c14] flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-[#b3401c]"></i>가야 하는 곳</p>' +
-      '<p class="mt-0.5 text-[10.5px] text-[#7a6448] leading-snug">지역에 따라 기관이 달라서, 주소를 적는 대신 <b>관할 찾기</b> 링크를 달았습니다.</p>' +
+    return '<div class="mt-3 rounded-lg border border-[#e5e7eb] bg-[#f8fafc] p-3.5">' +
+      '<p class="text-[13px] font-bold text-[#0f172a] flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-[#be123c]"></i>가야 하는 곳</p>' +
+      '<p class="mt-0.5 text-[10.5px] text-[#475569] leading-snug">지역에 따라 기관이 달라서, 주소를 적는 대신 <b>관할 찾기</b> 링크를 달았습니다.</p>' +
       '<ul class="mt-1.5">' + rows + '</ul></div>';
   }
 
@@ -3834,40 +3834,40 @@
      ============================================================ */
   function guideCard(g, compact) {
     var steps = g.steps.slice(0, 3).map(function (s, i) {
-      return '<li class="flex gap-2 items-start"><span class="shrink-0 w-5 h-5 rounded-lg bg-white/80 text-[#8a5a00] border border-[#ffd37a] text-[10.5px] font-black flex items-center justify-center mt-0.5">' + (i + 1) + '</span>' +
-        '<span class="text-[12px] sm:text-[12.5px] text-[#4a3a25] leading-snug font-semibold">' + esc(s.t) + '</span></li>';
+      return '<li class="flex gap-2 items-start"><span class="shrink-0 w-5 h-5 rounded-lg bg-white/80 text-[#334155] border border-[#e5e7eb] text-[10.5px] font-bold flex items-center justify-center mt-0.5">' + (i + 1) + '</span>' +
+        '<span class="text-[12px] sm:text-[12.5px] text-[#334155] leading-snug font-semibold">' + esc(s.t) + '</span></li>';
     }).join('');
     var facts = (g.facts || []).map(function (f) {
-      return '<span class="inline-flex items-center gap-1 rounded-full bg-white/85 border border-[#ffd37a] px-2.5 py-1 text-[10.5px] font-extrabold text-[#7a4d00]">' +
-        '<b class="text-[10px] text-[#b8791a] font-black">' + esc(f.k) + '</b>' + esc(f.v) + '</span>';
+      return '<span class="inline-flex items-center gap-1 rounded-full bg-white/85 border border-[#e5e7eb] px-2.5 py-1 text-[10.5px] font-semibold text-[#334155]">' +
+        '<b class="text-[10px] text-[#b45309] font-bold">' + esc(f.k) + '</b>' + esc(f.v) + '</span>';
     }).join('');
-    return '<div class="fade-in relative rounded-[24px] border-2 border-[#ffc94d] overflow-hidden" style="background:linear-gradient(180deg,#fff7e2 0%,#fffdf6 62%,#ffffff 100%)">' +
+    return '<div class="fade-in relative rounded-lg border border-[#fbbf24] overflow-hidden" style="background:linear-gradient(180deg,#f8fafc 0%,#ffffff 62%,#ffffff 100%)">' +
       '<div class="absolute inset-0 dotty pointer-events-none opacity-40" aria-hidden="true"></div>' +
       '<div class="relative p-4 sm:p-5">' +
         '<div class="flex items-start gap-3">' +
-          '<div class="shrink-0 w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-[#fff1cf] border-2 border-[#ffd37a] flex items-center justify-center text-xl">' + g.emoji + '</div>' +
+          '<div class="shrink-0 w-11 h-11 sm:w-12 sm:h-12 rounded-md bg-[#fffbeb] border border-[#e5e7eb] flex items-center justify-center text-xl">' + (window.SW_ICON ? SW_ICON(g.emoji) : '') + '</div>' +
           '<div class="min-w-0 flex-1">' +
-            '<span class="inline-flex items-center gap-1 text-[10.5px] font-black text-[#b3401c]"><i class="fa-solid fa-route text-[10px]"></i> 혼자하기 가이드</span>' +
-            '<h3 class="text-[17px] sm:text-[19px] font-black text-[#241c14] leading-tight mt-0.5">' + esc(g.title) + '</h3>' +
-            '<p class="mt-1 text-[11.5px] sm:text-[12.5px] text-[#6b5a45] leading-snug">' + esc(g.tagline) + '</p>' +
+            '<span class="inline-flex items-center gap-1 text-[10.5px] font-bold text-[#be123c]"><i class="fa-solid fa-route text-[10px]"></i> 혼자하기 가이드</span>' +
+            '<h3 class="text-[17px] sm:text-[19px] font-bold text-[#0f172a] leading-tight mt-0.5">' + esc(g.title) + '</h3>' +
+            '<p class="mt-1 text-[11.5px] sm:text-[12.5px] text-[#475569] leading-snug">' + esc(g.tagline) + '</p>' +
           '</div>' +
         '</div>' +
         '<div class="mt-2.5 flex flex-wrap gap-1.5">' + facts + '</div>' +
         (bundleOf(g) ? '<div class="mt-2.5">' + bundleButton(g, true) + '</div>' : '') +
         (compact ? '' : '<ol class="mt-3 space-y-1.5">' + steps + '</ol>' +
-          '<p class="mt-2 text-[11px] text-[#8a7860] font-semibold">… 전체 ' + g.steps.length + '단계 · 준비물 ' + prepCount(g) + '개</p>') +
+          '<p class="mt-2 text-[11px] text-[#64748b] font-semibold">… 전체 ' + g.steps.length + '단계 · 준비물 ' + prepCount(g) + '개</p>') +
         '<div class="mt-3 flex flex-wrap gap-1.5">' +
-          '<button type="button" data-guide-open="' + g.id + '" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full btn-coral text-[12.5px] font-black active:scale-95">' +
+          '<button type="button" data-guide-open="' + g.id + '" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full btn-coral text-[12.5px] font-bold active:scale-95">' +
             '<i class="fa-solid fa-list-check text-[11px]"></i>단계별로 보기</button>' +
-          '<button type="button" data-guide-prep="' + g.id + '" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full bg-white border-2 border-[#ffe0a8] text-[#8a5a00] text-[12px] font-extrabold active:scale-95">' +
+          '<button type="button" data-guide-prep="' + g.id + '" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full bg-white border border-[#e5e7eb] text-[#334155] text-[12px] font-semibold active:scale-95">' +
             '<i class="fa-solid fa-bag-shopping text-[11px]"></i>준비물만 보기</button>' +
-          (g.calc === 'corp' ? '<button type="button" data-guide-calc="' + g.id + '" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full bg-white border-2 border-[#ffd37a] text-[#7a4d00] text-[12px] font-extrabold active:scale-95">' +
+          (g.calc === 'corp' ? '<button type="button" data-guide-calc="' + g.id + '" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full bg-white border border-[#e5e7eb] text-[#334155] text-[12px] font-semibold active:scale-95">' +
             '<i class="fa-solid fa-calculator text-[11px]"></i>비용 계산기</button>' : '') +
-        (g.calc === 'claim' ? '<button type="button" data-guide-calc="' + g.id + '" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full bg-white border-2 border-[#ffd37a] text-[#7a4d00] text-[12px] font-extrabold active:scale-95">' +
+        (g.calc === 'claim' ? '<button type="button" data-guide-calc="' + g.id + '" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full bg-white border border-[#e5e7eb] text-[#334155] text-[12px] font-semibold active:scale-95">' +
             '<i class="fa-solid fa-calculator text-[11px]"></i>인지대 계산기</button>' : '') +
-        (g.calc === 'tm' ? '<button type="button" data-guide-calc="' + g.id + '" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full bg-white border-2 border-[#ffd37a] text-[#7a4d00] text-[12px] font-extrabold active:scale-95">' +
+        (g.calc === 'tm' ? '<button type="button" data-guide-calc="' + g.id + '" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full bg-white border border-[#e5e7eb] text-[#334155] text-[12px] font-semibold active:scale-95">' +
             '<i class="fa-solid fa-calculator text-[11px]"></i>출원·등록료 계산기</button>' : '') +
-        (g.calc === 'car' ? '<button type="button" data-guide-calc="' + g.id + '" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full bg-white border-2 border-[#ffd37a] text-[#7a4d00] text-[12px] font-extrabold active:scale-95">' +
+        (g.calc === 'car' ? '<button type="button" data-guide-calc="' + g.id + '" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full bg-white border border-[#e5e7eb] text-[#334155] text-[12px] font-semibold active:scale-95">' +
             '<i class="fa-solid fa-calculator text-[11px]"></i>취득세 계산기</button>' : '') +
         '</div>' +
       '</div></div>';
@@ -3896,13 +3896,13 @@
   function prepSection(g) {
     return (g.prep || []).map(function (p) {
       var rows = p.items.map(function (it) {
-        return '<li class="flex gap-2 items-start py-1.5 border-b border-[#f6ecd8] last:border-0">' +
-          '<i class="fa-solid fa-check text-[10px] text-[#12b8a6] mt-1.5 shrink-0"></i>' +
-          '<span class="min-w-0"><span class="block text-[12.5px] font-black text-[#241c14] leading-snug">' + esc(it.n) + '</span>' +
-          '<span class="block text-[11px] text-[#7a6448] leading-snug">' + esc(it.d) + '</span></span></li>';
+        return '<li class="flex gap-2 items-start py-1.5 border-b border-[#f8fafc] last:border-0">' +
+          '<i class="fa-solid fa-check text-[10px] text-[#0d9488] mt-1.5 shrink-0"></i>' +
+          '<span class="min-w-0"><span class="block text-[12.5px] font-bold text-[#0f172a] leading-snug">' + esc(it.n) + '</span>' +
+          '<span class="block text-[11px] text-[#475569] leading-snug">' + esc(it.d) + '</span></span></li>';
       }).join('');
-      return '<div class="rounded-2xl border-2 border-[#f2e3c8] bg-white p-3 mb-2">' +
-        '<p class="text-[11.5px] font-black text-[#8a5a00] flex items-center gap-1.5"><i class="fa-solid ' + esc(p.icon || 'fa-list') + ' text-[10px] text-[#d0a860]"></i>' + esc(p.method) + '</p>' +
+      return '<div class="rounded-md border border-[#e5e7eb] bg-white p-3 mb-2">' +
+        '<p class="text-[11.5px] font-bold text-[#334155] flex items-center gap-1.5"><i class="fa-solid ' + esc(p.icon || 'fa-list') + ' text-[10px] text-[#cbd5e1]"></i>' + esc(p.method) + '</p>' +
         '<ul class="mt-1">' + rows + '</ul></div>';
     }).join('');
   }
@@ -3912,21 +3912,21 @@
       var forms = (s.forms || []).map(function (id) {
         var f = formById(id);
         if (!f) return '';
-        return '<button type="button" data-guide-form="' + esc(id) + '" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-[#fff8ea] hover:bg-[#fff1cf] border-2 border-[#ffe0a8] text-[11px] font-extrabold text-[#7a5a1c] active:scale-95">' +
-          '<i class="fa-solid fa-file-arrow-down text-[10px] text-[#e59b00]"></i>' + esc(f.name) + '</button>';
+        return '<button type="button" data-guide-form="' + esc(id) + '" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md bg-[#f8fafc] hover:bg-[#f8fafc] border border-[#e5e7eb] text-[11px] font-semibold text-[#334155] active:scale-95">' +
+          '<i class="fa-solid fa-file-arrow-down text-[10px] text-[#d97706]"></i>' + esc(f.name) + '</button>';
       }).join('');
       var where = whereHtml(s.where, (VISITS[g.id] || [])[i] || (s.where && s.where.mode ? s.where : null));
       return '<div class="relative pl-9 pb-4 last:pb-1">' +
-        '<span class="absolute left-0 top-0 w-6 h-6 rounded-full bg-[#ffb200] text-white text-[11px] font-black flex items-center justify-center">' + (i + 1) + '</span>' +
-        (i < g.steps.length - 1 ? '<span class="absolute left-[11px] top-7 bottom-1 w-0.5 bg-[#ffe4b0]"></span>' : '') +
-        '<p class="text-[13px] sm:text-[13.5px] font-black text-[#241c14] leading-snug">' + esc(s.t) + '</p>' +
-        '<p class="mt-1 text-[11.5px] sm:text-[12px] text-[#5a4a35] leading-relaxed">' + esc(s.what) + '</p>' +
+        '<span class="absolute left-0 top-0 w-6 h-6 rounded-full bg-[#1d4ed8] text-white text-[11px] font-bold flex items-center justify-center">' + (i + 1) + '</span>' +
+        (i < g.steps.length - 1 ? '<span class="absolute left-[11px] top-7 bottom-1 w-0.5 bg-[#e5e7eb]"></span>' : '') +
+        '<p class="text-[13px] sm:text-[13.5px] font-bold text-[#0f172a] leading-snug">' + esc(s.t) + '</p>' +
+        '<p class="mt-1 text-[11.5px] sm:text-[12px] text-[#334155] leading-relaxed">' + esc(s.what) + '</p>' +
         '<div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">' +
-          (s.deadline ? '<span class="inline-flex items-center gap-1 text-[10.5px] font-extrabold text-[#b3401c]"><i class="fa-solid fa-clock text-[9px]"></i>' + esc(s.deadline) + '</span>' : '') +
-          (s.cost ? '<span class="inline-flex items-center gap-1 text-[10.5px] font-extrabold text-[#0b7a6e]"><i class="fa-solid fa-won-sign text-[9px]"></i>' + esc(s.cost) + '</span>' : '') +
+          (s.deadline ? '<span class="inline-flex items-center gap-1 text-[10.5px] font-semibold text-[#be123c]"><i class="fa-solid fa-clock text-[9px]"></i>' + esc(s.deadline) + '</span>' : '') +
+          (s.cost ? '<span class="inline-flex items-center gap-1 text-[10.5px] font-semibold text-[#0f766e]"><i class="fa-solid fa-won-sign text-[9px]"></i>' + esc(s.cost) + '</span>' : '') +
         '</div>' +
         where +
-        (s.tip ? '<p class="mt-1.5 rounded-xl bg-[#fff8ea] border border-[#ffe9c7] px-2.5 py-1.5 text-[10.5px] text-[#7a5a1c] leading-relaxed"><i class="fa-solid fa-lightbulb text-[#e59b00] mr-1"></i>' + esc(s.tip) + '</p>' : '') +
+        (s.tip ? '<p class="mt-1.5 rounded-md bg-[#f8fafc] border border-[#e5e7eb] px-2.5 py-1.5 text-[10.5px] text-[#334155] leading-relaxed"><i class="fa-solid fa-lightbulb text-[#d97706] mr-1"></i>' + esc(s.tip) + '</p>' : '') +
         (forms ? '<div class="mt-2 flex flex-wrap gap-1.5">' + forms + '</div>' : '') +
         '</div>';
     }).join('');
@@ -3949,30 +3949,30 @@
     var opts = CALC_TYPES.map(function (t) {
       return '<option value="' + t.v + '">' + esc(t.t) + '</option>';
     }).join('');
-    return '<div id="guide-calc" class="rounded-2xl border-2 border-[#ffd37a] bg-[#fffdf6] p-3.5">' +
-      '<p class="text-[12.5px] font-black text-[#241c14] flex items-center gap-1.5"><i class="fa-solid fa-calculator text-[#e59b00]"></i>등록면허세·비용 계산기</p>' +
-      '<p class="mt-0.5 text-[10.5px] text-[#8a7860] leading-snug">지방세법 제28조·제151조, 등기사항증명서 등 수수료규칙 기준. 참고용이니 납부 전 위택스에서 확인하세요.</p>' +
+    return '<div id="guide-calc" class="rounded-md border border-[#e5e7eb] bg-[#ffffff] p-3.5">' +
+      '<p class="text-[12.5px] font-bold text-[#0f172a] flex items-center gap-1.5"><i class="fa-solid fa-calculator text-[#d97706]"></i>등록면허세·비용 계산기</p>' +
+      '<p class="mt-0.5 text-[10.5px] text-[#64748b] leading-snug">지방세법 제28조·제151조, 등기사항증명서 등 수수료규칙 기준. 참고용이니 납부 전 위택스에서 확인하세요.</p>' +
       '<div class="mt-2.5 space-y-2">' +
-        '<label class="block"><span class="block text-[10.5px] font-black text-[#5a4a35] mb-1">등기 종류</span>' +
-        '<select id="calc-type" class="w-full rounded-xl border-2 border-[#f0e3ca] focus:border-[#ffb200] outline-none px-3 py-2 text-[12.5px] font-bold text-[#241c14] bg-white">' + opts + '</select></label>' +
-        '<label id="calc-cap-wrap" class="block"><span class="block text-[10.5px] font-black text-[#5a4a35] mb-1">자본금 (설립·증자 금액)</span>' +
+        '<label class="block"><span class="block text-[10.5px] font-bold text-[#334155] mb-1">등기 종류</span>' +
+        '<select id="calc-type" class="w-full rounded-md border border-[#e5e7eb] focus:border-[#1d4ed8] outline-none px-3 py-2 text-[12.5px] font-bold text-[#0f172a] bg-white">' + opts + '</select></label>' +
+        '<label id="calc-cap-wrap" class="block"><span class="block text-[10.5px] font-bold text-[#334155] mb-1">자본금 (설립·증자 금액)</span>' +
         '<div class="flex items-center gap-1.5">' +
-          '<input id="calc-cap" type="number" inputmode="numeric" min="0" step="1000000" value="100000000" class="flex-1 min-w-0 rounded-xl border-2 border-[#f0e3ca] focus:border-[#ffb200] outline-none px-3 py-2 text-[13px] font-bold text-[#241c14] bg-white" />' +
-          '<span class="text-[11px] font-bold text-[#8a7860] shrink-0">원</span>' +
+          '<input id="calc-cap" type="number" inputmode="numeric" min="0" step="1000000" value="100000000" class="flex-1 min-w-0 rounded-md border border-[#e5e7eb] focus:border-[#1d4ed8] outline-none px-3 py-2 text-[13px] font-bold text-[#0f172a] bg-white" />' +
+          '<span class="text-[11px] font-bold text-[#64748b] shrink-0">원</span>' +
         '</div>' +
         '<div class="mt-1 flex flex-wrap gap-1" id="calc-quick">' +
           [10000000, 50000000, 100000000, 300000000].map(function (v) {
-            return '<button type="button" data-cap="' + v + '" class="px-2 py-1 rounded-full bg-white border border-[#ffe0a8] text-[10.5px] font-extrabold text-[#7a5a1c]">' + (v / 100000000 >= 1 ? (v / 100000000) + '억' : (v / 10000000) + '천만') + '</button>';
+            return '<button type="button" data-cap="' + v + '" class="px-2 py-1 rounded-full bg-white border border-[#e5e7eb] text-[10.5px] font-semibold text-[#334155]">' + (v / 100000000 >= 1 ? (v / 100000000) + '억' : (v / 10000000) + '천만') + '</button>';
           }).join('') +
         '</div></label>' +
-        '<label id="calc-daedo-wrap" class="flex items-start gap-2 rounded-xl bg-white border-2 border-[#f0e3ca] px-3 py-2">' +
-          '<input id="calc-daedo" type="checkbox" class="mt-0.5 w-4 h-4 accent-[#ffb200]" />' +
-          '<span class="min-w-0"><span class="block text-[11.5px] font-black text-[#241c14]">수도권 과밀억제권역(대도시)</span>' +
-          '<span class="block text-[10px] text-[#8a7860] leading-snug">서울 전역, 인천·경기 일부. 설립·증자·전입은 3배</span></span></label>' +
+        '<label id="calc-daedo-wrap" class="flex items-start gap-2 rounded-md bg-white border border-[#e5e7eb] px-3 py-2">' +
+          '<input id="calc-daedo" type="checkbox" class="mt-0.5 w-4 h-4 accent-[#1d4ed8]" />' +
+          '<span class="min-w-0"><span class="block text-[11.5px] font-bold text-[#0f172a]">수도권 과밀억제권역(대도시)</span>' +
+          '<span class="block text-[10px] text-[#64748b] leading-snug">서울 전역, 인천·경기 일부. 설립·증자·전입은 3배</span></span></label>' +
         '<div class="flex items-center gap-2">' +
-          '<span class="text-[10.5px] font-black text-[#5a4a35]">신청 방법</span>' +
-          '<label class="inline-flex items-center gap-1 text-[11px] font-bold text-[#5a4a35]"><input type="radio" name="calc-fee" value="e" checked class="w-3.5 h-3.5 accent-[#ffb200]" />전자(인터넷등기소)</label>' +
-          '<label class="inline-flex items-center gap-1 text-[11px] font-bold text-[#5a4a35]"><input type="radio" name="calc-fee" value="p" class="w-3.5 h-3.5 accent-[#ffb200]" />방문(서면)</label>' +
+          '<span class="text-[10.5px] font-bold text-[#334155]">신청 방법</span>' +
+          '<label class="inline-flex items-center gap-1 text-[11px] font-bold text-[#334155]"><input type="radio" name="calc-fee" value="e" checked class="w-3.5 h-3.5 accent-[#1d4ed8]" />전자(인터넷등기소)</label>' +
+          '<label class="inline-flex items-center gap-1 text-[11px] font-bold text-[#334155]"><input type="radio" name="calc-fee" value="p" class="w-3.5 h-3.5 accent-[#1d4ed8]" />방문(서면)</label>' +
         '</div>' +
       '</div>' +
       '<div id="calc-out" class="mt-3"></div>' +
@@ -3999,24 +3999,24 @@
   }
   function claimHtml() {
     var opts = LITI.map(function (t) { return '<option value="' + t.v + '">' + esc(t.t) + '</option>'; }).join('');
-    return '<div id="guide-calc" class="rounded-2xl border-2 border-[#ffd37a] bg-[#fffdf6] p-3.5">' +
-      '<p class="text-[12.5px] font-black text-[#241c14] flex items-center gap-1.5"><i class="fa-solid fa-calculator text-[#e59b00]"></i>인지대·송달료 계산기</p>' +
-      '<p class="mt-0.5 text-[10.5px] text-[#8a7860] leading-snug">민사소송 등 인지법 제2조·제7조·제16조, 송달료 1회 5,640원(2026.7.1.부터) 기준. 참고용입니다.</p>' +
+    return '<div id="guide-calc" class="rounded-md border border-[#e5e7eb] bg-[#ffffff] p-3.5">' +
+      '<p class="text-[12.5px] font-bold text-[#0f172a] flex items-center gap-1.5"><i class="fa-solid fa-calculator text-[#d97706]"></i>인지대·송달료 계산기</p>' +
+      '<p class="mt-0.5 text-[10.5px] text-[#64748b] leading-snug">민사소송 등 인지법 제2조·제7조·제16조, 송달료 1회 5,640원(2026.7.1.부터) 기준. 참고용입니다.</p>' +
       '<div class="mt-2.5 space-y-2">' +
-        '<label class="block"><span class="block text-[10.5px] font-black text-[#5a4a35] mb-1">청구금액 (원금)</span>' +
-        '<div class="flex items-center gap-1.5"><input id="claim-amt" type="number" inputmode="numeric" min="0" step="100000" value="10000000" class="flex-1 min-w-0 rounded-xl border-2 border-[#f0e3ca] focus:border-[#ffb200] outline-none px-3 py-2 text-[13px] font-bold text-[#241c14] bg-white" /><span class="text-[11px] font-bold text-[#8a7860] shrink-0">원</span></div>' +
+        '<label class="block"><span class="block text-[10.5px] font-bold text-[#334155] mb-1">청구금액 (원금)</span>' +
+        '<div class="flex items-center gap-1.5"><input id="claim-amt" type="number" inputmode="numeric" min="0" step="100000" value="10000000" class="flex-1 min-w-0 rounded-md border border-[#e5e7eb] focus:border-[#1d4ed8] outline-none px-3 py-2 text-[13px] font-bold text-[#0f172a] bg-white" /><span class="text-[11px] font-bold text-[#64748b] shrink-0">원</span></div>' +
         '<div class="mt-1 flex flex-wrap gap-1" id="claim-quick">' +
           [1000000, 5000000, 10000000, 30000000].map(function (v) {
-            return '<button type="button" data-amt="' + v + '" class="px-2 py-1 rounded-full bg-white border border-[#ffe0a8] text-[10.5px] font-extrabold text-[#7a5a1c]">' + (v >= 10000000 ? (v / 10000000) + '천만' : (v / 10000) + '만') + '</button>';
+            return '<button type="button" data-amt="' + v + '" class="px-2 py-1 rounded-full bg-white border border-[#e5e7eb] text-[10.5px] font-semibold text-[#334155]">' + (v >= 10000000 ? (v / 10000000) + '천만' : (v / 10000) + '만') + '</button>';
           }).join('') + '</div></label>' +
-        '<label class="block"><span class="block text-[10.5px] font-black text-[#5a4a35] mb-1">절차</span>' +
-        '<select id="claim-type" class="w-full rounded-xl border-2 border-[#f0e3ca] focus:border-[#ffb200] outline-none px-3 py-2 text-[12.5px] font-bold text-[#241c14] bg-white">' + opts + '</select></label>' +
-        '<label class="block"><span class="block text-[10.5px] font-black text-[#5a4a35] mb-1">당사자 수 (채권자+채무자)</span>' +
-        '<input id="claim-parties" type="number" min="2" max="9" value="2" class="w-full rounded-xl border-2 border-[#f0e3ca] focus:border-[#ffb200] outline-none px-3 py-2 text-[13px] font-bold text-[#241c14] bg-white" /></label>' +
-        '<label class="flex items-start gap-2 rounded-xl bg-white border-2 border-[#f0e3ca] px-3 py-2">' +
-          '<input id="claim-ecfs" type="checkbox" class="mt-0.5 w-4 h-4 accent-[#ffb200]" />' +
-          '<span class="min-w-0"><span class="block text-[11.5px] font-black text-[#241c14]">전자소송으로 제출</span>' +
-          '<span class="block text-[10px] text-[#8a7860] leading-snug">인지액의 10%를 감액합니다(인지법 제16조)</span></span></label>' +
+        '<label class="block"><span class="block text-[10.5px] font-bold text-[#334155] mb-1">절차</span>' +
+        '<select id="claim-type" class="w-full rounded-md border border-[#e5e7eb] focus:border-[#1d4ed8] outline-none px-3 py-2 text-[12.5px] font-bold text-[#0f172a] bg-white">' + opts + '</select></label>' +
+        '<label class="block"><span class="block text-[10.5px] font-bold text-[#334155] mb-1">당사자 수 (채권자+채무자)</span>' +
+        '<input id="claim-parties" type="number" min="2" max="9" value="2" class="w-full rounded-md border border-[#e5e7eb] focus:border-[#1d4ed8] outline-none px-3 py-2 text-[13px] font-bold text-[#0f172a] bg-white" /></label>' +
+        '<label class="flex items-start gap-2 rounded-md bg-white border border-[#e5e7eb] px-3 py-2">' +
+          '<input id="claim-ecfs" type="checkbox" class="mt-0.5 w-4 h-4 accent-[#1d4ed8]" />' +
+          '<span class="min-w-0"><span class="block text-[11.5px] font-bold text-[#0f172a]">전자소송으로 제출</span>' +
+          '<span class="block text-[10px] text-[#64748b] leading-snug">인지액의 10%를 감액합니다(인지법 제16조)</span></span></label>' +
       '</div>' +
       '<div id="claim-out" class="mt-3"></div>' +
     '</div>';
@@ -4034,37 +4034,37 @@
     if (ecfs) stamp = roundStamp(stamp * 0.9);
     var deliver = 5640 * parties * tw.rounds;
     var total = stamp + deliver;
-    var out = '<div class="rounded-xl bg-white border-2 border-[#ffe0a8] overflow-hidden">' +
+    var out = '<div class="rounded-md bg-white border border-[#e5e7eb] overflow-hidden">' +
       '<table class="w-full text-[11.5px]"><tbody>' +
-      '<tr class="border-b border-[#f8efdd]"><td class="px-2.5 py-2"><span class="block font-black text-[#241c14]">인지액' + (type === 'order' ? ' (소장 인지액의 1/10)' : '') + '</span><span class="block text-[9.5px] text-[#a6926f]">' + esc(tw.note) + (ecfs ? ' · 전자소송 10% 감액' : '') + '</span></td>' +
-      '<td class="px-2.5 py-2 text-right font-black text-[#241c14] whitespace-nowrap">' + won(stamp) + '</td></tr>' +
-      '<tr class="border-b border-[#f8efdd]"><td class="px-2.5 py-2"><span class="block font-black text-[#241c14]">송달료 예납</span><span class="block text-[9.5px] text-[#a6926f]">5,640원 × ' + parties + '명 × ' + tw.rounds + '회분 (송달료규칙 업무처리요령 별표 1)</span></td>' +
-      '<td class="px-2.5 py-2 text-right font-black text-[#241c14] whitespace-nowrap">' + won(deliver) + '</td></tr>' +
-      '<tr class="bg-[#fff7e2]"><td class="px-2.5 py-2.5 font-black text-[#7a4d00]">처음 내는 돈 합계</td><td class="px-2.5 py-2.5 text-right font-black text-[#b3401c] text-[14px] whitespace-nowrap">' + won(total) + '</td></tr>' +
+      '<tr class="border-b border-[#f8fafc]"><td class="px-2.5 py-2"><span class="block font-bold text-[#0f172a]">인지액' + (type === 'order' ? ' (소장 인지액의 1/10)' : '') + '</span><span class="block text-[9.5px] text-[#64748b]">' + esc(tw.note) + (ecfs ? ' · 전자소송 10% 감액' : '') + '</span></td>' +
+      '<td class="px-2.5 py-2 text-right font-bold text-[#0f172a] whitespace-nowrap">' + won(stamp) + '</td></tr>' +
+      '<tr class="border-b border-[#f8fafc]"><td class="px-2.5 py-2"><span class="block font-bold text-[#0f172a]">송달료 예납</span><span class="block text-[9.5px] text-[#64748b]">5,640원 × ' + parties + '명 × ' + tw.rounds + '회분 (송달료규칙 업무처리요령 별표 1)</span></td>' +
+      '<td class="px-2.5 py-2 text-right font-bold text-[#0f172a] whitespace-nowrap">' + won(deliver) + '</td></tr>' +
+      '<tr class="bg-[#f8fafc]"><td class="px-2.5 py-2.5 font-bold text-[#334155]">처음 내는 돈 합계</td><td class="px-2.5 py-2.5 text-right font-bold text-[#be123c] text-[14px] whitespace-nowrap">' + won(total) + '</td></tr>' +
       '</tbody></table></div>' +
-      '<p class="mt-1.5 text-[10.5px] text-[#b3401c] font-bold leading-snug"><i class="fa-solid fa-circle-exclamation mr-1"></i>송달료는 예치금이라 사건이 끝나면 남은 돈을 돌려받습니다.</p>' +
-      (type === 'order' ? '<p class="mt-1 text-[10.5px] text-[#7a6448] leading-snug">· 채무자가 2주 안에 이의하면 소송으로 넘어가고, 소장 인지액에서 이미 낸 인지액을 뺀 차액을 보정합니다(인지법 제7조③).</p>' : '') +
-      '<p class="mt-1 text-[10px] text-[#a6926f] leading-snug">· 소가 3,000만원 이하가 소액사건입니다(소액사건심판규칙 제1조의2). 이자·지연손해금은 원금과 따로 적습니다.</p>';
+      '<p class="mt-1.5 text-[10.5px] text-[#be123c] font-bold leading-snug"><i class="fa-solid fa-circle-exclamation mr-1"></i>송달료는 예치금이라 사건이 끝나면 남은 돈을 돌려받습니다.</p>' +
+      (type === 'order' ? '<p class="mt-1 text-[10.5px] text-[#475569] leading-snug">· 채무자가 2주 안에 이의하면 소송으로 넘어가고, 소장 인지액에서 이미 낸 인지액을 뺀 차액을 보정합니다(인지법 제7조③).</p>' : '') +
+      '<p class="mt-1 text-[10px] text-[#64748b] leading-snug">· 소가 3,000만원 이하가 소액사건입니다(소액사건심판규칙 제1조의2). 이자·지연손해금은 원금과 따로 적습니다.</p>';
     $('claim-out').innerHTML = out;
   }
 
   /* ---------- 상표 출원·등록료 계산기 ---------- */
   function tmHtml() {
-    return '<div id="guide-calc" class="rounded-2xl border-2 border-[#ffd37a] bg-[#fffdf6] p-3.5">' +
-      '<p class="text-[12.5px] font-black text-[#241c14] flex items-center gap-1.5"><i class="fa-solid fa-calculator text-[#e59b00]"></i>상표 출원·등록료 계산기</p>' +
-      '<p class="mt-0.5 text-[10.5px] text-[#8a7860] leading-snug">특허료 등의 징수규칙 제5조(2026.2.27. 시행) 기준. 지방세는 상표 1건당 9,120원입니다.</p>' +
+    return '<div id="guide-calc" class="rounded-md border border-[#e5e7eb] bg-[#ffffff] p-3.5">' +
+      '<p class="text-[12.5px] font-bold text-[#0f172a] flex items-center gap-1.5"><i class="fa-solid fa-calculator text-[#d97706]"></i>상표 출원·등록료 계산기</p>' +
+      '<p class="mt-0.5 text-[10.5px] text-[#64748b] leading-snug">특허료 등의 징수규칙 제5조(2026.2.27. 시행) 기준. 지방세는 상표 1건당 9,120원입니다.</p>' +
       '<div class="mt-2.5 space-y-2">' +
-        '<label class="block"><span class="block text-[10.5px] font-black text-[#5a4a35] mb-1">상품류 수</span>' +
-        '<input id="tm-classes" type="number" min="1" max="45" value="1" class="w-full rounded-xl border-2 border-[#f0e3ca] focus:border-[#ffb200] outline-none px-3 py-2 text-[13px] font-bold text-[#241c14] bg-white" /></label>' +
-        '<label class="block"><span class="block text-[10.5px] font-black text-[#5a4a35] mb-1">한 류의 지정상품 수</span>' +
-        '<input id="tm-goods" type="number" min="1" max="60" value="10" class="w-full rounded-xl border-2 border-[#f0e3ca] focus:border-[#ffb200] outline-none px-3 py-2 text-[13px] font-bold text-[#241c14] bg-white" /></label>' +
-        '<label class="flex items-start gap-2 rounded-xl bg-white border-2 border-[#f0e3ca] px-3 py-2">' +
-          '<input id="tm-notice" type="checkbox" checked class="mt-0.5 w-4 h-4 accent-[#ffb200]" />' +
-          '<span class="min-w-0"><span class="block text-[11.5px] font-black text-[#241c14]">고시 상품명칭만 사용</span>' +
-          '<span class="block text-[10px] text-[#8a7860] leading-snug">류마다 6,000원 저렴합니다(전자출원 46,000원)</span></span></label>' +
-        '<div class="flex items-center gap-2"><span class="text-[10.5px] font-black text-[#5a4a35]">출원 방식</span>' +
-          '<label class="inline-flex items-center gap-1 text-[11px] font-bold text-[#5a4a35]"><input type="radio" name="tm-way" value="e" checked class="w-3.5 h-3.5 accent-[#ffb200]" />전자(특허로)</label>' +
-          '<label class="inline-flex items-center gap-1 text-[11px] font-bold text-[#5a4a35]"><input type="radio" name="tm-way" value="p" class="w-3.5 h-3.5 accent-[#ffb200]" />서면</label></div>' +
+        '<label class="block"><span class="block text-[10.5px] font-bold text-[#334155] mb-1">상품류 수</span>' +
+        '<input id="tm-classes" type="number" min="1" max="45" value="1" class="w-full rounded-md border border-[#e5e7eb] focus:border-[#1d4ed8] outline-none px-3 py-2 text-[13px] font-bold text-[#0f172a] bg-white" /></label>' +
+        '<label class="block"><span class="block text-[10.5px] font-bold text-[#334155] mb-1">한 류의 지정상품 수</span>' +
+        '<input id="tm-goods" type="number" min="1" max="60" value="10" class="w-full rounded-md border border-[#e5e7eb] focus:border-[#1d4ed8] outline-none px-3 py-2 text-[13px] font-bold text-[#0f172a] bg-white" /></label>' +
+        '<label class="flex items-start gap-2 rounded-md bg-white border border-[#e5e7eb] px-3 py-2">' +
+          '<input id="tm-notice" type="checkbox" checked class="mt-0.5 w-4 h-4 accent-[#1d4ed8]" />' +
+          '<span class="min-w-0"><span class="block text-[11.5px] font-bold text-[#0f172a]">고시 상품명칭만 사용</span>' +
+          '<span class="block text-[10px] text-[#64748b] leading-snug">류마다 6,000원 저렴합니다(전자출원 46,000원)</span></span></label>' +
+        '<div class="flex items-center gap-2"><span class="text-[10.5px] font-bold text-[#334155]">출원 방식</span>' +
+          '<label class="inline-flex items-center gap-1 text-[11px] font-bold text-[#334155]"><input type="radio" name="tm-way" value="e" checked class="w-3.5 h-3.5 accent-[#1d4ed8]" />전자(특허로)</label>' +
+          '<label class="inline-flex items-center gap-1 text-[11px] font-bold text-[#334155]"><input type="radio" name="tm-way" value="p" class="w-3.5 h-3.5 accent-[#1d4ed8]" />서면</label></div>' +
       '</div>' +
       '<div id="tm-out" class="mt-3"></div>' +
     '</div>';
@@ -4078,18 +4078,18 @@
     var app = (way === 'e' ? (notice ? 46000 : 52000) : (notice ? 56000 : 62000)) * classes + extra * classes;
     var reg = 201000 * classes + extra * classes;
     var tax = 9120;
-    var out = '<div class="rounded-xl bg-white border-2 border-[#ffe0a8] overflow-hidden">' +
+    var out = '<div class="rounded-md bg-white border border-[#e5e7eb] overflow-hidden">' +
       '<table class="w-full text-[11.5px]"><tbody>' +
-      '<tr class="border-b border-[#f8efdd]"><td class="px-2.5 py-2"><span class="block font-black text-[#241c14]">출원료' + (way === 'e' ? ' (전자' : ' (서면') + (notice ? '·고시명칭)' : ')') + '</span><span class="block text-[9.5px] text-[#a6926f]">' + (way === 'e' ? (notice ? 46000 : 52000) : (notice ? 56000 : 62000)).toLocaleString('ko-KR') + '원 × ' + classes + '류' + (extra ? ' + 지정상품 초과 ' + (goods - 10) + '개 × 2,000원' : '') + '</span></td>' +
-      '<td class="px-2.5 py-2 text-right font-black text-[#241c14] whitespace-nowrap">' + won(app) + '</td></tr>' +
-      '<tr class="border-b border-[#f8efdd]"><td class="px-2.5 py-2"><span class="block font-black text-[#241c14]">설정등록료 (10년분)</span><span class="block text-[9.5px] text-[#a6926f]">201,000원 × ' + classes + '류 · 5년씩 두 번이면 매회 122,000원</span></td>' +
-      '<td class="px-2.5 py-2 text-right font-black text-[#241c14] whitespace-nowrap">' + won(reg) + '</td></tr>' +
-      '<tr class="border-b border-[#f8efdd]"><td class="px-2.5 py-2"><span class="block font-black text-[#241c14]">지방세</span><span class="block text-[9.5px] text-[#a6926f]">등록면허세 7,600원 + 지방교육세 1,520원 (상표 1건당)</span></td>' +
-      '<td class="px-2.5 py-2 text-right font-black text-[#241c14] whitespace-nowrap">' + won(tax) + '</td></tr>' +
-      '<tr class="bg-[#fff7e2]"><td class="px-2.5 py-2.5 font-black text-[#7a4d00]">출원부터 등록까지</td><td class="px-2.5 py-2.5 text-right font-black text-[#b3401c] text-[14px] whitespace-nowrap">' + won(app + reg + tax) + '</td></tr>' +
+      '<tr class="border-b border-[#f8fafc]"><td class="px-2.5 py-2"><span class="block font-bold text-[#0f172a]">출원료' + (way === 'e' ? ' (전자' : ' (서면') + (notice ? '·고시명칭)' : ')') + '</span><span class="block text-[9.5px] text-[#64748b]">' + (way === 'e' ? (notice ? 46000 : 52000) : (notice ? 56000 : 62000)).toLocaleString('ko-KR') + '원 × ' + classes + '류' + (extra ? ' + 지정상품 초과 ' + (goods - 10) + '개 × 2,000원' : '') + '</span></td>' +
+      '<td class="px-2.5 py-2 text-right font-bold text-[#0f172a] whitespace-nowrap">' + won(app) + '</td></tr>' +
+      '<tr class="border-b border-[#f8fafc]"><td class="px-2.5 py-2"><span class="block font-bold text-[#0f172a]">설정등록료 (10년분)</span><span class="block text-[9.5px] text-[#64748b]">201,000원 × ' + classes + '류 · 5년씩 두 번이면 매회 122,000원</span></td>' +
+      '<td class="px-2.5 py-2 text-right font-bold text-[#0f172a] whitespace-nowrap">' + won(reg) + '</td></tr>' +
+      '<tr class="border-b border-[#f8fafc]"><td class="px-2.5 py-2"><span class="block font-bold text-[#0f172a]">지방세</span><span class="block text-[9.5px] text-[#64748b]">등록면허세 7,600원 + 지방교육세 1,520원 (상표 1건당)</span></td>' +
+      '<td class="px-2.5 py-2 text-right font-bold text-[#0f172a] whitespace-nowrap">' + won(tax) + '</td></tr>' +
+      '<tr class="bg-[#f8fafc]"><td class="px-2.5 py-2.5 font-bold text-[#334155]">출원부터 등록까지</td><td class="px-2.5 py-2.5 text-right font-bold text-[#be123c] text-[14px] whitespace-nowrap">' + won(app + reg + tax) + '</td></tr>' +
       '</tbody></table></div>' +
-      '<p class="mt-1.5 text-[10.5px] text-[#b3401c] font-bold leading-snug"><i class="fa-solid fa-circle-exclamation mr-1"></i>심사를 통과해야 등록됩니다. 출원료를 냈다고 권리가 생기는 것은 아닙니다.</p>' +
-      '<p class="mt-1 text-[10.5px] text-[#7a6448] leading-snug">· 등록결정 뒤 2개월 안에 설정등록료를 내야 합니다(징수규칙 제8조). 상표는 특허와 달리 감면 대상이 아닙니다.</p>';
+      '<p class="mt-1.5 text-[10.5px] text-[#be123c] font-bold leading-snug"><i class="fa-solid fa-circle-exclamation mr-1"></i>심사를 통과해야 등록됩니다. 출원료를 냈다고 권리가 생기는 것은 아닙니다.</p>' +
+      '<p class="mt-1 text-[10.5px] text-[#475569] leading-snug">· 등록결정 뒤 2개월 안에 설정등록료를 내야 합니다(징수규칙 제8조). 상표는 특허와 달리 감면 대상이 아닙니다.</p>';
     $('tm-out').innerHTML = out;
   }
 
@@ -4103,14 +4103,14 @@
   ];
   function carHtml() {
     var opts = CAR_TYPES.map(function (t) { return '<option value="' + t.v + '">' + esc(t.t) + '</option>'; }).join('');
-    return '<div id="guide-calc" class="rounded-2xl border-2 border-[#ffd37a] bg-[#fffdf6] p-3.5">' +
-      '<p class="text-[12.5px] font-black text-[#241c14] flex items-center gap-1.5"><i class="fa-solid fa-calculator text-[#e59b00]"></i>중고차 취득세 계산기</p>' +
-      '<p class="mt-0.5 text-[10.5px] text-[#8a7860] leading-snug">지방세법 제12조의 차종별 표준세율 기준. 공채·수수료·보험료는 포함하지 않습니다.</p>' +
+    return '<div id="guide-calc" class="rounded-md border border-[#e5e7eb] bg-[#ffffff] p-3.5">' +
+      '<p class="text-[12.5px] font-bold text-[#0f172a] flex items-center gap-1.5"><i class="fa-solid fa-calculator text-[#d97706]"></i>중고차 취득세 계산기</p>' +
+      '<p class="mt-0.5 text-[10.5px] text-[#64748b] leading-snug">지방세법 제12조의 차종별 표준세율 기준. 공채·수수료·보험료는 포함하지 않습니다.</p>' +
       '<div class="mt-2.5 space-y-2">' +
-        '<label class="block"><span class="block text-[10.5px] font-black text-[#5a4a35] mb-1">과세표준 (매매금액 또는 시가표준액)</span>' +
-        '<div class="flex items-center gap-1.5"><input id="car-price" type="number" inputmode="numeric" min="0" step="100000" value="10000000" class="flex-1 min-w-0 rounded-xl border-2 border-[#f0e3ca] focus:border-[#ffb200] outline-none px-3 py-2 text-[13px] font-bold text-[#241c14] bg-white" /><span class="text-[11px] font-bold text-[#8a7860] shrink-0">원</span></div></label>' +
-        '<label class="block"><span class="block text-[10.5px] font-black text-[#5a4a35] mb-1">차종</span>' +
-        '<select id="car-type" class="w-full rounded-xl border-2 border-[#f0e3ca] focus:border-[#ffb200] outline-none px-3 py-2 text-[12.5px] font-bold text-[#241c14] bg-white">' + opts + '</select></label>' +
+        '<label class="block"><span class="block text-[10.5px] font-bold text-[#334155] mb-1">과세표준 (매매금액 또는 시가표준액)</span>' +
+        '<div class="flex items-center gap-1.5"><input id="car-price" type="number" inputmode="numeric" min="0" step="100000" value="10000000" class="flex-1 min-w-0 rounded-md border border-[#e5e7eb] focus:border-[#1d4ed8] outline-none px-3 py-2 text-[13px] font-bold text-[#0f172a] bg-white" /><span class="text-[11px] font-bold text-[#64748b] shrink-0">원</span></div></label>' +
+        '<label class="block"><span class="block text-[10.5px] font-bold text-[#334155] mb-1">차종</span>' +
+        '<select id="car-type" class="w-full rounded-md border border-[#e5e7eb] focus:border-[#1d4ed8] outline-none px-3 py-2 text-[12.5px] font-bold text-[#0f172a] bg-white">' + opts + '</select></label>' +
       '</div>' +
       '<div id="car-out" class="mt-3"></div>' +
     '</div>';
@@ -4121,14 +4121,14 @@
     var type = ($('car-type') || {}).value || 'passenger';
     var tw = CAR_TYPES.filter(function (t) { return t.v === type; })[0] || CAR_TYPES[0];
     var tax = Math.floor(price * tw.rate / 10) * 10;
-    var out = '<div class="rounded-xl bg-white border-2 border-[#ffe0a8] overflow-hidden">' +
+    var out = '<div class="rounded-md bg-white border border-[#e5e7eb] overflow-hidden">' +
       '<table class="w-full text-[11.5px]"><tbody>' +
-      '<tr class="border-b border-[#f8efdd]"><td class="px-2.5 py-2"><span class="block font-black text-[#241c14]">취득세 (' + Math.round(tw.rate * 100) + '%)</span><span class="block text-[9.5px] text-[#a6926f]">' + esc(tw.note) + '</span></td>' +
-      '<td class="px-2.5 py-2 text-right font-black text-[#241c14] whitespace-nowrap">' + won(tax) + '</td></tr>' +
-      '<tr class="bg-[#fff7e2]"><td class="px-2.5 py-2.5 font-black text-[#7a4d00]">취득세 합계</td><td class="px-2.5 py-2.5 text-right font-black text-[#b3401c] text-[14px] whitespace-nowrap">' + won(tax) + '</td></tr>' +
+      '<tr class="border-b border-[#f8fafc]"><td class="px-2.5 py-2"><span class="block font-bold text-[#0f172a]">취득세 (' + Math.round(tw.rate * 100) + '%)</span><span class="block text-[9.5px] text-[#64748b]">' + esc(tw.note) + '</span></td>' +
+      '<td class="px-2.5 py-2 text-right font-bold text-[#0f172a] whitespace-nowrap">' + won(tax) + '</td></tr>' +
+      '<tr class="bg-[#f8fafc]"><td class="px-2.5 py-2.5 font-bold text-[#334155]">취득세 합계</td><td class="px-2.5 py-2.5 text-right font-bold text-[#be123c] text-[14px] whitespace-nowrap">' + won(tax) + '</td></tr>' +
       '</tbody></table></div>' +
-      '<p class="mt-1.5 text-[10.5px] text-[#b3401c] font-bold leading-snug"><i class="fa-solid fa-circle-exclamation mr-1"></i>지역개발·도시철도공채, 증지 1,000원, 인지 3,000원, 보험료는 별도입니다.</p>' +
-      '<p class="mt-1 text-[10px] text-[#a6926f] leading-snug">· 신고가액이 시가표준액보다 낮으면 시가표준액이 과세표준이 됩니다. 경차·장애인·다자녀 감면은 별도 신청해야 합니다.</p>';
+      '<p class="mt-1.5 text-[10.5px] text-[#be123c] font-bold leading-snug"><i class="fa-solid fa-circle-exclamation mr-1"></i>지역개발·도시철도공채, 증지 1,000원, 인지 3,000원, 보험료는 별도입니다.</p>' +
+      '<p class="mt-1 text-[10px] text-[#64748b] leading-snug">· 신고가액이 시가표준액보다 낮으면 시가표준액이 과세표준이 됩니다. 경차·장애인·다자녀 감면은 별도 신청해야 합니다.</p>';
     $('car-out').innerHTML = out;
   }
 
@@ -4181,19 +4181,19 @@
     rows.push({ k: '등기신청수수료 ' + (feeMode === 'e' ? '(전자신청)' : '(서면)'), v: fee, src: feeMode === 'e' ? '수수료규칙 제5조의5⑤·⑥' : '수수료규칙 제5조의3①·②' });
     var total = tax + edu + fee;
 
-    var out = '<div class="rounded-xl bg-white border-2 border-[#ffe0a8] overflow-hidden">' +
+    var out = '<div class="rounded-md bg-white border border-[#e5e7eb] overflow-hidden">' +
       '<table class="w-full text-[11.5px]"><tbody>' + rows.map(function (r) {
-        return '<tr class="border-b border-[#f8efdd] last:border-0">' +
-          '<td class="px-2.5 py-2 align-top"><span class="block font-black text-[#241c14] leading-snug">' + esc(r.k) + '</span>' +
-          '<span class="block text-[9.5px] text-[#a6926f] leading-snug mt-0.5">' + esc(r.src) + '</span></td>' +
-          '<td class="px-2.5 py-2 text-right font-black text-[#241c14] whitespace-nowrap">' + won(r.v) + '</td></tr>';
+        return '<tr class="border-b border-[#f8fafc] last:border-0">' +
+          '<td class="px-2.5 py-2 align-top"><span class="block font-bold text-[#0f172a] leading-snug">' + esc(r.k) + '</span>' +
+          '<span class="block text-[9.5px] text-[#64748b] leading-snug mt-0.5">' + esc(r.src) + '</span></td>' +
+          '<td class="px-2.5 py-2 text-right font-bold text-[#0f172a] whitespace-nowrap">' + won(r.v) + '</td></tr>';
       }).join('') +
-      '<tr class="bg-[#fff7e2]"><td class="px-2.5 py-2.5 font-black text-[#7a4d00]">합계</td>' +
-      '<td class="px-2.5 py-2.5 text-right font-black text-[#b3401c] text-[14px] whitespace-nowrap">' + won(total) + '</td></tr>' +
+      '<tr class="bg-[#f8fafc]"><td class="px-2.5 py-2.5 font-bold text-[#334155]">합계</td>' +
+      '<td class="px-2.5 py-2.5 text-right font-bold text-[#be123c] text-[14px] whitespace-nowrap">' + won(total) + '</td></tr>' +
       '</tbody></table></div>' +
-      '<p class="mt-1.5 text-[10.5px] text-[#b3401c] font-bold leading-snug"><i class="fa-solid fa-circle-exclamation mr-1"></i>참고용 — 정확한 금액은 위택스에서 확인하세요.</p>' +
-      (note ? '<p class="mt-1 text-[10.5px] text-[#7a6448] leading-snug">· ' + esc(note) + '</p>' : '') +
-      '<p class="mt-1 text-[10px] text-[#a6926f] leading-snug">· 10원 미만 단수는 버립니다. 감면(지방세특례제한법·조세특례제한법)과 지자체 조례 가감, 법무사 보수는 넣지 않았습니다.</p>';
+      '<p class="mt-1.5 text-[10.5px] text-[#be123c] font-bold leading-snug"><i class="fa-solid fa-circle-exclamation mr-1"></i>참고용 — 정확한 금액은 위택스에서 확인하세요.</p>' +
+      (note ? '<p class="mt-1 text-[10.5px] text-[#475569] leading-snug">· ' + esc(note) + '</p>' : '') +
+      '<p class="mt-1 text-[10px] text-[#64748b] leading-snug">· 10원 미만 단수는 버립니다. 감면(지방세특례제한법·조세특례제한법)과 지자체 조례 가감, 법무사 보수는 넣지 않았습니다.</p>';
     $('calc-out').innerHTML = out;
 
     var tw = CALC_TYPES.filter(function (t) { return t.v === type; })[0] || {};
@@ -4207,24 +4207,24 @@
     var modal = $('guide-modal');
     if (!modal) return;
     lastFocus = document.activeElement;
-    var html = '<div class="bg-white w-full sm:max-w-2xl rounded-t-[26px] sm:rounded-[26px] shadow-2xl border-2 border-[#ffd37a] max-h-[92vh] flex flex-col overflow-hidden">' +
-      '<div class="px-4 sm:px-5 py-3.5 border-b border-[#ffe9c7] flex items-start justify-between gap-2 shrink-0 bg-[#fffdf8]">' +
+    var html = '<div class="bg-white w-full sm:max-w-2xl rounded-t-lg sm:rounded-lg shadow-2xl border border-[#e5e7eb] max-h-[92vh] flex flex-col overflow-hidden">' +
+      '<div class="px-4 sm:px-5 py-3.5 border-b border-[#e5e7eb] flex items-start justify-between gap-2 shrink-0 bg-[#ffffff]">' +
         '<div class="min-w-0">' +
-          '<span class="inline-flex items-center gap-1 text-[10px] font-black text-[#b3401c]"><i class="fa-solid fa-route text-[9px]"></i> 혼자하기 가이드</span>' +
-          '<h3 class="text-[16px] sm:text-[18px] font-black text-[#241c14] leading-tight flex items-center gap-1.5"><span>' + g.emoji + '</span>' + esc(g.title) + '</h3>' +
+          '<span class="inline-flex items-center gap-1 text-[10px] font-bold text-[#be123c]"><i class="fa-solid fa-route text-[9px]"></i> 혼자하기 가이드</span>' +
+          '<h3 class="text-[16px] sm:text-[18px] font-bold text-[#0f172a] leading-tight flex items-center gap-1.5"><span>' + (window.SW_ICON ? SW_ICON(g.emoji) : '') + '</span>' + esc(g.title) + '</h3>' +
         '</div>' +
         '<div class="shrink-0 flex items-center gap-1.5">' + (bundleOf(g) ? zipChip(g) : '') +
-        '<button type="button" data-guide-close="1" class="shrink-0 p-1.5 rounded-full text-[#a6926f] hover:text-[#5a4a35] hover:bg-[#fff3d9]" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button></div>' +
+        '<button type="button" data-guide-close="1" class="shrink-0 p-1.5 rounded-full text-[#64748b] hover:text-[#334155] hover:bg-[#f8fafc]" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button></div>' +
       '</div>' +
       '<div class="p-4 sm:p-5 overflow-y-auto">' +
-        '<p class="text-[12.5px] text-[#5a4a35] leading-relaxed">' + esc(g.intro) + '</p>' +
+        '<p class="text-[12.5px] text-[#334155] leading-relaxed">' + esc(g.intro) + '</p>' +
         '<div class="mt-2 flex flex-wrap gap-1.5">' + (g.facts || []).map(function (f) {
-          return '<span class="inline-flex items-center gap-1 rounded-full bg-[#fff7e2] border border-[#ffd37a] px-2.5 py-1 text-[10.5px] font-extrabold text-[#7a4d00]"><b class="text-[10px] text-[#b8791a]">' + esc(f.k) + '</b>' + esc(f.v) + '</span>';
+          return '<span class="inline-flex items-center gap-1 rounded-full bg-[#f8fafc] border border-[#e5e7eb] px-2.5 py-1 text-[10.5px] font-semibold text-[#334155]"><b class="text-[10px] text-[#b45309]">' + esc(f.k) + '</b>' + esc(f.v) + '</span>';
         }).join('') + '</div>' +
 
-        '<div id="guide-prep" class="mt-4 rounded-[20px] border-2 border-[#a9e8dc] bg-[#f2fbf8] p-3.5">' +
-          '<p class="text-[13px] font-black text-[#0b7a6e] flex items-center gap-1.5"><i class="fa-solid fa-bag-shopping"></i>' + esc(g.prepTitle || '준비물') + '</p>' +
-          (g.prepNote ? '<p class="mt-1 text-[11px] text-[#3f6159] leading-relaxed">' + esc(g.prepNote) + '</p>' : '') +
+        '<div id="guide-prep" class="mt-4 rounded-lg border border-[#99f6e4] bg-[#f8fafc] p-3.5">' +
+          '<p class="text-[13px] font-bold text-[#0f766e] flex items-center gap-1.5"><i class="fa-solid fa-bag-shopping"></i>' + esc(g.prepTitle || '준비물') + '</p>' +
+          (g.prepNote ? '<p class="mt-1 text-[11px] text-[#475569] leading-relaxed">' + esc(g.prepNote) + '</p>' : '') +
           '<div class="mt-2.5">' + prepSection(g) + '</div>' +
         '</div>' +
 
@@ -4233,22 +4233,22 @@
         visitBox(g) +
 
         '<div class="mt-4">' +
-          '<p class="text-[13px] font-black text-[#241c14] flex items-center gap-1.5"><i class="fa-solid fa-list-ol text-[#e59b00]"></i>이 순서대로 하세요</p>' +
+          '<p class="text-[13px] font-bold text-[#0f172a] flex items-center gap-1.5"><i class="fa-solid fa-list-ol text-[#d97706]"></i>이 순서대로 하세요</p>' +
           '<div class="mt-2.5">' + stepSection(g) + '</div>' +
         '</div>' +
 
         (g.calc ? '<div class="mt-4">' + calcHtml(g) + '</div>' : '') +
 
-        '<div class="mt-4 rounded-2xl border-2 border-[#f2e3c8] bg-[#fffdf8] p-3">' +
-          '<p class="text-[11px] font-black text-[#5a4a35] flex items-center gap-1.5"><i class="fa-solid fa-scale-balanced text-[#d0a860]"></i>근거와 출처</p>' +
+        '<div class="mt-4 rounded-md border border-[#e5e7eb] bg-[#ffffff] p-3">' +
+          '<p class="text-[11px] font-bold text-[#334155] flex items-center gap-1.5"><i class="fa-solid fa-scale-balanced text-[#cbd5e1]"></i>근거와 출처</p>' +
           '<ul class="mt-1 space-y-0.5">' + (g.sources || []).map(function (s) {
-            return '<li><a href="' + esc(s.u) + '" target="_blank" rel="noopener" class="text-[10.5px] text-[#1b5fd0] font-bold underline-offset-2 hover:underline">' + esc(s.t) + '</a></li>';
+            return '<li><a href="' + esc(s.u) + '" target="_blank" rel="noopener" class="text-[10.5px] text-[#1d4ed8] font-bold underline-offset-2 hover:underline">' + esc(s.t) + '</a></li>';
           }).join('') + '</ul>' +
-          '<p class="mt-2 text-[10px] text-[#a6926f] leading-snug">서식왕은 제출 대행을 하지 않습니다. 기관 안내는 바뀔 수 있으니 제출 전 최신 안내를 확인하세요. 이 가이드는 ' + esc(g.basisDate || '2026-12-14') + ' 법령 원문 기준입니다.</p>' +
+          '<p class="mt-2 text-[10px] text-[#64748b] leading-snug">서식왕은 제출 대행을 하지 않습니다. 기관 안내는 바뀔 수 있으니 제출 전 최신 안내를 확인하세요. 이 가이드는 ' + esc(g.basisDate || '2026-12-14') + ' 법령 원문 기준입니다.</p>' +
         '</div>' +
       '</div>' +
-      '<div class="px-4 sm:px-5 py-3 border-t border-[#ffe9c7] bg-[#fffdf8] shrink-0 flex gap-2">' +
-        '<button type="button" data-guide-close="1" class="flex-1 py-2.5 rounded-full btn-gold text-xs font-black">확인</button>' +
+      '<div class="px-4 sm:px-5 py-3 border-t border-[#e5e7eb] bg-[#ffffff] shrink-0 flex gap-2">' +
+        '<button type="button" data-guide-close="1" class="flex-1 py-2.5 rounded-full btn-gold text-xs font-bold">확인</button>' +
       '</div></div>';
     modal.querySelector('[data-guide-body]').innerHTML = html;
     modal.classList.remove('hidden');
@@ -4344,27 +4344,27 @@
     if (!modal) return;
     lastFocus = document.activeElement;
     var rows = GUIDES.map(function (g) {
-      return '<div class="flex items-stretch gap-1.5 rounded-2xl border-2 border-[#f2e3c8] hover:border-[#ffd37a] hover:bg-[#fffdf6] p-2.5 transition">' +
+      return '<div class="flex items-stretch gap-1.5 rounded-md border border-[#e5e7eb] hover:border-[#e5e7eb] hover:bg-[#ffffff] p-2.5 transition">' +
         '<button type="button" data-guide-open="' + g.id + '" class="flex-1 min-w-0 text-left flex items-start gap-2.5 active:scale-[.99]">' +
-        '<span class="shrink-0 w-9 h-9 rounded-xl bg-[#fff1cf] border border-[#ffd37a] flex items-center justify-center text-base">' + g.emoji + '</span>' +
-        '<span class="min-w-0 flex-1"><span class="block text-[12.5px] font-black text-[#241c14]">' + esc(g.title) + '</span>' +
-        '<span class="block text-[10.5px] text-[#8a7860] leading-snug mt-0.5">' + esc(g.tagline) + '</span>' +
+        '<span class="shrink-0 w-9 h-9 rounded-md bg-[#fffbeb] border border-[#e5e7eb] flex items-center justify-center text-base">' + (window.SW_ICON ? SW_ICON(g.emoji) : '') + '</span>' +
+        '<span class="min-w-0 flex-1"><span class="block text-[12.5px] font-bold text-[#0f172a]">' + esc(g.title) + '</span>' +
+        '<span class="block text-[10.5px] text-[#64748b] leading-snug mt-0.5">' + esc(g.tagline) + '</span>' +
         '<span class="mt-1 inline-flex flex-wrap gap-1">' + (g.facts || []).slice(0, 2).map(function (f) {
-          return '<span class="rounded-full bg-[#fff7e2] border border-[#ffe0a8] px-2 py-0.5 text-[9.5px] font-extrabold text-[#7a4d00]">' + esc(f.k) + ' ' + esc(f.v) + '</span>';
+          return '<span class="rounded-full bg-[#f8fafc] border border-[#e5e7eb] px-2 py-0.5 text-[9.5px] font-semibold text-[#334155]">' + esc(f.k) + ' ' + esc(f.v) + '</span>';
         }).join('') + '</span></span>' +
-        '<i class="fa-solid fa-chevron-right text-[10px] text-[#c0ac8a] mt-2 shrink-0"></i></button>' +
+        '<i class="fa-solid fa-chevron-right text-[10px] text-[#94a3b8] mt-2 shrink-0"></i></button>' +
         zipChip(g) +
         '</div>';
     }).join('');
-    var html = '<div class="bg-white w-full sm:max-w-xl rounded-t-[26px] sm:rounded-[26px] shadow-2xl border-2 border-[#ffe0a8] max-h-[90vh] flex flex-col overflow-hidden">' +
-      '<div class="px-4 sm:px-5 py-3.5 border-b border-[#ffe9c7] flex items-center justify-between shrink-0 bg-[#fffdf8]">' +
-        '<h3 class="text-[14px] font-black text-[#241c14] flex items-center gap-1.5"><i class="fa-solid fa-route text-[#b8791a] text-xs"></i>혼자하기 가이드</h3>' +
-        '<button type="button" data-guide-close="1" class="p-1.5 rounded-full text-[#a6926f] hover:text-[#5a4a35] hover:bg-[#fff3d9]" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>' +
+    var html = '<div class="bg-white w-full sm:max-w-xl rounded-t-lg sm:rounded-lg shadow-2xl border border-[#e5e7eb] max-h-[90vh] flex flex-col overflow-hidden">' +
+      '<div class="px-4 sm:px-5 py-3.5 border-b border-[#e5e7eb] flex items-center justify-between shrink-0 bg-[#ffffff]">' +
+        '<h3 class="text-[14px] font-bold text-[#0f172a] flex items-center gap-1.5"><i class="fa-solid fa-route text-[#b45309] text-xs"></i>혼자하기 가이드</h3>' +
+        '<button type="button" data-guide-close="1" class="p-1.5 rounded-full text-[#64748b] hover:text-[#334155] hover:bg-[#f8fafc]" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>' +
       '</div>' +
       '<div class="p-4 sm:p-5 overflow-y-auto">' +
-        '<p class="text-[11.5px] text-[#6b5a45] leading-relaxed">법인 등기·세금·4대보험부터 연말정산·실손보험 청구·주택청약·운전면허 갱신·알뜰폰 번호이동·전기차 보조금·공사 착공부터 준공·납품까지·소상공인 정책자금까지 — <strong class="text-[#241c14]">준비물 → 순서 → 비용</strong>을 한 장에 정리했습니다. 단계마다 필요한 서식은 서식왕 색인으로 바로 연결됩니다. <strong class="text-[#241c14]">오른쪽 ZIP 버튼</strong>을 누르면 그 가이드의 서식을 한글·PDF로 한꺼번에 받습니다.</p>' +
+        '<p class="text-[11.5px] text-[#475569] leading-relaxed">법인 등기·세금·4대보험부터 연말정산·실손보험 청구·주택청약·운전면허 갱신·알뜰폰 번호이동·전기차 보조금·공사 착공부터 준공·납품까지·소상공인 정책자금까지 — <strong class="text-[#0f172a]">준비물 → 순서 → 비용</strong>을 한 장에 정리했습니다. 단계마다 필요한 서식은 서식왕 색인으로 바로 연결됩니다. <strong class="text-[#0f172a]">오른쪽 ZIP 버튼</strong>을 누르면 그 가이드의 서식을 한글·PDF로 한꺼번에 받습니다.</p>' +
         '<div class="mt-3 space-y-2">' + rows + '</div>' +
-        '<p class="mt-3 text-[10px] text-[#a6926f] leading-snug">2026-12-14 법령 원문과 기관 공식 안내(인터넷등기소·국세청·대법원·특허로·우정사업본부·4대보험 정보연계센터·실손24·청약홈·도로교통공단·무공해차 통합누리집·소상공인시장진흥공단)를 기준으로 만들었습니다. 참고용이며 제출 전 최신 안내를 확인하세요.</p>' +
+        '<p class="mt-3 text-[10px] text-[#64748b] leading-snug">2026-12-14 법령 원문과 기관 공식 안내(인터넷등기소·국세청·대법원·특허로·우정사업본부·4대보험 정보연계센터·실손24·청약홈·도로교통공단·무공해차 통합누리집·소상공인시장진흥공단)를 기준으로 만들었습니다. 참고용이며 제출 전 최신 안내를 확인하세요.</p>' +
       '</div></div>';
     modal.querySelector('[data-guide-body]').innerHTML = html;
     modal.classList.remove('hidden');
@@ -4376,8 +4376,8 @@
     var el = $('guide-chips');
     if (!el) return;
     el.innerHTML = GUIDES.map(function (g) {
-      return '<button type="button" data-guide-open="' + g.id + '" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-white border-2 border-[#ffe0a8] hover:border-[#ffb200] hover:bg-[#fff8ea] text-[11px] font-extrabold text-[#7a5a1c] transition active:scale-95">' +
-        '<span>' + g.emoji + '</span>' + esc(g.title) + '</button>';
+      return '<button type="button" data-guide-open="' + g.id + '" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-white border border-[#e5e7eb] hover:border-[#94a3b8] hover:bg-[#f8fafc] text-[11px] font-semibold text-[#334155] transition active:scale-95">' +
+        '<span>' + (window.SW_ICON ? SW_ICON(g.emoji) : '') + '</span>' + esc(g.title) + '</button>';
     }).join('');
   }
 

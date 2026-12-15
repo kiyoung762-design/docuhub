@@ -95,41 +95,41 @@
     if (el) return el;
     var d = document.createElement('div');
     d.id = 'rate-modal';
-    d.className = 'hidden fixed inset-0 z-[75] bg-[#2a2118]/55 modal-backdrop flex items-end sm:items-center justify-center p-0 sm:p-4';
+    d.className = 'hidden fixed inset-0 z-[75] bg-[#0f172a]/55 modal-backdrop flex items-end sm:items-center justify-center p-0 sm:p-4';
     d.innerHTML =
-      '<div class="bg-white w-full sm:max-w-sm rounded-t-[26px] sm:rounded-[26px] border-2 border-[#ffe0a8] shadow-2xl overflow-hidden">' +
+      '<div class="bg-white w-full sm:max-w-sm rounded-t-lg sm:rounded-lg border border-[#e5e7eb] shadow-2xl overflow-hidden">' +
         '<div class="px-5 pt-5 pb-1">' +
           '<div class="flex items-start justify-between gap-2">' +
             '<div class="min-w-0">' +
-              '<p id="rate-kicker" class="text-[10.5px] font-extrabold text-[#e59b00]">서식왕을 두 번째로 열어 주셨네요</p>' +
-              '<h3 class="text-[15px] font-black text-[#241c14] mt-0.5 leading-snug">잘 쓰고 계신가요?</h3>' +
+              '<p id="rate-kicker" class="text-[10.5px] font-semibold text-[#d97706]">서식왕을 두 번째로 열어 주셨네요</p>' +
+              '<h3 class="text-[15px] font-bold text-[#0f172a] mt-0.5 leading-snug">잘 쓰고 계신가요?</h3>' +
             '</div>' +
-            '<button type="button" id="rate-x" class="shrink-0 w-8 h-8 rounded-full text-[#a6926f] hover:bg-[#fff3d9] flex items-center justify-center" aria-label="닫기">' +
+            '<button type="button" id="rate-x" class="shrink-0 w-8 h-8 rounded-full text-[#64748b] hover:bg-[#fffbeb] flex items-center justify-center" aria-label="닫기">' +
               '<i class="fa-solid fa-xmark"></i></button>' +
           '</div>' +
-          '<div class="mt-3 rounded-2xl bg-[#fff8ea] border-2 border-[#ffe0a8] px-3.5 py-3">' +
-            '<p id="rate-copy" class="text-[12px] text-[#7a5a1c] leading-relaxed">' +
+          '<div class="mt-3 rounded-md bg-[#f8fafc] border border-[#e5e7eb] px-3.5 py-3">' +
+            '<p id="rate-copy" class="text-[12px] text-[#92400e] leading-relaxed">' +
               '플레이 스토어에 <b>평점 한 번</b>만 남겨 주시면, 서식왕이 더 많은 서식을 채우는 데 큰 힘이 됩니다.' +
             '</p>' +
           '</div>' +
         '</div>' +
         '<div class="px-5 pt-3 pb-2 space-y-2">' +
-          '<button type="button" id="rate-store" class="w-full py-3 rounded-full btn-gold text-[13px] font-black flex items-center justify-center gap-1.5">' +
+          '<button type="button" id="rate-store" class="w-full py-3 rounded-full btn-gold text-[13px] font-bold flex items-center justify-center gap-1.5">' +
             '<i class="fa-brands fa-google-play text-[12px]"></i>구글플레이에서 평점 남기기</button>' +
-          '<button type="button" id="rate-bad" class="w-full py-2.5 rounded-full bg-white border-2 border-[#f0e3ca] text-[12px] font-extrabold text-[#7a6448]">' +
+          '<button type="button" id="rate-bad" class="w-full py-2.5 rounded-full bg-white border border-[#e5e7eb] text-[12px] font-semibold text-[#475569]">' +
             '아쉬운 점이 있어요 — 한 줄만 들려주세요</button>' +
         '</div>' +
         // 한 줄 의견 (1~3점 대신 — 아쉬운 점만 받습니다)
         '<div id="rate-fb" class="hidden px-5 pb-4">' +
-          '<label for="rate-text" class="block text-[11.5px] font-black text-[#5a4a35] mb-1">어떤 점이 아쉬웠나요?</label>' +
+          '<label for="rate-text" class="block text-[11.5px] font-bold text-[#334155] mb-1">어떤 점이 아쉬웠나요?</label>' +
           '<textarea id="rate-text" rows="3" placeholder="예: 서식은 좋은데 찾기가 어려워요 / 프린트하면 잘려요" ' +
-            'class="w-full rounded-2xl border-2 border-[#f0e3ca] focus:border-[#ffb200] outline-none p-3 text-[12.5px] leading-relaxed text-[#241c14] placeholder:text-[#c0ac8a] resize-none"></textarea>' +
-          '<button type="button" id="rate-send" class="mt-2 w-full py-2.5 rounded-full btn-coral text-[12.5px] font-black">보내기</button>' +
-          '<p class="mt-1.5 text-[10.5px] text-[#a6926f] leading-relaxed">보낸 의견은 서식왕 팀 메일로 전달됩니다. 연락처는 받지 않습니다.</p>' +
+            'class="w-full rounded-md border border-[#e5e7eb] focus:border-[#f59e0b] outline-none p-3 text-[12.5px] leading-relaxed text-[#0f172a] placeholder:text-[#94a3b8] resize-none"></textarea>' +
+          '<button type="button" id="rate-send" class="mt-2 w-full py-2.5 rounded-full btn-coral text-[12.5px] font-bold">보내기</button>' +
+          '<p class="mt-1.5 text-[10.5px] text-[#64748b] leading-relaxed">보낸 의견은 서식왕 팀 메일로 전달됩니다. 연락처는 받지 않습니다.</p>' +
         '</div>' +
         '<div class="px-5 pb-4 pt-1 flex items-center justify-between">' +
-          '<button type="button" id="rate-later" class="text-[11.5px] font-bold text-[#a6926f] px-1 py-1">나중에 할게요</button>' +
-          '<span id="rate-msg" class="text-[11px] font-extrabold text-[#0b7a6e]"></span>' +
+          '<button type="button" id="rate-later" class="text-[11.5px] font-bold text-[#64748b] px-1 py-1">나중에 할게요</button>' +
+          '<span id="rate-msg" class="text-[11px] font-semibold text-[#0f766e]"></span>' +
         '</div>' +
       '</div>';
     document.body.appendChild(d);

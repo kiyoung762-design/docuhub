@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <title>도장·싸인 만들기 — 서식왕</title>
   <meta name="description" content="이름만 넣으면 원형 도장·막도장을 만들고, 손가락으로 싸인을 그려 투명 배경 PNG로 내려받으세요. 도장 옆에 QR을 붙이면 찍은 문서의 사용처를 누구나 확인할 수 있습니다." />
-  <meta name="theme-color" content="#FFB200" />
+  <meta name="theme-color" content="#ffffff" />
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="icons/icon-32.png" sizes="32x32" />
   <link rel="apple-touch-icon" href="icons/icon-180.png" />
@@ -14,13 +14,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700;900&family=Nanum+Brush+Script&family=Nanum+Pen+Script&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --cream: #fff8ec;
-      --gold: #ffb200;
-      --gold-deep: #b8791a;
-      --coral: #ff6b4a;
-      --ink: #2a2118;
-      --line: #f2e3c8;
-      --soft: #8a7860;
+      --cream: #ffffff;
+      --gold: #f59e0b;
+      --gold-deep: #b45309;
+      --coral: #1d4ed8;
+      --point: #1d4ed8;
+      --ink: #0f172a;
+      --line: #e5e7eb;
+      --soft: #64748b;
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     html { -webkit-text-size-adjust: 100%; }
@@ -33,9 +34,9 @@
       padding-bottom: 28px;
     }
     body::before {
-      content: '';
+      content: none;
       position: fixed; inset: 0; z-index: -1; pointer-events: none;
-      background-image: radial-gradient(#f3c978 1.2px, transparent 1.2px);
+      background-image: radial-gradient(#cbd5e1 1.2px, transparent 1.2px);
       background-size: 16px 16px;
       opacity: .4;
       -webkit-mask-image: radial-gradient(ellipse at 50% 0%, #000 8%, transparent 70%);
@@ -44,127 +45,128 @@
     a { color: inherit; }
 
     /* 헤더 */
-    header.top { position: sticky; top: 0; z-index: 40; background: rgba(255,253,248,.93); backdrop-filter: blur(8px); border-bottom: 2px solid #ffe4b0; }
+    header.top { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,.93); backdrop-filter: blur(8px); border-bottom: 1px solid #e5e7eb; }
     .top-in { max-width: 760px; margin: 0 auto; padding: 0 12px; height: 58px; display: flex; align-items: center; gap: 8px; }
-    .back { display: inline-flex; align-items: center; gap: 5px; flex: none; padding: 7px 11px 7px 9px; border-radius: 999px; border: 2px solid #ffe0a8; background: #fff; font-size: 12px; font-weight: 800; color: #8a5a00; text-decoration: none; }
+    .back { display: inline-flex; align-items: center; gap: 5px; flex: none; padding: 7px 11px 7px 9px; border-radius: 12px; border: 1px solid #e5e7eb; background: #fff; font-size: 12px; font-weight: 700; color: #334155; text-decoration: none; }
     .back:active { transform: scale(.97); }
     .top-title { flex: 1; min-width: 0; display: flex; align-items: center; gap: 7px; }
-    .top-title img { width: 34px; height: 34px; object-fit: contain; filter: drop-shadow(0 6px 10px rgba(184,121,26,.25)); }
-    .top-title b { font-size: 16px; font-weight: 900; letter-spacing: -.4px; white-space: nowrap; }
-    .top-title span { font-size: 10.5px; font-weight: 800; color: #8a5a00; background: #fff1cf; border: 1px solid #ffd37a; border-radius: 999px; padding: 2px 7px; white-space: nowrap; }
+    .top-title img { width: 34px; height: 34px; object-fit: contain; filter: drop-shadow(0 6px 10px rgba(15,23,42,.18)); }
+    .top-title b { font-size: 16px; font-weight: 700; letter-spacing: -.4px; white-space: nowrap; }
+    .top-title span { font-size: 10.5px; font-weight: 700; color: #334155; background: #fffbeb; border: 1px solid #e5e7eb; border-radius: 12px; padding: 2px 7px; white-space: nowrap; }
     #pklAuth { flex: none; display: flex; align-items: center; }
 
     .wrap { max-width: 760px; margin: 0 auto; padding: 0 12px; }
     .hero { padding: 20px 2px 12px; }
-    .hero h1 { margin: 0; font-size: 23px; line-height: 1.32; font-weight: 900; letter-spacing: -.9px; }
-    .hero h1 em { font-style: normal; background: linear-gradient(transparent 62%, #ffe08a 62%); }
+    .hero h1 { margin: 0; font-size: 23px; line-height: 1.32; font-weight: 700; letter-spacing: -.9px; }
+    .hero h1 em { font-style: normal; color: #1d4ed8; }
     .hero p { margin: 7px 0 0; font-size: 12.5px; line-height: 1.6; font-weight: 600; color: var(--soft); }
 
     /* 탭 */
-    .tabs { display: flex; gap: 7px; padding: 4px 0 14px; position: sticky; top: 58px; z-index: 30; background: linear-gradient(180deg, #fff8ec 72%, rgba(255,248,236,0)); }
-    .tab { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 9px 4px 8px; border-radius: 16px; border: 2px solid #ffe0a8; background: #fff; font-family: inherit; font-size: 12px; font-weight: 900; color: #8a5a00; cursor: pointer; line-height: 1.2; }
+    .tabs { display: flex; gap: 7px; padding: 4px 0 14px; position: sticky; top: 58px; z-index: 30; background: #ffffff; }
+    .tab { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 9px 4px 8px; border-radius: 6px; border: 1px solid #d1d5db; background: #fff; font-family: inherit; font-size: 12px; font-weight: 700; color: #334155; cursor: pointer; line-height: 1.2; }
     .tab i { font-size: 15px; font-style: normal; }
-    .tab[aria-selected="true"] { background: linear-gradient(180deg, #ffcf4d, #ffb200); border-color: #e79c00; color: #4a3200; box-shadow: 0 10px 20px -14px rgba(255,178,0,.95); }
-    .tab small { font-size: 9.5px; font-weight: 800; opacity: .72; }
+    .tab[aria-selected="true"] { background: #1d4ed8; border-color: #1d4ed8; color: #ffffff; box-shadow: none; }
+    .tab small { font-size: 9.5px; font-weight: 700; opacity: .72; }
 
     /* 카드 */
-    .card { background: #fff; border: 2px solid var(--line); border-radius: 22px; padding: 15px 14px 14px; margin-bottom: 13px; box-shadow: 0 14px 30px -26px rgba(84,60,20,.6); }
-    .card h2 { margin: 0 0 3px; font-size: 14.5px; font-weight: 900; letter-spacing: -.4px; display: flex; align-items: center; gap: 6px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 15px 14px 14px; margin-bottom: 13px; box-shadow: 0 1px 2px rgba(15,23,42,.26); }
+    .card h2 { margin: 0 0 3px; font-size: 14.5px; font-weight: 700; letter-spacing: -.4px; display: flex; align-items: center; gap: 6px; }
     .card h2 span.ic { font-size: 15px; }
     .card .sub { margin: 0 0 11px; font-size: 11.5px; font-weight: 600; color: var(--soft); line-height: 1.55; }
 
     /* 판 */
-    .pad { position: relative; border-radius: 15px; background: linear-gradient(180deg, #fffdf8, #fffaf0); border: 2px dashed #f0d9ac; overflow: hidden; }
+    .pad { position: relative; border-radius: 6px; background: #ffffff; border: 1px dashed #d1d5db; overflow: hidden; }
     .pad canvas { display: block; width: 100%; height: auto; touch-action: none; }
-    .pad .ph { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; color: #cdb98e; pointer-events: none; letter-spacing: -.2px; }
+    .pad .ph { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: #94a3b8; pointer-events: none; letter-spacing: -.2px; }
 
-    .seal-stage { display: flex; align-items: center; justify-content: center; padding: 10px; border-radius: 18px; background: repeating-conic-gradient(#fffdf6 0% 25%, #fff8e8 0% 50%) 50% / 16px 16px; border: 2px dashed #f0d9ac; }
+    .seal-stage { display: flex; align-items: center; justify-content: center; padding: 10px; border-radius: 10px; background: repeating-conic-gradient(#ffffff 0% 25%, #f8fafc 0% 50%) 50% / 16px 16px; border: 1px dashed #e5e7eb; }
     .seal-stage canvas { width: 190px; height: 190px; display: block; }
 
     /* 컨트롤 */
     .row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 11px; }
     .row.tight { margin-top: 8px; }
     .row > .grow { flex: 1; min-width: 0; }
-    .lab { font-size: 11px; font-weight: 900; color: #7a6448; letter-spacing: -.2px; flex: none; }
-    .chk { display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 800; color: #8a7452; }
+    .lab { font-size: 11px; font-weight: 700; color: #475569; letter-spacing: -.2px; flex: none; }
+    .chk { display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 700; color: #64748b; }
     .chk input { width: 16px; height: 16px; accent-color: #c8342a; }
 
-    input[type="text"], input[type="date"] { width: 100%; height: 42px; padding: 0 12px; border-radius: 12px; border: 2px solid #ffe0a8; background: #fffdf8; color: var(--ink); font-family: inherit; font-size: 14px; font-weight: 700; outline: none; }
-    input[type="text"]:focus { border-color: var(--gold); box-shadow: 0 0 0 4px rgba(255,178,0,.16); }
-    input[type="text"]::placeholder { color: #c4b393; font-weight: 600; }
-    select { height: 38px; padding: 0 8px; border-radius: 11px; border: 2px solid #ffe0a8; background: #fffdf8; font-family: inherit; font-size: 12.5px; font-weight: 800; color: #6b5638; outline: none; }
+    input[type="text"], input[type="date"] { width: 100%; height: 40px; padding: 0 11px; border-radius: 6px; border: 1px solid #d1d5db; background: #ffffff; color: var(--ink); font-family: inherit; font-size: 14px; font-weight: 700; outline: none; }
+    input[type="text"]:focus { border-color: var(--point); box-shadow: 0 0 0 3px rgba(29,78,216,.14); }
+    input[type="text"]::placeholder { color: #94a3b8; font-weight: 600; }
+    select { height: 38px; padding: 0 8px; border-radius: 6px; border: 1px solid #e5e7eb; background: #ffffff; font-family: inherit; font-size: 12.5px; font-weight: 700; color: #475569; outline: none; }
 
-    .seg { display: flex; gap: 5px; background: #fdf3e0; border-radius: 12px; padding: 4px; }
-    .seg button { flex: 1; padding: 7px 6px; border-radius: 9px; border: 0; background: transparent; font-family: inherit; font-size: 11.5px; font-weight: 900; color: #8a7452; cursor: pointer; white-space: nowrap; }
-    .seg button[aria-pressed="true"] { background: #fff; color: #4a3200; box-shadow: 0 2px 6px -3px rgba(120,90,30,.5); }
+    .seg { display: flex; gap: 5px; background: #f8fafc; border-radius: 8px; padding: 4px; }
+    .seg button { flex: 1; padding: 7px 6px; border-radius: 6px; border: 0; background: transparent; font-family: inherit; font-size: 11.5px; font-weight: 700; color: #64748b; cursor: pointer; white-space: nowrap; }
+    .seg button[aria-pressed="true"] { background: #fff; color: #422006; box-shadow: 0 1px 2px rgba(15,23,42,.28); }
 
     .sw { display: inline-flex; gap: 6px; }
-    .sw button { width: 26px; height: 26px; border-radius: 50%; border: 2px solid #fff; cursor: pointer; box-shadow: 0 0 0 1.5px #e8dcc4; padding: 0; }
-    .sw button[aria-pressed="true"] { box-shadow: 0 0 0 2.5px #b8791a; }
+    .sw button { width: 26px; height: 26px; border-radius: 50%; border: 1px solid #fff; cursor: pointer; box-shadow: 0 0 0 1.5px #e5e7eb; padding: 0; }
+    .sw button[aria-pressed="true"] { box-shadow: 0 0 0 2.5px #b45309; }
 
     input[type="range"] { -webkit-appearance: none; appearance: none; height: 22px; background: transparent; width: 100%; }
-    input[type="range"]::-webkit-slider-runnable-track { height: 5px; border-radius: 3px; background: #ffe3b0; }
-    input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; margin-top: -6px; width: 17px; height: 17px; border-radius: 50%; background: #fff; border: 2.5px solid var(--gold); box-shadow: 0 2px 5px -1px rgba(120,90,30,.4); }
-    input[type="range"]::-moz-range-track { height: 5px; border-radius: 3px; background: #ffe3b0; }
-    input[type="range"]::-moz-range-thumb { width: 15px; height: 15px; border-radius: 50%; background: #fff; border: 2.5px solid var(--gold); }
+    input[type="range"]::-webkit-slider-runnable-track { height: 5px; border-radius: 4px; background: #e5e7eb; }
+    input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; margin-top: -6px; width: 17px; height: 17px; border-radius: 50%; background: #fff; border: 2.5px solid #1d4ed8; box-shadow: 0 1px 2px rgba(15,23,42,.22); }
+    input[type="range"]::-moz-range-track { height: 5px; border-radius: 4px; background: #e5e7eb; }
+    input[type="range"]::-moz-range-thumb { width: 15px; height: 15px; border-radius: 50%; background: #fff; border: 2.5px solid #1d4ed8; }
 
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 5px; height: 42px; padding: 0 14px; border-radius: 13px; border: 2px solid transparent; font-family: inherit; font-size: 12.5px; font-weight: 900; cursor: pointer; line-height: 1; letter-spacing: -.3px; transition: transform .12s ease; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 5px; height: 42px; padding: 0 14px; border-radius: 8px; border: 1px solid transparent; font-family: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer; line-height: 1; letter-spacing: -.3px; transition: transform .12s ease; }
     .btn:active { transform: scale(.975); }
-    .btn.gold { background: linear-gradient(180deg, #ffcf4d, #ffb200); color: #4a3200; box-shadow: 0 10px 20px -14px rgba(255,178,0,.95); }
-    .btn.solid { background: #fff5ee; border-color: #ffc0ad; color: #b3401c; }
-    .btn.ghost { background: #fff; border-color: #ffe0a8; color: #8a5a00; }
-    .btn.mini { height: 33px; padding: 0 10px; font-size: 11.5px; border-radius: 10px; }
+    .btn.gold { background: #1d4ed8; color: #ffffff; box-shadow: none; }
+    .btn.gold:hover { background: #1e3a8a; }
+    .btn.solid { background: #ffffff; border-color: #d1d5db; color: #334155; }
+    .btn.ghost { background: #fff; border-color: #e5e7eb; color: #334155; }
+    .btn.mini { height: 33px; padding: 0 10px; font-size: 11.5px; border-radius: 6px; }
     .btn:disabled { opacity: .5; cursor: default; }
 
-    .note { margin-top: 11px; font-size: 11px; font-weight: 700; line-height: 1.6; color: #9b8459; background: #fffbf1; border: 1.5px solid #ffe9c7; border-radius: 12px; padding: 8px 10px; }
-    .note b { color: #7a5a1c; }
+    .note { margin-top: 11px; font-size: 11px; font-weight: 700; line-height: 1.6; color: #64748b; background: #f8fafc; border: 1px solid #e5e7eb; border-radius: 6px; padding: 8px 10px; }
+    .note b { color: #334155; }
 
     /* QR */
-    .qrbox { display: flex; gap: 11px; align-items: center; margin-top: 10px; padding: 10px; border-radius: 15px; background: #fffdf8; border: 2px solid #ffe9c7; }
-    .qrbox canvas { width: 92px; height: 92px; flex: none; border-radius: 8px; background: #fff; }
+    .qrbox { display: flex; gap: 11px; align-items: center; margin-top: 10px; padding: 10px; border-radius: 8px; background: #ffffff; border: 1px solid #e5e7eb; }
+    .qrbox canvas { width: 92px; height: 92px; flex: none; border-radius: 6px; background: #fff; }
     .qrbox .qt { min-width: 0; }
-    .qrbox .qt b { display: block; font-size: 12px; font-weight: 900; color: #6b5326; }
-    .qrbox .qt span { display: block; margin-top: 3px; font-size: 10.5px; font-weight: 700; color: #a6926f; line-height: 1.5; }
-    .qrbox .qt code { display: block; margin-top: 5px; font-size: 9.5px; color: #b09a76; word-break: break-all; font-family: ui-monospace, monospace; }
+    .qrbox .qt b { display: block; font-size: 12px; font-weight: 700; color: #475569; }
+    .qrbox .qt span { display: block; margin-top: 3px; font-size: 10.5px; font-weight: 700; color: #64748b; line-height: 1.5; }
+    .qrbox .qt code { display: block; margin-top: 5px; font-size: 9.5px; color: #94a3b8; word-break: break-all; font-family: ui-monospace, monospace; }
 
     /* 보관함 */
-    .syncbar { display: flex; align-items: center; gap: 8px; font-size: 11.5px; font-weight: 800; color: #7a6448; background: #fffbf1; border: 1.5px solid #ffe9c7; border-radius: 13px; padding: 9px 11px; margin-bottom: 12px; line-height: 1.45; }
-    .syncbar .dot { width: 7px; height: 7px; border-radius: 50%; background: #cbb489; flex: none; }
-    .syncbar.on .dot { background: #12b8a6; }
+    .syncbar { display: flex; align-items: center; gap: 8px; font-size: 11.5px; font-weight: 700; color: #475569; background: #f8fafc; border: 1px solid #e5e7eb; border-radius: 6px; padding: 9px 11px; margin-bottom: 12px; line-height: 1.45; }
+    .syncbar .dot { width: 7px; height: 7px; border-radius: 50%; background: #cbd5e1; flex: none; }
+    .syncbar.on .dot { background: #0d9488; }
     .box { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-    .tile { border: 2px solid var(--line); border-radius: 16px; background: #fff; padding: 8px 8px 9px; display: flex; flex-direction: column; gap: 7px; }
-    .tile .img { position: relative; aspect-ratio: 1 / 1; border-radius: 11px; background: #fffdf8; border: 1.5px dashed #f0e3ca; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+    .tile { border: 1px solid var(--line); border-radius: 10px; background: #fff; padding: 8px 8px 9px; display: flex; flex-direction: column; gap: 7px; }
+    .tile .img { position: relative; aspect-ratio: 1 / 1; border-radius: 6px; background: #ffffff; border: 1.5px dashed #e5e7eb; display: flex; align-items: center; justify-content: center; overflow: hidden; }
     .tile .img img { max-width: 86%; max-height: 86%; object-fit: contain; }
     .tile.sign .img img { max-width: 92%; max-height: 74%; }
-    .tile .qtag { position: absolute; right: 5px; bottom: 5px; font-size: 8.5px; font-weight: 900; background: #2a2118; color: #fff; border-radius: 999px; padding: 2px 6px; letter-spacing: -.2px; }
-    .tile .nm { font-size: 11.5px; font-weight: 900; color: #4a3a24; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .tile .meta { font-size: 9.5px; font-weight: 800; color: #ab9670; margin-top: -4px; }
+    .tile .qtag { position: absolute; right: 5px; bottom: 5px; font-size: 8.5px; font-weight: 700; background: #ffffff; color: #334155; border: 1px solid #d1d5db; border-radius: 4px; padding: 2px 6px; letter-spacing: -.2px; }
+    .tile .nm { font-size: 11.5px; font-weight: 700; color: #334155; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .tile .meta { font-size: 9.5px; font-weight: 700; color: #94a3b8; margin-top: -4px; }
     .tile .acts { display: flex; gap: 5px; }
-    .tile .acts .btn { flex: 1; height: 30px; padding: 0 4px; font-size: 10.5px; border-radius: 9px; }
-    .empty { padding: 30px 16px; text-align: center; font-size: 12.5px; font-weight: 700; color: #a6926f; line-height: 1.7; border: 2px dashed #f0e3ca; border-radius: 18px; background: #fffdf8; }
+    .tile .acts .btn { flex: 1; height: 30px; padding: 0 4px; font-size: 10.5px; border-radius: 6px; }
+    .empty { padding: 30px 16px; text-align: center; font-size: 12.5px; font-weight: 700; color: #64748b; line-height: 1.7; border: 1px dashed #e5e7eb; border-radius: 10px; background: #ffffff; }
     .empty b { display: block; font-size: 22px; margin-bottom: 6px; }
 
-    footer.foot { max-width: 760px; margin: 6px auto 0; padding: 0 14px; font-size: 10.5px; font-weight: 600; line-height: 1.7; color: #a6926f; }
-    footer.foot b { color: #8a7452; }
+    footer.foot { max-width: 760px; margin: 6px auto 0; padding: 0 14px; font-size: 10.5px; font-weight: 600; line-height: 1.7; color: #64748b; }
+    footer.foot b { color: #64748b; }
 
-    .toast { position: fixed; left: 50%; bottom: 22px; transform: translate(-50%, 16px); background: #2a2118; color: #fff; font-size: 12px; font-weight: 800; padding: 10px 15px; border-radius: 999px; box-shadow: 0 14px 30px -14px rgba(0,0,0,.6); opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 90; max-width: 88vw; text-align: center; }
+    .toast { position: fixed; left: 50%; bottom: 22px; transform: translate(-50%, 16px); background: #ffffff; color: #0f172a; border: 1px solid #d1d5db; font-size: 12px; font-weight: 600; padding: 10px 15px; border-radius: 8px; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.28); opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 90; max-width: 88vw; text-align: center; }
     .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
     /* 사용 기록 모달 */
-    .modal { position: fixed; inset: 0; z-index: 60; background: rgba(42,33,24,.55); backdrop-filter: blur(3px); display: flex; align-items: flex-end; justify-content: center; }
-    .modal .sheet { background: #fff; width: 100%; max-width: 560px; border-radius: 22px 22px 0 0; max-height: 92vh; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 -12px 40px rgba(0,0,0,.3); }
-    .modal .sh-top { display: flex; align-items: center; gap: 8px; padding: 13px 14px; border-bottom: 1px solid #ffe9c7; background: #fffdf8; }
-    .modal .sh-top b { font-size: 14px; font-weight: 900; }
-    .modal .sh-top .x { margin-left: auto; width: 30px; height: 30px; border-radius: 50%; border: 0; background: #f2f2f5; color: #666; font-size: 14px; cursor: pointer; }
+    .modal { position: fixed; inset: 0; z-index: 60; background: rgba(15,23,42,.42); backdrop-filter: blur(3px); display: flex; align-items: flex-end; justify-content: center; }
+    .modal .sheet { background: #fff; width: 100%; max-width: 560px; border-radius: 8px 12px 0 0; max-height: 92vh; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 -12px 40px rgba(15,23,42,.18); }
+    .modal .sh-top { display: flex; align-items: center; gap: 8px; padding: 13px 14px; border-bottom: 1px solid #e5e7eb; background: #ffffff; }
+    .modal .sh-top b { font-size: 14px; font-weight: 700; }
+    .modal .sh-top .x { margin-left: auto; width: 30px; height: 30px; border-radius: 50%; border: 0; background: #f1f5f9; color: #666; font-size: 14px; cursor: pointer; }
     .modal .sh-body { overflow-y: auto; padding: 12px 14px calc(18px + env(safe-area-inset-bottom)); }
 
-    .use-item { padding: 9px 0; border-bottom: 1px solid #f6efe1; }
+    .use-item { padding: 9px 0; border-bottom: 1px solid #f1f5f9; }
     .use-item:last-child { border-bottom: 0; }
-    .use-item .d { font-size: 12.5px; font-weight: 900; color: #3a2f1e; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .use-item .w { font-size: 11px; font-weight: 800; color: #a08a62; margin-top: 2px; }
-    .use-item .m { font-size: 11px; font-weight: 600; color: #8a7860; margin-top: 3px; line-height: 1.5; white-space: pre-wrap; }
-    .use-item .t { font-size: 9.5px; font-weight: 800; color: #c0ad8c; margin-top: 3px; }
-    .use-empty { padding: 18px 8px; text-align: center; font-size: 12px; font-weight: 700; color: #b0a084; line-height: 1.6; }
+    .use-item .d { font-size: 12.5px; font-weight: 700; color: #1e293b; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .use-item .w { font-size: 11px; font-weight: 700; color: #64748b; margin-top: 2px; }
+    .use-item .m { font-size: 11px; font-weight: 600; color: #64748b; margin-top: 3px; line-height: 1.5; white-space: pre-wrap; }
+    .use-item .t { font-size: 9.5px; font-weight: 700; color: #94a3b8; margin-top: 3px; }
+    .use-empty { padding: 18px 8px; text-align: center; font-size: 12px; font-weight: 700; color: #94a3b8; line-height: 1.6; }
 
     .hide { display: none !important; }
     @media (min-width: 560px) {
@@ -172,7 +174,7 @@
       .box { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .seal-stage canvas { width: 230px; height: 230px; }
       .modal { align-items: center; padding: 18px; }
-      .modal .sheet { border-radius: 22px; }
+      .modal .sheet { border-radius: 12px; }
     }
   </style>
 </head>
@@ -197,15 +199,15 @@
   </div>
 
   <nav class="tabs" role="tablist">
-    <button class="tab" role="tab" id="tabbtn-sign" aria-selected="true" aria-controls="pane-sign" type="button"><i>✍️</i>싸인 만들기<small>그리기·글자</small></button>
-    <button class="tab" role="tab" id="tabbtn-seal" aria-selected="false" aria-controls="pane-seal" type="button"><i>🔴</i>도장 만들기<small>원형·막도장</small></button>
-    <button class="tab" role="tab" id="tabbtn-box" aria-selected="false" aria-controls="pane-box" type="button"><i>💾</i>보관함<small id="boxCount">0</small></button>
+    <button class="tab" role="tab" id="tabbtn-sign" aria-selected="true" aria-controls="pane-sign" type="button"><i class="fa-solid fa-signature"></i>싸인 만들기<small>그리기·글자</small></button>
+    <button class="tab" role="tab" id="tabbtn-seal" aria-selected="false" aria-controls="pane-seal" type="button"><i class="fa-solid fa-stamp"></i>도장 만들기<small>원형·막도장</small></button>
+    <button class="tab" role="tab" id="tabbtn-box" aria-selected="false" aria-controls="pane-box" type="button"><i class="fa-solid fa-box-archive"></i>보관함<small id="boxCount">0</small></button>
   </nav>
 
   <!-- ══════════ 싸인 ══════════ -->
   <section id="pane-sign" role="tabpanel" aria-labelledby="tabbtn-sign">
     <div class="card">
-      <h2><span class="ic">✍️</span>직접 그리기</h2>
+      <h2><span class="ic"><i class="fa-solid fa-signature"></i></span>직접 그리기</h2>
       <p class="sub">손가락이나 마우스로 서명해 보세요. 마음에 안 들면 되돌리기로 한 획만 지울 수 있어요.</p>
       <div class="pad" id="sigPad">
         <canvas id="sigCanvas" width="1200" height="440" aria-label="싸인 그리는 곳"></canvas>
@@ -224,9 +226,9 @@
 
       <div class="row">
         <button type="button" class="btn ghost mini" id="sigUndo">↩︎ 되돌리기</button>
-        <button type="button" class="btn ghost mini" id="sigClear">🧽 지우기</button>
+        <button type="button" class="btn ghost mini" id="sigClear"><i class="fa-solid fa-eraser"></i> 지우기</button>
         <span class="grow"></span>
-        <button type="button" class="btn gold mini" id="sigDownload">⬇︎ PNG 저장</button>
+        <button type="button" class="btn gold mini" id="sigDownload"><i class="fa-solid fa-download"></i> PNG 저장</button>
         <button type="button" class="btn solid mini" id="sigSave">＋ 보관함</button>
       </div>
       <div class="note">투명 배경 PNG로 저장돼요. 문서에 넣으면 종이에 서명한 것처럼 보입니다.</div>
@@ -257,7 +259,7 @@
           <button type="button" data-color="#8a0f0f" aria-pressed="false" style="background:#8a0f0f" aria-label="다홍"></button>
         </span>
         <span class="grow"></span>
-        <button type="button" class="btn gold mini" id="txtDownload">⬇︎ PNG 저장</button>
+        <button type="button" class="btn gold mini" id="txtDownload"><i class="fa-solid fa-download"></i> PNG 저장</button>
         <button type="button" class="btn solid mini" id="txtSave">＋ 보관함</button>
       </div>
     </div>
@@ -266,7 +268,7 @@
   <!-- ══════════ 도장 ══════════ -->
   <section id="pane-seal" class="hide" role="tabpanel" aria-labelledby="tabbtn-seal">
     <div class="card">
-      <h2><span class="ic">🔴</span>도장 만들기</h2>
+      <h2><span class="ic"><i class="fa-solid fa-stamp"></i></span>도장 만들기</h2>
       <p class="sub">이름을 넣으면 도장 모양으로 글자를 앉혀 드려요. 2~4글자가 가장 예쁩니다.</p>
 
       <div class="seal-stage"><canvas id="sealCanvas" width="600" height="600" aria-label="도장 미리보기"></canvas></div>
@@ -324,14 +326,14 @@
       </div>
 
       <div class="row">
-        <button type="button" class="btn gold" id="sealDownload" style="flex:1">⬇︎ 도장 PNG</button>
+        <button type="button" class="btn gold" id="sealDownload" style="flex:1"><i class="fa-solid fa-download"></i> 도장 PNG</button>
         <button type="button" class="btn solid" id="sealSave" style="flex:1">＋ 보관함에 담기</button>
       </div>
       <div class="row tight hide" id="qrBtns">
-        <button type="button" class="btn ghost mini" id="qrCombo">⬇︎ 도장 + QR</button>
-        <button type="button" class="btn ghost mini" id="qrOnly">⬇︎ QR만</button>
+        <button type="button" class="btn ghost mini" id="qrCombo"><i class="fa-solid fa-download"></i> 도장 + QR</button>
+        <button type="button" class="btn ghost mini" id="qrOnly"><i class="fa-solid fa-download"></i> QR만</button>
         <span class="grow"></span>
-        <button type="button" class="btn ghost mini" id="qrCopy">🔗 링크 복사</button>
+        <button type="button" class="btn ghost mini" id="qrCopy"><i class="fa-solid fa-link"></i> 링크 복사</button>
       </div>
       <div class="note">
         <b>‘印’자</b>를 켜면 이름 옆에 인(印)이 붙어 실제 도장처럼 됩니다. 4글자 이름에는 붙지 않아요.<br />
@@ -349,15 +351,15 @@
 
 <footer class="foot">
   <b>안내</b> · 전자 이미지 도장은 참고용이며, 법인 인감증명 등 공식 절차엔 실물 인감이 필요합니다. 서식왕이 만든 도장·싸인은 내 문서에 찍는 용도이며, 타인의 도장을 대신 만들어 쓰는 것은 법적 책임이 따를 수 있습니다.<br />
-  © 서식왕 · <a href="./" style="color:#8a7452;font-weight:800">서식 찾으러 가기</a>
+  © 서식왕 · <a href="./" style="color:#64748b;font-weight:700">서식 찾으러 가기</a>
 </footer>
 
 <!-- 사용 기록 모달 -->
 <div class="modal hide" id="useModal">
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="useTitle">
     <div class="sh-top">
-      <b id="useTitle">🧾 도장 사용 기록</b>
-      <button type="button" class="x" id="useClose" aria-label="닫기">✕</button>
+      <b id="useTitle"><i class="fa-solid fa-clipboard-list"></i> 도장 사용 기록</b>
+      <button type="button" class="x" id="useClose" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
     </div>
     <div class="sh-body">
       <div class="qrbox" style="margin-top:0">
@@ -370,10 +372,10 @@
       </div>
 
       <div class="row tight">
-        <button type="button" class="btn ghost mini" id="useCopy">🔗 링크 복사</button>
+        <button type="button" class="btn ghost mini" id="useCopy"><i class="fa-solid fa-link"></i> 링크 복사</button>
         <button type="button" class="btn ghost mini" id="useOpen">↗︎ 미리보기</button>
         <span class="grow"></span>
-        <button type="button" class="btn ghost mini" id="useQrDl">⬇︎ QR PNG</button>
+        <button type="button" class="btn ghost mini" id="useQrDl"><i class="fa-solid fa-download"></i> QR PNG</button>
       </div>
 
       <div class="row" style="margin-top:14px">
@@ -386,17 +388,17 @@
         <div class="grow"><input type="text" id="useNote" maxlength="120" placeholder="메모 (선택)" aria-label="메모" /></div>
       </div>
       <div class="row tight">
-        <button type="button" class="btn solid" id="useAdd" style="flex:1">📝 이 사용 기록 남기기</button>
+        <button type="button" class="btn solid" id="useAdd" style="flex:1"><i class="fa-solid fa-pen-to-square"></i> 이 사용 기록 남기기</button>
       </div>
       <div class="note" id="useLoginNote" style="display:none">
         기록을 남기려면 <b>로그인</b>이 필요해요. 기록은 QR을 찍은 누구나 볼 수 있습니다.
       </div>
 
-      <h3 style="margin:16px 0 2px;font-size:12.5px;font-weight:900;color:#5d4a2c">사용 기록</h3>
+      <h3 style="margin:16px 0 2px;font-size:12.5px;font-weight:700;color:#334155">사용 기록</h3>
       <div id="useList"><div class="use-empty">불러오는 중…</div></div>
       <div class="note">이 기록은 도장 주인이 직접 남긴 참고 기록이며, 법적 인증 장치가 아닙니다.</div>
       <div class="row tight">
-        <button type="button" class="btn ghost mini" id="useClear" style="color:#b3401c;border-color:#ffc0ad">🗑 공개 기록 모두 지우기</button>
+        <button type="button" class="btn ghost mini" id="useClear" style="color:#be123c;border-color:#fecdd3"><i class="fa-solid fa-trash-can"></i> 공개 기록 모두 지우기</button>
       </div>
     </div>
   </div>
@@ -1029,13 +1031,13 @@
     var qrX = padx + sealImg.width + gap;
     var qrY = pady + (contentH - (qr.height + capGap + capH)) / 2;
     g.drawImage(qr, qrX, qrY);
-    g.fillStyle = '#5a4a35';
+    g.fillStyle = '#334155';
     g.textAlign = 'center';
     g.textBaseline = 'top';
     g.font = '700 26px "Noto Sans KR", sans-serif';
     g.fillText('찍으면 사용처가 보여요', qrX + qr.width / 2, qrY + qr.height + capGap);
     g.font = '700 22px "Noto Sans KR", sans-serif';
-    g.fillStyle = '#a6926f';
+    g.fillStyle = '#64748b';
     g.fillText('서식왕 · ' + sealTitle(), qrX + qr.width / 2, qrY + qr.height + capGap + 26);
     return cv;
   }
@@ -1102,7 +1104,7 @@
       var e = document.createElement('div');
       e.className = 'empty';
       e.style.gridColumn = '1 / -1';
-      e.innerHTML = '<b>💾</b>아직 담은 도장·싸인이 없어요.<br />만들고 <b style="display:inline">＋ 보관함</b>을 누르면 여기에 쌓여요.';
+      e.innerHTML = '<b><i class="fa-solid fa-box-archive"></i></b>아직 담은 도장·싸인이 없어요.<br />만들고 <b style="display:inline">＋ 보관함</b>을 누르면 여기에 쌓여요.';
       grid.appendChild(e);
       return;
     }
@@ -1134,7 +1136,7 @@
       var acts = document.createElement('div');
       acts.className = 'acts';
       var dl = document.createElement('button');
-      dl.type = 'button'; dl.className = 'btn gold'; dl.textContent = '⬇︎';
+      dl.type = 'button'; dl.className = 'btn gold'; dl.innerHTML = '<i class="fa-solid fa-download"></i>';
       dl.setAttribute('aria-label', 'PNG 저장');
       dl.addEventListener('click', function () {
         var a = document.createElement('a');
@@ -1147,14 +1149,14 @@
 
       if (it.kind === 'seal') {
         var rec = document.createElement('button');
-        rec.type = 'button'; rec.className = 'btn ghost'; rec.textContent = '🧾';
+        rec.type = 'button'; rec.className = 'btn ghost'; rec.innerHTML = '<i class="fa-solid fa-clipboard-list"></i>';
         rec.setAttribute('aria-label', '사용 기록 · QR');
         rec.addEventListener('click', function () { openUse(it); });
         acts.appendChild(rec);
       }
 
       var rm = document.createElement('button');
-      rm.type = 'button'; rm.className = 'btn ghost'; rm.textContent = '🗑';
+      rm.type = 'button'; rm.className = 'btn ghost'; rm.innerHTML = '<i class="fa-solid fa-trash-can"></i>';
       rm.setAttribute('aria-label', '삭제');
       rm.addEventListener('click', function () {
         removeItem(it.id);
