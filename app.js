@@ -1161,12 +1161,23 @@
   }
 
   // 이름 키워드로 부서·하위 분류 고르기 — build_dept.py 와 같은 규칙·같은 순서
+  // dept.excl(부서별 제외 낱말)도 같이 봅니다 — '전보'←'안전보건' 같은 우연한 일치를 막는 장치.
+  function deptExcluded(n, d) {
+    var list = (DEPT && DEPT.excl && DEPT.excl[d]) || [];
+    for (var i = 0; i < list.length; i++) {
+      var x = deptNorm(list[i]);
+      if (x && n.indexOf(x) !== -1) return true;
+    }
+    return false;
+  }
+
   function deptMatchName(name) {
     var rules = (DEPT && DEPT.rules) || [];
     var n = deptNorm(name), best = {};
     for (var i = 0; i < rules.length; i++) {
       var r = rules[i];
       if (best[r.d]) continue;                 // 부서 안에서는 첫 규칙이 이깁니다
+      if (deptExcluded(n, r.d)) continue;       // 제외 낱말이 있으면 이 부서는 건너뜀
       for (var j = 0; j < r.k.length; j++) {
         var k = deptNorm(r.k[j]);
         if (k && n.indexOf(k) !== -1) { best[r.d] = { s: r.s, len: k.length }; break; }

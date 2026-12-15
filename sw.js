@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v57'; // v57: 구독·결제 뼈대(3일 무료 체험 + 토스페이먼츠 테스트 카드 등록) — sw-sub.js 탑재 · v56 서식 요청 게시판 포함
+const CACHE = 'seosikwang-v58'; // v58: 부서별 분류 정정(산업안전·안전보건 → 「안전·보건」 신설, 인사부 키워드 좁힘) · v57 구독·결제 뼈대
 const SHELL = ['./', './index.html', './requests.html', './app.js', './requests.js', './rating.js', './guides.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './pkl-auth.js', './sw-sub.js', './forms.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
