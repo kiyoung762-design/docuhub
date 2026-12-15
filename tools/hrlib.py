@@ -509,10 +509,16 @@ def _dtable(doc, cols, rows=5, total=None, dv=None):
 
 
 def _dkv(doc, items):
+    """(라벨, 너비) — 두 번째 값은 xlsx 격자의 칸 너비라 docx 에서는 빈칸으로 둡니다.
+    값 미리 채우기는 (라벨, 너비, {"v": "값"}) 으로 넘깁니다."""
     rows = []
     def val(item):
         v = item[1] if len(item) > 1 else ""
-        return "" if isinstance(v, dict) else v
+        if isinstance(v, dict):
+            return "" if v.get("v") is None else v["v"]
+        if isinstance(v, (int, float)):
+            return ""
+        return v
     for i in range(0, len(items), 2):
         pair = items[i:i + 2]
         row = [pair[0][0], val(pair[0])]

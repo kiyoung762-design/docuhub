@@ -76480,5 +76480,232 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "civil"
+},
+{
+ "id": "cs-start-notice",
+ "name": "착공계",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "민간건설공사 표준도급계약서 제9조 — 착공신고 및 공정보고(건설기술자 지정서·공사예정공정표·산출내역서·인력·장비 투입계획서 첨부)",
+ "kw": [
+  "착공계",
+  "착공",
+  "착공신고",
+  "착공보고",
+  "공사착공",
+  "착수",
+  "공사시작",
+  "현장대리인",
+  "공정표",
+  "건설",
+  "도급"
+ ],
+ "note": "착공계. 계약 조건·실제 착공일·현장대리인·첨부서류·발주처 접수 확인까지 한 장.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/geonseol/cs-start-notice.docx",
+   "size": 41366,
+   "filename": "cs-start-notice.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-completion-notice",
+ "name": "준공계(납품완료계)",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "국가를 당사자로 하는 계약에 관한 법률 시행령 제55조 — 검사(준공검사), 제58조 — 대가의 지급",
+ "kw": [
+  "준공계",
+  "준공",
+  "완료계",
+  "납품완료",
+  "준공검사",
+  "완료보고",
+  "준공정산",
+  "잔금",
+  "하자보수보증금",
+  "건설",
+  "납품"
+ ],
+ "note": "준공계(납품완료계). 완료 보고·준공검사 신청·정산(변경·지체·하자보증금)·첨부서류.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/geonseol/cs-completion-notice.docx",
+   "size": 41834,
+   "filename": "cs-completion-notice.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "cs-site-manager",
+ "name": "현장대리인 신고서",
+ "cat": "회사·건설",
+ "agency": "서식왕 건설부",
+ "source": "서식왕 (직접 제작)",
+ "basis": "건설산업기본법 제40조 — 건설기술인 1명 이상 배치, 발주자 승낙 없이 이탈 금지, 교체 요청",
+ "kw": [
+  "현장대리인",
+  "현장대리인신고",
+  "현장기술인",
+  "건설기술인",
+  "기술인배치",
+  "배치확인",
+  "현장소장",
+  "교체",
+  "건설"
+ ],
+ "note": "현장대리인 신고서. 지정·변경 통지, 현장 관리조직, 배치확인·인수인계까지.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/geonseol/cs-site-manager.docx",
+   "size": 41981,
+   "filename": "cs-site-manager.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "건설부"
+},
+{
+ "id": "law-13695115",
+ "name": "위험저수지·댐 정비사업 착공계",
+ "cat": "건설·설비·안전",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「저수지·댐의 안전관리 및 재해예방에 관한 법률 시행규칙」 [별지 제4호서식]",
+ "kw": [
+  "착공계",
+  "착공",
+  "정비사업",
+  "저수지",
+  "댐",
+  "사업시행자",
+  "공정표"
+ ],
+ "note": "댐·저수지 정비사업 시행자가 시·도지사에게 내는 착공계. 일반 공사는 서식왕 「착공계」를 쓰세요.",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=13695115&lsiSeq=235337",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=107283129",
+   "size": 37516
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=107283127",
+   "size": 11776
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-13695115.xlsx",
+   "size": 6421,
+   "filename": "law-13695115.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-13695119",
+ "name": "위험저수지·댐 정비사업 준공계",
+ "cat": "건설·설비·안전",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「저수지·댐의 안전관리 및 재해예방에 관한 법률 시행규칙」 [별지 제6호서식]",
+ "kw": [
+  "준공계",
+  "준공",
+  "준공검사",
+  "정비사업",
+  "저수지",
+  "댐"
+ ],
+ "note": "댐·저수지 정비사업 준공검사 신청용 준공계. 일반 공사·납품은 서식왕 「준공계(납품완료계)」를 쓰세요.",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=13695119&lsiSeq=235337",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=107283141",
+   "size": 48786
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=107283139",
+   "size": 16384
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-13695119.xlsx",
+   "size": 9358,
+   "filename": "law-13695119.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-17897285",
+ "name": "현장배치확인표(건설기술인 현장 배치)",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설산업기본법 시행규칙」 [별지 제25호서식]",
+ "kw": [
+  "현장배치확인표",
+  "배치확인",
+  "건설기술인",
+  "현장대리인",
+  "현장기술인",
+  "기술인 배치"
+ ],
+ "note": "건설기술인을 배치하면 배치일부터 7일 이내에 발주자 확인을 받는 표(시행규칙 제31조). 착공계와 함께 내면 좋습니다.",
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17897285&lsiSeq=282375",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097349",
+   "size": 24156
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160097347",
+   "size": 11264
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17897285.xlsx",
+   "size": 5865,
+   "filename": "law-17897285.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
 }
 ];
