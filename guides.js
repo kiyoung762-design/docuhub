@@ -3734,11 +3734,33 @@
   function bundleOf(g) { return (window.SEO_BUNDLES || {})[g.id] || null; }
   function mb(n) { return (n / 1048576).toFixed(1) + 'MB'; }
 
+  /* 서식 한꺼번에 받기 — 번들이 있으면 큰 버튼(가이드 카드·시트), 없으면 목록용 작은 ZIP 버튼 */
   function bundleButton(g, big) {
     var b = bundleOf(g);
     if (!b) return '';
-    return '<a href="' + esc(b.file) + '" download class="inline-flex items-center gap-1.5 ' + (big ? 'w-full justify-center px-4 py-3' : 'px-3.5 py-2.5') + ' rounded-full bg-[#241c14] text-white ' + (big ? 'text-[13px]' : 'text-[12px]') + ' font-black active:scale-95 shadow-sm">' +
-      '<i class="fa-solid fa-box-archive text-[11px]"></i>서식 한 번에 받기 (한글+PDF)</a>';
+    var label = big
+      ? '서식 한꺼번에 받기 · 한글+PDF ' + b.files + '개 · ' + mb(b.bytes)
+      : '서식 한꺼번에 받기';
+    return '<a href="' + esc(b.file) + '" download data-sw-dl="zip" title="' + esc(g.title + ' 단계별 서식 ' + b.files + '개를 ZIP 하나로') + '" class="inline-flex items-center justify-center gap-1.5 ' + (big ? 'w-full px-4 py-3' : 'px-3.5 py-2.5') + ' rounded-full bg-[#241c14] text-white ' + (big ? 'text-[12.5px]' : 'text-[12px]') + ' font-black active:scale-95 shadow-sm">' +
+      '<i class="fa-solid fa-box-archive text-[11px]"></i>' + label + '</a>';
+  }
+
+  /* 목록(row) 안의 작은 ZIP 버튼 */
+  function zipChip(g) {
+    var b = bundleOf(g);
+    if (!b) return '';
+    return '<a href="' + esc(b.file) + '" download data-sw-dl="zip" title="' + esc(g.title + ' 서식 ' + b.files + '개를 ZIP으로') + '" class="shrink-0 self-center inline-flex flex-col items-center justify-center gap-0.5 w-[52px] py-2 rounded-xl bg-[#241c14] text-white active:scale-95">' +
+      '<i class="fa-solid fa-box-archive text-[13px]"></i><span class="text-[9.5px] font-black leading-none">ZIP</span><span class="text-[8.5px] font-bold leading-none text-white/70">' + b.files + '개</span></a>';
+  }
+
+  /* 서식이 없어 번들을 못 만든 가이드 — 왜 버튼이 없는지 알려 준다 */
+  function bundleNoneNote(g) {
+    if (bundleOf(g)) return '';
+    var n = 0;
+    (g.steps || []).forEach(function (s) { n += (s.forms || []).length; });
+    if (n) return '';
+    return '<p class="mt-3 rounded-xl bg-[#fbf7ee] border border-[#f0e3ca] px-2.5 py-1.5 text-[10.5px] text-[#8a7860] leading-snug">' +
+      '<i class="fa-solid fa-circle-info mr-1 text-[#c0ac8a]"></i>준비물에 적힌 서류는 아직 서식왕 색인에 없어요 — 기관 사이트에서 받아 주세요. 색인에 추가되면 여기서 한꺼번에 받을 수 있습니다.</p>';
   }
 
   function bundleBox(g) {
@@ -3748,7 +3770,7 @@
       return '<li class="flex items-start gap-1 text-[10.5px] text-[#5a4a35] leading-snug"><i class="fa-solid fa-file-lines text-[8.5px] text-[#d0a860] mt-1"></i><span class="min-w-0 break-all">' + esc(n.split('/').pop()) + '</span></li>';
     }).join('');
     return '<div class="mt-3 rounded-[20px] border-2 border-[#ffd37a] bg-[#fffdf6] p-3.5">' +
-      '<p class="text-[13px] font-black text-[#241c14] flex items-center gap-1.5"><i class="fa-solid fa-box-archive text-[#e59b00]"></i>서식 한 번에 받기</p>' +
+      '<p class="text-[13px] font-black text-[#241c14] flex items-center gap-1.5"><i class="fa-solid fa-box-archive text-[#e59b00]"></i>서식 한꺼번에 받기</p>' +
       '<p class="mt-1 text-[11px] text-[#7a6448] leading-snug">한글(HWP)·PDF <b class="text-[#241c14]">' + b.files + '개</b> · ' + mb(b.bytes) + ' · 출처 목록 동봉</p>' +
       '<div class="mt-2">' + bundleButton(g, true) + '</div>' +
       '<details class="mt-2"><summary class="text-[10.5px] font-extrabold text-[#8a5a00] cursor-pointer select-none">무엇이 들어 있나요?</summary><ul class="mt-1.5 space-y-0.5">' + list + '</ul></details>' +
@@ -3831,6 +3853,7 @@
           '</div>' +
         '</div>' +
         '<div class="mt-2.5 flex flex-wrap gap-1.5">' + facts + '</div>' +
+        (bundleOf(g) ? '<div class="mt-2.5">' + bundleButton(g, true) + '</div>' : '') +
         (compact ? '' : '<ol class="mt-3 space-y-1.5">' + steps + '</ol>' +
           '<p class="mt-2 text-[11px] text-[#8a7860] font-semibold">… 전체 ' + g.steps.length + '단계 · 준비물 ' + prepCount(g) + '개</p>') +
         '<div class="mt-3 flex flex-wrap gap-1.5">' +
@@ -3846,7 +3869,6 @@
             '<i class="fa-solid fa-calculator text-[11px]"></i>출원·등록료 계산기</button>' : '') +
         (g.calc === 'car' ? '<button type="button" data-guide-calc="' + g.id + '" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full bg-white border-2 border-[#ffd37a] text-[#7a4d00] text-[12px] font-extrabold active:scale-95">' +
             '<i class="fa-solid fa-calculator text-[11px]"></i>취득세 계산기</button>' : '') +
-          (bundleOf(g) ? bundleButton(g, false) : '') +
         '</div>' +
       '</div></div>';
   }
@@ -4206,6 +4228,7 @@
         '</div>' +
 
         bundleBox(g) +
+        bundleNoneNote(g) +
         visitBox(g) +
 
         '<div class="mt-4">' +
@@ -4320,14 +4343,17 @@
     if (!modal) return;
     lastFocus = document.activeElement;
     var rows = GUIDES.map(function (g) {
-      return '<button type="button" data-guide-open="' + g.id + '" class="w-full text-left flex items-start gap-2.5 rounded-2xl border-2 border-[#f2e3c8] hover:border-[#ffd37a] hover:bg-[#fffdf6] p-3 transition active:scale-[.99]">' +
+      return '<div class="flex items-stretch gap-1.5 rounded-2xl border-2 border-[#f2e3c8] hover:border-[#ffd37a] hover:bg-[#fffdf6] p-2.5 transition">' +
+        '<button type="button" data-guide-open="' + g.id + '" class="flex-1 min-w-0 text-left flex items-start gap-2.5 active:scale-[.99]">' +
         '<span class="shrink-0 w-9 h-9 rounded-xl bg-[#fff1cf] border border-[#ffd37a] flex items-center justify-center text-base">' + g.emoji + '</span>' +
         '<span class="min-w-0 flex-1"><span class="block text-[12.5px] font-black text-[#241c14]">' + esc(g.title) + '</span>' +
         '<span class="block text-[10.5px] text-[#8a7860] leading-snug mt-0.5">' + esc(g.tagline) + '</span>' +
         '<span class="mt-1 inline-flex flex-wrap gap-1">' + (g.facts || []).slice(0, 2).map(function (f) {
           return '<span class="rounded-full bg-[#fff7e2] border border-[#ffe0a8] px-2 py-0.5 text-[9.5px] font-extrabold text-[#7a4d00]">' + esc(f.k) + ' ' + esc(f.v) + '</span>';
         }).join('') + '</span></span>' +
-        '<i class="fa-solid fa-chevron-right text-[10px] text-[#c0ac8a] mt-2 shrink-0"></i></button>';
+        '<i class="fa-solid fa-chevron-right text-[10px] text-[#c0ac8a] mt-2 shrink-0"></i></button>' +
+        zipChip(g) +
+        '</div>';
     }).join('');
     var html = '<div class="bg-white w-full sm:max-w-xl rounded-t-[26px] sm:rounded-[26px] shadow-2xl border-2 border-[#ffe0a8] max-h-[90vh] flex flex-col overflow-hidden">' +
       '<div class="px-4 sm:px-5 py-3.5 border-b border-[#ffe9c7] flex items-center justify-between shrink-0 bg-[#fffdf8]">' +
@@ -4335,7 +4361,7 @@
         '<button type="button" data-guide-close="1" class="p-1.5 rounded-full text-[#a6926f] hover:text-[#5a4a35] hover:bg-[#fff3d9]" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>' +
       '</div>' +
       '<div class="p-4 sm:p-5 overflow-y-auto">' +
-        '<p class="text-[11.5px] text-[#6b5a45] leading-relaxed">법인 등기·세금·4대보험부터 연말정산·실손보험 청구·주택청약·운전면허 갱신·알뜰폰 번호이동·전기차 보조금·공사 착공부터 준공·납품까지·소상공인 정책자금까지 — <strong class="text-[#241c14]">준비물 → 순서 → 비용</strong>을 한 장에 정리했습니다. 단계마다 필요한 서식은 서식왕 색인으로 바로 연결됩니다.</p>' +
+        '<p class="text-[11.5px] text-[#6b5a45] leading-relaxed">법인 등기·세금·4대보험부터 연말정산·실손보험 청구·주택청약·운전면허 갱신·알뜰폰 번호이동·전기차 보조금·공사 착공부터 준공·납품까지·소상공인 정책자금까지 — <strong class="text-[#241c14]">준비물 → 순서 → 비용</strong>을 한 장에 정리했습니다. 단계마다 필요한 서식은 서식왕 색인으로 바로 연결됩니다. <strong class="text-[#241c14]">오른쪽 ZIP 버튼</strong>을 누르면 그 가이드의 서식을 한글·PDF로 한꺼번에 받습니다.</p>' +
         '<div class="mt-3 space-y-2">' + rows + '</div>' +
         '<p class="mt-3 text-[10px] text-[#a6926f] leading-snug">2026-12-14 법령 원문과 기관 공식 안내(인터넷등기소·국세청·대법원·특허로·우정사업본부·4대보험 정보연계센터·실손24·청약홈·도로교통공단·무공해차 통합누리집·소상공인시장진흥공단)를 기준으로 만들었습니다. 참고용이며 제출 전 최신 안내를 확인하세요.</p>' +
       '</div></div>';
