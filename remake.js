@@ -442,27 +442,26 @@
   }
 
   function tNotice(f, no, vv) {
-    var body = vv === 1
-      ? tbl(row('수　신', '', { w: '88px' }) + row('발　신', deptOf(f)) + row('제　목', f.name) + row('발송일', today())) +
-      p('1. 귀사의 무궁한 발전을 기원합니다.') +
+    var info1 = tbl(row('수　신', '', { w: '88px' }) + row('발　신', deptOf(f)) + row('제　목', f.name) + row('발송일', today()));
+    var info2 = tbl(row('수　신', '', { w: '76px' }) + row('경　유', '') + row('제　목', f.name) + row('발송일', today()));
+    var para = p('1. 귀사의 무궁한 발전을 기원합니다.') +
       p('2. 아래와 같은 사항을 안내드리니 업무에 참고하시기 바랍니다.') +
       tbl('<tr><td class="tall2">&nbsp;</td></tr>') +
-      p('3. 기타 문의 사항은 담당자에게 연락해 주시기 바랍니다.') +
-      tbl(row('담 당 자', '', { w: '88px' }) + row('연 락 처', '') + row('붙　　임', ''))
-      : tbl(row('수　신', '', { w: '76px' }) + row('경　유', '') + row('제　목', f.name) + row('발송일', today())) +
-      tbl('<tr><td class="tall2">&nbsp;</td></tr>') +
-      tbl(row('담 당 자', '', { w: '76px' }) + row('연 락 처', '') + row('붙　　임', ''));
+      p('3. 기타 문의 사항은 담당자에게 연락해 주시기 바랍니다.');
+    var contacts = tbl(row('담 당 자', '', { w: vv === 1 ? '88px' : '76px' }) + row('연 락 처', '') + row('붙　　임', ''));
     if (vv === 2) {
-      return sec(vv, 1, '문서 정보') + tbl(row('수　신', '', { w: '76px' }) + row('경　유', '') + row('제　목', f.name) + row('발송일', today())) +
-        sec(vv, 2, '안내 내용') +
-        p('1. 귀사의 무궁한 발전을 기원합니다.') +
-        p('2. 아래와 같은 사항을 안내드리니 업무에 참고하시기 바랍니다.') +
-        tbl('<tr><td class="tall2">&nbsp;</td></tr>') +
-        sec(vv, 3, '문의') + tbl(row('담 당 자', '', { w: '76px' }) + row('연 락 처', '') + row('붙　　임', '')) +
-        p('기타 문의 사항은 위 담당자에게 연락해 주시기 바랍니다.') +
+      return sec(vv, 1, '문서 정보') + info2 +
+        sec(vv, 2, '안내 내용') + para +
+        sec(vv, 3, '문의') + contacts +
         noteBox(vv, f);
     }
-    return body + noteBox(vv, f);
+    if (vv === 3) {
+      var big = tbl('<tr><th style="width:76px">내　용</th><td class="tall2">&nbsp;</td></tr>');
+      return info2 + p('1. 귀사의 무궁한 발전을 기원합니다.') +
+        p('2. 아래와 같은 사항을 안내드립니다.') + big +
+        contacts + noteBox(vv, f);
+    }
+    return info1 + para + contacts + noteBox(vv, f);
   }
 
   function tDefault(f, no, vv) {
