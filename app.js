@@ -12,36 +12,36 @@
   // 카테고리별 색 (칩·배지·카드 테두리에 함께 사용)
   // 분류는 글자로 구분하고, 색은 한 가지(포인트)만 쓴다 — 서식 전문 서비스처럼 정갈하게
   var THEME = {
-    '전체':            { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '부동산·임대차':    { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '세무·사업자':      { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '법인·등기':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '인사·노무':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '4대보험':          { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '근로복지·산재':    { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '복지·사회서비스':  { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '보건·의료':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '병원·진료':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '보험금 청구':      { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '교육·학교':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '환경·에너지':      { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '농림·수산·식품':   { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '교통·자동차·물류': { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '관세·무역':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '특허·지식재산':    { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '문화·관광·체육':   { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '건설·설비·안전':   { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '계약·하도급':      { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '조달·국가계약':    { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '법원·채권':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '민원·증명':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '금융·은행':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '회사·영업':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '회사·기획비서':    { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '회사·경리':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '회사·서비스':      { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '민간·회사':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
-    '자유 양식':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1d4ed8' },
+    '전체':            { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '부동산·임대차':    { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '세무·사업자':      { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '법인·등기':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '인사·노무':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '4대보험':          { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '근로복지·산재':    { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '복지·사회서비스':  { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '보건·의료':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '병원·진료':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '보험금 청구':      { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '교육·학교':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '환경·에너지':      { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '농림·수산·식품':   { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '교통·자동차·물류': { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '관세·무역':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '특허·지식재산':    { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '문화·관광·체육':   { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '건설·설비·안전':   { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '계약·하도급':      { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '조달·국가계약':    { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '법원·채권':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '민원·증명':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '금융·은행':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '회사·영업':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '회사·기획비서':    { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '회사·경리':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '회사·서비스':      { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '민간·회사':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '자유 양식':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
     '프리미엄·연말 필수': { fg: '#92400e', bg: '#fffbeb', bd: '#fcd34d', solid: '#b45309' }
   };
   function theme(cat) { return THEME[cat] || THEME['전체']; }
@@ -442,16 +442,16 @@
       { label: '지급명령', q: '지급명령', color: '#e11d48' },
       { label: '표준근로계약서', q: '근로계약서', color: '#4f46e5' },
       { label: '사업자등록', q: '사업자등록', color: '#059669' },
-      { label: '정관', q: '정관', color: '#2563eb' },
+      { label: '정관', q: '정관', color: '#243043' },
       { label: '부가가치세', q: '부가가치세', color: '#047857' },
-      { label: '4대보험', q: '4대보험', color: '#2563eb' },
+      { label: '4대보험', q: '4대보험', color: '#243043' },
       { label: '대지급금', q: '대지급금', color: '#b45309' },
       { label: '하도급', q: '하도급', color: '#4f46e5' },
       { label: '장애인 등록', q: '장애인 등록', color: '#a855f7' },
       { label: '예방접종증명', q: '예방접종', color: '#ec4899' },
       { label: '검정고시', q: '검정고시', color: '#0ea5e9' },
       { label: '상표출원', q: '상표등록출원', color: '#6366f1' },
-      { label: '견적서', q: '견적서', color: '#1d4ed8' }
+      { label: '견적서', q: '견적서', color: '#1e293b' }
     ];
     $('quick-chips').innerHTML = chips.map(function (c) {
       return '<button type="button" data-q="' + escapeHtml(c.q) + '" class="chip shrink-0 whitespace-nowrap px-3 py-1.5 rounded-full text-[11.5px] sm:text-xs font-semibold">' +
@@ -471,7 +471,7 @@
       var t = theme(c);
       var active = state.cat === c;
       var style = active
-        ? 'background:#1d4ed8;color:#ffffff;border-color:#1d4ed8'
+        ? 'background:#1e293b;color:#ffffff;border-color:#1e293b'
         : 'background:#ffffff;color:#334155;border-color:#d1d5db';
       return '<button type="button" role="tab" aria-selected="' + active + '" data-cat="' + escapeHtml(c) + '" ' +
         'class="shrink-0 px-3 sm:px-3.5 py-2 rounded-full text-[11.5px] sm:text-[12.5px] font-semibold border transition active:scale-95" ' +
@@ -502,7 +502,7 @@
     pdf: { cls: 'btn-coral', icon: 'fa-file-pdf', label: 'PDF 바로 보기' },
     hwp: { cls: '', icon: 'fa-file-lines', label: 'HWP 편집', bg: '#059669' },
     xlsx: { cls: '', icon: 'fa-file-excel', label: '엑셀', bg: '#f59e0b', fg: '#422006' },
-    docx: { cls: '', icon: 'fa-file-word', label: 'DOCX', bg: '#2563eb' }
+    docx: { cls: '', icon: 'fa-file-word', label: 'DOCX', bg: '#243043' }
   };
 
   function fileBtn(fmt, form) {
@@ -1278,7 +1278,7 @@
     if (!DEPT || !deptList().length) return '';
     var on = !!state.dept;
     var style = on
-      ? 'background:#1d4ed8;color:#fff;border-color:#1d4ed8'
+      ? 'background:#1e293b;color:#fff;border-color:#1e293b'
       : 'background:#ffffff;color:#334155;border-color:#d1d5db';
     return '<button type="button" role="tab" aria-selected="' + on + '" data-dept-tab="1" ' +
       'class="shrink-0 px-3 sm:px-3.5 py-2 rounded text-[11.5px] sm:text-[12.5px] font-bold border transition active:scale-95" ' +
@@ -1290,7 +1290,7 @@
       var n = deptCount(d.key), on = d.key === state.dept;
       return '<button type="button" role="tab" aria-selected="' + on + '" data-dept-key="' + escapeHtml(d.key) + '" ' +
         'class="shrink-0 inline-flex items-center gap-1 px-3 sm:px-3.5 py-2 rounded text-[11.5px] sm:text-[12.5px] font-bold border transition active:scale-95" ' +
-        'style="' + (on ? 'background:#1d4ed8;color:#fff;border-color:#1d4ed8'
+        'style="' + (on ? 'background:#1e293b;color:#fff;border-color:#1e293b'
                       : 'background:#fff;color:#334155;border-color:#d1d5db') + '">' +
         '<span aria-hidden="true">' + swIcon(d.icon) + '</span>' + escapeHtml(d.name) +
         ' <span style="opacity:.72;font-weight:700">' + n + '</span></button>';
@@ -1699,13 +1699,13 @@
       var cls = 'px-2.5 py-1.5 rounded-md text-[11px] font-bold border ';
       tab = '<div class="flex items-center gap-1 mr-auto">' +
         '<button type="button" data-pvmode="blank" class="' + cls +
-          (onEx ? 'bg-white border-[#e5e7eb] text-[#92400e]' : 'bg-[#1d4ed8] border-[#1d4ed8] text-white') + '">빈 서식</button>' +
+          (onEx ? 'bg-white border-[#e5e7eb] text-[#92400e]' : 'bg-[#1e293b] border-[#1e293b] text-white') + '">빈 서식</button>' +
         '<button type="button" data-pvmode="ex" class="' + cls +
-          (onEx ? 'bg-[#1d4ed8] border-[#1d4ed8] text-white' : 'bg-white border-[#e5e7eb] text-[#92400e]') +
+          (onEx ? 'bg-[#1e293b] border-[#1e293b] text-white' : 'bg-white border-[#e5e7eb] text-[#92400e]') +
           '"><i class="fa-solid fa-pen-to-square text-[10px] mr-1"></i>작성 예시</button></div>';
     }
     box.innerHTML = (tab || '<span class="text-[10.5px] font-bold text-[#64748b] mr-auto">내려받기도 여기서</span>') +
-      (ex ? '<a href="' + escapeHtml(ex) + '" download class="inline-flex items-center gap-1.5 px-3 py-2 rounded-md bg-white border border-[#e5e7eb] text-[11.5px] font-semibold text-[#1d4ed8]">' +
+      (ex ? '<a href="' + escapeHtml(ex) + '" download class="inline-flex items-center gap-1.5 px-3 py-2 rounded-md bg-white border border-[#e5e7eb] text-[11.5px] font-semibold text-[#1e293b]">' +
         '<i class="fa-solid fa-file-arrow-down text-[10px]"></i>예시 PDF</a>' : '') +
       fmts.map(function (x) { return fileBtn(x, f); }).join('') + extra;
     var tb = box.querySelectorAll('[data-pvmode]');
@@ -1725,7 +1725,7 @@
     s.innerHTML =
       '<iframe src="' + escapeHtml(url) + '" title="' + escapeHtml(f.name) + ' 작성 예시 PDF"' +
       ' style="width:100%;height:100%;border:0;background:#fff;display:block"></iframe>' +
-      '<div class="absolute left-0 right-0 bottom-0 px-3 py-2 bg-[#1d4ed8]/95 text-white text-[10.5px] leading-snug flex items-center justify-between gap-2">' +
+      '<div class="absolute left-0 right-0 bottom-0 px-3 py-2 bg-[#1e293b]/95 text-white text-[10.5px] leading-snug flex items-center justify-between gap-2">' +
         '<span><i class="fa-solid fa-pen-to-square mr-1"></i>예시 값(홍길동·(주)서식상회 등)으로 채운 <b>작성 예시</b>입니다. 실제 제출용이 아닙니다.</span>' +
         '<a href="' + escapeHtml(url) + '" target="_blank" rel="noopener" class="shrink-0 underline font-bold">새 창에서 열기</a>' +
       '</div>';

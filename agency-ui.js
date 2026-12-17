@@ -155,7 +155,7 @@
       var on = g.key === state.group;
       return '<button type="button" role="tab" aria-selected="' + on + '" data-agency-key="' + esc(g.key) + '" ' +
         'class="shrink-0 inline-flex items-center gap-1 px-3 py-2 rounded text-[11.5px] sm:text-[12.5px] font-bold border transition active:scale-95" ' +
-        'style="' + (on ? 'background:#1d4ed8;color:#fff;border-color:#1d4ed8'
+        'style="' + (on ? 'background:#1e293b;color:#fff;border-color:#1e293b'
           : 'background:#fff;color:#334155;border-color:#d1d5db') + '">' +
         '<span aria-hidden="true">' + (window.SW_ICON ? SW_ICON(g.icon) : '') + '</span>' + esc(g.name) +
         ' <span style="opacity:.72;font-weight:700">' + countOf(g.key) + '</span></button>';
@@ -220,7 +220,7 @@
       var on = b.getAttribute('data-view') === view;
       b.setAttribute('aria-selected', on ? 'true' : 'false');
       b.style.cssText = on
-        ? 'background:#1d4ed8;color:#ffffff;border-color:#1d4ed8'
+        ? 'background:#1e293b;color:#ffffff;border-color:#1e293b'
         : 'background:#fff;color:#334155;border-color:#d1d5db';
     });
   }
