@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v91'; // v91: 혼자하기 가이드 35개 단계별 📋 필요서류 + 🌐 인터넷 즉시발급/🏛️ 방문 발급 필수 배지 · v90 서식 1,448종 추가(총 10,237종)
+const CACHE = 'seosikwang-v92'; // v92: 헤더 '전체 N종' 칩 · v91 혼자하기 가이드 단계별 📋 필요서류/발급경로 · v90 총 10,237종
 const SHELL = ['./', './index.html', './requests.html', './app.js', './requests.js', './rating.js', './guides.js', './instant.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './company.js', './vendor/jszip.min.js', './pkl-auth.js', './sw-sub.js', './forms.js', './examples.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {

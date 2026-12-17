@@ -1518,6 +1518,7 @@
     var premium = FORMS.filter(function (f) { return f.type === 'premium'; }).length;
     var civil = FORMS.filter(function (f) { return f.type === 'civil' || f.type === 'pptx'; }).length;
     $('stat-count').textContent = official;
+    if ($('stat-total')) $('stat-total').textContent = FORMS.length.toLocaleString('ko-KR');
     if (free) {
       $('stat-free').textContent = free;
       $('stat-free-wrap').classList.remove('hidden');
