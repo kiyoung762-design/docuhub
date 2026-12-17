@@ -202245,766 +202245,6 @@
   "xlsxOk": true
  },
  {
-  "id": "pptx-proposal-general",
-  "name": "사업 제안서",
-  "cat": "제안서·지명원",
-  "subcat": "제안서",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "사업 제안서",
-   "사업",
-   "제안서",
-   "사업제안",
-   "제안",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-proposal-general.pptx",
-    "size": 51108,
-    "filename": "사업 제안서.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-proposal-construction",
-  "name": "공사·시공 제안서",
-  "cat": "제안서·지명원",
-  "subcat": "제안서",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "공사·시공 제안서",
-   "공사·시공",
-   "제안서",
-   "사업제안",
-   "제안",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-proposal-construction.pptx",
-    "size": 51068,
-    "filename": "공사·시공 제안서.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-proposal-hvac",
-  "name": "설비·에어컨 납품 제안서",
-  "cat": "제안서·지명원",
-  "subcat": "제안서",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "설비·에어컨 납품 제안서",
-   "설비·에어컨 납품",
-   "제안서",
-   "사업제안",
-   "제안",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-proposal-hvac.pptx",
-    "size": 51016,
-    "filename": "설비·에어컨 납품 제안서.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-proposal-maintenance",
-  "name": "유지보수·AS 제안서",
-  "cat": "제안서·지명원",
-  "subcat": "제안서",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "유지보수·AS 제안서",
-   "유지보수·AS",
-   "제안서",
-   "사업제안",
-   "제안",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-proposal-maintenance.pptx",
-    "size": 50744,
-    "filename": "유지보수·AS 제안서.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-proposal-marketing",
-  "name": "마케팅·홍보 제안서",
-  "cat": "제안서·지명원",
-  "subcat": "제안서",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "마케팅·홍보 제안서",
-   "마케팅·홍보",
-   "제안서",
-   "사업제안",
-   "제안",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-proposal-marketing.pptx",
-    "size": 50687,
-    "filename": "마케팅·홍보 제안서.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-proposal-it",
-  "name": "IT·솔루션 제안서",
-  "cat": "제안서·지명원",
-  "subcat": "제안서",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "IT·솔루션 제안서",
-   "IT·솔루션",
-   "제안서",
-   "사업제안",
-   "제안",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-proposal-it.pptx",
-    "size": 50784,
-    "filename": "IT·솔루션 제안서.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-proposal-partnership",
-  "name": "제휴·협력 제안서",
-  "cat": "제안서·지명원",
-  "subcat": "제안서",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "제휴·협력 제안서",
-   "제휴·협력",
-   "제안서",
-   "사업제안",
-   "제안",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-proposal-partnership.pptx",
-    "size": 50478,
-    "filename": "제휴·협력 제안서.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-proposal-retail",
-  "name": "제품 입점 제안서",
-  "cat": "제안서·지명원",
-  "subcat": "제안서",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "제품 입점 제안서",
-   "제품 입점",
-   "제안서",
-   "사업제안",
-   "제안",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-proposal-retail.pptx",
-    "size": 50448,
-    "filename": "제품 입점 제안서.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-proposal-event",
-  "name": "행사·이벤트 제안서",
-  "cat": "제안서·지명원",
-  "subcat": "제안서",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "행사·이벤트 제안서",
-   "행사·이벤트",
-   "제안서",
-   "사업제안",
-   "제안",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-proposal-event.pptx",
-    "size": 50717,
-    "filename": "행사·이벤트 제안서.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-proposal-training",
-  "name": "교육·컨설팅 제안서",
-  "cat": "제안서·지명원",
-  "subcat": "제안서",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "교육·컨설팅 제안서",
-   "교육·컨설팅",
-   "제안서",
-   "사업제안",
-   "제안",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-proposal-training.pptx",
-    "size": 50518,
-    "filename": "교육·컨설팅 제안서.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-profile-construction",
-  "name": "종합 건설·설비 지명원",
-  "cat": "제안서·지명원",
-  "subcat": "지명원",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "종합 건설·설비 지명원",
-   "종합 건설·설비",
-   "지명원",
-   "회사소개서",
-   "회사소개",
-   "프로필",
-   "company profile",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-profile-construction.pptx",
-    "size": 49371,
-    "filename": "종합 건설·설비 지명원.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-profile-electric",
-  "name": "전기·통신·소방 공사업 지명원",
-  "cat": "제안서·지명원",
-  "subcat": "지명원",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "전기·통신·소방 공사업 지명원",
-   "전기·통신·소방 공사업",
-   "지명원",
-   "회사소개서",
-   "회사소개",
-   "프로필",
-   "company profile",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-profile-electric.pptx",
-    "size": 49192,
-    "filename": "전기·통신·소방 공사업 지명원.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-profile-hvac",
-  "name": "냉동·공조 설비 지명원",
-  "cat": "제안서·지명원",
-  "subcat": "지명원",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "냉동·공조 설비 지명원",
-   "냉동·공조 설비",
-   "지명원",
-   "회사소개서",
-   "회사소개",
-   "프로필",
-   "company profile",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-profile-hvac.pptx",
-    "size": 49179,
-    "filename": "냉동·공조 설비 지명원.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-profile-manufacture",
-  "name": "제조·납품업 지명원",
-  "cat": "제안서·지명원",
-  "subcat": "지명원",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "제조·납품업 지명원",
-   "제조·납품업",
-   "지명원",
-   "회사소개서",
-   "회사소개",
-   "프로필",
-   "company profile",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-profile-manufacture.pptx",
-    "size": 48999,
-    "filename": "제조·납품업 지명원.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-profile-software",
-  "name": "IT·소프트웨어 지명원",
-  "cat": "제안서·지명원",
-  "subcat": "지명원",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "IT·소프트웨어 지명원",
-   "IT·소프트웨어",
-   "지명원",
-   "회사소개서",
-   "회사소개",
-   "프로필",
-   "company profile",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-profile-software.pptx",
-    "size": 49120,
-    "filename": "IT·소프트웨어 지명원.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-profile-engineering",
-  "name": "엔지니어링·용역 지명원",
-  "cat": "제안서·지명원",
-  "subcat": "지명원",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "엔지니어링·용역 지명원",
-   "엔지니어링·용역",
-   "지명원",
-   "회사소개서",
-   "회사소개",
-   "프로필",
-   "company profile",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-profile-engineering.pptx",
-    "size": 49055,
-    "filename": "엔지니어링·용역 지명원.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-profile-interior",
-  "name": "인테리어·리모델링 지명원",
-  "cat": "제안서·지명원",
-  "subcat": "지명원",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "인테리어·리모델링 지명원",
-   "인테리어·리모델링",
-   "지명원",
-   "회사소개서",
-   "회사소개",
-   "프로필",
-   "company profile",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-profile-interior.pptx",
-    "size": 49101,
-    "filename": "인테리어·리모델링 지명원.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-profile-solar",
-  "name": "태양광·신재생에너지 지명원",
-  "cat": "제안서·지명원",
-  "subcat": "지명원",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "태양광·신재생에너지 지명원",
-   "태양광·신재생에너지",
-   "지명원",
-   "회사소개서",
-   "회사소개",
-   "프로필",
-   "company profile",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-profile-solar.pptx",
-    "size": 49021,
-    "filename": "태양광·신재생에너지 지명원.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-profile-facility",
-  "name": "시설관리·유지보수 지명원",
-  "cat": "제안서·지명원",
-  "subcat": "지명원",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "시설관리·유지보수 지명원",
-   "시설관리·유지보수",
-   "지명원",
-   "회사소개서",
-   "회사소개",
-   "프로필",
-   "company profile",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-profile-facility.pptx",
-    "size": 49006,
-    "filename": "시설관리·유지보수 지명원.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
-  "id": "pptx-profile-trade",
-  "name": "수입·유통·무역 지명원",
-  "cat": "제안서·지명원",
-  "subcat": "지명원",
-  "agency": "서식왕 자체 양식",
-  "source": "서식왕 (직접 제작 · PowerPoint)",
-  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
-  "kw": [
-   "PPT",
-   "PPTX",
-   "파워포인트",
-   "피피티",
-   "프레젠테이션",
-   "슬라이드",
-   "발표자료",
-   "수입·유통·무역 지명원",
-   "수입·유통·무역",
-   "지명원",
-   "회사소개서",
-   "회사소개",
-   "프로필",
-   "company profile",
-   "수주",
-   "입찰"
-  ],
-  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
-  "formats": [
-   {
-    "type": "pptx",
-    "url": "forms/pptx/pptx-profile-trade.pptx",
-    "size": 49008,
-    "filename": "수입·유통·무역 지명원.pptx",
-    "label": "파워포인트(PPTX)"
-   }
-  ],
-  "type": "pptx",
-  "xlsxTier": null
- },
- {
   "id": "law-18257837",
   "name": "건설현장 소방안전관리자 선임신고서",
   "cat": "건설·설비·안전",
@@ -232238,5 +231478,765 @@
   "type": "law",
   "xlsxTier": "clean",
   "xlsxOk": true
+ },
+ {
+  "id": "pptx-proposal-general",
+  "name": "사업 제안서",
+  "cat": "제안서·지명원",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "사업 제안서",
+   "사업",
+   "제안서",
+   "사업제안",
+   "제안",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-proposal-general.pptx",
+    "size": 51107,
+    "filename": "사업 제안서.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-proposal-construction",
+  "name": "공사·시공 제안서",
+  "cat": "제안서·지명원",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "공사·시공 제안서",
+   "공사·시공",
+   "제안서",
+   "사업제안",
+   "제안",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-proposal-construction.pptx",
+    "size": 51067,
+    "filename": "공사·시공 제안서.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-proposal-hvac",
+  "name": "설비·에어컨 납품 제안서",
+  "cat": "제안서·지명원",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "설비·에어컨 납품 제안서",
+   "설비·에어컨 납품",
+   "제안서",
+   "사업제안",
+   "제안",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-proposal-hvac.pptx",
+    "size": 51015,
+    "filename": "설비·에어컨 납품 제안서.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-proposal-maintenance",
+  "name": "유지보수·AS 제안서",
+  "cat": "제안서·지명원",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "유지보수·AS 제안서",
+   "유지보수·AS",
+   "제안서",
+   "사업제안",
+   "제안",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-proposal-maintenance.pptx",
+    "size": 50750,
+    "filename": "유지보수·AS 제안서.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-proposal-marketing",
+  "name": "마케팅·홍보 제안서",
+  "cat": "제안서·지명원",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "마케팅·홍보 제안서",
+   "마케팅·홍보",
+   "제안서",
+   "사업제안",
+   "제안",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-proposal-marketing.pptx",
+    "size": 50695,
+    "filename": "마케팅·홍보 제안서.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-proposal-it",
+  "name": "IT·솔루션 제안서",
+  "cat": "제안서·지명원",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "IT·솔루션 제안서",
+   "IT·솔루션",
+   "제안서",
+   "사업제안",
+   "제안",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-proposal-it.pptx",
+    "size": 50790,
+    "filename": "IT·솔루션 제안서.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-proposal-partnership",
+  "name": "제휴·협력 제안서",
+  "cat": "제안서·지명원",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "제휴·협력 제안서",
+   "제휴·협력",
+   "제안서",
+   "사업제안",
+   "제안",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-proposal-partnership.pptx",
+    "size": 50478,
+    "filename": "제휴·협력 제안서.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-proposal-retail",
+  "name": "제품 입점 제안서",
+  "cat": "제안서·지명원",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "제품 입점 제안서",
+   "제품 입점",
+   "제안서",
+   "사업제안",
+   "제안",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-proposal-retail.pptx",
+    "size": 50454,
+    "filename": "제품 입점 제안서.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-proposal-event",
+  "name": "행사·이벤트 제안서",
+  "cat": "제안서·지명원",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "행사·이벤트 제안서",
+   "행사·이벤트",
+   "제안서",
+   "사업제안",
+   "제안",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-proposal-event.pptx",
+    "size": 50723,
+    "filename": "행사·이벤트 제안서.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-proposal-training",
+  "name": "교육·컨설팅 제안서",
+  "cat": "제안서·지명원",
+  "subcat": "제안서",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "교육·컨설팅 제안서",
+   "교육·컨설팅",
+   "제안서",
+   "사업제안",
+   "제안",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·목차·배경·솔루션·공정·일정·기대효과·견적·연락 순서의 9장. ○○만 회사 정보로 바꿔 쓰세요.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-proposal-training.pptx",
+    "size": 50516,
+    "filename": "교육·컨설팅 제안서.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-profile-construction",
+  "name": "종합 건설·설비 지명원",
+  "cat": "제안서·지명원",
+  "subcat": "지명원",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "종합 건설·설비 지명원",
+   "종합 건설·설비",
+   "지명원",
+   "회사소개서",
+   "회사소개",
+   "프로필",
+   "company profile",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-profile-construction.pptx",
+    "size": 49371,
+    "filename": "종합 건설·설비 지명원.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-profile-electric",
+  "name": "전기·통신·소방 공사업 지명원",
+  "cat": "제안서·지명원",
+  "subcat": "지명원",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "전기·통신·소방 공사업 지명원",
+   "전기·통신·소방 공사업",
+   "지명원",
+   "회사소개서",
+   "회사소개",
+   "프로필",
+   "company profile",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-profile-electric.pptx",
+    "size": 49192,
+    "filename": "전기·통신·소방 공사업 지명원.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-profile-hvac",
+  "name": "냉동·공조 설비 지명원",
+  "cat": "제안서·지명원",
+  "subcat": "지명원",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "냉동·공조 설비 지명원",
+   "냉동·공조 설비",
+   "지명원",
+   "회사소개서",
+   "회사소개",
+   "프로필",
+   "company profile",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-profile-hvac.pptx",
+    "size": 49179,
+    "filename": "냉동·공조 설비 지명원.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-profile-manufacture",
+  "name": "제조·납품업 지명원",
+  "cat": "제안서·지명원",
+  "subcat": "지명원",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "제조·납품업 지명원",
+   "제조·납품업",
+   "지명원",
+   "회사소개서",
+   "회사소개",
+   "프로필",
+   "company profile",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-profile-manufacture.pptx",
+    "size": 48999,
+    "filename": "제조·납품업 지명원.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-profile-software",
+  "name": "IT·소프트웨어 지명원",
+  "cat": "제안서·지명원",
+  "subcat": "지명원",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "IT·소프트웨어 지명원",
+   "IT·소프트웨어",
+   "지명원",
+   "회사소개서",
+   "회사소개",
+   "프로필",
+   "company profile",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-profile-software.pptx",
+    "size": 49120,
+    "filename": "IT·소프트웨어 지명원.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-profile-engineering",
+  "name": "엔지니어링·용역 지명원",
+  "cat": "제안서·지명원",
+  "subcat": "지명원",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "엔지니어링·용역 지명원",
+   "엔지니어링·용역",
+   "지명원",
+   "회사소개서",
+   "회사소개",
+   "프로필",
+   "company profile",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-profile-engineering.pptx",
+    "size": 49055,
+    "filename": "엔지니어링·용역 지명원.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-profile-interior",
+  "name": "인테리어·리모델링 지명원",
+  "cat": "제안서·지명원",
+  "subcat": "지명원",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "인테리어·리모델링 지명원",
+   "인테리어·리모델링",
+   "지명원",
+   "회사소개서",
+   "회사소개",
+   "프로필",
+   "company profile",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-profile-interior.pptx",
+    "size": 49101,
+    "filename": "인테리어·리모델링 지명원.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-profile-solar",
+  "name": "태양광·신재생에너지 지명원",
+  "cat": "제안서·지명원",
+  "subcat": "지명원",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "태양광·신재생에너지 지명원",
+   "태양광·신재생에너지",
+   "지명원",
+   "회사소개서",
+   "회사소개",
+   "프로필",
+   "company profile",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-profile-solar.pptx",
+    "size": 49021,
+    "filename": "태양광·신재생에너지 지명원.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-profile-facility",
+  "name": "시설관리·유지보수 지명원",
+  "cat": "제안서·지명원",
+  "subcat": "지명원",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "시설관리·유지보수 지명원",
+   "시설관리·유지보수",
+   "지명원",
+   "회사소개서",
+   "회사소개",
+   "프로필",
+   "company profile",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-profile-facility.pptx",
+    "size": 49006,
+    "filename": "시설관리·유지보수 지명원.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
+ },
+ {
+  "id": "pptx-profile-trade",
+  "name": "수입·유통·무역 지명원",
+  "cat": "제안서·지명원",
+  "subcat": "지명원",
+  "agency": "서식왕 자체 양식",
+  "source": "서식왕 (직접 제작 · PowerPoint)",
+  "basis": "법정 서식 아님 · 서식왕 제작 PPTX 양식",
+  "kw": [
+   "PPT",
+   "PPTX",
+   "파워포인트",
+   "피피티",
+   "프레젠테이션",
+   "슬라이드",
+   "발표자료",
+   "수입·유통·무역 지명원",
+   "수입·유통·무역",
+   "지명원",
+   "회사소개서",
+   "회사소개",
+   "프로필",
+   "company profile",
+   "수주",
+   "입찰"
+  ],
+  "note": "표지·개요·연혁·조직도·면허·실적·장비·오시는 길 순서의 9장. 회사 정보만 채우면 바로 제출할 수 있습니다.",
+  "formats": [
+   {
+    "type": "pptx",
+    "url": "forms/pptx/pptx-profile-trade.pptx",
+    "size": 49008,
+    "filename": "수입·유통·무역 지명원.pptx",
+    "label": "파워포인트(PPTX)"
+   }
+  ],
+  "type": "pptx",
+  "xlsxTier": null
  }
 ]

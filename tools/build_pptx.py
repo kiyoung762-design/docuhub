@@ -393,7 +393,8 @@ def slide_price(prs, spec, page):
     ty = 2.3 + 0.46 * len(rows) + 0.14
     rect(s, 0.9, ty, 7.7, 0.52, fill=pal["dark"], shape=MSO_SHAPE.ROUNDED_RECTANGLE,
          radius=0.08)
-    txt(s, 1.15, ty + 0.13, 3.0, 0.28, "합계 금액", size=9.5, bold=True, color=pal["accent"])
+    band_label = pal["accent"] if pal["accent"] != C("#1D4ED8") else C("#93C5FD")
+    txt(s, 1.15, ty + 0.13, 3.0, 0.28, "합계 금액", size=9.5, bold=True, color=band_label)
     txt(s, 4.1, ty + 0.11, 4.3, 0.3, "금  ○,○○○,○○○ 원  (부가세 별도)", size=11.5, bold=True,
         color=C("#FFFFFF"), align=PP_ALIGN.RIGHT)
     # 우측 요약
@@ -412,7 +413,7 @@ def slide_price(prs, spec, page):
     hline(s, 9.7, cy - 0.06, 2.45, pal["accent"], 1.4)
     txt(s, 9.7, cy + 0.06, 2.45, 0.5, spec["price_terms"], size=8.5, color=pal["gray"],
         spacing=1.3)
-    txt(s, 0.9, 5.72, 11.5, 0.8, spec["price_note"], size=9.5, color=pal["gray"], spacing=1.35)
+    txt(s, 0.9, 5.9, 11.5, 0.85, spec["price_note"], size=9.5, color=pal["gray"], spacing=1.35)
     footer(s, spec, page, spec["total"])
     return s
 
