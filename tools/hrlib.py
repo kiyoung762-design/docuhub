@@ -50,6 +50,8 @@ FILL_TOTAL = PatternFill("solid", fgColor="FBF3E4")
 FILL_NOTE = PatternFill("solid", fgColor="FBF6EA")
 FILL_BAND = PatternFill("solid", fgColor=NAVY)
 FILL_ZEBRA = PatternFill("solid", fgColor="FAFBFD")
+GOLD = "C9A227"
+GOLD_L = "E3C766"
 SUM_FMT = ("#,##0", "0.0", '0"일"', "0.0%", "0")
 
 
@@ -107,7 +109,7 @@ def _cell(ws, r, c1, c2, value=None, *, f=None, fill=None, border=True,
     return top
 
 
-def _setup(ws, orient):
+def _setup(ws, orient, spec=None):
     ws.sheet_view.showGridLines = False
     ws.page_setup.paperSize = 9
     ws.page_setup.orientation = orient
@@ -119,6 +121,9 @@ def _setup(ws, orient):
     ws.print_options.horizontalCentered = True
     for i in range(U):
         ws.column_dimensions[get_column_letter(i + 1)].width = COLW
+    ws.oddHeader.center.text = "서식왕 · " + ((spec or {}).get("dept", "") or "직접 제작") + " 서식"
+    ws.oddHeader.center.size = 7.5
+    ws.oddHeader.center.color = "A98F2E"
     ws.oddFooter.left.text = "서식왕 · 직접 제작한 부서 서식(참고용)"
     ws.oddFooter.left.size = 7.5
     ws.oddFooter.left.color = "8A93A6"
@@ -134,9 +139,13 @@ def _head(ws, spec, r):
     _cell(ws, r, 0, U - 1, spec.get("sub", ""), f=Font(name=FONT, size=8.5, color=GRAY, italic=True),
           border=False, height=14)
     r += 1
-    _cell(ws, r, 0, U - 1, None, border=False, height=5)
+    _cell(ws, r, 0, U - 1, None, border=False, height=4)
     for c in range(U):
-        ws.cell(row=r, column=c + 1).border = Border(bottom=Side(style="medium", color="3F4A5F"))
+        ws.cell(row=r, column=c + 1).border = Border(bottom=Side(style="medium", color="1F2A44"))
+    r += 1
+    _cell(ws, r, 0, U - 1, None, border=False, height=3)
+    for c in range(U):
+        ws.cell(row=r, column=c + 1).border = Border(bottom=Side(style="medium", color=GOLD))
     r += 1
     _cell(ws, r, 0, U - 1, spec.get("meta", "문서번호  □□□-□□□"), f=Font(name=FONT, size=8, color="8A93A6"),
           border=False, height=13, align="right")
@@ -147,6 +156,26 @@ def _head(ws, spec, r):
         ws.cell(row=r, column=1).alignment = Alignment(horizontal="left", vertical="center",
                                                        wrap_text=True, indent=1)
         r += 1
+    return r + 1
+
+
+def _approval(ws, r, roles=("담당", "팀장", "부서장", "대표")):
+    """오른쪽 위 결재란 — 실무 서식처럼 칸을 나눠 서명 자리를 둡니다."""
+    n = len(roles)
+    width = 2
+    start = U - n * width
+    _cell(ws, r, start, start + 1, "결재", f=Font(name=FONT, size=8.2, bold=True, color="44506A"),
+          fill=FILL_LABEL, height=18)
+    for i, role in enumerate(roles):
+        c1 = start + 2 + i * width
+        _cell(ws, r, c1, c1 + width - 1, role, f=Font(name=FONT, size=8.2, bold=True, color=NAVY),
+              fill=FILL_HEAD, height=18)
+    r += 1
+    _cell(ws, r, start, start + 1, "서명", f=Font(name=FONT, size=7.8, color="8A93A6"),
+          fill=FILL_LABEL, height=28)
+    for i in range(n):
+        c1 = start + 2 + i * width
+        _cell(ws, r, c1, c1 + width - 1, None, fill=FILL_VALUE, height=28)
     return r + 1
 
 
@@ -284,9 +313,9 @@ def _table(ws, r, cols, rows, total, rowh, dv, note):
 
 def _check(ws, r, items, per_row, title):
     if title:
-        _cell(ws, r, 0, U - 1, title, f=Font(name=FONT, size=8.8, bold=True, color="44506A"),
-              border=False, height=15, align="left")
-        ws.cell(row=r, column=1).alignment = Alignment(horizontal="left", vertical="center")
+        _cell(ws, r, 0, U - 1, title, f=Font(name=FONT, size=9.2, bold=True, color="FFFFFF"),
+              fill=FILL_BAND, height=19, align="left")
+        ws.cell(row=r, column=1).alignment = Alignment(horizontal="left", vertical="center", indent=1)
         r += 1
     width = U // per_row
     for i, item in enumerate(items):
@@ -628,8 +657,10 @@ def render_xlsx(spec, path):
     wb = openpyxl.Workbook()
     ws = wb.active
     ws.title = spec.get("sheet", spec["name"][:26])
-    _setup(ws, spec.get("orient", "portrait"))
+    _setup(ws, spec.get("orient", "portrait"), spec)
     r = _head(ws, spec, 1)
+    if spec.get("approval"):
+        r = _approval(ws, r, spec.get("approvalRoles") or ("담당", "팀장", "부서장", "대표"))
     tables = []
     for block in spec.get("blocks", []):
         kind = block[0]

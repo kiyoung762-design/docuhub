@@ -153,7 +153,9 @@ def main():
                    + glob.glob(os.path.join(FORMS, "event", "*.xlsx"))
                    + glob.glob(os.path.join(FORMS, "event", "*.docx"))
                    + glob.glob(os.path.join(FORMS, "proposal", "*.xlsx"))
-                   + glob.glob(os.path.join(FORMS, "proposal", "*.docx")))
+                   + glob.glob(os.path.join(FORMS, "proposal", "*.docx"))
+                   + glob.glob(os.path.join(FORMS, "bulk_forms", "*.xlsx"))
+                   + glob.glob(os.path.join(FORMS, "bulk_forms", "*.docx")))
     if not files:
         print("forms/ 에 파일이 없습니다. tools/build_forms.py 를 먼저 실행하세요.")
         return 1

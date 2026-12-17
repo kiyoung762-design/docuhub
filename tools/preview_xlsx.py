@@ -64,25 +64,54 @@ def main():
 
     drawn = set()
     for (r, c), (r2, c2) in merges.items():
+        fc = _fill(ws.cell(r, c))
+        if fc:
+            d.rectangle([xs[c - 1], ys[r - 1], xs[c2], ys[r2]], fill=fc)
         d.rectangle([xs[c - 1], ys[r - 1], xs[c2], ys[r2]], outline=(90, 100, 120))
         for rr in range(r, r2 + 1):
             for cc in range(c, c2 + 1):
                 drawn.add((rr, cc))
-        _text(d, ws.cell(r, c).value, xs[c - 1], ys[r - 1], xs[c2], ys[r2], font, fs)
+        _text(d, ws.cell(r, c).value, xs[c - 1], ys[r - 1], xs[c2], ys[r2], font, fs,
+              ink=_ink(ws.cell(r, c)))
     for r in range(1, max_row + 1):
         for c in range(1, max_col + 1):
             cell = ws.cell(r, c)
             if (r, c) in drawn:
                 continue
+            fc = _fill(cell)
+            if fc:
+                d.rectangle([xs[c - 1], ys[r - 1], xs[c], ys[r]], fill=fc)
             if cell.border and cell.border.left and cell.border.left.style:
                 d.rectangle([xs[c - 1], ys[r - 1], xs[c], ys[r]], outline=(90, 100, 120))
             if cell.value:
-                _text(d, cell.value, xs[c - 1], ys[r - 1], xs[c], ys[r], font, fs)
+                _text(d, cell.value, xs[c - 1], ys[r - 1], xs[c], ys[r], font, fs, ink=_ink(cell))
     img.save(args.png)
     print(args.png, img.size, "rows", max_row, "cols", max_col, "merges", len(merges))
 
 
-def _text(d, value, x0, y0, x1, y1, font, fs):
+def _fill(cell):
+    try:
+        f = cell.fill
+        if f is not None and f.fill_type == "solid" and isinstance(f.fgColor.rgb, str):
+            h = f.fgColor.rgb[-6:]
+            return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
+    except Exception:  # noqa: BLE001
+        pass
+    return None
+
+
+def _ink(cell):
+    try:
+        col = cell.font.color
+        if col is not None and isinstance(col.rgb, str) and len(col.rgb) >= 6:
+            h = col.rgb[-6:]
+            return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
+    except Exception:  # noqa: BLE001
+        pass
+    return (20, 20, 20)
+
+
+def _text(d, value, x0, y0, x1, y1, font, fs, ink=(20, 20, 20)):
     if value is None:
         return
     s = str(value)
@@ -104,7 +133,7 @@ def _text(d, value, x0, y0, x1, y1, font, fs):
     total = lh * len(lines)
     ty = y0 + max(1, (y1 - y0 - total) / 2)
     for line in lines:
-        d.text((x0 + 3, ty), line, fill=(20, 20, 20), font=font)
+        d.text((x0 + 3, ty), line, fill=ink, font=font)
         ty += lh
 
 

@@ -16,17 +16,21 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <style>
     :root {
-      --paper: #ffffff;
-      --paper-2: #f8fafc;
-      --line: #e5e7eb;
-      --line-2: #d1d5db;
+      --paper: #f5f3ee;
+      --paper-2: #efece4;
+      --line: #e5e0d4;
+      --line-2: #d6cfbe;
       --ink: #0f172a;
       --ink-2: #334155;
       --muted: #64748b;
-      --point: #1d4ed8;
-      --point-deep: #1e3a8a;
-      --gold: #f59e0b;
-      --gold-deep: #b45309;
+      --point: #1e293b;
+      --point-deep: #0f172a;
+      --gold: #d4af37;
+      --gold-deep: #a9822a;
+      --navy-900: #0f172a;
+      --navy-800: #1e293b;
+      --navy-700: #243043;
+      --gold-soft: #f7edcf;
       --teal: #0d9488;
       --cream: #ffffff;
       --cream-deep: #f1f5f9;
@@ -137,6 +141,102 @@
     .req-status { font-size: 12px; font-weight: 700; border-radius: 4px; padding: 10px 12px; line-height: 1.45; }
     .req-ok { background: #f0fdfa; color: #0f766e; border: 1px solid #99f6e4; }
     .req-warn { background: #fff1f2; color: #be123c; border: 1px solid #fecdd3; }
+
+    /* ================= 2026-12-17 리디자인: 딥 네이비 + 로열 골드 ================= */
+    body.page-bg {
+      background-color: #f4f2ec !important;
+      background-image:
+        radial-gradient(1100px 420px at 50% -12%, #fffdf6 0%, rgba(255,255,255,0) 62%),
+        linear-gradient(180deg, #f7f5f0 0%, #f1eee7 100%) !important;
+    }
+    header.header-navy {
+      background: linear-gradient(180deg, #0f172a 0%, #1b2740 100%) !important;
+      border-bottom: 2px solid var(--gold) !important;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, .26) !important;
+    }
+    header.header-navy a img.logo-shadow { filter: drop-shadow(0 2px 6px rgba(212, 175, 55, .5)); }
+    header.header-navy .pill-pro { background: rgba(212, 175, 55, .14); }
+    header.header-navy .pill-pro:hover { background: rgba(212, 175, 55, .26); }
+    header.header-navy .pill-menu { background: rgba(255, 255, 255, .08); }
+    header.header-navy .pill-menu:hover { background: rgba(212, 175, 55, .2); }
+    header.header-navy .fa-bars { color: var(--gold); }
+
+    /* 히어로 — 딥 네이비 배너 + 금색 포인트 */
+    section.hero-navy {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 58%, #2a3550 100%);
+      border-bottom: 1px solid rgba(212, 175, 55, .38);
+    }
+    section.hero-navy::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: radial-gradient(520px 200px at 86% -24%, rgba(212, 175, 55, .30), transparent 72%);
+    }
+    section.hero-navy .dotty {
+      display: block;
+      background-image: radial-gradient(rgba(212, 175, 55, .30) 1px, transparent 1px);
+      background-size: 18px 18px; opacity: .55;
+    }
+    section.hero-navy h1 { color: #ffffff !important; }
+    section.hero-navy h1 span { color: var(--gold) !important; }
+    section.hero-navy p { color: #c6cfe0 !important; }
+    section.hero-navy p strong { color: #ffffff !important; }
+    section.hero-navy .search-shell {
+      background: #ffffff;
+      border: 1px solid rgba(212, 175, 55, .55);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, .30);
+      border-radius: 10px;
+    }
+    section.hero-navy .search-shell:focus-within {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(212, 175, 55, .28), 0 10px 26px rgba(0, 0, 0, .3);
+    }
+    section.hero-navy > div > div > p[role="note"] {
+      background: rgba(255, 255, 255, .08) !important;
+      border-color: rgba(212, 175, 55, .35) !important;
+      color: #e7e2d2 !important;
+    }
+    section.hero-navy #quick-chips .chip { background: rgba(255, 255, 255, .95); }
+    section.hero-navy .text-\[\#64748b\] { color: #b9c3d6 !important; }
+    section.hero-navy #hero-more-btn {
+      background: rgba(255, 255, 255, .08); border-color: rgba(212, 175, 55, .45); color: #f7edcf;
+    }
+
+    /* 카드 — 은은한 바탕 위 선명한 화이트 카드 */
+    .card {
+      background: #ffffff !important;
+      border: 1px solid #e3ddcf !important;
+      border-radius: 10px !important;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, .05), 0 8px 18px rgba(15, 23, 42, .05) !important;
+    }
+    .card:hover {
+      border-color: #cdbf9a !important;
+      box-shadow: 0 2px 4px rgba(15, 23, 42, .07), 0 14px 28px rgba(15, 23, 42, .10) !important;
+      transform: translateY(-1px);
+    }
+    .card:focus-within { border-color: var(--gold) !important; box-shadow: 0 0 0 3px rgba(212, 175, 55, .22) !important; }
+    .is-shared { box-shadow: 0 0 0 2px rgba(212, 175, 55, .45) !important; border-color: var(--gold) !important; }
+
+    /* 버튼·탭 — 네이비 바탕 + 금색 글자 */
+    .btn-coral, .btn-gold {
+      background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%) !important;
+      color: #f7edcf !important;
+      box-shadow: 0 6px 16px rgba(15, 23, 42, .26) !important;
+      border: 1px solid rgba(212, 175, 55, .45) !important;
+    }
+    .btn-coral:hover, .btn-gold:hover { background: linear-gradient(180deg, #243043 0%, #16203a 100%) !important; }
+    .seg-btn { background: #fff; border-color: var(--line-2); color: var(--ink-2); }
+    .seg-btn[aria-selected="true"] {
+      background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+      border-color: #0f172a;
+      color: #f7edcf;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, .25);
+    }
+    .chip { background: #fff; border-color: var(--line-2); color: var(--ink-2); }
+    .chip:hover { background: var(--gold-soft); border-color: var(--gold); color: #3f3216; }
+    .card-btn-main { background: linear-gradient(180deg, #1e293b, #0f172a); color: #f7edcf; border-color: rgba(212, 175, 55, .35); }
+    .card-btn-main:hover { background: linear-gradient(180deg, #243043, #16203a); }
+    .menu-item:hover { background: var(--gold-soft); }
+    .gold-rule { background: linear-gradient(90deg, transparent, var(--gold), transparent) !important; height: 1px; }
+    .search-input::placeholder { color: #9aa2b1 !important; }
     @media print {
       header, .no-print { display: none !important; }
       body { background: #fff; }
@@ -162,7 +262,7 @@
   </div>
 
   <!-- ===================== 헤더 ===================== -->
-  <header class="sticky top-0 z-40 bg-[#ffffff]/92 backdrop-blur border-b border-[#e5e7eb]">
+  <header class="sticky top-0 z-40 header-navy backdrop-blur border-b border-[#e5e7eb]">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
       <div class="h-14 sm:h-16 flex items-center justify-between gap-2">
         <a href="./" class="flex items-center gap-2.5 min-w-0 group" aria-label="서식왕 홈">
@@ -171,22 +271,22 @@
           </span>
           <span class="min-w-0">
             <span class="flex items-baseline gap-1.5">
-              <strong class="text-[17px] sm:text-[20px] font-bold tracking-tight text-[#0f172a]">서식왕</strong>
-              <i class="fa-solid fa-crown text-[#f59e0b] text-[11px] sm:text-xs -translate-y-0.5"></i>
+              <strong class="text-[17px] sm:text-[20px] font-bold tracking-tight text-white">서식왕</strong>
+              <i class="fa-solid fa-crown text-[#d4af37] text-[11px] sm:text-xs -translate-y-0.5"></i>
               <span class="hidden sm:inline text-[10px] font-semibold text-[#92400e] bg-[#fffbeb] border border-[#fcd34d] rounded px-2 py-0.5">공식 원본</span>
               <span class="hidden sm:inline text-[10px] font-semibold text-[#475569] bg-[#f8fafc] border border-[#e5e7eb] rounded px-2 py-0.5">자유 양식</span>
             </span>
-            <span class="block text-[11px] text-[#64748b] truncate">서식은 원본 그대로, 찾는 건 3초</span>
+            <span class="block text-[11px] text-[#c9d2e3] truncate">서식은 원본 그대로, 찾는 건 3초</span>
           </span>
         </a>
 
         <div class="flex items-center gap-1.5 shrink-0">
           <button type="button" onclick="SWPAY.openPlans()" aria-label="구독 안내 (PRO)" title="서식왕 PRO 구독 안내"
-            class="inline-flex items-center gap-1 px-2.5 py-2 rounded-full bg-white border border-[#fcd34d] text-[#92400e] text-[11px] font-bold transition active:scale-95">
+            class="inline-flex items-center gap-1 px-2.5 py-2 rounded-full pill-pro border border-[#d4af37]/70 text-[#f7edcf] text-[11px] font-bold transition active:scale-95">
             <i class="fa-solid fa-gem text-[#ca8a04] text-[10px]"></i><span>PRO</span>
           </button>
           <button type="button" id="menu-btn" onclick="openMenu()" aria-controls="menu-sheet" aria-expanded="false"
-            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-[#e5e7eb] text-[#92400e] text-xs font-semibold transition active:scale-95"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full pill-menu border border-[#d4af37]/60 text-[#f7edcf] text-xs font-semibold transition active:scale-95"
             title="가이드·도장·공유·내 요청·로그인" aria-label="메뉴 열기">
             <i class="fa-solid fa-bars text-[12px]"></i><span>메뉴</span>
           </button>
@@ -219,7 +319,7 @@
 
   <main class="flex-1">
     <!-- ===================== 검색 히어로 (첫 화면: 제목 + 검색 + 분류) ===================== -->
-    <section class="relative overflow-hidden">
+    <section class="relative overflow-hidden hero-navy">
       <div class="absolute inset-0 dotty pointer-events-none" aria-hidden="true"></div>
       <div class="relative max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 pt-3 sm:pt-7 pb-2.5 sm:pb-6">
         <div class="flex items-center gap-2.5 sm:gap-5">
@@ -560,16 +660,16 @@
 
   <script src="pkl-auth.js"></script>
   <script src="sw-sub.js?v=202612171430"></script>
-  <script src="forms.js?v=202612160114"></script>
+  <script src="forms.js?v=202612172356"></script>
   <script src="bundles/manifest.js?v=202612151030"></script>
-  <script src="guides.js?v=202612151420"></script>
-  <script src="dept.js?v=202612151420"></script>
-  <script src="agency.js?v=202612151420"></script>
-  <script src="examples.js?v=202612151529"></script>
-  <script src="app.js?v=202612152050"></script>
-  <script src="rating.js?v=202612151420"></script>
-  <script src="agency-ui.js?v=202612151420"></script>
-  <script src="remake.js?v=202612151815"></script>
+  <script src="guides.js?v=202612172359"></script>
+  <script src="dept.js?v=202612172359"></script>
+  <script src="agency.js?v=202612172359"></script>
+  <script src="examples.js?v=202612172359"></script>
+  <script src="app.js?v=202612172359"></script>
+  <script src="rating.js?v=202612172359"></script>
+  <script src="agency-ui.js?v=202612172359"></script>
+  <script src="remake.js?v=202612172359"></script>
   <script>
     // 인앱(카톡·네이버·인스타) 브라우저 판정 — 세 앱(급똥·산타박스·서식왕)이 같은 규칙을 쓴다.
     function getInAppEnv() {
