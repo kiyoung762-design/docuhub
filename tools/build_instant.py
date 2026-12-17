@@ -142,7 +142,7 @@ UI = r"""(function () {
     return !!m && !m.classList.contains('hidden');
   }
 
-  // 🌐 버튼 하나 → 전용 창(8개 분류 + 47종). 카드를 누르면 공식 발급 페이지가 새 탭.
+  // 🌐 버튼 하나 → 전용 창(분류 칩 + 전체 카드). 카드를 누르면 공식 발급 페이지가 새 탭.
   function openPanel() {
     var m = document.getElementById('instant-modal');
     if (!m) return;
