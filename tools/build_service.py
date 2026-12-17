@@ -59,7 +59,7 @@ def merge_index(entries):
     ver = re.search(r'window\.DOCUHUB_VERIFIED\s*=\s*"([^"]*)"', src)
     verified = ver.group(1) if ver else "2026-12-14"
     cats = json.loads(re.search(r"window\.DOCUHUB_CATEGORIES\s*=\s*(\[[^]]*\]);", src).group(1))
-    for cat in ("회사·서비스",):
+    for cat in ("회사·서비스", "제안서·지명원"):
         if cat not in cats:
             at = cats.index("민간·회사") if "민간·회사" in cats else len(cats)
             cats.insert(at, cat)

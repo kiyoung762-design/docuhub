@@ -42,6 +42,7 @@
     '회사·서비스':      { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
     '민간·회사':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
     '자유 양식':        { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
+    '제안서·지명원':     { fg: '#334155', bg: '#ffffff', bd: '#e5e7eb', solid: '#1e293b' },
     '프리미엄·연말 필수': { fg: '#92400e', bg: '#fffbeb', bd: '#fcd34d', solid: '#b45309' }
   };
   function theme(cat) { return THEME[cat] || THEME['전체']; }
@@ -502,7 +503,8 @@
     pdf: { cls: 'btn-coral', icon: 'fa-file-pdf', label: 'PDF 바로 보기' },
     hwp: { cls: '', icon: 'fa-file-lines', label: 'HWP 편집', bg: '#059669' },
     xlsx: { cls: '', icon: 'fa-file-excel', label: '엑셀', bg: '#f59e0b', fg: '#422006' },
-    docx: { cls: '', icon: 'fa-file-word', label: 'DOCX', bg: '#243043' }
+    docx: { cls: '', icon: 'fa-file-word', label: 'DOCX', bg: '#243043' },
+    pptx: { cls: '', icon: 'fa-file-powerpoint', label: 'PPTX', bg: '#0f172a', fg: '#ffffff' }
   };
 
   function fileBtn(fmt, form) {
@@ -842,6 +844,7 @@
     if (f.type === 'free') bits.push('자유 양식 · 참고용');
     if (f.type === 'civil') bits.push('민간·회사 양식 · 참고용');
     if (f.type === 'premium') bits.push('프리미엄 자동계산 · 직접 제작');
+    if (f.type === 'pptx') bits.push('파워포인트(PPTX) 양식 · 직접 제작');
     if (f.basis) bits.push(clip(f.basis, 60));
     if (f.agency) bits.push(clip(f.agency, 30));
     bits.push(IOS_HINT);
@@ -887,10 +890,10 @@
 
   function card(f) {
     var isPremium = f.type === 'premium';
-    var isFree = f.type === 'free' || f.type === 'civil' || isPremium;
+    var isFree = f.type === 'free' || f.type === 'civil' || f.type === 'pptx' || isPremium;
     var t = theme(f.cat);
     var fmts = (f.formats || []).slice();
-    var order = { pdf: 0, hwp: 1, xlsx: 2, docx: 3 };
+    var order = { pptx: 0, pdf: 1, hwp: 2, xlsx: 3, docx: 4 };
     var sorted = fmts.slice().sort(function (a, b) {
       return (order[a.type] == null ? 9 : order[a.type]) - (order[b.type] == null ? 9 : order[b.type]);
     });
@@ -899,6 +902,7 @@
       return null;
     }
     var pdf = pick('pdf'), hwp = pick('hwp'), xlsx = pick('xlsx'), docx = pick('docx');
+    var pptx = pick('pptx');
     var hasHwp = !!hwp, hasXlsx = !!xlsx;
 
     // 카드에 드러나는 행동은 두 개뿐 — 미리보기(창으로 보기)와 다운로드(고쳐 쓸 원본 파일).
@@ -907,7 +911,7 @@
     var previewHref = pv.kind === 'page' ? pv.url : '';
     var previewLabel = pv.label || '원본 보기';
     var previewIcon = pv.icon || 'fa-arrow-up-right-from-square';
-    var dlFmt = isFree ? (xlsx || docx || pdf || hwp) : (hwp || pdf || xlsx || docx);
+    var dlFmt = isFree ? (pptx || xlsx || docx || pdf || hwp) : (hwp || pdf || xlsx || docx);
     var dlExternal = dlFmt ? String(dlFmt.url || '').indexOf('http') === 0 : false;
     var dlTitle = dlFmt ? ((dlFmt.label || String(dlFmt.type || '').toUpperCase()) + ' 내려받기') : '';
 
@@ -922,7 +926,7 @@
         '<i class="fa-solid fa-gem text-[9px] text-[#ca8a04]"></i>프리미엄</span>'
       : isFree
       ? '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded text-[10px] font-semibold" style="background:#f8fafc;color:#475569;border:1px solid #e5e7eb">' +
-        '<i class="fa-solid fa-file-lines text-[9px] text-[#94a3b8]"></i>' + (f.type === 'civil' ? '민간·회사' : '자유 양식') + '</span>'
+        '<i class="fa-solid ' + (f.type === 'pptx' ? 'fa-file-powerpoint' : 'fa-file-lines') + ' text-[9px] text-[#94a3b8]"></i>' + (f.type === 'pptx' ? 'PPTX 양식' : f.type === 'civil' ? '민간·회사' : '자유 양식') + '</span>'
       : '<span class="badge-cat inline-flex items-center gap-1 px-2.5 py-1 rounded text-[10px] font-semibold" style="background:#ffffff;color:#475569;border:1px solid #e5e7eb">' +
         '<i class="fa-solid fa-circle text-[4px] text-[#94a3b8]" aria-hidden="true"></i>' + escapeHtml(f.cat) + '</span>';
 
@@ -966,7 +970,7 @@
       (isPremium
         ? '<p class="text-[11px] font-semibold text-[#92400e] leading-snug clamp-1"><i class="fa-solid fa-table-cells text-[#ca8a04] mr-1"></i>' + escapeHtml(f.basis || '법정 서식 아님 · 서식왕 직접 제작') + '</p>'
         : isFree
-        ? '<p class="text-[11px] font-semibold text-[#334155] leading-snug clamp-1"><i class="fa-solid fa-circle-info text-[#94a3b8] mr-1"></i>' + (f.type === 'civil' ? escapeHtml(f.basis || '법정 서식 아님 · 회사·직장 관용 양식') : '법정 양식이 아닌 참고용 양식') + '</p>'
+        ? '<p class="text-[11px] font-semibold text-[#334155] leading-snug clamp-1"><i class="fa-solid fa-circle-info text-[#94a3b8] mr-1"></i>' + (f.type === 'pptx' ? '파워포인트 파일 · 바로 내려받아 고쳐 쓰세요' : f.type === 'civil' ? escapeHtml(f.basis || '법정 서식 아님 · 회사·직장 관용 양식') : '법정 양식이 아닌 참고용 양식') + '</p>'
         : '<p class="text-[11px] text-[#64748b] leading-snug clamp-1" title="' + escapeHtml(f.basis) + '"><i class="fa-solid fa-scale-balanced text-[#cbd5e1] mr-1"></i>' + escapeHtml(f.basis) + '</p>') +
       (f.note ? '<p class="text-[11.5px] text-[#475569] leading-snug clamp-1">' + escapeHtml(f.note) + '</p>' : '') +
       '<div class="mt-auto pt-2 flex items-center gap-1.5">' + primary + '</div>' +
@@ -1048,7 +1052,7 @@
       : '‘' + q + '’ — 이런 서식은 어떠세요';
     $('similar-list').innerHTML = sim.map(function (f) {
       var fm = (f.formats || []).slice().sort(function (a, b) {
-        var order = { xlsx: 0, pdf: 1, hwp: 2, docx: 3 };
+        var order = { pptx: 0, xlsx: 1, pdf: 2, hwp: 3, docx: 4 };
         return (order[a.type] == null ? 9 : order[a.type]) - (order[b.type] == null ? 9 : order[b.type]);
       });
       var first = fm[0];
@@ -1497,10 +1501,10 @@
   }
 
   function init() {
-    var official = FORMS.filter(function (f) { return f.type !== 'free' && f.type !== 'civil' && f.type !== 'premium'; }).length;
+    var official = FORMS.filter(function (f) { return f.type !== 'free' && f.type !== 'civil' && f.type !== 'premium' && f.type !== 'pptx'; }).length;
     var free = FORMS.filter(function (f) { return f.type === 'free'; }).length;
     var premium = FORMS.filter(function (f) { return f.type === 'premium'; }).length;
-    var civil = FORMS.filter(function (f) { return f.type === 'civil'; }).length;
+    var civil = FORMS.filter(function (f) { return f.type === 'civil' || f.type === 'pptx'; }).length;
     $('stat-count').textContent = official;
     if (free) {
       $('stat-free').textContent = free;
@@ -1589,7 +1593,7 @@
   //   · 우리가 만든 xlsx·docx → tools/build_previews.py 가 구운 HTML(previews/…)을 창 안에
   //   · HWP 원본   → 브라우저가 그릴 수 없어 창 안에서 안내 + 내려받기 버튼
   //   · 그 밖(원본 페이지만 있는 서식) → 지금처럼 새 창으로 원본 페이지 열기
-  var FILE_LABEL = { pdf: 'PDF', hwp: '한글(HWP)', xlsx: '엑셀', docx: '워드(DOCX)' };
+  var FILE_LABEL = { pdf: 'PDF', hwp: '한글(HWP)', xlsx: '엑셀', docx: '워드(DOCX)', pptx: '파워포인트(PPTX)' };
 
   function fmtOf(f, type) {
     var a = f.formats || [];
@@ -1602,6 +1606,11 @@
   // 어떤 방식으로 보여 줄지 정한다 (카드 버튼과 창이 같은 규칙을 씁니다)
   function previewPlan(f) {
     var pdf = fmtOf(f, 'pdf'), xlsx = fmtOf(f, 'xlsx'), docx = fmtOf(f, 'docx'), hwp = fmtOf(f, 'hwp');
+    var pptx = fmtOf(f, 'pptx');
+    if (pptx && isLocalUrl(pptx.url)) {
+      return { kind: 'html', fmt: pptx, label: '미리보기', icon: 'fa-file-powerpoint',
+               title: '슬라이드를 화면으로 미리 보기 — 내려받으면 파워포인트에서 열립니다' };
+    }
     if (pdf && pdf.url) {
       return { kind: 'pdf', fmt: pdf, label: '미리보기', icon: 'fa-file-pdf',
                title: 'PDF로 바로 보기 — 인쇄도 됩니다' };
@@ -1677,7 +1686,7 @@
   function pvFoot(f) {
     var box = pvEl('#pv-foot');
     var fmts = (f.formats || []).slice();
-    var order = { pdf: 0, hwp: 1, xlsx: 2, docx: 3 };
+    var order = { pptx: 0, pdf: 1, hwp: 2, xlsx: 3, docx: 4 };
     fmts.sort(function (a, b) {
       return (order[a.type] == null ? 9 : order[a.type]) - (order[b.type] == null ? 9 : order[b.type]);
     });

@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v82'; // v82: 서식 1,406종 추가(총 5,031종) + 자체 양식 5가지 레이아웃(계약·보고·점검·대장·미니멀) · v81 서식 1,231종 + 네이비·골드 리디자인
+const CACHE = 'seosikwang-v83'; // v83: 서식 1,489종 추가(총 6,540종) + 제안서·지명원 PPTX 20종 · v82 서식 1,406종 + 자체 양식 5 레이아웃
 const SHELL = ['./', './index.html', './requests.html', './app.js', './requests.js', './rating.js', './guides.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './pkl-auth.js', './sw-sub.js', './forms.js', './examples.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {

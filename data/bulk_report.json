@@ -1,8 +1,21 @@
 {
- "added": 1406,
- "before": 3625,
- "total": 5031,
+ "added": 1489,
+ "before": 5031,
+ "total": 6520,
  "dropped": [
+  {
+   "id": "law-3414271",
+   "name": "가족관계등록부의 작성 정정 신청서",
+   "bad": [
+    {
+     "type": "hwp",
+     "status": 200,
+     "why": "text/html;charset=UTF-8"
+    }
+   ],
+   "pageOk": true,
+   "pageStatus": 200
+  },
   {
    "id": "ordin-1878621",
    "name": "새마을소득사업자금대부신청서",
@@ -175,6 +188,19 @@
   {
    "id": "ordin-2035901",
    "name": "시장사용휴업(폐지)신고서",
+   "bad": [
+    {
+     "type": "hwp",
+     "status": 200,
+     "why": "txt/plain;;charset=UTF-8"
+    }
+   ],
+   "pageOk": true,
+   "pageStatus": 200
+  },
+  {
+   "id": "ordin-1192488",
+   "name": "추천동의서",
    "bad": [
     {
      "type": "hwp",

@@ -153,6 +153,9 @@ def build_entries():
     cand.update({r["bylSeq"]: r for r in load_json(os.path.join(ROOT, "data/candidates4.json"), [])})
     cand3 = {r["bylSeq"]: r for r in load_json(os.path.join(ROOT, "data/candidates3.json"), [])}
     cand3.update({r["bylSeq"]: r for r in load_json(os.path.join(ROOT, "data/candidates5.json"), [])})
+    # 2026-12-18: 법령 풀에 candidates2·2b 도 합쳤으므로 여기도 같이 읽습니다
+    cand.update({r["bylSeq"]: r for r in load_json(os.path.join(ROOT, "data/candidates2.json"), [])})
+    cand.update({r["bylSeq"]: r for r in load_json(os.path.join(ROOT, "data/candidates2b.json"), [])})
 
     out, missing = [], []
     for s in sel:

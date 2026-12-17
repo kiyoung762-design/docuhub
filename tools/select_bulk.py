@@ -29,9 +29,11 @@ from build_index import form_name  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # ---------------------------------------------------------------- 법령: 접두·제외
+# 2026-12-18: 통지서·보고서·의뢰서 계열도 개인·사업자가 실제로 내는 서류라 넣습니다.
 KEEP_SUF = ("신청서", "신고서", "확인서", "증명서", "계약서", "동의서", "위임장", "청구서", "요청서",
             "서약서", "각서", "확약서", "추천서", "승낙서", "원서", "진단서", "소견서", "처방전",
             "조서", "명세서", "내역서", "산정서", "계산서", "의견서", "감정서", "계획서",
+            "통지서", "보고서", "의뢰서", "조사서", "해지서", "이의서", "반성서", "사유서",
             "신고", "신청", "허가", "등록", "인가", "승인", "확인", "교부", "발급", "열람")
 
 BAD_TITLE = ("정원", "직제", "위원회", "회의", "심의", "시험", "채용", "승진", "징계", "보수",
@@ -336,7 +338,9 @@ def main():
         return json.load(open(path, encoding="utf-8")) if os.path.isfile(path) else []
 
     # 후보 풀: 1차 수확(candidates.json · candidates3.json) + 쪽 넘김 수확(candidates4 · 5)
-    cand = pool("data/candidates.json") + pool("data/candidates4.json")
+    #           + 2026-12-18: 별표 위주로 모아 두고 쓰지 않던 candidates2·2b 도 법령 풀에 넣습니다
+    cand = (pool("data/candidates.json") + pool("data/candidates4.json")
+            + pool("data/candidates2.json") + pool("data/candidates2b.json"))
     cand3 = pool("data/candidates3.json") + pool("data/candidates5.json")
     caps = {k: max(1, int(round(v * args.law_scale))) for k, v in LAW_CAPS.items()}
 
