@@ -1,0 +1,338 @@
+[
+ {
+  "id": "net-jumin-deungbon",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000015"
+ },
+ {
+  "id": "net-jumin-chobon",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000015"
+ },
+ {
+  "id": "net-jumin-yeolram",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000014"
+ },
+ {
+  "id": "net-jeonip",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000305"
+ },
+ {
+  "id": "net-ingam",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000025"
+ },
+ {
+  "id": "net-bonin-seomyeong",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13110000048"
+ },
+ {
+  "id": "net-gajok",
+  "url": "https://efamily.scourt.go.kr/pt/PtFrrpApplrInfoInqW.do?menuFg=01"
+ },
+ {
+  "id": "net-gajok-yeongmun",
+  "url": "https://efamily.scourt.go.kr/pt/PtEngFrrpApplrInfoInqW.do?menuFg=08"
+ },
+ {
+  "id": "net-gibon",
+  "url": "https://efamily.scourt.go.kr/pt/PtFrrpApplrInfoInqW.do?menuFg=03"
+ },
+ {
+  "id": "net-honin",
+  "url": "https://efamily.scourt.go.kr/pt/PtFrrpApplrInfoInqW.do?menuFg=04"
+ },
+ {
+  "id": "net-ibyang",
+  "url": "https://efamily.scourt.go.kr/pt/PtFrrpApplrInfoInqW.do?menuFg=05"
+ },
+ {
+  "id": "net-chinyangja",
+  "url": "https://efamily.scourt.go.kr/pt/PtFrrpApplrInfoInqW.do?menuFg=06"
+ },
+ {
+  "id": "net-jejeok",
+  "url": "https://efamily.scourt.go.kr/pt/PtJjkpApplrInfoInqW.do?menuFg=10"
+ },
+ {
+  "id": "net-jaeoe",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000038"
+ },
+ {
+  "id": "net-saeopja",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000016"
+ },
+ {
+  "id": "net-saeopja-sasil",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000352"
+ },
+ {
+  "id": "net-hyupeop",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000017"
+ },
+ {
+  "id": "net-pyeeop",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000019"
+ },
+ {
+  "id": "net-napse",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000011"
+ },
+ {
+  "id": "net-sodeuk",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000021"
+ },
+ {
+  "id": "net-bugase",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000331"
+ },
+ {
+  "id": "net-myeonse",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000329"
+ },
+ {
+  "id": "net-pyojun",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000326"
+ },
+ {
+  "id": "net-woncheon",
+  "url": "https://www.hometax.go.kr"
+ },
+ {
+  "id": "net-yearend",
+  "url": "https://www.hometax.go.kr"
+ },
+ {
+  "id": "net-jangryeo",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000354"
+ },
+ {
+  "id": "net-jibangse-napse",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000056"
+ },
+ {
+  "id": "net-semok",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000084"
+ },
+ {
+  "id": "net-gwanse",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12200000389"
+ },
+ {
+  "id": "net-geonbo-jagyeok",
+  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do"
+ },
+ {
+  "id": "net-geonbo-jagyeok-hwagin",
+  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do"
+ },
+ {
+  "id": "net-geonbo-napbu",
+  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do"
+ },
+ {
+  "id": "net-geonbo-wannap",
+  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do"
+ },
+ {
+  "id": "net-nps-gaip",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14600000312"
+ },
+ {
+  "id": "net-nps-napbu",
+  "url": "https://www.nps.or.kr/gate.do"
+ },
+ {
+  "id": "net-4insure",
+  "url": "https://www.4insure.or.kr/pbiz/cert/insertBplcCerfAplyAncView.do"
+ },
+ {
+  "id": "net-gojong-pibohum",
+  "url": "https://www.4insure.or.kr/pbiz/cert/insertBplcCerfAplyAncView.do"
+ },
+ {
+  "id": "net-sanjaes-wannap",
+  "url": "https://www.4insure.or.kr/pbiz/cert/insertBplcCerfAplyAncView.do"
+ },
+ {
+  "id": "net-comwel-jejeung",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14920000085"
+ },
+ {
+  "id": "net-gojong-jejeung",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14920000084"
+ },
+ {
+  "id": "net-gojong-sugup",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14900000067"
+ },
+ {
+  "id": "net-work24-silup",
+  "url": "https://www.work24.go.kr"
+ },
+ {
+  "id": "net-work24-silupinjeong",
+  "url": "https://www.work24.go.kr"
+ },
+ {
+  "id": "net-deunggi",
+  "url": "https://www.iros.go.kr/index.jsp"
+ },
+ {
+  "id": "net-deunggi-beobin",
+  "url": "https://www.iros.go.kr/index.jsp"
+ },
+ {
+  "id": "net-geonchukdaejang",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=15000000098"
+ },
+ {
+  "id": "net-geonchuk-bujonae",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=15000000701"
+ },
+ {
+  "id": "net-tojidaejang",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000026"
+ },
+ {
+  "id": "net-jijeokdo",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000027"
+ },
+ {
+  "id": "net-tojiyiyong",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=15000000013"
+ },
+ {
+  "id": "net-nongji",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13800000014"
+ },
+ {
+  "id": "net-gongsi",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=15000000012"
+ },
+ {
+  "id": "net-silgeorae",
+  "url": "https://rt.molit.go.kr"
+ },
+ {
+  "id": "net-cheongyak",
+  "url": "https://www.applyhome.co.kr"
+ },
+ {
+  "id": "net-gongjang",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14100000262"
+ },
+ {
+  "id": "net-unjeon-gyeongryeok",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13200000049"
+ },
+ {
+  "id": "net-gyotongsago",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13200000034"
+ },
+ {
+  "id": "net-beomjoe",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13200000062"
+ },
+ {
+  "id": "net-myeonheo-jae",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13200000029"
+ },
+ {
+  "id": "net-myeonheo-gukje",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13200000028"
+ },
+ {
+  "id": "net-jadongcha-gap",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=15000000334"
+ },
+ {
+  "id": "net-jadongcha-eul",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=15000000334"
+ },
+ {
+  "id": "net-byeongjeok",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13000000016"
+ },
+ {
+  "id": "net-chulipguk",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12700000024"
+ },
+ {
+  "id": "net-oegugin",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12700000027"
+ },
+ {
+  "id": "net-guknae-geoso",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12700000091"
+ },
+ {
+  "id": "net-gukjeok",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12700000103"
+ },
+ {
+  "id": "net-yeogwon",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001"
+ },
+ {
+  "id": "net-yeogwon-sasil",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12620000001"
+ },
+ {
+  "id": "net-jangaein",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14600000273"
+ },
+ {
+  "id": "net-sugeupja",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14600000280"
+ },
+ {
+  "id": "net-chasangwi",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13520000098"
+ },
+ {
+  "id": "net-hanbumo",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=10601000001"
+ },
+ {
+  "id": "net-yebangjeopjong",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14600000398"
+ },
+ {
+  "id": "net-gukgayugong",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=11800000014"
+ },
+ {
+  "id": "net-jolop",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13410000020"
+ },
+ {
+  "id": "net-seongjeok",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13410000016"
+ },
+ {
+  "id": "net-saenghwal",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13410000019"
+ },
+ {
+  "id": "net-geomjeong",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13404000021"
+ },
+ {
+  "id": "net-daehak-jolop",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13404000009"
+ },
+ {
+  "id": "net-daehak-seongjeok",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13404000008"
+ },
+ {
+  "id": "net-gyoyukbi",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13410000018"
+ },
+ {
+  "id": "net-gisul",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14900000451"
+ },
+ {
+  "id": "net-hagwi",
+  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13404000041"
+ }
+]

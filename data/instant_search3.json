@@ -1,0 +1,1474 @@
+{
+ "중소기업 확인서": [
+  {
+   "code": "14200000070",
+   "name": "기술혁신형 중소기업(Inno-Biz) 확인서 발급",
+   "desc": "기술혁신형 중소기업(Inno-Biz) 확인서 발급",
+   "dept": "중소벤처기업부",
+   "meta": [
+    "지방중소벤처기업청",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09006&CappBizCD=14200000070&tp_seq="
+  },
+  {
+   "code": "14200000086",
+   "name": "경영혁신형 중소기업(Main-Biz)확인서 (재)발급 신청",
+   "desc": "서비스업, 문화산업 등 비기술 분야 기업군에서 경영혁신활동으로 기업의 경쟁력 확보 및 미래성장가능성이 있는 중소기업을 발굴, 선정",
+   "dept": "중소벤처기업부",
+   "meta": [
+    "지방중소벤처기업청",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09006&CappBizCD=14200000086&tp_seq="
+  },
+  {
+   "code": "14200000055",
+   "name": "중소기업 및 소상공인확인 신청",
+   "desc": "중소기업임을 확인을 할수 있는 민원사무입니다. 용도에 관계없이 발급 가능합니다.",
+   "dept": "중소벤처기업부",
+   "meta": [
+    "제주특별자치도/지방중소벤처기업청",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09006&CappBizCD=14200000055&tp_seq="
+  },
+  {
+   "code": "14210000002",
+   "name": "중소기업 장기근속자 주택 우선공급 확인 신청",
+   "desc": "... 1부, 개인정보수집 및 이용동의서(별지 제6호 서식) 1부, 중소기업 근무경력을 확인할 수 있는 서류 1부(4대 사회보험 가입내역서, 건강보험자격득실확인서, 고용보험피보험자격 이력내역서 ...",
+   "dept": "중소벤처기업부",
+   "meta": [
+    "지방중소벤처기업청",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A05004&CappBizCD=14210000002&tp_seq="
+  },
+  {
+   "code": "14210000003",
+   "name": "중소기업 장기근속자 주택 우선공급 추천 신청",
+   "desc": "... 1부, 개인정보수집 및 이용동의서(별지 제6호 서식) 1부, 중소기업 근무경력을 확인할 수 있는 서류 1부(4대 사회보험 가입내역서, 건강보험자격득실확인서, 고용보험피보험자격 이력내역서 ...",
+   "dept": "중소벤처기업부",
+   "meta": [
+    "지방중소벤처기업청",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A05004&CappBizCD=14210000003&tp_seq="
+  },
+  {
+   "code": "14200000066",
+   "name": "벤처기업확인서 재발급신청",
+   "desc": "중소기업중 벤처기업범위에 해당하는 지를 확인 신청하는 민원입니다.",
+   "dept": "중소벤처기업부",
+   "meta": [
+    "벤처기업확인기관",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09006&CappBizCD=14200000066&tp_seq="
+  },
+  {
+   "code": "14200000067",
+   "name": "중소기업제품 성능인증 신청",
+   "desc": "중소기업이 생산한 기술개발제품을 공공기관에서 안심하고 우선 구매토록 성능을 인증 확인하는 민원입니다.",
+   "dept": "중소벤처기업부",
+   "meta": [
+    "중소기업유통센터",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09006&CappBizCD=14200000067&tp_seq="
+  },
+  {
+   "code": "15430000102",
+   "name": "농식품 기술평가 지원사업 신청",
+   "desc": "농업법인·중소기업에서 보유한 농림식품분야 우수기술의 실용·사업화를 위한 정책자금 신청을 위해 필요한 사업화 소요자금규모를 확인하는 소요자금 규모평가서 또는 우수기술 확인을 위한 우수기술평가서 ...",
+   "dept": "농림축산식품부",
+   "meta": [
+    "농업기술실용화재단",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A06003&CappBizCD=15430000102&tp_seq="
+  },
+  {
+   "code": "13100000015",
+   "name": "주민등록표등본(초본)",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000015"
+  },
+  {
+   "code": "13100000016",
+   "name": "전입신고",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000016"
+  },
+  {
+   "code": "13100000084",
+   "name": "지방세 세목별 과세증명",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09002&CappBizCD=13100000084"
+  },
+  {
+   "code": "13000000016",
+   "name": "병적증명서 발급",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01002&CappBizCD=13000000016"
+  },
+  {
+   "code": "13100000026",
+   "name": "토지(임야)대장열람.등본",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000026"
+  },
+  {
+   "code": "15000000013",
+   "name": "토지이용계획확인 신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000013"
+  },
+  {
+   "code": "13100000027",
+   "name": "지적도(임야도)열람등본교부신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000027"
+  },
+  {
+   "code": "15000000098",
+   "name": "건축물대장등초본발급(열람)신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=15000000098"
+  }
+ ],
+ "건설업 등록증": [
+  {
+   "code": "15000000375",
+   "name": "건설기계대여업등록",
+   "desc": "건설기계사업 중 대여업을 하고자 하는 자가 건설기계관리법 등록 기준을 갖추어 등록신청하는 민원사무입니다.",
+   "dept": "국토교통부",
+   "meta": [
+    "시.도/시.군.구",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000375&tp_seq=01"
+  },
+  {
+   "code": "15000000388",
+   "name": "건설기계등록번호표지정사항변경신고",
+   "desc": "건설기계 등록번호표 제작자가 지정 받은 사항을 변경하고자 하는 때에 시·도지사에게 신고하기 위한 민원사무입니다.",
+   "dept": "국토교통부",
+   "meta": [
+    "시.도",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000388&tp_seq=01"
+  },
+  {
+   "code": "15000000386",
+   "name": "건설기계등록원부(갑)열람신청",
+   "desc": "건설기계의 등록원부(갑·을부) 발급·열람하기 위한 민원사무입니다.",
+   "dept": "국토교통부",
+   "meta": [
+    "시.군.구/차량등록사업소",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000386&tp_seq=02"
+  },
+  {
+   "code": "15000000385",
+   "name": "건설기계등록증재교부",
+   "desc": "건설기계소유자가 건설기계등록(검사)증을 분실하거나 훼손했을 때에 건설기계검사증을 다시 발급 받기 위해 신청하는 민원사무입니다.",
+   "dept": "국토교통부",
+   "meta": [
+    "시.군.구",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000385&tp_seq=01"
+  },
+  {
+   "code": "15000000397",
+   "name": "건설기계매매업등록",
+   "desc": "건설기계매매업을 운영하고자 하는 자가 등록신청하는 민원사무입니다.",
+   "dept": "국토교통부",
+   "meta": [
+    "시.군.구/시.도",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000397&tp_seq=01"
+  },
+  {
+   "code": "15000000378",
+   "name": "건설기계정비업등록",
+   "desc": "건설기계정비업을 운영하고자 하는 자가 등록신청하는 민원사무입니다.",
+   "dept": "국토교통부",
+   "meta": [
+    "시.군.구/시.도",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000378&tp_seq=01"
+  },
+  {
+   "code": "15000000230",
+   "name": "건설업등록-일반건설업(토목건축공사업,산업설비공사업)",
+   "desc": "건설업을 영위하고자 하는 자가 해당관청에 일반건설업 또는 전문건설업을 등록하는 민원사무입니다.",
+   "dept": "국토교통부",
+   "meta": [
+    "시.군.구/시.도",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09006&CappBizCD=15000000230&tp_seq=02"
+  },
+  {
+   "code": "13100000015",
+   "name": "주민등록표등본(초본)",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000015"
+  },
+  {
+   "code": "13100000016",
+   "name": "전입신고",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000016"
+  },
+  {
+   "code": "13100000084",
+   "name": "지방세 세목별 과세증명",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09002&CappBizCD=13100000084"
+  },
+  {
+   "code": "13000000016",
+   "name": "병적증명서 발급",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01002&CappBizCD=13000000016"
+  },
+  {
+   "code": "13100000026",
+   "name": "토지(임야)대장열람.등본",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000026"
+  },
+  {
+   "code": "15000000013",
+   "name": "토지이용계획확인 신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000013"
+  },
+  {
+   "code": "13100000027",
+   "name": "지적도(임야도)열람등본교부신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000027"
+  },
+  {
+   "code": "15000000098",
+   "name": "건축물대장등초본발급(열람)신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=15000000098"
+  }
+ ],
+ "국민연금 납부확인서": [
+  {
+   "code": "13100000015",
+   "name": "주민등록표등본(초본)",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000015"
+  },
+  {
+   "code": "13100000016",
+   "name": "전입신고",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000016"
+  },
+  {
+   "code": "13100000084",
+   "name": "지방세 세목별 과세증명",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09002&CappBizCD=13100000084"
+  },
+  {
+   "code": "13000000016",
+   "name": "병적증명서 발급",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01002&CappBizCD=13000000016"
+  },
+  {
+   "code": "13100000026",
+   "name": "토지(임야)대장열람.등본",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000026"
+  },
+  {
+   "code": "15000000013",
+   "name": "토지이용계획확인 신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000013"
+  },
+  {
+   "code": "13100000027",
+   "name": "지적도(임야도)열람등본교부신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000027"
+  },
+  {
+   "code": "15000000098",
+   "name": "건축물대장등초본발급(열람)신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=15000000098"
+  }
+ ],
+ "건강진단 결과": [
+  {
+   "code": "14900000609",
+   "name": "특수건강진단 정도관리 결과 이의신청",
+   "desc": "정도관리 평가결과에 이의가 있는 대상기관이 통보받은 날로부터 7일이내에 신청하는 민원사무입니다.",
+   "dept": "고용노동부",
+   "meta": [
+    "산업안전보건연구원/안전보건공단",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A05004&CappBizCD=14900000609&tp_seq="
+  },
+  {
+   "code": "13100000015",
+   "name": "주민등록표등본(초본)",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000015"
+  },
+  {
+   "code": "13100000016",
+   "name": "전입신고",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000016"
+  },
+  {
+   "code": "13100000084",
+   "name": "지방세 세목별 과세증명",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09002&CappBizCD=13100000084"
+  },
+  {
+   "code": "13000000016",
+   "name": "병적증명서 발급",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01002&CappBizCD=13000000016"
+  },
+  {
+   "code": "13100000026",
+   "name": "토지(임야)대장열람.등본",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000026"
+  },
+  {
+   "code": "15000000013",
+   "name": "토지이용계획확인 신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000013"
+  },
+  {
+   "code": "13100000027",
+   "name": "지적도(임야도)열람등본교부신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000027"
+  },
+  {
+   "code": "15000000098",
+   "name": "건축물대장등초본발급(열람)신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=15000000098"
+  }
+ ],
+ "자동차등록원부(을)": [
+  {
+   "code": "15000000334",
+   "name": "자동차등록원부(을)열람발급신청",
+   "desc": "... 하기 위하여 신청하는 민원사무입니다. * '자동차 등록원부등본(초본)' 관련 행정서식에 대한 간편이름은 ... 자동차원부갑 / (약호) C257A - 자동차등록원부(을) 등본(초본): (약칭) 자동차원부을 ...",
+   "dept": "국토교통부",
+   "meta": [
+    "시.도/차량등록사업소/시.군.구",
+    "인증서 필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A03007&CappBizCD=15000000334&tp_seq=03"
+  },
+  {
+   "code": "13100000015",
+   "name": "주민등록표등본(초본)",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000015"
+  },
+  {
+   "code": "13100000016",
+   "name": "전입신고",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000016"
+  },
+  {
+   "code": "13100000084",
+   "name": "지방세 세목별 과세증명",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09002&CappBizCD=13100000084"
+  },
+  {
+   "code": "13000000016",
+   "name": "병적증명서 발급",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01002&CappBizCD=13000000016"
+  },
+  {
+   "code": "13100000026",
+   "name": "토지(임야)대장열람.등본",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000026"
+  },
+  {
+   "code": "15000000013",
+   "name": "토지이용계획확인 신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000013"
+  },
+  {
+   "code": "13100000027",
+   "name": "지적도(임야도)열람등본교부신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000027"
+  },
+  {
+   "code": "15000000098",
+   "name": "건축물대장등초본발급(열람)신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=15000000098"
+  }
+ ],
+ "영문 증명서": [
+  {
+   "code": "14600000273",
+   "name": "영문장애인증명서 발급",
+   "desc": "장애인 서비스를 이용하고자 하는 경우 등 본인이 등록된 장애인임을 서면으로 증명할 필요가 있는 경우에 신청하는 민원입니다.",
+   "dept": "보건복지부",
+   "meta": [
+    "시.군.구",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A05001&CappBizCD=14600000273&tp_seq=02"
+  },
+  {
+   "code": "13404000019",
+   "name": "검정고시 성적증명서(영문) 발급",
+   "desc": "검정고시 응시생의 성적을 증명하는 서류입니다.",
+   "dept": "교육부",
+   "meta": [
+    "교육지원청/시.도교육청/지방자치단체",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A04001&CappBizCD=13404000019&tp_seq=03"
+  },
+  {
+   "code": "13404000021",
+   "name": "검정고시 합격증명서(영문) 발급",
+   "desc": "검정고시 합격자를 증명하는 서류입니다.",
+   "dept": "교육부",
+   "meta": [
+    "지방자치단체/시.도교육청/교육지원청",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A04001&CappBizCD=13404000021&tp_seq=03"
+  },
+  {
+   "code": "13410000016",
+   "name": "성적증명서 중, 고(영문)",
+   "desc": "중·고등학교 성적을 증명하는 서류입니다.(공·사립학교는 시·도 조례 등에 따르며 수수료, 구비 서류 등이 상이할 수 있음) 접수는 시·도교육청, 교육지원청, 초·중등학교, 국·공립대학교, ...",
+   "dept": "교육부",
+   "meta": [
+    "교육지원청/초중등학교/시.도교육청/지방자치단체/대학(교)",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A04001&CappBizCD=13410000016&tp_seq=03"
+  },
+  {
+   "code": "13200000049",
+   "name": "영문 운전경력증명발급",
+   "desc": "운전자의 법규위반, 사고내역 등 운전경력을 조회하여 발급받고자 하는 경우 신청하는 민원사무입니다",
+   "dept": "경찰청",
+   "meta": [
+    "경찰서",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A08004&CappBizCD=13200000049&tp_seq=02"
+  },
+  {
+   "code": "12100000011",
+   "name": "납세증명서 발급",
+   "desc": "... 납부기한연장액, 압류·매각의 유예액 등을 제외하고는 다른 국세를 체납한 사실이 없다는 증명서를 발급받고자 하는 자가 관할 세무서장에게 신청하는 민원입니다. 납세증명서(영문) (약호) C283B",
+   "dept": "국세청",
+   "meta": [
+    "시군구 및 읍면동 출장소/세무서",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09002&CappBizCD=12100000011&tp_seq=01"
+  },
+  {
+   "code": "13404000041",
+   "name": "학위증명서(영문)",
+   "desc": "학점은행제로 취득한 학위증명 신청서(학사, 전문학사)입니다.",
+   "dept": "교육부",
+   "meta": [
+    "국가평생교육진흥원",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A04001&CappBizCD=13404000041&tp_seq=02"
+  },
+  {
+   "code": "13410000017",
+   "name": "유치원 및 초중등학교 재학증명서(영문) 발급",
+   "desc": "유·초·중·고등학교에 재학하고 있음을 증명하는 서류입니다.(공·사립학교는 시·도 조례 등에 따르며 수수료, 구비 서류 등이 상이할 수 있음) 접수는 시·도교육청, 교육지원청, 유·초·중등학교, ...",
+   "dept": "교육부",
+   "meta": [
+    "초중등학교/시.도교육청/교육지원청/대학(교)/유치원/지방자치단체",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A04001;A04007&CappBizCD=13410000017&tp_seq=02"
+  },
+  {
+   "code": "14700000611",
+   "name": "의료기기 허가사항 확인 등(영문증명서 발급 등)",
+   "desc": "허가 및 신고사항 등에 대하여 영문으로 확인 또는 증명을 받고자 하는 경우 신청하는 민원입니다.",
+   "dept": "식품의약품안전처",
+   "meta": [
+    "지방식품의약품안전청/식품의약품안전처",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09006&CappBizCD=14700000611&tp_seq="
+  },
+  {
+   "code": "14700000481",
+   "name": "수출 식품등의 영문증명 신청",
+   "desc": "... 수입국으로부터 수출대상 품목에 대하여 정부기관이 발행한 관련 영문증명서 및 수출수산가공식품의 중국 통관 지원을 위해 발급되고 있는 \"수산식품위생증명서\" 첨부 요청에 따라 발급하는 민원입니다.",
+   "dept": "식품의약품안전처",
+   "meta": [
+    "식품의약품안전처/지방식품의약품안전청",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09006&CappBizCD=14700000481&tp_seq="
+  },
+  {
+   "code": "13100000015",
+   "name": "주민등록표등본(초본)",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000015"
+  },
+  {
+   "code": "13100000016",
+   "name": "전입신고",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000016"
+  },
+  {
+   "code": "13100000084",
+   "name": "지방세 세목별 과세증명",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09002&CappBizCD=13100000084"
+  },
+  {
+   "code": "13000000016",
+   "name": "병적증명서 발급",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01002&CappBizCD=13000000016"
+  },
+  {
+   "code": "13100000026",
+   "name": "토지(임야)대장열람.등본",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000026"
+  },
+  {
+   "code": "15000000013",
+   "name": "토지이용계획확인 신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000013"
+  },
+  {
+   "code": "13100000027",
+   "name": "지적도(임야도)열람등본교부신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000027"
+  },
+  {
+   "code": "15000000098",
+   "name": "건축물대장등초본발급(열람)신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=15000000098"
+  }
+ ],
+ "수사경력": [
+  {
+   "code": "13200000062",
+   "name": "각종 범죄경력조회 신청",
+   "desc": "본인의 범죄경력 및 수사경력의 내용을 확인하기 위해 본인이 신청하는 경우 또는 각종 개별법령에 따라 본인 또는 동의서를 받은 타인의 범죄경력조회를 신청하는 경우에 관할 경찰관서에 범죄경력조회를 신청하는 ...",
+   "dept": "경찰청",
+   "meta": [
+    "경찰서/시도경찰청",
+    "인증서 필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A08003&CappBizCD=13200000062&tp_seq="
+  },
+  {
+   "code": "13100000015",
+   "name": "주민등록표등본(초본)",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000015"
+  },
+  {
+   "code": "13100000016",
+   "name": "전입신고",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000016"
+  },
+  {
+   "code": "13100000084",
+   "name": "지방세 세목별 과세증명",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09002&CappBizCD=13100000084"
+  },
+  {
+   "code": "13000000016",
+   "name": "병적증명서 발급",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01002&CappBizCD=13000000016"
+  },
+  {
+   "code": "13100000026",
+   "name": "토지(임야)대장열람.등본",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000026"
+  },
+  {
+   "code": "15000000013",
+   "name": "토지이용계획확인 신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000013"
+  },
+  {
+   "code": "13100000027",
+   "name": "지적도(임야도)열람등본교부신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000027"
+  },
+  {
+   "code": "15000000098",
+   "name": "건축물대장등초본발급(열람)신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=15000000098"
+  }
+ ],
+ "주민등록증": [
+  {
+   "code": "12500000065",
+   "name": "북한이탈 주민등록 확인서 발급",
+   "desc": "북한이탈주민의 보호 및 정착지원에 관한 법률에 따른 북한이탈주민임을 증명하기 위한 서류발급을 신청하는 민원사무입니다.",
+   "dept": "통일부",
+   "meta": [
+    "읍.면.동/통일부/각 시도/시.군.구",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A10004&CappBizCD=12500000065&tp_seq=01"
+  },
+  {
+   "code": "13100000015",
+   "name": "주민등록표 등본 발급",
+   "desc": "주민등록표 등본 또는 주민등록표 초본을 발급받기 위한 민원입니다. 주민등록표 등본에는 한 세대의 모든 구성원의 주민등록 사항이 표시되고, 주민등록표 초본에는 한 사람의 자세한 주민등록 ...",
+   "dept": "행정안전부",
+   "meta": [
+    "시군구 및 읍면동 출장소",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01010&CappBizCD=13100000015&tp_seq=01"
+  },
+  {
+   "code": "13110000039",
+   "name": "주민등록 관련 통보서비스(전입신고, 세대주변경, 주민등록증, 주민등록표, 주소변경사실)",
+   "desc": "... 세대주 변경 사실을 변경 전 세대주에게 통보 3. 주민등록증: 주민등록증의 발급 또는 재발급 사실을 본인에게 통보 4. 주민등록표 등본(초본): 본인 또는 본인이 아닌 사람(기관)이 주민등록표를 ...",
+   "dept": "행정안전부",
+   "meta": [
+    "읍.면.동/출장소",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13110000039&tp_seq=01"
+  },
+  {
+   "code": "13100000013",
+   "name": "주민등록증 신규 발급신청",
+   "desc": "주민등록이 된 자 중 17세 이상인 자가 주민등록증을 신규 발급받고자 할 때 신청하는 민원사무입니다. 민원 신청은 전국 읍면동에서 가능하며, 정부24로 신청시 지문등록을 위하여 지정한 ...",
+   "dept": "행정안전부",
+   "meta": [
+    "읍.면.동/출장소",
+    "인증서 필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01010&CappBizCD=13100000013&tp_seq=01"
+  },
+  {
+   "code": "13100000018",
+   "name": "주민등록증재발급신청",
+   "desc": "주민등록증 분실, 훼손 등의 사유로 주민등록증을 재발급 받고자 할 때 신청하는 민원사무입니다.",
+   "dept": "행정안전부",
+   "meta": [
+    "읍.면.동/출장소",
+    "인증서 필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01010&CappBizCD=13100000018&tp_seq=01"
+  },
+  {
+   "code": "13100000019",
+   "name": "주민등록증분실신고(철회)",
+   "desc": "주민등록증을 분실한 자가 단순히 분실한 사실을 신고하거나, 분실신고를 철회할 때 사용하는 민원사무입니다. ※ 모바일 주민등록증 분실신고는 모바일 신분증 홈페이지(mobileid.go.kr) ...",
+   "dept": "행정안전부",
+   "meta": [
+    "읍.면.동",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01010&CappBizCD=13100000019&tp_seq=01"
+  },
+  {
+   "code": "13100000016",
+   "name": "전입신고",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000016"
+  },
+  {
+   "code": "13100000084",
+   "name": "지방세 세목별 과세증명",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09002&CappBizCD=13100000084"
+  },
+  {
+   "code": "13000000016",
+   "name": "병적증명서 발급",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01002&CappBizCD=13000000016"
+  },
+  {
+   "code": "13100000026",
+   "name": "토지(임야)대장열람.등본",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000026"
+  },
+  {
+   "code": "15000000013",
+   "name": "토지이용계획확인 신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000013"
+  },
+  {
+   "code": "13100000027",
+   "name": "지적도(임야도)열람등본교부신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000027"
+  },
+  {
+   "code": "15000000098",
+   "name": "건축물대장등초본발급(열람)신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=15000000098"
+  }
+ ],
+ "가족관계등록부": [
+  {
+   "code": "10601000001",
+   "name": "한부모가족 증명서 발급",
+   "desc": "「한부모가족지원법」에 따른 한부모가족 보호대상자 증명에 관한 민원입니다.",
+   "dept": "성평등가족부",
+   "meta": [
+    "특별자치도/시.군.구/특별자치시",
+    "인증서 필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A05006&CappBizCD=10601000001&tp_seq=01"
+  },
+  {
+   "code": "13100000016",
+   "name": "전입신고",
+   "desc": "... 거주지에 전입한 날부터 14일 이내에 주소지변경 및 등록을 위한 전입사실을 새로운 거주지 관할기관에 신고하는 ... 전입하는 분들의 신분증을 꼭 지참해야 함. 다만, 가족관계(배우자, 직계혈족)일 경우에는 신고자 본인만 ...",
+   "dept": "행정안전부",
+   "meta": [
+    "출장소/읍.면.동",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01010&CappBizCD=13100000016&tp_seq=01"
+  },
+  {
+   "code": "97400000004",
+   "name": "가족관계등록부등의 증명서 발급",
+   "desc": "... 혼인, 사망 등 가족관계의 발생 및 변동에 관한 증명서를 발급받기 위한 민원입니다. 가족관계증명서, 기본증명서, ... 등록기준지, 성명, 성별, 본, 출생연월일, 주민등록번호는 공통사항입니다. 1. 가족관계증명서: ...",
+   "dept": "대법원",
+   "meta": [
+    "시.구.읍.면/동",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01008&CappBizCD=97400000004&tp_seq="
+  },
+  {
+   "code": "12700000045",
+   "name": "출생신고",
+   "desc": "신생아 출생시 가족관계등록부 및 주민등록에 등록하기 위하여 시·읍·면의 장에게 신고하는 민원입니다. ... 본 민원사무안내에 관한 사항은 해당 관할 각 가족관계등록 관서로 문의하여 주시기 바랍니다. ...",
+   "dept": "대법원",
+   "meta": [
+    "읍.면.동/시.구.읍.면",
+    "인증서 필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01008&CappBizCD=12700000045&tp_seq="
+  },
+  {
+   "code": "12700000044",
+   "name": "제적부의 등본(초본) 발급",
+   "desc": "... 민원입니다. 2008. 1. 1. 호주제가 폐지되고 가족관계의 등록 등에 관한 법률이 시행됨에 따라 가족관계등록부가 ... 실종선고, 부재선고 등의 사유로 호적에서 제적된 가족은 가족관계등록부가 작성되지 않았으므로 그 증명서가 ...",
+   "dept": "대법원",
+   "meta": [
+    "시.구.읍.면",
+    "인증서 필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01008&CappBizCD=12700000044&tp_seq="
+  },
+  {
+   "code": "12700000076",
+   "name": "가족관계등록부 정정신청",
+   "desc": "가족관계등록부의 기재가 법률상 무효인 것 그 기재에 착오·오류가 있을 때에 이를 진정한 신분관계와 ... 민원사무안내에 관한 사항은 해당 관할 각 가족관계등록 관서로 문의하여 주시기 바랍니다.",
+   "dept": "대법원",
+   "meta": [
+    "시.구.읍.면",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01008&CappBizCD=12700000076&tp_seq="
+  },
+  {
+   "code": "12700000077",
+   "name": "가족관계등록부 존재신고",
+   "desc": "가족관계등록부가 분명하지 아니한 자 또는 가족관계등록부가 없는 자에 관한 신고가 수리된 후 분명하여진 ... 본 민원사무안내에 관한 사항은 해당 관할 각 가족관계등록 관서로 문의하여 주시기 바랍니다.",
+   "dept": "대법원",
+   "meta": [
+    "시.구.읍.면",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01008&CappBizCD=12700000077&tp_seq="
+  },
+  {
+   "code": "12700000081",
+   "name": "수리증명서 교부 신청 (가족관계등록부 등의 증명서)",
+   "desc": "각종 가족관계등록 제신고를 할 때 수리하였다는 내용의 증명을 시·읍·면의 장에게 신청하는 민원입니다. 본 민원사무안내에 관한 사항은 해당 관할 각 가족관계등록관서로 문의하여 주시기 바랍니다.",
+   "dept": "대법원",
+   "meta": [
+    "시.구.읍.면",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01008&CappBizCD=12700000081&tp_seq="
+  },
+  {
+   "code": "17410000030",
+   "name": "여수ㆍ순천 10ㆍ19사건 희생자 가족관계등록부 작성(정정) 결정 신청",
+   "desc": "여순사건법시행령제14조제1항에 따라 가족관계등록부를 작성하거나 그 기록을 정정하기 위하여 위원회의 결정을 받으려는 사람은 별지 제8호서식의 희생자 가족관계등록부 작성(정정) 결정 신청서에 ...",
+   "dept": "행정안전부",
+   "meta": [
+    "국무총리소속 여순사건위원회",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01008&CappBizCD=17410000030&tp_seq="
+  },
+  {
+   "code": "17410000027",
+   "name": "제주4.3사건 희생자 및 유족의 가족관계등록부 작성 정정",
+   "desc": "제주4.3사건 피해로 인하여 희생자의 가족관계등록부가 작성되어 있지 아니하거나 사실과 다르게 기록된 경우 법 제12조에 따른 위원회 결정을 받기 위하여 영 제13호에서 정하는 서류를 ...",
+   "dept": "행정안전부",
+   "meta": [
+    "제주특별자치도 제주시/제주특별자치도/제주특별자치도 서귀포시",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01007&CappBizCD=17410000027&tp_seq="
+  },
+  {
+   "code": "13100000015",
+   "name": "주민등록표등본(초본)",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000015"
+  },
+  {
+   "code": "13100000084",
+   "name": "지방세 세목별 과세증명",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09002&CappBizCD=13100000084"
+  },
+  {
+   "code": "13000000016",
+   "name": "병적증명서 발급",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01002&CappBizCD=13000000016"
+  },
+  {
+   "code": "13100000026",
+   "name": "토지(임야)대장열람.등본",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000026"
+  },
+  {
+   "code": "15000000013",
+   "name": "토지이용계획확인 신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000013"
+  },
+  {
+   "code": "13100000027",
+   "name": "지적도(임야도)열람등본교부신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000027"
+  },
+  {
+   "code": "15000000098",
+   "name": "건축물대장등초본발급(열람)신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=15000000098"
+  }
+ ],
+ "사업자등록 사실증명": [
+  {
+   "code": "12100000352",
+   "name": "사실증명(사업자등록사실여부)",
+   "desc": "...업자등록사실여부(3)체납내역(4)주택자금등 소득공제사실여부(5)사업자등록변경내역(6)대표자등록내역(7)공동사업자내역(8)사업자단위과세 승인시 지점사업자등록번호 직권말소 내역(9)...",
+   "dept": "국세청",
+   "meta": [
+    "세무서/시군구 및 읍면동 출장소",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09002&CappBizCD=12100000352&tp_seq=02"
+  },
+  {
+   "code": "13710000021",
+   "name": "뉴스통신사업 변경등록",
+   "desc": "... 각 호의 서류(전자문서를 포함한다)를 첨부 1. 뉴스통신사업 등록증 2. 변경사실을 증명하는 자료 3. 뉴스통신사업자의 대표이사 또는 편집인의 가족관계 기록사항에 관한 증명서 ...",
+   "dept": "문화체육관광부",
+   "meta": [
+    "문화체육관광부",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A07006&CappBizCD=13710000021&tp_seq="
+  },
+  {
+   "code": "13404000105",
+   "name": "평생교육시설 설치신고(원격, 사업장부설, 시민단체부설, 언론기관부설, 지식·인력개발사업관련)",
+   "desc": "... 서류(근로계약서 등) 4. 언론기관부설 평생교육시설 : ①언론기관 증명서류(언론기관등록증 등) ②전문인력 5명 이상 증빙 서류(근로계약서 등) 5. 지식·인력개발사업관련 평생교육시설 : ...",
+   "dept": "교육부",
+   "meta": [
+    "교육지원청",
+    "인증서 불필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A04002&CappBizCD=13404000105&tp_seq="
+  },
+  {
+   "code": "13100000015",
+   "name": "주민등록표등본(초본)",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000015"
+  },
+  {
+   "code": "13100000016",
+   "name": "전입신고",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000016"
+  },
+  {
+   "code": "13100000084",
+   "name": "지방세 세목별 과세증명",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09002&CappBizCD=13100000084"
+  },
+  {
+   "code": "13000000016",
+   "name": "병적증명서 발급",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01002&CappBizCD=13000000016"
+  },
+  {
+   "code": "13100000026",
+   "name": "토지(임야)대장열람.등본",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000026"
+  },
+  {
+   "code": "15000000013",
+   "name": "토지이용계획확인 신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000013"
+  },
+  {
+   "code": "13100000027",
+   "name": "지적도(임야도)열람등본교부신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000027"
+  },
+  {
+   "code": "15000000098",
+   "name": "건축물대장등초본발급(열람)신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=15000000098"
+  }
+ ],
+ "수급자격증": [
+  {
+   "code": "14900000493",
+   "name": "고용관리비용수급자격인정 신청",
+   "desc": "장애인 작업지도원을 배치한 사업주에 대해 고용관리비용을 지원하기 위한 수급자격인정 관련 민원사무입니다.",
+   "dept": "고용노동부",
+   "meta": [
+    "한국장애인고용공단",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A05004&CappBizCD=14900000493&tp_seq=01"
+  },
+  {
+   "code": "14900000067",
+   "name": "고용보험 수급자격증 재발급신청",
+   "desc": "수급자격자가 교부받은 수급자격증이 못쓰게 되거나 이를 잃어버린 경우에 신청하는 민원사무입니다.",
+   "dept": "고용노동부",
+   "meta": [
+    "지방고용노동관서",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A05007&CappBizCD=14900000067&tp_seq="
+  },
+  {
+   "code": "14900000068",
+   "name": "고용보험 수급자격증 기재사항 변경·정정 신고, 실업인정일 변경 신청",
+   "desc": "수급자격자가 대통령령에 의한 이름, 주민등록번호 및 주소의 변경 또는 정정을 신고하고자 하는 경우에 신고하는 민원사무입니다.",
+   "dept": "고용노동부",
+   "meta": [
+    "지방고용노동관서",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A05007&CappBizCD=14900000068&tp_seq="
+  },
+  {
+   "code": "14900000076",
+   "name": "고용보험 조기재취업수당청구",
+   "desc": "수급자격자가 안정된 직업에 재취직하거나 스스로 영리를 목적으로하는 사업을 영위하는 경우에 조기재취직 수당을 지급받고자 청구하는 민원사무입니다.",
+   "dept": "고용노동부",
+   "meta": [
+    "지방고용노동청",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A05007&CappBizCD=14900000076&tp_seq="
+  },
+  {
+   "code": "14900000077",
+   "name": "광역 구직활동비 청구",
+   "desc": "수급자격자가 직업인정기관의 소개에 따라 광범위한 지역에 걸쳐 구직활동을 하고 구직활동비를 지급받고자할 때 청구하는 민원사무입니다.",
+   "dept": "고용노동부",
+   "meta": [
+    "지방고용노동관서",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A05007&CappBizCD=14900000077&tp_seq="
+  },
+  {
+   "code": "14900000073",
+   "name": "미지급 실업급여 청구",
+   "desc": "수급자격자가 사망한 경우 그 수급자격자에게 지급되어야 할 미지급된 구직급여의 지급을 유족 등이 청구할 경우에 신청하는 민원사무입니다.",
+   "dept": "고용노동부",
+   "meta": [
+    "지방고용노동관서",
+    "인증서 필요"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A05007&CappBizCD=14900000073&tp_seq="
+  },
+  {
+   "code": "14900000070",
+   "name": "실업인정(국민연금 가입기간 추가 산입) 신청",
+   "desc": "수급자격자가 실업의 인정을 받기 위해 신청하는 민원입니다.",
+   "dept": "고용노동부",
+   "meta": [
+    "국민연금공단/지방고용노동청",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A05007&CappBizCD=14900000070&tp_seq="
+  },
+  {
+   "code": "14900000078",
+   "name": "이주비 청구",
+   "desc": "수급자격자가 직업안정기관이 소개한 직업에 취업 및 지시한 훈련 등을 받기 위하여 거주지를 이전하는 경우에 신청하는 민원사무입니다.",
+   "dept": "고용노동부",
+   "meta": [
+    "지방고용노동관서",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A05007&CappBizCD=14900000078&tp_seq="
+  },
+  {
+   "code": "14920000087",
+   "name": "취업지원 유예 신청",
+   "desc": "수급자격자 또는 수급자는 취업지원서비스에 참여하기 어려운 경우에는 수급자격자로 결정된 날부터 2년 이내의 범위에서 해당사유가 해소되는데 필요한 기간에 한차례만 취업지원의 유예를 신청하는 ...",
+   "dept": "고용노동부",
+   "meta": [
+    "지방고용노동청",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A05004&CappBizCD=14920000087&tp_seq="
+  },
+  {
+   "code": "14920000088",
+   "name": "취업지원서비스 재참여 신청",
+   "desc": "수급자격자 또는 수급자가 취업지원의 유예기간이 만료되거나 유예사유가 해소된 경우에 그기간이 만료된 날 또는 그 유예 사유가 해소된 날부터 30이내에 취업지원서비스에 다시 참여신청하는 ...",
+   "dept": "고용노동부",
+   "meta": [
+    "지방고용노동청",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A05004&CappBizCD=14920000088&tp_seq="
+  },
+  {
+   "code": "13100000015",
+   "name": "주민등록표등본(초본)",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000015"
+  },
+  {
+   "code": "13100000016",
+   "name": "전입신고",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000016"
+  },
+  {
+   "code": "13100000084",
+   "name": "지방세 세목별 과세증명",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09002&CappBizCD=13100000084"
+  },
+  {
+   "code": "13000000016",
+   "name": "병적증명서 발급",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01002&CappBizCD=13000000016"
+  },
+  {
+   "code": "13100000026",
+   "name": "토지(임야)대장열람.등본",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000026"
+  },
+  {
+   "code": "15000000013",
+   "name": "토지이용계획확인 신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000013"
+  },
+  {
+   "code": "13100000027",
+   "name": "지적도(임야도)열람등본교부신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000027"
+  },
+  {
+   "code": "15000000098",
+   "name": "건축물대장등초본발급(열람)신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=15000000098"
+  }
+ ],
+ "외국인등록증": [
+  {
+   "code": "12700000027",
+   "name": "외국인등록사실증명",
+   "desc": "외국인이 외국인등록사실을 증명받고자 출입국·외국인청(출장소), 출입국·외국인사무소(출장소) 또는 시.군.구(출장소), 읍.면·동(출장소)에 신청하는 민원입니다.",
+   "dept": "법무부",
+   "meta": [
+    "출입국·외국인청(출장소)/시군구 및 읍면동 출장소/출입국·외국인사무소(출장소)",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01010&CappBizCD=12700000027&tp_seq=01"
+  },
+  {
+   "code": "13100000015",
+   "name": "주민등록표 등본 발급",
+   "desc": "주민등록표 등본 또는 주민등록표 초본을 발급받기 위한 민원입니다. 주민등록표 등본에는 한 세대의 ... 방문하여 발급받을 수 있습니다.) 신청자가 외국인이면, 주민등록법 시행령 제47조제1항에 따라 다음의 ...",
+   "dept": "행정안전부",
+   "meta": [
+    "시군구 및 읍면동 출장소",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01010&CappBizCD=13100000015&tp_seq=01"
+  },
+  {
+   "code": "14110000005",
+   "name": "외국인투자기업 등록말소(자유무역지역)",
+   "desc": "자유무역지역내의 외국인투자가가 외국인투자기업등록말소를 신청하는 사무",
+   "dept": "산업통상부",
+   "meta": [
+    "자유무역지역관리원",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A04006&CappBizCD=14110000005&tp_seq=01"
+  },
+  {
+   "code": "13100000014",
+   "name": "주민등록표 열람",
+   "desc": "주민등록표 등본 또는 주민등록표 초본을 열람하기 위한 민원입니다. 주민등록표 등본에는 한 세대의 ... (주민등록법 시행령 제47조제1항) 1. 주민등록표 등본에 표시된 외국인: 신청자가 속한 세대의 ...",
+   "dept": "행정안전부",
+   "meta": [
+    "시군구 및 읍면동 출장소",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01010&CappBizCD=13100000014&tp_seq=01"
+  },
+  {
+   "code": "12700000095",
+   "name": "등록외국인의 출국을 위한 체류기간 연장허가",
+   "desc": "등록외국인이 출국준비를 위하여 30일 미만의 연장을 받기 위하여 신청하는 민원 입니다.",
+   "dept": "법무부",
+   "meta": [
+    "출입국·외국인사무소(출장소)/출입국·외국인청(출장소)",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01008&CappBizCD=12700000095&tp_seq="
+  },
+  {
+   "code": "12700000026",
+   "name": "외국인 체류지변경신고",
+   "desc": "외국인등록을 한 외국인이 체류지를 변경하였을 때 새로운 체류지를 관할 하는 지방출입국·외국인관서나 새로운 체류지의 시.군.구청 또는 읍.면.동의 주민센터를 방문하여 체류지 변경을 신고하는 ...",
+   "dept": "법무부",
+   "meta": [
+    "",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01010&CappBizCD=12700000026&tp_seq="
+  },
+  {
+   "code": "12700000093",
+   "name": "재입국허가",
+   "desc": "등록외국인이 체류자격을 유지하면서 출입국을 하기 위하여 출국전에 신청하는 민원 입니다.",
+   "dept": "법무부",
+   "meta": [
+    "출입국·외국인사무소(출장소)/출입국·외국인청(출장소)",
+    "인증서 필요(본인)"
+   ],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01008&CappBizCD=12700000093&tp_seq="
+  },
+  {
+   "code": "13100000016",
+   "name": "전입신고",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01004&CappBizCD=13100000016"
+  },
+  {
+   "code": "13100000084",
+   "name": "지방세 세목별 과세증명",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09002&CappBizCD=13100000084"
+  },
+  {
+   "code": "13000000016",
+   "name": "병적증명서 발급",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01002&CappBizCD=13000000016"
+  },
+  {
+   "code": "13100000026",
+   "name": "토지(임야)대장열람.등본",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000026"
+  },
+  {
+   "code": "15000000013",
+   "name": "토지이용계획확인 신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A09005&CappBizCD=15000000013"
+  },
+  {
+   "code": "13100000027",
+   "name": "지적도(임야도)열람등본교부신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=13100000027"
+  },
+  {
+   "code": "15000000098",
+   "name": "건축물대장등초본발급(열람)신청",
+   "desc": "",
+   "dept": "",
+   "meta": [],
+   "url": "https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=&CappBizCD=15000000098"
+  }
+ ]
+}

@@ -28,13 +28,25 @@ UI = r"""(function () {
   function nz(s) { return String(s == null ? '' : s).toLowerCase().replace(/\s+/g, '').replace(/[()\[\]·ㆍ.,\-]/g, ''); }
 
   // 카드 하나 — 누르면 그 기관의 공식 발급 페이지가 새 탭으로 바로 열립니다
+  // 수수료 배지 — 무료는 금색, 유료는 회색
+  function feeBadge(d) {
+    var f = String(d.fee || '').trim();
+    if (!f) return '';
+    var free = f.indexOf('무료') === 0;
+    return '<span class="shrink-0 rounded-full px-1.5 py-[1px] text-[9.5px] font-extrabold leading-none ' +
+      (free ? 'bg-[#f7edcf] text-[#8a6d1f]' : 'bg-[#eef2f7] text-[#475569]') + '">' + esc(f) + '</span>';
+  }
+
   function card(d) {
     return '<a href="' + esc(d.url) + '" target="_blank" rel="noopener" data-instant="' + esc(d.id) + '" ' +
       'class="group flex items-start gap-2.5 rounded-lg border border-[#e5e7eb] bg-white hover:border-[#1e293b] hover:shadow-[0_2px_10px_rgba(15,23,42,.07)] px-3 py-2.5 transition">' +
       '<span class="shrink-0 w-7 h-7 rounded-md bg-[#f1f5f9] group-hover:bg-[#1e293b] text-[#1e293b] group-hover:text-white flex items-center justify-center transition">' +
         '<i class="fa-solid fa-globe text-[11px]"></i></span>' +
       '<span class="min-w-0 flex-1">' +
-        '<span class="block text-[13px] font-bold text-[#0f172a] truncate" title="' + esc(d.name) + '">' + esc(d.name) + '</span>' +
+        '<span class="flex items-baseline gap-1">' +
+          '<span class="block text-[13px] font-bold text-[#0f172a] truncate" title="' + esc(d.name) + '">' + esc(d.name) + '</span>' +
+          feeBadge(d) +
+        '</span>' +
         '<span class="block text-[10.5px] font-semibold text-[#64748b] truncate">' + esc(d.issuer) + '</span>' +
         '<span class="block text-[10.5px] text-[#475569] leading-snug mt-0.5">' + esc(d.hint) + '</span>' +
       '</span>' +
