@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v89'; // v89: 법제처 333종 소관부처 재배정(법제처 1,045→712) · v88 서식 1,940종 추가(총 8,789) · 인터넷 즉시발급 47종 · 구독 월 2,500원
+const CACHE = 'seosikwang-v90'; // v90: 서식 1,448종 추가 — 총 10,237종(10,000종 돌파) · 혼자하기 가이드 필요서류·발급경로 · v89 법제처 재배정
 const SHELL = ['./', './index.html', './requests.html', './app.js', './requests.js', './rating.js', './guides.js', './instant.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './company.js', './vendor/jszip.min.js', './pkl-auth.js', './sw-sub.js', './forms.js', './examples.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
