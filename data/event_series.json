@@ -24,7 +24,7 @@
    {
     "type": "xlsx",
     "url": "forms/event/ev-opening-ceremony-order.xlsx",
-    "size": 13093,
+    "size": 12317,
     "filename": "ev-opening-ceremony-order.xlsx",
     "label": "엑셀"
    }
@@ -59,7 +59,7 @@
    {
     "type": "xlsx",
     "url": "forms/event/ev-wedding-ceremony-order.xlsx",
-    "size": 13052,
+    "size": 12289,
     "filename": "ev-wedding-ceremony-order.xlsx",
     "label": "엑셀"
    }
@@ -95,7 +95,7 @@
    {
     "type": "xlsx",
     "url": "forms/event/ev-announcement-scripts.xlsx",
-    "size": 12742,
+    "size": 12042,
     "filename": "ev-announcement-scripts.xlsx",
     "label": "엑셀"
    }
@@ -301,7 +301,7 @@
    {
     "type": "xlsx",
     "url": "forms/event/ev-year-end-dinner-order.xlsx",
-    "size": 12875,
+    "size": 12146,
     "filename": "ev-year-end-dinner-order.xlsx",
     "label": "엑셀"
    }
@@ -336,7 +336,7 @@
    {
     "type": "xlsx",
     "url": "forms/event/ev-toast-collection.xlsx",
-    "size": 12872,
+    "size": 12170,
     "filename": "ev-toast-collection.xlsx",
     "label": "엑셀"
    }
@@ -371,7 +371,7 @@
    {
     "type": "xlsx",
     "url": "forms/event/ev-business-report-order.xlsx",
-    "size": 13241,
+    "size": 13419,
     "filename": "ev-business-report-order.xlsx",
     "label": "엑셀"
    }

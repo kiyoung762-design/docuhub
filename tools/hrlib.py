@@ -20,6 +20,8 @@ from openpyxl.worksheet.properties import PageSetupProperties
 from openpyxl.worksheet.page import PageMargins
 from openpyxl.chart import BarChart, LineChart, Reference
 
+import layouts  # noqa: E402  5가지 레이아웃(계약·보고·점검·대장·미니멀)
+
 from docx import Document
 from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -654,6 +656,15 @@ def _dguide(doc, spec):
 
 # ---------------------------------------------------------------- 렌더
 def render_xlsx(spec, path):
+    """5가지 레이아웃 중 하나로 그립니다.
+
+    spec['layout'] 이 있으면 그것, 없으면 이름 키워드로 고릅니다(계약·보고·점검·대장·미니멀).
+    레이아웃 모듈이 작성 안내 시트를 같은 워크북에 붙입니다.
+    """
+    return layouts.render_xlsx(spec, path, spec.get("layout") or layouts.pick(spec), guide=_guide)
+
+
+def _render_xlsx_legacy(spec, path):
     wb = openpyxl.Workbook()
     ws = wb.active
     ws.title = spec.get("sheet", spec["name"][:26])

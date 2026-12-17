@@ -64,29 +64,59 @@ def main():
 
     drawn = set()
     for (r, c), (r2, c2) in merges.items():
-        fc = _fill(ws.cell(r, c))
+        anchor = ws.cell(r, c)
+        fc = _fill(anchor)
+        box = [xs[c - 1], ys[r - 1], xs[c2], ys[r2]]
         if fc:
-            d.rectangle([xs[c - 1], ys[r - 1], xs[c2], ys[r2]], fill=fc)
-        d.rectangle([xs[c - 1], ys[r - 1], xs[c2], ys[r2]], outline=(90, 100, 120))
+            d.rectangle(box, fill=fc)
+        # 병합 범위는 '실제 칸에 그어진 선'만 그립니다(미리보기 사각형은 원본에 없음)
+        _edges(d, ws, r, c, r2, c2, box, xs, ys)
         for rr in range(r, r2 + 1):
             for cc in range(c, c2 + 1):
                 drawn.add((rr, cc))
-        _text(d, ws.cell(r, c).value, xs[c - 1], ys[r - 1], xs[c2], ys[r2], font, fs,
-              ink=_ink(ws.cell(r, c)))
+        if anchor.value is not None:
+            _text(d, anchor.value, xs[c - 1], ys[r - 1], xs[c2], ys[r2], font, fs,
+                  ink=_ink(anchor), align=anchor.alignment.horizontal if anchor.alignment else None)
     for r in range(1, max_row + 1):
         for c in range(1, max_col + 1):
             cell = ws.cell(r, c)
             if (r, c) in drawn:
                 continue
+            box = [xs[c - 1], ys[r - 1], xs[c], ys[r]]
             fc = _fill(cell)
             if fc:
-                d.rectangle([xs[c - 1], ys[r - 1], xs[c], ys[r]], fill=fc)
-            if cell.border and cell.border.left and cell.border.left.style:
-                d.rectangle([xs[c - 1], ys[r - 1], xs[c], ys[r]], outline=(90, 100, 120))
-            if cell.value:
-                _text(d, cell.value, xs[c - 1], ys[r - 1], xs[c], ys[r], font, fs, ink=_ink(cell))
+                d.rectangle(box, fill=fc)
+            _edges(d, ws, r, c, r, c, box, xs, ys)
+            if cell.value is not None:
+                _text(d, cell.value, xs[c - 1], ys[r - 1], xs[c], ys[r], font, fs, ink=_ink(cell),
+                      align=cell.alignment.horizontal if cell.alignment else None)
     img.save(args.png)
     print(args.png, img.size, "rows", max_row, "cols", max_col, "merges", len(merges))
+
+
+def _edges(d, ws, r, c, r2, c2, box, xs, ys):
+    """칸(또는 병합 범위)의 실제 테두리만 그립니다."""
+    def has(fn, cells):
+        for cell in cells:
+            b = cell.border
+            side = getattr(b, fn) if b else None
+            if side is not None and side.style:
+                return side.style
+        return None
+
+    top = has("top", [ws.cell(r, cc) for cc in range(c, c2 + 1)])
+    bottom = has("bottom", [ws.cell(r2, cc) for cc in range(c, c2 + 1)])
+    left = has("left", [ws.cell(rr, c) for rr in range(r, r2 + 1)])
+    right = has("right", [ws.cell(rr, c2) for rr in range(r, r2 + 1)])
+    w = {"thin": 1, "medium": 2}
+    if top:
+        d.line([box[0], box[1], box[2], box[1]], fill=(70, 80, 100), width=w.get(top, 1))
+    if bottom:
+        d.line([box[0], box[3], box[2], box[3]], fill=(70, 80, 100), width=w.get(bottom, 1))
+    if left:
+        d.line([box[0], box[1], box[0], box[3]], fill=(70, 80, 100), width=w.get(left, 1))
+    if right:
+        d.line([box[2], box[1], box[2], box[3]], fill=(70, 80, 100), width=w.get(right, 1))
 
 
 def _fill(cell):
@@ -111,7 +141,7 @@ def _ink(cell):
     return (20, 20, 20)
 
 
-def _text(d, value, x0, y0, x1, y1, font, fs, ink=(20, 20, 20)):
+def _text(d, value, x0, y0, x1, y1, font, fs, ink=(20, 20, 20), align=None):
     if value is None:
         return
     s = str(value)
@@ -133,7 +163,12 @@ def _text(d, value, x0, y0, x1, y1, font, fs, ink=(20, 20, 20)):
     total = lh * len(lines)
     ty = y0 + max(1, (y1 - y0 - total) / 2)
     for line in lines:
-        d.text((x0 + 3, ty), line, fill=ink, font=font)
+        tx = x0 + 3
+        if align == "center":
+            tx = x0 + max(3, (x1 - x0 - d.textlength(line, font=font)) / 2)
+        elif align == "right":
+            tx = max(x0 + 3, x1 - 3 - d.textlength(line, font=font))
+        d.text((tx, ty), line, fill=ink, font=font)
         ty += lh
 
 

@@ -143,19 +143,19 @@ def main():
     ap.add_argument("--json")
     args = ap.parse_args()
 
-    files = sorted(glob.glob(os.path.join(FORMS, "*.xlsx")) + glob.glob(os.path.join(FORMS, "*.docx"))
-                   + glob.glob(os.path.join(FORMS, "civil", "*.xlsx"))
-                   + glob.glob(os.path.join(FORMS, "civil", "*.docx"))
-                   + glob.glob(os.path.join(FORMS, "service", "*.xlsx"))
-                   + glob.glob(os.path.join(FORMS, "service", "*.docx"))
-                   + glob.glob(os.path.join(FORMS, "essential", "*.xlsx"))
-                   + glob.glob(os.path.join(FORMS, "essential", "*.docx"))
-                   + glob.glob(os.path.join(FORMS, "event", "*.xlsx"))
-                   + glob.glob(os.path.join(FORMS, "event", "*.docx"))
-                   + glob.glob(os.path.join(FORMS, "proposal", "*.xlsx"))
-                   + glob.glob(os.path.join(FORMS, "proposal", "*.docx"))
-                   + glob.glob(os.path.join(FORMS, "bulk_forms", "*.xlsx"))
-                   + glob.glob(os.path.join(FORMS, "bulk_forms", "*.docx")))
+    # 직접 만든 서식 전부(부서 시리즈·자유 양식·민간·행사·제안서·경리·영업 등).
+    # forms/xlsx 는 법령 HWP 를 자동 변환한 파일이라 여기서 보지 않습니다(변환 게이트가 따로 검사).
+    skip = {"xlsx"}
+    files = []
+    for dirpath, dirnames, filenames in os.walk(FORMS):
+        rel = os.path.relpath(dirpath, FORMS)
+        if rel.split(os.sep)[0] in skip:
+            dirnames[:] = []
+            continue
+        for name in filenames:
+            if name.endswith((".xlsx", ".docx")) and not name.startswith("~$"):
+                files.append(os.path.join(dirpath, name))
+    files.sort()
     if not files:
         print("forms/ 에 파일이 없습니다. tools/build_forms.py 를 먼저 실행하세요.")
         return 1
