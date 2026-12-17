@@ -292,6 +292,10 @@
         </a>
 
         <div class="flex items-center gap-1.5 shrink-0">
+          <button type="button" id="co-btn" onclick="SWCO.open()" aria-label="내 회사 정보" title="🏢 내 회사 정보 — 한 번 넣으면 견적서·제안서에 자동으로 채워집니다"
+            class="inline-flex items-center gap-1 px-2 sm:px-2.5 py-2 rounded-full border border-[#475569] text-[#e2e8f0] text-[11px] font-bold transition active:scale-95">
+            <span style="font-size:12px;line-height:1">🏢</span><span class="hidden sm:inline" data-co-chip>내 회사 정보</span>
+          </button>
           <button type="button" onclick="SWPAY.openPlans()" aria-label="구독 안내 (PRO)" title="서식왕 PRO 구독 안내"
             class="inline-flex items-center gap-1 px-2.5 py-2 rounded-full pill-pro border border-[#d4af37]/70 text-[#f7edcf] text-[11px] font-bold transition active:scale-95">
             <i class="fa-solid fa-gem text-[#ca8a04] text-[10px]"></i><span>PRO</span>
@@ -318,6 +322,7 @@
         <button type="button" onclick="closeMenu();openMyRequests()" class="menu-item"><i class="fa-solid fa-clipboard-list text-[#92400e]"></i>내 요청 <b id="reqCount" style="display:none;background:#f59e0b;color:#fff;border-radius: 12px;padding:0 5px;font-size:10px;line-height:15px">0</b></button>
         <button type="button" onclick="closeMenu();SWPAY.openPlans()" class="menu-item"><i class="fa-solid fa-gem text-[#ca8a04]"></i>구독 안내 <b style="font-size:9.5px;font-weight:800;color:#92400e;background:#fffbeb;border:1px solid #fcd34d;border-radius:8px;padding:0 4px;line-height:14px">PRO</b></button>
         <a href="requests.html" class="menu-item"><i class="fa-solid fa-envelope-open-text text-[#be123c]"></i>서식 요청 게시판</a>
+        <button type="button" onclick="closeMenu();SWCO.open()" class="menu-item"><span style="font-size:13px">🏢</span>내 회사 정보 <b style="font-size:9.5px;font-weight:800;color:#166534;background:#f0fdf4;border:1px solid #86efac;border-radius:8px;padding:0 4px;line-height:14px">자동 채우기</b></button>
         <a href="dojang.html" class="menu-item"><i class="fa-solid fa-stamp text-[#92400e]"></i>도장·싸인 만들기</a>
         <button type="button" onclick="closeMenu();shareApp()" class="menu-item"><i class="fa-solid fa-share-nodes text-[#92400e]"></i>카톡으로 공유</button>
         <a href="#sources" onclick="closeMenu()" class="menu-item"><i class="fa-solid fa-link text-[#cbd5e1]"></i>서식 원본 배포처</a>
@@ -670,17 +675,18 @@
   </div>
 
   <script src="pkl-auth.js"></script>
-  <script src="sw-sub.js?v=202612180308"></script>
-  <script src="forms.js?v=202612180308"></script>
-  <script src="bundles/manifest.js?v=202612180308"></script>
-  <script src="guides.js?v=202612180308"></script>
-  <script src="dept.js?v=202612180308"></script>
-  <script src="agency.js?v=202612180308"></script>
-  <script src="examples.js?v=202612180308"></script>
-  <script src="app.js?v=202612180308"></script>
-  <script src="rating.js?v=202612180308"></script>
-  <script src="agency-ui.js?v=202612180308"></script>
-  <script src="remake.js?v=202612180308"></script>
+  <script src="company.js?v=202612180430"></script>
+  <script src="sw-sub.js?v=202612180430"></script>
+  <script src="forms.js?v=202612180430"></script>
+  <script src="bundles/manifest.js?v=202612180430"></script>
+  <script src="guides.js?v=202612180430"></script>
+  <script src="dept.js?v=202612180430"></script>
+  <script src="agency.js?v=202612180430"></script>
+  <script src="examples.js?v=202612180430"></script>
+  <script src="app.js?v=202612180430"></script>
+  <script src="rating.js?v=202612180430"></script>
+  <script src="agency-ui.js?v=202612180430"></script>
+  <script src="remake.js?v=202612180430"></script>
   <script>
     // 인앱(카톡·네이버·인스타) 브라우저 판정 — 세 앱(급똥·산타박스·서식왕)이 같은 규칙을 쓴다.
     function getInAppEnv() {
