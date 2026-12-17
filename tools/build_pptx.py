@@ -773,10 +773,21 @@ body{{margin:0;background:#eef1f6;font-family:"Malgun Gothic","맑은 고딕","A
 </style></head><body>
 <div class="top"><h1>{esc(spec["name"])}</h1>
 <p>{len(prs.slides)}장 구성 · 16:9 와이드 · {size_kb:,}KB · PowerPoint(.pptx)</p>
-<a class="btn" href="../../{esc(spec["rel"])}" download>⬇ PPTX 내려받기</a></div>
+<a class="btn" href="{esc(spec["rel"])}" download>⬇ PPTX 내려받기</a></div>
 <div class="wrap">{''.join(cards)}</div>
 <p class="note">이 화면은 슬라이드 내용을 요약해 보여 주는 미리보기입니다. 글꼴·여백은 실제 PPTX(맑은 고딕 기준)와 조금 다를 수 있습니다.
 ○○ 부분을 회사 정보로 바꿔 쓰세요.</p>
+<script>
+/* 앱은 이 HTML 을 iframe(srcdoc)으로 넣어 base 가 앱 루트라 forms/… 가 그대로 맞습니다.
+   파일을 직접 열었을 때(base 가 previews/…)만 두 단계 위로 바꿔 줍니다. */
+(function () {{
+  var a = document.querySelector(".btn");
+  if (!a) return;
+  if (document.baseURI.indexOf("/previews/") > -1) {{
+    a.setAttribute("href", "../../" + a.getAttribute("href"));
+  }}
+}})();
+</script>
 </body></html>"""
     os.makedirs(PREV, exist_ok=True)
     out = os.path.join(PREV, os.path.basename(spec["rel"]) + ".html")
