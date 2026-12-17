@@ -3891,6 +3891,447 @@
   }
 
   /* ============================================================
+     3.5 필요 서류 · 발급 경로  (2026-12-18 기영님 지시)
+       · 온라인 즉시발급이 되는 서류 → instant.js 의 🌐 바로가기로 연결
+       · 직접 가서 발급해야 하는 서류 → 🏛️ 방문 발급 필수 배지
+     ============================================================ */
+  // 방문해서 직접 발급해야 하는 서류 (온라인 발급분을 제출처가 받지 않는 경우 포함)
+  var DOC_VISIT = [
+    { re: /법인인감증명서|법인 인감증명서/, note: '등기소·법인인감카드 없이는 직접 가야 합니다. 법인인감카드(전자증명서)가 있으면 인터넷 발급 가능' },
+    { re: /인감증명서|인감 증명서/, note: '주민센터에서 직접 발급하는 것이 가장 확실합니다 — 정부24 발급분을 받지 않는 기관이 있고, 전자본인서명사실확인서로 갈음할 수 있는 경우가 많습니다' },
+    { re: /공증|의사록\s*공증/, note: '공증사무소에 직접 가서 받는 서류입니다 (정관·의사록 공증)' },
+    { re: /등기소|법원에서|접수증|등기필증/, note: '등기소·법원 창구에서 직접 받는 서류입니다' },
+    { re: /진단서|소견서|입퇴원확인서|처방전|세부산정내역서/, note: '병원에서 직접 발급받아야 합니다 (진료과·원무과)' }
+  ];
+  // 발급 서류가 아니라 "가져가실 준비물"
+  var DOC_CARRY = [
+    { re: /원본대조필|법인인감\s*도장|법인인감도장|인감도장|도장|신분증|통장|사진|유심|수입인지|인지\s*·\s*송달료|송달료/, note: '발급 서류가 아니라 직접 챙겨 가실 준비물입니다' }
+  ];
+  // 인터넷 즉시발급 서류 → instant.js 서비스 id
+  var DOC_ONLINE = [
+    { re: /전입세대확인서/, id: 'net-jeonip' },
+    { re: /주민등록등본|주민등록등\(초\)본|등본/, id: 'net-jumin-deungbon' },
+    { re: /주민등록초본|초본/, id: 'net-jumin-chobon' },
+    { re: /가족관계증명서|가족관계증명/, id: 'net-gajok' },
+    { re: /기본증명서/, id: 'net-gibon' },
+    { re: /혼인관계증명서/, id: 'net-honin' },
+    { re: /입양관계증명서/, id: 'net-ibyang' },
+    { re: /제적등|제적초본|제적등본/, id: 'net-jejeok' },
+    { re: /전자본인서명|본인서명사실확인서|전자본인서명확인서/, id: 'net-bonin-seomyeong' },
+    { re: /법인등기사항증명서|법인\s*등기부|법인 등기/, id: 'net-beobin-deunggi' },
+    { re: /등기사항증명서|등기부등본|등기부\s*등본/, id: 'net-deunggi' },
+    { re: /사업자등록증명|사업자등록증/, id: 'net-saeopja' },
+    { re: /휴업사실증명/, id: 'net-hyupeop' },
+    { re: /폐업사실증명/, id: 'net-pyeeop' },
+    { re: /지방세\s*납세증명|지방세\s*완납/, id: 'net-jibangse-napse' },
+    { re: /납세증명|국세\s*완납|완납증명/, id: 'net-napse' },
+    { re: /소득금액증명/, id: 'net-sodeuk' },
+    { re: /과세표준증명|부가세\s*과세표준/, id: 'net-bugase' },
+    { re: /표준재무제표증명|재무제표증명/, id: 'net-pyojun' },
+    { re: /원천징수영수증|지급명세서/, id: 'net-woncheon' },
+    { re: /자격득실확인서|자격득실/, id: 'net-geonbo-jagyeok' },
+    { re: /건강보험\s*자격확인서|자격확인서/, id: 'net-geonbo-jagyeok-hwagin' },
+    { re: /보험료\s*납부확인서|건강보험료/, id: 'net-geonbo-napbu' },
+    { re: /국민연금.*가입증명|가입증명/, id: 'net-nps-gaip' },
+    { re: /4대보험|4대사회보험/, id: 'net-4insure' },
+    { re: /피보험자격\s*이력|고용보험\s*이력/, id: 'net-gojong-pibohum' },
+    { re: /건축물대장/, id: 'net-geonchukdaejang' },
+    { re: /토지\(임야\)대장|토지대장|임야대장/, id: 'net-tojidaejang' },
+    { re: /토지이용계획확인원|토지이용계획/, id: 'net-tojiyiyong' },
+    { re: /공시지가|공시가격/, id: 'net-gongsi' },
+    { re: /운전경력증명서|운전경력/, id: 'net-unjeon-gyeongryeok' },
+    { re: /교통사고사실확인원/, id: 'net-gyotongsago' },
+    { re: /범죄경력회보서|범죄\s*수사경력/, id: 'net-beomjoe' },
+    { re: /병적증명서/, id: 'net-byeongjeok' },
+    { re: /출입국사실증명/, id: 'net-chulipguk' },
+    { re: /외국인등록사실증명/, id: 'net-oegugin' },
+    { re: /장애인증명서|장애인등록증/, id: 'net-jangaein' },
+    { re: /수급자증명서/, id: 'net-sugeupja' },
+    { re: /한부모가족증명서/, id: 'net-hanbumo' },
+    { re: /예방접종증명서/, id: 'net-yebangjeopjong' },
+    { re: /졸업증명서|검정고시/, id: 'net-jolop' }
+  ];
+  var DOC_WORDS = ['주민등록등본', '주민등록초본', '주민등록등(초)본', '가족관계증명서', '기본증명서', '혼인관계증명서',
+    '법인등기사항증명서', '등기사항증명서', '사업자등록증명', '사업자등록증', '납세증명서', '지방세 납세증명서',
+    '소득금액증명', '건강보험 자격득실확인서', '자격득실확인서', '4대보험 가입내역확인서', '인감증명서', '법인인감증명서',
+    '전자본인서명확인서', '건축물대장', '토지대장', '임대차계약서', '근로계약서', '정관', '주주명부', '의사록', '사임서',
+    '취임승낙서', '이사회 의사록', '주주총회 의사록', '신분증', '위임장', '도장', '법인인감 도장', '법인인감카드',
+    '공동인증서', '인감신고서', '영수필확인서', '납부 영수증', '영수증', '진단서', '소견서', '처방전', '세부산정내역서',
+    '임금대장', '급여명세서', '출퇴근 기록', '통장 사본', '거래내역', '보증서', '계약서', '견적서', '세금계산서',
+    '매입매출', '증빙', '사업계획서', '재무제표', '주민등록번호', '등본', '초본'];
+
+  function instantById(id) {
+    var arr = (window.SWINSTANT && window.SWINSTANT.data) || [];
+    for (var i = 0; i < arr.length; i++) { if (arr[i].id === id) return arr[i]; }
+    return null;
+  }
+
+  // 서류 이름 → { kind: 'online'|'visit', svc, note }
+  function docIssue(it) {
+    var n = String((it && it.n) || '') + ' ' + String((it && it.d) || '');
+    var i;
+    for (i = 0; i < DOC_VISIT.length; i++) {
+      if (DOC_VISIT[i].re.test(n)) return { kind: 'visit', note: DOC_VISIT[i].note };
+    }
+    for (i = 0; i < DOC_ONLINE.length; i++) {
+      if (DOC_ONLINE[i].re.test(n)) {
+        var svc = instantById(DOC_ONLINE[i].id);
+        if (svc) return { kind: 'online', svc: svc };
+      }
+    }
+    for (i = 0; i < DOC_CARRY.length; i++) {
+      if (DOC_CARRY[i].re.test(n)) return { kind: 'carry', note: DOC_CARRY[i].note };
+    }
+    return null;
+  }
+
+  function issueBadge(it, small) {
+    var r = docIssue(it);
+    if (!r || r.kind === 'carry') return '';
+    if (r.kind === 'online') {
+      return '<a href="' + esc(r.svc.url) + '" target="_blank" rel="noopener" class="inline-flex items-center gap-1 rounded-full bg-[#eff6ff] border border-[#bfdbfe] text-[#1d4ed8] px-2 py-[3px] text-[10px] font-bold hover:bg-[#dbeafe]">' +
+        '🌐 인터넷 즉시발급 <i class="fa-solid fa-arrow-up-right-from-square text-[8px]"></i></a>' +
+        '<span class="text-[10px] text-[#64748b] font-semibold">' + esc(r.svc.issuer) + '</span>';
+    }
+    return '<span class="inline-flex items-center gap-1 rounded-full bg-[#fff7ed] border border-[#fed7aa] text-[#9a3412] px-2 py-[3px] text-[10px] font-bold">🏛️ 방문 발급 필수 (직접 가셔서 발급하셔야 합니다)</span>' +
+      (r.note && !small ? '<span class="block mt-0.5 text-[10px] text-[#9a3412] leading-snug">' + esc(r.note) + '</span>' : '');
+  }
+
+  function carryBadge(it) {
+    var r = docIssue(it);
+    if (!r || r.kind !== 'carry') return '';
+    return '<span class="inline-flex items-center gap-1 rounded-full bg-[#f1f5f9] border border-[#d1d5db] text-[#475569] px-2 py-[3px] text-[10px] font-semibold">🎒 직접 챙기기</span>';
+  }
+
+  // 한 단계에서 챙길 서류 — 이 가이드의 준비물 중 단계 설명에 나오는 것만
+  //  (STEP_DOCS 에 손으로 적어 둔 단계는 그 목록을 먼저 씁니다 — 2026-12-18)
+  function stepDocs(g, s, idx) {
+    var manual = (STEP_DOCS[g.id] || [])[idx];
+    if (manual) {
+      return manual.map(function (x) { return typeof x === 'string' ? { n: x, d: '' } : x; });
+    }
+    var text = String((s.t || '') + ' ' + (s.what || '') + ' ' + (s.tip || ''));
+    var out = [], seen = {};
+    (g.prep || []).forEach(function (p) {
+      (p.items || []).forEach(function (it) {
+        var name = String(it.n || '');
+        if (seen[name]) return;
+        for (var i = 0; i < DOC_WORDS.length; i++) {
+          var w = DOC_WORDS[i];
+          if (name.indexOf(w) !== -1 && text.indexOf(w) !== -1) { seen[name] = 1; out.push(it); return; }
+        }
+      });
+    });
+    if (out.length) return out.slice(0, 4);
+    // 단계 설명에 없으면 이 절차의 '공통' 준비물을 그대로 보여 줍니다
+    var common = (g.prep || []).filter(function (p) { return /공통|미리|먼저/.test(String(p.method || '')); })[0] || (g.prep || [])[0];
+    return ((common && common.items) || []).slice(0, 3);
+  }
+
+  function issueSummary(g) {
+    var on = 0, vi = 0, seen = {};
+    (g.prep || []).forEach(function (p) {
+      (p.items || []).forEach(function (it) {
+        if (seen[it.n]) return;
+        seen[it.n] = 1;
+        var r = docIssue(it);
+        if (!r) return;
+        if (r.kind === 'online') on++; else vi++;
+      });
+    });
+    if (!on && !vi) return '';
+    return '<div class="mt-1.5 flex flex-wrap items-center gap-1.5">' +
+      (on ? '<span class="inline-flex items-center gap-1 rounded-full bg-[#eff6ff] border border-[#bfdbfe] text-[#1d4ed8] px-2 py-[3px] text-[10px] font-bold">🌐 인터넷 즉시발급 ' + on + '종</span>' : '') +
+      (vi ? '<span class="inline-flex items-center gap-1 rounded-full bg-[#fff7ed] border border-[#fed7aa] text-[#9a3412] px-2 py-[3px] text-[10px] font-bold">🏛️ 방문 발급 필수 ' + vi + '종 — 직접 가셔서 발급하셔야 합니다</span>' : '') +
+      '</div>';
+  }
+
+  /* 단계별 필요 서류 — 2026-12-18 기영님 지시 「혼자하기 가이드도 필요 서류 있으면 박아 둬」
+     각 단계에서 실제로 챙길 서류만 적었습니다(가이드 본문·준비물 근거). */
+  var STEP_DOCS = {
+    'corp-move': [
+      ['법인등기사항증명서', '정관 사본'],
+      ['주주총회 의사록 (공증)', '주주명부', '변경 전·후 정관'],
+      ['이사회 의사록 또는 본점이전 결정서'],
+      ['등록면허세·지방교육세 납부 영수필확인서'],
+      ['본점이전 등기 신청서', '변경 전·후 정관', '법인인감증명서', '정관 사본(원본대조필)'],
+      ['법인등기사항증명서'],
+      ['사업자등록 정정신고서', '사업자등록증', '법인등기사항증명서'],
+      ['사업자등록증명', '법인인감증명서']
+    ],
+    'ceo-change': [
+      ['주주총회 의사록 (공증)', '이사회 의사록 (공증)', '사임서'],
+      ['사임서 + 인감증명서', '취임승낙서 + 인감증명서', '주민등록등(초)본'],
+      ['등록면허세·수수료 영수필확인서'],
+      ['사임서', '취임승낙서', '인감신고서', '법인인감증명서'],
+      ['법인등기사항증명서'],
+      ['사업자등록 정정신고서', '사업자등록증', '법인등기사항증명서'],
+      ['법인인감카드', '법인인감증명서', '4대보험 사업장 정보']
+    ],
+    'corp-found': [
+      ['상호 중복확인 결과(인터넷등기소)', '정관(목적·자본금 초안)'],
+      ['정관', '주식인수증', '주식발행사항동의서'],
+      ['발기인 총회 의사록', '주주명부'],
+      ['주금납입보관증명서 또는 잔고증명서'],
+      ['설립등기 신청서', '정관', '발기인 총회 의사록', '취임승낙서 + 인감증명서'],
+      ['법인설립신고 및 사업자등록 신청서', '법인등기사항증명서', '정관 사본'],
+      ['4대보험 사업장 성립신고서', '사업자등록증', '대표자 신분증'],
+      ['법인등기사항증명서', '법인인감증명서', '사업자등록증']
+    ],
+    'sole-prop': [
+      ['사업자등록신청서(초안)', '본인 신분증'],
+      ['임대차계약서 사본'],
+      ['사업자등록신청서', '본인 신분증', '임대차계약서 사본', '인허가증 사본'],
+      ['사업자등록증명'],
+      ['인허가증 사본'],
+      ['4대보험 사업장 성립신고서', '근로자 주민등록등본', '사업자등록증']
+    ],
+    'biz-fix': [
+      ['사업자등록증', '바뀐 항목 증빙'],
+      ['사업자등록 정정신고서'],
+      ['사업자등록 정정신고서', '신분증', '증빙 스캔본'],
+      ['사업자등록증명'],
+      ['사업자등록증명', '법인등기사항증명서']
+    ],
+    'hire': [
+      ['표준근로계약서 2부', '근로자 신분증 사본', '급여 계좌 사본'],
+      ['표준근로계약서 2부', '회사 도장(법인인감)'],
+      ['4대보험 취득신고서', '근로자 주민등록등본', '사업자등록증'],
+      ['취업규칙'],
+      ['임금명세서', '급여 계좌 사본'],
+      ['원천징수이행상황신고서', '급여명세서'],
+      ['4대보험 상실신고서']
+    ],
+    'payment-order': [
+      ['차용증·계약서', '송금 내역', '내용증명 사본', '독촉 기록'],
+      ['내용증명 3부', '받는 사람 주소·성명'],
+      ['채무자 주소(주민등록초본·등기사항증명서)'],
+      ['지급명령신청서', '차용증·계약서', '송금 내역'],
+      ['인지·송달료', '신분증·인감'],
+      ['지급명령 정본'],
+      ['강제집행 신청서', '채무자 재산 내역']
+    ],
+    'content-cert': [
+      ['요구 내용과 기한 정리(초안)'],
+      ['내용증명 3부', '받는 사람 주소·성명', '내 신분증·도장'],
+      ['내용증명 2부(우체국 접수분)', '배달증명 신청서'],
+      ['배달증명·도달 확인서'],
+      ['내용증명 사본', '지급명령신청서']
+    ],
+    'trademark': [
+      ['상표 견본'],
+      ['선행상표 조사 결과'],
+      ['상품류·지정상품 목록'],
+      ['상표등록출원서', '공동인증서·금융인증서'],
+      ['출원료 납부 영수증'],
+      ['보정서·의견서'],
+      ['등록결정서'],
+      ['설정등록료 납부서', '상표등록증']
+    ],
+    'move-house': [
+      ['임대차계약서 원본', '신분증'],
+      ['신분증', '전입할 주소', '임대차계약서 원본'],
+      ['임대차계약서 원본', '신분증'],
+      ['임대차계약서 사본(확정일자본)'],
+      ['등기사항증명서', '전입세대확인서', '미납국세 열람'],
+      ['주민등록등본']
+    ],
+    'vat': [
+      ['사업자등록증'],
+      ['세금계산서 발급 내역', '카드·현금영수증 매출', '매입 세금계산서'],
+      ['부가가치세 신고서', '매출처별 세금계산서합계표', '매입처별 세금계산서합계표'],
+      ['전자신고 제출 확인서'],
+      ['납부 영수증'],
+      ['신고서 사본', '경정청구서']
+    ],
+    'small-claim': [
+      ['청구취지·청구원인 메모', '계약서·영수증·이체내역'],
+      ['당사자 인적사항', '채무자 주소'],
+      ['소장', '증거 자료', '당사자 인적사항'],
+      ['인지대·송달료'],
+      ['소장 접수증', '이행권고결정문'],
+      ['증거 자료', '준비서면'],
+      ['판결문 정본', '강제집행 신청서']
+    ],
+    'close-business': [
+      ['휴업·폐업 신고서', '마지막 매출·매입 자료'],
+      ['휴업·폐업 신고서', '사업자등록증'],
+      ['사업자등록 말소 확인서'],
+      ['부가가치세 확정신고서', '매출·매입 자료'],
+      ['4대보험 상실신고서', '직원 명단·퇴직일'],
+      ['인허가증', '임대차계약 해지서', '지방세 납세증명서']
+    ],
+    'income-tax': [
+      ['사업자등록증', '매출 자료'],
+      ['매출 자료', '비용 증빙', '장부'],
+      ['종합소득세 신고서', '인적공제 자료', '연금·보험료 납부확인서'],
+      ['전자신고 제출 확인서', '납부 영수증'],
+      ['신고서 사본', '경정청구서']
+    ],
+    'unpaid-wages': [
+      ['근로계약서', '출퇴근·근무 기록', '급여 이체 내역', '체불 임금 계산서'],
+      ['진정서', '근로계약서', '급여 이체 내역'],
+      ['출석 요구서', '근무 기록'],
+      ['지급 확인서', '지연이자 계산서'],
+      ['지급명령신청서', '소장']
+    ],
+    'health-dependent': [
+      ['가족관계증명서', '소득 증빙', '재산 자료'],
+      ['피부양자 자격 신고서', '신분증', '가족관계증명서'],
+      ['자격득실확인서'],
+      ['지역가입자 보험료 안내문']
+    ],
+    'used-car': [
+      ['자동차등록원부', '자동차등록증'],
+      ['자동차양도증명서', '매도인·매수인 신분증'],
+      ['의무보험 가입 증서'],
+      ['자동차양도증명서', '자동차등록증', '신분증', '취득세·공채 납부서'],
+      ['새 자동차등록증', '자동차등록원부']
+    ],
+    'ecommerce': [
+      ['사업자등록증명', '판매 품목'],
+      ['구매안전서비스 이용확인증'],
+      ['통신판매업 신고서', '사업자등록증명', '판매 사이트 주소'],
+      ['등록면허세 납부 영수증'],
+      ['부가통신사업 신고서', '법인등기사항증명서'],
+      ['사업자 정보 표시 문구(초안)']
+    ],
+    'inheritance-limit': [
+      ['가족관계증명서', '기본증명서', '피상속인 말소 증명'],
+      ['재산목록', '채무목록', '부동산 등기사항증명서', '금융거래 확인서'],
+      ['상속인 각자의 인감증명서'],
+      ['한정승인 신고서', '가족관계증명서·기본증명서', '상속인 각자의 인감증명서'],
+      ['공고·최고 신청서']
+    ],
+    'tax-invoice': [
+      ['공급받는 자 사업자번호'],
+      ['세금계산서 발행대장', '품목·수량·단가'],
+      ['수정세금계산서', '수정사유서'],
+      ['세금계산서 발행대장', '매출처별 세금계산서합계표']
+    ],
+    'tax-refund': [
+      ['공동인증서·금융인증서'],
+      ['공동인증서·금융인증서', '지방세 납세증명서'],
+      ['환급받을 계좌', '신분증'],
+      ['환급금 입금 확인서']
+    ],
+    'claim-correction': [
+      ['원래 신고서 사본', '빠뜨린 공제·감면 증빙'],
+      ['경정청구서', '원래 신고서 사본'],
+      ['접수 확인서', '환급금 지급 통지']
+    ],
+    'first-hire': [
+      ['사업자등록증', '고용24 지원금 공고문'],
+      ['표준근로계약서', '직원 신분증·통장 사본'],
+      ['4대보험 취득신고서', '사업자등록증'],
+      ['취업규칙', '임금명세서'],
+      ['원천징수이행상황신고서', '급여명세서']
+    ],
+    'cert': [
+      ['본인 명의 계좌', '휴대폰'],
+      ['신분증', '본인 명의 계좌'],
+      ['인증서 비밀번호'],
+      ['공동인증서(갱신)', '본인 명의 계좌']
+    ],
+    'property-docs': [
+      ['지번 주소'],
+      ['지번 주소', '공동인증서·금융인증서'],
+      ['건축물대장', '등기사항증명서']
+    ],
+    'guarantee': [
+      ['도급계약서', '특수조건'],
+      ['지급보증서', '보증보험 가입 신고서', '보증증권'],
+      ['기성·납품 확인서', '기성금 청구 내역서'],
+      ['보증보험 청구서', '지급보증서', '하자보수 이행 확인서']
+    ],
+    'support': [
+      ['사업자등록증', '대표자 신분증'],
+      ['사업자등록증', '매출 증빙', '고용 현황'],
+      ['사업자등록증명', '고용 현황', '4대보험 완납증명서'],
+      ['사업자등록증', '주민등록등본', '매출 증빙'],
+      ['사업자등록증명', '매출 증빙', '납세증명서']
+    ],
+    'year-end-tax': [
+      ['작년 근로소득 원천징수영수증'],
+      ['연금계좌·기부금', '신용·체크카드·현금영수증 사용액'],
+      ['간소화 일괄제공 동의서'],
+      ['간소화 자료 내려받기 파일(카드·의료비·보험료·연금계좌)'],
+      ['월세 임대차계약서·계좌이체 내역', '미취학 아동 학원비 영수증', '안경·콘택트렌즈 구입 영수증'],
+      ['소득·세액 공제신고서', '신용카드등 소득공제신청서', '기부금영수증'],
+      ['부양가족 주민등록등본', '가족관계증명서']
+    ],
+    'silson-claim': [
+      ['진료비 계산서·영수증'],
+      ['진료비 계산서·영수증', '처방전 (질병분류기호)'],
+      ['진료비 세부내역서', '진단서 또는 입·퇴원확인서', '약국 영수증'],
+      ['보험금 청구서', '개인(신용)정보 동의서', '진료비 계산서·영수증'],
+      ['실손 청구서류 접수대행 신청서', '위임장'],
+      ['보험금 지급 내역서']
+    ],
+    'housing-lottery': [
+      ['청약홈 당첨 확인서', '신분증'],
+      ['입주자모집공고문', '주민등록표 등본'],
+      ['주민등록표 등본', '주민등록표 초본', '가족관계증명서', '특별공급 증명서류'],
+      ['주민등록표 초본', '출입국사실증명', '건강보험 요양급여 내역'],
+      ['인감도장·인감증명서', '계약금 입금 확인증', '수입인지', '서약서'],
+      ['주민등록등본', '소득 증빙(중도금 대출 심사)'],
+      ['잔금 납부 확인증', '취득세 납부서', '등기사항증명서']
+    ],
+    'driver-license': [
+      ['운전면허증'],
+      ['운전면허증', '신청서'],
+      ['여권용 컬러사진'],
+      ['신체검사서', '건강검진 결과', '병력신고서'],
+      ['신청서', '운전면허증', '여권용 컬러사진'],
+      ['신청서', '신체검사서', '여권용 컬러사진', '위임장'],
+      ['과태료 고지서']
+    ],
+    'mvno-port': [
+      ['지금 통신사 정보(약정 잔여기간·예상 해지금)'],
+      ['단말기 할부 잔액', '결합할인 구성'],
+      ['신분증', '본인 명의 계좌·카드'],
+      ['유심 또는 eSIM', '유심 트레이 도구'],
+      ['신분증', '본인 명의 계좌·카드'],
+      ['개통 확인 문자', '유심'],
+      ['요금 청구서', '단말기 할부 잔액']
+    ],
+    'ev-subsidy': [
+      ['거주지 지자체 공고문', '잔여 물량'],
+      ['보조금 지원 대상 차종 확인서', '견적서'],
+      ['청년(19~34세) 생애 첫차 증빙', '차상위 이하 계층 증명서', '다자녀 증명서', '노후 경유차 전환 증빙'],
+      ['자동차 매매계약서(보조금 조건 기재)'],
+      ['구매지원 신청서', '자동차 매매계약서', '지자체 제출 서류'],
+      ['자격부여 확인서'],
+      ['자동차 등록증', '출고 확인서'],
+      ['보조금 청구서', '자동차 등록증 사본', '계좌 통장 사본'],
+      ['의무운행 기록(주행거리)']
+    ],
+    'semas-fund': [
+      ['사업자등록증', '매출·소득 증빙'],
+      ['사업자등록증명', '국세·지방세 납세증명서'],
+      ['국세·지방세 납세증명서', '신용정보 조회 동의서'],
+      ['사업자등록증 사본 또는 사업자등록증명', '매출·소득 증빙', '국세·지방세 납세증명서', '주민등록표 등본'],
+      ['사업장 임대차계약서 사본·등기사항전부증명서', '신분증'],
+      ['기업현황 및 사업계획서', '보증서', '신용정보 수집·이용 동의서'],
+      ['기업현황 및 사업계획서', '본인 행정정보 제공 요구서', '4대보험 완납증명서']
+    ],
+    'constr-flow': [
+      ['공사도급계약서 · 특수조건', '산출내역서', '설계도서 · 시방서 · 현장설명서'],
+      ['건설업 등록증 · 건설업 등록수첩', '착공신고서', '소방시설공사 착공 신고서'],
+      ['유해위험방지계획서', '산업안전보건관리비 사용계획서', '공사 개요서'],
+      ['착공계 (착공 보고)', '현장대리인 · 연락체계', '공사 예정 공정표'],
+      ['공사 예정 공정표', '공정 보고서', '사진 대지'],
+      ['설계변경 요청서', '변경 설계도서', '설계변경 합의서'],
+      ['기성금 청구 내역서 · 산출 근거표', '기성 검사 결과서', '세금계산서'],
+      ['하도급 통보서', '하도급 대금 지급 확인서', '건설업 등록증 사본'],
+      ['준공계(완료 보고)', '준공 정산서', '인수인계서', '시험·검사 성적서'],
+      ['완공검사 신청서', '감리 완료 보고서', '사용승인 신청서'],
+      ['준공계(완료 보고)', '준공 정산서', '인수인계서'],
+      ['하자보수보증서(보증증권)', '하자보수 이행 확인서']
+    ]
+  };
+
+  /* ============================================================
      4. 가이드 시트(모달)
      ============================================================ */
   function prepSection(g) {
@@ -3899,7 +4340,8 @@
         return '<li class="flex gap-2 items-start py-1.5 border-b border-[#f8fafc] last:border-0">' +
           '<i class="fa-solid fa-check text-[10px] text-[#0d9488] mt-1.5 shrink-0"></i>' +
           '<span class="min-w-0"><span class="block text-[12.5px] font-bold text-[#0f172a] leading-snug">' + esc(it.n) + '</span>' +
-          '<span class="block text-[11px] text-[#475569] leading-snug">' + esc(it.d) + '</span></span></li>';
+          '<span class="block text-[11px] text-[#475569] leading-snug">' + esc(it.d) + '</span>' +
+          '<span class="mt-1 flex flex-wrap items-center gap-1.5">' + issueBadge(it) + carryBadge(it) + '</span></span></li>';
       }).join('');
       return '<div class="rounded-md border border-[#e5e7eb] bg-white p-3 mb-2">' +
         '<p class="text-[11.5px] font-bold text-[#334155] flex items-center gap-1.5"><i class="fa-solid ' + esc(p.icon || 'fa-list') + ' text-[10px] text-[#cbd5e1]"></i>' + esc(p.method) + '</p>' +
@@ -3916,11 +4358,21 @@
           '<i class="fa-solid fa-file-arrow-down text-[10px] text-[#d97706]"></i>' + esc(f.name) + '</button>';
       }).join('');
       var where = whereHtml(s.where, (VISITS[g.id] || [])[i] || (s.where && s.where.mode ? s.where : null));
+      var docs = stepDocs(g, s, i);
+      var docsHtml = docs.length
+        ? '<div class="mt-1.5 rounded-md border border-[#e5e7eb] bg-[#f8fafc] px-2.5 py-1.5">' +
+            '<p class="text-[10.5px] font-bold text-[#0f766e]">📋 필요 서류 · 준비물</p>' +
+            '<div class="mt-1 space-y-1">' + docs.map(function (it) {
+              return '<div class="flex flex-wrap items-center gap-1.5">' +
+                '<span class="text-[11px] font-bold text-[#334155]">· ' + esc(it.n) + '</span>' + issueBadge(it, true) + carryBadge(it) + '</div>';
+            }).join('') + '</div></div>'
+        : '';
       return '<div class="relative pl-9 pb-4 last:pb-1">' +
         '<span class="absolute left-0 top-0 w-6 h-6 rounded-full bg-[#1d4ed8] text-white text-[11px] font-bold flex items-center justify-center">' + (i + 1) + '</span>' +
         (i < g.steps.length - 1 ? '<span class="absolute left-[11px] top-7 bottom-1 w-0.5 bg-[#e5e7eb]"></span>' : '') +
         '<p class="text-[13px] sm:text-[13.5px] font-bold text-[#0f172a] leading-snug">' + esc(s.t) + '</p>' +
         '<p class="mt-1 text-[11.5px] sm:text-[12px] text-[#334155] leading-relaxed">' + esc(s.what) + '</p>' +
+        docsHtml +
         '<div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">' +
           (s.deadline ? '<span class="inline-flex items-center gap-1 text-[10.5px] font-semibold text-[#be123c]"><i class="fa-solid fa-clock text-[9px]"></i>' + esc(s.deadline) + '</span>' : '') +
           (s.cost ? '<span class="inline-flex items-center gap-1 text-[10.5px] font-semibold text-[#0f766e]"><i class="fa-solid fa-won-sign text-[9px]"></i>' + esc(s.cost) + '</span>' : '') +
@@ -4223,8 +4675,9 @@
         }).join('') + '</div>' +
 
         '<div id="guide-prep" class="mt-4 rounded-lg border border-[#99f6e4] bg-[#f8fafc] p-3.5">' +
-          '<p class="text-[13px] font-bold text-[#0f766e] flex items-center gap-1.5"><i class="fa-solid fa-bag-shopping"></i>' + esc(g.prepTitle || '준비물') + '</p>' +
+          '<p class="text-[13px] font-bold text-[#0f766e] flex items-center gap-1.5"><i class="fa-solid fa-bag-shopping"></i>' + esc(/^📋/.test(g.prepTitle || '') ? g.prepTitle : '📋 ' + (g.prepTitle || '필요 서류 · 준비물')) + '</p>' +
           (g.prepNote ? '<p class="mt-1 text-[11px] text-[#475569] leading-relaxed">' + esc(g.prepNote) + '</p>' : '') +
+          issueSummary(g) +
           '<div class="mt-2.5">' + prepSection(g) + '</div>' +
         '</div>' +
 
@@ -4417,6 +4870,11 @@
     open: openGuide,
     list: openList,
     close: closeSheet,
-    data: GUIDES
+    data: GUIDES,
+    // 검수용 (2026-12-18 필요서류·발급경로 점검)
+    prep: prepSection,
+    steps: stepSection,
+    issue: docIssue,
+    stepDocs: stepDocs
   };
 })();
