@@ -315881,80 +315881,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18645653",
- "name": "물류터미널공사시행변경인가 신청서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「물류시설의 개발 및 운영에 관한 법률 시행규칙」 [서식 5]",
- "kw": [
-  "물류터미널공사시행변경인가",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645653&lsiSeq=292335",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172021691",
-   "filename": "[별지 제5호서식] 물류터미널공사시행변경인가 신청서(물류시설의 개발 및 운영에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172021689",
-   "filename": "[별지 제5호서식] 물류터미널공사시행변경인가 신청서(물류시설의 개발 및 운영에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18645653.xlsx",
-   "size": 9373,
-   "filename": "law-18645653.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18645649",
- "name": "복합물류터미널사업 변경등록신청서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「물류시설의 개발 및 운영에 관한 법률 시행규칙」 [서식 3]",
- "kw": [
-  "복합물류터미널사업",
-  "변경등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645649&lsiSeq=292335",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172021677",
-   "filename": "[별지 제3호서식] 복합물류터미널사업 변경등록신청서(물류시설의 개발 및 운영에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172021675",
-   "filename": "[별지 제3호서식] 복합물류터미널사업 변경등록신청서(물류시설의 개발 및 운영에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18645649.xlsx",
-   "size": 9434,
-   "filename": "law-18645649.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18285609",
  "name": "시설장비 검사대행기관 지정신청서",
  "cat": "교통·자동차·물류",
@@ -316407,44 +316333,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18286383",
- "name": "해상화물운송사업 등록사항 변경신고서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「해운법 시행규칙」 [서식 11의2]",
- "kw": [
-  "해상화물운송사업",
-  "등록사항",
-  "변경신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18286383&lsiSeq=288193",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166919955",
-   "filename": "[별지 제11호의2서식] 해상화물운송사업 등록사항 변경신고서(해운법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166919953",
-   "filename": "[별지 제11호의2서식] 해상화물운송사업 등록사항 변경신고서(해운법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18286383.xlsx",
-   "size": 8086,
-   "filename": "law-18286383.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18171187",
  "name": "화물자동차 운송사업 허가사항 신고서",
  "cat": "교통·자동차·물류",
@@ -316673,45 +316561,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18285593.xlsx",
    "size": 9415,
    "filename": "law-18285593.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18080775",
- "name": "국제물류주선업 등록, 변경등록 신청서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「물류정책기본법 시행규칙」 [서식 5]",
- "kw": [
-  "국제물류주선업",
-  "등록",
-  "변경등록",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18080775&lsiSeq=285423",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162991695",
-   "filename": "[별지 제5호서식] 국제물류주선업(등록¸ 변경등록)신청서(물류정책기본법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162991693",
-   "filename": "[별지 제5호서식] 국제물류주선업(등록¸ 변경등록)신청서(물류정책기본법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18080775.xlsx",
-   "size": 9166,
-   "filename": "law-18080775.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -317127,47 +316976,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18286367",
- "name": "해상여객운송사업 휴업, 폐업 신고서, 내항정기여객운송사업 휴업 허가신청서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「해운법 시행규칙」 [서식 10]",
- "kw": [
-  "해상여객운송사업",
-  "휴업",
-  "폐업",
-  "신고서",
-  "내항정기여객운송사업",
-  "허가신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18286367&lsiSeq=288193",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166919907",
-   "filename": "[별지 제10호서식] 해상여객운송사업(휴업¸ 폐업)신고서¸ 내항정기여객운송사업(휴업)허가신청서(해운법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166919905",
-   "filename": "[별지 제10호서식] 해상여객운송사업(휴업¸ 폐업)신고서¸ 내항정기여객운송사업(휴업)허가신청서(해운법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18286367.xlsx",
-   "size": 8712,
-   "filename": "law-18286367.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18613001",
  "name": "비행계획서",
  "cat": "교통·자동차·물류",
@@ -317530,44 +317338,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18471049",
- "name": "범칙자 적발 보고서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「자동차손해배상 보장법 시행규칙」 [서식 5]",
- "kw": [
-  "범칙자",
-  "적발",
-  "보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18471049&lsiSeq=289773",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169326233",
-   "filename": "[별지 제5호서식] 범칙자 적발 보고서(자동차손해배상 보장법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169326231",
-   "filename": "[별지 제5호서식] 범칙자 적발 보고서(자동차손해배상 보장법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18471049.xlsx",
-   "size": 6806,
-   "filename": "law-18471049.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18684975",
  "name": "철도표준규격 의견서",
  "cat": "교통·자동차·물류",
@@ -317716,43 +317486,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18645687",
- "name": "일반물류단지 지정요청서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「물류시설의 개발 및 운영에 관한 법률 시행규칙」 [서식 12]",
- "kw": [
-  "일반물류단지",
-  "지정요청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645687&lsiSeq=292335",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172021799",
-   "filename": "[별지 제12호서식] 일반물류단지 지정요청서(물류시설의 개발 및 운영에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172021797",
-   "filename": "[별지 제12호서식] 일반물류단지 지정요청서(물류시설의 개발 및 운영에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18645687.xlsx",
-   "size": 10326,
-   "filename": "law-18645687.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18575483",
  "name": "항만개발사업 준공보고서",
  "cat": "교통·자동차·물류",
@@ -317781,44 +317514,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18575483.xlsx",
    "size": 8633,
    "filename": "law-18575483.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18427475",
- "name": "버티포트 공사준공 보고서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「도심항공교통 활용 촉진 및 지원에 관한 법률 시행규칙」 [서식 7]",
- "kw": [
-  "버티포트",
-  "공사준공",
-  "보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18427475&lsiSeq=289259",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168736303",
-   "filename": "[별지 제7호서식] 버티포트 공사준공 보고서(도심항공교통 활용 촉진 및 지원에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168736301",
-   "filename": "[별지 제7호서식] 버티포트 공사준공 보고서(도심항공교통 활용 촉진 및 지원에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18427475.xlsx",
-   "size": 8849,
-   "filename": "law-18427475.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -317996,44 +317691,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18285605.xlsx",
    "size": 6242,
    "filename": "law-18285605.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18286371",
- "name": "여객선 운항관리규정 보고서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「해운법 시행규칙」 [서식 10의3]",
- "kw": [
-  "여객선",
-  "운항관리규정",
-  "보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18286371&lsiSeq=288193",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166919919",
-   "filename": "[별지 제10호의3서식] 여객선 운항관리규정 보고서(해운법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166919917",
-   "filename": "[별지 제10호의3서식] 여객선 운항관리규정 보고서(해운법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18286371.xlsx",
-   "size": 9298,
-   "filename": "law-18286371.xlsx",
    "label": "엑셀(참고용)",
    "note": "rough"
   }
@@ -318752,45 +318409,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18471041",
- "name": "자동차보험진료수가 지급 의사 통지서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「자동차손해배상 보장법 시행규칙」 [서식 3의2]",
- "kw": [
-  "자동차보험진료수가",
-  "지급",
-  "의사",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18471041&lsiSeq=289773",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169326209",
-   "filename": "[별지 제3호의2서식] 자동차보험진료수가 지급 의사 통지서(자동차손해배상 보장법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169326207",
-   "filename": "[별지 제3호의2서식] 자동차보험진료수가 지급 의사 통지서(자동차손해배상 보장법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18471041.xlsx",
-   "size": 7011,
-   "filename": "law-18471041.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18706429",
  "name": "사고기록장치 기록내용 분석 결과보고서",
  "cat": "교통·자동차·물류",
@@ -318868,47 +318486,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18471043",
- "name": "자동차보험진료수가 지급 의사 철회 종료 통지서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「자동차손해배상 보장법 시행규칙」 [서식 3의3]",
- "kw": [
-  "자동차보험진료수가",
-  "지급",
-  "의사",
-  "철회",
-  "종료",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18471043&lsiSeq=289773",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169326215",
-   "filename": "[별지 제3호의3서식] 자동차보험진료수가 지급 의사 철회(종료) 통지서(자동차손해배상 보장법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169326213",
-   "filename": "[별지 제3호의3서식] 자동차보험진료수가 지급 의사 철회(종료) 통지서(자동차손해배상 보장법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18471043.xlsx",
-   "size": 6335,
-   "filename": "law-18471043.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-16168305",
@@ -319614,46 +319191,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18286407",
- "name": "석유제품 판매 공급 및 인수 확인서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「해운법 시행규칙」 [서식 21의3]",
- "kw": [
-  "석유제품",
-  "판매",
-  "공급",
-  "인수",
-  "확인서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18286407&lsiSeq=288193",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166920033",
-   "filename": "[별지 제21호의3서식] 석유제품 판매(공급) 및 인수 확인서(해운법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166920031",
-   "filename": "[별지 제21호의3서식] 석유제품 판매(공급) 및 인수 확인서(해운법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18286407.xlsx",
-   "size": 7202,
-   "filename": "law-18286407.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-17253975",
  "name": "선박안전관리사 자격증 발급, 재발급 신청서",
  "cat": "교통·자동차·물류",
@@ -319770,42 +319307,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-18590751",
- "name": "운항신고서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「수상레저안전법 시행규칙」 [서식 21]",
- "kw": [
-  "운항신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18590751&lsiSeq=291899",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335537",
-   "filename": "[별지 제21호서식] 운항신고서(수상레저안전법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335535",
-   "filename": "[별지 제21호서식] 운항신고서(수상레저안전법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18590751.xlsx",
-   "size": 7510,
-   "filename": "law-18590751.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-18376043",
@@ -319990,42 +319491,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-18590753",
- "name": "기상특보활동신고서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「수상레저안전법 시행규칙」 [서식 22]",
- "kw": [
-  "기상특보활동신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18590753&lsiSeq=291899",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335543",
-   "filename": "[별지 제22호서식] 기상특보활동신고서(수상레저안전법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335541",
-   "filename": "[별지 제22호서식] 기상특보활동신고서(수상레저안전법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18590753.xlsx",
-   "size": 8467,
-   "filename": "law-18590753.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-18597879",
@@ -320395,43 +319860,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18388155",
- "name": "등록사항 변경신고서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「항공사업법 시행규칙」 [서식 13]",
- "kw": [
-  "등록사항",
-  "변경신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388155&lsiSeq=282207",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319437",
-   "filename": "[별지 제13호서식] (소형항공운송사업¸ 항공기정비업¸ 항공기취급업¸ 항공기대여업¸ 초경량비행장치사용사업¸ 항공레저스포츠사업) 등록사항 변경신고서(항공사업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319435",
-   "filename": "[별지 제13호서식] (소형항공운송사업¸ 항공기정비업¸ 항공기취급업¸ 항공기대여업¸ 초경량비행장치사용사업¸ 항공레저스포츠사업) 등록사항 변경신고서(항공사업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18388155.xlsx",
-   "size": 9672,
-   "filename": "law-18388155.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18375989",
@@ -321139,44 +320567,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18388177",
- "name": "상속인의 지위승계 신고서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「항공사업법 시행규칙」 [서식 23]",
- "kw": [
-  "상속인의",
-  "지위승계",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388177&lsiSeq=282207",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319507",
-   "filename": "[별지 제23호서식] 상속인의 지위승계 신고서(항공사업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319505",
-   "filename": "[별지 제23호서식] 상속인의 지위승계 신고서(항공사업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18388177.xlsx",
-   "size": 9537,
-   "filename": "law-18388177.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-15876163",
  "name": "우수철도서비스 인증신청서",
  "cat": "교통·자동차·물류",
@@ -321439,44 +320829,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18590765",
- "name": "수상레저사업 재개업 신고서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「수상레저안전법 시행규칙」 [서식 28]",
- "kw": [
-  "수상레저사업",
-  "재개업",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18590765&lsiSeq=291899",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335583",
-   "filename": "[별지 제28호서식] 수상레저사업 재개업 신고서(수상레저안전법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335581",
-   "filename": "[별지 제28호서식] 수상레저사업 재개업 신고서(수상레저안전법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18590765.xlsx",
-   "size": 8395,
-   "filename": "law-18590765.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18597881",
  "name": "예선업 등록사항 변경신청서",
  "cat": "교통·자동차·물류",
@@ -321513,44 +320865,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-18590755",
- "name": "원거리 수상레저활동 신고서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「수상레저안전법 시행규칙」 [서식 23]",
- "kw": [
-  "원거리",
-  "수상레저활동",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18590755&lsiSeq=291899",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335549",
-   "filename": "[별지 제23호서식] 원거리 수상레저활동 신고서(수상레저안전법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335547",
-   "filename": "[별지 제23호서식] 원거리 수상레저활동 신고서(수상레저안전법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18590755.xlsx",
-   "size": 8353,
-   "filename": "law-18590755.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-16640705",
@@ -321590,43 +320904,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18388183",
- "name": "항공기정비업 등 등록신청서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「항공사업법 시행규칙」 [서식 26]",
- "kw": [
-  "항공기정비업",
-  "등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388183&lsiSeq=282207",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319525",
-   "filename": "[별지 제26호서식] (항공기정비업¸ 항공기취급업¸ 항공기대여업¸ 초경량비행장치사용사업¸ 항공레저스포츠사업) 등록신청서(항공사업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319523",
-   "filename": "[별지 제26호서식] (항공기정비업¸ 항공기취급업¸ 항공기대여업¸ 초경량비행장치사용사업¸ 항공레저스포츠사업) 등록신청서(항공사업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18388183.xlsx",
-   "size": 10150,
-   "filename": "law-18388183.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18251839",
@@ -321694,45 +320971,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18251859.xlsx",
    "size": 9110,
    "filename": "law-18251859.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18388153",
- "name": "예정일 전 운항 개시 신고서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「항공사업법 시행규칙」 [서식 12]",
- "kw": [
-  "예정일",
-  "운항",
-  "개시",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388153&lsiSeq=282207",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319431",
-   "filename": "[별지 제12호서식] 예정일 전 운항 개시 신고서(항공사업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319429",
-   "filename": "[별지 제12호서식] 예정일 전 운항 개시 신고서(항공사업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18388153.xlsx",
-   "size": 8317,
-   "filename": "law-18388153.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -321968,44 +321206,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18388193",
- "name": "외국항공기 유상운송 허가신청서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「항공사업법 시행규칙」 [서식 31]",
- "kw": [
-  "외국항공기",
-  "유상운송",
-  "허가신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388193&lsiSeq=282207",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319557",
-   "filename": "[별지 제31호서식] 외국항공기 유상운송 허가신청서(항공사업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319555",
-   "filename": "[별지 제31호서식] 외국항공기 유상운송 허가신청서(항공사업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18388193.xlsx",
-   "size": 9316,
-   "filename": "law-18388193.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18439459",
  "name": "해기사면허증 발급 재발급 신청서",
  "cat": "교통·자동차·물류",
@@ -322113,163 +321313,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18251855.xlsx",
    "size": 8866,
    "filename": "law-18251855.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18388191",
- "name": "외국인 국제항공운송사업 허가신청서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「항공사업법 시행규칙」 [서식 30]",
- "kw": [
-  "외국인",
-  "국제항공운송사업",
-  "허가신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388191&lsiSeq=282207",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319549",
-   "filename": "[별지 제30호서식] 외국인 국제항공운송사업 허가신청서(항공사업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319547",
-   "filename": "[별지 제30호서식] 외국인 국제항공운송사업 허가신청서(항공사업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18388191.xlsx",
-   "size": 10315,
-   "filename": "law-18388191.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18388195",
- "name": "외국항공기 군수품 수송허가 신청서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「항공사업법 시행규칙」 [서식 32]",
- "kw": [
-  "외국항공기",
-  "군수품",
-  "수송허가",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388195&lsiSeq=282207",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319563",
-   "filename": "[별지 제32호서식] 외국항공기 군수품 수송허가 신청서(항공사업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319561",
-   "filename": "[별지 제32호서식] 외국항공기 군수품 수송허가 신청서(항공사업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18388195.xlsx",
-   "size": 9028,
-   "filename": "law-18388195.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18388151",
- "name": "운항 개시 예정일 연기승인 신청서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「항공사업법 시행규칙」 [서식 11]",
- "kw": [
-  "운항",
-  "개시",
-  "예정일",
-  "연기승인",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388151&lsiSeq=282207",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319425",
-   "filename": "[별지 제11호서식] 운항 개시 예정일 연기승인 신청서(항공사업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319423",
-   "filename": "[별지 제11호서식] 운항 개시 예정일 연기승인 신청서(항공사업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18388151.xlsx",
-   "size": 8345,
-   "filename": "law-18388151.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18388159",
- "name": "정기편 노선 임시증편 인가 신청서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「항공사업법 시행규칙」 [서식 15]",
- "kw": [
-  "정기편",
-  "노선",
-  "임시증편",
-  "인가",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388159&lsiSeq=282207",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319451",
-   "filename": "[별지 제15호서식] 정기편 노선 임시증편 인가 신청서(항공사업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319449",
-   "filename": "[별지 제15호서식] 정기편 노선 임시증편 인가 신청서(항공사업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18388159.xlsx",
-   "size": 8724,
-   "filename": "law-18388159.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -322468,42 +321511,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18413227.xlsx",
    "size": 6402,
    "filename": "law-18413227.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18286393",
- "name": "선박운항계획서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「해운법 시행규칙」 [서식 16]",
- "kw": [
-  "선박운항계획서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18286393&lsiSeq=288193",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166919987",
-   "filename": "[별지 제16호서식] 선박운항계획서(해운법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166919985",
-   "filename": "[별지 제16호서식] 선박운항계획서(해운법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18286393.xlsx",
-   "size": 6497,
-   "filename": "law-18286393.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -322738,45 +321745,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18590743",
- "name": "동력수상레저기구 조종면허 증명 신청서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「수상레저안전법 시행규칙」 [서식 17]",
- "kw": [
-  "동력수상레저기구",
-  "조종면허",
-  "증명",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18590743&lsiSeq=291899",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335513",
-   "filename": "[별지 제17호서식] 동력수상레저기구 조종면허 증명 신청서(수상레저안전법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335511",
-   "filename": "[별지 제17호서식] 동력수상레저기구 조종면허 증명 신청서(수상레저안전법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18590743.xlsx",
-   "size": 7663,
-   "filename": "law-18590743.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18284931",
@@ -323169,43 +322137,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18388185",
- "name": "신고서, 변경신고서",
- "cat": "교통·자동차·물류",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「항공사업법 시행규칙」 [서식 27]",
- "kw": [
-  "신고서",
-  "변경신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388185&lsiSeq=282207",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319531",
-   "filename": "[별지 제27호서식] (상업서류송달업¸ 항공운송총대리점업¸ 도심공항터미널업) 신고서¸ 변경신고서(항공사업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319529",
-   "filename": "[별지 제27호서식] (상업서류송달업¸ 항공운송총대리점업¸ 도심공항터미널업) 신고서¸ 변경신고서(항공사업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18388185.xlsx",
-   "size": 10352,
-   "filename": "law-18388185.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-17854851",
  "name": "초지전용 용도변경 승인신청서",
  "cat": "법원·채권",
@@ -323436,78 +322367,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18076247",
- "name": "개별기업보고서",
- "cat": "법원·채권",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「국제조세조정에 관한 법률 시행규칙」 [서식 13]",
- "kw": [
-  "개별기업보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18076247&lsiSeq=284973",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907355",
-   "filename": "[별지 제13호서식] 개별기업보고서(국제조세조정에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907353",
-   "filename": "[별지 제13호서식] 개별기업보고서(국제조세조정에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18076247.xlsx",
-   "size": 23775,
-   "filename": "law-18076247.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18076245",
- "name": "통합기업보고서",
- "cat": "법원·채권",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「국제조세조정에 관한 법률 시행규칙」 [서식 12]",
- "kw": [
-  "통합기업보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18076245&lsiSeq=284973",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907331",
-   "filename": "[별지 제12호서식] 통합기업보고서(국제조세조정에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907329",
-   "filename": "[별지 제12호서식] 통합기업보고서(국제조세조정에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18076245.xlsx",
-   "size": 21318,
-   "filename": "law-18076245.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-17653125",
  "name": "선정대표자 통지서",
  "cat": "법원·채권",
@@ -323543,43 +322402,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18076155",
- "name": "이전소득금액 통지서",
- "cat": "법원·채권",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「국제조세조정에 관한 법률 시행규칙」 [서식 7]",
- "kw": [
-  "이전소득금액",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18076155&lsiSeq=284973",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907297",
-   "filename": "[별지 제7호서식] 이전소득금액 통지서(국제조세조정에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907295",
-   "filename": "[별지 제7호서식] 이전소득금액 통지서(국제조세조정에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18076155.xlsx",
-   "size": 8339,
-   "filename": "law-18076155.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-17854857",
@@ -323647,118 +322469,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-17854801.xlsx",
    "size": 10076,
    "filename": "law-17854801.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18076321",
- "name": "해외현지법인 명세서",
- "cat": "법원·채권",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「국제조세조정에 관한 법률 시행규칙」 [서식 47]",
- "kw": [
-  "해외현지법인",
-  "명세서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18076321&lsiSeq=284973",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907707",
-   "filename": "[별지 제47호서식] 해외현지법인 명세서(국제조세조정에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907705",
-   "filename": "[별지 제47호서식] 해외현지법인 명세서(국제조세조정에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18076321.xlsx",
-   "size": 15002,
-   "filename": "law-18076321.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18076295",
- "name": "정보제공 내용 통지서",
- "cat": "법원·채권",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「국제조세조정에 관한 법률 시행규칙」 [서식 35]",
- "kw": [
-  "정보제공",
-  "내용",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18076295&lsiSeq=284973",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907599",
-   "filename": "[별지 제35호서식] 정보제공 내용 통지서(국제조세조정에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907597",
-   "filename": "[별지 제35호서식] 정보제공 내용 통지서(국제조세조정에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18076295.xlsx",
-   "size": 6708,
-   "filename": "law-18076295.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18076255",
- "name": "국외특수관계인의 요약손익계산서",
- "cat": "법원·채권",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「국제조세조정에 관한 법률 시행규칙」 [서식 17]",
- "kw": [
-  "국외특수관계인의",
-  "요약손익계산서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18076255&lsiSeq=284973",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907415",
-   "filename": "[별지 제17호서식] 국외특수관계인의 요약손익계산서(국제조세조정에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907413",
-   "filename": "[별지 제17호서식] 국외특수관계인의 요약손익계산서(국제조세조정에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18076255.xlsx",
-   "size": 9243,
-   "filename": "law-18076255.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -323843,42 +322553,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-18105551",
- "name": "국외이주포기신고서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「주민등록법 시행령」 [서식 17]",
- "kw": [
-  "국외이주포기신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105551&lsiSeq=285733",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702345",
-   "filename": "[별지 제17호서식] 국외이주포기신고서(주민등록법 시행령).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702343",
-   "filename": "[별지 제17호서식] 국외이주포기신고서(주민등록법 시행령).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18105551.xlsx",
-   "size": 6992,
-   "filename": "law-18105551.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-17868895",
@@ -324288,43 +322962,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-17627227.xlsx",
    "size": 6691,
    "filename": "law-17627227.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-17636459",
- "name": "복합유통게임제공업 등록신청서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「게임산업진흥에 관한 법률 시행규칙」 [서식 7]",
- "kw": [
-  "복합유통게임제공업",
-  "등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17636459&lsiSeq=279203",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156642111",
-   "filename": "[별지 제7호서식] 복합유통게임제공업 등록신청서(게임산업진흥에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156642109",
-   "filename": "[별지 제7호서식] 복합유통게임제공업 등록신청서(게임산업진흥에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17636459.xlsx",
-   "size": 9569,
-   "filename": "law-17636459.xlsx",
    "label": "엑셀(참고용)",
    "note": "rough"
   }
@@ -325018,45 +323655,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18098433",
- "name": "동물병원 개설신고 사항 변경신고서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「수의사법 시행규칙」 [서식 15]",
- "kw": [
-  "동물병원",
-  "개설신고",
-  "사항",
-  "변경신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18098433&lsiSeq=285617",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163582053",
-   "filename": "[별지 제15호서식] 동물병원 개설신고 사항 변경신고서(수의사법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163582051",
-   "filename": "[별지 제15호서식] 동물병원 개설신고 사항 변경신고서(수의사법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18098433.xlsx",
-   "size": 9418,
-   "filename": "law-18098433.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-16683955",
  "name": "원양어업관련사업 신고서 변경신고서",
  "cat": "민원·증명",
@@ -325287,46 +323885,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18543453",
- "name": "전자정보 삭제ㆍ폐기ㆍ반환 확인서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「중대범죄수사청 사건사무규칙」 [서식 116]",
- "kw": [
-  "전자정보",
-  "삭제",
-  "폐기",
-  "반환",
-  "확인서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543453&lsiSeq=291031",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343255",
-   "filename": "[별지 제116호서식] 전자정보 삭제ㆍ폐기ㆍ반환 확인서(중대범죄수사청 사건사무규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343253",
-   "filename": "[별지 제116호서식] 전자정보 삭제ㆍ폐기ㆍ반환 확인서(중대범죄수사청 사건사무규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18543453.xlsx",
-   "size": 6039,
-   "filename": "law-18543453.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-17868869",
  "name": "국제톤수 증서, 확인서 발급신청서",
  "cat": "민원·증명",
@@ -325482,45 +324040,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18138385",
- "name": "의료 해외진출 신고서, 변경신고서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「의료 해외진출 및 외국인환자 유치 지원에 관한 법률 시행규칙」 [서식 1]",
- "kw": [
-  "의료",
-  "해외진출",
-  "신고서",
-  "변경신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18138385&lsiSeq=286197",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164199469",
-   "filename": "[별지 제1호서식] 의료 해외진출 (신고서¸ 변경신고서)(의료 해외진출 및 외국인환자 유치 지원에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164199467",
-   "filename": "[별지 제1호서식] 의료 해외진출 (신고서¸ 변경신고서)(의료 해외진출 및 외국인환자 유치 지원에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18138385.xlsx",
-   "size": 11747,
-   "filename": "law-18138385.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18332323",
  "name": "국가무형유산 보유자 보유단체 증서 수여증명서 발급 신청서",
  "cat": "민원·증명",
@@ -325631,43 +324150,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18563657.xlsx",
    "size": 5744,
    "filename": "law-18563657.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18543299",
- "name": "영상녹화 동의서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「중대범죄수사청 사건사무규칙」 [서식 39]",
- "kw": [
-  "영상녹화",
-  "동의서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543299&lsiSeq=291031",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342789",
-   "filename": "[별지 제39호서식] 영상녹화 동의서(중대범죄수사청 사건사무규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342787",
-   "filename": "[별지 제39호서식] 영상녹화 동의서(중대범죄수사청 사건사무규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18543299.xlsx",
-   "size": 6187,
-   "filename": "law-18543299.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -325821,43 +324303,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-18582971",
- "name": "성매매피해자 동의서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「성매매방지 및 피해자보호 등에 관한 법률 시행규칙」 [서식 5]",
- "kw": [
-  "성매매피해자",
-  "동의서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18582971&lsiSeq=291693",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171237465",
-   "filename": "[별지 제5호서식] 성매매피해자 [(지원시설¸ 자활지원센터)입소¸ 이용] 동의서 (일반지원시설¸ 청소년지원시설¸ 외국인지원시설¸ 자립지원공동생활시설)(성매매방지 및 피해자보호 등에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171237463",
-   "filename": "[별지 제5호서식] 성매매피해자 [(지원시설¸ 자활지원센터)입소¸ 이용] 동의서 (일반지원시설¸ 청소년지원시설¸ 외국인지원시설¸ 자립지원공동생활시설)(성매매방지 및 피해자보호 등에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18582971.xlsx",
-   "size": 6928,
-   "filename": "law-18582971.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-18591441",
@@ -326238,80 +324683,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-16810167",
- "name": "임시지급금 초과지급분 반환통지서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령」 [서식 17]",
- "kw": [
-  "임시지급금",
-  "초과지급분",
-  "반환통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16810167&lsiSeq=267301",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146348807",
-   "filename": "[별지 제17호서식] 임시지급금 초과지급분 반환통지서(4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146348805",
-   "filename": "[별지 제17호서식] 임시지급금 초과지급분 반환통지서(4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-16810167.xlsx",
-   "size": 7161,
-   "filename": "law-16810167.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18651675",
- "name": "신고된사업외의사업경영상황등의보고서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「외국인투자 촉진법 시행규칙」 [서식 20]",
- "kw": [
-  "신고된사업외의사업경영상황등의보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18651675&lsiSeq=292413",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172094813",
-   "filename": "[별지 제20호서식] 신고된사업외의사업경영상황등의보고서(외국인투자 촉진법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172094811",
-   "filename": "[별지 제20호서식] 신고된사업외의사업경영상황등의보고서(외국인투자 촉진법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18651675.xlsx",
-   "size": 7592,
-   "filename": "law-18651675.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-17920665",
  "name": "북한주민 직접 사용ㆍ관리 허가신청서",
  "cat": "민원·증명",
@@ -326343,45 +324714,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-17920665.xlsx",
    "size": 8916,
    "filename": "law-17920665.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18098411",
- "name": "수의사 실태 및 취업상황 등 신고서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「수의사법 시행규칙」 [서식 11의2]",
- "kw": [
-  "수의사",
-  "실태",
-  "취업상황",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18098411&lsiSeq=285617",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163581977",
-   "filename": "[별지 제11호의2서식] 수의사 실태 및 취업상황 등 신고서(수의사법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163581975",
-   "filename": "[별지 제11호의2서식] 수의사 실태 및 취업상황 등 신고서(수의사법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18098411.xlsx",
-   "size": 11552,
-   "filename": "law-18098411.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -326461,44 +324793,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18518643.xlsx",
    "size": 7968,
    "filename": "law-18518643.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18098443",
- "name": "부대사업 신고서, 부대사업 변경신고서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「수의사법 시행규칙」 [서식 20]",
- "kw": [
-  "부대사업",
-  "신고서",
-  "변경신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18098443&lsiSeq=285617",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163582083",
-   "filename": "[별지 제20호서식] 부대사업 신고서¸ 부대사업 변경신고서(수의사법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163582081",
-   "filename": "[별지 제20호서식] 부대사업 신고서¸ 부대사업 변경신고서(수의사법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18098443.xlsx",
-   "size": 9637,
-   "filename": "law-18098443.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -327884,83 +326178,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-17636447",
- "name": "우수게임상품 창업지원업체 선정통지서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「게임산업진흥에 관한 법률 시행규칙」 [서식 2]",
- "kw": [
-  "우수게임상품",
-  "창업지원업체",
-  "선정통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17636447&lsiSeq=279203",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156642071",
-   "filename": "[별지 제2호서식] 우수게임상품[창업지원업체]선정통지서(게임산업진흥에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156642069",
-   "filename": "[별지 제2호서식] 우수게임상품[창업지원업체]선정통지서(게임산업진흥에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17636447.xlsx",
-   "size": 6547,
-   "filename": "law-17636447.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18543513",
- "name": "통신사실 확인자료제공 요청 집행조서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「중대범죄수사청 사건사무규칙」 [서식 146]",
- "kw": [
-  "통신사실",
-  "확인자료제공",
-  "요청",
-  "집행조서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543513&lsiSeq=291031",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343455",
-   "filename": "[별지 제146호서식] 통신사실 확인자료제공 요청 집행조서(중대범죄수사청 사건사무규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343453",
-   "filename": "[별지 제146호서식] 통신사실 확인자료제공 요청 집행조서(중대범죄수사청 사건사무규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18543513.xlsx",
-   "size": 5927,
-   "filename": "law-18543513.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18443619",
  "name": "가족관계등록부 작성 또는 정정 등 결정 의견서",
  "cat": "민원·증명",
@@ -328207,49 +326424,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18651621",
- "name": "주식등의 취득 또는 출연 방식에 의한 외국인투자내용 변경 신고서, 허가신청서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「외국인투자 촉진법 시행규칙」 [서식 3]",
- "kw": [
-  "주식등의",
-  "취득",
-  "또는",
-  "출연",
-  "방식에",
-  "의한",
-  "외국인투자내용",
-  "변경"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18651621&lsiSeq=292413",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172094627",
-   "filename": "[별지 제3호서식] 주식등의 취득 또는 출연 방식에 의한 외국인투자내용 변경 (신고서¸ 허가신청서)(외국인투자 촉진법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172094625",
-   "filename": "[별지 제3호서식] 주식등의 취득 또는 출연 방식에 의한 외국인투자내용 변경 (신고서¸ 허가신청서)(외국인투자 촉진법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18651621.xlsx",
-   "size": 13827,
-   "filename": "law-18651621.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18563749",
  "name": "보호의뢰서",
  "cat": "민원·증명",
@@ -328322,78 +326496,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18105565",
- "name": "사실조사서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「주민등록법 시행령」 [서식 19]",
- "kw": [
-  "사실조사서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105565&lsiSeq=285733",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702389",
-   "filename": "[별지 제19호서식] 사실조사서(주민등록법 시행령).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702387",
-   "filename": "[별지 제19호서식] 사실조사서(주민등록법 시행령).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18105565.xlsx",
-   "size": 10798,
-   "filename": "law-18105565.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18543307",
- "name": "실황조사서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「중대범죄수사청 사건사무규칙」 [서식 43]",
- "kw": [
-  "실황조사서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543307&lsiSeq=291031",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342813",
-   "filename": "[별지 제43호서식] 실황조사서(중대범죄수사청 사건사무규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342811",
-   "filename": "[별지 제43호서식] 실황조사서(중대범죄수사청 사건사무규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18543307.xlsx",
-   "size": 6047,
-   "filename": "law-18543307.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-17731611",
  "name": "조사계획서",
  "cat": "민원·증명",
@@ -328457,42 +326559,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-15451381.xlsx",
    "size": 5646,
    "filename": "law-15451381.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18284361",
- "name": "현장조사서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「의료급여법 시행규칙」 [서식 27]",
- "kw": [
-  "현장조사서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18284361&lsiSeq=288079",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908531",
-   "filename": "[별지 제27호서식] 현장조사서(의료급여법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908529",
-   "filename": "[별지 제27호서식] 현장조사서(의료급여법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18284361.xlsx",
-   "size": 6613,
-   "filename": "law-18284361.xlsx",
    "label": "엑셀(참고용)",
    "note": "rough"
   }
@@ -328723,42 +326789,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-16810145",
- "name": "화물피해명세서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령」 [서식 7]",
- "kw": [
-  "화물피해명세서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16810145&lsiSeq=267301",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146348725",
-   "filename": "[별지 제7호서식] 화물피해명세서(4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146348723",
-   "filename": "[별지 제7호서식] 화물피해명세서(4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-16810145.xlsx",
-   "size": 14918,
-   "filename": "law-16810145.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18549433",
  "name": "감정유치장 신청",
  "cat": "민원·증명",
@@ -328943,43 +326973,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18543243",
- "name": "사건수리 통지서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「중대범죄수사청 사건사무규칙」 [서식 11]",
- "kw": [
-  "사건수리",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543243&lsiSeq=291031",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342613",
-   "filename": "[별지 제11호서식] 사건수리 통지서(중대범죄수사청 사건사무규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342611",
-   "filename": "[별지 제11호서식] 사건수리 통지서(중대범죄수사청 사건사무규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18543243.xlsx",
-   "size": 6732,
-   "filename": "law-18543243.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-17639043",
  "name": "시정완료 보고서",
  "cat": "민원·증명",
@@ -329054,43 +327047,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18105573",
- "name": "직권조치 통지서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「주민등록법 시행령」 [서식 23]",
- "kw": [
-  "직권조치",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105573&lsiSeq=285733",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702415",
-   "filename": "[별지 제23호서식] 직권조치 통지서(주민등록법 시행령).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702413",
-   "filename": "[별지 제23호서식] 직권조치 통지서(주민등록법 시행령).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18105573.xlsx",
-   "size": 5953,
-   "filename": "law-18105573.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18563445",
  "name": "출국금지 통지서",
  "cat": "민원·증명",
@@ -329126,79 +327082,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-16810171",
- "name": "치유휴직 통지서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령」 [서식 19]",
- "kw": [
-  "치유휴직",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16810171&lsiSeq=267301",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146348819",
-   "filename": "[별지 제19호서식] 치유휴직 통지서(4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146348817",
-   "filename": "[별지 제19호서식] 치유휴직 통지서(4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-16810171.xlsx",
-   "size": 7449,
-   "filename": "law-16810171.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-15123409",
- "name": "항고권포기서약서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「보호소년 등의 처우에 관한 법률 시행규칙」 [서식 4]",
- "kw": [
-  "항고권포기서약서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=15123409&lsiSeq=246359",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=122494199",
-   "filename": "[별지 제4호서식] 항고권포기서약서(보호소년 등의 처우에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=122494197",
-   "filename": "[별지 제4호서식] 항고권포기서약서(보호소년 등의 처우에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-15123409.xlsx",
-   "size": 6328,
-   "filename": "law-15123409.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-18563463",
@@ -329421,81 +327304,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-15123463",
- "name": "보호소년 인도통지서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「보호소년 등의 처우에 관한 법률 시행규칙」 [서식 29]",
- "kw": [
-  "보호소년",
-  "인도통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=15123463&lsiSeq=246359",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=122494365",
-   "filename": "[별지 제29호서식] 보호소년 인도통지서(보호소년 등의 처우에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=122494363",
-   "filename": "[별지 제29호서식] 보호소년 인도통지서(보호소년 등의 처우에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-15123463.xlsx",
-   "size": 7308,
-   "filename": "law-15123463.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18543437",
- "name": "압수물 보관 서약서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「중대범죄수사청 사건사무규칙」 [서식 108]",
- "kw": [
-  "압수물",
-  "보관",
-  "서약서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543437&lsiSeq=291031",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343205",
-   "filename": "[별지 제108호서식] 압수물 보관 서약서(중대범죄수사청 사건사무규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343203",
-   "filename": "[별지 제108호서식] 압수물 보관 서약서(중대범죄수사청 사건사무규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18543437.xlsx",
-   "size": 7363,
-   "filename": "law-18543437.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18563723",
  "name": "용의사실 인지보고서",
  "cat": "민원·증명",
@@ -329524,42 +327332,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18563723.xlsx",
    "size": 6476,
    "filename": "law-18563723.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18651677",
- "name": "자본재처분상황보고서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「외국인투자 촉진법 시행규칙」 [서식 21]",
- "kw": [
-  "자본재처분상황보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18651677&lsiSeq=292413",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172094819",
-   "filename": "[별지 제21호서식] 자본재처분상황보고서(외국인투자 촉진법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172094817",
-   "filename": "[별지 제21호서식] 자본재처분상황보고서(외국인투자 촉진법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18651677.xlsx",
-   "size": 7442,
-   "filename": "law-18651677.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -329790,44 +327562,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18543251",
- "name": "수사 진행상황 통지서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「중대범죄수사청 사건사무규칙」 [서식 15]",
- "kw": [
-  "수사",
-  "진행상황",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543251&lsiSeq=291031",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342637",
-   "filename": "[별지 제15호서식] 수사 진행상황 통지서(중대범죄수사청 사건사무규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342635",
-   "filename": "[별지 제15호서식] 수사 진행상황 통지서(중대범죄수사청 사건사무규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18543251.xlsx",
-   "size": 8383,
-   "filename": "law-18543251.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18549353",
  "name": "압수물건 보관 서약서",
  "cat": "민원·증명",
@@ -329895,82 +327629,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-16683913.xlsx",
    "size": 8247,
    "filename": "law-16683913.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18503951",
- "name": "선임 등 대리인 통지서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「주민등록법 시행규칙」 [서식 1의3]",
- "kw": [
-  "선임",
-  "대리인",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18503951&lsiSeq=285757",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927447",
-   "filename": "[별지 제1호의3서식] 대리인(선임¸ 변경¸ 해임)통지서(주민등록법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927445",
-   "filename": "[별지 제1호의3서식] 대리인(선임¸ 변경¸ 해임)통지서(주민등록법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18503951.xlsx",
-   "size": 7987,
-   "filename": "law-18503951.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18255537",
- "name": "유해물질등 접촉 보고서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「119구조ㆍ구급에 관한 법률 시행규칙」 [서식 10]",
- "kw": [
-  "유해물질등",
-  "접촉",
-  "보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18255537&lsiSeq=287767",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166445649",
-   "filename": "[별지 제10호서식] 유해물질등 접촉 보고서(119구조ㆍ구급에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166445647",
-   "filename": "[별지 제10호서식] 유해물질등 접촉 보고서(119구조ㆍ구급에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18255537.xlsx",
-   "size": 8569,
-   "filename": "law-18255537.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -330088,45 +327746,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18543361",
- "name": "면담 방식에 대한 의견서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「중대범죄수사청 사건사무규칙」 [서식 70]",
- "kw": [
-  "면담",
-  "방식에",
-  "대한",
-  "의견서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543361&lsiSeq=291031",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342975",
-   "filename": "[별지 제70호서식] 면담 방식에 대한 의견서(중대범죄수사청 사건사무규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342973",
-   "filename": "[별지 제70호서식] 면담 방식에 대한 의견서(중대범죄수사청 사건사무규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18543361.xlsx",
-   "size": 6462,
-   "filename": "law-18543361.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-17731607",
@@ -330586,85 +328205,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18543577",
- "name": "이의신청에 따른 사건송치 통지서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「중대범죄수사청 사건사무규칙」 [서식 178]",
- "kw": [
-  "이의신청에",
-  "따른",
-  "사건송치",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543577&lsiSeq=291031",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343655",
-   "filename": "[별지 제178호서식] 이의신청에 따른 사건송치 통지서(중대범죄수사청 사건사무규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343653",
-   "filename": "[별지 제178호서식] 이의신청에 따른 사건송치 통지서(중대범죄수사청 사건사무규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18543577.xlsx",
-   "size": 6006,
-   "filename": "law-18543577.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18543603",
- "name": "보완수사 이행 결과 미통보 사유서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「중대범죄수사청 사건사무규칙」 [서식 191]",
- "kw": [
-  "보완수사",
-  "이행",
-  "결과",
-  "미통보",
-  "사유서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543603&lsiSeq=291031",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343739",
-   "filename": "[별지 제191호서식] 보완수사 이행 결과 미통보 사유서(중대범죄수사청 사건사무규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343737",
-   "filename": "[별지 제191호서식] 보완수사 이행 결과 미통보 사유서(중대범죄수사청 사건사무규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18543603.xlsx",
-   "size": 6640,
-   "filename": "law-18543603.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18563635",
  "name": "출국정지 출국정지기간 연장 통지서",
  "cat": "민원·증명",
@@ -330776,81 +328316,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18296079",
- "name": "완성검사 신청서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 27]",
- "kw": [
-  "완성검사",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296079&lsiSeq=282777",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127235",
-   "filename": "[별지 제27호서식] 완성검사 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127233",
-   "filename": "[별지 제27호서식] 완성검사 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18296079.xlsx",
-   "size": 14650,
-   "filename": "law-18296079.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18296025",
- "name": "소지 허가 신청서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 10의2]",
- "kw": [
-  "소지",
-  "허가",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296025&lsiSeq=282777",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127051",
-   "filename": "[별지 제10호의2서식] (분사기¸ 전자충격기¸ 석궁) 소지 허가 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127049",
-   "filename": "[별지 제10호의2서식] (분사기¸ 전자충격기¸ 석궁) 소지 허가 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18296025.xlsx",
-   "size": 8852,
-   "filename": "law-18296025.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18082945",
  "name": "인삼류검사 신청서",
  "cat": "민원·증명",
@@ -330886,43 +328351,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18295993",
- "name": "제조업 허가신청서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 1]",
- "kw": [
-  "제조업",
-  "허가신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18295993&lsiSeq=282777",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126935",
-   "filename": "[별지 제1호서식] (총포¸ 화약류¸ 전자충격기¸ 도검¸ 분사기¸ 석궁)제조업 허가신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126933",
-   "filename": "[별지 제1호서식] (총포¸ 화약류¸ 전자충격기¸ 도검¸ 분사기¸ 석궁)제조업 허가신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18295993.xlsx",
-   "size": 9946,
-   "filename": "law-18295993.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18082937",
@@ -330962,308 +328390,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18296063",
- "name": "화약류운반신고증명서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 21]",
- "kw": [
-  "화약류운반신고증명서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296063&lsiSeq=282777",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127181",
-   "filename": "[별지 제21호서식] 화약류운반신고증명서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127179",
-   "filename": "[별지 제21호서식] 화약류운반신고증명서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18296063.xlsx",
-   "size": 6973,
-   "filename": "law-18296063.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18296031",
- "name": "신청대행자 지정신청서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 11]",
- "kw": [
-  "신청대행자",
-  "지정신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296031&lsiSeq=282777",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127073",
-   "filename": "[별지 제11호서식] [총포¸ 도검¸ 석궁(일시 수출입¸ 일시 소지허가)]신청대행자 지정신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127071",
-   "filename": "[별지 제11호서식] [총포¸ 도검¸ 석궁(일시 수출입¸ 일시 소지허가)]신청대행자 지정신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18296031.xlsx",
-   "size": 7955,
-   "filename": "law-18296031.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18296089",
- "name": "총포 등 반환 신청서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 29]",
- "kw": [
-  "총포",
-  "반환",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296089&lsiSeq=282777",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127275",
-   "filename": "[별지 제29호서식] (총포¸ 화약류¸ 전자충격기¸ 도검¸ 분사기¸ 석궁)반환 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127273",
-   "filename": "[별지 제29호서식] (총포¸ 화약류¸ 전자충격기¸ 도검¸ 분사기¸ 석궁)반환 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18296089.xlsx",
-   "size": 8211,
-   "filename": "law-18296089.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18296023",
- "name": "도검 소지 허가 신청서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 10]",
- "kw": [
-  "도검",
-  "소지",
-  "허가",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296023&lsiSeq=282777",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127043",
-   "filename": "[별지 제10호서식] 도검 소지 허가 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127041",
-   "filename": "[별지 제10호서식] 도검 소지 허가 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18296023.xlsx",
-   "size": 9822,
-   "filename": "law-18296023.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18296017",
- "name": "모의총포 등 제조신고서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 8의2]",
- "kw": [
-  "모의총포",
-  "제조신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296017&lsiSeq=282777",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127021",
-   "filename": "[별지 제8호의2서식] 모의총포 등 제조신고서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127019",
-   "filename": "[별지 제8호의2서식] 모의총포 등 제조신고서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18296017.xlsx",
-   "size": 8860,
-   "filename": "law-18296017.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18296021",
- "name": "총포 소지 허가 신청서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 9]",
- "kw": [
-  "총포",
-  "소지",
-  "허가",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296021&lsiSeq=282777",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127035",
-   "filename": "[별지 제9호서식] 총포 소지 허가 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127033",
-   "filename": "[별지 제9호서식] 총포 소지 허가 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18296021.xlsx",
-   "size": 13507,
-   "filename": "law-18296021.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18296013",
- "name": "공기총 사용자 지정신청서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 7]",
- "kw": [
-  "공기총",
-  "사용자",
-  "지정신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296013&lsiSeq=282777",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127009",
-   "filename": "[별지 제7호서식] 공기총 사용자 지정신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127007",
-   "filename": "[별지 제7호서식] 공기총 사용자 지정신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18296013.xlsx",
-   "size": 7853,
-   "filename": "law-18296013.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18296043",
- "name": "소지허가갱신 연기 신청서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 13의2]",
- "kw": [
-  "소지허가갱신",
-  "연기",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296043&lsiSeq=282777",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127111",
-   "filename": "[별지 제13호의2서식] (총포¸ 분사기¸ 석궁¸ 도검¸ 전자충격기) 소지허가갱신 연기 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127109",
-   "filename": "[별지 제13호의2서식] (총포¸ 분사기¸ 석궁¸ 도검¸ 전자충격기) 소지허가갱신 연기 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18296043.xlsx",
-   "size": 9930,
-   "filename": "law-18296043.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18082963",
  "name": "자체검사업체 변경 신고서",
  "cat": "민원·증명",
@@ -331293,43 +328419,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18082963.xlsx",
    "size": 8658,
    "filename": "law-18082963.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18296001",
- "name": "제조시설등의 변경허가신청서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 3]",
- "kw": [
-  "제조시설등의",
-  "변경허가신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296001&lsiSeq=282777",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126965",
-   "filename": "[별지 제3호서식] 제조시설등의 변경허가신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126963",
-   "filename": "[별지 제3호서식] 제조시설등의 변경허가신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18296001.xlsx",
-   "size": 16093,
-   "filename": "law-18296001.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -331451,45 +328540,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18296045",
- "name": "화약류 사용 소지 허가신청서",
- "cat": "민원·증명",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 14]",
- "kw": [
-  "화약류",
-  "사용",
-  "소지",
-  "허가신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296045&lsiSeq=282777",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127119",
-   "filename": "[별지 제14호서식] 화약류 사용(소지) 허가신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127117",
-   "filename": "[별지 제14호서식] 화약류 사용(소지) 허가신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18296045.xlsx",
-   "size": 9147,
-   "filename": "law-18296045.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-16632393",
@@ -331649,85 +328699,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18001659",
- "name": "공정대표의무 위반 시정 재심신청서",
- "cat": "인사·노무",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「노동조합 및 노동관계조정법 시행규칙」 [서식 7의10]",
- "kw": [
-  "공정대표의무",
-  "위반",
-  "시정",
-  "재심신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18001659&lsiSeq=284021",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123061",
-   "filename": "[별지 제7호의10서식] 공정대표의무 위반 시정 재심신청서(노동조합 및 노동관계조정법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123059",
-   "filename": "[별지 제7호의10서식] 공정대표의무 위반 시정 재심신청서(노동조합 및 노동관계조정법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18001659.xlsx",
-   "size": 9616,
-   "filename": "law-18001659.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18001651",
- "name": "공동교섭대표단 구성 결정에 대한 이의신청서",
- "cat": "인사·노무",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「노동조합 및 노동관계조정법 시행규칙」 [서식 7의6]",
- "kw": [
-  "공동교섭대표단",
-  "구성",
-  "결정에",
-  "대한",
-  "이의신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18001651&lsiSeq=284021",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123029",
-   "filename": "[별지 제7호의6서식] 공동교섭대표단 구성 결정에 대한 이의신청서(노동조합 및 노동관계조정법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123027",
-   "filename": "[별지 제7호의6서식] 공동교섭대표단 구성 결정에 대한 이의신청서(노동조합 및 노동관계조정법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18001651.xlsx",
-   "size": 9761,
-   "filename": "law-18001651.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18471561",
  "name": "압류재산 사용ㆍ수익 허가 신청서",
  "cat": "인사·노무",
@@ -331804,46 +328775,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18001655",
- "name": "교섭단위 분리, 통합 결정 재심신청서",
- "cat": "인사·노무",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「노동조합 및 노동관계조정법 시행규칙」 [서식 7의8]",
- "kw": [
-  "교섭단위",
-  "분리",
-  "통합",
-  "결정",
-  "재심신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18001655&lsiSeq=284021",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123045",
-   "filename": "[별지 제7호의8서식] 교섭단위 (분리¸ 통합) 결정 재심신청서(노동조합 및 노동관계조정법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123043",
-   "filename": "[별지 제7호의8서식] 교섭단위 (분리¸ 통합) 결정 재심신청서(노동조합 및 노동관계조정법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18001655.xlsx",
-   "size": 10192,
-   "filename": "law-18001655.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-16618245",
@@ -332263,44 +329194,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18059051.xlsx",
    "size": 6173,
    "filename": "law-18059051.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-16762771",
- "name": "양식업 변경허가 신청서",
- "cat": "농림·수산·식품",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「양식산업발전법 시행규칙」 [서식 40]",
- "kw": [
-  "양식업",
-  "변경허가",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16762771&lsiSeq=266631",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767653",
-   "filename": "[별지 제40호서식] 양식업 변경허가 신청서(양식산업발전법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767651",
-   "filename": "[별지 제40호서식] 양식업 변경허가 신청서(양식산업발전법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-16762771.xlsx",
-   "size": 7767,
-   "filename": "law-16762771.xlsx",
    "label": "엑셀(참고용)",
    "note": "rough"
   }
@@ -334372,42 +331265,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-16787525",
- "name": "사료수입신고상황보고서",
- "cat": "농림·수산·식품",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「사료관리법 시행규칙」 [서식 19]",
- "kw": [
-  "사료수입신고상황보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16787525&lsiSeq=266991",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146046917",
-   "filename": "[별지 제19호서식] 사료수입신고상황보고서(사료관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146046915",
-   "filename": "[별지 제19호서식] 사료수입신고상황보고서(사료관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-16787525.xlsx",
-   "size": 8810,
-   "filename": "law-16787525.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-18242777",
@@ -337150,48 +334007,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-16762745",
- "name": "양식업권 분할 변경 인가 신청에 대한 조사서",
- "cat": "농림·수산·식품",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「양식산업발전법 시행규칙」 [서식 27]",
- "kw": [
-  "양식업권",
-  "분할",
-  "변경",
-  "인가",
-  "신청에",
-  "대한",
-  "조사서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16762745&lsiSeq=266631",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767563",
-   "filename": "[별지 제27호서식] 양식업권 분할(변경)인가 신청에 대한 조사서(양식산업발전법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767561",
-   "filename": "[별지 제27호서식] 양식업권 분할(변경)인가 신청에 대한 조사서(양식산업발전법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-16762745.xlsx",
-   "size": 7749,
-   "filename": "law-16762745.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-15758513",
  "name": "비료생산업 등록증, 비료수입업 신고증 재발급 신청서",
  "cat": "농림·수산·식품",
@@ -337609,43 +334424,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18698363",
- "name": "정밀검사 의뢰서",
- "cat": "농림·수산·식품",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「식물방역법 시행규칙」 [서식 10의4]",
- "kw": [
-  "정밀검사",
-  "의뢰서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18698363&lsiSeq=292723",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503811",
-   "filename": "[별지 제10호의4서식] 정밀검사 의뢰서(식물방역법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503809",
-   "filename": "[별지 제10호의4서식] 정밀검사 의뢰서(식물방역법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18698363.xlsx",
-   "size": 6890,
-   "filename": "law-18698363.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18615617",
  "name": "범칙금 수납의뢰서",
  "cat": "농림·수산·식품",
@@ -338016,42 +334794,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-16762695",
- "name": "양식장이용개발계획서",
- "cat": "농림·수산·식품",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「양식산업발전법 시행규칙」 [서식 2]",
- "kw": [
-  "양식장이용개발계획서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16762695&lsiSeq=266631",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767403",
-   "filename": "[별지 제2호서식] 양식장이용개발계획서(양식산업발전법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767401",
-   "filename": "[별지 제2호서식] 양식장이용개발계획서(양식산업발전법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-16762695.xlsx",
-   "size": 7894,
-   "filename": "law-16762695.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18605427",
  "name": "어장관리 실태조사서",
  "cat": "농림·수산·식품",
@@ -338163,44 +334905,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18698439",
- "name": "방제비용 부담 통지서",
- "cat": "농림·수산·식품",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「식물방역법 시행규칙」 [서식 29]",
- "kw": [
-  "방제비용",
-  "부담",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18698439&lsiSeq=292723",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172504055",
-   "filename": "[별지 제29호서식] 방제비용 부담 통지서(식물방역법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172504053",
-   "filename": "[별지 제29호서식] 방제비용 부담 통지서(식물방역법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18698439.xlsx",
-   "size": 6502,
-   "filename": "law-18698439.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18242835",
  "name": "심판 참가신청 의견서",
  "cat": "농림·수산·식품",
@@ -338239,44 +334943,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18698415",
- "name": "병해충 진단 결과보고서",
- "cat": "농림·수산·식품",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「식물방역법 시행규칙」 [서식 27의8]",
- "kw": [
-  "병해충",
-  "진단",
-  "결과보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18698415&lsiSeq=292723",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503981",
-   "filename": "[별지 제27호의8서식] 병해충 진단 결과보고서(식물방역법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503979",
-   "filename": "[별지 제27호의8서식] 병해충 진단 결과보고서(식물방역법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18698415.xlsx",
-   "size": 7436,
-   "filename": "law-18698415.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18443343",
  "name": "식중독 조사결과 보고서",
  "cat": "농림·수산·식품",
@@ -338306,44 +334972,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18443343.xlsx",
    "size": 10702,
    "filename": "law-18443343.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-16762713",
- "name": "양식장 관리 실태조사서",
- "cat": "농림·수산·식품",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「양식산업발전법 시행규칙」 [서식 11]",
- "kw": [
-  "양식장",
-  "관리",
-  "실태조사서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16762713&lsiSeq=266631",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767463",
-   "filename": "[별지 제11호서식] 양식장 관리 실태조사서(양식산업발전법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767461",
-   "filename": "[별지 제11호서식] 양식장 관리 실태조사서(양식산업발전법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-16762713.xlsx",
-   "size": 9266,
-   "filename": "law-16762713.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -338577,45 +335205,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18698445",
- "name": "방제용 약제 양여 讓與 통지서",
- "cat": "농림·수산·식품",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「식물방역법 시행규칙」 [서식 32]",
- "kw": [
-  "방제용",
-  "약제",
-  "양여",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18698445&lsiSeq=292723",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172504073",
-   "filename": "[별지 제32호서식] 방제용 약제 양여(讓與)통지서(식물방역법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172504071",
-   "filename": "[별지 제32호서식] 방제용 약제 양여(讓與)통지서(식물방역법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18698445.xlsx",
-   "size": 6551,
-   "filename": "law-18698445.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18605417",
@@ -339313,88 +335902,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-16762739",
- "name": "양식업권 지분 이전인가 신청에 대한 조사서",
- "cat": "농림·수산·식품",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「양식산업발전법 시행규칙」 [서식 24]",
- "kw": [
-  "양식업권",
-  "지분",
-  "이전인가",
-  "신청에",
-  "대한",
-  "조사서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16762739&lsiSeq=266631",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767543",
-   "filename": "[별지 제24호서식] 양식업권(지분) 이전인가 신청에 대한 조사서(양식산업발전법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767541",
-   "filename": "[별지 제24호서식] 양식업권(지분) 이전인가 신청에 대한 조사서(양식산업발전법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-16762739.xlsx",
-   "size": 8015,
-   "filename": "law-16762739.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-16762721",
- "name": "양식업 면허 유효기간의 연장승인 협의 요청서",
- "cat": "농림·수산·식품",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「양식산업발전법 시행규칙」 [서식 15]",
- "kw": [
-  "양식업",
-  "면허",
-  "유효기간의",
-  "연장승인",
-  "협의",
-  "요청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16762721&lsiSeq=266631",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767487",
-   "filename": "[별지 제15호서식] 양식업 면허 유효기간의 연장승인(협의)요청서(양식산업발전법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767485",
-   "filename": "[별지 제15호서식] 양식업 면허 유효기간의 연장승인(협의)요청서(양식산업발전법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-16762721.xlsx",
-   "size": 7838,
-   "filename": "law-16762721.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-6981776",
@@ -341133,80 +337640,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18082069",
- "name": "담배제조업의 상속신고서",
- "cat": "세무·사업자",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「담배사업법 시행규칙」 [서식 6]",
- "kw": [
-  "담배제조업의",
-  "상속신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18082069&lsiSeq=285315",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163046069",
-   "filename": "[별지 제6호서식] 담배제조업의 상속신고서(담배사업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163046067",
-   "filename": "[별지 제6호서식] 담배제조업의 상속신고서(담배사업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18082069.xlsx",
-   "size": 8071,
-   "filename": "law-18082069.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18082067",
- "name": "담배제조업의 합병신고서",
- "cat": "세무·사업자",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「담배사업법 시행규칙」 [서식 5]",
- "kw": [
-  "담배제조업의",
-  "합병신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18082067&lsiSeq=285315",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163046063",
-   "filename": "[별지 제5호서식] 담배제조업의 합병신고서(담배사업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163046061",
-   "filename": "[별지 제5호서식] 담배제조업의 합병신고서(담배사업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18082067.xlsx",
-   "size": 9072,
-   "filename": "law-18082067.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-17962869",
  "name": "기업 연구개발 지원센터 지정 신청서",
  "cat": "세무·사업자",
@@ -341476,44 +337909,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-18082065",
- "name": "담배제조업의 양도ㆍ양수신고서",
- "cat": "세무·사업자",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「담배사업법 시행규칙」 [서식 4]",
- "kw": [
-  "담배제조업의",
-  "양도",
-  "양수신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18082065&lsiSeq=285315",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163046057",
-   "filename": "[별지 제4호서식] 담배제조업의 양도ㆍ양수신고서(담배사업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163046055",
-   "filename": "[별지 제4호서식] 담배제조업의 양도ㆍ양수신고서(담배사업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18082065.xlsx",
-   "size": 8540,
-   "filename": "law-18082065.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-18687311",
@@ -342099,43 +338494,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-15746919",
- "name": "낚시어선업 변경신고서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「낚시 관리 및 육성법 시행규칙」 [서식 12]",
- "kw": [
-  "낚시어선업",
-  "변경신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=15746919&lsiSeq=253369",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131996123",
-   "filename": "[별지 제12호서식] 낚시어선업 변경신고서(낚시 관리 및 육성법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131996121",
-   "filename": "[별지 제12호서식] 낚시어선업 변경신고서(낚시 관리 및 육성법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-15746919.xlsx",
-   "size": 9342,
-   "filename": "law-15746919.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-17288215",
  "name": "성능 변경인증 신청서",
  "cat": "건설·설비·안전",
@@ -342326,43 +338684,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18591925",
- "name": "건설기계정비업 등록신청서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「건설기계관리법 시행규칙」 [서식 31]",
- "kw": [
-  "건설기계정비업",
-  "등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591925&lsiSeq=291857",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342965",
-   "filename": "[별지 제31호서식] 건설기계정비업 등록신청서(건설기계관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342963",
-   "filename": "[별지 제31호서식] 건설기계정비업 등록신청서(건설기계관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18591925.xlsx",
-   "size": 9763,
-   "filename": "law-18591925.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18682193",
  "name": "성능위주설계 변경 신고서",
  "cat": "건설·설비·안전",
@@ -342473,43 +338794,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18591857",
- "name": "건설기계등록말소 확인신청서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「건설기계관리법 시행규칙」 [서식 13]",
- "kw": [
-  "건설기계등록말소",
-  "확인신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591857&lsiSeq=291857",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342739",
-   "filename": "[별지 제13호서식] 건설기계등록말소 확인신청서(건설기계관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342737",
-   "filename": "[별지 제13호서식] 건설기계등록말소 확인신청서(건설기계관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18591857.xlsx",
-   "size": 6637,
-   "filename": "law-18591857.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18568817",
@@ -342702,82 +338986,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-18591855",
- "name": "건설기계 등록말소사유 변경신고서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「건설기계관리법 시행규칙」 [서식 12의2]",
- "kw": [
-  "건설기계",
-  "등록말소사유",
-  "변경신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591855&lsiSeq=291857",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342733",
-   "filename": "[별지 제12호의2서식] 건설기계 등록말소사유 변경신고서(건설기계관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342731",
-   "filename": "[별지 제12호의2서식] 건설기계 등록말소사유 변경신고서(건설기계관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18591855.xlsx",
-   "size": 8180,
-   "filename": "law-18591855.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18591933",
- "name": "건설기계사업자등록증 재교부신청서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「건설기계관리법 시행규칙」 [서식 32의4]",
- "kw": [
-  "건설기계사업자등록증",
-  "재교부신청서",
-  "사업자"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591933&lsiSeq=291857",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342989",
-   "filename": "[별지 제32호의4서식] 건설기계사업자등록증 재교부신청서(건설기계관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342987",
-   "filename": "[별지 제32호의4서식] 건설기계사업자등록증 재교부신청서(건설기계관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18591933.xlsx",
-   "size": 6986,
-   "filename": "law-18591933.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-18344313",
@@ -342975,82 +339183,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18257173",
- "name": "화재위험평가대행자등록증 재발급 신청서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「다중이용업소의 안전관리에 관한 특별법 시행규칙」 [서식 16]",
- "kw": [
-  "화재위험평가대행자등록증",
-  "재발급",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18257173&lsiSeq=287773",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166454337",
-   "filename": "[별지 제16호서식] 화재위험평가대행자등록증 재발급 신청서(다중이용업소의 안전관리에 관한 특별법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166454335",
-   "filename": "[별지 제16호서식] 화재위험평가대행자등록증 재발급 신청서(다중이용업소의 안전관리에 관한 특별법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18257173.xlsx",
-   "size": 7562,
-   "filename": "law-18257173.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18279201",
- "name": "안전확인대상생활화학제품 변경승인 신청서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 5의2]",
- "kw": [
-  "안전확인대상생활화학제품",
-  "변경승인",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279201&lsiSeq=287893",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786829",
-   "filename": "[별지 제5호의2서식] 안전확인대상생활화학제품 변경승인 신청서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786827",
-   "filename": "[별지 제5호의2서식] 안전확인대상생활화학제품 변경승인 신청서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18279201.xlsx",
-   "size": 8323,
-   "filename": "law-18279201.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-16557275",
  "name": "지하안전평가 전문기관 등록사항 변경신고서",
  "cat": "건설·설비·안전",
@@ -343081,46 +339213,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-16557275.xlsx",
    "size": 8839,
    "filename": "law-16557275.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18591991",
- "name": "건설기계조종사면허 정기 수시 적성검사 연기신청서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「건설기계관리법 시행규칙」 [서식 43의2]",
- "kw": [
-  "건설기계조종사면허",
-  "정기",
-  "수시",
-  "적성검사",
-  "연기신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591991&lsiSeq=291857",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171343173",
-   "filename": "[별지 제43호의2서식] 건설기계조종사면허 정기(수시)적성검사 연기신청서(건설기계관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171343171",
-   "filename": "[별지 제43호의2서식] 건설기계조종사면허 정기(수시)적성검사 연기신청서(건설기계관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18591991.xlsx",
-   "size": 8512,
-   "filename": "law-18591991.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -343286,46 +339378,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-15746899",
- "name": "낚시터업 변경 허가, 등록 신청서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「낚시 관리 및 육성법 시행규칙」 [서식 2]",
- "kw": [
-  "낚시터업",
-  "변경",
-  "허가",
-  "등록",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=15746899&lsiSeq=253369",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131996059",
-   "filename": "[별지 제2호서식] 낚시터업 변경(허가¸  등록)신청서(낚시 관리 및 육성법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131996057",
-   "filename": "[별지 제2호서식] 낚시터업 변경(허가¸  등록)신청서(낚시 관리 및 육성법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-15746899.xlsx",
-   "size": 9804,
-   "filename": "law-15746899.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-18501187",
@@ -343519,45 +339571,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18591969",
- "name": "건설기계조종사면허증 발급, 재발급 신청서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「건설기계관리법 시행규칙」 [서식 36]",
- "kw": [
-  "건설기계조종사면허증",
-  "발급",
-  "재발급",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591969&lsiSeq=291857",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171343101",
-   "filename": "[별지 제36호서식] 건설기계조종사면허증(발급¸ 재발급)신청서(건설기계관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171343099",
-   "filename": "[별지 제36호서식] 건설기계조종사면허증(발급¸ 재발급)신청서(건설기계관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18591969.xlsx",
-   "size": 8944,
-   "filename": "law-18591969.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-17773221",
  "name": "녹색건축 인증ㆍ인증 유효기간 연장 신청서",
  "cat": "건설·설비·안전",
@@ -343742,46 +339755,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-15267315.xlsx",
    "size": 7796,
    "filename": "law-15267315.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18279197",
- "name": "안전기준 적합확인 유효기간 연장 통지서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 4의3]",
- "kw": [
-  "안전기준",
-  "적합확인",
-  "유효기간",
-  "연장",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279197&lsiSeq=287893",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786815",
-   "filename": "[별지 제4호의3서식] 안전기준 적합확인 유효기간 연장 통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786813",
-   "filename": "[별지 제4호의3서식] 안전기준 적합확인 유효기간 연장 통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18279197.xlsx",
-   "size": 7297,
-   "filename": "law-18279197.xlsx",
    "label": "엑셀(참고용)",
    "note": "rough"
   }
@@ -344110,75 +340083,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18591995",
- "name": "수시적성검사 통지서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「건설기계관리법 시행규칙」 [서식 43의4]",
- "kw": [
-  "수시적성검사",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591995&lsiSeq=291857",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171343185",
-   "filename": "[별지 제43호의4서식] 수시적성검사 통지서(건설기계관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171343183",
-   "filename": "[별지 제43호의4서식] 수시적성검사 통지서(건설기계관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18591995.xlsx",
-   "size": 6605,
-   "filename": "law-18591995.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-5868834",
- "name": "신변안전조치 요청서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「가정폭력범죄의 처벌 등에 관한 특례법 시행령」 [서식 2]",
- "kw": [
-  "신변안전조치",
-  "요청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=5868834&lsiSeq=172201",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=20447046",
-   "filename": "[별지 제2호서식] 신변안전조치 요청서(가정폭력범죄의 처벌 등에 관한 특례법 시행령).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-5868834.xlsx",
-   "size": 7566,
-   "filename": "law-5868834.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-17995197",
  "name": "위법건축공사 보고서",
  "cat": "건설·설비·안전",
@@ -344252,117 +340156,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18279227",
- "name": "물질동등성 인정통지서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 17]",
- "kw": [
-  "물질동등성",
-  "인정통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279227&lsiSeq=287893",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786913",
-   "filename": "[별지 제17호서식] 물질동등성 인정통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786911",
-   "filename": "[별지 제17호서식] 물질동등성 인정통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18279227.xlsx",
-   "size": 6669,
-   "filename": "law-18279227.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18279219",
- "name": "살생물물질 승인통지서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 13]",
- "kw": [
-  "살생물물질",
-  "승인통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279219&lsiSeq=287893",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786887",
-   "filename": "[별지 제13호서식] 살생물물질 승인통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786885",
-   "filename": "[별지 제13호서식] 살생물물질 승인통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18279219.xlsx",
-   "size": 7134,
-   "filename": "law-18279219.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18279243",
- "name": "살생물제품 승인통지서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 24]",
- "kw": [
-  "살생물제품",
-  "승인통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279243&lsiSeq=287893",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786963",
-   "filename": "[별지 제24호서식] 살생물제품 승인통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786961",
-   "filename": "[별지 제24호서식] 살생물제품 승인통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18279243.xlsx",
-   "size": 7653,
-   "filename": "law-18279243.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18556409",
@@ -344476,43 +340269,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18279251",
- "name": "제품유사성 인정통지서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 28]",
- "kw": [
-  "제품유사성",
-  "인정통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279251&lsiSeq=287893",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786993",
-   "filename": "[별지 제28호서식] 제품유사성 인정통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786991",
-   "filename": "[별지 제28호서식] 제품유사성 인정통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18279251.xlsx",
-   "size": 6691,
-   "filename": "law-18279251.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-17551705",
@@ -344895,44 +340651,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18279215",
- "name": "의견 제출기간 연장통지서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 11]",
- "kw": [
-  "의견",
-  "제출기간",
-  "연장통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279215&lsiSeq=287893",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786875",
-   "filename": "[별지 제11호서식] 의견 제출기간 연장통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786873",
-   "filename": "[별지 제11호서식] 의견 제출기간 연장통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18279215.xlsx",
-   "size": 6888,
-   "filename": "law-18279215.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18255673",
  "name": "전담의용소방대 활동보고서",
  "cat": "건설·설비·안전",
@@ -344969,44 +340687,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18279239",
- "name": "제품승인 평가 시작통지서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 22]",
- "kw": [
-  "제품승인",
-  "평가",
-  "시작통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279239&lsiSeq=287893",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786951",
-   "filename": "[별지 제22호서식] 제품승인 평가 시작통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786949",
-   "filename": "[별지 제22호서식] 제품승인 평가 시작통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18279239.xlsx",
-   "size": 6510,
-   "filename": "law-18279239.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18168657",
@@ -345390,44 +341070,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18279241",
- "name": "제품승인 결정기간 연장통지서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 23]",
- "kw": [
-  "제품승인",
-  "결정기간",
-  "연장통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279241&lsiSeq=287893",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786957",
-   "filename": "[별지 제23호서식] 제품승인 결정기간 연장통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786955",
-   "filename": "[별지 제23호서식] 제품승인 결정기간 연장통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18279241.xlsx",
-   "size": 6490,
-   "filename": "law-18279241.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18201519",
  "name": "주택 실내공기질 측정 계획서",
  "cat": "건설·설비·안전",
@@ -345496,44 +341138,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-17280169.xlsx",
    "size": 9850,
    "filename": "law-17280169.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18257867",
- "name": "화재예방안전진단 결과 보고서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「화재의 예방 및 안전관리에 관한 법률 시행규칙」 [서식 34]",
- "kw": [
-  "화재예방안전진단",
-  "결과",
-  "보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18257867&lsiSeq=287849",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457841",
-   "filename": "[별지 제34호서식] 화재예방안전진단 결과 보고서(화재의 예방 및 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457839",
-   "filename": "[별지 제34호서식] 화재예방안전진단 결과 보고서(화재의 예방 및 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18257867.xlsx",
-   "size": 9162,
-   "filename": "law-18257867.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -345735,44 +341339,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18646069",
- "name": "광업 대리인 신고서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「석유광산안전규칙」 [서식 14]",
- "kw": [
-  "광업",
-  "대리인",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646069&lsiSeq=292401",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023805",
-   "filename": "[별지 제14호서식] 광업 대리인 (선임¸ 변경¸ 대리권소멸) 신고서(석유광산안전규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023803",
-   "filename": "[별지 제14호서식] 광업 대리인 (선임¸ 변경¸ 대리권소멸) 신고서(석유광산안전규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646069.xlsx",
-   "size": 10945,
-   "filename": "law-18646069.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18653605",
  "name": "위해예방조치 신고서",
  "cat": "건설·설비·안전",
@@ -345801,80 +341367,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18653605.xlsx",
    "size": 7869,
    "filename": "law-18653605.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-15730109",
- "name": "검사대행자 지정신청서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「수상레저기구의 등록 및 검사에 관한 법률 시행규칙」 [서식 18]",
- "kw": [
-  "검사대행자",
-  "지정신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=15730109&lsiSeq=252615",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450145",
-   "filename": "[별지 제18호서식] 검사대행자 지정신청서(수상레저기구의 등록 및 검사에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450143",
-   "filename": "[별지 제18호서식] 검사대행자 지정신청서(수상레저기구의 등록 및 검사에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-15730109.xlsx",
-   "size": 8835,
-   "filename": "law-15730109.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-17701339",
- "name": "광업시설 재활용신청서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광산안전법 시행규칙」 [서식 5]",
- "kw": [
-  "광업시설",
-  "재활용신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17701339&lsiSeq=278695",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=157244155",
-   "filename": "[별지 제5호서식] 광업시설 재활용신청서(광산안전법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=157244153",
-   "filename": "[별지 제5호서식] 광업시설 재활용신청서(광산안전법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17701339.xlsx",
-   "size": 10083,
-   "filename": "law-17701339.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -345991,43 +341483,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18653641.xlsx",
    "size": 8390,
    "filename": "law-18653641.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-15730075",
- "name": "동력수상레저기구 등록신청서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「수상레저기구의 등록 및 검사에 관한 법률 시행규칙」 [서식 1]",
- "kw": [
-  "동력수상레저기구",
-  "등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=15730075&lsiSeq=252615",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450009",
-   "filename": "[별지 제1호서식] 동력수상레저기구 등록신청서(수상레저기구의 등록 및 검사에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450007",
-   "filename": "[별지 제1호서식] 동력수상레저기구 등록신청서(수상레저기구의 등록 및 검사에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-15730075.xlsx",
-   "size": 9726,
-   "filename": "law-15730075.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -346182,44 +341637,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18568821.xlsx",
    "size": 11857,
    "filename": "law-18568821.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18646063",
- "name": "안전관리직원 대리자선임 신고서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「석유광산안전규칙」 [서식 11]",
- "kw": [
-  "안전관리직원",
-  "대리자선임",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646063&lsiSeq=292401",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023785",
-   "filename": "[별지 제11호서식] 안전관리직원 대리자선임 신고서(석유광산안전규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023783",
-   "filename": "[별지 제11호서식] 안전관리직원 대리자선임 신고서(석유광산안전규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646063.xlsx",
-   "size": 9307,
-   "filename": "law-18646063.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -346581,46 +341998,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18257863",
- "name": "특정소방대상물 관계인 소방안전교육 계획서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「화재의 예방 및 안전관리에 관한 법률 시행규칙」 [서식 32]",
- "kw": [
-  "특정소방대상물",
-  "관계인",
-  "소방안전교육",
-  "계획서",
-  "소방시설"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18257863&lsiSeq=287849",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457829",
-   "filename": "[별지 제32호서식] 특정소방대상물 관계인 소방안전교육 계획서(화재의 예방 및 안전관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457827",
-   "filename": "[별지 제32호서식] 특정소방대상물 관계인 소방안전교육 계획서(화재의 예방 및 안전관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18257863.xlsx",
-   "size": 6493,
-   "filename": "law-18257863.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18168659",
  "name": "직접구매 해외제품 정보 등의 삭제등 결과보고서",
  "cat": "건설·설비·안전",
@@ -346859,44 +342236,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18591963",
- "name": "건설기계 점검ㆍ정비내역서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「건설기계관리법 시행규칙」 [서식 35의9]",
- "kw": [
-  "건설기계",
-  "점검",
-  "정비내역서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591963&lsiSeq=291857",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171343083",
-   "filename": "[별지 제35호의9서식] 건설기계 점검ㆍ정비내역서(건설기계관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171343081",
-   "filename": "[별지 제35호의9서식] 건설기계 점검ㆍ정비내역서(건설기계관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18591963.xlsx",
-   "size": 9331,
-   "filename": "law-18591963.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18465179",
  "name": "주택가액 조사·산정보고서",
  "cat": "건설·설비·안전",
@@ -346965,45 +342304,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18344325.xlsx",
    "size": 7310,
    "filename": "law-18344325.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18591879",
- "name": "건설기계 부적합, 시정권고 통지서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「건설기계관리법 시행규칙」 [서식 20의2]",
- "kw": [
-  "건설기계",
-  "부적합",
-  "시정권고",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591879&lsiSeq=291857",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342813",
-   "filename": "[별지 제20호의2서식] 건설기계(부적합¸ 시정권고)통지서(건설기계관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342811",
-   "filename": "[별지 제20호의2서식] 건설기계(부적합¸ 시정권고)통지서(건설기계관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18591879.xlsx",
-   "size": 6887,
-   "filename": "law-18591879.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -347166,45 +342466,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18646061",
- "name": "안전관리직원 선임, 해임 신고서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「석유광산안전규칙」 [서식 10]",
- "kw": [
-  "안전관리직원",
-  "선임",
-  "해임",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646061&lsiSeq=292401",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023779",
-   "filename": "[별지 제10호서식] 안전관리직원 (선임¸ 해임) 신고서(석유광산안전규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023777",
-   "filename": "[별지 제10호서식] 안전관리직원 (선임¸ 해임) 신고서(석유광산안전규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646061.xlsx",
-   "size": 9409,
-   "filename": "law-18646061.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18653633",
@@ -347524,44 +342785,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18646055",
- "name": "석유생산작업재개, 광업시설사용재개 승인신청서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「석유광산안전규칙」 [서식 7]",
- "kw": [
-  "석유생산작업재개",
-  "광업시설사용재개",
-  "승인신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646055&lsiSeq=292401",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023761",
-   "filename": "[별지 제7호서식] (석유생산작업재개¸ 광업시설사용재개) 승인신청서(석유광산안전규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023759",
-   "filename": "[별지 제7호서식] (석유생산작업재개¸ 광업시설사용재개) 승인신청서(석유광산안전규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646055.xlsx",
-   "size": 9259,
-   "filename": "law-18646055.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-17618845",
  "name": "지역축제 안전관리계획서",
  "cat": "건설·설비·안전",
@@ -347679,42 +342902,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18646065",
- "name": "광해방지계획서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「석유광산안전규칙」 [서식 12]",
- "kw": [
-  "광해방지계획서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646065&lsiSeq=292401",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023791",
-   "filename": "[별지 제12호서식] 광해방지계획서(석유광산안전규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023789",
-   "filename": "[별지 제12호서식] 광해방지계획서(석유광산안전규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646065.xlsx",
-   "size": 10497,
-   "filename": "law-18646065.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18653655",
  "name": "판매가격 보고서",
  "cat": "건설·설비·안전",
@@ -347750,42 +342937,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18646067",
- "name": "광해방지완료보고서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「석유광산안전규칙」 [서식 13]",
- "kw": [
-  "광해방지완료보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646067&lsiSeq=292401",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023799",
-   "filename": "[별지 제13호서식] 광해방지완료보고서(석유광산안전규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023797",
-   "filename": "[별지 제13호서식] 광해방지완료보고서(석유광산안전규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646067.xlsx",
-   "size": 7844,
-   "filename": "law-18646067.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18279935",
@@ -347826,45 +342977,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-15730113",
- "name": "검사대행자의 지정취소ㆍ업무정지 통지서",
- "cat": "건설·설비·안전",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「수상레저기구의 등록 및 검사에 관한 법률 시행규칙」 [서식 20]",
- "kw": [
-  "검사대행자의",
-  "지정취소",
-  "업무정지",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=15730113&lsiSeq=252615",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450159",
-   "filename": "[별지 제20호서식] 검사대행자의(지정취소ㆍ업무정지)통지서(수상레저기구의 등록 및 검사에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450157",
-   "filename": "[별지 제20호서식] 검사대행자의(지정취소ㆍ업무정지)통지서(수상레저기구의 등록 및 검사에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-15730113.xlsx",
-   "size": 6723,
-   "filename": "law-15730113.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18200411",
@@ -348165,43 +343277,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-17748007",
- "name": "집단에너지사업 허가신청서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「집단에너지사업법 시행규칙」 [서식 2]",
- "kw": [
-  "집단에너지사업",
-  "허가신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17748007&lsiSeq=279009",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=157788115",
-   "filename": "[별지 제2호서식] 집단에너지사업 허가신청서(집단에너지사업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=157788113",
-   "filename": "[별지 제2호서식] 집단에너지사업 허가신청서(집단에너지사업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17748007.xlsx",
-   "size": 9344,
-   "filename": "law-17748007.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18694187",
  "name": "환경기술 성능확인 신청서",
  "cat": "환경·에너지",
@@ -348238,45 +343313,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18689601",
- "name": "야생동물 영업 허가 신청서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「야생생물 보호 및 관리에 관한 법률 시행규칙」 [서식 31의11]",
- "kw": [
-  "야생동물",
-  "영업",
-  "허가",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18689601&lsiSeq=292709",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432659",
-   "filename": "[별지 제31호의11서식] 야생동물 영업 허가 신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432657",
-   "filename": "[별지 제31호의11서식] 야생동물 영업 허가 신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18689601.xlsx",
-   "size": 9675,
-   "filename": "law-18689601.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18438611",
@@ -348390,45 +343426,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18689609",
- "name": "야생동물 허가증 재발급 신청서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「야생생물 보호 및 관리에 관한 법률 시행규칙」 [서식 31의15]",
- "kw": [
-  "야생동물",
-  "허가증",
-  "재발급",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18689609&lsiSeq=292709",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432683",
-   "filename": "[별지 제31호의15서식] 야생동물(판매업¸ 수입업¸ 생산업¸ 위탁관리업) 허가증 재발급 신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432681",
-   "filename": "[별지 제31호의15서식] 야생동물(판매업¸ 수입업¸ 생산업¸ 위탁관리업) 허가증 재발급 신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18689609.xlsx",
-   "size": 8059,
-   "filename": "law-18689609.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18699715",
@@ -348894,45 +343891,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18689551",
- "name": "국제적 멸종위기종 인공증식증명서 발급신청서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「야생생물 보호 및 관리에 관한 법률 시행규칙」 [서식 26의2]",
- "kw": [
-  "국제적",
-  "멸종위기종",
-  "인공증식증명서",
-  "발급신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18689551&lsiSeq=292709",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432491",
-   "filename": "[별지 제26호의2서식] 국제적 멸종위기종 인공증식증명서 발급신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432489",
-   "filename": "[별지 제26호의2서식] 국제적 멸종위기종 인공증식증명서 발급신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18689551.xlsx",
-   "size": 8696,
-   "filename": "law-18689551.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18239419",
  "name": "상수도관망시설운영관리사 자격증 재발급신청서",
  "cat": "환경·에너지",
@@ -349230,48 +344188,6 @@ window.DOCUHUB_FORMS = [
   }
  ],
  "type": "law"
-},
-{
- "id": "law-18689529",
- "name": "협약 적용 전에 획득한 국제적 멸종위기종 증명신청서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「야생생물 보호 및 관리에 관한 법률 시행규칙」 [서식 19]",
- "kw": [
-  "협약",
-  "적용",
-  "전에",
-  "획득한",
-  "국제적",
-  "멸종위기종",
-  "증명신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18689529&lsiSeq=292709",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432423",
-   "filename": "[별지 제19호서식] 협약 적용 전에 획득한 국제적 멸종위기종 증명신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432421",
-   "filename": "[별지 제19호서식] 협약 적용 전에 획득한 국제적 멸종위기종 증명신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18689529.xlsx",
-   "size": 8717,
-   "filename": "law-18689529.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18133857",
@@ -349827,47 +344743,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18689569",
- "name": "국제적 멸종위기종 사육시설 권리ㆍ의무 승계신고서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「야생생물 보호 및 관리에 관한 법률 시행규칙」 [서식 26의11]",
- "kw": [
-  "국제적",
-  "멸종위기종",
-  "사육시설",
-  "권리",
-  "의무",
-  "승계신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18689569&lsiSeq=292709",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432553",
-   "filename": "[별지 제26호의11서식] 국제적 멸종위기종 사육시설 권리ㆍ의무 승계신고서(야생생물 보호 및 관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432551",
-   "filename": "[별지 제26호의11서식] 국제적 멸종위기종 사육시설 권리ㆍ의무 승계신고서(야생생물 보호 및 관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18689569.xlsx",
-   "size": 8964,
-   "filename": "law-18689569.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18133765",
  "name": "제조, 수입 화학물질 등록신청 개별제출확인신청서",
  "cat": "환경·에너지",
@@ -350014,48 +344889,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18699649.xlsx",
    "size": 8309,
    "filename": "law-18699649.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18689567",
- "name": "국제적 멸종위기종 사육시설 폐쇄, 운영 중지 신고서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「야생생물 보호 및 관리에 관한 법률 시행규칙」 [서식 26의10]",
- "kw": [
-  "국제적",
-  "멸종위기종",
-  "사육시설",
-  "폐쇄",
-  "운영",
-  "중지",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18689567&lsiSeq=292709",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432547",
-   "filename": "[별지 제26호의10서식] 국제적 멸종위기종 사육시설(폐쇄¸ 운영 중지) 신고서(야생생물 보호 및 관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432545",
-   "filename": "[별지 제26호의10서식] 국제적 멸종위기종 사육시설(폐쇄¸ 운영 중지) 신고서(야생생물 보호 및 관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18689567.xlsx",
-   "size": 8628,
-   "filename": "law-18689567.xlsx",
    "label": "엑셀(참고용)",
    "note": "rough"
   }
@@ -350223,48 +345056,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18596139.xlsx",
    "size": 10566,
    "filename": "law-18596139.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-17780671",
- "name": "샘물, 염지하수 개발 임시 허가 신청서, 임시 허가 변경신고서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「먹는물관리법 시행규칙」 [서식 4]",
- "kw": [
-  "샘물",
-  "염지하수",
-  "개발",
-  "임시",
-  "허가",
-  "신청서",
-  "변경신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17780671&lsiSeq=279937",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158472793",
-   "filename": "[별지 제4호서식] 샘물¸ 염지하수[개발(임시 허가 신청서¸ 임시 허가 변경신고서)](먹는물관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158472791",
-   "filename": "[별지 제4호서식] 샘물¸ 염지하수[개발(임시 허가 신청서¸ 임시 허가 변경신고서)](먹는물관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17780671.xlsx",
-   "size": 7877,
-   "filename": "law-17780671.xlsx",
    "label": "엑셀(참고용)",
    "note": "rough"
   }
@@ -350573,43 +345364,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18194251",
- "name": "경쟁력강화 계획서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「철강산업 경쟁력 강화 및 탄소중립 전환을 위한 특별법 시행규칙」 [서식 2]",
- "kw": [
-  "경쟁력강화",
-  "계획서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18194251&lsiSeq=287041",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164983529",
-   "filename": "[별지 제2호서식] 경쟁력강화 계획서(철강산업 경쟁력 강화 및 탄소중립 전환을 위한 특별법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164983527",
-   "filename": "[별지 제2호서식] 경쟁력강화 계획서(철강산업 경쟁력 강화 및 탄소중립 전환을 위한 특별법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18194251.xlsx",
-   "size": 8098,
-   "filename": "law-18194251.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18201205",
  "name": "확정배출량 명세서",
  "cat": "환경·에너지",
@@ -350638,79 +345392,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18201205.xlsx",
    "size": 14724,
    "filename": "law-18201205.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18687375",
- "name": "회수의무이행계획서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙」 [서식 3의2]",
- "kw": [
-  "회수의무이행계획서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687375&lsiSeq=292691",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420021",
-   "filename": "[별지 제3호의2서식] 회수의무이행계획서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420019",
-   "filename": "[별지 제3호의2서식] 회수의무이행계획서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18687375.xlsx",
-   "size": 10658,
-   "filename": "law-18687375.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18299029",
- "name": "개선명령 이행계획서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「자원의 절약과 재활용촉진에 관한 법률 시행규칙」 [서식 1의2]",
- "kw": [
-  "개선명령",
-  "이행계획서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18299029&lsiSeq=287435",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179405",
-   "filename": "[별지 제1호의2서식] 개선명령 이행계획서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179403",
-   "filename": "[별지 제1호의2서식] 개선명령 이행계획서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18299029.xlsx",
-   "size": 7233,
-   "filename": "law-18299029.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -350831,79 +345512,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18299103",
- "name": "재활용부과금 통지서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「자원의 절약과 재활용촉진에 관한 법률 시행규칙」 [서식 14]",
- "kw": [
-  "재활용부과금",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18299103&lsiSeq=287435",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179647",
-   "filename": "[별지 제14호서식] 재활용부과금[징수유예¸ 분할납부¸ 징수유예 기간 연장(결정¸ 거부결정)]통지서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179645",
-   "filename": "[별지 제14호서식] 재활용부과금[징수유예¸ 분할납부¸ 징수유예 기간 연장(결정¸ 거부결정)]통지서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18299103.xlsx",
-   "size": 8364,
-   "filename": "law-18299103.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18687373",
- "name": "재활용의무이행계획서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙」 [서식 3]",
- "kw": [
-  "재활용의무이행계획서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687373&lsiSeq=292691",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420015",
-   "filename": "[별지 제3호서식] 재활용의무이행계획서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420013",
-   "filename": "[별지 제3호서식] 재활용의무이행계획서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18687373.xlsx",
-   "size": 10977,
-   "filename": "law-18687373.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18201193",
  "name": "측정기기 개선사유서",
  "cat": "환경·에너지",
@@ -351006,114 +345614,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18596259.xlsx",
    "size": 7797,
    "filename": "law-18596259.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-17748061",
- "name": "수탁사무처리결과보고서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「집단에너지사업법 시행규칙」 [서식 29]",
- "kw": [
-  "수탁사무처리결과보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17748061&lsiSeq=279009",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=157788279",
-   "filename": "[별지 제29호서식] 수탁사무처리결과보고서(집단에너지사업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=157788277",
-   "filename": "[별지 제29호서식] 수탁사무처리결과보고서(집단에너지사업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17748061.xlsx",
-   "size": 6551,
-   "filename": "law-17748061.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18687383",
- "name": "회수의무이행결과보고서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙」 [서식 5의2]",
- "kw": [
-  "회수의무이행결과보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687383&lsiSeq=292691",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420047",
-   "filename": "[별지 제5호의2서식] 회수의무이행결과보고서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420045",
-   "filename": "[별지 제5호의2서식] 회수의무이행결과보고서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18687383.xlsx",
-   "size": 10037,
-   "filename": "law-18687383.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18687381",
- "name": "재활용의무이행결과보고서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙」 [서식 5]",
- "kw": [
-  "재활용의무이행결과보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687381&lsiSeq=292691",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420039",
-   "filename": "[별지 제5호서식] 재활용의무이행결과보고서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420037",
-   "filename": "[별지 제5호서식] 재활용의무이행결과보고서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18687381.xlsx",
-   "size": 10458,
-   "filename": "law-18687381.xlsx",
    "label": "엑셀(참고용)",
    "note": "rough"
   }
@@ -351597,82 +346097,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18200541.xlsx",
    "size": 9015,
    "filename": "law-18200541.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18299105",
- "name": "재활용부과금 징수유예 취소통지서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「자원의 절약과 재활용촉진에 관한 법률 시행규칙」 [서식 14의2]",
- "kw": [
-  "재활용부과금",
-  "징수유예",
-  "취소통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18299105&lsiSeq=287435",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179653",
-   "filename": "[별지 제14호의2서식] 재활용부과금 징수유예 취소통지서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179651",
-   "filename": "[별지 제14호의2서식] 재활용부과금 징수유예 취소통지서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18299105.xlsx",
-   "size": 8015,
-   "filename": "law-18299105.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18299069",
- "name": "폐기물부담금 징수유예 취소통지서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「자원의 절약과 재활용촉진에 관한 법률 시행규칙」 [서식 6의4]",
- "kw": [
-  "폐기물부담금",
-  "징수유예",
-  "취소통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18299069&lsiSeq=287435",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179541",
-   "filename": "[별지 제6호의4서식] 폐기물부담금 징수유예 취소통지서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179539",
-   "filename": "[별지 제6호의4서식] 폐기물부담금 징수유예 취소통지서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18299069.xlsx",
-   "size": 8102,
-   "filename": "law-18299069.xlsx",
    "label": "엑셀(참고용)",
    "note": "rough"
   }
@@ -353301,45 +347725,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18299149",
- "name": "재활용사업공제조합, 유통지원센터 사업결과 보고서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「자원의 절약과 재활용촉진에 관한 법률 시행규칙」 [서식 17의7]",
- "kw": [
-  "재활용사업공제조합",
-  "유통지원센터",
-  "사업결과",
-  "보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18299149&lsiSeq=287435",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179799",
-   "filename": "[별지 제17호의7서식] (재활용사업공제조합¸ 유통지원센터)사업결과 보고서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179797",
-   "filename": "[별지 제17호의7서식] (재활용사업공제조합¸ 유통지원센터)사업결과 보고서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18299149.xlsx",
-   "size": 7992,
-   "filename": "law-18299149.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18680309",
  "name": "연구용등 원자로시설의 건설허가신청서",
  "cat": "환경·에너지",
@@ -353573,84 +347958,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18689715",
- "name": "수렵면허 취소, 정지 통지서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「야생생물 보호 및 관리에 관한 법률 시행규칙」 [서식 64]",
- "kw": [
-  "수렵면허",
-  "취소",
-  "정지",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18689715&lsiSeq=292709",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172433029",
-   "filename": "[별지 제64호서식] 수렵면허(취소¸ 정지)통지서(야생생물 보호 및 관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172433027",
-   "filename": "[별지 제64호서식] 수렵면허(취소¸ 정지)통지서(야생생물 보호 및 관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18689715.xlsx",
-   "size": 7414,
-   "filename": "law-18689715.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18687391",
- "name": "부과금 결정, 거부결정 통지서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙」 [서식 7의2]",
- "kw": [
-  "부과금",
-  "결정",
-  "거부결정",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687391&lsiSeq=292691",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420077",
-   "filename": "[별지 제7호의2서식] 부과금[(징수유예¸ 분할납부¸ 징수유예기간연장)결정¸ 거부결정]통지서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420075",
-   "filename": "[별지 제7호의2서식] 부과금[(징수유예¸ 분할납부¸ 징수유예기간연장)결정¸ 거부결정]통지서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18687391.xlsx",
-   "size": 8206,
-   "filename": "law-18687391.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18699523",
  "name": "배출시설, 방지시설 자체개선계획서",
  "cat": "환경·에너지",
@@ -353680,45 +347987,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18699523.xlsx",
    "size": 9803,
    "filename": "law-18699523.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18299067",
- "name": "폐기물부담금 승인, 불승인 통지서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「자원의 절약과 재활용촉진에 관한 법률 시행규칙」 [서식 6의3]",
- "kw": [
-  "폐기물부담금",
-  "승인",
-  "불승인",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18299067&lsiSeq=287435",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179535",
-   "filename": "[별지 제6호의3서식] 폐기물부담금[(징수유예¸ 분할납부¸ 징수유예 기간 연장)승인¸ 불승인]통지서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179533",
-   "filename": "[별지 제6호의3서식] 폐기물부담금[(징수유예¸ 분할납부¸ 징수유예 기간 연장)승인¸ 불승인]통지서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18299067.xlsx",
-   "size": 8219,
-   "filename": "law-18299067.xlsx",
    "label": "엑셀(참고용)",
    "note": "rough"
   }
@@ -353922,47 +348190,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18299147",
- "name": "재활용사업공제조합, 유통지원센터 총회 및 이사회 활동상황 보고서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「자원의 절약과 재활용촉진에 관한 법률 시행규칙」 [서식 17의6]",
- "kw": [
-  "재활용사업공제조합",
-  "유통지원센터",
-  "총회",
-  "이사회",
-  "활동상황",
-  "보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18299147&lsiSeq=287435",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179793",
-   "filename": "[별지 제17호의6서식] (재활용사업공제조합¸ 유통지원센터)총회 및 이사회 활동상황 보고서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179791",
-   "filename": "[별지 제17호의6서식] (재활용사업공제조합¸ 유통지원센터)총회 및 이사회 활동상황 보고서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18299147.xlsx",
-   "size": 8639,
-   "filename": "law-18299147.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18680491",
  "name": "방사성물질등의 포장 또는 운반의 자체점검결과에 관한 서면심사신청서",
  "cat": "환경·에너지",
@@ -353996,87 +348223,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18680491.xlsx",
    "size": 8560,
    "filename": "law-18680491.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-17780687",
- "name": "정수기 품질검사 신청서 한글성적서 발급 신청, 영문성적서 발급 신청",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「먹는물관리법 시행규칙」 [서식 10의2]",
- "kw": [
-  "정수기",
-  "품질검사",
-  "신청서",
-  "한글성적서",
-  "발급",
-  "신청",
-  "영문성적서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17780687&lsiSeq=279937",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158472845",
-   "filename": "[별지 제10호의2서식] 정수기 품질검사 신청서 (한글성적서 발급 신청¸ 영문성적서 발급 신청)(먹는물관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158472843",
-   "filename": "[별지 제10호의2서식] 정수기 품질검사 신청서 (한글성적서 발급 신청¸ 영문성적서 발급 신청)(먹는물관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17780687.xlsx",
-   "size": 9531,
-   "filename": "law-17780687.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18687393",
- "name": "부과금 징수유예ㆍ분할납부 취소통지서",
- "cat": "환경·에너지",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙」 [서식 7의3]",
- "kw": [
-  "부과금",
-  "징수유예",
-  "분할납부",
-  "취소통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687393&lsiSeq=292691",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420083",
-   "filename": "[별지 제7호의3서식] 부과금 징수유예ㆍ분할납부 취소통지서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420081",
-   "filename": "[별지 제7호의3서식] 부과금 징수유예ㆍ분할납부 취소통지서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18687393.xlsx",
-   "size": 8110,
-   "filename": "law-18687393.xlsx",
    "label": "엑셀(참고용)",
    "note": "rough"
   }
@@ -355234,42 +349380,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18646989",
- "name": "처분신고서",
- "cat": "부동산·임대차",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 28]",
- "kw": [
-  "처분신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646989&lsiSeq=292395",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028247",
-   "filename": "[별지 제28호서식] 처분신고서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028245",
-   "filename": "[별지 제28호서식] 처분신고서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646989.xlsx",
-   "size": 9069,
-   "filename": "law-18646989.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18568039",
  "name": "행위허가 신고서",
  "cat": "부동산·임대차",
@@ -355380,81 +349490,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18646877",
- "name": "입지기준확인 신청서",
- "cat": "부동산·임대차",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 2]",
- "kw": [
-  "입지기준확인",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646877&lsiSeq=292395",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172027993",
-   "filename": "[별지 제2호서식] 입지기준확인 신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172027991",
-   "filename": "[별지 제2호서식] 입지기준확인 신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646877.xlsx",
-   "size": 10850,
-   "filename": "law-18646877.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18646947",
- "name": "등록 등 공장 신청서",
- "cat": "부동산·임대차",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 9]",
- "kw": [
-  "등록",
-  "공장",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646947&lsiSeq=292395",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028109",
-   "filename": "[별지 제9호서식] 공장(등록¸ 등록변경¸ 부분등록¸ 건축물등록) 신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028107",
-   "filename": "[별지 제9호서식] 공장(등록¸ 등록변경¸ 부분등록¸ 건축물등록) 신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646947.xlsx",
-   "size": 14101,
-   "filename": "law-18646947.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18015601",
  "name": "측량기술자 경력증명서",
  "cat": "부동산·임대차",
@@ -355492,43 +349527,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18646939",
- "name": "공장설립등의 완료신고서",
- "cat": "부동산·임대차",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 7]",
- "kw": [
-  "공장설립등의",
-  "완료신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646939&lsiSeq=292395",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028079",
-   "filename": "[별지 제7호서식] 공장설립등의 완료신고서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028077",
-   "filename": "[별지 제7호서식] 공장설립등의 완료신고서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646939.xlsx",
-   "size": 11554,
-   "filename": "law-18646939.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-17639081",
  "name": "실시계획 변경승인신청서",
  "cat": "부동산·임대차",
@@ -355557,43 +349555,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-17639081.xlsx",
    "size": 13085,
    "filename": "law-17639081.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18647005",
- "name": "구조고도화사업 대행신청서",
- "cat": "부동산·임대차",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 35]",
- "kw": [
-  "구조고도화사업",
-  "대행신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18647005&lsiSeq=292395",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028299",
-   "filename": "[별지 제35호서식] 구조고도화사업 대행신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028297",
-   "filename": "[별지 제35호서식] 구조고도화사업 대행신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18647005.xlsx",
-   "size": 8487,
-   "filename": "law-18647005.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -355716,44 +349677,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18646957",
- "name": "기존공장 폐쇄확인신청서 확인서",
- "cat": "부동산·임대차",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 14]",
- "kw": [
-  "기존공장",
-  "폐쇄확인신청서",
-  "확인서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646957&lsiSeq=292395",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028141",
-   "filename": "[별지 제14호서식] 기존공장 폐쇄확인신청서(확인서)(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028139",
-   "filename": "[별지 제14호서식] 기존공장 폐쇄확인신청서(확인서)(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646957.xlsx",
-   "size": 9330,
-   "filename": "law-18646957.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18618271",
  "name": "매장유산 발굴 변경허가 신청서",
  "cat": "부동산·임대차",
@@ -355791,82 +349714,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18646973",
- "name": "산업단지관리공단 설립인가신청서",
- "cat": "부동산·임대차",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 21]",
- "kw": [
-  "산업단지관리공단",
-  "설립인가신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646973&lsiSeq=292395",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028195",
-   "filename": "[별지 제21호서식] 산업단지관리공단 설립인가신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028193",
-   "filename": "[별지 제21호서식] 산업단지관리공단 설립인가신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646973.xlsx",
-   "size": 9183,
-   "filename": "law-18646973.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18646993",
- "name": "관리기본계획 승인 변경승인 신청서",
- "cat": "부동산·임대차",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 30]",
- "kw": [
-  "관리기본계획",
-  "승인",
-  "변경승인",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646993&lsiSeq=292395",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028263",
-   "filename": "[별지 제30호서식] 관리기본계획 승인(변경승인)신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028261",
-   "filename": "[별지 제30호서식] 관리기본계획 승인(변경승인)신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646993.xlsx",
-   "size": 9858,
-   "filename": "law-18646993.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18015729",
@@ -355936,45 +349783,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-14196221.xlsx",
    "size": 9167,
    "filename": "law-14196221.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18646969",
- "name": "지식산업센터 설립완료 변경완료 신고서",
- "cat": "부동산·임대차",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 20]",
- "kw": [
-  "지식산업센터",
-  "설립완료",
-  "변경완료",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646969&lsiSeq=292395",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028179",
-   "filename": "[별지 제20호서식] 지식산업센터 설립완료(변경완료)신고서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028177",
-   "filename": "[별지 제20호서식] 지식산업센터 설립완료(변경완료)신고서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646969.xlsx",
-   "size": 9840,
-   "filename": "law-18646969.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -356096,45 +349904,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-18646963",
- "name": "유치지역 지정, 지정변경 신청서",
- "cat": "부동산·임대차",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 17]",
- "kw": [
-  "유치지역",
-  "지정",
-  "지정변경",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646963&lsiSeq=292395",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028159",
-   "filename": "[별지 제17호서식] 유치지역 (지정¸ 지정변경) 신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028157",
-   "filename": "[별지 제17호서식] 유치지역 (지정¸ 지정변경) 신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646963.xlsx",
-   "size": 9336,
-   "filename": "law-18646963.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-17963097",
@@ -356282,45 +350051,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18017211.xlsx",
    "size": 10453,
    "filename": "law-18017211.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18646929",
- "name": "공장설립등 승인사항, 제조시설설치 승인사항 변경신고서",
- "cat": "부동산·임대차",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 5의2]",
- "kw": [
-  "공장설립등",
-  "승인사항",
-  "제조시설설치",
-  "변경신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646929&lsiSeq=292395",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028049",
-   "filename": "[별지 제5호의2서식] (공장설립등 승인사항¸ 제조시설설치 승인사항)변경신고서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028047",
-   "filename": "[별지 제5호의2서식] (공장설립등 승인사항¸ 제조시설설치 승인사항)변경신고서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646929.xlsx",
-   "size": 9918,
-   "filename": "law-18646929.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -356602,45 +350332,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18646931",
- "name": "공장설립승인으로 의제처리되는 인ㆍ허가 명세서",
- "cat": "부동산·임대차",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 5의3]",
- "kw": [
-  "공장설립승인으로",
-  "의제처리되는",
-  "허가",
-  "명세서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646931&lsiSeq=292395",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028055",
-   "filename": "[별지 제5호의3서식] 공장설립승인으로 의제처리되는 인ㆍ허가 명세서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028053",
-   "filename": "[별지 제5호의3서식] 공장설립승인으로 의제처리되는 인ㆍ허가 명세서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18646931.xlsx",
-   "size": 8206,
-   "filename": "law-18646931.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18015551",
  "name": "지도등 또는 측량용 사진의 국외반출을 위한 보안각서",
  "cat": "부동산·임대차",
@@ -356822,44 +350513,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-16343743.xlsx",
    "size": 8012,
    "filename": "law-16343743.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18003929",
- "name": "골재채취능력평가 결과서 발급신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「골재채취법 시행규칙」 [서식 16의3]",
- "kw": [
-  "골재채취능력평가",
-  "결과서",
-  "발급신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18003929&lsiSeq=284527",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162274655",
-   "filename": "[별지 제16호의3서식] 골재채취능력평가 결과서 발급신청서(골재채취법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162274653",
-   "filename": "[별지 제16호의3서식] 골재채취능력평가 결과서 발급신청서(골재채취법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18003929.xlsx",
-   "size": 8500,
-   "filename": "law-18003929.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -357412,47 +351065,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18216657",
- "name": "연합회 명칭 사용금지, 수정 명령 이의신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「협동조합 기본법 시행규칙」 [서식 1]",
- "kw": [
-  "연합회",
-  "명칭",
-  "사용금지",
-  "수정",
-  "명령",
-  "이의신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18216657&lsiSeq=287569",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166045575",
-   "filename": "[별지 제1호서식] 연합회 명칭(사용금지¸ 수정) 명령 이의신청서(협동조합 기본법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166045573",
-   "filename": "[별지 제1호서식] 연합회 명칭(사용금지¸ 수정) 명령 이의신청서(협동조합 기본법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18216657.xlsx",
-   "size": 8290,
-   "filename": "law-18216657.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-12734367",
  "name": "지도법인 등록신청서",
  "cat": "법인·등기",
@@ -357519,118 +351131,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18500321.xlsx",
    "size": 8925,
    "filename": "law-18500321.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18136709",
- "name": "보유자 및 전승교육사의 국가유산수리기능자 자격증 발급신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「국가유산수리 등에 관한 법률 시행규칙」 [서식 3의2]",
- "kw": [
-  "보유자",
-  "전승교육사의",
-  "국가유산수리기능자",
-  "자격증",
-  "발급신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18136709&lsiSeq=286041",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164145829",
-   "filename": "[별지 제3호의2서식] 보유자 및 전승교육사의 국가유산수리기능자 자격증 발급신청서(국가유산수리 등에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164145827",
-   "filename": "[별지 제3호의2서식] 보유자 및 전승교육사의 국가유산수리기능자 자격증 발급신청서(국가유산수리 등에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18136709.xlsx",
-   "size": 8208,
-   "filename": "law-18136709.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18003921",
- "name": "복구계획서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「골재채취법 시행규칙」 [서식 14]",
- "kw": [
-  "복구계획서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18003921&lsiSeq=284527",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162274631",
-   "filename": "[별지 제14호서식] 복구계획서(골재채취법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162274629",
-   "filename": "[별지 제14호서식] 복구계획서(골재채취법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18003921.xlsx",
-   "size": 6763,
-   "filename": "law-18003921.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18691053",
- "name": "사업보고서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「사회적기업 육성법 시행규칙」 [서식 10]",
- "kw": [
-  "사업보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18691053&lsiSeq=292739",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172444871",
-   "filename": "[별지 제10호서식] 사업보고서(사회적기업 육성법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172444869",
-   "filename": "[별지 제10호서식] 사업보고서(사회적기업 육성법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18691053.xlsx",
-   "size": 15732,
-   "filename": "law-18691053.xlsx",
    "label": "엑셀(참고용)",
    "note": "rough"
   }
@@ -357827,44 +351327,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18216713",
- "name": "사회적협동조합 사업결과 보고서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「협동조합 기본법 시행규칙」 [서식 24]",
- "kw": [
-  "사회적협동조합",
-  "사업결과",
-  "보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18216713&lsiSeq=287569",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166045925",
-   "filename": "[별지 제24호서식] 사회적협동조합 사업결과 보고서(협동조합 기본법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166045923",
-   "filename": "[별지 제24호서식] 사회적협동조합 사업결과 보고서(협동조합 기본법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18216713.xlsx",
-   "size": 16280,
-   "filename": "law-18216713.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-16785083",
  "name": "이의신청 심사기간 연장 통지서",
  "cat": "법인·등기",
@@ -357904,449 +351366,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18645921",
- "name": "채굴재개신고서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업법 시행규칙」 [서식 30]",
- "kw": [
-  "채굴재개신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645921&lsiSeq=292381",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023137",
-   "filename": "[별지 제30호서식] 채굴재개신고서(광업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023135",
-   "filename": "[별지 제30호서식] 채굴재개신고서(광업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18645921.xlsx",
-   "size": 9411,
-   "filename": "law-18645921.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18645893",
- "name": "광구경계측량신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업법 시행규칙」 [서식 18]",
- "kw": [
-  "광구경계측량신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645893&lsiSeq=292381",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023043",
-   "filename": "[별지 제18호서식] 광구경계측량신청서(광업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023041",
-   "filename": "[별지 제18호서식] 광구경계측량신청서(광업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18645893.xlsx",
-   "size": 8092,
-   "filename": "law-18645893.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18645889",
- "name": "굴진증구결정신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업법 시행규칙」 [서식 16]",
- "kw": [
-  "굴진증구결정신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645889&lsiSeq=292381",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023027",
-   "filename": "[별지 제16호서식] 굴진증구결정신청서(광업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023025",
-   "filename": "[별지 제16호서식] 굴진증구결정신청서(광업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18645889.xlsx",
-   "size": 10230,
-   "filename": "law-18645889.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-6469641",
- "name": "공동 탈퇴등록신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업등록령 시행규칙」 [서식 24]",
- "kw": [
-  "공동",
-  "탈퇴등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469641&lsiSeq=184656",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199381",
-   "filename": "[별지 제24호서식] 공동(탐사권자¸ 채굴권자¸ 조광권자) 탈퇴등록신청서(광업등록령 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199337",
-   "filename": "[별지 제24호서식] 공동(탐사권자¸ 채굴권자¸ 조광권자) 탈퇴등록신청서(광업등록령 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-6469641.xlsx",
-   "size": 10484,
-   "filename": "law-6469641.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18645897",
- "name": "굴진탐사 허가신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업법 시행규칙」 [서식 19의2]",
- "kw": [
-  "굴진탐사",
-  "허가신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645897&lsiSeq=292381",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023057",
-   "filename": "[별지 제19호의2서식] 굴진탐사 허가신청서(광업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023055",
-   "filename": "[별지 제19호의2서식] 굴진탐사 허가신청서(광업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18645897.xlsx",
-   "size": 9249,
-   "filename": "law-18645897.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18645927",
- "name": "조광권설정인가신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업법 시행규칙」 [서식 33]",
- "kw": [
-  "조광권설정인가신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645927&lsiSeq=292381",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023157",
-   "filename": "[별지 제33호서식] 조광권설정인가신청서(광업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023155",
-   "filename": "[별지 제33호서식] 조광권설정인가신청서(광업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18645927.xlsx",
-   "size": 10179,
-   "filename": "law-18645927.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18645917",
- "name": "채굴중단 인가신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업법 시행규칙」 [서식 28]",
- "kw": [
-  "채굴중단",
-  "인가신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645917&lsiSeq=292381",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023123",
-   "filename": "[별지 제28호서식] 채굴중단 인가신청서(광업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023121",
-   "filename": "[별지 제28호서식] 채굴중단 인가신청서(광업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18645917.xlsx",
-   "size": 9795,
-   "filename": "law-18645917.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-6469627",
- "name": "판결로 인한 신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업등록령 시행규칙」 [서식 10]",
- "kw": [
-  "판결로",
-  "인한",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469627&lsiSeq=184656",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199365",
-   "filename": "[별지 제10호서식] 판결로 인한[(탐사권¸ 채굴권)이전등록¸ 이전등록말소]신청서(광업등록령 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199294",
-   "filename": "[별지 제10호서식] 판결로 인한[(탐사권¸ 채굴권)이전등록¸ 이전등록말소]신청서(광업등록령 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-6469627.xlsx",
-   "size": 10822,
-   "filename": "law-6469627.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-6469631",
- "name": "저당권 변경등록신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업등록령 시행규칙」 [서식 14]",
- "kw": [
-  "저당권",
-  "변경등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469631&lsiSeq=184656",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199371",
-   "filename": "[별지 제14호서식] 저당권 변경등록신청서(광업등록령 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199307",
-   "filename": "[별지 제14호서식] 저당권 변경등록신청서(광업등록령 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-6469631.xlsx",
-   "size": 9972,
-   "filename": "law-6469631.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-6469639",
- "name": "저당권 등 말소등록신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업등록령 시행규칙」 [서식 22]",
- "kw": [
-  "저당권",
-  "말소등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469639&lsiSeq=184656",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199379",
-   "filename": "[별지 제22호서식] (저당권¸ 근저당권¸ 조광권)말소등록신청서(광업등록령 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199331",
-   "filename": "[별지 제22호서식] (저당권¸ 근저당권¸ 조광권)말소등록신청서(광업등록령 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-6469639.xlsx",
-   "size": 11081,
-   "filename": "law-6469639.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-6469621",
- "name": "탐사권 설정 등 등록신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업등록령 시행규칙」 [서식 4]",
- "kw": [
-  "탐사권",
-  "설정",
-  "등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469621&lsiSeq=184656",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199359",
-   "filename": "[별지 제4호서식] (탐사권 설정¸ 채굴권 설정¸ 조광권 설정¸ 채굴권 존속기간 연장¸ 조광권 존속기간 연장¸ 광구 증감구¸ 광구 분할ㆍ합병  )등록신청서(광업등록령 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199278",
-   "filename": "[별지 제4호서식] (탐사권 설정¸ 채굴권 설정¸ 조광권 설정¸ 채굴권 존속기간 연장¸ 조광권 존속기간 연장¸ 광구 증감구¸ 광구 분할ㆍ합병  )등록신청서(광업등록령 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-6469621.xlsx",
-   "size": 9760,
-   "filename": "law-6469621.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-6469638",
- "name": "등록명의인 표시의 등록신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업등록령 시행규칙」 [서식 21]",
- "kw": [
-  "등록명의인",
-  "표시의",
-  "등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469638&lsiSeq=184656",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199378",
-   "filename": "[별지 제21호서식] 등록명의인(탐사권자¸ 채굴권자¸ 저당권자¸ 조광권자)표시의 [주소¸ 성명¸ 명칭(경정¸ 변경)]등록신청서(광업등록령 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199328",
-   "filename": "[별지 제21호서식] 등록명의인(탐사권자¸ 채굴권자¸ 저당권자¸ 조광권자)표시의 [주소¸ 성명¸ 명칭(경정¸ 변경)]등록신청서(광업등록령 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-6469638.xlsx",
-   "size": 11239,
-   "filename": "law-6469638.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18647043",
  "name": "기술이전 및 사업화 지원요청서",
  "cat": "법인·등기",
@@ -358383,198 +351402,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-6469622",
- "name": "상속으로 인한 이전 등록신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업등록령 시행규칙」 [서식 5]",
- "kw": [
-  "상속으로",
-  "인한",
-  "이전",
-  "등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469622&lsiSeq=184656",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199360",
-   "filename": "[별지 제5호서식] 상속으로 인한 (탐사권¸ 채굴권¸ 조광권¸ 저당권) 이전 등록신청서(광업등록령 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199281",
-   "filename": "[별지 제5호서식] 상속으로 인한 (탐사권¸ 채굴권¸ 조광권¸ 저당권) 이전 등록신청서(광업등록령 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-6469622.xlsx",
-   "size": 10920,
-   "filename": "law-6469622.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18645923",
- "name": "조광권 존속기간 연장인가신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업법 시행규칙」 [서식 31]",
- "kw": [
-  "조광권",
-  "존속기간",
-  "연장인가신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645923&lsiSeq=292381",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023145",
-   "filename": "[별지 제31호서식] 조광권 존속기간 연장인가신청서(광업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023143",
-   "filename": "[별지 제31호서식] 조광권 존속기간 연장인가신청서(광업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18645923.xlsx",
-   "size": 8272,
-   "filename": "law-18645923.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18645863",
- "name": "채굴권 존속기간 연장허가신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업법 시행규칙」 [서식 3]",
- "kw": [
-  "채굴권",
-  "존속기간",
-  "연장허가신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645863&lsiSeq=292381",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172022937",
-   "filename": "[별지 제3호서식] 채굴권 존속기간 연장허가신청서(광업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172022935",
-   "filename": "[별지 제3호서식] 채굴권 존속기간 연장허가신청서(광업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18645863.xlsx",
-   "size": 10278,
-   "filename": "law-18645863.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18645913",
- "name": "채굴계획 인가신청기간 연장신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업법 시행규칙」 [서식 26]",
- "kw": [
-  "채굴계획",
-  "인가신청기간",
-  "연장신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645913&lsiSeq=292381",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023109",
-   "filename": "[별지 제26호서식] 채굴계획 인가신청기간 연장신청서(광업법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023107",
-   "filename": "[별지 제26호서식] 채굴계획 인가신청기간 연장신청서(광업법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18645913.xlsx",
-   "size": 9373,
-   "filename": "law-18645913.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-6469635",
- "name": "양도로 인한 저당권 이전등록신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업등록령 시행규칙」 [서식 18]",
- "kw": [
-  "양도로",
-  "인한",
-  "저당권",
-  "이전등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469635&lsiSeq=184656",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199375",
-   "filename": "[별지 제18호서식] 양도로 인한 저당권 이전등록신청서(광업등록령 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199319",
-   "filename": "[별지 제18호서식] 양도로 인한 저당권 이전등록신청서(광업등록령 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-6469635.xlsx",
-   "size": 10107,
-   "filename": "law-6469635.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-12454881",
@@ -358696,46 +351523,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-6469630",
- "name": "순위 양도로 인한 저당권 변경등록신청서",
- "cat": "법인·등기",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「광업등록령 시행규칙」 [서식 13]",
- "kw": [
-  "순위",
-  "양도로",
-  "인한",
-  "저당권",
-  "변경등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469630&lsiSeq=184656",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199370",
-   "filename": "[별지 제13호서식] 순위 양도로 인한 저당권 변경등록신청서(광업등록령 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199304",
-   "filename": "[별지 제13호서식] 순위 양도로 인한 저당권 변경등록신청서(광업등록령 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-6469630.xlsx",
-   "size": 10038,
-   "filename": "law-6469630.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-16984949",
@@ -358996,43 +351783,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18452445",
- "name": "형식승인기관 지정신청서",
- "cat": "관세·무역",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「계량에 관한 법률 시행규칙」 [서식 13]",
- "kw": [
-  "형식승인기관",
-  "지정신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18452445&lsiSeq=289529",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169143031",
-   "filename": "[별지 제13호서식] 형식승인기관 지정신청서(계량에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169143029",
-   "filename": "[별지 제13호서식] 형식승인기관 지정신청서(계량에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18452445.xlsx",
-   "size": 9434,
-   "filename": "law-18452445.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18651963",
  "name": "안전성검사기관 지정신청서",
  "cat": "관세·무역",
@@ -359183,44 +351933,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18415989",
- "name": "양곡가공업 도정업용 신고서",
- "cat": "관세·무역",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「양곡관리법 시행규칙」 [서식 4]",
- "kw": [
-  "양곡가공업",
-  "도정업용",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18415989&lsiSeq=289053",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168612925",
-   "filename": "[별지 제4호서식] 양곡가공업(도정업용) 신고서(양곡관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168612923",
-   "filename": "[별지 제4호서식] 양곡가공업(도정업용) 신고서(양곡관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18415989.xlsx",
-   "size": 9442,
-   "filename": "law-18415989.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18589411",
  "name": "천연기념물인 동물의 신고서",
  "cat": "관세·무역",
@@ -359288,44 +352000,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-17743533.xlsx",
    "size": 8535,
    "filename": "law-17743533.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18416001",
- "name": "양곡가공업자 지위승계 신고서",
- "cat": "관세·무역",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「양곡관리법 시행규칙」 [서식 10]",
- "kw": [
-  "양곡가공업자",
-  "지위승계",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18416001&lsiSeq=289053",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168612963",
-   "filename": "[별지 제10호서식] 양곡가공업자 지위승계 신고서(양곡관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168612961",
-   "filename": "[별지 제10호서식] 양곡가공업자 지위승계 신고서(양곡관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18416001.xlsx",
-   "size": 9455,
-   "filename": "law-18416001.xlsx",
    "label": "엑셀(참고용)",
    "note": "rough"
   }
@@ -359530,44 +352204,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18452443",
- "name": "형식승인서 기재사항 변경신청서",
- "cat": "관세·무역",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「계량에 관한 법률 시행규칙」 [서식 12]",
- "kw": [
-  "형식승인서",
-  "기재사항",
-  "변경신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18452443&lsiSeq=289529",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169143025",
-   "filename": "[별지 제12호서식] 형식승인서 기재사항 변경신청서(계량에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169143023",
-   "filename": "[별지 제12호서식] 형식승인서 기재사항 변경신청서(계량에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18452443.xlsx",
-   "size": 8335,
-   "filename": "law-18452443.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18332771",
  "name": "소금제조업 허가 변경허가 신청서",
  "cat": "관세·무역",
@@ -359637,44 +352273,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18589271.xlsx",
    "size": 14713,
    "filename": "law-18589271.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-17753081",
- "name": "국가핵심기술 보유기관 변경등록신청서",
- "cat": "관세·무역",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「산업기술의 유출방지 및 보호에 관한 법률 시행규칙」 [서식 1의6]",
- "kw": [
-  "국가핵심기술",
-  "보유기관",
-  "변경등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17753081&lsiSeq=278721",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=157938183",
-   "filename": "[별지 제1호의6서식] 국가핵심기술 보유기관 변경등록신청서(산업기술의 유출방지 및 보호에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=157938181",
-   "filename": "[별지 제1호의6서식] 국가핵심기술 보유기관 변경등록신청서(산업기술의 유출방지 및 보호에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17753081.xlsx",
-   "size": 8081,
-   "filename": "law-17753081.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -360246,45 +352844,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18415985",
- "name": "양곡가공업 제분업용, 제조업용 신고서",
- "cat": "관세·무역",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「양곡관리법 시행규칙」 [서식 2]",
- "kw": [
-  "양곡가공업",
-  "제분업용",
-  "제조업용",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18415985&lsiSeq=289053",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168612911",
-   "filename": "[별지 제2호서식] 양곡가공업(제분업용¸ 제조업용) 신고서(양곡관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168612909",
-   "filename": "[별지 제2호서식] 양곡가공업(제분업용¸ 제조업용) 신고서(양곡관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18415985.xlsx",
-   "size": 10906,
-   "filename": "law-18415985.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-17743555",
  "name": "특정물질 허가수입량 양도ㆍ양수 승인 신청서",
  "cat": "관세·무역",
@@ -360531,47 +353090,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18648699",
- "name": "유전자변형생물체 개발ㆍ실험 승인사항 변경신청서, 변경신고서",
- "cat": "관세·무역",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「유전자변형생물체의 국가간 이동 등에 관한 법률 시행규칙」 [서식 33]",
- "kw": [
-  "유전자변형생물체",
-  "개발",
-  "실험",
-  "승인사항",
-  "변경신청서",
-  "변경신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18648699&lsiSeq=292415",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172049999",
-   "filename": "[별지 제33호서식] 유전자변형생물체 개발ㆍ실험 승인사항(변경신청서¸ 변경신고서)(유전자변형생물체의 국가간 이동 등에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172049997",
-   "filename": "[별지 제33호서식] 유전자변형생물체 개발ㆍ실험 승인사항(변경신청서¸ 변경신고서)(유전자변형생물체의 국가간 이동 등에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18648699.xlsx",
-   "size": 9278,
-   "filename": "law-18648699.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18620867",
  "name": "첨단바이오의약품 수입업 변경신고서, 수입품목허가 변경신청서",
  "cat": "관세·무역",
@@ -360725,48 +353243,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-17674509.xlsx",
    "size": 10203,
    "filename": "law-17674509.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18648689",
- "name": "연구시설 설치ㆍ운영 허가사항 일괄 변경신고서, 신고사항 일괄 변경신고서",
- "cat": "관세·무역",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「유전자변형생물체의 국가간 이동 등에 관한 법률 시행규칙」 [서식 28의2]",
- "kw": [
-  "연구시설",
-  "설치",
-  "운영",
-  "허가사항",
-  "일괄",
-  "변경신고서",
-  "신고사항"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18648689&lsiSeq=292415",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172049963",
-   "filename": "[별지 제28호의2서식] 연구시설 설치ㆍ운영(허가사항 일괄 변경신고서¸ 신고사항 일괄 변경신고서)(유전자변형생물체의 국가간 이동 등에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172049961",
-   "filename": "[별지 제28호의2서식] 연구시설 설치ㆍ운영(허가사항 일괄 변경신고서¸ 신고사항 일괄 변경신고서)(유전자변형생물체의 국가간 이동 등에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18648689.xlsx",
-   "size": 9932,
-   "filename": "law-18648689.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -361360,44 +353836,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18618413",
- "name": "응급장비 설치 신고서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「응급의료에 관한 법률 시행규칙」 [서식 15의13]",
- "kw": [
-  "응급장비",
-  "설치",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18618413&lsiSeq=292067",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745725",
-   "filename": "[별지 제15호의13서식] 응급장비 설치 신고서(응급의료에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745723",
-   "filename": "[별지 제15호의13서식] 응급장비 설치 신고서(응급의료에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18618413.xlsx",
-   "size": 10999,
-   "filename": "law-18618413.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-17718105",
  "name": "동물약국개설 등록신청서",
  "cat": "보건·의료",
@@ -361886,82 +354324,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-17998131",
- "name": "산후조리업자 지위승계 신고서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「모자보건법 시행규칙」 [서식 15]",
- "kw": [
-  "산후조리업자",
-  "지위승계",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17998131&lsiSeq=283857",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076525",
-   "filename": "[별지 제15호서식] 산후조리업자 지위승계 신고서(모자보건법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076523",
-   "filename": "[별지 제15호서식] 산후조리업자 지위승계 신고서(모자보건법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17998131.xlsx",
-   "size": 8824,
-   "filename": "law-17998131.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-17998129",
- "name": "산후조리업 신고사항 변경신고서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「모자보건법 시행규칙」 [서식 14]",
- "kw": [
-  "산후조리업",
-  "신고사항",
-  "변경신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17998129&lsiSeq=283857",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076519",
-   "filename": "[별지 제14호서식] 산후조리업 신고사항 변경신고서(모자보건법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076517",
-   "filename": "[별지 제14호서식] 산후조리업 신고사항 변경신고서(모자보건법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17998129.xlsx",
-   "size": 7476,
-   "filename": "law-17998129.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18500011",
  "name": "성폭력피해자보호시설 인가신청서",
  "cat": "보건·의료",
@@ -362036,84 +354398,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-18131867",
- "name": "보건교육사 자격증 재발급 신청서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「국민건강증진법 시행규칙」 [서식 2]",
- "kw": [
-  "보건교육사",
-  "자격증",
-  "재발급",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18131867&lsiSeq=286015",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164061429",
-   "filename": "[별지 제2호서식] 보건교육사 자격증 재발급 신청서(국민건강증진법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164061427",
-   "filename": "[별지 제2호서식] 보건교육사 자격증 재발급 신청서(국민건강증진법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18131867.xlsx",
-   "size": 6810,
-   "filename": "law-18131867.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-17998127",
- "name": "산후조리업 신고증 재발급 신청서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「모자보건법 시행규칙」 [서식 13]",
- "kw": [
-  "산후조리업",
-  "신고증",
-  "재발급",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17998127&lsiSeq=283857",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076513",
-   "filename": "[별지 제13호서식] 산후조리업 신고증 재발급 신청서(모자보건법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076511",
-   "filename": "[별지 제13호서식] 산후조리업 신고증 재발급 신청서(모자보건법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17998127.xlsx",
-   "size": 6732,
-   "filename": "law-17998127.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-16766747",
@@ -362195,119 +354479,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-17414615",
- "name": "뇌사판정대상자관리전문기관 지정신청서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「장기등 이식에 관한 법률 시행규칙」 [서식 10]",
- "kw": [
-  "뇌사판정대상자관리전문기관",
-  "지정신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17414615&lsiSeq=270337",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154065325",
-   "filename": "[별지 제10호서식] 뇌사판정대상자관리전문기관 지정신청서(장기등 이식에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154065323",
-   "filename": "[별지 제10호서식] 뇌사판정대상자관리전문기관 지정신청서(장기등 이식에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17414615.xlsx",
-   "size": 8288,
-   "filename": "law-17414615.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18475361",
- "name": "임상검사실의 체외진단검사 인증신청서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「체외진단의료기기법 시행규칙」 [서식 19]",
- "kw": [
-  "임상검사실의",
-  "체외진단검사",
-  "인증신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18475361&lsiSeq=289983",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169461161",
-   "filename": "[별지 제19호서식] 임상검사실의 체외진단검사 인증신청서(체외진단의료기기법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169461159",
-   "filename": "[별지 제19호서식] 임상검사실의 체외진단검사 인증신청서(체외진단의료기기법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18475361.xlsx",
-   "size": 8439,
-   "filename": "law-18475361.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-17414601",
- "name": "장기이식등록기관 지정사항 변경신청서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「장기등 이식에 관한 법률 시행규칙」 [서식 3]",
- "kw": [
-  "장기이식등록기관",
-  "지정사항",
-  "변경신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17414601&lsiSeq=270337",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154065281",
-   "filename": "[별지 제3호서식] 장기이식등록기관 지정사항 변경신청서(장기등 이식에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154065279",
-   "filename": "[별지 제3호서식] 장기이식등록기관 지정사항 변경신청서(장기등 이식에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17414601.xlsx",
-   "size": 8957,
-   "filename": "law-17414601.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-17718179",
  "name": "동물용의약품 위탁제조판매업 변경신고서",
  "cat": "보건·의료",
@@ -362344,84 +354515,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18475339",
- "name": "체외진단의료기기 제조 수입 신고증명서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「체외진단의료기기법 시행규칙」 [서식 8]",
- "kw": [
-  "체외진단의료기기",
-  "제조",
-  "수입",
-  "신고증명서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18475339&lsiSeq=289983",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169461083",
-   "filename": "[별지 제8호서식] 체외진단의료기기 제조(수입) 신고증명서(체외진단의료기기법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169461081",
-   "filename": "[별지 제8호서식] 체외진단의료기기 제조(수입) 신고증명서(체외진단의료기기법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18475339.xlsx",
-   "size": 6936,
-   "filename": "law-18475339.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18475325",
- "name": "체외진단의료기기 제조 수입 업 허가신청서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「체외진단의료기기법 시행규칙」 [서식 1]",
- "kw": [
-  "체외진단의료기기",
-  "제조",
-  "수입",
-  "허가신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18475325&lsiSeq=289983",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169461027",
-   "filename": "[별지 제1호서식] 체외진단의료기기 제조(수입)업 허가신청서(체외진단의료기기법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169461025",
-   "filename": "[별지 제1호서식] 체외진단의료기기 제조(수입)업 허가신청서(체외진단의료기기법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18475325.xlsx",
-   "size": 9170,
-   "filename": "law-18475325.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18617739",
@@ -362621,157 +354714,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18618433",
- "name": "응급환자이송업 허가사항 변경 허가신청서, 신고서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「응급의료에 관한 법률 시행규칙」 [서식 20]",
- "kw": [
-  "응급환자이송업",
-  "허가사항",
-  "변경",
-  "허가신청서",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18618433&lsiSeq=292067",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745795",
-   "filename": "[별지 제20호서식] 응급환자이송업 허가사항 변경(허가신청서¸ 신고서)(응급의료에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745793",
-   "filename": "[별지 제20호서식] 응급환자이송업 허가사항 변경(허가신청서¸ 신고서)(응급의료에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18618433.xlsx",
-   "size": 8432,
-   "filename": "law-18618433.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18623595",
- "name": "화장품제조업 등록신청서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「화장품법 시행규칙」 [서식 1]",
- "kw": [
-  "화장품제조업",
-  "등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18623595&lsiSeq=292311",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851051",
-   "filename": "[별지 제1호서식] 화장품제조업 등록신청서(화장품법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851049",
-   "filename": "[별지 제1호서식] 화장품제조업 등록신청서(화장품법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18623595.xlsx",
-   "size": 8122,
-   "filename": "law-18623595.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18623609",
- "name": "맞춤형화장품판매업 신고서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「화장품법 시행규칙」 [서식 6의3]",
- "kw": [
-  "맞춤형화장품판매업",
-  "신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18623609&lsiSeq=292311",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851107",
-   "filename": "[별지 제6호의3서식] 맞춤형화장품판매업 신고서(화장품법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851105",
-   "filename": "[별지 제6호의3서식] 맞춤형화장품판매업 신고서(화장품법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18623609.xlsx",
-   "size": 8539,
-   "filename": "law-18623609.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18623599",
- "name": "화장품책임판매업 등록신청서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「화장품법 시행규칙」 [서식 3]",
- "kw": [
-  "화장품책임판매업",
-  "등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18623599&lsiSeq=292311",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851065",
-   "filename": "[별지 제3호서식] 화장품책임판매업 등록신청서(화장품법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851063",
-   "filename": "[별지 제3호서식] 화장품책임판매업 등록신청서(화장품법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18623599.xlsx",
-   "size": 10547,
-   "filename": "law-18623599.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-17283237",
  "name": "줄기세포주 연구계획 변경승인 보고서",
  "cat": "보건·의료",
@@ -362849,45 +354791,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18618435",
- "name": "응급환자이송업 허가증, 부착용 허가증 재발급신청서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「응급의료에 관한 법률 시행규칙」 [서식 21]",
- "kw": [
-  "응급환자이송업",
-  "허가증",
-  "부착용",
-  "재발급신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18618435&lsiSeq=292067",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745801",
-   "filename": "[별지 제21호서식] 응급환자이송업(허가증¸ 부착용 허가증) 재발급신청서(응급의료에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745799",
-   "filename": "[별지 제21호서식] 응급환자이송업(허가증¸ 부착용 허가증) 재발급신청서(응급의료에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18618435.xlsx",
-   "size": 7886,
-   "filename": "law-18618435.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-16766731",
  "name": "치과기공소, 안경업소 폐업 또는 등록사항 변경 신고서",
  "cat": "보건·의료",
@@ -362928,45 +354831,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18475359",
- "name": "체외진단의료기기 변경허가신청서ㆍ변경인증신청서ㆍ변경신고서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「체외진단의료기기법 시행규칙」 [서식 18]",
- "kw": [
-  "체외진단의료기기",
-  "변경허가신청서",
-  "변경인증신청서",
-  "변경신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18475359&lsiSeq=289983",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169461153",
-   "filename": "[별지 제18호서식] 체외진단의료기기 변경허가신청서ㆍ변경인증신청서ㆍ변경신고서(체외진단의료기기법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169461151",
-   "filename": "[별지 제18호서식] 체외진단의료기기 변경허가신청서ㆍ변경인증신청서ㆍ변경신고서(체외진단의료기기법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18475359.xlsx",
-   "size": 12706,
-   "filename": "law-18475359.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18611011",
@@ -363192,81 +355056,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18698827",
- "name": "의료기기이상반응 보고서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「의료기기법 시행규칙」 [서식 56]",
- "kw": [
-  "의료기기이상반응",
-  "보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18698827&lsiSeq=292663",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505991",
-   "filename": "[별지 제56호서식] 의료기기이상반응 보고서(의료기기법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505989",
-   "filename": "[별지 제56호서식] 의료기기이상반응 보고서(의료기기법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18698827.xlsx",
-   "size": 8187,
-   "filename": "law-18698827.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18618417",
- "name": "응급장비 관리상황 보고서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「응급의료에 관한 법률 시행규칙」 [서식 15의15]",
- "kw": [
-  "응급장비",
-  "관리상황",
-  "보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18618417&lsiSeq=292067",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745737",
-   "filename": "[별지 제15호의15서식] 응급장비 관리상황 보고서(응급의료에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745735",
-   "filename": "[별지 제15호의15서식] 응급장비 관리상황 보고서(응급의료에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18618417.xlsx",
-   "size": 7872,
-   "filename": "law-18618417.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18257917",
  "name": "혈액관리업무기록보관계획서",
  "cat": "보건·의료",
@@ -363294,120 +355083,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18257917.xlsx",
    "size": 6372,
    "filename": "law-18257917.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18551739",
- "name": "비대면 건강모니터링 사유서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「가습기살균제 피해구제 및 지원을 위한 특별법 시행규칙」 [서식 12]",
- "kw": [
-  "비대면",
-  "건강모니터링",
-  "사유서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18551739&lsiSeq=291187",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170456139",
-   "filename": "[별지 제12호서식] 비대면 건강모니터링 사유서(가습기살균제 피해구제 및 지원을 위한 특별법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170456137",
-   "filename": "[별지 제12호서식] 비대면 건강모니터링 사유서(가습기살균제 피해구제 및 지원을 위한 특별법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18551739.xlsx",
-   "size": 6960,
-   "filename": "law-18551739.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-15256985",
- "name": "시판 후 조사 결과 보고서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「혁신의료기기 지원 및 관리 등에 관한 규칙」 [서식 7]",
- "kw": [
-  "시판",
-  "조사",
-  "결과",
-  "보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=15256985&lsiSeq=247951",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=124675517",
-   "filename": "[별지 제7호서식] 시판 후 조사 결과 보고서(혁신의료기기 지원 및 관리 등에 관한 규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=124675515",
-   "filename": "[별지 제7호서식] 시판 후 조사 결과 보고서(혁신의료기기 지원 및 관리 등에 관한 규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-15256985.xlsx",
-   "size": 7460,
-   "filename": "law-15256985.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18698825",
- "name": "의료기기이상반응 신속보고서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「의료기기법 시행규칙」 [서식 55]",
- "kw": [
-  "의료기기이상반응",
-  "신속보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18698825&lsiSeq=292663",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505983",
-   "filename": "[별지 제55호서식] 의료기기이상반응 신속보고서(의료기기법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505981",
-   "filename": "[별지 제55호서식] 의료기기이상반응 신속보고서(의료기기법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18698825.xlsx",
-   "size": 12976,
-   "filename": "law-18698825.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -363446,45 +355121,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18614791.xlsx",
    "size": 8061,
    "filename": "law-18614791.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-17998141",
- "name": "산후조리원 자체 교육 보고서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「모자보건법 시행규칙」 [서식 20]",
- "kw": [
-  "산후조리원",
-  "자체",
-  "교육",
-  "보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17998141&lsiSeq=283857",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076557",
-   "filename": "[별지 제20호서식] 산후조리원 자체 교육 보고서(모자보건법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076555",
-   "filename": "[별지 제20호서식] 산후조리원 자체 교육 보고서(모자보건법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17998141.xlsx",
-   "size": 5874,
-   "filename": "law-17998141.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -363607,44 +355243,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18131873",
- "name": "국민건강영양조사 가구 선정통지서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「국민건강증진법 시행규칙」 [서식 5]",
- "kw": [
-  "국민건강영양조사",
-  "가구",
-  "선정통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18131873&lsiSeq=286015",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164061447",
-   "filename": "[별지 제5호서식] 국민건강영양조사 가구 선정통지서(국민건강증진법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164061445",
-   "filename": "[별지 제5호서식] 국민건강영양조사 가구 선정통지서(국민건강증진법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18131873.xlsx",
-   "size": 5874,
-   "filename": "law-18131873.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-16938133",
@@ -363840,45 +355438,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18551759",
- "name": "정보 제공ㆍ열람 청구서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「가습기살균제 피해구제 및 지원을 위한 특별법 시행규칙」 [서식 22]",
- "kw": [
-  "정보",
-  "제공",
-  "열람",
-  "청구서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18551759&lsiSeq=291187",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170456199",
-   "filename": "[별지 제22호서식] 정보 제공ㆍ열람 청구서(가습기살균제 피해구제 및 지원을 위한 특별법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170456197",
-   "filename": "[별지 제22호서식] 정보 제공ㆍ열람 청구서(가습기살균제 피해구제 및 지원을 위한 특별법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18551759.xlsx",
-   "size": 7761,
-   "filename": "law-18551759.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18610753",
  "name": "공소장 및 치료감호청구서",
  "cat": "보건·의료",
@@ -363916,43 +355475,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18623659",
- "name": "기능성화장품심사결과통지서 재발급신청서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「화장품법 시행규칙」 [서식 19]",
- "kw": [
-  "기능성화장품심사결과통지서",
-  "재발급신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18623659&lsiSeq=292311",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851267",
-   "filename": "[별지 제19호서식] 기능성화장품심사결과통지서 재발급신청서(화장품법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851265",
-   "filename": "[별지 제19호서식] 기능성화장품심사결과통지서 재발급신청서(화장품법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18623659.xlsx",
-   "size": 8977,
-   "filename": "law-18623659.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-18611001",
@@ -364152,47 +355674,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18618085",
- "name": "경제적 이익등의 제공 내역에 관한 지출보고서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「의료기기 유통 및 판매질서 유지에 관한 규칙」 [서식 1]",
- "kw": [
-  "경제적",
-  "이익등의",
-  "제공",
-  "내역에",
-  "관한",
-  "지출보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18618085&lsiSeq=292011",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171737517",
-   "filename": "[별지 제1호서식] 경제적 이익등의 제공 내역에 관한 지출보고서(의료기기 유통 및 판매질서 유지에 관한 규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171737515",
-   "filename": "[별지 제1호서식] 경제적 이익등의 제공 내역에 관한 지출보고서(의료기기 유통 및 판매질서 유지에 관한 규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18618085.xlsx",
-   "size": 13121,
-   "filename": "law-18618085.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18617791",
  "name": "동물병원 개설자에 대한 전문의약품 판매 내역서",
  "cat": "보건·의료",
@@ -364266,44 +355747,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18610953.xlsx",
    "size": 6831,
    "filename": "law-18610953.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18597849",
- "name": "기본정보ㆍ감독사항ㆍ사업보고서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「소비자생활협동조합법 시행규칙」 [서식 4의4]",
- "kw": [
-  "기본정보",
-  "감독사항",
-  "사업보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18597849&lsiSeq=291951",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416357",
-   "filename": "[별지 제4호의4서식] 기본정보ㆍ감독사항ㆍ사업보고서(소비자생활협동조합법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416355",
-   "filename": "[별지 제4호의4서식] 기본정보ㆍ감독사항ㆍ사업보고서(소비자생활협동조합법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18597849.xlsx",
-   "size": 8698,
-   "filename": "law-18597849.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -364389,44 +355832,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18623621",
- "name": "기능성화장품 변경심사 의뢰서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「화장품법 시행규칙」 [서식 8]",
- "kw": [
-  "기능성화장품",
-  "변경심사",
-  "의뢰서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18623621&lsiSeq=292311",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851149",
-   "filename": "[별지 제8호서식] 기능성화장품 변경심사 의뢰서(화장품법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851147",
-   "filename": "[별지 제8호서식] 기능성화장품 변경심사 의뢰서(화장품법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18623621.xlsx",
-   "size": 11251,
-   "filename": "law-18623621.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-17796321",
@@ -364634,47 +356039,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18597847",
- "name": "총회, 대의원총회 및 이사회 활동 상황 보고서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「소비자생활협동조합법 시행규칙」 [서식 4의3]",
- "kw": [
-  "총회",
-  "대의원총회",
-  "이사회",
-  "활동",
-  "상황",
-  "보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18597847&lsiSeq=291951",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416351",
-   "filename": "[별지 제4호의3서식] 총회¸ 대의원총회 및 이사회 활동 상황 보고서(소비자생활협동조합법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416349",
-   "filename": "[별지 제4호의3서식] 총회¸ 대의원총회 및 이사회 활동 상황 보고서(소비자생활협동조합법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18597847.xlsx",
-   "size": 8569,
-   "filename": "law-18597847.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-16938137",
  "name": "마약류중독자 등 판별검사, 치료보호 통보·보고서",
  "cat": "보건·의료",
@@ -364747,128 +356111,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18658755.xlsx",
    "size": 5939,
    "filename": "law-18658755.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18623615",
- "name": "맞춤형화장품조제관리사 자격증 발급, 재발급 신청서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「화장품법 시행규칙」 [서식 6의6]",
- "kw": [
-  "맞춤형화장품조제관리사",
-  "자격증",
-  "발급",
-  "재발급",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18623615&lsiSeq=292311",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851129",
-   "filename": "[별지 제6호의6서식] 맞춤형화장품조제관리사 자격증(발급¸ 재발급)신청서(화장품법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851127",
-   "filename": "[별지 제6호의6서식] 맞춤형화장품조제관리사 자격증(발급¸ 재발급)신청서(화장품법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18623615.xlsx",
-   "size": 8519,
-   "filename": "law-18623615.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18623607",
- "name": "책임판매관리자, 맞춤형화장품조제관리사 관리업무 비종사신고서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「화장품법 시행규칙」 [서식 6의2]",
- "kw": [
-  "책임판매관리자",
-  "맞춤형화장품조제관리사",
-  "관리업무",
-  "비종사신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18623607&lsiSeq=292311",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851101",
-   "filename": "[별지 제6호의2서식] (책임판매관리자¸ 맞춤형화장품조제관리사) 관리업무 비종사신고서(화장품법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851099",
-   "filename": "[별지 제6호의2서식] (책임판매관리자¸ 맞춤형화장품조제관리사) 관리업무 비종사신고서(화장품법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18623607.xlsx",
-   "size": 7593,
-   "filename": "law-18623607.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18623645",
- "name": "원료 사용금지 해제 또는 변경, 사용기준 지정 또는 변경 신청서",
- "cat": "보건·의료",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「화장품법 시행규칙」 [서식 13의2]",
- "kw": [
-  "원료",
-  "사용금지",
-  "해제",
-  "또는",
-  "변경",
-  "사용기준",
-  "지정",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18623645&lsiSeq=292311",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851225",
-   "filename": "[별지 제13호의2서식] 원료(사용금지 해제 또는 변경¸ 사용기준 지정 또는 변경)신청서(화장품법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851223",
-   "filename": "[별지 제13호의2서식] 원료(사용금지 해제 또는 변경¸ 사용기준 지정 또는 변경)신청서(화장품법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18623645.xlsx",
-   "size": 8829,
-   "filename": "law-18623645.xlsx",
    "label": "엑셀(참고용)",
    "note": "rough"
   }
@@ -365454,45 +356696,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18279347",
- "name": "가정폭력 관련 상담소 설치신고서",
- "cat": "교육·학교",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「가정폭력방지 및 피해자보호 등에 관한 법률 시행규칙」 [서식 1]",
- "kw": [
-  "가정폭력",
-  "관련",
-  "상담소",
-  "설치신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279347&lsiSeq=288069",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166787875",
-   "filename": "[별지 제1호서식] 가정폭력 관련 상담소 설치신고서(가정폭력방지 및 피해자보호 등에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166787873",
-   "filename": "[별지 제1호서식] 가정폭력 관련 상담소 설치신고서(가정폭력방지 및 피해자보호 등에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18279347.xlsx",
-   "size": 10400,
-   "filename": "law-18279347.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18611295",
  "name": "교육훈련시설 지정사항 변경신청서",
  "cat": "교육·학교",
@@ -365637,45 +356840,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-12439239.xlsx",
    "size": 8439,
    "filename": "law-12439239.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18284255",
- "name": "진료지원업무 교육과정 운영 승인신청서",
- "cat": "교육·학교",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「간호사의 진료지원업무 수행에 관한 규칙」 [서식 1]",
- "kw": [
-  "진료지원업무",
-  "교육과정",
-  "운영",
-  "승인신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18284255&lsiSeq=288085",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908113",
-   "filename": "[별지 제1호서식] 진료지원업무 교육과정 운영 승인신청서(간호사의 진료지원업무 수행에 관한 규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908111",
-   "filename": "[별지 제1호서식] 진료지원업무 교육과정 운영 승인신청서(간호사의 진료지원업무 수행에 관한 규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18284255.xlsx",
-   "size": 7917,
-   "filename": "law-18284255.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -366325,78 +357489,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18414585",
- "name": "채석변경신고서",
- "cat": "계약·하도급",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「산지관리법 시행규칙」 [서식 23]",
- "kw": [
-  "채석변경신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18414585&lsiSeq=289043",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168602481",
-   "filename": "[별지 제23호서식] 채석변경신고서(산지관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168602479",
-   "filename": "[별지 제23호서식] 채석변경신고서(산지관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18414585.xlsx",
-   "size": 11670,
-   "filename": "law-18414585.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18414567",
- "name": "토석채취변경신고서",
- "cat": "계약·하도급",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「산지관리법 시행규칙」 [서식 17]",
- "kw": [
-  "토석채취변경신고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18414567&lsiSeq=289043",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168602415",
-   "filename": "[별지 제17호서식] 토석채취변경신고서(산지관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168602413",
-   "filename": "[별지 제17호서식] 토석채취변경신고서(산지관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18414567.xlsx",
-   "size": 10408,
-   "filename": "law-18414567.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-16090821",
  "name": "선불식 할부거래업 신고서",
  "cat": "계약·하도급",
@@ -366433,43 +357525,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18414531",
- "name": "산지전용기간 연장허가신청서",
- "cat": "계약·하도급",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「산지관리법 시행규칙」 [서식 8]",
- "kw": [
-  "산지전용기간",
-  "연장허가신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18414531&lsiSeq=289043",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168602303",
-   "filename": "[별지 제8호서식] 산지전용기간 연장허가신청서(산지관리법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168602301",
-   "filename": "[별지 제8호서식] 산지전용기간 연장허가신청서(산지관리법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18414531.xlsx",
-   "size": 9609,
-   "filename": "law-18414531.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-16510697",
@@ -366858,46 +357913,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18556533",
- "name": "국유림 무단 점유ㆍ사용 현지조사서",
- "cat": "계약·하도급",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「국유림의 경영 및 관리에 관한 법률 시행규칙」 [서식 22]",
- "kw": [
-  "국유림",
-  "무단",
-  "점유",
-  "사용",
-  "현지조사서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18556533&lsiSeq=291401",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170595793",
-   "filename": "[별지 제22호서식] 국유림 무단 점유ㆍ사용 현지조사서(국유림의 경영 및 관리에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170595791",
-   "filename": "[별지 제22호서식] 국유림 무단 점유ㆍ사용 현지조사서(국유림의 경영 및 관리에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18556533.xlsx",
-   "size": 8756,
-   "filename": "law-18556533.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-16510709",
  "name": "벤처기업 복수의결권주식 발행, 중요사항 변경 보고서",
  "cat": "계약·하도급",
@@ -366975,43 +357990,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-18099445",
- "name": "아이돌봄서비스제공기관 변경등록신청서",
- "cat": "복지·사회서비스",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「아이돌봄 지원법 시행규칙」 [서식 4의6]",
- "kw": [
-  "아이돌봄서비스제공기관",
-  "변경등록신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18099445&lsiSeq=285573",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163606257",
-   "filename": "[별지 제4호의6서식] 아이돌봄서비스제공기관 변경등록신청서(아이돌봄 지원법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163606255",
-   "filename": "[별지 제4호의6서식] 아이돌봄서비스제공기관 변경등록신청서(아이돌봄 지원법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18099445.xlsx",
-   "size": 9521,
-   "filename": "law-18099445.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-17623931",
@@ -368058,47 +359036,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18339251",
- "name": "무대예술 전문인 검정기관 지정, 지정사항변경 신청서",
- "cat": "문화·관광·체육",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「공연법 시행규칙」 [서식 13의15]",
- "kw": [
-  "무대예술",
-  "전문인",
-  "검정기관",
-  "지정",
-  "지정사항변경",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18339251&lsiSeq=288509",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546361",
-   "filename": "[별지 제13호의15서식] 무대예술 전문인 검정기관 (지정¸ 지정사항변경) 신청서(공연법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546359",
-   "filename": "[별지 제13호의15서식] 무대예술 전문인 검정기관 (지정¸ 지정사항변경) 신청서(공연법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18339251.xlsx",
-   "size": 7782,
-   "filename": "law-18339251.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18570757",
  "name": "테마파크업 허가사항 변경허가신청서, 허가사항 변경신고서",
  "cat": "문화·관광·체육",
@@ -368512,43 +359449,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18348437",
- "name": "시장정비사업추진계획 승인추천서",
- "cat": "문화·관광·체육",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「전통시장 및 상점가 육성을 위한 특별법 시행규칙」 [서식 8]",
- "kw": [
-  "시장정비사업추진계획",
-  "승인추천서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18348437&lsiSeq=287039",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167860835",
-   "filename": "[별지 제8호서식] 시장정비사업추진계획 승인추천서(전통시장 및 상점가 육성을 위한 특별법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167860833",
-   "filename": "[별지 제8호서식] 시장정비사업추진계획 승인추천서(전통시장 및 상점가 육성을 위한 특별법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18348437.xlsx",
-   "size": 11935,
-   "filename": "law-18348437.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18570741",
  "name": "카지노업 허가신청서",
  "cat": "문화·관광·체육",
@@ -368658,44 +359558,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "clean",
  "xlsxOk": true
-},
-{
- "id": "law-18339211",
- "name": "외국인국내공연 추천서, 변경추천서",
- "cat": "문화·관광·체육",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「공연법 시행규칙」 [서식 7]",
- "kw": [
-  "외국인국내공연",
-  "추천서",
-  "변경추천서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18339211&lsiSeq=288509",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546223",
-   "filename": "[별지 제7호서식] 외국인국내공연 (추천서¸ 변경추천서)(공연법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546221",
-   "filename": "[별지 제7호서식] 외국인국내공연 (추천서¸ 변경추천서)(공연법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18339211.xlsx",
-   "size": 6282,
-   "filename": "law-18339211.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
 },
 {
  "id": "law-6321974",
@@ -369043,46 +359905,6 @@ window.DOCUHUB_FORMS = [
  "type": "law",
  "xlsxTier": "rough",
  "xlsxOk": false
-},
-{
- "id": "law-18339203",
- "name": "청소년 유해 공연물, 선전물 확인요청서",
- "cat": "문화·관광·체육",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「공연법 시행규칙」 [서식 3]",
- "kw": [
-  "청소년",
-  "유해",
-  "공연물",
-  "선전물",
-  "확인요청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18339203&lsiSeq=288509",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546197",
-   "filename": "[별지 제3호서식] 청소년 유해 (공연물¸ 선전물) 확인요청서(공연법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546195",
-   "filename": "[별지 제3호서식] 청소년 유해 (공연물¸ 선전물) 확인요청서(공연법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18339203.xlsx",
-   "size": 8570,
-   "filename": "law-18339203.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
 },
 {
  "id": "law-16766813",
@@ -369596,83 +360418,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-17875835",
- "name": "조직 수입 변경승인 신청서",
- "cat": "금융·은행",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「인체조직안전에 관한 규칙」 [서식 7]",
- "kw": [
-  "조직",
-  "수입",
-  "변경승인",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17875835&lsiSeq=282283",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159883621",
-   "filename": "[별지 제7호서식] 조직 수입 변경승인 신청서(인체조직안전에 관한 규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159883619",
-   "filename": "[별지 제7호서식] 조직 수입 변경승인 신청서(인체조직안전에 관한 규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17875835.xlsx",
-   "size": 8752,
-   "filename": "law-17875835.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-8082177",
- "name": "조직기증자등록기관 지정사항 변경신청서",
- "cat": "금융·은행",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「인체조직안전 및 관리 등에 관한 법률 시행규칙」 [서식 5]",
- "kw": [
-  "조직기증자등록기관",
-  "지정사항",
-  "변경신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=8082177&lsiSeq=209992",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=43687201",
-   "filename": "[별지 제5호서식] 조직기증자등록기관 지정사항 변경신청서(인체조직안전 및 관리 등에 관한 법률 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=43687199",
-   "filename": "[별지 제5호서식] 조직기증자등록기관 지정사항 변경신청서(인체조직안전 및 관리 등에 관한 법률 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-8082177.xlsx",
-   "size": 8581,
-   "filename": "law-8082177.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
  "id": "law-18530737",
  "name": "사기이용계좌등ㆍ피해의심거래계좌등 정보확인 통지서",
  "cat": "금융·은행",
@@ -369740,46 +360485,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18530719.xlsx",
    "size": 8436,
    "filename": "law-18530719.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-17875839",
- "name": "조직의 기증ㆍ관리 및 이식 보고서",
- "cat": "금융·은행",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「인체조직안전에 관한 규칙」 [서식 8]",
- "kw": [
-  "조직의",
-  "기증",
-  "관리",
-  "이식",
-  "보고서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17875839&lsiSeq=282283",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159883633",
-   "filename": "[별지 제8호서식] 조직의 기증ㆍ관리 및 이식 보고서(인체조직안전에 관한 규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159883631",
-   "filename": "[별지 제8호서식] 조직의 기증ㆍ관리 및 이식 보고서(인체조직안전에 관한 규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-17875839.xlsx",
-   "size": 25294,
-   "filename": "law-17875839.xlsx",
    "label": "엑셀",
    "note": "clean"
   }
@@ -370104,45 +360809,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": true
 },
 {
- "id": "law-18465103",
- "name": "교통신기술 지정증서 재발급 신청서",
- "cat": "특허·지식재산",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「국가통합교통체계효율화법 시행규칙」 [서식 23]",
- "kw": [
-  "교통신기술",
-  "지정증서",
-  "재발급",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18465103&lsiSeq=289847",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169292863",
-   "filename": "[별지 제23호서식] 교통신기술 지정증서 재발급 신청서(국가통합교통체계효율화법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169292861",
-   "filename": "[별지 제23호서식] 교통신기술 지정증서 재발급 신청서(국가통합교통체계효율화법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18465103.xlsx",
-   "size": 7472,
-   "filename": "law-18465103.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18654227",
  "name": "산업재산권 서비스업 전문회사 지정신청서",
  "cat": "특허·지식재산",
@@ -370222,45 +360888,6 @@ window.DOCUHUB_FORMS = [
  "xlsxOk": false
 },
 {
- "id": "law-18464699",
- "name": "평가대행자 등록, 변경등록 신청서",
- "cat": "특허·지식재산",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「국가통합교통체계효율화법 시행규칙」 [서식 1]",
- "kw": [
-  "평가대행자",
-  "등록",
-  "변경등록",
-  "신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18464699&lsiSeq=289847",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169292707",
-   "filename": "[별지 제1호서식] 평가대행자 (등록¸ 변경등록) 신청서(국가통합교통체계효율화법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169292705",
-   "filename": "[별지 제1호서식] 평가대행자 (등록¸ 변경등록) 신청서(국가통합교통체계효율화법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18464699.xlsx",
-   "size": 9079,
-   "filename": "law-18464699.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
  "id": "law-18194963",
  "name": "피해주민단체 신고증명서",
  "cat": "근로복지·산재",
@@ -370289,83 +360916,6 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18194963.xlsx",
    "size": 6643,
    "filename": "law-18194963.xlsx",
-   "label": "엑셀(참고용)",
-   "note": "rough"
-  }
- ],
- "type": "law",
- "xlsxTier": "rough",
- "xlsxOk": false
-},
-{
- "id": "law-18285331",
- "name": "인증검사 대행기관 지정신청서",
- "cat": "근로복지·산재",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「선원법 시행규칙」 [서식 32]",
- "kw": [
-  "인증검사",
-  "대행기관",
-  "지정신청서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18285331&lsiSeq=288175",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166915407",
-   "filename": "[별지 제32호서식] 인증검사 대행기관 지정신청서(선원법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166915405",
-   "filename": "[별지 제32호서식] 인증검사 대행기관 지정신청서(선원법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18285331.xlsx",
-   "size": 7130,
-   "filename": "law-18285331.xlsx",
-   "label": "엑셀",
-   "note": "clean"
-  }
- ],
- "type": "law",
- "xlsxTier": "clean",
- "xlsxOk": true
-},
-{
- "id": "law-18679871",
- "name": "도산등사실 인정, 불인정 통지서",
- "cat": "근로복지·산재",
- "agency": "법제처",
- "source": "법제처 국가법령정보센터",
- "basis": "「임금채권보장법 시행규칙」 [서식 2]",
- "kw": [
-  "도산등사실",
-  "인정",
-  "불인정",
-  "통지서"
- ],
- "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679871&lsiSeq=292613",
- "pageLabel": "법령 원문·서식 보기",
- "formats": [
-  {
-   "type": "pdf",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172346907",
-   "filename": "[별지 제2호서식] 도산등사실 (인정¸ 불인정) 통지서(임금채권보장법 시행규칙).pdf"
-  },
-  {
-   "type": "hwp",
-   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172346905",
-   "filename": "[별지 제2호서식] 도산등사실 (인정¸ 불인정) 통지서(임금채권보장법 시행규칙).hwp"
-  },
-  {
-   "type": "xlsx",
-   "url": "forms/xlsx/law-18679871.xlsx",
-   "size": 7180,
-   "filename": "law-18679871.xlsx",
    "label": "엑셀(참고용)",
    "note": "rough"
   }
@@ -370444,6 +360994,9456 @@ window.DOCUHUB_FORMS = [
    "url": "forms/xlsx/law-18275355.xlsx",
    "size": 7858,
    "filename": "law-18275355.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18645653",
+ "name": "물류터미널공사시행변경인가 신청서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「물류시설의 개발 및 운영에 관한 법률 시행규칙」 [서식 5]",
+ "kw": [
+  "물류터미널공사시행변경인가",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645653&lsiSeq=292335",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172021691",
+   "filename": "[별지 제5호서식] 물류터미널공사시행변경인가 신청서(물류시설의 개발 및 운영에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172021689",
+   "filename": "[별지 제5호서식] 물류터미널공사시행변경인가 신청서(물류시설의 개발 및 운영에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18645653.xlsx",
+   "size": 9373,
+   "filename": "law-18645653.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18645649",
+ "name": "복합물류터미널사업 변경등록신청서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「물류시설의 개발 및 운영에 관한 법률 시행규칙」 [서식 3]",
+ "kw": [
+  "복합물류터미널사업",
+  "변경등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645649&lsiSeq=292335",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172021677",
+   "filename": "[별지 제3호서식] 복합물류터미널사업 변경등록신청서(물류시설의 개발 및 운영에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172021675",
+   "filename": "[별지 제3호서식] 복합물류터미널사업 변경등록신청서(물류시설의 개발 및 운영에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18645649.xlsx",
+   "size": 9434,
+   "filename": "law-18645649.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18286383",
+ "name": "해상화물운송사업 등록사항 변경신고서",
+ "cat": "교통·자동차·물류",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「해운법 시행규칙」 [서식 11의2]",
+ "kw": [
+  "해상화물운송사업",
+  "등록사항",
+  "변경신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18286383&lsiSeq=288193",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166919955",
+   "filename": "[별지 제11호의2서식] 해상화물운송사업 등록사항 변경신고서(해운법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166919953",
+   "filename": "[별지 제11호의2서식] 해상화물운송사업 등록사항 변경신고서(해운법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18286383.xlsx",
+   "size": 8086,
+   "filename": "law-18286383.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18080775",
+ "name": "국제물류주선업 등록, 변경등록 신청서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「물류정책기본법 시행규칙」 [서식 5]",
+ "kw": [
+  "국제물류주선업",
+  "등록",
+  "변경등록",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18080775&lsiSeq=285423",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162991695",
+   "filename": "[별지 제5호서식] 국제물류주선업(등록¸ 변경등록)신청서(물류정책기본법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162991693",
+   "filename": "[별지 제5호서식] 국제물류주선업(등록¸ 변경등록)신청서(물류정책기본법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18080775.xlsx",
+   "size": 9166,
+   "filename": "law-18080775.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18286367",
+ "name": "해상여객운송사업 휴업, 폐업 신고서, 내항정기여객운송사업 휴업 허가신청서",
+ "cat": "교통·자동차·물류",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「해운법 시행규칙」 [서식 10]",
+ "kw": [
+  "해상여객운송사업",
+  "휴업",
+  "폐업",
+  "신고서",
+  "내항정기여객운송사업",
+  "허가신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18286367&lsiSeq=288193",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166919907",
+   "filename": "[별지 제10호서식] 해상여객운송사업(휴업¸ 폐업)신고서¸ 내항정기여객운송사업(휴업)허가신청서(해운법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166919905",
+   "filename": "[별지 제10호서식] 해상여객운송사업(휴업¸ 폐업)신고서¸ 내항정기여객운송사업(휴업)허가신청서(해운법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18286367.xlsx",
+   "size": 8712,
+   "filename": "law-18286367.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18471049",
+ "name": "범칙자 적발 보고서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「자동차손해배상 보장법 시행규칙」 [서식 5]",
+ "kw": [
+  "범칙자",
+  "적발",
+  "보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18471049&lsiSeq=289773",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169326233",
+   "filename": "[별지 제5호서식] 범칙자 적발 보고서(자동차손해배상 보장법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169326231",
+   "filename": "[별지 제5호서식] 범칙자 적발 보고서(자동차손해배상 보장법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18471049.xlsx",
+   "size": 6806,
+   "filename": "law-18471049.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18645687",
+ "name": "일반물류단지 지정요청서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「물류시설의 개발 및 운영에 관한 법률 시행규칙」 [서식 12]",
+ "kw": [
+  "일반물류단지",
+  "지정요청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645687&lsiSeq=292335",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172021799",
+   "filename": "[별지 제12호서식] 일반물류단지 지정요청서(물류시설의 개발 및 운영에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172021797",
+   "filename": "[별지 제12호서식] 일반물류단지 지정요청서(물류시설의 개발 및 운영에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18645687.xlsx",
+   "size": 10326,
+   "filename": "law-18645687.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18427475",
+ "name": "버티포트 공사준공 보고서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「도심항공교통 활용 촉진 및 지원에 관한 법률 시행규칙」 [서식 7]",
+ "kw": [
+  "버티포트",
+  "공사준공",
+  "보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18427475&lsiSeq=289259",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168736303",
+   "filename": "[별지 제7호서식] 버티포트 공사준공 보고서(도심항공교통 활용 촉진 및 지원에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168736301",
+   "filename": "[별지 제7호서식] 버티포트 공사준공 보고서(도심항공교통 활용 촉진 및 지원에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18427475.xlsx",
+   "size": 8849,
+   "filename": "law-18427475.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18286371",
+ "name": "여객선 운항관리규정 보고서",
+ "cat": "교통·자동차·물류",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「해운법 시행규칙」 [서식 10의3]",
+ "kw": [
+  "여객선",
+  "운항관리규정",
+  "보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18286371&lsiSeq=288193",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166919919",
+   "filename": "[별지 제10호의3서식] 여객선 운항관리규정 보고서(해운법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166919917",
+   "filename": "[별지 제10호의3서식] 여객선 운항관리규정 보고서(해운법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18286371.xlsx",
+   "size": 9298,
+   "filename": "law-18286371.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18471041",
+ "name": "자동차보험진료수가 지급 의사 통지서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「자동차손해배상 보장법 시행규칙」 [서식 3의2]",
+ "kw": [
+  "자동차보험진료수가",
+  "지급",
+  "의사",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18471041&lsiSeq=289773",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169326209",
+   "filename": "[별지 제3호의2서식] 자동차보험진료수가 지급 의사 통지서(자동차손해배상 보장법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169326207",
+   "filename": "[별지 제3호의2서식] 자동차보험진료수가 지급 의사 통지서(자동차손해배상 보장법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18471041.xlsx",
+   "size": 7011,
+   "filename": "law-18471041.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18471043",
+ "name": "자동차보험진료수가 지급 의사 철회 종료 통지서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「자동차손해배상 보장법 시행규칙」 [서식 3의3]",
+ "kw": [
+  "자동차보험진료수가",
+  "지급",
+  "의사",
+  "철회",
+  "종료",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18471043&lsiSeq=289773",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169326215",
+   "filename": "[별지 제3호의3서식] 자동차보험진료수가 지급 의사 철회(종료) 통지서(자동차손해배상 보장법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169326213",
+   "filename": "[별지 제3호의3서식] 자동차보험진료수가 지급 의사 철회(종료) 통지서(자동차손해배상 보장법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18471043.xlsx",
+   "size": 6335,
+   "filename": "law-18471043.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18286407",
+ "name": "석유제품 판매 공급 및 인수 확인서",
+ "cat": "교통·자동차·물류",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「해운법 시행규칙」 [서식 21의3]",
+ "kw": [
+  "석유제품",
+  "판매",
+  "공급",
+  "인수",
+  "확인서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18286407&lsiSeq=288193",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166920033",
+   "filename": "[별지 제21호의3서식] 석유제품 판매(공급) 및 인수 확인서(해운법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166920031",
+   "filename": "[별지 제21호의3서식] 석유제품 판매(공급) 및 인수 확인서(해운법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18286407.xlsx",
+   "size": 7202,
+   "filename": "law-18286407.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18590751",
+ "name": "운항신고서",
+ "cat": "교통·자동차·물류",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「수상레저안전법 시행규칙」 [서식 21]",
+ "kw": [
+  "운항신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18590751&lsiSeq=291899",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335537",
+   "filename": "[별지 제21호서식] 운항신고서(수상레저안전법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335535",
+   "filename": "[별지 제21호서식] 운항신고서(수상레저안전법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18590751.xlsx",
+   "size": 7510,
+   "filename": "law-18590751.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18590753",
+ "name": "기상특보활동신고서",
+ "cat": "교통·자동차·물류",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「수상레저안전법 시행규칙」 [서식 22]",
+ "kw": [
+  "기상특보활동신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18590753&lsiSeq=291899",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335543",
+   "filename": "[별지 제22호서식] 기상특보활동신고서(수상레저안전법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335541",
+   "filename": "[별지 제22호서식] 기상특보활동신고서(수상레저안전법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18590753.xlsx",
+   "size": 8467,
+   "filename": "law-18590753.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18388155",
+ "name": "등록사항 변경신고서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「항공사업법 시행규칙」 [서식 13]",
+ "kw": [
+  "등록사항",
+  "변경신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388155&lsiSeq=282207",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319437",
+   "filename": "[별지 제13호서식] (소형항공운송사업¸ 항공기정비업¸ 항공기취급업¸ 항공기대여업¸ 초경량비행장치사용사업¸ 항공레저스포츠사업) 등록사항 변경신고서(항공사업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319435",
+   "filename": "[별지 제13호서식] (소형항공운송사업¸ 항공기정비업¸ 항공기취급업¸ 항공기대여업¸ 초경량비행장치사용사업¸ 항공레저스포츠사업) 등록사항 변경신고서(항공사업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18388155.xlsx",
+   "size": 9672,
+   "filename": "law-18388155.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18388177",
+ "name": "상속인의 지위승계 신고서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「항공사업법 시행규칙」 [서식 23]",
+ "kw": [
+  "상속인의",
+  "지위승계",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388177&lsiSeq=282207",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319507",
+   "filename": "[별지 제23호서식] 상속인의 지위승계 신고서(항공사업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319505",
+   "filename": "[별지 제23호서식] 상속인의 지위승계 신고서(항공사업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18388177.xlsx",
+   "size": 9537,
+   "filename": "law-18388177.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18590765",
+ "name": "수상레저사업 재개업 신고서",
+ "cat": "교통·자동차·물류",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「수상레저안전법 시행규칙」 [서식 28]",
+ "kw": [
+  "수상레저사업",
+  "재개업",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18590765&lsiSeq=291899",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335583",
+   "filename": "[별지 제28호서식] 수상레저사업 재개업 신고서(수상레저안전법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335581",
+   "filename": "[별지 제28호서식] 수상레저사업 재개업 신고서(수상레저안전법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18590765.xlsx",
+   "size": 8395,
+   "filename": "law-18590765.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18590755",
+ "name": "원거리 수상레저활동 신고서",
+ "cat": "교통·자동차·물류",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「수상레저안전법 시행규칙」 [서식 23]",
+ "kw": [
+  "원거리",
+  "수상레저활동",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18590755&lsiSeq=291899",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335549",
+   "filename": "[별지 제23호서식] 원거리 수상레저활동 신고서(수상레저안전법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335547",
+   "filename": "[별지 제23호서식] 원거리 수상레저활동 신고서(수상레저안전법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18590755.xlsx",
+   "size": 8353,
+   "filename": "law-18590755.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18388183",
+ "name": "항공기정비업 등 등록신청서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「항공사업법 시행규칙」 [서식 26]",
+ "kw": [
+  "항공기정비업",
+  "등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388183&lsiSeq=282207",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319525",
+   "filename": "[별지 제26호서식] (항공기정비업¸ 항공기취급업¸ 항공기대여업¸ 초경량비행장치사용사업¸ 항공레저스포츠사업) 등록신청서(항공사업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319523",
+   "filename": "[별지 제26호서식] (항공기정비업¸ 항공기취급업¸ 항공기대여업¸ 초경량비행장치사용사업¸ 항공레저스포츠사업) 등록신청서(항공사업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18388183.xlsx",
+   "size": 10150,
+   "filename": "law-18388183.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18388153",
+ "name": "예정일 전 운항 개시 신고서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「항공사업법 시행규칙」 [서식 12]",
+ "kw": [
+  "예정일",
+  "운항",
+  "개시",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388153&lsiSeq=282207",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319431",
+   "filename": "[별지 제12호서식] 예정일 전 운항 개시 신고서(항공사업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319429",
+   "filename": "[별지 제12호서식] 예정일 전 운항 개시 신고서(항공사업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18388153.xlsx",
+   "size": 8317,
+   "filename": "law-18388153.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18388193",
+ "name": "외국항공기 유상운송 허가신청서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「항공사업법 시행규칙」 [서식 31]",
+ "kw": [
+  "외국항공기",
+  "유상운송",
+  "허가신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388193&lsiSeq=282207",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319557",
+   "filename": "[별지 제31호서식] 외국항공기 유상운송 허가신청서(항공사업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319555",
+   "filename": "[별지 제31호서식] 외국항공기 유상운송 허가신청서(항공사업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18388193.xlsx",
+   "size": 9316,
+   "filename": "law-18388193.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18388191",
+ "name": "외국인 국제항공운송사업 허가신청서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「항공사업법 시행규칙」 [서식 30]",
+ "kw": [
+  "외국인",
+  "국제항공운송사업",
+  "허가신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388191&lsiSeq=282207",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319549",
+   "filename": "[별지 제30호서식] 외국인 국제항공운송사업 허가신청서(항공사업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319547",
+   "filename": "[별지 제30호서식] 외국인 국제항공운송사업 허가신청서(항공사업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18388191.xlsx",
+   "size": 10315,
+   "filename": "law-18388191.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18388195",
+ "name": "외국항공기 군수품 수송허가 신청서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「항공사업법 시행규칙」 [서식 32]",
+ "kw": [
+  "외국항공기",
+  "군수품",
+  "수송허가",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388195&lsiSeq=282207",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319563",
+   "filename": "[별지 제32호서식] 외국항공기 군수품 수송허가 신청서(항공사업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319561",
+   "filename": "[별지 제32호서식] 외국항공기 군수품 수송허가 신청서(항공사업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18388195.xlsx",
+   "size": 9028,
+   "filename": "law-18388195.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18388151",
+ "name": "운항 개시 예정일 연기승인 신청서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「항공사업법 시행규칙」 [서식 11]",
+ "kw": [
+  "운항",
+  "개시",
+  "예정일",
+  "연기승인",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388151&lsiSeq=282207",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319425",
+   "filename": "[별지 제11호서식] 운항 개시 예정일 연기승인 신청서(항공사업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319423",
+   "filename": "[별지 제11호서식] 운항 개시 예정일 연기승인 신청서(항공사업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18388151.xlsx",
+   "size": 8345,
+   "filename": "law-18388151.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18388159",
+ "name": "정기편 노선 임시증편 인가 신청서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「항공사업법 시행규칙」 [서식 15]",
+ "kw": [
+  "정기편",
+  "노선",
+  "임시증편",
+  "인가",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388159&lsiSeq=282207",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319451",
+   "filename": "[별지 제15호서식] 정기편 노선 임시증편 인가 신청서(항공사업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319449",
+   "filename": "[별지 제15호서식] 정기편 노선 임시증편 인가 신청서(항공사업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18388159.xlsx",
+   "size": 8724,
+   "filename": "law-18388159.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18286393",
+ "name": "선박운항계획서",
+ "cat": "교통·자동차·물류",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「해운법 시행규칙」 [서식 16]",
+ "kw": [
+  "선박운항계획서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18286393&lsiSeq=288193",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166919987",
+   "filename": "[별지 제16호서식] 선박운항계획서(해운법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166919985",
+   "filename": "[별지 제16호서식] 선박운항계획서(해운법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18286393.xlsx",
+   "size": 6497,
+   "filename": "law-18286393.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18590743",
+ "name": "동력수상레저기구 조종면허 증명 신청서",
+ "cat": "교통·자동차·물류",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「수상레저안전법 시행규칙」 [서식 17]",
+ "kw": [
+  "동력수상레저기구",
+  "조종면허",
+  "증명",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18590743&lsiSeq=291899",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335513",
+   "filename": "[별지 제17호서식] 동력수상레저기구 조종면허 증명 신청서(수상레저안전법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335511",
+   "filename": "[별지 제17호서식] 동력수상레저기구 조종면허 증명 신청서(수상레저안전법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18590743.xlsx",
+   "size": 7663,
+   "filename": "law-18590743.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18388185",
+ "name": "신고서, 변경신고서",
+ "cat": "교통·자동차·물류",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「항공사업법 시행규칙」 [서식 27]",
+ "kw": [
+  "신고서",
+  "변경신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18388185&lsiSeq=282207",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319531",
+   "filename": "[별지 제27호서식] (상업서류송달업¸ 항공운송총대리점업¸ 도심공항터미널업) 신고서¸ 변경신고서(항공사업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168319529",
+   "filename": "[별지 제27호서식] (상업서류송달업¸ 항공운송총대리점업¸ 도심공항터미널업) 신고서¸ 변경신고서(항공사업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18388185.xlsx",
+   "size": 10352,
+   "filename": "law-18388185.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18076247",
+ "name": "개별기업보고서",
+ "cat": "법원·채권",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국제조세조정에 관한 법률 시행규칙」 [서식 13]",
+ "kw": [
+  "개별기업보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18076247&lsiSeq=284973",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907355",
+   "filename": "[별지 제13호서식] 개별기업보고서(국제조세조정에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907353",
+   "filename": "[별지 제13호서식] 개별기업보고서(국제조세조정에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18076247.xlsx",
+   "size": 23775,
+   "filename": "law-18076247.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18076245",
+ "name": "통합기업보고서",
+ "cat": "법원·채권",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국제조세조정에 관한 법률 시행규칙」 [서식 12]",
+ "kw": [
+  "통합기업보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18076245&lsiSeq=284973",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907331",
+   "filename": "[별지 제12호서식] 통합기업보고서(국제조세조정에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907329",
+   "filename": "[별지 제12호서식] 통합기업보고서(국제조세조정에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18076245.xlsx",
+   "size": 21318,
+   "filename": "law-18076245.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18076155",
+ "name": "이전소득금액 통지서",
+ "cat": "법원·채권",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국제조세조정에 관한 법률 시행규칙」 [서식 7]",
+ "kw": [
+  "이전소득금액",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18076155&lsiSeq=284973",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907297",
+   "filename": "[별지 제7호서식] 이전소득금액 통지서(국제조세조정에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907295",
+   "filename": "[별지 제7호서식] 이전소득금액 통지서(국제조세조정에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18076155.xlsx",
+   "size": 8339,
+   "filename": "law-18076155.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18076321",
+ "name": "해외현지법인 명세서",
+ "cat": "법원·채권",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국제조세조정에 관한 법률 시행규칙」 [서식 47]",
+ "kw": [
+  "해외현지법인",
+  "명세서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18076321&lsiSeq=284973",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907707",
+   "filename": "[별지 제47호서식] 해외현지법인 명세서(국제조세조정에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907705",
+   "filename": "[별지 제47호서식] 해외현지법인 명세서(국제조세조정에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18076321.xlsx",
+   "size": 15002,
+   "filename": "law-18076321.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18076295",
+ "name": "정보제공 내용 통지서",
+ "cat": "법원·채권",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국제조세조정에 관한 법률 시행규칙」 [서식 35]",
+ "kw": [
+  "정보제공",
+  "내용",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18076295&lsiSeq=284973",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907599",
+   "filename": "[별지 제35호서식] 정보제공 내용 통지서(국제조세조정에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907597",
+   "filename": "[별지 제35호서식] 정보제공 내용 통지서(국제조세조정에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18076295.xlsx",
+   "size": 6708,
+   "filename": "law-18076295.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18076255",
+ "name": "국외특수관계인의 요약손익계산서",
+ "cat": "법원·채권",
+ "agency": "국세청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국제조세조정에 관한 법률 시행규칙」 [서식 17]",
+ "kw": [
+  "국외특수관계인의",
+  "요약손익계산서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18076255&lsiSeq=284973",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907415",
+   "filename": "[별지 제17호서식] 국외특수관계인의 요약손익계산서(국제조세조정에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162907413",
+   "filename": "[별지 제17호서식] 국외특수관계인의 요약손익계산서(국제조세조정에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18076255.xlsx",
+   "size": 9243,
+   "filename": "law-18076255.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18105551",
+ "name": "국외이주포기신고서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주민등록법 시행령」 [서식 17]",
+ "kw": [
+  "국외이주포기신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105551&lsiSeq=285733",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702345",
+   "filename": "[별지 제17호서식] 국외이주포기신고서(주민등록법 시행령).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702343",
+   "filename": "[별지 제17호서식] 국외이주포기신고서(주민등록법 시행령).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18105551.xlsx",
+   "size": 6992,
+   "filename": "law-18105551.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-17636459",
+ "name": "복합유통게임제공업 등록신청서",
+ "cat": "민원·증명",
+ "agency": "문화체육관광부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「게임산업진흥에 관한 법률 시행규칙」 [서식 7]",
+ "kw": [
+  "복합유통게임제공업",
+  "등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17636459&lsiSeq=279203",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156642111",
+   "filename": "[별지 제7호서식] 복합유통게임제공업 등록신청서(게임산업진흥에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156642109",
+   "filename": "[별지 제7호서식] 복합유통게임제공업 등록신청서(게임산업진흥에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17636459.xlsx",
+   "size": 9569,
+   "filename": "law-17636459.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18098433",
+ "name": "동물병원 개설신고 사항 변경신고서",
+ "cat": "민원·증명",
+ "agency": "농림축산식품부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「수의사법 시행규칙」 [서식 15]",
+ "kw": [
+  "동물병원",
+  "개설신고",
+  "사항",
+  "변경신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18098433&lsiSeq=285617",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163582053",
+   "filename": "[별지 제15호서식] 동물병원 개설신고 사항 변경신고서(수의사법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163582051",
+   "filename": "[별지 제15호서식] 동물병원 개설신고 사항 변경신고서(수의사법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18098433.xlsx",
+   "size": 9418,
+   "filename": "law-18098433.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18543453",
+ "name": "전자정보 삭제ㆍ폐기ㆍ반환 확인서",
+ "cat": "민원·증명",
+ "agency": "중대범죄수사청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「중대범죄수사청 사건사무규칙」 [서식 116]",
+ "kw": [
+  "전자정보",
+  "삭제",
+  "폐기",
+  "반환",
+  "확인서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543453&lsiSeq=291031",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343255",
+   "filename": "[별지 제116호서식] 전자정보 삭제ㆍ폐기ㆍ반환 확인서(중대범죄수사청 사건사무규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343253",
+   "filename": "[별지 제116호서식] 전자정보 삭제ㆍ폐기ㆍ반환 확인서(중대범죄수사청 사건사무규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18543453.xlsx",
+   "size": 6039,
+   "filename": "law-18543453.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18138385",
+ "name": "의료 해외진출 신고서, 변경신고서",
+ "cat": "민원·증명",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료 해외진출 및 외국인환자 유치 지원에 관한 법률 시행규칙」 [서식 1]",
+ "kw": [
+  "의료",
+  "해외진출",
+  "신고서",
+  "변경신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18138385&lsiSeq=286197",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164199469",
+   "filename": "[별지 제1호서식] 의료 해외진출 (신고서¸ 변경신고서)(의료 해외진출 및 외국인환자 유치 지원에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164199467",
+   "filename": "[별지 제1호서식] 의료 해외진출 (신고서¸ 변경신고서)(의료 해외진출 및 외국인환자 유치 지원에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18138385.xlsx",
+   "size": 11747,
+   "filename": "law-18138385.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18543299",
+ "name": "영상녹화 동의서",
+ "cat": "민원·증명",
+ "agency": "중대범죄수사청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「중대범죄수사청 사건사무규칙」 [서식 39]",
+ "kw": [
+  "영상녹화",
+  "동의서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543299&lsiSeq=291031",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342789",
+   "filename": "[별지 제39호서식] 영상녹화 동의서(중대범죄수사청 사건사무규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342787",
+   "filename": "[별지 제39호서식] 영상녹화 동의서(중대범죄수사청 사건사무규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18543299.xlsx",
+   "size": 6187,
+   "filename": "law-18543299.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18582971",
+ "name": "성매매피해자 동의서",
+ "cat": "민원·증명",
+ "agency": "성평등가족부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「성매매방지 및 피해자보호 등에 관한 법률 시행규칙」 [서식 5]",
+ "kw": [
+  "성매매피해자",
+  "동의서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18582971&lsiSeq=291693",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171237465",
+   "filename": "[별지 제5호서식] 성매매피해자 [(지원시설¸ 자활지원센터)입소¸ 이용] 동의서 (일반지원시설¸ 청소년지원시설¸ 외국인지원시설¸ 자립지원공동생활시설)(성매매방지 및 피해자보호 등에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171237463",
+   "filename": "[별지 제5호서식] 성매매피해자 [(지원시설¸ 자활지원센터)입소¸ 이용] 동의서 (일반지원시설¸ 청소년지원시설¸ 외국인지원시설¸ 자립지원공동생활시설)(성매매방지 및 피해자보호 등에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18582971.xlsx",
+   "size": 6928,
+   "filename": "law-18582971.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-16810167",
+ "name": "임시지급금 초과지급분 반환통지서",
+ "cat": "민원·증명",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령」 [서식 17]",
+ "kw": [
+  "임시지급금",
+  "초과지급분",
+  "반환통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16810167&lsiSeq=267301",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146348807",
+   "filename": "[별지 제17호서식] 임시지급금 초과지급분 반환통지서(4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146348805",
+   "filename": "[별지 제17호서식] 임시지급금 초과지급분 반환통지서(4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-16810167.xlsx",
+   "size": 7161,
+   "filename": "law-16810167.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18651675",
+ "name": "신고된사업외의사업경영상황등의보고서",
+ "cat": "민원·증명",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「외국인투자 촉진법 시행규칙」 [서식 20]",
+ "kw": [
+  "신고된사업외의사업경영상황등의보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18651675&lsiSeq=292413",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172094813",
+   "filename": "[별지 제20호서식] 신고된사업외의사업경영상황등의보고서(외국인투자 촉진법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172094811",
+   "filename": "[별지 제20호서식] 신고된사업외의사업경영상황등의보고서(외국인투자 촉진법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18651675.xlsx",
+   "size": 7592,
+   "filename": "law-18651675.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18098411",
+ "name": "수의사 실태 및 취업상황 등 신고서",
+ "cat": "민원·증명",
+ "agency": "농림축산식품부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「수의사법 시행규칙」 [서식 11의2]",
+ "kw": [
+  "수의사",
+  "실태",
+  "취업상황",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18098411&lsiSeq=285617",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163581977",
+   "filename": "[별지 제11호의2서식] 수의사 실태 및 취업상황 등 신고서(수의사법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163581975",
+   "filename": "[별지 제11호의2서식] 수의사 실태 및 취업상황 등 신고서(수의사법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18098411.xlsx",
+   "size": 11552,
+   "filename": "law-18098411.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18098443",
+ "name": "부대사업 신고서, 부대사업 변경신고서",
+ "cat": "민원·증명",
+ "agency": "농림축산식품부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「수의사법 시행규칙」 [서식 20]",
+ "kw": [
+  "부대사업",
+  "신고서",
+  "변경신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18098443&lsiSeq=285617",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163582083",
+   "filename": "[별지 제20호서식] 부대사업 신고서¸ 부대사업 변경신고서(수의사법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163582081",
+   "filename": "[별지 제20호서식] 부대사업 신고서¸ 부대사업 변경신고서(수의사법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18098443.xlsx",
+   "size": 9637,
+   "filename": "law-18098443.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-17636447",
+ "name": "우수게임상품 창업지원업체 선정통지서",
+ "cat": "민원·증명",
+ "agency": "문화체육관광부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「게임산업진흥에 관한 법률 시행규칙」 [서식 2]",
+ "kw": [
+  "우수게임상품",
+  "창업지원업체",
+  "선정통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17636447&lsiSeq=279203",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156642071",
+   "filename": "[별지 제2호서식] 우수게임상품[창업지원업체]선정통지서(게임산업진흥에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156642069",
+   "filename": "[별지 제2호서식] 우수게임상품[창업지원업체]선정통지서(게임산업진흥에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17636447.xlsx",
+   "size": 6547,
+   "filename": "law-17636447.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18543513",
+ "name": "통신사실 확인자료제공 요청 집행조서",
+ "cat": "민원·증명",
+ "agency": "중대범죄수사청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「중대범죄수사청 사건사무규칙」 [서식 146]",
+ "kw": [
+  "통신사실",
+  "확인자료제공",
+  "요청",
+  "집행조서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543513&lsiSeq=291031",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343455",
+   "filename": "[별지 제146호서식] 통신사실 확인자료제공 요청 집행조서(중대범죄수사청 사건사무규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343453",
+   "filename": "[별지 제146호서식] 통신사실 확인자료제공 요청 집행조서(중대범죄수사청 사건사무규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18543513.xlsx",
+   "size": 5927,
+   "filename": "law-18543513.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18651621",
+ "name": "주식등의 취득 또는 출연 방식에 의한 외국인투자내용 변경 신고서, 허가신청서",
+ "cat": "민원·증명",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「외국인투자 촉진법 시행규칙」 [서식 3]",
+ "kw": [
+  "주식등의",
+  "취득",
+  "또는",
+  "출연",
+  "방식에",
+  "의한",
+  "외국인투자내용",
+  "변경"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18651621&lsiSeq=292413",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172094627",
+   "filename": "[별지 제3호서식] 주식등의 취득 또는 출연 방식에 의한 외국인투자내용 변경 (신고서¸ 허가신청서)(외국인투자 촉진법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172094625",
+   "filename": "[별지 제3호서식] 주식등의 취득 또는 출연 방식에 의한 외국인투자내용 변경 (신고서¸ 허가신청서)(외국인투자 촉진법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18651621.xlsx",
+   "size": 13827,
+   "filename": "law-18651621.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18105565",
+ "name": "사실조사서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주민등록법 시행령」 [서식 19]",
+ "kw": [
+  "사실조사서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105565&lsiSeq=285733",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702389",
+   "filename": "[별지 제19호서식] 사실조사서(주민등록법 시행령).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702387",
+   "filename": "[별지 제19호서식] 사실조사서(주민등록법 시행령).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18105565.xlsx",
+   "size": 10798,
+   "filename": "law-18105565.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18543307",
+ "name": "실황조사서",
+ "cat": "민원·증명",
+ "agency": "중대범죄수사청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「중대범죄수사청 사건사무규칙」 [서식 43]",
+ "kw": [
+  "실황조사서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543307&lsiSeq=291031",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342813",
+   "filename": "[별지 제43호서식] 실황조사서(중대범죄수사청 사건사무규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342811",
+   "filename": "[별지 제43호서식] 실황조사서(중대범죄수사청 사건사무규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18543307.xlsx",
+   "size": 6047,
+   "filename": "law-18543307.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18284361",
+ "name": "현장조사서",
+ "cat": "민원·증명",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료급여법 시행규칙」 [서식 27]",
+ "kw": [
+  "현장조사서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18284361&lsiSeq=288079",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908531",
+   "filename": "[별지 제27호서식] 현장조사서(의료급여법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908529",
+   "filename": "[별지 제27호서식] 현장조사서(의료급여법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18284361.xlsx",
+   "size": 6613,
+   "filename": "law-18284361.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-16810145",
+ "name": "화물피해명세서",
+ "cat": "민원·증명",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령」 [서식 7]",
+ "kw": [
+  "화물피해명세서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16810145&lsiSeq=267301",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146348725",
+   "filename": "[별지 제7호서식] 화물피해명세서(4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146348723",
+   "filename": "[별지 제7호서식] 화물피해명세서(4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-16810145.xlsx",
+   "size": 14918,
+   "filename": "law-16810145.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18543243",
+ "name": "사건수리 통지서",
+ "cat": "민원·증명",
+ "agency": "중대범죄수사청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「중대범죄수사청 사건사무규칙」 [서식 11]",
+ "kw": [
+  "사건수리",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543243&lsiSeq=291031",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342613",
+   "filename": "[별지 제11호서식] 사건수리 통지서(중대범죄수사청 사건사무규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342611",
+   "filename": "[별지 제11호서식] 사건수리 통지서(중대범죄수사청 사건사무규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18543243.xlsx",
+   "size": 6732,
+   "filename": "law-18543243.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18105573",
+ "name": "직권조치 통지서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주민등록법 시행령」 [서식 23]",
+ "kw": [
+  "직권조치",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18105573&lsiSeq=285733",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702415",
+   "filename": "[별지 제23호서식] 직권조치 통지서(주민등록법 시행령).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163702413",
+   "filename": "[별지 제23호서식] 직권조치 통지서(주민등록법 시행령).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18105573.xlsx",
+   "size": 5953,
+   "filename": "law-18105573.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-16810171",
+ "name": "치유휴직 통지서",
+ "cat": "민원·증명",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령」 [서식 19]",
+ "kw": [
+  "치유휴직",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16810171&lsiSeq=267301",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146348819",
+   "filename": "[별지 제19호서식] 치유휴직 통지서(4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146348817",
+   "filename": "[별지 제19호서식] 치유휴직 통지서(4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-16810171.xlsx",
+   "size": 7449,
+   "filename": "law-16810171.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-15123409",
+ "name": "항고권포기서약서",
+ "cat": "민원·증명",
+ "agency": "법무부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「보호소년 등의 처우에 관한 법률 시행규칙」 [서식 4]",
+ "kw": [
+  "항고권포기서약서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=15123409&lsiSeq=246359",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=122494199",
+   "filename": "[별지 제4호서식] 항고권포기서약서(보호소년 등의 처우에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=122494197",
+   "filename": "[별지 제4호서식] 항고권포기서약서(보호소년 등의 처우에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-15123409.xlsx",
+   "size": 6328,
+   "filename": "law-15123409.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-15123463",
+ "name": "보호소년 인도통지서",
+ "cat": "민원·증명",
+ "agency": "법무부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「보호소년 등의 처우에 관한 법률 시행규칙」 [서식 29]",
+ "kw": [
+  "보호소년",
+  "인도통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=15123463&lsiSeq=246359",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=122494365",
+   "filename": "[별지 제29호서식] 보호소년 인도통지서(보호소년 등의 처우에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=122494363",
+   "filename": "[별지 제29호서식] 보호소년 인도통지서(보호소년 등의 처우에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-15123463.xlsx",
+   "size": 7308,
+   "filename": "law-15123463.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18543437",
+ "name": "압수물 보관 서약서",
+ "cat": "민원·증명",
+ "agency": "중대범죄수사청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「중대범죄수사청 사건사무규칙」 [서식 108]",
+ "kw": [
+  "압수물",
+  "보관",
+  "서약서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543437&lsiSeq=291031",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343205",
+   "filename": "[별지 제108호서식] 압수물 보관 서약서(중대범죄수사청 사건사무규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343203",
+   "filename": "[별지 제108호서식] 압수물 보관 서약서(중대범죄수사청 사건사무규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18543437.xlsx",
+   "size": 7363,
+   "filename": "law-18543437.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18651677",
+ "name": "자본재처분상황보고서",
+ "cat": "민원·증명",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「외국인투자 촉진법 시행규칙」 [서식 21]",
+ "kw": [
+  "자본재처분상황보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18651677&lsiSeq=292413",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172094819",
+   "filename": "[별지 제21호서식] 자본재처분상황보고서(외국인투자 촉진법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172094817",
+   "filename": "[별지 제21호서식] 자본재처분상황보고서(외국인투자 촉진법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18651677.xlsx",
+   "size": 7442,
+   "filename": "law-18651677.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18543251",
+ "name": "수사 진행상황 통지서",
+ "cat": "민원·증명",
+ "agency": "중대범죄수사청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「중대범죄수사청 사건사무규칙」 [서식 15]",
+ "kw": [
+  "수사",
+  "진행상황",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543251&lsiSeq=291031",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342637",
+   "filename": "[별지 제15호서식] 수사 진행상황 통지서(중대범죄수사청 사건사무규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342635",
+   "filename": "[별지 제15호서식] 수사 진행상황 통지서(중대범죄수사청 사건사무규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18543251.xlsx",
+   "size": 8383,
+   "filename": "law-18543251.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18503951",
+ "name": "선임 등 대리인 통지서",
+ "cat": "민원·증명",
+ "agency": "행정안전부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「주민등록법 시행규칙」 [서식 1의3]",
+ "kw": [
+  "선임",
+  "대리인",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18503951&lsiSeq=285757",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927447",
+   "filename": "[별지 제1호의3서식] 대리인(선임¸ 변경¸ 해임)통지서(주민등록법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169927445",
+   "filename": "[별지 제1호의3서식] 대리인(선임¸ 변경¸ 해임)통지서(주민등록법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18503951.xlsx",
+   "size": 7987,
+   "filename": "law-18503951.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18255537",
+ "name": "유해물질등 접촉 보고서",
+ "cat": "민원·증명",
+ "agency": "소방청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「119구조ㆍ구급에 관한 법률 시행규칙」 [서식 10]",
+ "kw": [
+  "유해물질등",
+  "접촉",
+  "보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18255537&lsiSeq=287767",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166445649",
+   "filename": "[별지 제10호서식] 유해물질등 접촉 보고서(119구조ㆍ구급에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166445647",
+   "filename": "[별지 제10호서식] 유해물질등 접촉 보고서(119구조ㆍ구급에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18255537.xlsx",
+   "size": 8569,
+   "filename": "law-18255537.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18543361",
+ "name": "면담 방식에 대한 의견서",
+ "cat": "민원·증명",
+ "agency": "중대범죄수사청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「중대범죄수사청 사건사무규칙」 [서식 70]",
+ "kw": [
+  "면담",
+  "방식에",
+  "대한",
+  "의견서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543361&lsiSeq=291031",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342975",
+   "filename": "[별지 제70호서식] 면담 방식에 대한 의견서(중대범죄수사청 사건사무규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170342973",
+   "filename": "[별지 제70호서식] 면담 방식에 대한 의견서(중대범죄수사청 사건사무규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18543361.xlsx",
+   "size": 6462,
+   "filename": "law-18543361.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18543577",
+ "name": "이의신청에 따른 사건송치 통지서",
+ "cat": "민원·증명",
+ "agency": "중대범죄수사청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「중대범죄수사청 사건사무규칙」 [서식 178]",
+ "kw": [
+  "이의신청에",
+  "따른",
+  "사건송치",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543577&lsiSeq=291031",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343655",
+   "filename": "[별지 제178호서식] 이의신청에 따른 사건송치 통지서(중대범죄수사청 사건사무규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343653",
+   "filename": "[별지 제178호서식] 이의신청에 따른 사건송치 통지서(중대범죄수사청 사건사무규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18543577.xlsx",
+   "size": 6006,
+   "filename": "law-18543577.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18543603",
+ "name": "보완수사 이행 결과 미통보 사유서",
+ "cat": "민원·증명",
+ "agency": "중대범죄수사청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「중대범죄수사청 사건사무규칙」 [서식 191]",
+ "kw": [
+  "보완수사",
+  "이행",
+  "결과",
+  "미통보",
+  "사유서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18543603&lsiSeq=291031",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343739",
+   "filename": "[별지 제191호서식] 보완수사 이행 결과 미통보 사유서(중대범죄수사청 사건사무규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170343737",
+   "filename": "[별지 제191호서식] 보완수사 이행 결과 미통보 사유서(중대범죄수사청 사건사무규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18543603.xlsx",
+   "size": 6640,
+   "filename": "law-18543603.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18296079",
+ "name": "완성검사 신청서",
+ "cat": "민원·증명",
+ "agency": "경찰청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 27]",
+ "kw": [
+  "완성검사",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296079&lsiSeq=282777",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127235",
+   "filename": "[별지 제27호서식] 완성검사 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127233",
+   "filename": "[별지 제27호서식] 완성검사 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18296079.xlsx",
+   "size": 14650,
+   "filename": "law-18296079.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18296025",
+ "name": "소지 허가 신청서",
+ "cat": "민원·증명",
+ "agency": "경찰청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 10의2]",
+ "kw": [
+  "소지",
+  "허가",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296025&lsiSeq=282777",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127051",
+   "filename": "[별지 제10호의2서식] (분사기¸ 전자충격기¸ 석궁) 소지 허가 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127049",
+   "filename": "[별지 제10호의2서식] (분사기¸ 전자충격기¸ 석궁) 소지 허가 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18296025.xlsx",
+   "size": 8852,
+   "filename": "law-18296025.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18295993",
+ "name": "제조업 허가신청서",
+ "cat": "민원·증명",
+ "agency": "경찰청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 1]",
+ "kw": [
+  "제조업",
+  "허가신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18295993&lsiSeq=282777",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126935",
+   "filename": "[별지 제1호서식] (총포¸ 화약류¸ 전자충격기¸ 도검¸ 분사기¸ 석궁)제조업 허가신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126933",
+   "filename": "[별지 제1호서식] (총포¸ 화약류¸ 전자충격기¸ 도검¸ 분사기¸ 석궁)제조업 허가신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18295993.xlsx",
+   "size": 9946,
+   "filename": "law-18295993.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18296063",
+ "name": "화약류운반신고증명서",
+ "cat": "민원·증명",
+ "agency": "경찰청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 21]",
+ "kw": [
+  "화약류운반신고증명서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296063&lsiSeq=282777",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127181",
+   "filename": "[별지 제21호서식] 화약류운반신고증명서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127179",
+   "filename": "[별지 제21호서식] 화약류운반신고증명서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18296063.xlsx",
+   "size": 6973,
+   "filename": "law-18296063.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18296031",
+ "name": "신청대행자 지정신청서",
+ "cat": "민원·증명",
+ "agency": "경찰청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 11]",
+ "kw": [
+  "신청대행자",
+  "지정신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296031&lsiSeq=282777",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127073",
+   "filename": "[별지 제11호서식] [총포¸ 도검¸ 석궁(일시 수출입¸ 일시 소지허가)]신청대행자 지정신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127071",
+   "filename": "[별지 제11호서식] [총포¸ 도검¸ 석궁(일시 수출입¸ 일시 소지허가)]신청대행자 지정신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18296031.xlsx",
+   "size": 7955,
+   "filename": "law-18296031.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18296089",
+ "name": "총포 등 반환 신청서",
+ "cat": "민원·증명",
+ "agency": "경찰청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 29]",
+ "kw": [
+  "총포",
+  "반환",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296089&lsiSeq=282777",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127275",
+   "filename": "[별지 제29호서식] (총포¸ 화약류¸ 전자충격기¸ 도검¸ 분사기¸ 석궁)반환 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127273",
+   "filename": "[별지 제29호서식] (총포¸ 화약류¸ 전자충격기¸ 도검¸ 분사기¸ 석궁)반환 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18296089.xlsx",
+   "size": 8211,
+   "filename": "law-18296089.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18296023",
+ "name": "도검 소지 허가 신청서",
+ "cat": "민원·증명",
+ "agency": "경찰청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 10]",
+ "kw": [
+  "도검",
+  "소지",
+  "허가",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296023&lsiSeq=282777",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127043",
+   "filename": "[별지 제10호서식] 도검 소지 허가 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127041",
+   "filename": "[별지 제10호서식] 도검 소지 허가 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18296023.xlsx",
+   "size": 9822,
+   "filename": "law-18296023.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18296017",
+ "name": "모의총포 등 제조신고서",
+ "cat": "민원·증명",
+ "agency": "경찰청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 8의2]",
+ "kw": [
+  "모의총포",
+  "제조신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296017&lsiSeq=282777",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127021",
+   "filename": "[별지 제8호의2서식] 모의총포 등 제조신고서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127019",
+   "filename": "[별지 제8호의2서식] 모의총포 등 제조신고서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18296017.xlsx",
+   "size": 8860,
+   "filename": "law-18296017.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18296021",
+ "name": "총포 소지 허가 신청서",
+ "cat": "민원·증명",
+ "agency": "경찰청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 9]",
+ "kw": [
+  "총포",
+  "소지",
+  "허가",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296021&lsiSeq=282777",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127035",
+   "filename": "[별지 제9호서식] 총포 소지 허가 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127033",
+   "filename": "[별지 제9호서식] 총포 소지 허가 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18296021.xlsx",
+   "size": 13507,
+   "filename": "law-18296021.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18296013",
+ "name": "공기총 사용자 지정신청서",
+ "cat": "민원·증명",
+ "agency": "경찰청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 7]",
+ "kw": [
+  "공기총",
+  "사용자",
+  "지정신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296013&lsiSeq=282777",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127009",
+   "filename": "[별지 제7호서식] 공기총 사용자 지정신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127007",
+   "filename": "[별지 제7호서식] 공기총 사용자 지정신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18296013.xlsx",
+   "size": 7853,
+   "filename": "law-18296013.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18296043",
+ "name": "소지허가갱신 연기 신청서",
+ "cat": "민원·증명",
+ "agency": "경찰청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 13의2]",
+ "kw": [
+  "소지허가갱신",
+  "연기",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296043&lsiSeq=282777",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127111",
+   "filename": "[별지 제13호의2서식] (총포¸ 분사기¸ 석궁¸ 도검¸ 전자충격기) 소지허가갱신 연기 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127109",
+   "filename": "[별지 제13호의2서식] (총포¸ 분사기¸ 석궁¸ 도검¸ 전자충격기) 소지허가갱신 연기 신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18296043.xlsx",
+   "size": 9930,
+   "filename": "law-18296043.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18296001",
+ "name": "제조시설등의 변경허가신청서",
+ "cat": "민원·증명",
+ "agency": "경찰청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 3]",
+ "kw": [
+  "제조시설등의",
+  "변경허가신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296001&lsiSeq=282777",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126965",
+   "filename": "[별지 제3호서식] 제조시설등의 변경허가신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126963",
+   "filename": "[별지 제3호서식] 제조시설등의 변경허가신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18296001.xlsx",
+   "size": 16093,
+   "filename": "law-18296001.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18296045",
+ "name": "화약류 사용 소지 허가신청서",
+ "cat": "민원·증명",
+ "agency": "경찰청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙」 [서식 14]",
+ "kw": [
+  "화약류",
+  "사용",
+  "소지",
+  "허가신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18296045&lsiSeq=282777",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127119",
+   "filename": "[별지 제14호서식] 화약류 사용(소지) 허가신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167127117",
+   "filename": "[별지 제14호서식] 화약류 사용(소지) 허가신청서(총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18296045.xlsx",
+   "size": 9147,
+   "filename": "law-18296045.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18001659",
+ "name": "공정대표의무 위반 시정 재심신청서",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「노동조합 및 노동관계조정법 시행규칙」 [서식 7의10]",
+ "kw": [
+  "공정대표의무",
+  "위반",
+  "시정",
+  "재심신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18001659&lsiSeq=284021",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123061",
+   "filename": "[별지 제7호의10서식] 공정대표의무 위반 시정 재심신청서(노동조합 및 노동관계조정법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123059",
+   "filename": "[별지 제7호의10서식] 공정대표의무 위반 시정 재심신청서(노동조합 및 노동관계조정법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18001659.xlsx",
+   "size": 9616,
+   "filename": "law-18001659.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18001651",
+ "name": "공동교섭대표단 구성 결정에 대한 이의신청서",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「노동조합 및 노동관계조정법 시행규칙」 [서식 7의6]",
+ "kw": [
+  "공동교섭대표단",
+  "구성",
+  "결정에",
+  "대한",
+  "이의신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18001651&lsiSeq=284021",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123029",
+   "filename": "[별지 제7호의6서식] 공동교섭대표단 구성 결정에 대한 이의신청서(노동조합 및 노동관계조정법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123027",
+   "filename": "[별지 제7호의6서식] 공동교섭대표단 구성 결정에 대한 이의신청서(노동조합 및 노동관계조정법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18001651.xlsx",
+   "size": 9761,
+   "filename": "law-18001651.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18001655",
+ "name": "교섭단위 분리, 통합 결정 재심신청서",
+ "cat": "인사·노무",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「노동조합 및 노동관계조정법 시행규칙」 [서식 7의8]",
+ "kw": [
+  "교섭단위",
+  "분리",
+  "통합",
+  "결정",
+  "재심신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18001655&lsiSeq=284021",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123045",
+   "filename": "[별지 제7호의8서식] 교섭단위 (분리¸ 통합) 결정 재심신청서(노동조합 및 노동관계조정법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162123043",
+   "filename": "[별지 제7호의8서식] 교섭단위 (분리¸ 통합) 결정 재심신청서(노동조합 및 노동관계조정법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18001655.xlsx",
+   "size": 10192,
+   "filename": "law-18001655.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-16762771",
+ "name": "양식업 변경허가 신청서",
+ "cat": "농림·수산·식품",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「양식산업발전법 시행규칙」 [서식 40]",
+ "kw": [
+  "양식업",
+  "변경허가",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16762771&lsiSeq=266631",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767653",
+   "filename": "[별지 제40호서식] 양식업 변경허가 신청서(양식산업발전법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767651",
+   "filename": "[별지 제40호서식] 양식업 변경허가 신청서(양식산업발전법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-16762771.xlsx",
+   "size": 7767,
+   "filename": "law-16762771.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-16787525",
+ "name": "사료수입신고상황보고서",
+ "cat": "농림·수산·식품",
+ "agency": "농림축산식품부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「사료관리법 시행규칙」 [서식 19]",
+ "kw": [
+  "사료수입신고상황보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16787525&lsiSeq=266991",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146046917",
+   "filename": "[별지 제19호서식] 사료수입신고상황보고서(사료관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=146046915",
+   "filename": "[별지 제19호서식] 사료수입신고상황보고서(사료관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-16787525.xlsx",
+   "size": 8810,
+   "filename": "law-16787525.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-16762745",
+ "name": "양식업권 분할 변경 인가 신청에 대한 조사서",
+ "cat": "농림·수산·식품",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「양식산업발전법 시행규칙」 [서식 27]",
+ "kw": [
+  "양식업권",
+  "분할",
+  "변경",
+  "인가",
+  "신청에",
+  "대한",
+  "조사서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16762745&lsiSeq=266631",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767563",
+   "filename": "[별지 제27호서식] 양식업권 분할(변경)인가 신청에 대한 조사서(양식산업발전법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767561",
+   "filename": "[별지 제27호서식] 양식업권 분할(변경)인가 신청에 대한 조사서(양식산업발전법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-16762745.xlsx",
+   "size": 7749,
+   "filename": "law-16762745.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18698363",
+ "name": "정밀검사 의뢰서",
+ "cat": "농림·수산·식품",
+ "agency": "농림축산식품부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「식물방역법 시행규칙」 [서식 10의4]",
+ "kw": [
+  "정밀검사",
+  "의뢰서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18698363&lsiSeq=292723",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503811",
+   "filename": "[별지 제10호의4서식] 정밀검사 의뢰서(식물방역법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503809",
+   "filename": "[별지 제10호의4서식] 정밀검사 의뢰서(식물방역법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18698363.xlsx",
+   "size": 6890,
+   "filename": "law-18698363.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-16762695",
+ "name": "양식장이용개발계획서",
+ "cat": "농림·수산·식품",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「양식산업발전법 시행규칙」 [서식 2]",
+ "kw": [
+  "양식장이용개발계획서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16762695&lsiSeq=266631",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767403",
+   "filename": "[별지 제2호서식] 양식장이용개발계획서(양식산업발전법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767401",
+   "filename": "[별지 제2호서식] 양식장이용개발계획서(양식산업발전법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-16762695.xlsx",
+   "size": 7894,
+   "filename": "law-16762695.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18698439",
+ "name": "방제비용 부담 통지서",
+ "cat": "농림·수산·식품",
+ "agency": "농림축산식품부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「식물방역법 시행규칙」 [서식 29]",
+ "kw": [
+  "방제비용",
+  "부담",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18698439&lsiSeq=292723",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172504055",
+   "filename": "[별지 제29호서식] 방제비용 부담 통지서(식물방역법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172504053",
+   "filename": "[별지 제29호서식] 방제비용 부담 통지서(식물방역법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18698439.xlsx",
+   "size": 6502,
+   "filename": "law-18698439.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18698415",
+ "name": "병해충 진단 결과보고서",
+ "cat": "농림·수산·식품",
+ "agency": "농림축산식품부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「식물방역법 시행규칙」 [서식 27의8]",
+ "kw": [
+  "병해충",
+  "진단",
+  "결과보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18698415&lsiSeq=292723",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503981",
+   "filename": "[별지 제27호의8서식] 병해충 진단 결과보고서(식물방역법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172503979",
+   "filename": "[별지 제27호의8서식] 병해충 진단 결과보고서(식물방역법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18698415.xlsx",
+   "size": 7436,
+   "filename": "law-18698415.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-16762713",
+ "name": "양식장 관리 실태조사서",
+ "cat": "농림·수산·식품",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「양식산업발전법 시행규칙」 [서식 11]",
+ "kw": [
+  "양식장",
+  "관리",
+  "실태조사서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16762713&lsiSeq=266631",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767463",
+   "filename": "[별지 제11호서식] 양식장 관리 실태조사서(양식산업발전법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767461",
+   "filename": "[별지 제11호서식] 양식장 관리 실태조사서(양식산업발전법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-16762713.xlsx",
+   "size": 9266,
+   "filename": "law-16762713.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18698445",
+ "name": "방제용 약제 양여 讓與 통지서",
+ "cat": "농림·수산·식품",
+ "agency": "농림축산식품부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「식물방역법 시행규칙」 [서식 32]",
+ "kw": [
+  "방제용",
+  "약제",
+  "양여",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18698445&lsiSeq=292723",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172504073",
+   "filename": "[별지 제32호서식] 방제용 약제 양여(讓與)통지서(식물방역법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172504071",
+   "filename": "[별지 제32호서식] 방제용 약제 양여(讓與)통지서(식물방역법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18698445.xlsx",
+   "size": 6551,
+   "filename": "law-18698445.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-16762739",
+ "name": "양식업권 지분 이전인가 신청에 대한 조사서",
+ "cat": "농림·수산·식품",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「양식산업발전법 시행규칙」 [서식 24]",
+ "kw": [
+  "양식업권",
+  "지분",
+  "이전인가",
+  "신청에",
+  "대한",
+  "조사서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16762739&lsiSeq=266631",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767543",
+   "filename": "[별지 제24호서식] 양식업권(지분) 이전인가 신청에 대한 조사서(양식산업발전법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767541",
+   "filename": "[별지 제24호서식] 양식업권(지분) 이전인가 신청에 대한 조사서(양식산업발전법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-16762739.xlsx",
+   "size": 8015,
+   "filename": "law-16762739.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-16762721",
+ "name": "양식업 면허 유효기간의 연장승인 협의 요청서",
+ "cat": "농림·수산·식품",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「양식산업발전법 시행규칙」 [서식 15]",
+ "kw": [
+  "양식업",
+  "면허",
+  "유효기간의",
+  "연장승인",
+  "협의",
+  "요청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=16762721&lsiSeq=266631",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767487",
+   "filename": "[별지 제15호서식] 양식업 면허 유효기간의 연장승인(협의)요청서(양식산업발전법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145767485",
+   "filename": "[별지 제15호서식] 양식업 면허 유효기간의 연장승인(협의)요청서(양식산업발전법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-16762721.xlsx",
+   "size": 7838,
+   "filename": "law-16762721.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18082069",
+ "name": "담배제조업의 상속신고서",
+ "cat": "세무·사업자",
+ "agency": "기획재정부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「담배사업법 시행규칙」 [서식 6]",
+ "kw": [
+  "담배제조업의",
+  "상속신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18082069&lsiSeq=285315",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163046069",
+   "filename": "[별지 제6호서식] 담배제조업의 상속신고서(담배사업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163046067",
+   "filename": "[별지 제6호서식] 담배제조업의 상속신고서(담배사업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18082069.xlsx",
+   "size": 8071,
+   "filename": "law-18082069.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18082067",
+ "name": "담배제조업의 합병신고서",
+ "cat": "세무·사업자",
+ "agency": "기획재정부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「담배사업법 시행규칙」 [서식 5]",
+ "kw": [
+  "담배제조업의",
+  "합병신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18082067&lsiSeq=285315",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163046063",
+   "filename": "[별지 제5호서식] 담배제조업의 합병신고서(담배사업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163046061",
+   "filename": "[별지 제5호서식] 담배제조업의 합병신고서(담배사업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18082067.xlsx",
+   "size": 9072,
+   "filename": "law-18082067.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18082065",
+ "name": "담배제조업의 양도ㆍ양수신고서",
+ "cat": "세무·사업자",
+ "agency": "기획재정부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「담배사업법 시행규칙」 [서식 4]",
+ "kw": [
+  "담배제조업의",
+  "양도",
+  "양수신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18082065&lsiSeq=285315",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163046057",
+   "filename": "[별지 제4호서식] 담배제조업의 양도ㆍ양수신고서(담배사업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163046055",
+   "filename": "[별지 제4호서식] 담배제조업의 양도ㆍ양수신고서(담배사업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18082065.xlsx",
+   "size": 8540,
+   "filename": "law-18082065.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-15746919",
+ "name": "낚시어선업 변경신고서",
+ "cat": "건설·설비·안전",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「낚시 관리 및 육성법 시행규칙」 [서식 12]",
+ "kw": [
+  "낚시어선업",
+  "변경신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=15746919&lsiSeq=253369",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131996123",
+   "filename": "[별지 제12호서식] 낚시어선업 변경신고서(낚시 관리 및 육성법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131996121",
+   "filename": "[별지 제12호서식] 낚시어선업 변경신고서(낚시 관리 및 육성법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-15746919.xlsx",
+   "size": 9342,
+   "filename": "law-15746919.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18591925",
+ "name": "건설기계정비업 등록신청서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설기계관리법 시행규칙」 [서식 31]",
+ "kw": [
+  "건설기계정비업",
+  "등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591925&lsiSeq=291857",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342965",
+   "filename": "[별지 제31호서식] 건설기계정비업 등록신청서(건설기계관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342963",
+   "filename": "[별지 제31호서식] 건설기계정비업 등록신청서(건설기계관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18591925.xlsx",
+   "size": 9763,
+   "filename": "law-18591925.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18591857",
+ "name": "건설기계등록말소 확인신청서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설기계관리법 시행규칙」 [서식 13]",
+ "kw": [
+  "건설기계등록말소",
+  "확인신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591857&lsiSeq=291857",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342739",
+   "filename": "[별지 제13호서식] 건설기계등록말소 확인신청서(건설기계관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342737",
+   "filename": "[별지 제13호서식] 건설기계등록말소 확인신청서(건설기계관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18591857.xlsx",
+   "size": 6637,
+   "filename": "law-18591857.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18591855",
+ "name": "건설기계 등록말소사유 변경신고서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설기계관리법 시행규칙」 [서식 12의2]",
+ "kw": [
+  "건설기계",
+  "등록말소사유",
+  "변경신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591855&lsiSeq=291857",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342733",
+   "filename": "[별지 제12호의2서식] 건설기계 등록말소사유 변경신고서(건설기계관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342731",
+   "filename": "[별지 제12호의2서식] 건설기계 등록말소사유 변경신고서(건설기계관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18591855.xlsx",
+   "size": 8180,
+   "filename": "law-18591855.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18591933",
+ "name": "건설기계사업자등록증 재교부신청서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설기계관리법 시행규칙」 [서식 32의4]",
+ "kw": [
+  "건설기계사업자등록증",
+  "재교부신청서",
+  "사업자"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591933&lsiSeq=291857",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342989",
+   "filename": "[별지 제32호의4서식] 건설기계사업자등록증 재교부신청서(건설기계관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342987",
+   "filename": "[별지 제32호의4서식] 건설기계사업자등록증 재교부신청서(건설기계관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18591933.xlsx",
+   "size": 6986,
+   "filename": "law-18591933.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18257173",
+ "name": "화재위험평가대행자등록증 재발급 신청서",
+ "cat": "건설·설비·안전",
+ "agency": "소방청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「다중이용업소의 안전관리에 관한 특별법 시행규칙」 [서식 16]",
+ "kw": [
+  "화재위험평가대행자등록증",
+  "재발급",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18257173&lsiSeq=287773",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166454337",
+   "filename": "[별지 제16호서식] 화재위험평가대행자등록증 재발급 신청서(다중이용업소의 안전관리에 관한 특별법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166454335",
+   "filename": "[별지 제16호서식] 화재위험평가대행자등록증 재발급 신청서(다중이용업소의 안전관리에 관한 특별법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18257173.xlsx",
+   "size": 7562,
+   "filename": "law-18257173.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18279201",
+ "name": "안전확인대상생활화학제품 변경승인 신청서",
+ "cat": "건설·설비·안전",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 5의2]",
+ "kw": [
+  "안전확인대상생활화학제품",
+  "변경승인",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279201&lsiSeq=287893",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786829",
+   "filename": "[별지 제5호의2서식] 안전확인대상생활화학제품 변경승인 신청서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786827",
+   "filename": "[별지 제5호의2서식] 안전확인대상생활화학제품 변경승인 신청서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18279201.xlsx",
+   "size": 8323,
+   "filename": "law-18279201.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18591991",
+ "name": "건설기계조종사면허 정기 수시 적성검사 연기신청서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설기계관리법 시행규칙」 [서식 43의2]",
+ "kw": [
+  "건설기계조종사면허",
+  "정기",
+  "수시",
+  "적성검사",
+  "연기신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591991&lsiSeq=291857",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171343173",
+   "filename": "[별지 제43호의2서식] 건설기계조종사면허 정기(수시)적성검사 연기신청서(건설기계관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171343171",
+   "filename": "[별지 제43호의2서식] 건설기계조종사면허 정기(수시)적성검사 연기신청서(건설기계관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18591991.xlsx",
+   "size": 8512,
+   "filename": "law-18591991.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-15746899",
+ "name": "낚시터업 변경 허가, 등록 신청서",
+ "cat": "건설·설비·안전",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「낚시 관리 및 육성법 시행규칙」 [서식 2]",
+ "kw": [
+  "낚시터업",
+  "변경",
+  "허가",
+  "등록",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=15746899&lsiSeq=253369",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131996059",
+   "filename": "[별지 제2호서식] 낚시터업 변경(허가¸  등록)신청서(낚시 관리 및 육성법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131996057",
+   "filename": "[별지 제2호서식] 낚시터업 변경(허가¸  등록)신청서(낚시 관리 및 육성법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-15746899.xlsx",
+   "size": 9804,
+   "filename": "law-15746899.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18591969",
+ "name": "건설기계조종사면허증 발급, 재발급 신청서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설기계관리법 시행규칙」 [서식 36]",
+ "kw": [
+  "건설기계조종사면허증",
+  "발급",
+  "재발급",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591969&lsiSeq=291857",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171343101",
+   "filename": "[별지 제36호서식] 건설기계조종사면허증(발급¸ 재발급)신청서(건설기계관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171343099",
+   "filename": "[별지 제36호서식] 건설기계조종사면허증(발급¸ 재발급)신청서(건설기계관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18591969.xlsx",
+   "size": 8944,
+   "filename": "law-18591969.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18279197",
+ "name": "안전기준 적합확인 유효기간 연장 통지서",
+ "cat": "건설·설비·안전",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 4의3]",
+ "kw": [
+  "안전기준",
+  "적합확인",
+  "유효기간",
+  "연장",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279197&lsiSeq=287893",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786815",
+   "filename": "[별지 제4호의3서식] 안전기준 적합확인 유효기간 연장 통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786813",
+   "filename": "[별지 제4호의3서식] 안전기준 적합확인 유효기간 연장 통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18279197.xlsx",
+   "size": 7297,
+   "filename": "law-18279197.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18591995",
+ "name": "수시적성검사 통지서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설기계관리법 시행규칙」 [서식 43의4]",
+ "kw": [
+  "수시적성검사",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591995&lsiSeq=291857",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171343185",
+   "filename": "[별지 제43호의4서식] 수시적성검사 통지서(건설기계관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171343183",
+   "filename": "[별지 제43호의4서식] 수시적성검사 통지서(건설기계관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18591995.xlsx",
+   "size": 6605,
+   "filename": "law-18591995.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-5868834",
+ "name": "신변안전조치 요청서",
+ "cat": "건설·설비·안전",
+ "agency": "성평등가족부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「가정폭력범죄의 처벌 등에 관한 특례법 시행령」 [서식 2]",
+ "kw": [
+  "신변안전조치",
+  "요청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=5868834&lsiSeq=172201",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=20447046",
+   "filename": "[별지 제2호서식] 신변안전조치 요청서(가정폭력범죄의 처벌 등에 관한 특례법 시행령).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-5868834.xlsx",
+   "size": 7566,
+   "filename": "law-5868834.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18279227",
+ "name": "물질동등성 인정통지서",
+ "cat": "건설·설비·안전",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 17]",
+ "kw": [
+  "물질동등성",
+  "인정통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279227&lsiSeq=287893",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786913",
+   "filename": "[별지 제17호서식] 물질동등성 인정통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786911",
+   "filename": "[별지 제17호서식] 물질동등성 인정통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18279227.xlsx",
+   "size": 6669,
+   "filename": "law-18279227.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18279219",
+ "name": "살생물물질 승인통지서",
+ "cat": "건설·설비·안전",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 13]",
+ "kw": [
+  "살생물물질",
+  "승인통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279219&lsiSeq=287893",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786887",
+   "filename": "[별지 제13호서식] 살생물물질 승인통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786885",
+   "filename": "[별지 제13호서식] 살생물물질 승인통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18279219.xlsx",
+   "size": 7134,
+   "filename": "law-18279219.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18279243",
+ "name": "살생물제품 승인통지서",
+ "cat": "건설·설비·안전",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 24]",
+ "kw": [
+  "살생물제품",
+  "승인통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279243&lsiSeq=287893",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786963",
+   "filename": "[별지 제24호서식] 살생물제품 승인통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786961",
+   "filename": "[별지 제24호서식] 살생물제품 승인통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18279243.xlsx",
+   "size": 7653,
+   "filename": "law-18279243.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18279251",
+ "name": "제품유사성 인정통지서",
+ "cat": "건설·설비·안전",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 28]",
+ "kw": [
+  "제품유사성",
+  "인정통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279251&lsiSeq=287893",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786993",
+   "filename": "[별지 제28호서식] 제품유사성 인정통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786991",
+   "filename": "[별지 제28호서식] 제품유사성 인정통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18279251.xlsx",
+   "size": 6691,
+   "filename": "law-18279251.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18279215",
+ "name": "의견 제출기간 연장통지서",
+ "cat": "건설·설비·안전",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 11]",
+ "kw": [
+  "의견",
+  "제출기간",
+  "연장통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279215&lsiSeq=287893",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786875",
+   "filename": "[별지 제11호서식] 의견 제출기간 연장통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786873",
+   "filename": "[별지 제11호서식] 의견 제출기간 연장통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18279215.xlsx",
+   "size": 6888,
+   "filename": "law-18279215.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18279239",
+ "name": "제품승인 평가 시작통지서",
+ "cat": "건설·설비·안전",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 22]",
+ "kw": [
+  "제품승인",
+  "평가",
+  "시작통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279239&lsiSeq=287893",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786951",
+   "filename": "[별지 제22호서식] 제품승인 평가 시작통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786949",
+   "filename": "[별지 제22호서식] 제품승인 평가 시작통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18279239.xlsx",
+   "size": 6510,
+   "filename": "law-18279239.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18279241",
+ "name": "제품승인 결정기간 연장통지서",
+ "cat": "건설·설비·안전",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙」 [서식 23]",
+ "kw": [
+  "제품승인",
+  "결정기간",
+  "연장통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279241&lsiSeq=287893",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786957",
+   "filename": "[별지 제23호서식] 제품승인 결정기간 연장통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166786955",
+   "filename": "[별지 제23호서식] 제품승인 결정기간 연장통지서(생활화학제품 및 살생물제의 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18279241.xlsx",
+   "size": 6490,
+   "filename": "law-18279241.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18257867",
+ "name": "화재예방안전진단 결과 보고서",
+ "cat": "건설·설비·안전",
+ "agency": "소방청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「화재의 예방 및 안전관리에 관한 법률 시행규칙」 [서식 34]",
+ "kw": [
+  "화재예방안전진단",
+  "결과",
+  "보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18257867&lsiSeq=287849",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457841",
+   "filename": "[별지 제34호서식] 화재예방안전진단 결과 보고서(화재의 예방 및 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457839",
+   "filename": "[별지 제34호서식] 화재예방안전진단 결과 보고서(화재의 예방 및 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18257867.xlsx",
+   "size": 9162,
+   "filename": "law-18257867.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18646069",
+ "name": "광업 대리인 신고서",
+ "cat": "건설·설비·안전",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「석유광산안전규칙」 [서식 14]",
+ "kw": [
+  "광업",
+  "대리인",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646069&lsiSeq=292401",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023805",
+   "filename": "[별지 제14호서식] 광업 대리인 (선임¸ 변경¸ 대리권소멸) 신고서(석유광산안전규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023803",
+   "filename": "[별지 제14호서식] 광업 대리인 (선임¸ 변경¸ 대리권소멸) 신고서(석유광산안전규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646069.xlsx",
+   "size": 10945,
+   "filename": "law-18646069.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-15730109",
+ "name": "검사대행자 지정신청서",
+ "cat": "건설·설비·안전",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「수상레저기구의 등록 및 검사에 관한 법률 시행규칙」 [서식 18]",
+ "kw": [
+  "검사대행자",
+  "지정신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=15730109&lsiSeq=252615",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450145",
+   "filename": "[별지 제18호서식] 검사대행자 지정신청서(수상레저기구의 등록 및 검사에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450143",
+   "filename": "[별지 제18호서식] 검사대행자 지정신청서(수상레저기구의 등록 및 검사에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-15730109.xlsx",
+   "size": 8835,
+   "filename": "law-15730109.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-17701339",
+ "name": "광업시설 재활용신청서",
+ "cat": "건설·설비·안전",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광산안전법 시행규칙」 [서식 5]",
+ "kw": [
+  "광업시설",
+  "재활용신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17701339&lsiSeq=278695",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=157244155",
+   "filename": "[별지 제5호서식] 광업시설 재활용신청서(광산안전법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=157244153",
+   "filename": "[별지 제5호서식] 광업시설 재활용신청서(광산안전법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17701339.xlsx",
+   "size": 10083,
+   "filename": "law-17701339.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-15730075",
+ "name": "동력수상레저기구 등록신청서",
+ "cat": "건설·설비·안전",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「수상레저기구의 등록 및 검사에 관한 법률 시행규칙」 [서식 1]",
+ "kw": [
+  "동력수상레저기구",
+  "등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=15730075&lsiSeq=252615",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450009",
+   "filename": "[별지 제1호서식] 동력수상레저기구 등록신청서(수상레저기구의 등록 및 검사에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450007",
+   "filename": "[별지 제1호서식] 동력수상레저기구 등록신청서(수상레저기구의 등록 및 검사에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-15730075.xlsx",
+   "size": 9726,
+   "filename": "law-15730075.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18646063",
+ "name": "안전관리직원 대리자선임 신고서",
+ "cat": "건설·설비·안전",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「석유광산안전규칙」 [서식 11]",
+ "kw": [
+  "안전관리직원",
+  "대리자선임",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646063&lsiSeq=292401",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023785",
+   "filename": "[별지 제11호서식] 안전관리직원 대리자선임 신고서(석유광산안전규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023783",
+   "filename": "[별지 제11호서식] 안전관리직원 대리자선임 신고서(석유광산안전규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646063.xlsx",
+   "size": 9307,
+   "filename": "law-18646063.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18257863",
+ "name": "특정소방대상물 관계인 소방안전교육 계획서",
+ "cat": "건설·설비·안전",
+ "agency": "소방청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「화재의 예방 및 안전관리에 관한 법률 시행규칙」 [서식 32]",
+ "kw": [
+  "특정소방대상물",
+  "관계인",
+  "소방안전교육",
+  "계획서",
+  "소방시설"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18257863&lsiSeq=287849",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457829",
+   "filename": "[별지 제32호서식] 특정소방대상물 관계인 소방안전교육 계획서(화재의 예방 및 안전관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166457827",
+   "filename": "[별지 제32호서식] 특정소방대상물 관계인 소방안전교육 계획서(화재의 예방 및 안전관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18257863.xlsx",
+   "size": 6493,
+   "filename": "law-18257863.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18591963",
+ "name": "건설기계 점검ㆍ정비내역서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설기계관리법 시행규칙」 [서식 35의9]",
+ "kw": [
+  "건설기계",
+  "점검",
+  "정비내역서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591963&lsiSeq=291857",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171343083",
+   "filename": "[별지 제35호의9서식] 건설기계 점검ㆍ정비내역서(건설기계관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171343081",
+   "filename": "[별지 제35호의9서식] 건설기계 점검ㆍ정비내역서(건설기계관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18591963.xlsx",
+   "size": 9331,
+   "filename": "law-18591963.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18591879",
+ "name": "건설기계 부적합, 시정권고 통지서",
+ "cat": "건설·설비·안전",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「건설기계관리법 시행규칙」 [서식 20의2]",
+ "kw": [
+  "건설기계",
+  "부적합",
+  "시정권고",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18591879&lsiSeq=291857",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342813",
+   "filename": "[별지 제20호의2서식] 건설기계(부적합¸ 시정권고)통지서(건설기계관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171342811",
+   "filename": "[별지 제20호의2서식] 건설기계(부적합¸ 시정권고)통지서(건설기계관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18591879.xlsx",
+   "size": 6887,
+   "filename": "law-18591879.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18646061",
+ "name": "안전관리직원 선임, 해임 신고서",
+ "cat": "건설·설비·안전",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「석유광산안전규칙」 [서식 10]",
+ "kw": [
+  "안전관리직원",
+  "선임",
+  "해임",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646061&lsiSeq=292401",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023779",
+   "filename": "[별지 제10호서식] 안전관리직원 (선임¸ 해임) 신고서(석유광산안전규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023777",
+   "filename": "[별지 제10호서식] 안전관리직원 (선임¸ 해임) 신고서(석유광산안전규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646061.xlsx",
+   "size": 9409,
+   "filename": "law-18646061.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18646055",
+ "name": "석유생산작업재개, 광업시설사용재개 승인신청서",
+ "cat": "건설·설비·안전",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「석유광산안전규칙」 [서식 7]",
+ "kw": [
+  "석유생산작업재개",
+  "광업시설사용재개",
+  "승인신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646055&lsiSeq=292401",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023761",
+   "filename": "[별지 제7호서식] (석유생산작업재개¸ 광업시설사용재개) 승인신청서(석유광산안전규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023759",
+   "filename": "[별지 제7호서식] (석유생산작업재개¸ 광업시설사용재개) 승인신청서(석유광산안전규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646055.xlsx",
+   "size": 9259,
+   "filename": "law-18646055.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18646065",
+ "name": "광해방지계획서",
+ "cat": "건설·설비·안전",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「석유광산안전규칙」 [서식 12]",
+ "kw": [
+  "광해방지계획서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646065&lsiSeq=292401",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023791",
+   "filename": "[별지 제12호서식] 광해방지계획서(석유광산안전규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023789",
+   "filename": "[별지 제12호서식] 광해방지계획서(석유광산안전규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646065.xlsx",
+   "size": 10497,
+   "filename": "law-18646065.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18646067",
+ "name": "광해방지완료보고서",
+ "cat": "건설·설비·안전",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「석유광산안전규칙」 [서식 13]",
+ "kw": [
+  "광해방지완료보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646067&lsiSeq=292401",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023799",
+   "filename": "[별지 제13호서식] 광해방지완료보고서(석유광산안전규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023797",
+   "filename": "[별지 제13호서식] 광해방지완료보고서(석유광산안전규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646067.xlsx",
+   "size": 7844,
+   "filename": "law-18646067.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-15730113",
+ "name": "검사대행자의 지정취소ㆍ업무정지 통지서",
+ "cat": "건설·설비·안전",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「수상레저기구의 등록 및 검사에 관한 법률 시행규칙」 [서식 20]",
+ "kw": [
+  "검사대행자의",
+  "지정취소",
+  "업무정지",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=15730113&lsiSeq=252615",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450159",
+   "filename": "[별지 제20호서식] 검사대행자의(지정취소ㆍ업무정지)통지서(수상레저기구의 등록 및 검사에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450157",
+   "filename": "[별지 제20호서식] 검사대행자의(지정취소ㆍ업무정지)통지서(수상레저기구의 등록 및 검사에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-15730113.xlsx",
+   "size": 6723,
+   "filename": "law-15730113.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-17748007",
+ "name": "집단에너지사업 허가신청서",
+ "cat": "환경·에너지",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「집단에너지사업법 시행규칙」 [서식 2]",
+ "kw": [
+  "집단에너지사업",
+  "허가신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17748007&lsiSeq=279009",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=157788115",
+   "filename": "[별지 제2호서식] 집단에너지사업 허가신청서(집단에너지사업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=157788113",
+   "filename": "[별지 제2호서식] 집단에너지사업 허가신청서(집단에너지사업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17748007.xlsx",
+   "size": 9344,
+   "filename": "law-17748007.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18689601",
+ "name": "야생동물 영업 허가 신청서",
+ "cat": "환경·에너지",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「야생생물 보호 및 관리에 관한 법률 시행규칙」 [서식 31의11]",
+ "kw": [
+  "야생동물",
+  "영업",
+  "허가",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18689601&lsiSeq=292709",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432659",
+   "filename": "[별지 제31호의11서식] 야생동물 영업 허가 신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432657",
+   "filename": "[별지 제31호의11서식] 야생동물 영업 허가 신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18689601.xlsx",
+   "size": 9675,
+   "filename": "law-18689601.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18689609",
+ "name": "야생동물 허가증 재발급 신청서",
+ "cat": "환경·에너지",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「야생생물 보호 및 관리에 관한 법률 시행규칙」 [서식 31의15]",
+ "kw": [
+  "야생동물",
+  "허가증",
+  "재발급",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18689609&lsiSeq=292709",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432683",
+   "filename": "[별지 제31호의15서식] 야생동물(판매업¸ 수입업¸ 생산업¸ 위탁관리업) 허가증 재발급 신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432681",
+   "filename": "[별지 제31호의15서식] 야생동물(판매업¸ 수입업¸ 생산업¸ 위탁관리업) 허가증 재발급 신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18689609.xlsx",
+   "size": 8059,
+   "filename": "law-18689609.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18689551",
+ "name": "국제적 멸종위기종 인공증식증명서 발급신청서",
+ "cat": "환경·에너지",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「야생생물 보호 및 관리에 관한 법률 시행규칙」 [서식 26의2]",
+ "kw": [
+  "국제적",
+  "멸종위기종",
+  "인공증식증명서",
+  "발급신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18689551&lsiSeq=292709",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432491",
+   "filename": "[별지 제26호의2서식] 국제적 멸종위기종 인공증식증명서 발급신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432489",
+   "filename": "[별지 제26호의2서식] 국제적 멸종위기종 인공증식증명서 발급신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18689551.xlsx",
+   "size": 8696,
+   "filename": "law-18689551.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18689529",
+ "name": "협약 적용 전에 획득한 국제적 멸종위기종 증명신청서",
+ "cat": "환경·에너지",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「야생생물 보호 및 관리에 관한 법률 시행규칙」 [서식 19]",
+ "kw": [
+  "협약",
+  "적용",
+  "전에",
+  "획득한",
+  "국제적",
+  "멸종위기종",
+  "증명신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18689529&lsiSeq=292709",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432423",
+   "filename": "[별지 제19호서식] 협약 적용 전에 획득한 국제적 멸종위기종 증명신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432421",
+   "filename": "[별지 제19호서식] 협약 적용 전에 획득한 국제적 멸종위기종 증명신청서(야생생물 보호 및 관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18689529.xlsx",
+   "size": 8717,
+   "filename": "law-18689529.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18689569",
+ "name": "국제적 멸종위기종 사육시설 권리ㆍ의무 승계신고서",
+ "cat": "환경·에너지",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「야생생물 보호 및 관리에 관한 법률 시행규칙」 [서식 26의11]",
+ "kw": [
+  "국제적",
+  "멸종위기종",
+  "사육시설",
+  "권리",
+  "의무",
+  "승계신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18689569&lsiSeq=292709",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432553",
+   "filename": "[별지 제26호의11서식] 국제적 멸종위기종 사육시설 권리ㆍ의무 승계신고서(야생생물 보호 및 관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432551",
+   "filename": "[별지 제26호의11서식] 국제적 멸종위기종 사육시설 권리ㆍ의무 승계신고서(야생생물 보호 및 관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18689569.xlsx",
+   "size": 8964,
+   "filename": "law-18689569.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18689567",
+ "name": "국제적 멸종위기종 사육시설 폐쇄, 운영 중지 신고서",
+ "cat": "환경·에너지",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「야생생물 보호 및 관리에 관한 법률 시행규칙」 [서식 26의10]",
+ "kw": [
+  "국제적",
+  "멸종위기종",
+  "사육시설",
+  "폐쇄",
+  "운영",
+  "중지",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18689567&lsiSeq=292709",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432547",
+   "filename": "[별지 제26호의10서식] 국제적 멸종위기종 사육시설(폐쇄¸ 운영 중지) 신고서(야생생물 보호 및 관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172432545",
+   "filename": "[별지 제26호의10서식] 국제적 멸종위기종 사육시설(폐쇄¸ 운영 중지) 신고서(야생생물 보호 및 관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18689567.xlsx",
+   "size": 8628,
+   "filename": "law-18689567.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-17780671",
+ "name": "샘물, 염지하수 개발 임시 허가 신청서, 임시 허가 변경신고서",
+ "cat": "환경·에너지",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「먹는물관리법 시행규칙」 [서식 4]",
+ "kw": [
+  "샘물",
+  "염지하수",
+  "개발",
+  "임시",
+  "허가",
+  "신청서",
+  "변경신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17780671&lsiSeq=279937",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158472793",
+   "filename": "[별지 제4호서식] 샘물¸ 염지하수[개발(임시 허가 신청서¸ 임시 허가 변경신고서)](먹는물관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158472791",
+   "filename": "[별지 제4호서식] 샘물¸ 염지하수[개발(임시 허가 신청서¸ 임시 허가 변경신고서)](먹는물관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17780671.xlsx",
+   "size": 7877,
+   "filename": "law-17780671.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18194251",
+ "name": "경쟁력강화 계획서",
+ "cat": "환경·에너지",
+ "agency": "기후에너지환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「철강산업 경쟁력 강화 및 탄소중립 전환을 위한 특별법 시행규칙」 [서식 2]",
+ "kw": [
+  "경쟁력강화",
+  "계획서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18194251&lsiSeq=287041",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164983529",
+   "filename": "[별지 제2호서식] 경쟁력강화 계획서(철강산업 경쟁력 강화 및 탄소중립 전환을 위한 특별법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164983527",
+   "filename": "[별지 제2호서식] 경쟁력강화 계획서(철강산업 경쟁력 강화 및 탄소중립 전환을 위한 특별법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18194251.xlsx",
+   "size": 8098,
+   "filename": "law-18194251.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18687375",
+ "name": "회수의무이행계획서",
+ "cat": "환경·에너지",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙」 [서식 3의2]",
+ "kw": [
+  "회수의무이행계획서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687375&lsiSeq=292691",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420021",
+   "filename": "[별지 제3호의2서식] 회수의무이행계획서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420019",
+   "filename": "[별지 제3호의2서식] 회수의무이행계획서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18687375.xlsx",
+   "size": 10658,
+   "filename": "law-18687375.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18299029",
+ "name": "개선명령 이행계획서",
+ "cat": "환경·에너지",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「자원의 절약과 재활용촉진에 관한 법률 시행규칙」 [서식 1의2]",
+ "kw": [
+  "개선명령",
+  "이행계획서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18299029&lsiSeq=287435",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179405",
+   "filename": "[별지 제1호의2서식] 개선명령 이행계획서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179403",
+   "filename": "[별지 제1호의2서식] 개선명령 이행계획서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18299029.xlsx",
+   "size": 7233,
+   "filename": "law-18299029.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18299103",
+ "name": "재활용부과금 통지서",
+ "cat": "환경·에너지",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「자원의 절약과 재활용촉진에 관한 법률 시행규칙」 [서식 14]",
+ "kw": [
+  "재활용부과금",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18299103&lsiSeq=287435",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179647",
+   "filename": "[별지 제14호서식] 재활용부과금[징수유예¸ 분할납부¸ 징수유예 기간 연장(결정¸ 거부결정)]통지서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179645",
+   "filename": "[별지 제14호서식] 재활용부과금[징수유예¸ 분할납부¸ 징수유예 기간 연장(결정¸ 거부결정)]통지서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18299103.xlsx",
+   "size": 8364,
+   "filename": "law-18299103.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18687373",
+ "name": "재활용의무이행계획서",
+ "cat": "환경·에너지",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙」 [서식 3]",
+ "kw": [
+  "재활용의무이행계획서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687373&lsiSeq=292691",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420015",
+   "filename": "[별지 제3호서식] 재활용의무이행계획서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420013",
+   "filename": "[별지 제3호서식] 재활용의무이행계획서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18687373.xlsx",
+   "size": 10977,
+   "filename": "law-18687373.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-17748061",
+ "name": "수탁사무처리결과보고서",
+ "cat": "환경·에너지",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「집단에너지사업법 시행규칙」 [서식 29]",
+ "kw": [
+  "수탁사무처리결과보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17748061&lsiSeq=279009",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=157788279",
+   "filename": "[별지 제29호서식] 수탁사무처리결과보고서(집단에너지사업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=157788277",
+   "filename": "[별지 제29호서식] 수탁사무처리결과보고서(집단에너지사업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17748061.xlsx",
+   "size": 6551,
+   "filename": "law-17748061.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18687383",
+ "name": "회수의무이행결과보고서",
+ "cat": "환경·에너지",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙」 [서식 5의2]",
+ "kw": [
+  "회수의무이행결과보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687383&lsiSeq=292691",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420047",
+   "filename": "[별지 제5호의2서식] 회수의무이행결과보고서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420045",
+   "filename": "[별지 제5호의2서식] 회수의무이행결과보고서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18687383.xlsx",
+   "size": 10037,
+   "filename": "law-18687383.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18687381",
+ "name": "재활용의무이행결과보고서",
+ "cat": "환경·에너지",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙」 [서식 5]",
+ "kw": [
+  "재활용의무이행결과보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687381&lsiSeq=292691",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420039",
+   "filename": "[별지 제5호서식] 재활용의무이행결과보고서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420037",
+   "filename": "[별지 제5호서식] 재활용의무이행결과보고서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18687381.xlsx",
+   "size": 10458,
+   "filename": "law-18687381.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18299105",
+ "name": "재활용부과금 징수유예 취소통지서",
+ "cat": "환경·에너지",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「자원의 절약과 재활용촉진에 관한 법률 시행규칙」 [서식 14의2]",
+ "kw": [
+  "재활용부과금",
+  "징수유예",
+  "취소통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18299105&lsiSeq=287435",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179653",
+   "filename": "[별지 제14호의2서식] 재활용부과금 징수유예 취소통지서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179651",
+   "filename": "[별지 제14호의2서식] 재활용부과금 징수유예 취소통지서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18299105.xlsx",
+   "size": 8015,
+   "filename": "law-18299105.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18299069",
+ "name": "폐기물부담금 징수유예 취소통지서",
+ "cat": "환경·에너지",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「자원의 절약과 재활용촉진에 관한 법률 시행규칙」 [서식 6의4]",
+ "kw": [
+  "폐기물부담금",
+  "징수유예",
+  "취소통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18299069&lsiSeq=287435",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179541",
+   "filename": "[별지 제6호의4서식] 폐기물부담금 징수유예 취소통지서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179539",
+   "filename": "[별지 제6호의4서식] 폐기물부담금 징수유예 취소통지서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18299069.xlsx",
+   "size": 8102,
+   "filename": "law-18299069.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18299149",
+ "name": "재활용사업공제조합, 유통지원센터 사업결과 보고서",
+ "cat": "환경·에너지",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「자원의 절약과 재활용촉진에 관한 법률 시행규칙」 [서식 17의7]",
+ "kw": [
+  "재활용사업공제조합",
+  "유통지원센터",
+  "사업결과",
+  "보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18299149&lsiSeq=287435",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179799",
+   "filename": "[별지 제17호의7서식] (재활용사업공제조합¸ 유통지원센터)사업결과 보고서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179797",
+   "filename": "[별지 제17호의7서식] (재활용사업공제조합¸ 유통지원센터)사업결과 보고서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18299149.xlsx",
+   "size": 7992,
+   "filename": "law-18299149.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18689715",
+ "name": "수렵면허 취소, 정지 통지서",
+ "cat": "환경·에너지",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「야생생물 보호 및 관리에 관한 법률 시행규칙」 [서식 64]",
+ "kw": [
+  "수렵면허",
+  "취소",
+  "정지",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18689715&lsiSeq=292709",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172433029",
+   "filename": "[별지 제64호서식] 수렵면허(취소¸ 정지)통지서(야생생물 보호 및 관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172433027",
+   "filename": "[별지 제64호서식] 수렵면허(취소¸ 정지)통지서(야생생물 보호 및 관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18689715.xlsx",
+   "size": 7414,
+   "filename": "law-18689715.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18687391",
+ "name": "부과금 결정, 거부결정 통지서",
+ "cat": "환경·에너지",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙」 [서식 7의2]",
+ "kw": [
+  "부과금",
+  "결정",
+  "거부결정",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687391&lsiSeq=292691",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420077",
+   "filename": "[별지 제7호의2서식] 부과금[(징수유예¸ 분할납부¸ 징수유예기간연장)결정¸ 거부결정]통지서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420075",
+   "filename": "[별지 제7호의2서식] 부과금[(징수유예¸ 분할납부¸ 징수유예기간연장)결정¸ 거부결정]통지서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18687391.xlsx",
+   "size": 8206,
+   "filename": "law-18687391.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18299067",
+ "name": "폐기물부담금 승인, 불승인 통지서",
+ "cat": "환경·에너지",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「자원의 절약과 재활용촉진에 관한 법률 시행규칙」 [서식 6의3]",
+ "kw": [
+  "폐기물부담금",
+  "승인",
+  "불승인",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18299067&lsiSeq=287435",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179535",
+   "filename": "[별지 제6호의3서식] 폐기물부담금[(징수유예¸ 분할납부¸ 징수유예 기간 연장)승인¸ 불승인]통지서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179533",
+   "filename": "[별지 제6호의3서식] 폐기물부담금[(징수유예¸ 분할납부¸ 징수유예 기간 연장)승인¸ 불승인]통지서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18299067.xlsx",
+   "size": 8219,
+   "filename": "law-18299067.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18299147",
+ "name": "재활용사업공제조합, 유통지원센터 총회 및 이사회 활동상황 보고서",
+ "cat": "환경·에너지",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「자원의 절약과 재활용촉진에 관한 법률 시행규칙」 [서식 17의6]",
+ "kw": [
+  "재활용사업공제조합",
+  "유통지원센터",
+  "총회",
+  "이사회",
+  "활동상황",
+  "보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18299147&lsiSeq=287435",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179793",
+   "filename": "[별지 제17호의6서식] (재활용사업공제조합¸ 유통지원센터)총회 및 이사회 활동상황 보고서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167179791",
+   "filename": "[별지 제17호의6서식] (재활용사업공제조합¸ 유통지원센터)총회 및 이사회 활동상황 보고서(자원의 절약과 재활용촉진에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18299147.xlsx",
+   "size": 8639,
+   "filename": "law-18299147.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-17780687",
+ "name": "정수기 품질검사 신청서 한글성적서 발급 신청, 영문성적서 발급 신청",
+ "cat": "환경·에너지",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「먹는물관리법 시행규칙」 [서식 10의2]",
+ "kw": [
+  "정수기",
+  "품질검사",
+  "신청서",
+  "한글성적서",
+  "발급",
+  "신청",
+  "영문성적서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17780687&lsiSeq=279937",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158472845",
+   "filename": "[별지 제10호의2서식] 정수기 품질검사 신청서 (한글성적서 발급 신청¸ 영문성적서 발급 신청)(먹는물관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158472843",
+   "filename": "[별지 제10호의2서식] 정수기 품질검사 신청서 (한글성적서 발급 신청¸ 영문성적서 발급 신청)(먹는물관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17780687.xlsx",
+   "size": 9531,
+   "filename": "law-17780687.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18687393",
+ "name": "부과금 징수유예ㆍ분할납부 취소통지서",
+ "cat": "환경·에너지",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙」 [서식 7의3]",
+ "kw": [
+  "부과금",
+  "징수유예",
+  "분할납부",
+  "취소통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18687393&lsiSeq=292691",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420083",
+   "filename": "[별지 제7호의3서식] 부과금 징수유예ㆍ분할납부 취소통지서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172420081",
+   "filename": "[별지 제7호의3서식] 부과금 징수유예ㆍ분할납부 취소통지서(전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18687393.xlsx",
+   "size": 8110,
+   "filename": "law-18687393.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18646989",
+ "name": "처분신고서",
+ "cat": "부동산·임대차",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 28]",
+ "kw": [
+  "처분신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646989&lsiSeq=292395",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028247",
+   "filename": "[별지 제28호서식] 처분신고서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028245",
+   "filename": "[별지 제28호서식] 처분신고서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646989.xlsx",
+   "size": 9069,
+   "filename": "law-18646989.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18646877",
+ "name": "입지기준확인 신청서",
+ "cat": "부동산·임대차",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 2]",
+ "kw": [
+  "입지기준확인",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646877&lsiSeq=292395",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172027993",
+   "filename": "[별지 제2호서식] 입지기준확인 신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172027991",
+   "filename": "[별지 제2호서식] 입지기준확인 신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646877.xlsx",
+   "size": 10850,
+   "filename": "law-18646877.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18646947",
+ "name": "등록 등 공장 신청서",
+ "cat": "부동산·임대차",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 9]",
+ "kw": [
+  "등록",
+  "공장",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646947&lsiSeq=292395",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028109",
+   "filename": "[별지 제9호서식] 공장(등록¸ 등록변경¸ 부분등록¸ 건축물등록) 신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028107",
+   "filename": "[별지 제9호서식] 공장(등록¸ 등록변경¸ 부분등록¸ 건축물등록) 신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646947.xlsx",
+   "size": 14101,
+   "filename": "law-18646947.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18646939",
+ "name": "공장설립등의 완료신고서",
+ "cat": "부동산·임대차",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 7]",
+ "kw": [
+  "공장설립등의",
+  "완료신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646939&lsiSeq=292395",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028079",
+   "filename": "[별지 제7호서식] 공장설립등의 완료신고서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028077",
+   "filename": "[별지 제7호서식] 공장설립등의 완료신고서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646939.xlsx",
+   "size": 11554,
+   "filename": "law-18646939.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18647005",
+ "name": "구조고도화사업 대행신청서",
+ "cat": "부동산·임대차",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 35]",
+ "kw": [
+  "구조고도화사업",
+  "대행신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18647005&lsiSeq=292395",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028299",
+   "filename": "[별지 제35호서식] 구조고도화사업 대행신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028297",
+   "filename": "[별지 제35호서식] 구조고도화사업 대행신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18647005.xlsx",
+   "size": 8487,
+   "filename": "law-18647005.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18646957",
+ "name": "기존공장 폐쇄확인신청서 확인서",
+ "cat": "부동산·임대차",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 14]",
+ "kw": [
+  "기존공장",
+  "폐쇄확인신청서",
+  "확인서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646957&lsiSeq=292395",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028141",
+   "filename": "[별지 제14호서식] 기존공장 폐쇄확인신청서(확인서)(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028139",
+   "filename": "[별지 제14호서식] 기존공장 폐쇄확인신청서(확인서)(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646957.xlsx",
+   "size": 9330,
+   "filename": "law-18646957.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18646973",
+ "name": "산업단지관리공단 설립인가신청서",
+ "cat": "부동산·임대차",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 21]",
+ "kw": [
+  "산업단지관리공단",
+  "설립인가신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646973&lsiSeq=292395",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028195",
+   "filename": "[별지 제21호서식] 산업단지관리공단 설립인가신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028193",
+   "filename": "[별지 제21호서식] 산업단지관리공단 설립인가신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646973.xlsx",
+   "size": 9183,
+   "filename": "law-18646973.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18646993",
+ "name": "관리기본계획 승인 변경승인 신청서",
+ "cat": "부동산·임대차",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 30]",
+ "kw": [
+  "관리기본계획",
+  "승인",
+  "변경승인",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646993&lsiSeq=292395",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028263",
+   "filename": "[별지 제30호서식] 관리기본계획 승인(변경승인)신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028261",
+   "filename": "[별지 제30호서식] 관리기본계획 승인(변경승인)신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646993.xlsx",
+   "size": 9858,
+   "filename": "law-18646993.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18646969",
+ "name": "지식산업센터 설립완료 변경완료 신고서",
+ "cat": "부동산·임대차",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 20]",
+ "kw": [
+  "지식산업센터",
+  "설립완료",
+  "변경완료",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646969&lsiSeq=292395",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028179",
+   "filename": "[별지 제20호서식] 지식산업센터 설립완료(변경완료)신고서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028177",
+   "filename": "[별지 제20호서식] 지식산업센터 설립완료(변경완료)신고서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646969.xlsx",
+   "size": 9840,
+   "filename": "law-18646969.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18646963",
+ "name": "유치지역 지정, 지정변경 신청서",
+ "cat": "부동산·임대차",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 17]",
+ "kw": [
+  "유치지역",
+  "지정",
+  "지정변경",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646963&lsiSeq=292395",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028159",
+   "filename": "[별지 제17호서식] 유치지역 (지정¸ 지정변경) 신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028157",
+   "filename": "[별지 제17호서식] 유치지역 (지정¸ 지정변경) 신청서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646963.xlsx",
+   "size": 9336,
+   "filename": "law-18646963.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18646929",
+ "name": "공장설립등 승인사항, 제조시설설치 승인사항 변경신고서",
+ "cat": "부동산·임대차",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 5의2]",
+ "kw": [
+  "공장설립등",
+  "승인사항",
+  "제조시설설치",
+  "변경신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646929&lsiSeq=292395",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028049",
+   "filename": "[별지 제5호의2서식] (공장설립등 승인사항¸ 제조시설설치 승인사항)변경신고서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028047",
+   "filename": "[별지 제5호의2서식] (공장설립등 승인사항¸ 제조시설설치 승인사항)변경신고서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646929.xlsx",
+   "size": 9918,
+   "filename": "law-18646929.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18646931",
+ "name": "공장설립승인으로 의제처리되는 인ㆍ허가 명세서",
+ "cat": "부동산·임대차",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업집적활성화 및 공장설립에 관한 법률 시행규칙」 [서식 5의3]",
+ "kw": [
+  "공장설립승인으로",
+  "의제처리되는",
+  "허가",
+  "명세서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18646931&lsiSeq=292395",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028055",
+   "filename": "[별지 제5호의3서식] 공장설립승인으로 의제처리되는 인ㆍ허가 명세서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172028053",
+   "filename": "[별지 제5호의3서식] 공장설립승인으로 의제처리되는 인ㆍ허가 명세서(산업집적활성화 및 공장설립에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18646931.xlsx",
+   "size": 8206,
+   "filename": "law-18646931.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18003929",
+ "name": "골재채취능력평가 결과서 발급신청서",
+ "cat": "법인·등기",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「골재채취법 시행규칙」 [서식 16의3]",
+ "kw": [
+  "골재채취능력평가",
+  "결과서",
+  "발급신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18003929&lsiSeq=284527",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162274655",
+   "filename": "[별지 제16호의3서식] 골재채취능력평가 결과서 발급신청서(골재채취법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162274653",
+   "filename": "[별지 제16호의3서식] 골재채취능력평가 결과서 발급신청서(골재채취법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18003929.xlsx",
+   "size": 8500,
+   "filename": "law-18003929.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18216657",
+ "name": "연합회 명칭 사용금지, 수정 명령 이의신청서",
+ "cat": "법인·등기",
+ "agency": "기획재정부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「협동조합 기본법 시행규칙」 [서식 1]",
+ "kw": [
+  "연합회",
+  "명칭",
+  "사용금지",
+  "수정",
+  "명령",
+  "이의신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18216657&lsiSeq=287569",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166045575",
+   "filename": "[별지 제1호서식] 연합회 명칭(사용금지¸ 수정) 명령 이의신청서(협동조합 기본법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166045573",
+   "filename": "[별지 제1호서식] 연합회 명칭(사용금지¸ 수정) 명령 이의신청서(협동조합 기본법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18216657.xlsx",
+   "size": 8290,
+   "filename": "law-18216657.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18136709",
+ "name": "보유자 및 전승교육사의 국가유산수리기능자 자격증 발급신청서",
+ "cat": "법인·등기",
+ "agency": "국가유산청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국가유산수리 등에 관한 법률 시행규칙」 [서식 3의2]",
+ "kw": [
+  "보유자",
+  "전승교육사의",
+  "국가유산수리기능자",
+  "자격증",
+  "발급신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18136709&lsiSeq=286041",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164145829",
+   "filename": "[별지 제3호의2서식] 보유자 및 전승교육사의 국가유산수리기능자 자격증 발급신청서(국가유산수리 등에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164145827",
+   "filename": "[별지 제3호의2서식] 보유자 및 전승교육사의 국가유산수리기능자 자격증 발급신청서(국가유산수리 등에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18136709.xlsx",
+   "size": 8208,
+   "filename": "law-18136709.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18003921",
+ "name": "복구계획서",
+ "cat": "법인·등기",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「골재채취법 시행규칙」 [서식 14]",
+ "kw": [
+  "복구계획서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18003921&lsiSeq=284527",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162274631",
+   "filename": "[별지 제14호서식] 복구계획서(골재채취법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162274629",
+   "filename": "[별지 제14호서식] 복구계획서(골재채취법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18003921.xlsx",
+   "size": 6763,
+   "filename": "law-18003921.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18691053",
+ "name": "사업보고서",
+ "cat": "법인·등기",
+ "agency": "고용노동부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「사회적기업 육성법 시행규칙」 [서식 10]",
+ "kw": [
+  "사업보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18691053&lsiSeq=292739",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172444871",
+   "filename": "[별지 제10호서식] 사업보고서(사회적기업 육성법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172444869",
+   "filename": "[별지 제10호서식] 사업보고서(사회적기업 육성법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18691053.xlsx",
+   "size": 15732,
+   "filename": "law-18691053.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18216713",
+ "name": "사회적협동조합 사업결과 보고서",
+ "cat": "법인·등기",
+ "agency": "기획재정부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「협동조합 기본법 시행규칙」 [서식 24]",
+ "kw": [
+  "사회적협동조합",
+  "사업결과",
+  "보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18216713&lsiSeq=287569",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166045925",
+   "filename": "[별지 제24호서식] 사회적협동조합 사업결과 보고서(협동조합 기본법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166045923",
+   "filename": "[별지 제24호서식] 사회적협동조합 사업결과 보고서(협동조합 기본법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18216713.xlsx",
+   "size": 16280,
+   "filename": "law-18216713.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18645921",
+ "name": "채굴재개신고서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업법 시행규칙」 [서식 30]",
+ "kw": [
+  "채굴재개신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645921&lsiSeq=292381",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023137",
+   "filename": "[별지 제30호서식] 채굴재개신고서(광업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023135",
+   "filename": "[별지 제30호서식] 채굴재개신고서(광업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18645921.xlsx",
+   "size": 9411,
+   "filename": "law-18645921.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18645893",
+ "name": "광구경계측량신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업법 시행규칙」 [서식 18]",
+ "kw": [
+  "광구경계측량신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645893&lsiSeq=292381",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023043",
+   "filename": "[별지 제18호서식] 광구경계측량신청서(광업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023041",
+   "filename": "[별지 제18호서식] 광구경계측량신청서(광업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18645893.xlsx",
+   "size": 8092,
+   "filename": "law-18645893.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18645889",
+ "name": "굴진증구결정신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업법 시행규칙」 [서식 16]",
+ "kw": [
+  "굴진증구결정신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645889&lsiSeq=292381",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023027",
+   "filename": "[별지 제16호서식] 굴진증구결정신청서(광업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023025",
+   "filename": "[별지 제16호서식] 굴진증구결정신청서(광업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18645889.xlsx",
+   "size": 10230,
+   "filename": "law-18645889.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-6469641",
+ "name": "공동 탈퇴등록신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업등록령 시행규칙」 [서식 24]",
+ "kw": [
+  "공동",
+  "탈퇴등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469641&lsiSeq=184656",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199381",
+   "filename": "[별지 제24호서식] 공동(탐사권자¸ 채굴권자¸ 조광권자) 탈퇴등록신청서(광업등록령 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199337",
+   "filename": "[별지 제24호서식] 공동(탐사권자¸ 채굴권자¸ 조광권자) 탈퇴등록신청서(광업등록령 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-6469641.xlsx",
+   "size": 10484,
+   "filename": "law-6469641.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18645897",
+ "name": "굴진탐사 허가신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업법 시행규칙」 [서식 19의2]",
+ "kw": [
+  "굴진탐사",
+  "허가신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645897&lsiSeq=292381",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023057",
+   "filename": "[별지 제19호의2서식] 굴진탐사 허가신청서(광업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023055",
+   "filename": "[별지 제19호의2서식] 굴진탐사 허가신청서(광업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18645897.xlsx",
+   "size": 9249,
+   "filename": "law-18645897.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18645927",
+ "name": "조광권설정인가신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업법 시행규칙」 [서식 33]",
+ "kw": [
+  "조광권설정인가신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645927&lsiSeq=292381",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023157",
+   "filename": "[별지 제33호서식] 조광권설정인가신청서(광업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023155",
+   "filename": "[별지 제33호서식] 조광권설정인가신청서(광업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18645927.xlsx",
+   "size": 10179,
+   "filename": "law-18645927.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18645917",
+ "name": "채굴중단 인가신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업법 시행규칙」 [서식 28]",
+ "kw": [
+  "채굴중단",
+  "인가신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645917&lsiSeq=292381",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023123",
+   "filename": "[별지 제28호서식] 채굴중단 인가신청서(광업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023121",
+   "filename": "[별지 제28호서식] 채굴중단 인가신청서(광업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18645917.xlsx",
+   "size": 9795,
+   "filename": "law-18645917.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-6469627",
+ "name": "판결로 인한 신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업등록령 시행규칙」 [서식 10]",
+ "kw": [
+  "판결로",
+  "인한",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469627&lsiSeq=184656",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199365",
+   "filename": "[별지 제10호서식] 판결로 인한[(탐사권¸ 채굴권)이전등록¸ 이전등록말소]신청서(광업등록령 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199294",
+   "filename": "[별지 제10호서식] 판결로 인한[(탐사권¸ 채굴권)이전등록¸ 이전등록말소]신청서(광업등록령 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-6469627.xlsx",
+   "size": 10822,
+   "filename": "law-6469627.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-6469631",
+ "name": "저당권 변경등록신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업등록령 시행규칙」 [서식 14]",
+ "kw": [
+  "저당권",
+  "변경등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469631&lsiSeq=184656",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199371",
+   "filename": "[별지 제14호서식] 저당권 변경등록신청서(광업등록령 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199307",
+   "filename": "[별지 제14호서식] 저당권 변경등록신청서(광업등록령 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-6469631.xlsx",
+   "size": 9972,
+   "filename": "law-6469631.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-6469639",
+ "name": "저당권 등 말소등록신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업등록령 시행규칙」 [서식 22]",
+ "kw": [
+  "저당권",
+  "말소등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469639&lsiSeq=184656",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199379",
+   "filename": "[별지 제22호서식] (저당권¸ 근저당권¸ 조광권)말소등록신청서(광업등록령 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199331",
+   "filename": "[별지 제22호서식] (저당권¸ 근저당권¸ 조광권)말소등록신청서(광업등록령 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-6469639.xlsx",
+   "size": 11081,
+   "filename": "law-6469639.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-6469621",
+ "name": "탐사권 설정 등 등록신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업등록령 시행규칙」 [서식 4]",
+ "kw": [
+  "탐사권",
+  "설정",
+  "등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469621&lsiSeq=184656",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199359",
+   "filename": "[별지 제4호서식] (탐사권 설정¸ 채굴권 설정¸ 조광권 설정¸ 채굴권 존속기간 연장¸ 조광권 존속기간 연장¸ 광구 증감구¸ 광구 분할ㆍ합병  )등록신청서(광업등록령 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199278",
+   "filename": "[별지 제4호서식] (탐사권 설정¸ 채굴권 설정¸ 조광권 설정¸ 채굴권 존속기간 연장¸ 조광권 존속기간 연장¸ 광구 증감구¸ 광구 분할ㆍ합병  )등록신청서(광업등록령 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-6469621.xlsx",
+   "size": 9760,
+   "filename": "law-6469621.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-6469638",
+ "name": "등록명의인 표시의 등록신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업등록령 시행규칙」 [서식 21]",
+ "kw": [
+  "등록명의인",
+  "표시의",
+  "등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469638&lsiSeq=184656",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199378",
+   "filename": "[별지 제21호서식] 등록명의인(탐사권자¸ 채굴권자¸ 저당권자¸ 조광권자)표시의 [주소¸ 성명¸ 명칭(경정¸ 변경)]등록신청서(광업등록령 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199328",
+   "filename": "[별지 제21호서식] 등록명의인(탐사권자¸ 채굴권자¸ 저당권자¸ 조광권자)표시의 [주소¸ 성명¸ 명칭(경정¸ 변경)]등록신청서(광업등록령 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-6469638.xlsx",
+   "size": 11239,
+   "filename": "law-6469638.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-6469622",
+ "name": "상속으로 인한 이전 등록신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업등록령 시행규칙」 [서식 5]",
+ "kw": [
+  "상속으로",
+  "인한",
+  "이전",
+  "등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469622&lsiSeq=184656",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199360",
+   "filename": "[별지 제5호서식] 상속으로 인한 (탐사권¸ 채굴권¸ 조광권¸ 저당권) 이전 등록신청서(광업등록령 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199281",
+   "filename": "[별지 제5호서식] 상속으로 인한 (탐사권¸ 채굴권¸ 조광권¸ 저당권) 이전 등록신청서(광업등록령 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-6469622.xlsx",
+   "size": 10920,
+   "filename": "law-6469622.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18645923",
+ "name": "조광권 존속기간 연장인가신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업법 시행규칙」 [서식 31]",
+ "kw": [
+  "조광권",
+  "존속기간",
+  "연장인가신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645923&lsiSeq=292381",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023145",
+   "filename": "[별지 제31호서식] 조광권 존속기간 연장인가신청서(광업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023143",
+   "filename": "[별지 제31호서식] 조광권 존속기간 연장인가신청서(광업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18645923.xlsx",
+   "size": 8272,
+   "filename": "law-18645923.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18645863",
+ "name": "채굴권 존속기간 연장허가신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업법 시행규칙」 [서식 3]",
+ "kw": [
+  "채굴권",
+  "존속기간",
+  "연장허가신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645863&lsiSeq=292381",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172022937",
+   "filename": "[별지 제3호서식] 채굴권 존속기간 연장허가신청서(광업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172022935",
+   "filename": "[별지 제3호서식] 채굴권 존속기간 연장허가신청서(광업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18645863.xlsx",
+   "size": 10278,
+   "filename": "law-18645863.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18645913",
+ "name": "채굴계획 인가신청기간 연장신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업법 시행규칙」 [서식 26]",
+ "kw": [
+  "채굴계획",
+  "인가신청기간",
+  "연장신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18645913&lsiSeq=292381",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023109",
+   "filename": "[별지 제26호서식] 채굴계획 인가신청기간 연장신청서(광업법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172023107",
+   "filename": "[별지 제26호서식] 채굴계획 인가신청기간 연장신청서(광업법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18645913.xlsx",
+   "size": 9373,
+   "filename": "law-18645913.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-6469635",
+ "name": "양도로 인한 저당권 이전등록신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업등록령 시행규칙」 [서식 18]",
+ "kw": [
+  "양도로",
+  "인한",
+  "저당권",
+  "이전등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469635&lsiSeq=184656",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199375",
+   "filename": "[별지 제18호서식] 양도로 인한 저당권 이전등록신청서(광업등록령 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199319",
+   "filename": "[별지 제18호서식] 양도로 인한 저당권 이전등록신청서(광업등록령 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-6469635.xlsx",
+   "size": 10107,
+   "filename": "law-6469635.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-6469630",
+ "name": "순위 양도로 인한 저당권 변경등록신청서",
+ "cat": "법인·등기",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「광업등록령 시행규칙」 [서식 13]",
+ "kw": [
+  "순위",
+  "양도로",
+  "인한",
+  "저당권",
+  "변경등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=6469630&lsiSeq=184656",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199370",
+   "filename": "[별지 제13호서식] 순위 양도로 인한 저당권 변경등록신청서(광업등록령 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=25199304",
+   "filename": "[별지 제13호서식] 순위 양도로 인한 저당권 변경등록신청서(광업등록령 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-6469630.xlsx",
+   "size": 10038,
+   "filename": "law-6469630.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18452445",
+ "name": "형식승인기관 지정신청서",
+ "cat": "관세·무역",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「계량에 관한 법률 시행규칙」 [서식 13]",
+ "kw": [
+  "형식승인기관",
+  "지정신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18452445&lsiSeq=289529",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169143031",
+   "filename": "[별지 제13호서식] 형식승인기관 지정신청서(계량에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169143029",
+   "filename": "[별지 제13호서식] 형식승인기관 지정신청서(계량에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18452445.xlsx",
+   "size": 9434,
+   "filename": "law-18452445.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18415989",
+ "name": "양곡가공업 도정업용 신고서",
+ "cat": "관세·무역",
+ "agency": "농림축산식품부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「양곡관리법 시행규칙」 [서식 4]",
+ "kw": [
+  "양곡가공업",
+  "도정업용",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18415989&lsiSeq=289053",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168612925",
+   "filename": "[별지 제4호서식] 양곡가공업(도정업용) 신고서(양곡관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168612923",
+   "filename": "[별지 제4호서식] 양곡가공업(도정업용) 신고서(양곡관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18415989.xlsx",
+   "size": 9442,
+   "filename": "law-18415989.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18416001",
+ "name": "양곡가공업자 지위승계 신고서",
+ "cat": "관세·무역",
+ "agency": "농림축산식품부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「양곡관리법 시행규칙」 [서식 10]",
+ "kw": [
+  "양곡가공업자",
+  "지위승계",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18416001&lsiSeq=289053",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168612963",
+   "filename": "[별지 제10호서식] 양곡가공업자 지위승계 신고서(양곡관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168612961",
+   "filename": "[별지 제10호서식] 양곡가공업자 지위승계 신고서(양곡관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18416001.xlsx",
+   "size": 9455,
+   "filename": "law-18416001.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18452443",
+ "name": "형식승인서 기재사항 변경신청서",
+ "cat": "관세·무역",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「계량에 관한 법률 시행규칙」 [서식 12]",
+ "kw": [
+  "형식승인서",
+  "기재사항",
+  "변경신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18452443&lsiSeq=289529",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169143025",
+   "filename": "[별지 제12호서식] 형식승인서 기재사항 변경신청서(계량에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169143023",
+   "filename": "[별지 제12호서식] 형식승인서 기재사항 변경신청서(계량에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18452443.xlsx",
+   "size": 8335,
+   "filename": "law-18452443.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-17753081",
+ "name": "국가핵심기술 보유기관 변경등록신청서",
+ "cat": "관세·무역",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산업기술의 유출방지 및 보호에 관한 법률 시행규칙」 [서식 1의6]",
+ "kw": [
+  "국가핵심기술",
+  "보유기관",
+  "변경등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17753081&lsiSeq=278721",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=157938183",
+   "filename": "[별지 제1호의6서식] 국가핵심기술 보유기관 변경등록신청서(산업기술의 유출방지 및 보호에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=157938181",
+   "filename": "[별지 제1호의6서식] 국가핵심기술 보유기관 변경등록신청서(산업기술의 유출방지 및 보호에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17753081.xlsx",
+   "size": 8081,
+   "filename": "law-17753081.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18415985",
+ "name": "양곡가공업 제분업용, 제조업용 신고서",
+ "cat": "관세·무역",
+ "agency": "농림축산식품부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「양곡관리법 시행규칙」 [서식 2]",
+ "kw": [
+  "양곡가공업",
+  "제분업용",
+  "제조업용",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18415985&lsiSeq=289053",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168612911",
+   "filename": "[별지 제2호서식] 양곡가공업(제분업용¸ 제조업용) 신고서(양곡관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168612909",
+   "filename": "[별지 제2호서식] 양곡가공업(제분업용¸ 제조업용) 신고서(양곡관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18415985.xlsx",
+   "size": 10906,
+   "filename": "law-18415985.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18648699",
+ "name": "유전자변형생물체 개발ㆍ실험 승인사항 변경신청서, 변경신고서",
+ "cat": "관세·무역",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「유전자변형생물체의 국가간 이동 등에 관한 법률 시행규칙」 [서식 33]",
+ "kw": [
+  "유전자변형생물체",
+  "개발",
+  "실험",
+  "승인사항",
+  "변경신청서",
+  "변경신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18648699&lsiSeq=292415",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172049999",
+   "filename": "[별지 제33호서식] 유전자변형생물체 개발ㆍ실험 승인사항(변경신청서¸ 변경신고서)(유전자변형생물체의 국가간 이동 등에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172049997",
+   "filename": "[별지 제33호서식] 유전자변형생물체 개발ㆍ실험 승인사항(변경신청서¸ 변경신고서)(유전자변형생물체의 국가간 이동 등에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18648699.xlsx",
+   "size": 9278,
+   "filename": "law-18648699.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18648689",
+ "name": "연구시설 설치ㆍ운영 허가사항 일괄 변경신고서, 신고사항 일괄 변경신고서",
+ "cat": "관세·무역",
+ "agency": "산업통상부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「유전자변형생물체의 국가간 이동 등에 관한 법률 시행규칙」 [서식 28의2]",
+ "kw": [
+  "연구시설",
+  "설치",
+  "운영",
+  "허가사항",
+  "일괄",
+  "변경신고서",
+  "신고사항"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18648689&lsiSeq=292415",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172049963",
+   "filename": "[별지 제28호의2서식] 연구시설 설치ㆍ운영(허가사항 일괄 변경신고서¸ 신고사항 일괄 변경신고서)(유전자변형생물체의 국가간 이동 등에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172049961",
+   "filename": "[별지 제28호의2서식] 연구시설 설치ㆍ운영(허가사항 일괄 변경신고서¸ 신고사항 일괄 변경신고서)(유전자변형생물체의 국가간 이동 등에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18648689.xlsx",
+   "size": 9932,
+   "filename": "law-18648689.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18618413",
+ "name": "응급장비 설치 신고서",
+ "cat": "보건·의료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「응급의료에 관한 법률 시행규칙」 [서식 15의13]",
+ "kw": [
+  "응급장비",
+  "설치",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18618413&lsiSeq=292067",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745725",
+   "filename": "[별지 제15호의13서식] 응급장비 설치 신고서(응급의료에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745723",
+   "filename": "[별지 제15호의13서식] 응급장비 설치 신고서(응급의료에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18618413.xlsx",
+   "size": 10999,
+   "filename": "law-18618413.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-17998131",
+ "name": "산후조리업자 지위승계 신고서",
+ "cat": "보건·의료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「모자보건법 시행규칙」 [서식 15]",
+ "kw": [
+  "산후조리업자",
+  "지위승계",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17998131&lsiSeq=283857",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076525",
+   "filename": "[별지 제15호서식] 산후조리업자 지위승계 신고서(모자보건법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076523",
+   "filename": "[별지 제15호서식] 산후조리업자 지위승계 신고서(모자보건법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17998131.xlsx",
+   "size": 8824,
+   "filename": "law-17998131.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-17998129",
+ "name": "산후조리업 신고사항 변경신고서",
+ "cat": "보건·의료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「모자보건법 시행규칙」 [서식 14]",
+ "kw": [
+  "산후조리업",
+  "신고사항",
+  "변경신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17998129&lsiSeq=283857",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076519",
+   "filename": "[별지 제14호서식] 산후조리업 신고사항 변경신고서(모자보건법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076517",
+   "filename": "[별지 제14호서식] 산후조리업 신고사항 변경신고서(모자보건법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17998129.xlsx",
+   "size": 7476,
+   "filename": "law-17998129.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18131867",
+ "name": "보건교육사 자격증 재발급 신청서",
+ "cat": "보건·의료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민건강증진법 시행규칙」 [서식 2]",
+ "kw": [
+  "보건교육사",
+  "자격증",
+  "재발급",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18131867&lsiSeq=286015",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164061429",
+   "filename": "[별지 제2호서식] 보건교육사 자격증 재발급 신청서(국민건강증진법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164061427",
+   "filename": "[별지 제2호서식] 보건교육사 자격증 재발급 신청서(국민건강증진법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18131867.xlsx",
+   "size": 6810,
+   "filename": "law-18131867.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-17998127",
+ "name": "산후조리업 신고증 재발급 신청서",
+ "cat": "보건·의료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「모자보건법 시행규칙」 [서식 13]",
+ "kw": [
+  "산후조리업",
+  "신고증",
+  "재발급",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17998127&lsiSeq=283857",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076513",
+   "filename": "[별지 제13호서식] 산후조리업 신고증 재발급 신청서(모자보건법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076511",
+   "filename": "[별지 제13호서식] 산후조리업 신고증 재발급 신청서(모자보건법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17998127.xlsx",
+   "size": 6732,
+   "filename": "law-17998127.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-17414615",
+ "name": "뇌사판정대상자관리전문기관 지정신청서",
+ "cat": "보건·의료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「장기등 이식에 관한 법률 시행규칙」 [서식 10]",
+ "kw": [
+  "뇌사판정대상자관리전문기관",
+  "지정신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17414615&lsiSeq=270337",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154065325",
+   "filename": "[별지 제10호서식] 뇌사판정대상자관리전문기관 지정신청서(장기등 이식에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154065323",
+   "filename": "[별지 제10호서식] 뇌사판정대상자관리전문기관 지정신청서(장기등 이식에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17414615.xlsx",
+   "size": 8288,
+   "filename": "law-17414615.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18475361",
+ "name": "임상검사실의 체외진단검사 인증신청서",
+ "cat": "보건·의료",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「체외진단의료기기법 시행규칙」 [서식 19]",
+ "kw": [
+  "임상검사실의",
+  "체외진단검사",
+  "인증신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18475361&lsiSeq=289983",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169461161",
+   "filename": "[별지 제19호서식] 임상검사실의 체외진단검사 인증신청서(체외진단의료기기법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169461159",
+   "filename": "[별지 제19호서식] 임상검사실의 체외진단검사 인증신청서(체외진단의료기기법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18475361.xlsx",
+   "size": 8439,
+   "filename": "law-18475361.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-17414601",
+ "name": "장기이식등록기관 지정사항 변경신청서",
+ "cat": "보건·의료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「장기등 이식에 관한 법률 시행규칙」 [서식 3]",
+ "kw": [
+  "장기이식등록기관",
+  "지정사항",
+  "변경신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17414601&lsiSeq=270337",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154065281",
+   "filename": "[별지 제3호서식] 장기이식등록기관 지정사항 변경신청서(장기등 이식에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154065279",
+   "filename": "[별지 제3호서식] 장기이식등록기관 지정사항 변경신청서(장기등 이식에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17414601.xlsx",
+   "size": 8957,
+   "filename": "law-17414601.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18475339",
+ "name": "체외진단의료기기 제조 수입 신고증명서",
+ "cat": "보건·의료",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「체외진단의료기기법 시행규칙」 [서식 8]",
+ "kw": [
+  "체외진단의료기기",
+  "제조",
+  "수입",
+  "신고증명서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18475339&lsiSeq=289983",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169461083",
+   "filename": "[별지 제8호서식] 체외진단의료기기 제조(수입) 신고증명서(체외진단의료기기법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169461081",
+   "filename": "[별지 제8호서식] 체외진단의료기기 제조(수입) 신고증명서(체외진단의료기기법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18475339.xlsx",
+   "size": 6936,
+   "filename": "law-18475339.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18475325",
+ "name": "체외진단의료기기 제조 수입 업 허가신청서",
+ "cat": "보건·의료",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「체외진단의료기기법 시행규칙」 [서식 1]",
+ "kw": [
+  "체외진단의료기기",
+  "제조",
+  "수입",
+  "허가신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18475325&lsiSeq=289983",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169461027",
+   "filename": "[별지 제1호서식] 체외진단의료기기 제조(수입)업 허가신청서(체외진단의료기기법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169461025",
+   "filename": "[별지 제1호서식] 체외진단의료기기 제조(수입)업 허가신청서(체외진단의료기기법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18475325.xlsx",
+   "size": 9170,
+   "filename": "law-18475325.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18618433",
+ "name": "응급환자이송업 허가사항 변경 허가신청서, 신고서",
+ "cat": "보건·의료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「응급의료에 관한 법률 시행규칙」 [서식 20]",
+ "kw": [
+  "응급환자이송업",
+  "허가사항",
+  "변경",
+  "허가신청서",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18618433&lsiSeq=292067",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745795",
+   "filename": "[별지 제20호서식] 응급환자이송업 허가사항 변경(허가신청서¸ 신고서)(응급의료에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745793",
+   "filename": "[별지 제20호서식] 응급환자이송업 허가사항 변경(허가신청서¸ 신고서)(응급의료에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18618433.xlsx",
+   "size": 8432,
+   "filename": "law-18618433.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18623595",
+ "name": "화장품제조업 등록신청서",
+ "cat": "보건·의료",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「화장품법 시행규칙」 [서식 1]",
+ "kw": [
+  "화장품제조업",
+  "등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18623595&lsiSeq=292311",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851051",
+   "filename": "[별지 제1호서식] 화장품제조업 등록신청서(화장품법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851049",
+   "filename": "[별지 제1호서식] 화장품제조업 등록신청서(화장품법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18623595.xlsx",
+   "size": 8122,
+   "filename": "law-18623595.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18623609",
+ "name": "맞춤형화장품판매업 신고서",
+ "cat": "보건·의료",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「화장품법 시행규칙」 [서식 6의3]",
+ "kw": [
+  "맞춤형화장품판매업",
+  "신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18623609&lsiSeq=292311",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851107",
+   "filename": "[별지 제6호의3서식] 맞춤형화장품판매업 신고서(화장품법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851105",
+   "filename": "[별지 제6호의3서식] 맞춤형화장품판매업 신고서(화장품법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18623609.xlsx",
+   "size": 8539,
+   "filename": "law-18623609.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18623599",
+ "name": "화장품책임판매업 등록신청서",
+ "cat": "보건·의료",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「화장품법 시행규칙」 [서식 3]",
+ "kw": [
+  "화장품책임판매업",
+  "등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18623599&lsiSeq=292311",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851065",
+   "filename": "[별지 제3호서식] 화장품책임판매업 등록신청서(화장품법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851063",
+   "filename": "[별지 제3호서식] 화장품책임판매업 등록신청서(화장품법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18623599.xlsx",
+   "size": 10547,
+   "filename": "law-18623599.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18618435",
+ "name": "응급환자이송업 허가증, 부착용 허가증 재발급신청서",
+ "cat": "보건·의료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「응급의료에 관한 법률 시행규칙」 [서식 21]",
+ "kw": [
+  "응급환자이송업",
+  "허가증",
+  "부착용",
+  "재발급신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18618435&lsiSeq=292067",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745801",
+   "filename": "[별지 제21호서식] 응급환자이송업(허가증¸ 부착용 허가증) 재발급신청서(응급의료에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745799",
+   "filename": "[별지 제21호서식] 응급환자이송업(허가증¸ 부착용 허가증) 재발급신청서(응급의료에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18618435.xlsx",
+   "size": 7886,
+   "filename": "law-18618435.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18475359",
+ "name": "체외진단의료기기 변경허가신청서ㆍ변경인증신청서ㆍ변경신고서",
+ "cat": "보건·의료",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「체외진단의료기기법 시행규칙」 [서식 18]",
+ "kw": [
+  "체외진단의료기기",
+  "변경허가신청서",
+  "변경인증신청서",
+  "변경신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18475359&lsiSeq=289983",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169461153",
+   "filename": "[별지 제18호서식] 체외진단의료기기 변경허가신청서ㆍ변경인증신청서ㆍ변경신고서(체외진단의료기기법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169461151",
+   "filename": "[별지 제18호서식] 체외진단의료기기 변경허가신청서ㆍ변경인증신청서ㆍ변경신고서(체외진단의료기기법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18475359.xlsx",
+   "size": 12706,
+   "filename": "law-18475359.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18698827",
+ "name": "의료기기이상반응 보고서",
+ "cat": "보건·의료",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료기기법 시행규칙」 [서식 56]",
+ "kw": [
+  "의료기기이상반응",
+  "보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18698827&lsiSeq=292663",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505991",
+   "filename": "[별지 제56호서식] 의료기기이상반응 보고서(의료기기법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505989",
+   "filename": "[별지 제56호서식] 의료기기이상반응 보고서(의료기기법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18698827.xlsx",
+   "size": 8187,
+   "filename": "law-18698827.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18618417",
+ "name": "응급장비 관리상황 보고서",
+ "cat": "보건·의료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「응급의료에 관한 법률 시행규칙」 [서식 15의15]",
+ "kw": [
+  "응급장비",
+  "관리상황",
+  "보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18618417&lsiSeq=292067",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745737",
+   "filename": "[별지 제15호의15서식] 응급장비 관리상황 보고서(응급의료에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171745735",
+   "filename": "[별지 제15호의15서식] 응급장비 관리상황 보고서(응급의료에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18618417.xlsx",
+   "size": 7872,
+   "filename": "law-18618417.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18551739",
+ "name": "비대면 건강모니터링 사유서",
+ "cat": "보건·의료",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「가습기살균제 피해구제 및 지원을 위한 특별법 시행규칙」 [서식 12]",
+ "kw": [
+  "비대면",
+  "건강모니터링",
+  "사유서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18551739&lsiSeq=291187",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170456139",
+   "filename": "[별지 제12호서식] 비대면 건강모니터링 사유서(가습기살균제 피해구제 및 지원을 위한 특별법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170456137",
+   "filename": "[별지 제12호서식] 비대면 건강모니터링 사유서(가습기살균제 피해구제 및 지원을 위한 특별법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18551739.xlsx",
+   "size": 6960,
+   "filename": "law-18551739.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-15256985",
+ "name": "시판 후 조사 결과 보고서",
+ "cat": "보건·의료",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「혁신의료기기 지원 및 관리 등에 관한 규칙」 [서식 7]",
+ "kw": [
+  "시판",
+  "조사",
+  "결과",
+  "보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=15256985&lsiSeq=247951",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=124675517",
+   "filename": "[별지 제7호서식] 시판 후 조사 결과 보고서(혁신의료기기 지원 및 관리 등에 관한 규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=124675515",
+   "filename": "[별지 제7호서식] 시판 후 조사 결과 보고서(혁신의료기기 지원 및 관리 등에 관한 규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-15256985.xlsx",
+   "size": 7460,
+   "filename": "law-15256985.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18698825",
+ "name": "의료기기이상반응 신속보고서",
+ "cat": "보건·의료",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료기기법 시행규칙」 [서식 55]",
+ "kw": [
+  "의료기기이상반응",
+  "신속보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18698825&lsiSeq=292663",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505983",
+   "filename": "[별지 제55호서식] 의료기기이상반응 신속보고서(의료기기법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172505981",
+   "filename": "[별지 제55호서식] 의료기기이상반응 신속보고서(의료기기법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18698825.xlsx",
+   "size": 12976,
+   "filename": "law-18698825.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-17998141",
+ "name": "산후조리원 자체 교육 보고서",
+ "cat": "보건·의료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「모자보건법 시행규칙」 [서식 20]",
+ "kw": [
+  "산후조리원",
+  "자체",
+  "교육",
+  "보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17998141&lsiSeq=283857",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076557",
+   "filename": "[별지 제20호서식] 산후조리원 자체 교육 보고서(모자보건법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162076555",
+   "filename": "[별지 제20호서식] 산후조리원 자체 교육 보고서(모자보건법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17998141.xlsx",
+   "size": 5874,
+   "filename": "law-17998141.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18131873",
+ "name": "국민건강영양조사 가구 선정통지서",
+ "cat": "보건·의료",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국민건강증진법 시행규칙」 [서식 5]",
+ "kw": [
+  "국민건강영양조사",
+  "가구",
+  "선정통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18131873&lsiSeq=286015",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164061447",
+   "filename": "[별지 제5호서식] 국민건강영양조사 가구 선정통지서(국민건강증진법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164061445",
+   "filename": "[별지 제5호서식] 국민건강영양조사 가구 선정통지서(국민건강증진법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18131873.xlsx",
+   "size": 5874,
+   "filename": "law-18131873.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18551759",
+ "name": "정보 제공ㆍ열람 청구서",
+ "cat": "보건·의료",
+ "agency": "환경부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「가습기살균제 피해구제 및 지원을 위한 특별법 시행규칙」 [서식 22]",
+ "kw": [
+  "정보",
+  "제공",
+  "열람",
+  "청구서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18551759&lsiSeq=291187",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170456199",
+   "filename": "[별지 제22호서식] 정보 제공ㆍ열람 청구서(가습기살균제 피해구제 및 지원을 위한 특별법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170456197",
+   "filename": "[별지 제22호서식] 정보 제공ㆍ열람 청구서(가습기살균제 피해구제 및 지원을 위한 특별법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18551759.xlsx",
+   "size": 7761,
+   "filename": "law-18551759.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18623659",
+ "name": "기능성화장품심사결과통지서 재발급신청서",
+ "cat": "보건·의료",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「화장품법 시행규칙」 [서식 19]",
+ "kw": [
+  "기능성화장품심사결과통지서",
+  "재발급신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18623659&lsiSeq=292311",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851267",
+   "filename": "[별지 제19호서식] 기능성화장품심사결과통지서 재발급신청서(화장품법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851265",
+   "filename": "[별지 제19호서식] 기능성화장품심사결과통지서 재발급신청서(화장품법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18623659.xlsx",
+   "size": 8977,
+   "filename": "law-18623659.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18618085",
+ "name": "경제적 이익등의 제공 내역에 관한 지출보고서",
+ "cat": "보건·의료",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「의료기기 유통 및 판매질서 유지에 관한 규칙」 [서식 1]",
+ "kw": [
+  "경제적",
+  "이익등의",
+  "제공",
+  "내역에",
+  "관한",
+  "지출보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18618085&lsiSeq=292011",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171737517",
+   "filename": "[별지 제1호서식] 경제적 이익등의 제공 내역에 관한 지출보고서(의료기기 유통 및 판매질서 유지에 관한 규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171737515",
+   "filename": "[별지 제1호서식] 경제적 이익등의 제공 내역에 관한 지출보고서(의료기기 유통 및 판매질서 유지에 관한 규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18618085.xlsx",
+   "size": 13121,
+   "filename": "law-18618085.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18597849",
+ "name": "기본정보ㆍ감독사항ㆍ사업보고서",
+ "cat": "보건·의료",
+ "agency": "기획재정부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소비자생활협동조합법 시행규칙」 [서식 4의4]",
+ "kw": [
+  "기본정보",
+  "감독사항",
+  "사업보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18597849&lsiSeq=291951",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416357",
+   "filename": "[별지 제4호의4서식] 기본정보ㆍ감독사항ㆍ사업보고서(소비자생활협동조합법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416355",
+   "filename": "[별지 제4호의4서식] 기본정보ㆍ감독사항ㆍ사업보고서(소비자생활협동조합법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18597849.xlsx",
+   "size": 8698,
+   "filename": "law-18597849.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18623621",
+ "name": "기능성화장품 변경심사 의뢰서",
+ "cat": "보건·의료",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「화장품법 시행규칙」 [서식 8]",
+ "kw": [
+  "기능성화장품",
+  "변경심사",
+  "의뢰서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18623621&lsiSeq=292311",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851149",
+   "filename": "[별지 제8호서식] 기능성화장품 변경심사 의뢰서(화장품법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851147",
+   "filename": "[별지 제8호서식] 기능성화장품 변경심사 의뢰서(화장품법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18623621.xlsx",
+   "size": 11251,
+   "filename": "law-18623621.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18597847",
+ "name": "총회, 대의원총회 및 이사회 활동 상황 보고서",
+ "cat": "보건·의료",
+ "agency": "기획재정부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「소비자생활협동조합법 시행규칙」 [서식 4의3]",
+ "kw": [
+  "총회",
+  "대의원총회",
+  "이사회",
+  "활동",
+  "상황",
+  "보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18597847&lsiSeq=291951",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416351",
+   "filename": "[별지 제4호의3서식] 총회¸ 대의원총회 및 이사회 활동 상황 보고서(소비자생활협동조합법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416349",
+   "filename": "[별지 제4호의3서식] 총회¸ 대의원총회 및 이사회 활동 상황 보고서(소비자생활협동조합법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18597847.xlsx",
+   "size": 8569,
+   "filename": "law-18597847.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18623615",
+ "name": "맞춤형화장품조제관리사 자격증 발급, 재발급 신청서",
+ "cat": "보건·의료",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「화장품법 시행규칙」 [서식 6의6]",
+ "kw": [
+  "맞춤형화장품조제관리사",
+  "자격증",
+  "발급",
+  "재발급",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18623615&lsiSeq=292311",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851129",
+   "filename": "[별지 제6호의6서식] 맞춤형화장품조제관리사 자격증(발급¸ 재발급)신청서(화장품법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851127",
+   "filename": "[별지 제6호의6서식] 맞춤형화장품조제관리사 자격증(발급¸ 재발급)신청서(화장품법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18623615.xlsx",
+   "size": 8519,
+   "filename": "law-18623615.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18623607",
+ "name": "책임판매관리자, 맞춤형화장품조제관리사 관리업무 비종사신고서",
+ "cat": "보건·의료",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「화장품법 시행규칙」 [서식 6의2]",
+ "kw": [
+  "책임판매관리자",
+  "맞춤형화장품조제관리사",
+  "관리업무",
+  "비종사신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18623607&lsiSeq=292311",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851101",
+   "filename": "[별지 제6호의2서식] (책임판매관리자¸ 맞춤형화장품조제관리사) 관리업무 비종사신고서(화장품법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851099",
+   "filename": "[별지 제6호의2서식] (책임판매관리자¸ 맞춤형화장품조제관리사) 관리업무 비종사신고서(화장품법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18623607.xlsx",
+   "size": 7593,
+   "filename": "law-18623607.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18623645",
+ "name": "원료 사용금지 해제 또는 변경, 사용기준 지정 또는 변경 신청서",
+ "cat": "보건·의료",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「화장품법 시행규칙」 [서식 13의2]",
+ "kw": [
+  "원료",
+  "사용금지",
+  "해제",
+  "또는",
+  "변경",
+  "사용기준",
+  "지정",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18623645&lsiSeq=292311",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851225",
+   "filename": "[별지 제13호의2서식] 원료(사용금지 해제 또는 변경¸ 사용기준 지정 또는 변경)신청서(화장품법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171851223",
+   "filename": "[별지 제13호의2서식] 원료(사용금지 해제 또는 변경¸ 사용기준 지정 또는 변경)신청서(화장품법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18623645.xlsx",
+   "size": 8829,
+   "filename": "law-18623645.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18279347",
+ "name": "가정폭력 관련 상담소 설치신고서",
+ "cat": "교육·학교",
+ "agency": "성평등가족부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「가정폭력방지 및 피해자보호 등에 관한 법률 시행규칙」 [서식 1]",
+ "kw": [
+  "가정폭력",
+  "관련",
+  "상담소",
+  "설치신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18279347&lsiSeq=288069",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166787875",
+   "filename": "[별지 제1호서식] 가정폭력 관련 상담소 설치신고서(가정폭력방지 및 피해자보호 등에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166787873",
+   "filename": "[별지 제1호서식] 가정폭력 관련 상담소 설치신고서(가정폭력방지 및 피해자보호 등에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18279347.xlsx",
+   "size": 10400,
+   "filename": "law-18279347.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18284255",
+ "name": "진료지원업무 교육과정 운영 승인신청서",
+ "cat": "교육·학교",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「간호사의 진료지원업무 수행에 관한 규칙」 [서식 1]",
+ "kw": [
+  "진료지원업무",
+  "교육과정",
+  "운영",
+  "승인신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18284255&lsiSeq=288085",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908113",
+   "filename": "[별지 제1호서식] 진료지원업무 교육과정 운영 승인신청서(간호사의 진료지원업무 수행에 관한 규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166908111",
+   "filename": "[별지 제1호서식] 진료지원업무 교육과정 운영 승인신청서(간호사의 진료지원업무 수행에 관한 규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18284255.xlsx",
+   "size": 7917,
+   "filename": "law-18284255.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18414585",
+ "name": "채석변경신고서",
+ "cat": "계약·하도급",
+ "agency": "산림청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산지관리법 시행규칙」 [서식 23]",
+ "kw": [
+  "채석변경신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18414585&lsiSeq=289043",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168602481",
+   "filename": "[별지 제23호서식] 채석변경신고서(산지관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168602479",
+   "filename": "[별지 제23호서식] 채석변경신고서(산지관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18414585.xlsx",
+   "size": 11670,
+   "filename": "law-18414585.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18414567",
+ "name": "토석채취변경신고서",
+ "cat": "계약·하도급",
+ "agency": "산림청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산지관리법 시행규칙」 [서식 17]",
+ "kw": [
+  "토석채취변경신고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18414567&lsiSeq=289043",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168602415",
+   "filename": "[별지 제17호서식] 토석채취변경신고서(산지관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168602413",
+   "filename": "[별지 제17호서식] 토석채취변경신고서(산지관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18414567.xlsx",
+   "size": 10408,
+   "filename": "law-18414567.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18414531",
+ "name": "산지전용기간 연장허가신청서",
+ "cat": "계약·하도급",
+ "agency": "산림청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「산지관리법 시행규칙」 [서식 8]",
+ "kw": [
+  "산지전용기간",
+  "연장허가신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18414531&lsiSeq=289043",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168602303",
+   "filename": "[별지 제8호서식] 산지전용기간 연장허가신청서(산지관리법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168602301",
+   "filename": "[별지 제8호서식] 산지전용기간 연장허가신청서(산지관리법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18414531.xlsx",
+   "size": 9609,
+   "filename": "law-18414531.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18556533",
+ "name": "국유림 무단 점유ㆍ사용 현지조사서",
+ "cat": "계약·하도급",
+ "agency": "산림청",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국유림의 경영 및 관리에 관한 법률 시행규칙」 [서식 22]",
+ "kw": [
+  "국유림",
+  "무단",
+  "점유",
+  "사용",
+  "현지조사서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18556533&lsiSeq=291401",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170595793",
+   "filename": "[별지 제22호서식] 국유림 무단 점유ㆍ사용 현지조사서(국유림의 경영 및 관리에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170595791",
+   "filename": "[별지 제22호서식] 국유림 무단 점유ㆍ사용 현지조사서(국유림의 경영 및 관리에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18556533.xlsx",
+   "size": 8756,
+   "filename": "law-18556533.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18099445",
+ "name": "아이돌봄서비스제공기관 변경등록신청서",
+ "cat": "복지·사회서비스",
+ "agency": "보건복지부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「아이돌봄 지원법 시행규칙」 [서식 4의6]",
+ "kw": [
+  "아이돌봄서비스제공기관",
+  "변경등록신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18099445&lsiSeq=285573",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163606257",
+   "filename": "[별지 제4호의6서식] 아이돌봄서비스제공기관 변경등록신청서(아이돌봄 지원법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163606255",
+   "filename": "[별지 제4호의6서식] 아이돌봄서비스제공기관 변경등록신청서(아이돌봄 지원법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18099445.xlsx",
+   "size": 9521,
+   "filename": "law-18099445.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18339251",
+ "name": "무대예술 전문인 검정기관 지정, 지정사항변경 신청서",
+ "cat": "문화·관광·체육",
+ "agency": "문화체육관광부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「공연법 시행규칙」 [서식 13의15]",
+ "kw": [
+  "무대예술",
+  "전문인",
+  "검정기관",
+  "지정",
+  "지정사항변경",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18339251&lsiSeq=288509",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546361",
+   "filename": "[별지 제13호의15서식] 무대예술 전문인 검정기관 (지정¸ 지정사항변경) 신청서(공연법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546359",
+   "filename": "[별지 제13호의15서식] 무대예술 전문인 검정기관 (지정¸ 지정사항변경) 신청서(공연법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18339251.xlsx",
+   "size": 7782,
+   "filename": "law-18339251.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18348437",
+ "name": "시장정비사업추진계획 승인추천서",
+ "cat": "문화·관광·체육",
+ "agency": "중소벤처기업부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「전통시장 및 상점가 육성을 위한 특별법 시행규칙」 [서식 8]",
+ "kw": [
+  "시장정비사업추진계획",
+  "승인추천서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18348437&lsiSeq=287039",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167860835",
+   "filename": "[별지 제8호서식] 시장정비사업추진계획 승인추천서(전통시장 및 상점가 육성을 위한 특별법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167860833",
+   "filename": "[별지 제8호서식] 시장정비사업추진계획 승인추천서(전통시장 및 상점가 육성을 위한 특별법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18348437.xlsx",
+   "size": 11935,
+   "filename": "law-18348437.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18339211",
+ "name": "외국인국내공연 추천서, 변경추천서",
+ "cat": "문화·관광·체육",
+ "agency": "문화체육관광부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「공연법 시행규칙」 [서식 7]",
+ "kw": [
+  "외국인국내공연",
+  "추천서",
+  "변경추천서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18339211&lsiSeq=288509",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546223",
+   "filename": "[별지 제7호서식] 외국인국내공연 (추천서¸ 변경추천서)(공연법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546221",
+   "filename": "[별지 제7호서식] 외국인국내공연 (추천서¸ 변경추천서)(공연법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18339211.xlsx",
+   "size": 6282,
+   "filename": "law-18339211.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-18339203",
+ "name": "청소년 유해 공연물, 선전물 확인요청서",
+ "cat": "문화·관광·체육",
+ "agency": "문화체육관광부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「공연법 시행규칙」 [서식 3]",
+ "kw": [
+  "청소년",
+  "유해",
+  "공연물",
+  "선전물",
+  "확인요청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18339203&lsiSeq=288509",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546197",
+   "filename": "[별지 제3호서식] 청소년 유해 (공연물¸ 선전물) 확인요청서(공연법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167546195",
+   "filename": "[별지 제3호서식] 청소년 유해 (공연물¸ 선전물) 확인요청서(공연법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18339203.xlsx",
+   "size": 8570,
+   "filename": "law-18339203.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-17875835",
+ "name": "조직 수입 변경승인 신청서",
+ "cat": "금융·은행",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「인체조직안전에 관한 규칙」 [서식 7]",
+ "kw": [
+  "조직",
+  "수입",
+  "변경승인",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17875835&lsiSeq=282283",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159883621",
+   "filename": "[별지 제7호서식] 조직 수입 변경승인 신청서(인체조직안전에 관한 규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159883619",
+   "filename": "[별지 제7호서식] 조직 수입 변경승인 신청서(인체조직안전에 관한 규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17875835.xlsx",
+   "size": 8752,
+   "filename": "law-17875835.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-8082177",
+ "name": "조직기증자등록기관 지정사항 변경신청서",
+ "cat": "금융·은행",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「인체조직안전 및 관리 등에 관한 법률 시행규칙」 [서식 5]",
+ "kw": [
+  "조직기증자등록기관",
+  "지정사항",
+  "변경신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=8082177&lsiSeq=209992",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=43687201",
+   "filename": "[별지 제5호서식] 조직기증자등록기관 지정사항 변경신청서(인체조직안전 및 관리 등에 관한 법률 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=43687199",
+   "filename": "[별지 제5호서식] 조직기증자등록기관 지정사항 변경신청서(인체조직안전 및 관리 등에 관한 법률 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-8082177.xlsx",
+   "size": 8581,
+   "filename": "law-8082177.xlsx",
+   "label": "엑셀(참고용)",
+   "note": "rough"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "rough",
+ "xlsxOk": false
+},
+{
+ "id": "law-17875839",
+ "name": "조직의 기증ㆍ관리 및 이식 보고서",
+ "cat": "금융·은행",
+ "agency": "식품의약품안전처",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「인체조직안전에 관한 규칙」 [서식 8]",
+ "kw": [
+  "조직의",
+  "기증",
+  "관리",
+  "이식",
+  "보고서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=17875839&lsiSeq=282283",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159883633",
+   "filename": "[별지 제8호서식] 조직의 기증ㆍ관리 및 이식 보고서(인체조직안전에 관한 규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159883631",
+   "filename": "[별지 제8호서식] 조직의 기증ㆍ관리 및 이식 보고서(인체조직안전에 관한 규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-17875839.xlsx",
+   "size": 25294,
+   "filename": "law-17875839.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18465103",
+ "name": "교통신기술 지정증서 재발급 신청서",
+ "cat": "특허·지식재산",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국가통합교통체계효율화법 시행규칙」 [서식 23]",
+ "kw": [
+  "교통신기술",
+  "지정증서",
+  "재발급",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18465103&lsiSeq=289847",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169292863",
+   "filename": "[별지 제23호서식] 교통신기술 지정증서 재발급 신청서(국가통합교통체계효율화법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169292861",
+   "filename": "[별지 제23호서식] 교통신기술 지정증서 재발급 신청서(국가통합교통체계효율화법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18465103.xlsx",
+   "size": 7472,
+   "filename": "law-18465103.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18464699",
+ "name": "평가대행자 등록, 변경등록 신청서",
+ "cat": "특허·지식재산",
+ "agency": "국토교통부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「국가통합교통체계효율화법 시행규칙」 [서식 1]",
+ "kw": [
+  "평가대행자",
+  "등록",
+  "변경등록",
+  "신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18464699&lsiSeq=289847",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169292707",
+   "filename": "[별지 제1호서식] 평가대행자 (등록¸ 변경등록) 신청서(국가통합교통체계효율화법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169292705",
+   "filename": "[별지 제1호서식] 평가대행자 (등록¸ 변경등록) 신청서(국가통합교통체계효율화법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18464699.xlsx",
+   "size": 9079,
+   "filename": "law-18464699.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18285331",
+ "name": "인증검사 대행기관 지정신청서",
+ "cat": "근로복지·산재",
+ "agency": "해양수산부",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「선원법 시행규칙」 [서식 32]",
+ "kw": [
+  "인증검사",
+  "대행기관",
+  "지정신청서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18285331&lsiSeq=288175",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166915407",
+   "filename": "[별지 제32호서식] 인증검사 대행기관 지정신청서(선원법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166915405",
+   "filename": "[별지 제32호서식] 인증검사 대행기관 지정신청서(선원법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18285331.xlsx",
+   "size": 7130,
+   "filename": "law-18285331.xlsx",
+   "label": "엑셀",
+   "note": "clean"
+  }
+ ],
+ "type": "law",
+ "xlsxTier": "clean",
+ "xlsxOk": true
+},
+{
+ "id": "law-18679871",
+ "name": "도산등사실 인정, 불인정 통지서",
+ "cat": "근로복지·산재",
+ "agency": "근로복지공단",
+ "source": "법제처 국가법령정보센터",
+ "basis": "「임금채권보장법 시행규칙」 [서식 2]",
+ "kw": [
+  "도산등사실",
+  "인정",
+  "불인정",
+  "통지서"
+ ],
+ "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18679871&lsiSeq=292613",
+ "pageLabel": "법령 원문·서식 보기",
+ "formats": [
+  {
+   "type": "pdf",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172346907",
+   "filename": "[별지 제2호서식] 도산등사실 (인정¸ 불인정) 통지서(임금채권보장법 시행규칙).pdf"
+  },
+  {
+   "type": "hwp",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172346905",
+   "filename": "[별지 제2호서식] 도산등사실 (인정¸ 불인정) 통지서(임금채권보장법 시행규칙).hwp"
+  },
+  {
+   "type": "xlsx",
+   "url": "forms/xlsx/law-18679871.xlsx",
+   "size": 7180,
+   "filename": "law-18679871.xlsx",
    "label": "엑셀(참고용)",
    "note": "rough"
   }
