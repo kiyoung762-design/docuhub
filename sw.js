@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v85'; // v85: 법원 양식 91종 추가(총 6,631) · v84 부처 재배정(법제처 1,077→317) · v83 서식 1,489종 + PPTX 20종
+const CACHE = 'seosikwang-v86'; // v86: 국민건강보험공단 서식 218종 추가(총 6,849) · v85 법원 양식 91종 · v84 부처 재배정 · v83 서식 1,489종 + PPTX 20종
 const SHELL = ['./', './index.html', './requests.html', './app.js', './requests.js', './rating.js', './guides.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './pkl-auth.js', './sw-sub.js', './forms.js', './examples.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
