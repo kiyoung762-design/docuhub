@@ -5933,5 +5933,7035 @@
   "tier": "reject",
   "file": null,
   "error": "표를 찾지 못함"
+ },
+ "law-18414571": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18414571.xlsx",
+  "error": null
+ },
+ "law-17897237": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17897237.xlsx",
+  "error": null
+ },
+ "law-17897233": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17897233.xlsx",
+  "error": null
+ },
+ "law-17915049": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17915049.xlsx",
+  "error": null
+ },
+ "law-17899679": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17899679.xlsx",
+  "error": null
+ },
+ "law-17897197": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17897197.xlsx",
+  "error": null
+ },
+ "law-15890247": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-15890247.xlsx",
+  "error": null
+ },
+ "law-17915053": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17915053.xlsx",
+  "error": null
+ },
+ "law-17915055": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17915055.xlsx",
+  "error": null
+ },
+ "law-15890249": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-15890249.xlsx",
+  "error": null
+ },
+ "law-18414551": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18414551.xlsx",
+  "error": null
+ },
+ "law-18012503": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18012503.xlsx",
+  "error": null
+ },
+ "law-17915099": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17915099.xlsx",
+  "error": null
+ },
+ "law-18556511": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18556511.xlsx",
+  "error": null
+ },
+ "law-18556495": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18556495.xlsx",
+  "error": null
+ },
+ "law-18414507": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18414507.xlsx",
+  "error": null
+ },
+ "law-15890251": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-15890251.xlsx",
+  "error": null
+ },
+ "law-18556527": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18556527.xlsx",
+  "error": null
+ },
+ "law-15890239": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15890239.xlsx",
+  "error": null
+ },
+ "law-18556501": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18556501.xlsx",
+  "error": null
+ },
+ "law-17899685": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17899685.xlsx",
+  "error": null
+ },
+ "law-18556521": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18556521.xlsx",
+  "error": null
+ },
+ "law-18414623": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18414623.xlsx",
+  "error": null
+ },
+ "law-17899691": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17899691.xlsx",
+  "error": null
+ },
+ "law-17899689": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17899689.xlsx",
+  "error": null
+ },
+ "law-18074745": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18074745.xlsx",
+  "error": null
+ },
+ "law-4811228": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-4811228.xlsx",
+  "error": null
+ },
+ "law-17915251": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17915251.xlsx",
+  "error": null
+ },
+ "law-18414513": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18414513.xlsx",
+  "error": null
+ },
+ "law-18133067": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18133067.xlsx",
+  "error": null
+ },
+ "law-17812699": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17812699.xlsx",
+  "error": null
+ },
+ "law-17812697": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17812697.xlsx",
+  "error": null
+ },
+ "law-16959221": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16959221.xlsx",
+  "error": null
+ },
+ "law-16959229": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16959229.xlsx",
+  "error": null
+ },
+ "law-18498629": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18498629.xlsx",
+  "error": null
+ },
+ "law-6072027": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-6072027.xlsx",
+  "error": null
+ },
+ "law-18133063": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18133063.xlsx",
+  "error": null
+ },
+ "law-18057293": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18057293.xlsx",
+  "error": null
+ },
+ "law-18499585": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18499585.xlsx",
+  "error": null
+ },
+ "law-18421845": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18421845.xlsx",
+  "error": null
+ },
+ "law-18177031": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18177031.xlsx",
+  "error": null
+ },
+ "law-17742819": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17742819.xlsx",
+  "error": null
+ },
+ "law-17742805": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17742805.xlsx",
+  "error": null
+ },
+ "law-17830453": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17830453.xlsx",
+  "error": null
+ },
+ "law-18421851": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18421851.xlsx",
+  "error": null
+ },
+ "law-18339161": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18339161.xlsx",
+  "error": null
+ },
+ "law-17812717": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17812717.xlsx",
+  "error": null
+ },
+ "law-17832009": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17832009.xlsx",
+  "error": null
+ },
+ "law-16567875": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16567875.xlsx",
+  "error": null
+ },
+ "law-18057305": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18057305.xlsx",
+  "error": null
+ },
+ "law-18687515": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18687515.xlsx",
+  "error": null
+ },
+ "law-17812713": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17812713.xlsx",
+  "error": null
+ },
+ "law-17623839": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17623839.xlsx",
+  "error": null
+ },
+ "law-18421815": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18421815.xlsx",
+  "error": null
+ },
+ "law-18133069": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18133069.xlsx",
+  "error": null
+ },
+ "law-17223319": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17223319.xlsx",
+  "error": null
+ },
+ "law-18421841": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18421841.xlsx",
+  "error": null
+ },
+ "law-17742813": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17742813.xlsx",
+  "error": null
+ },
+ "law-18133047": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18133047.xlsx",
+  "error": null
+ },
+ "law-18177071": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18177071.xlsx",
+  "error": null
+ },
+ "law-16660923": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16660923.xlsx",
+  "error": null
+ },
+ "law-18177043": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18177043.xlsx",
+  "error": null
+ },
+ "law-17222989": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17222989.xlsx",
+  "error": null
+ },
+ "law-18339153": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18339153.xlsx",
+  "error": null
+ },
+ "law-18499577": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18499577.xlsx",
+  "error": null
+ },
+ "law-18497027": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18497027.xlsx",
+  "error": null
+ },
+ "law-18339151": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18339151.xlsx",
+  "error": null
+ },
+ "law-18057283": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18057283.xlsx",
+  "error": null
+ },
+ "law-18497085": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18497085.xlsx",
+  "error": null
+ },
+ "law-16378297": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16378297.xlsx",
+  "error": null
+ },
+ "law-16660925": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16660925.xlsx",
+  "error": null
+ },
+ "law-16660967": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16660967.xlsx",
+  "error": null
+ },
+ "law-17222997": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17222997.xlsx",
+  "error": null
+ },
+ "law-17812715": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17812715.xlsx",
+  "error": null
+ },
+ "law-17812695": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17812695.xlsx",
+  "error": null
+ },
+ "law-17830535": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17830535.xlsx",
+  "error": null
+ },
+ "law-17831977": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17831977.xlsx",
+  "error": null
+ },
+ "law-17812703": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17812703.xlsx",
+  "error": null
+ },
+ "law-18190915": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18190915.xlsx",
+  "error": null
+ },
+ "law-18190963": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18190963.xlsx",
+  "error": null
+ },
+ "law-18133073": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18133073.xlsx",
+  "error": null
+ },
+ "law-18133055": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18133055.xlsx",
+  "error": null
+ },
+ "law-18499525": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18499525.xlsx",
+  "error": null
+ },
+ "law-18499569": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18499569.xlsx",
+  "error": null
+ },
+ "law-18499539": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18499539.xlsx",
+  "error": null
+ },
+ "law-17222987": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17222987.xlsx",
+  "error": null
+ },
+ "law-16378285": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16378285.xlsx",
+  "error": null
+ },
+ "law-18453495": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18453495.xlsx",
+  "error": null
+ },
+ "law-17222993": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17222993.xlsx",
+  "error": null
+ },
+ "law-16660931": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16660931.xlsx",
+  "error": null
+ },
+ "law-17832043": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17832043.xlsx",
+  "error": null
+ },
+ "law-17742811": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17742811.xlsx",
+  "error": null
+ },
+ "law-18339147": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18339147.xlsx",
+  "error": null
+ },
+ "law-18340481": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18340481.xlsx",
+  "error": null
+ },
+ "law-18138807": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18138807.xlsx",
+  "error": null
+ },
+ "law-18500443": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18500443.xlsx",
+  "error": null
+ },
+ "law-17975401": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17975401.xlsx",
+  "error": null
+ },
+ "law-17752509": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17752509.xlsx",
+  "error": null
+ },
+ "law-18500445": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18500445.xlsx",
+  "error": null
+ },
+ "law-17702483": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17702483.xlsx",
+  "error": null
+ },
+ "law-17702475": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17702475.xlsx",
+  "error": null
+ },
+ "law-18344091": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18344091.xlsx",
+  "error": null
+ },
+ "law-16400975": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16400975.xlsx",
+  "error": null
+ },
+ "law-17902529": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17902529.xlsx",
+  "error": null
+ },
+ "law-16378265": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16378265.xlsx",
+  "error": null
+ },
+ "law-18177057": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18177057.xlsx",
+  "error": null
+ },
+ "law-17830425": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17830425.xlsx",
+  "error": null
+ },
+ "law-17831965": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17831965.xlsx",
+  "error": null
+ },
+ "law-17812729": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17812729.xlsx",
+  "error": null
+ },
+ "law-16660929": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16660929.xlsx",
+  "error": null
+ },
+ "law-16660927": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16660927.xlsx",
+  "error": null
+ },
+ "law-18177061": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18177061.xlsx",
+  "error": null
+ },
+ "law-18499541": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18499541.xlsx",
+  "error": null
+ },
+ "law-16481439": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16481439.xlsx",
+  "error": null
+ },
+ "law-18344093": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18344093.xlsx",
+  "error": null
+ },
+ "law-18339609": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18339609.xlsx",
+  "error": null
+ },
+ "law-16481441": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16481441.xlsx",
+  "error": null
+ },
+ "law-18500463": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18500463.xlsx",
+  "error": null
+ },
+ "law-18190917": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18190917.xlsx",
+  "error": null
+ },
+ "law-16660945": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16660945.xlsx",
+  "error": null
+ },
+ "law-16709539": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16709539.xlsx",
+  "error": null
+ },
+ "law-18339271": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18339271.xlsx",
+  "error": null
+ },
+ "law-18133051": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18133051.xlsx",
+  "error": null
+ },
+ "law-17812693": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17812693.xlsx",
+  "error": null
+ },
+ "law-15143453": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-15143453.xlsx",
+  "error": null
+ },
+ "law-18551363": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18551363.xlsx",
+  "error": null
+ },
+ "law-16400957": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16400957.xlsx",
+  "error": null
+ },
+ "law-18190965": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18190965.xlsx",
+  "error": null
+ },
+ "law-18099453": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18099453.xlsx",
+  "error": null
+ },
+ "law-18099447": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18099447.xlsx",
+  "error": null
+ },
+ "law-18075349": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18075349.xlsx",
+  "error": null
+ },
+ "law-17702465": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17702465.xlsx",
+  "error": null
+ },
+ "law-17812727": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17812727.xlsx",
+  "error": null
+ },
+ "law-7450944": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-7450944.xlsx",
+  "error": null
+ },
+ "law-18345705": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18345705.xlsx",
+  "error": null
+ },
+ "law-5363742": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-5363742.xlsx",
+  "error": null
+ },
+ "law-18568007": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18568007.xlsx",
+  "error": null
+ },
+ "law-17876969": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17876969.xlsx",
+  "error": null
+ },
+ "law-18345711": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18345711.xlsx",
+  "error": null
+ },
+ "law-18015593": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18015593.xlsx",
+  "error": null
+ },
+ "law-14417701": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-14417701.xlsx",
+  "error": null
+ },
+ "law-18003301": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18003301.xlsx",
+  "error": null
+ },
+ "law-18003297": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18003297.xlsx",
+  "error": null
+ },
+ "law-18003303": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18003303.xlsx",
+  "error": null
+ },
+ "law-17876983": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17876983.xlsx",
+  "error": null
+ },
+ "law-7450940": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-7450940.xlsx",
+  "error": null
+ },
+ "law-18247473": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18247473.xlsx",
+  "error": null
+ },
+ "law-7450941": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-7450941.xlsx",
+  "error": null
+ },
+ "law-17876995": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17876995.xlsx",
+  "error": null
+ },
+ "law-15743715": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15743715.xlsx",
+  "error": null
+ },
+ "law-17712919": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17712919.xlsx",
+  "error": null
+ },
+ "law-17973313": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17973313.xlsx",
+  "error": null
+ },
+ "law-18345661": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18345661.xlsx",
+  "error": null
+ },
+ "law-18285789": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18285789.xlsx",
+  "error": null
+ },
+ "law-18003293": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18003293.xlsx",
+  "error": null
+ },
+ "law-17876971": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17876971.xlsx",
+  "error": null
+ },
+ "law-17876985": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17876985.xlsx",
+  "error": null
+ },
+ "law-17973339": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17973339.xlsx",
+  "error": null
+ },
+ "law-18337099": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18337099.xlsx",
+  "error": null
+ },
+ "law-15743705": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15743705.xlsx",
+  "error": null
+ },
+ "law-18553189": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18553189.xlsx",
+  "error": null
+ },
+ "law-5363739": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-5363739.xlsx",
+  "error": null
+ },
+ "law-18247381": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18247381.xlsx",
+  "error": null
+ },
+ "law-18337093": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18337093.xlsx",
+  "error": null
+ },
+ "law-14417747": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-14417747.xlsx",
+  "error": null
+ },
+ "law-14417735": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-14417735.xlsx",
+  "error": null
+ },
+ "law-18553193": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18553193.xlsx",
+  "error": null
+ },
+ "law-18285791": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18285791.xlsx",
+  "error": null
+ },
+ "law-5363722": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-5363722.xlsx",
+  "error": null
+ },
+ "law-17876981": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17876981.xlsx",
+  "error": null
+ },
+ "law-18003291": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18003291.xlsx",
+  "error": null
+ },
+ "law-5363737": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-5363737.xlsx",
+  "error": null
+ },
+ "law-18615693": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18615693.xlsx",
+  "error": null
+ },
+ "law-15293675": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15293675.xlsx",
+  "error": null
+ },
+ "law-17992451": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17992451.xlsx",
+  "error": null
+ },
+ "law-18247507": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18247507.xlsx",
+  "error": null
+ },
+ "law-18247443": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18247443.xlsx",
+  "error": null
+ },
+ "law-18553299": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18553299.xlsx",
+  "error": null
+ },
+ "law-17992425": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17992425.xlsx",
+  "error": null
+ },
+ "law-17992443": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17992443.xlsx",
+  "error": null
+ },
+ "law-18345649": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18345649.xlsx",
+  "error": null
+ },
+ "law-17992419": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17992419.xlsx",
+  "error": null
+ },
+ "law-17876979": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17876979.xlsx",
+  "error": null
+ },
+ "law-17639067": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17639067.xlsx",
+  "error": null
+ },
+ "law-18015569": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18015569.xlsx",
+  "error": null
+ },
+ "law-18015571": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18015571.xlsx",
+  "error": null
+ },
+ "law-18615667": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18615667.xlsx",
+  "error": null
+ },
+ "law-18615665": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18615665.xlsx",
+  "error": null
+ },
+ "law-18015527": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18015527.xlsx",
+  "error": null
+ },
+ "law-18015679": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18015679.xlsx",
+  "error": null
+ },
+ "law-14418565": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-14418565.xlsx",
+  "error": null
+ },
+ "law-18174157": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18174157.xlsx",
+  "error": null
+ },
+ "law-18470767": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18470767.xlsx",
+  "error": null
+ },
+ "law-18606381": {
+  "tier": "reject",
+  "file": null,
+  "error": "표를 찾지 못함"
+ },
+ "law-18597975": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18597975.xlsx",
+  "error": null
+ },
+ "law-18615647": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18615647.xlsx",
+  "error": null
+ },
+ "law-18568025": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18568025.xlsx",
+  "error": null
+ },
+ "law-18015745": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18015745.xlsx",
+  "error": null
+ },
+ "law-17973325": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17973325.xlsx",
+  "error": null
+ },
+ "law-18015719": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18015719.xlsx",
+  "error": null
+ },
+ "law-18345673": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18345673.xlsx",
+  "error": null
+ },
+ "law-14417717": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-14417717.xlsx",
+  "error": null
+ },
+ "law-14417723": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-14417723.xlsx",
+  "error": null
+ },
+ "law-17973337": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17973337.xlsx",
+  "error": null
+ },
+ "law-18615643": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18615643.xlsx",
+  "error": null
+ },
+ "law-5460463": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-5460463.xlsx",
+  "error": null
+ },
+ "law-18247379": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18247379.xlsx",
+  "error": null
+ },
+ "law-18247377": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18247377.xlsx",
+  "error": null
+ },
+ "law-14417739": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-14417739.xlsx",
+  "error": null
+ },
+ "law-14417745": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-14417745.xlsx",
+  "error": null
+ },
+ "law-14417727": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-14417727.xlsx",
+  "error": null
+ },
+ "law-18247461": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18247461.xlsx",
+  "error": null
+ },
+ "law-18247493": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18247493.xlsx",
+  "error": null
+ },
+ "law-18615675": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18615675.xlsx",
+  "error": null
+ },
+ "law-17789947": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17789947.xlsx",
+  "error": null
+ },
+ "law-18470763": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18470763.xlsx",
+  "error": null
+ },
+ "law-17711837": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17711837.xlsx",
+  "error": null
+ },
+ "law-18174199": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18174199.xlsx",
+  "error": null
+ },
+ "law-18345719": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18345719.xlsx",
+  "error": null
+ },
+ "law-18247501": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18247501.xlsx",
+  "error": null
+ },
+ "law-18247499": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18247499.xlsx",
+  "error": null
+ },
+ "law-18458101": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18458101.xlsx",
+  "error": null
+ },
+ "law-18613051": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18613051.xlsx",
+  "error": null
+ },
+ "law-18612837": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18612837.xlsx",
+  "error": null
+ },
+ "law-18612899": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18612899.xlsx",
+  "error": null
+ },
+ "law-18676821": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18676821.xlsx",
+  "error": null
+ },
+ "law-18676681": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18676681.xlsx",
+  "error": null
+ },
+ "law-18676619": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18676619.xlsx",
+  "error": null
+ },
+ "law-18171221": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18171221.xlsx",
+  "error": null
+ },
+ "law-18612887": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18612887.xlsx",
+  "error": null
+ },
+ "law-18706445": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18706445.xlsx",
+  "error": null
+ },
+ "law-18706535": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18706535.xlsx",
+  "error": null
+ },
+ "law-18706583": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18706583.xlsx",
+  "error": null
+ },
+ "law-18706585": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18706585.xlsx",
+  "error": null
+ },
+ "law-18706699": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18706699.xlsx",
+  "error": null
+ },
+ "law-18706469": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18706469.xlsx",
+  "error": null
+ },
+ "law-18171165": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18171165.xlsx",
+  "error": null
+ },
+ "law-18613013": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18613013.xlsx",
+  "error": null
+ },
+ "law-18706627": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18706627.xlsx",
+  "error": null
+ },
+ "law-18706793": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18706793.xlsx",
+  "error": null
+ },
+ "law-18613011": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18613011.xlsx",
+  "error": null
+ },
+ "law-18706579": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18706579.xlsx",
+  "error": null
+ },
+ "law-18706567": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18706567.xlsx",
+  "error": null
+ },
+ "law-18612843": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18612843.xlsx",
+  "error": null
+ },
+ "law-18612871": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18612871.xlsx",
+  "error": null
+ },
+ "law-18706759": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18706759.xlsx",
+  "error": null
+ },
+ "law-18706691": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18706691.xlsx",
+  "error": null
+ },
+ "law-18706631": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18706631.xlsx",
+  "error": null
+ },
+ "law-18612879": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18612879.xlsx",
+  "error": null
+ },
+ "law-18706569": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18706569.xlsx",
+  "error": null
+ },
+ "law-18458047": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18458047.xlsx",
+  "error": null
+ },
+ "law-18458075": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18458075.xlsx",
+  "error": null
+ },
+ "law-18612865": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18612865.xlsx",
+  "error": null
+ },
+ "law-18676523": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18676523.xlsx",
+  "error": null
+ },
+ "law-18637843": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18637843.xlsx",
+  "error": null
+ },
+ "law-18676721": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18676721.xlsx",
+  "error": null
+ },
+ "law-18613045": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18613045.xlsx",
+  "error": null
+ },
+ "law-18613133": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18613133.xlsx",
+  "error": null
+ },
+ "law-18681717": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18681717.xlsx",
+  "error": null
+ },
+ "law-18676501": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18676501.xlsx",
+  "error": null
+ },
+ "law-18612915": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18612915.xlsx",
+  "error": null
+ },
+ "law-18637845": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18637845.xlsx",
+  "error": null
+ },
+ "law-18706657": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18706657.xlsx",
+  "error": null
+ },
+ "law-18613081": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18613081.xlsx",
+  "error": null
+ },
+ "law-18676729": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18676729.xlsx",
+  "error": null
+ },
+ "law-18613135": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18613135.xlsx",
+  "error": null
+ },
+ "law-18676579": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18676579.xlsx",
+  "error": null
+ },
+ "law-18613009": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18613009.xlsx",
+  "error": null
+ },
+ "law-18637971": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18637971.xlsx",
+  "error": null
+ },
+ "law-18613087": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18613087.xlsx",
+  "error": null
+ },
+ "law-18676553": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18676553.xlsx",
+  "error": null
+ },
+ "law-18706557": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18706557.xlsx",
+  "error": null
+ },
+ "law-18637959": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18637959.xlsx",
+  "error": null
+ },
+ "law-18637949": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18637949.xlsx",
+  "error": null
+ },
+ "law-18706747": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18706747.xlsx",
+  "error": null
+ },
+ "law-18171303": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18171303.xlsx",
+  "error": null
+ },
+ "law-18706607": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18706607.xlsx",
+  "error": null
+ },
+ "law-18706743": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18706743.xlsx",
+  "error": null
+ },
+ "law-18171223": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18171223.xlsx",
+  "error": null
+ },
+ "law-18637891": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18637891.xlsx",
+  "error": null
+ },
+ "law-18706505": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18706505.xlsx",
+  "error": null
+ },
+ "law-18613067": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18613067.xlsx",
+  "error": null
+ },
+ "law-18637865": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18637865.xlsx",
+  "error": null
+ },
+ "law-18706589": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18706589.xlsx",
+  "error": null
+ },
+ "law-18637937": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18637937.xlsx",
+  "error": null
+ },
+ "law-18706613": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18706613.xlsx",
+  "error": null
+ },
+ "law-18685705": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18685705.xlsx",
+  "error": null
+ },
+ "law-18168955": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18168955.xlsx",
+  "error": null
+ },
+ "law-18685701": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18685701.xlsx",
+  "error": null
+ },
+ "law-18286395": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18286395.xlsx",
+  "error": null
+ },
+ "law-17124855": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17124855.xlsx",
+  "error": null
+ },
+ "law-18552539": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18552539.xlsx",
+  "error": null
+ },
+ "law-18286399": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18286399.xlsx",
+  "error": null
+ },
+ "law-18058379": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18058379.xlsx",
+  "error": null
+ },
+ "law-17920371": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17920371.xlsx",
+  "error": null
+ },
+ "law-17124849": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17124849.xlsx",
+  "error": null
+ },
+ "law-18168953": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18168953.xlsx",
+  "error": null
+ },
+ "law-18168961": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18168961.xlsx",
+  "error": null
+ },
+ "law-18552533": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18552533.xlsx",
+  "error": null
+ },
+ "law-18427477": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18427477.xlsx",
+  "error": null
+ },
+ "law-18286377": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18286377.xlsx",
+  "error": null
+ },
+ "law-18552653": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18552653.xlsx",
+  "error": null
+ },
+ "law-18175439": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18175439.xlsx",
+  "error": null
+ },
+ "law-18058351": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18058351.xlsx",
+  "error": null
+ },
+ "law-18058343": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18058343.xlsx",
+  "error": null
+ },
+ "law-18058319": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18058319.xlsx",
+  "error": null
+ },
+ "law-18168963": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18168963.xlsx",
+  "error": null
+ },
+ "law-18168943": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18168943.xlsx",
+  "error": null
+ },
+ "law-18168947": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18168947.xlsx",
+  "error": null
+ },
+ "law-18161525": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18161525.xlsx",
+  "error": null
+ },
+ "law-18191287": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18191287.xlsx",
+  "error": null
+ },
+ "law-18438133": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18438133.xlsx",
+  "error": null
+ },
+ "law-18437939": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18437939.xlsx",
+  "error": null
+ },
+ "law-18045783": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18045783.xlsx",
+  "error": null
+ },
+ "law-18437611": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437611.xlsx",
+  "error": null
+ },
+ "law-18161563": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161563.xlsx",
+  "error": null
+ },
+ "law-18437557": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437557.xlsx",
+  "error": null
+ },
+ "law-18410751": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410751.xlsx",
+  "error": null
+ },
+ "law-18068003": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18068003.xlsx",
+  "error": null
+ },
+ "law-18161425": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161425.xlsx",
+  "error": null
+ },
+ "law-18067949": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18067949.xlsx",
+  "error": null
+ },
+ "law-18437895": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437895.xlsx",
+  "error": null
+ },
+ "law-18068015": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18068015.xlsx",
+  "error": null
+ },
+ "law-18161371": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161371.xlsx",
+  "error": null
+ },
+ "law-18502959": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18502959.xlsx",
+  "error": null
+ },
+ "law-18438049": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18438049.xlsx",
+  "error": null
+ },
+ "law-18438135": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18438135.xlsx",
+  "error": null
+ },
+ "law-18438289": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18438289.xlsx",
+  "error": null
+ },
+ "law-18502939": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18502939.xlsx",
+  "error": null
+ },
+ "law-18044619": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18044619.xlsx",
+  "error": null
+ },
+ "law-18067967": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18067967.xlsx",
+  "error": null
+ },
+ "law-18161569": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161569.xlsx",
+  "error": null
+ },
+ "law-18437961": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18437961.xlsx",
+  "error": null
+ },
+ "law-18437603": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437603.xlsx",
+  "error": null
+ },
+ "law-18437951": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437951.xlsx",
+  "error": null
+ },
+ "law-18438285": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18438285.xlsx",
+  "error": null
+ },
+ "law-18437615": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437615.xlsx",
+  "error": null
+ },
+ "law-18191599": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18191599.xlsx",
+  "error": null
+ },
+ "law-18191423": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18191423.xlsx",
+  "error": null
+ },
+ "law-18410807": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410807.xlsx",
+  "error": null
+ },
+ "law-18191601": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18191601.xlsx",
+  "error": null
+ },
+ "law-18410817": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410817.xlsx",
+  "error": null
+ },
+ "law-18045855": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18045855.xlsx",
+  "error": null
+ },
+ "law-18438139": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18438139.xlsx",
+  "error": null
+ },
+ "law-18503041": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18503041.xlsx",
+  "error": null
+ },
+ "law-18437809": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437809.xlsx",
+  "error": null
+ },
+ "law-18502543": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18502543.xlsx",
+  "error": null
+ },
+ "law-18438111": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18438111.xlsx",
+  "error": null
+ },
+ "law-18502603": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18502603.xlsx",
+  "error": null
+ },
+ "law-18068071": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18068071.xlsx",
+  "error": null
+ },
+ "law-18068111": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18068111.xlsx",
+  "error": null
+ },
+ "law-18438161": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18438161.xlsx",
+  "error": null
+ },
+ "law-18044587": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18044587.xlsx",
+  "error": null
+ },
+ "law-18410657": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410657.xlsx",
+  "error": null
+ },
+ "law-18191435": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18191435.xlsx",
+  "error": null
+ },
+ "law-18161379": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161379.xlsx",
+  "error": null
+ },
+ "law-18502953": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18502953.xlsx",
+  "error": null
+ },
+ "law-18045839": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18045839.xlsx",
+  "error": null
+ },
+ "law-18045841": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18045841.xlsx",
+  "error": null
+ },
+ "law-18438321": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18438321.xlsx",
+  "error": null
+ },
+ "law-18502943": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18502943.xlsx",
+  "error": null
+ },
+ "law-18161389": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18161389.xlsx",
+  "error": null
+ },
+ "law-18437941": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437941.xlsx",
+  "error": null
+ },
+ "law-18161399": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161399.xlsx",
+  "error": null
+ },
+ "law-18410901": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410901.xlsx",
+  "error": null
+ },
+ "law-18438315": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18438315.xlsx",
+  "error": null
+ },
+ "law-18410827": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410827.xlsx",
+  "error": null
+ },
+ "law-17936369": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17936369.xlsx",
+  "error": null
+ },
+ "law-18045395": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18045395.xlsx",
+  "error": null
+ },
+ "law-18020417": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18020417.xlsx",
+  "error": null
+ },
+ "law-18020265": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18020265.xlsx",
+  "error": null
+ },
+ "law-18020263": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18020263.xlsx",
+  "error": null
+ },
+ "law-18020423": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18020423.xlsx",
+  "error": null
+ },
+ "law-18044833": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18044833.xlsx",
+  "error": null
+ },
+ "law-18020425": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18020425.xlsx",
+  "error": null
+ },
+ "law-18410909": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410909.xlsx",
+  "error": null
+ },
+ "law-18437917": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437917.xlsx",
+  "error": null
+ },
+ "law-18437693": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437693.xlsx",
+  "error": null
+ },
+ "law-18410787": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410787.xlsx",
+  "error": null
+ },
+ "law-18161725": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161725.xlsx",
+  "error": null
+ },
+ "law-18067717": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18067717.xlsx",
+  "error": null
+ },
+ "law-18438065": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18438065.xlsx",
+  "error": null
+ },
+ "law-18191473": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18191473.xlsx",
+  "error": null
+ },
+ "law-18191489": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18191489.xlsx",
+  "error": null
+ },
+ "law-18437829": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437829.xlsx",
+  "error": null
+ },
+ "law-18067685": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18067685.xlsx",
+  "error": null
+ },
+ "law-18161375": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18161375.xlsx",
+  "error": null
+ },
+ "law-18438251": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18438251.xlsx",
+  "error": null
+ },
+ "law-18191467": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18191467.xlsx",
+  "error": null
+ },
+ "law-18437873": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437873.xlsx",
+  "error": null
+ },
+ "law-18437591": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18437591.xlsx",
+  "error": null
+ },
+ "law-18161305": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161305.xlsx",
+  "error": null
+ },
+ "law-18024221": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18024221.xlsx",
+  "error": null
+ },
+ "law-18410629": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410629.xlsx",
+  "error": null
+ },
+ "law-18161309": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161309.xlsx",
+  "error": null
+ },
+ "law-18044651": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18044651.xlsx",
+  "error": null
+ },
+ "law-18024215": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18024215.xlsx",
+  "error": null
+ },
+ "law-18044589": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18044589.xlsx",
+  "error": null
+ },
+ "law-18410811": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410811.xlsx",
+  "error": null
+ },
+ "law-18437805": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437805.xlsx",
+  "error": null
+ },
+ "law-18161545": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161545.xlsx",
+  "error": null
+ },
+ "law-18161301": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161301.xlsx",
+  "error": null
+ },
+ "law-18410591": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410591.xlsx",
+  "error": null
+ },
+ "law-18161539": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161539.xlsx",
+  "error": null
+ },
+ "law-18161561": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161561.xlsx",
+  "error": null
+ },
+ "law-18161559": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161559.xlsx",
+  "error": null
+ },
+ "law-18161767": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161767.xlsx",
+  "error": null
+ },
+ "law-18410849": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410849.xlsx",
+  "error": null
+ },
+ "law-18161599": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161599.xlsx",
+  "error": null
+ },
+ "law-18161623": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161623.xlsx",
+  "error": null
+ },
+ "law-18410595": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410595.xlsx",
+  "error": null
+ },
+ "law-18410613": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410613.xlsx",
+  "error": null
+ },
+ "law-18410615": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18410615.xlsx",
+  "error": null
+ },
+ "law-18044645": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18044645.xlsx",
+  "error": null
+ },
+ "law-18161581": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161581.xlsx",
+  "error": null
+ },
+ "law-18437733": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437733.xlsx",
+  "error": null
+ },
+ "law-18044633": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18044633.xlsx",
+  "error": null
+ },
+ "law-18161387": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161387.xlsx",
+  "error": null
+ },
+ "law-18438061": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18438061.xlsx",
+  "error": null
+ },
+ "law-18161619": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161619.xlsx",
+  "error": null
+ },
+ "law-18437555": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18437555.xlsx",
+  "error": null
+ },
+ "law-18437607": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437607.xlsx",
+  "error": null
+ },
+ "law-18410589": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410589.xlsx",
+  "error": null
+ },
+ "law-18438317": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18438317.xlsx",
+  "error": null
+ },
+ "law-18410853": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410853.xlsx",
+  "error": null
+ },
+ "law-18161297": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161297.xlsx",
+  "error": null
+ },
+ "law-18045869": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18045869.xlsx",
+  "error": null
+ },
+ "law-18045873": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18045873.xlsx",
+  "error": null
+ },
+ "law-18161365": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161365.xlsx",
+  "error": null
+ },
+ "law-18437755": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437755.xlsx",
+  "error": null
+ },
+ "law-18045885": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18045885.xlsx",
+  "error": null
+ },
+ "law-18161625": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161625.xlsx",
+  "error": null
+ },
+ "law-18410619": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410619.xlsx",
+  "error": null
+ },
+ "law-18410635": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410635.xlsx",
+  "error": null
+ },
+ "law-18161311": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18161311.xlsx",
+  "error": null
+ },
+ "law-18437785": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437785.xlsx",
+  "error": null
+ },
+ "law-18437721": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437721.xlsx",
+  "error": null
+ },
+ "law-18161633": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18161633.xlsx",
+  "error": null
+ },
+ "law-18438097": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18438097.xlsx",
+  "error": null
+ },
+ "law-18410593": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410593.xlsx",
+  "error": null
+ },
+ "law-18161615": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161615.xlsx",
+  "error": null
+ },
+ "law-18045851": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18045851.xlsx",
+  "error": null
+ },
+ "law-18191381": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18191381.xlsx",
+  "error": null
+ },
+ "law-18410693": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410693.xlsx",
+  "error": null
+ },
+ "law-18437795": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437795.xlsx",
+  "error": null
+ },
+ "law-18410641": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18410641.xlsx",
+  "error": null
+ },
+ "law-18045847": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18045847.xlsx",
+  "error": null
+ },
+ "law-18437843": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437843.xlsx",
+  "error": null
+ },
+ "law-18161549": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161549.xlsx",
+  "error": null
+ },
+ "law-18438309": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18438309.xlsx",
+  "error": null
+ },
+ "law-18438329": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18438329.xlsx",
+  "error": null
+ },
+ "law-18410871": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18410871.xlsx",
+  "error": null
+ },
+ "law-18044669": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18044669.xlsx",
+  "error": null
+ },
+ "law-18045875": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18045875.xlsx",
+  "error": null
+ },
+ "law-18437823": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437823.xlsx",
+  "error": null
+ },
+ "law-18161595": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161595.xlsx",
+  "error": null
+ },
+ "law-18044647": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18044647.xlsx",
+  "error": null
+ },
+ "law-18191477": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18191477.xlsx",
+  "error": null
+ },
+ "law-18410655": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18410655.xlsx",
+  "error": null
+ },
+ "law-18161621": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161621.xlsx",
+  "error": null
+ },
+ "law-18045871": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18045871.xlsx",
+  "error": null
+ },
+ "law-18010079": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18010079.xlsx",
+  "error": null
+ },
+ "law-18695283": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18695283.xlsx",
+  "error": null
+ },
+ "law-18570913": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18570913.xlsx",
+  "error": null
+ },
+ "law-17288033": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17288033.xlsx",
+  "error": null
+ },
+ "law-18194597": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18194597.xlsx",
+  "error": null
+ },
+ "law-18009953": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18009953.xlsx",
+  "error": null
+ },
+ "law-18570961": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18570961.xlsx",
+  "error": null
+ },
+ "law-18680651": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18680651.xlsx",
+  "error": null
+ },
+ "law-18570985": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18570985.xlsx",
+  "error": null
+ },
+ "law-18570965": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18570965.xlsx",
+  "error": null
+ },
+ "law-18571005": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18571005.xlsx",
+  "error": null
+ },
+ "law-18680577": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18680577.xlsx",
+  "error": null
+ },
+ "law-16172499": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16172499.xlsx",
+  "error": null
+ },
+ "law-16172497": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16172497.xlsx",
+  "error": null
+ },
+ "law-18194585": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18194585.xlsx",
+  "error": null
+ },
+ "law-17288027": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17288027.xlsx",
+  "error": null
+ },
+ "law-18570903": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18570903.xlsx",
+  "error": null
+ },
+ "law-18695353": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18695353.xlsx",
+  "error": null
+ },
+ "law-17288053": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17288053.xlsx",
+  "error": null
+ },
+ "law-18680655": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18680655.xlsx",
+  "error": null
+ },
+ "law-18194613": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18194613.xlsx",
+  "error": null
+ },
+ "law-18680663": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18680663.xlsx",
+  "error": null
+ },
+ "law-16172519": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16172519.xlsx",
+  "error": null
+ },
+ "law-16172521": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16172521.xlsx",
+  "error": null
+ },
+ "law-18570899": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18570899.xlsx",
+  "error": null
+ },
+ "law-18695301": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18695301.xlsx",
+  "error": null
+ },
+ "law-17882151": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17882151.xlsx",
+  "error": null
+ },
+ "law-18437479": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18437479.xlsx",
+  "error": null
+ },
+ "law-14589745": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-14589745.xlsx",
+  "error": null
+ },
+ "law-18679095": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18679095.xlsx",
+  "error": null
+ },
+ "law-18695295": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18695295.xlsx",
+  "error": null
+ },
+ "law-18679091": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18679091.xlsx",
+  "error": null
+ },
+ "law-15123443": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15123443.xlsx",
+  "error": null
+ },
+ "law-18563859": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18563859.xlsx",
+  "error": null
+ },
+ "law-15123447": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15123447.xlsx",
+  "error": null
+ },
+ "law-18502713": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18502713.xlsx",
+  "error": null
+ },
+ "law-18563663": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18563663.xlsx",
+  "error": null
+ },
+ "law-18105541": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18105541.xlsx",
+  "error": null
+ },
+ "law-18105567": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18105567.xlsx",
+  "error": null
+ },
+ "law-15123445": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15123445.xlsx",
+  "error": null
+ },
+ "law-18471277": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18471277.xlsx",
+  "error": null
+ },
+ "law-18685623": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18685623.xlsx",
+  "error": null
+ },
+ "law-6243894": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-6243894.xlsx",
+  "error": null
+ },
+ "law-18503983": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18503983.xlsx",
+  "error": null
+ },
+ "law-18502733": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18502733.xlsx",
+  "error": null
+ },
+ "law-18284333": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18284333.xlsx",
+  "error": null
+ },
+ "law-18582987": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18582987.xlsx",
+  "error": null
+ },
+ "law-17636453": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17636453.xlsx",
+  "error": null
+ },
+ "law-17636451": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17636451.xlsx",
+  "error": null
+ },
+ "law-17001271": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17001271.xlsx",
+  "error": null
+ },
+ "law-18685629": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18685629.xlsx",
+  "error": null
+ },
+ "law-17962775": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17962775.xlsx",
+  "error": null
+ },
+ "law-18502747": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18502747.xlsx",
+  "error": null
+ },
+ "law-18083475": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18083475.xlsx",
+  "error": null
+ },
+ "law-18704801": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18704801.xlsx",
+  "error": null
+ },
+ "law-17962781": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17962781.xlsx",
+  "error": null
+ },
+ "law-18563797": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18563797.xlsx",
+  "error": null
+ },
+ "law-18704865": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18704865.xlsx",
+  "error": null
+ },
+ "law-18503967": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18503967.xlsx",
+  "error": null
+ },
+ "law-17636475": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17636475.xlsx",
+  "error": null
+ },
+ "law-18199877": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18199877.xlsx",
+  "error": null
+ },
+ "law-18083305": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18083305.xlsx",
+  "error": null
+ },
+ "law-18704863": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18704863.xlsx",
+  "error": null
+ },
+ "law-18083307": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18083307.xlsx",
+  "error": null
+ },
+ "law-18563811": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18563811.xlsx",
+  "error": null
+ },
+ "law-17001269": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17001269.xlsx",
+  "error": null
+ },
+ "law-17156229": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17156229.xlsx",
+  "error": null
+ },
+ "law-18685581": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18685581.xlsx",
+  "error": null
+ },
+ "law-18444827": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18444827.xlsx",
+  "error": null
+ },
+ "law-18563857": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18563857.xlsx",
+  "error": null
+ },
+ "law-18563785": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18563785.xlsx",
+  "error": null
+ },
+ "law-18083449": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18083449.xlsx",
+  "error": null
+ },
+ "law-18083481": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18083481.xlsx",
+  "error": null
+ },
+ "law-17001277": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17001277.xlsx",
+  "error": null
+ },
+ "law-18582967": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18582967.xlsx",
+  "error": null
+ },
+ "law-17156241": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17156241.xlsx",
+  "error": null
+ },
+ "law-17156235": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17156235.xlsx",
+  "error": null
+ },
+ "law-18138389": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18138389.xlsx",
+  "error": null
+ },
+ "law-18685615": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18685615.xlsx",
+  "error": null
+ },
+ "law-18138397": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18138397.xlsx",
+  "error": null
+ },
+ "law-18563909": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18563909.xlsx",
+  "error": null
+ },
+ "law-17001267": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17001267.xlsx",
+  "error": null
+ },
+ "law-15200535": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15200535.xlsx",
+  "error": null
+ },
+ "law-15200529": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-15200529.xlsx",
+  "error": null
+ },
+ "law-15200525": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-15200525.xlsx",
+  "error": null
+ },
+ "law-15123455": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15123455.xlsx",
+  "error": null
+ },
+ "law-18083303": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18083303.xlsx",
+  "error": null
+ },
+ "law-18685607": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18685607.xlsx",
+  "error": null
+ },
+ "law-15123421": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15123421.xlsx",
+  "error": null
+ },
+ "law-18083445": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18083445.xlsx",
+  "error": null
+ },
+ "law-18685659": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18685659.xlsx",
+  "error": null
+ },
+ "law-17652295": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17652295.xlsx",
+  "error": null
+ },
+ "law-18563575": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18563575.xlsx",
+  "error": null
+ },
+ "law-18563577": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18563577.xlsx",
+  "error": null
+ },
+ "law-18173941": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18173941.xlsx",
+  "error": null
+ },
+ "law-18563851": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18563851.xlsx",
+  "error": null
+ },
+ "law-18284305": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18284305.xlsx",
+  "error": null
+ },
+ "law-18563769": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18563769.xlsx",
+  "error": null
+ },
+ "law-15123423": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15123423.xlsx",
+  "error": null
+ },
+ "law-17636477": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17636477.xlsx",
+  "error": null
+ },
+ "law-18651683": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18651683.xlsx",
+  "error": null
+ },
+ "law-18083451": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18083451.xlsx",
+  "error": null
+ },
+ "law-18685585": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18685585.xlsx",
+  "error": null
+ },
+ "law-18173955": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18173955.xlsx",
+  "error": null
+ },
+ "law-18651615": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18651615.xlsx",
+  "error": null
+ },
+ "law-18685655": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18685655.xlsx",
+  "error": null
+ },
+ "law-18543411": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18543411.xlsx",
+  "error": null
+ },
+ "law-15370873": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15370873.xlsx",
+  "error": null
+ },
+ "law-10083929": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-10083929.xlsx",
+  "error": null
+ },
+ "law-18549297": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18549297.xlsx",
+  "error": null
+ },
+ "law-18236293": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18236293.xlsx",
+  "error": null
+ },
+ "law-17913107": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17913107.xlsx",
+  "error": null
+ },
+ "law-18098399": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18098399.xlsx",
+  "error": null
+ },
+ "law-17627225": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17627225.xlsx",
+  "error": null
+ },
+ "law-17711237": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17711237.xlsx",
+  "error": null
+ },
+ "law-16810135": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16810135.xlsx",
+  "error": null
+ },
+ "law-18236065": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18236065.xlsx",
+  "error": null
+ },
+ "law-14178799": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-14178799.xlsx",
+  "error": null
+ },
+ "law-13237615": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13237615.xlsx",
+  "error": null
+ },
+ "law-17712975": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17712975.xlsx",
+  "error": null
+ },
+ "law-18139223": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18139223.xlsx",
+  "error": null
+ },
+ "law-18139221": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18139221.xlsx",
+  "error": null
+ },
+ "law-17653121": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17653121.xlsx",
+  "error": null
+ },
+ "law-18076153": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18076153.xlsx",
+  "error": null
+ },
+ "law-18076267": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18076267.xlsx",
+  "error": null
+ },
+ "law-18076339": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18076339.xlsx",
+  "error": null
+ },
+ "law-18139213": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18139213.xlsx",
+  "error": null
+ },
+ "law-18076333": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18076333.xlsx",
+  "error": null
+ },
+ "law-18076257": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18076257.xlsx",
+  "error": null
+ },
+ "law-18076319": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18076319.xlsx",
+  "error": null
+ },
+ "law-16785065": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16785065.xlsx",
+  "error": null
+ },
+ "law-18216721": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18216721.xlsx",
+  "error": null
+ },
+ "law-16343763": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16343763.xlsx",
+  "error": null
+ },
+ "law-18003915": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18003915.xlsx",
+  "error": null
+ },
+ "law-18003935": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18003935.xlsx",
+  "error": null
+ },
+ "law-16343731": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16343731.xlsx",
+  "error": null
+ },
+ "law-18003937": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18003937.xlsx",
+  "error": null
+ },
+ "law-18216689": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18216689.xlsx",
+  "error": null
+ },
+ "law-18003939": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18003939.xlsx",
+  "error": null
+ },
+ "law-18255015": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18255015.xlsx",
+  "error": null
+ },
+ "law-18691039": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18691039.xlsx",
+  "error": null
+ },
+ "law-12454891": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-12454891.xlsx",
+  "error": null
+ },
+ "law-18136735": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18136735.xlsx",
+  "error": null
+ },
+ "law-12454939": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-12454939.xlsx",
+  "error": null
+ },
+ "law-18136775": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18136775.xlsx",
+  "error": null
+ },
+ "law-18691033": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18691033.xlsx",
+  "error": null
+ },
+ "law-18216723": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18216723.xlsx",
+  "error": null
+ },
+ "law-12454873": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-12454873.xlsx",
+  "error": null
+ },
+ "law-7003216": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-7003216.xlsx",
+  "error": null
+ },
+ "law-18615729": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18615729.xlsx",
+  "error": null
+ },
+ "law-18136719": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18136719.xlsx",
+  "error": null
+ },
+ "law-18691027": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18691027.xlsx",
+  "error": null
+ },
+ "law-18691029": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18691029.xlsx",
+  "error": null
+ },
+ "law-18691025": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18691025.xlsx",
+  "error": null
+ },
+ "law-18615723": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18615723.xlsx",
+  "error": null
+ },
+ "law-18254985": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18254985.xlsx",
+  "error": null
+ },
+ "law-18216669": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18216669.xlsx",
+  "error": null
+ },
+ "law-17704699": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17704699.xlsx",
+  "error": null
+ },
+ "law-18216683": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18216683.xlsx",
+  "error": null
+ },
+ "law-17780659": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17780659.xlsx",
+  "error": null
+ },
+ "law-17780709": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17780709.xlsx",
+  "error": null
+ },
+ "law-16912055": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16912055.xlsx",
+  "error": null
+ },
+ "law-17748041": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17748041.xlsx",
+  "error": null
+ },
+ "law-18596149": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18596149.xlsx",
+  "error": null
+ },
+ "law-18201283": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18201283.xlsx",
+  "error": null
+ },
+ "law-17646369": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17646369.xlsx",
+  "error": null
+ },
+ "law-17780683": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17780683.xlsx",
+  "error": null
+ },
+ "law-18199535": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18199535.xlsx",
+  "error": null
+ },
+ "law-18689683": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18689683.xlsx",
+  "error": null
+ },
+ "law-18689575": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18689575.xlsx",
+  "error": null
+ },
+ "law-18199555": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18199555.xlsx",
+  "error": null
+ },
+ "law-18201251": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18201251.xlsx",
+  "error": null
+ },
+ "law-18689717": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18689717.xlsx",
+  "error": null
+ },
+ "law-18200307": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18200307.xlsx",
+  "error": null
+ },
+ "law-18689523": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18689523.xlsx",
+  "error": null
+ },
+ "law-18689633": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18689633.xlsx",
+  "error": null
+ },
+ "law-17646377": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17646377.xlsx",
+  "error": null
+ },
+ "law-18199513": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18199513.xlsx",
+  "error": null
+ },
+ "law-18199509": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18199509.xlsx",
+  "error": null
+ },
+ "law-18699735": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18699735.xlsx",
+  "error": null
+ },
+ "law-18689517": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18689517.xlsx",
+  "error": null
+ },
+ "law-18699583": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18699583.xlsx",
+  "error": null
+ },
+ "law-18201257": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18201257.xlsx",
+  "error": null
+ },
+ "law-18200325": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18200325.xlsx",
+  "error": null
+ },
+ "law-18200323": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18200323.xlsx",
+  "error": null
+ },
+ "law-17780755": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17780755.xlsx",
+  "error": null
+ },
+ "law-18578331": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18578331.xlsx",
+  "error": null
+ },
+ "law-18054707": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18054707.xlsx",
+  "error": null
+ },
+ "law-17780667": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17780667.xlsx",
+  "error": null
+ },
+ "law-18578341": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18578341.xlsx",
+  "error": null
+ },
+ "law-17646355": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17646355.xlsx",
+  "error": null
+ },
+ "law-17748029": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17748029.xlsx",
+  "error": null
+ },
+ "law-17748035": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17748035.xlsx",
+  "error": null
+ },
+ "law-18699509": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18699509.xlsx",
+  "error": null
+ },
+ "law-18690167": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18690167.xlsx",
+  "error": null
+ },
+ "law-18199517": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18199517.xlsx",
+  "error": null
+ },
+ "law-18699559": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18699559.xlsx",
+  "error": null
+ },
+ "law-18699567": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18699567.xlsx",
+  "error": null
+ },
+ "law-18690213": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18690213.xlsx",
+  "error": null
+ },
+ "law-18690201": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18690201.xlsx",
+  "error": null
+ },
+ "law-18015777": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18015777.xlsx",
+  "error": null
+ },
+ "law-18015779": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18015779.xlsx",
+  "error": null
+ },
+ "law-17649131": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17649131.xlsx",
+  "error": null
+ },
+ "law-18052031": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18052031.xlsx",
+  "error": null
+ },
+ "law-18199519": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18199519.xlsx",
+  "error": null
+ },
+ "law-18199493": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18199493.xlsx",
+  "error": null
+ },
+ "law-18699633": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18699633.xlsx",
+  "error": null
+ },
+ "law-18690169": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18690169.xlsx",
+  "error": null
+ },
+ "law-17649021": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17649021.xlsx",
+  "error": null
+ },
+ "law-18199563": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18199563.xlsx",
+  "error": null
+ },
+ "law-18200313": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18200313.xlsx",
+  "error": null
+ },
+ "law-18201231": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18201231.xlsx",
+  "error": null
+ },
+ "law-17283319": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17283319.xlsx",
+  "error": null
+ },
+ "law-18194275": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18194275.xlsx",
+  "error": null
+ },
+ "law-18239435": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18239435.xlsx",
+  "error": null
+ },
+ "law-18200555": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18200555.xlsx",
+  "error": null
+ },
+ "law-18299081": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18299081.xlsx",
+  "error": null
+ },
+ "law-18090563": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18090563.xlsx",
+  "error": null
+ },
+ "law-18200443": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18200443.xlsx",
+  "error": null
+ },
+ "law-18299047": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18299047.xlsx",
+  "error": null
+ },
+ "law-17711419": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17711419.xlsx",
+  "error": null
+ },
+ "law-18090581": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18090581.xlsx",
+  "error": null
+ },
+ "law-18090579": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18090579.xlsx",
+  "error": null
+ },
+ "law-18133775": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18133775.xlsx",
+  "error": null
+ },
+ "law-18200551": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18200551.xlsx",
+  "error": null
+ },
+ "law-18200533": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18200533.xlsx",
+  "error": null
+ },
+ "law-18200535": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18200535.xlsx",
+  "error": null
+ },
+ "law-18239391": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18239391.xlsx",
+  "error": null
+ },
+ "law-17667669": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17667669.xlsx",
+  "error": null
+ },
+ "law-18194271": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18194271.xlsx",
+  "error": null
+ },
+ "law-17283321": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17283321.xlsx",
+  "error": null
+ },
+ "law-17646353": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17646353.xlsx",
+  "error": null
+ },
+ "law-17646351": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17646351.xlsx",
+  "error": null
+ },
+ "law-17649105": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17649105.xlsx",
+  "error": null
+ },
+ "law-18615351": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18615351.xlsx",
+  "error": null
+ },
+ "law-18199547": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18199547.xlsx",
+  "error": null
+ },
+ "law-18201233": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18201233.xlsx",
+  "error": null
+ },
+ "law-17649029": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17649029.xlsx",
+  "error": null
+ },
+ "law-18596059": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18596059.xlsx",
+  "error": null
+ },
+ "law-17780705": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17780705.xlsx",
+  "error": null
+ },
+ "law-18199491": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18199491.xlsx",
+  "error": null
+ },
+ "law-18200353": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18200353.xlsx",
+  "error": null
+ },
+ "law-18199551": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18199551.xlsx",
+  "error": null
+ },
+ "law-18201235": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18201235.xlsx",
+  "error": null
+ },
+ "law-17648973": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17648973.xlsx",
+  "error": null
+ },
+ "law-18199487": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18199487.xlsx",
+  "error": null
+ },
+ "law-17649081": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17649081.xlsx",
+  "error": null
+ },
+ "law-18242903": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18242903.xlsx",
+  "error": null
+ },
+ "law-18605503": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18605503.xlsx",
+  "error": null
+ },
+ "law-18484165": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18484165.xlsx",
+  "error": null
+ },
+ "law-18242865": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18242865.xlsx",
+  "error": null
+ },
+ "law-18242901": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18242901.xlsx",
+  "error": null
+ },
+ "law-18698223": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18698223.xlsx",
+  "error": null
+ },
+ "law-18698151": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18698151.xlsx",
+  "error": null
+ },
+ "law-18493245": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18493245.xlsx",
+  "error": null
+ },
+ "law-18390557": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18390557.xlsx",
+  "error": null
+ },
+ "law-18605537": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18605537.xlsx",
+  "error": null
+ },
+ "law-18698217": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18698217.xlsx",
+  "error": null
+ },
+ "law-18221517": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18221517.xlsx",
+  "error": null
+ },
+ "law-18390667": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18390667.xlsx",
+  "error": null
+ },
+ "law-18698205": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18698205.xlsx",
+  "error": null
+ },
+ "law-18443237": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18443237.xlsx",
+  "error": null
+ },
+ "law-18698227": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18698227.xlsx",
+  "error": null
+ },
+ "law-18242921": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18242921.xlsx",
+  "error": null
+ },
+ "law-18221563": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18221563.xlsx",
+  "error": null
+ },
+ "law-18221557": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18221557.xlsx",
+  "error": null
+ },
+ "law-18221565": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18221565.xlsx",
+  "error": null
+ },
+ "law-18242869": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18242869.xlsx",
+  "error": null
+ },
+ "law-18242849": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18242849.xlsx",
+  "error": null
+ },
+ "law-18221487": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18221487.xlsx",
+  "error": null
+ },
+ "law-18390651": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18390651.xlsx",
+  "error": null
+ },
+ "law-18181631": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18181631.xlsx",
+  "error": null
+ },
+ "law-18525701": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18525701.xlsx",
+  "error": null
+ },
+ "law-18242815": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18242815.xlsx",
+  "error": null
+ },
+ "law-18187709": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18187709.xlsx",
+  "error": null
+ },
+ "law-18187745": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18187745.xlsx",
+  "error": null
+ },
+ "law-18187743": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18187743.xlsx",
+  "error": null
+ },
+ "law-18139293": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18139293.xlsx",
+  "error": null
+ },
+ "law-18242813": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18242813.xlsx",
+  "error": null
+ },
+ "law-18181713": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18181713.xlsx",
+  "error": null
+ },
+ "law-18242817": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18242817.xlsx",
+  "error": null
+ },
+ "law-18525743": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18525743.xlsx",
+  "error": null
+ },
+ "law-18525673": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18525673.xlsx",
+  "error": null
+ },
+ "law-18221485": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18221485.xlsx",
+  "error": null
+ },
+ "law-18484067": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18484067.xlsx",
+  "error": null
+ },
+ "law-18605547": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18605547.xlsx",
+  "error": null
+ },
+ "law-18704907": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18704907.xlsx",
+  "error": null
+ },
+ "law-18242899": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18242899.xlsx",
+  "error": null
+ },
+ "law-18390647": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18390647.xlsx",
+  "error": null
+ },
+ "law-18484133": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18484133.xlsx",
+  "error": null
+ },
+ "law-18484131": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18484131.xlsx",
+  "error": null
+ },
+ "law-18443333": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18443333.xlsx",
+  "error": null
+ },
+ "law-18525675": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18525675.xlsx",
+  "error": null
+ },
+ "law-18242841": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18242841.xlsx",
+  "error": null
+ },
+ "law-18704945": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18704945.xlsx",
+  "error": null
+ },
+ "law-18493291": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18493291.xlsx",
+  "error": null
+ },
+ "law-18484089": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18484089.xlsx",
+  "error": null
+ },
+ "law-18605509": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18605509.xlsx",
+  "error": null
+ },
+ "law-18525717": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18525717.xlsx",
+  "error": null
+ },
+ "law-18605461": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18605461.xlsx",
+  "error": null
+ },
+ "law-18181693": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18181693.xlsx",
+  "error": null
+ },
+ "law-18242863": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18242863.xlsx",
+  "error": null
+ },
+ "law-18242907": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18242907.xlsx",
+  "error": null
+ },
+ "law-18484073": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18484073.xlsx",
+  "error": null
+ },
+ "law-18704929": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18704929.xlsx",
+  "error": null
+ },
+ "law-18378873": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18378873.xlsx",
+  "error": null
+ },
+ "law-18378833": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18378833.xlsx",
+  "error": null
+ },
+ "law-15443789": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15443789.xlsx",
+  "error": null
+ },
+ "law-18378777": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18378777.xlsx",
+  "error": null
+ },
+ "law-16787533": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16787533.xlsx",
+  "error": null
+ },
+ "law-16787527": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16787527.xlsx",
+  "error": null
+ },
+ "law-18480329": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18480329.xlsx",
+  "error": null
+ },
+ "law-17876821": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17876821.xlsx",
+  "error": null
+ },
+ "law-18059069": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18059069.xlsx",
+  "error": null
+ },
+ "law-18615565": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18615565.xlsx",
+  "error": null
+ },
+ "law-18615557": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18615557.xlsx",
+  "error": null
+ },
+ "law-18414747": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18414747.xlsx",
+  "error": null
+ },
+ "law-13706015": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13706015.xlsx",
+  "error": null
+ },
+ "law-16787551": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16787551.xlsx",
+  "error": null
+ },
+ "law-18427041": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18427041.xlsx",
+  "error": null
+ },
+ "law-17962969": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17962969.xlsx",
+  "error": null
+ },
+ "law-17406025": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17406025.xlsx",
+  "error": null
+ },
+ "law-16762777": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16762777.xlsx",
+  "error": null
+ },
+ "law-18480323": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18480323.xlsx",
+  "error": null
+ },
+ "law-17962945": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17962945.xlsx",
+  "error": null
+ },
+ "law-17215519": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17215519.xlsx",
+  "error": null
+ },
+ "law-15739391": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-15739391.xlsx",
+  "error": null
+ },
+ "law-16283573": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16283573.xlsx",
+  "error": null
+ },
+ "law-18012319": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18012319.xlsx",
+  "error": null
+ },
+ "law-15261135": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15261135.xlsx",
+  "error": null
+ },
+ "law-18056949": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18056949.xlsx",
+  "error": null
+ },
+ "law-17902775": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17902775.xlsx",
+  "error": null
+ },
+ "law-18615563": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18615563.xlsx",
+  "error": null
+ },
+ "law-18615573": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18615573.xlsx",
+  "error": null
+ },
+ "law-13859743": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13859743.xlsx",
+  "error": null
+ },
+ "law-18056913": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18056913.xlsx",
+  "error": null
+ },
+ "law-18454617": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18454617.xlsx",
+  "error": null
+ },
+ "law-15739383": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-15739383.xlsx",
+  "error": null
+ },
+ "law-17876853": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17876853.xlsx",
+  "error": null
+ },
+ "law-18427887": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18427887.xlsx",
+  "error": null
+ },
+ "law-16354903": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16354903.xlsx",
+  "error": null
+ },
+ "law-18244645": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18244645.xlsx",
+  "error": null
+ },
+ "law-16283577": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16283577.xlsx",
+  "error": null
+ },
+ "law-18378769": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18378769.xlsx",
+  "error": null
+ },
+ "law-18414737": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18414737.xlsx",
+  "error": null
+ },
+ "law-18454623": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18454623.xlsx",
+  "error": null
+ },
+ "law-18058997": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18058997.xlsx",
+  "error": null
+ },
+ "law-13859543": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-13859543.xlsx",
+  "error": null
+ },
+ "law-17950823": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17950823.xlsx",
+  "error": null
+ },
+ "law-18056917": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18056917.xlsx",
+  "error": null
+ },
+ "law-18067789": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18067789.xlsx",
+  "error": null
+ },
+ "law-18187899": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18187899.xlsx",
+  "error": null
+ },
+ "law-18646255": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18646255.xlsx",
+  "error": null
+ },
+ "law-18591877": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18591877.xlsx",
+  "error": null
+ },
+ "law-18192077": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18192077.xlsx",
+  "error": null
+ },
+ "law-18191979": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18191979.xlsx",
+  "error": null
+ },
+ "law-17995269": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17995269.xlsx",
+  "error": null
+ },
+ "law-18339117": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18339117.xlsx",
+  "error": null
+ },
+ "law-18344297": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18344297.xlsx",
+  "error": null
+ },
+ "law-16656131": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16656131.xlsx",
+  "error": null
+ },
+ "law-18413843": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18413843.xlsx",
+  "error": null
+ },
+ "law-18192035": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18192035.xlsx",
+  "error": null
+ },
+ "law-18430051": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18430051.xlsx",
+  "error": null
+ },
+ "law-18430057": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18430057.xlsx",
+  "error": null
+ },
+ "law-18257851": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18257851.xlsx",
+  "error": null
+ },
+ "law-18192083": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18192083.xlsx",
+  "error": null
+ },
+ "law-18475003": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18475003.xlsx",
+  "error": null
+ },
+ "law-18098245": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18098245.xlsx",
+  "error": null
+ },
+ "law-18679867": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18679867.xlsx",
+  "error": null
+ },
+ "law-18679741": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18679741.xlsx",
+  "error": null
+ },
+ "law-18344293": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18344293.xlsx",
+  "error": null
+ },
+ "law-18187895": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18187895.xlsx",
+  "error": null
+ },
+ "law-16656171": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16656171.xlsx",
+  "error": null
+ },
+ "law-18475007": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18475007.xlsx",
+  "error": null
+ },
+ "law-18257111": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18257111.xlsx",
+  "error": null
+ },
+ "law-18187873": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18187873.xlsx",
+  "error": null
+ },
+ "law-16656141": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16656141.xlsx",
+  "error": null
+ },
+ "law-18430077": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18430077.xlsx",
+  "error": null
+ },
+ "law-17995271": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17995271.xlsx",
+  "error": null
+ },
+ "law-18192051": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18192051.xlsx",
+  "error": null
+ },
+ "law-18344269": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18344269.xlsx",
+  "error": null
+ },
+ "law-18191975": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18191975.xlsx",
+  "error": null
+ },
+ "law-18679751": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18679751.xlsx",
+  "error": null
+ },
+ "law-18187941": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18187941.xlsx",
+  "error": null
+ },
+ "law-18679829": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18679829.xlsx",
+  "error": null
+ },
+ "law-18192005": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18192005.xlsx",
+  "error": null
+ },
+ "law-18344283": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18344283.xlsx",
+  "error": null
+ },
+ "law-17467153": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17467153.xlsx",
+  "error": null
+ },
+ "law-16656113": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16656113.xlsx",
+  "error": null
+ },
+ "law-18682249": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18682249.xlsx",
+  "error": null
+ },
+ "law-18679737": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18679737.xlsx",
+  "error": null
+ },
+ "law-18430087": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18430087.xlsx",
+  "error": null
+ },
+ "law-16656121": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16656121.xlsx",
+  "error": null
+ },
+ "law-18646187": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18646187.xlsx",
+  "error": null
+ },
+ "law-18098233": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18098233.xlsx",
+  "error": null
+ },
+ "law-17467183": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17467183.xlsx",
+  "error": null
+ },
+ "law-18191981": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18191981.xlsx",
+  "error": null
+ },
+ "law-18344335": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18344335.xlsx",
+  "error": null
+ },
+ "law-18187869": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18187869.xlsx",
+  "error": null
+ },
+ "law-18187929": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18187929.xlsx",
+  "error": null
+ },
+ "law-18664167": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18664167.xlsx",
+  "error": null
+ },
+ "law-16656115": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16656115.xlsx",
+  "error": null
+ },
+ "law-18646181": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18646181.xlsx",
+  "error": null
+ },
+ "law-18192047": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18192047.xlsx",
+  "error": null
+ },
+ "law-18187923": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18187923.xlsx",
+  "error": null
+ },
+ "law-18560481": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18560481.xlsx",
+  "error": null
+ },
+ "law-18257097": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18257097.xlsx",
+  "error": null
+ },
+ "law-18098221": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18098221.xlsx",
+  "error": null
+ },
+ "law-18257103": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18257103.xlsx",
+  "error": null
+ },
+ "law-18191997": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18191997.xlsx",
+  "error": null
+ },
+ "law-18192025": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18192025.xlsx",
+  "error": null
+ },
+ "law-18646247": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18646247.xlsx",
+  "error": null
+ },
+ "law-18682251": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18682251.xlsx",
+  "error": null
+ },
+ "law-18646271": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18646271.xlsx",
+  "error": null
+ },
+ "law-18646261": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18646261.xlsx",
+  "error": null
+ },
+ "law-18187927": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18187927.xlsx",
+  "error": null
+ },
+ "law-18475023": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18475023.xlsx",
+  "error": null
+ },
+ "law-18475035": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18475035.xlsx",
+  "error": null
+ },
+ "law-18664129": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18664129.xlsx",
+  "error": null
+ },
+ "law-18556367": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18556367.xlsx",
+  "error": null
+ },
+ "law-18257811": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18257811.xlsx",
+  "error": null
+ },
+ "law-18679701": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18679701.xlsx",
+  "error": null
+ },
+ "law-17995247": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17995247.xlsx",
+  "error": null
+ },
+ "law-18187925": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18187925.xlsx",
+  "error": null
+ },
+ "law-18339105": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18339105.xlsx",
+  "error": null
+ },
+ "law-18339097": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18339097.xlsx",
+  "error": null
+ },
+ "law-18591887": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18591887.xlsx",
+  "error": null
+ },
+ "law-18475039": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18475039.xlsx",
+  "error": null
+ },
+ "law-16656137": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16656137.xlsx",
+  "error": null
+ },
+ "law-18646189": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18646189.xlsx",
+  "error": null
+ },
+ "law-18646307": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18646307.xlsx",
+  "error": null
+ },
+ "law-17280181": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17280181.xlsx",
+  "error": null
+ },
+ "law-18475021": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18475021.xlsx",
+  "error": null
+ },
+ "law-18191989": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18191989.xlsx",
+  "error": null
+ },
+ "law-18475033": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18475033.xlsx",
+  "error": null
+ },
+ "law-18475009": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18475009.xlsx",
+  "error": null
+ },
+ "law-18664131": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18664131.xlsx",
+  "error": null
+ },
+ "law-18192063": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18192063.xlsx",
+  "error": null
+ },
+ "law-18258949": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18258949.xlsx",
+  "error": null
+ },
+ "law-18660725": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18660725.xlsx",
+  "error": null
+ },
+ "law-18257151": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18257151.xlsx",
+  "error": null
+ },
+ "law-18201667": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18201667.xlsx",
+  "error": null
+ },
+ "law-18257153": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18257153.xlsx",
+  "error": null
+ },
+ "law-14363151": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-14363151.xlsx",
+  "error": null
+ },
+ "law-18557269": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18557269.xlsx",
+  "error": null
+ },
+ "law-18257141": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18257141.xlsx",
+  "error": null
+ },
+ "law-18380177": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18380177.xlsx",
+  "error": null
+ },
+ "law-18380161": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18380161.xlsx",
+  "error": null
+ },
+ "law-18073753": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18073753.xlsx",
+  "error": null
+ },
+ "law-15567115": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-15567115.xlsx",
+  "error": null
+ },
+ "law-15746923": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15746923.xlsx",
+  "error": null
+ },
+ "law-17948787": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17948787.xlsx",
+  "error": null
+ },
+ "law-18465209": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18465209.xlsx",
+  "error": null
+ },
+ "law-18465213": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18465213.xlsx",
+  "error": null
+ },
+ "law-18557267": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18557267.xlsx",
+  "error": null
+ },
+ "law-18279193": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18279193.xlsx",
+  "error": null
+ },
+ "law-18465197": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18465197.xlsx",
+  "error": null
+ },
+ "law-18557271": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18557271.xlsx",
+  "error": null
+ },
+ "law-18557301": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18557301.xlsx",
+  "error": null
+ },
+ "law-18557303": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18557303.xlsx",
+  "error": null
+ },
+ "law-17655093": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17655093.xlsx",
+  "error": null
+ },
+ "law-18255669": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18255669.xlsx",
+  "error": null
+ },
+ "law-15203825": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15203825.xlsx",
+  "error": null
+ },
+ "law-15203805": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-15203805.xlsx",
+  "error": null
+ },
+ "law-18557275": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18557275.xlsx",
+  "error": null
+ },
+ "law-18258985": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18258985.xlsx",
+  "error": null
+ },
+ "law-13751529": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13751529.xlsx",
+  "error": null
+ },
+ "law-15203827": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-15203827.xlsx",
+  "error": null
+ },
+ "law-12292591": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-12292591.xlsx",
+  "error": null
+ },
+ "law-17701353": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17701353.xlsx",
+  "error": null
+ },
+ "law-17215543": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17215543.xlsx",
+  "error": null
+ },
+ "law-18479127": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18479127.xlsx",
+  "error": null
+ },
+ "law-18479347": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18479347.xlsx",
+  "error": null
+ },
+ "law-18479313": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18479313.xlsx",
+  "error": null
+ },
+ "law-18479393": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18479393.xlsx",
+  "error": null
+ },
+ "law-18275431": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18275431.xlsx",
+  "error": null
+ },
+ "law-18275435": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18275435.xlsx",
+  "error": null
+ },
+ "law-17981093": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17981093.xlsx",
+  "error": null
+ },
+ "law-18479407": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18479407.xlsx",
+  "error": null
+ },
+ "law-18479367": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18479367.xlsx",
+  "error": null
+ },
+ "law-17981105": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17981105.xlsx",
+  "error": null
+ },
+ "law-18479431": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18479431.xlsx",
+  "error": null
+ },
+ "law-17981241": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17981241.xlsx",
+  "error": null
+ },
+ "law-17981249": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17981249.xlsx",
+  "error": null
+ },
+ "law-18479311": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18479311.xlsx",
+  "error": null
+ },
+ "law-17981247": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17981247.xlsx",
+  "error": null
+ },
+ "law-18482093": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18482093.xlsx",
+  "error": null
+ },
+ "law-18479363": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18479363.xlsx",
+  "error": null
+ },
+ "law-17981243": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17981243.xlsx",
+  "error": null
+ },
+ "law-18275357": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18275357.xlsx",
+  "error": null
+ },
+ "law-17981111": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17981111.xlsx",
+  "error": null
+ },
+ "law-18275225": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18275225.xlsx",
+  "error": null
+ },
+ "law-18275385": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18275385.xlsx",
+  "error": null
+ },
+ "law-18275409": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18275409.xlsx",
+  "error": null
+ },
+ "law-18479169": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18479169.xlsx",
+  "error": null
+ },
+ "law-18479139": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18479139.xlsx",
+  "error": null
+ },
+ "law-18275389": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18275389.xlsx",
+  "error": null
+ },
+ "law-18275267": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18275267.xlsx",
+  "error": null
+ },
+ "law-18275289": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18275289.xlsx",
+  "error": null
+ },
+ "law-18479133": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18479133.xlsx",
+  "error": null
+ },
+ "law-18275279": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18275279.xlsx",
+  "error": null
+ },
+ "law-18482049": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18482049.xlsx",
+  "error": null
+ },
+ "law-18275393": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18275393.xlsx",
+  "error": null
+ },
+ "law-18479329": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18479329.xlsx",
+  "error": null
+ },
+ "law-18479331": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18479331.xlsx",
+  "error": null
+ },
+ "law-18275305": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18275305.xlsx",
+  "error": null
+ },
+ "law-18285265": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18285265.xlsx",
+  "error": null
+ },
+ "law-18285261": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18285261.xlsx",
+  "error": null
+ },
+ "law-18679565": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18679565.xlsx",
+  "error": null
+ },
+ "law-18285327": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18285327.xlsx",
+  "error": null
+ },
+ "law-14271735": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-14271735.xlsx",
+  "error": null
+ },
+ "law-18285287": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18285287.xlsx",
+  "error": null
+ },
+ "law-14271739": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-14271739.xlsx",
+  "error": null
+ },
+ "law-17701199": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17701199.xlsx",
+  "error": null
+ },
+ "law-18680213": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18680213.xlsx",
+  "error": null
+ },
+ "law-18285305": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18285305.xlsx",
+  "error": null
+ },
+ "law-17701239": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17701239.xlsx",
+  "error": null
+ },
+ "law-18687675": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18687675.xlsx",
+  "error": null
+ },
+ "law-18483917": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18483917.xlsx",
+  "error": null
+ },
+ "law-18483907": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18483907.xlsx",
+  "error": null
+ },
+ "law-18483913": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18483913.xlsx",
+  "error": null
+ },
+ "law-4958635": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-4958635.xlsx",
+  "error": null
+ },
+ "law-17638963": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17638963.xlsx",
+  "error": null
+ },
+ "law-18483863": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18483863.xlsx",
+  "error": null
+ },
+ "law-18483905": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18483905.xlsx",
+  "error": null
+ },
+ "law-18483899": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18483899.xlsx",
+  "error": null
+ },
+ "law-18687671": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18687671.xlsx",
+  "error": null
+ },
+ "law-18483903": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18483903.xlsx",
+  "error": null
+ },
+ "law-18483897": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18483897.xlsx",
+  "error": null
+ },
+ "law-18658789": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18658789.xlsx",
+  "error": null
+ },
+ "law-18623407": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18623407.xlsx",
+  "error": null
+ },
+ "law-18652157": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18652157.xlsx",
+  "error": null
+ },
+ "law-18499611": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18499611.xlsx",
+  "error": null
+ },
+ "law-17718143": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17718143.xlsx",
+  "error": null
+ },
+ "law-18623391": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18623391.xlsx",
+  "error": null
+ },
+ "law-18623421": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18623421.xlsx",
+  "error": null
+ },
+ "law-17344133": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17344133.xlsx",
+  "error": null
+ },
+ "law-18658703": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18658703.xlsx",
+  "error": null
+ },
+ "law-18658713": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18658713.xlsx",
+  "error": null
+ },
+ "law-18658725": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18658725.xlsx",
+  "error": null
+ },
+ "law-17718121": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17718121.xlsx",
+  "error": null
+ },
+ "law-14055273": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-14055273.xlsx",
+  "error": null
+ },
+ "law-18658685": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18658685.xlsx",
+  "error": null
+ },
+ "law-17718123": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17718123.xlsx",
+  "error": null
+ },
+ "law-17283247": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17283247.xlsx",
+  "error": null
+ },
+ "law-17718163": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17718163.xlsx",
+  "error": null
+ },
+ "law-18658719": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18658719.xlsx",
+  "error": null
+ },
+ "law-17718167": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17718167.xlsx",
+  "error": null
+ },
+ "law-17283189": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17283189.xlsx",
+  "error": null
+ },
+ "law-18623357": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18623357.xlsx",
+  "error": null
+ },
+ "law-17718159": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17718159.xlsx",
+  "error": null
+ },
+ "law-18658743": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18658743.xlsx",
+  "error": null
+ },
+ "law-18131889": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18131889.xlsx",
+  "error": null
+ },
+ "law-14055251": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-14055251.xlsx",
+  "error": null
+ },
+ "law-18623365": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18623365.xlsx",
+  "error": null
+ },
+ "law-17414631": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17414631.xlsx",
+  "error": null
+ },
+ "law-14055267": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-14055267.xlsx",
+  "error": null
+ },
+ "law-18623445": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18623445.xlsx",
+  "error": null
+ },
+ "law-18698767": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18698767.xlsx",
+  "error": null
+ },
+ "law-14055247": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-14055247.xlsx",
+  "error": null
+ },
+ "law-18698693": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18698693.xlsx",
+  "error": null
+ },
+ "law-18658709": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18658709.xlsx",
+  "error": null
+ },
+ "law-17669861": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17669861.xlsx",
+  "error": null
+ },
+ "law-18623337": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18623337.xlsx",
+  "error": null
+ },
+ "law-17718111": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17718111.xlsx",
+  "error": null
+ },
+ "law-17283283": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17283283.xlsx",
+  "error": null
+ },
+ "law-14055279": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-14055279.xlsx",
+  "error": null
+ },
+ "law-17283203": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17283203.xlsx",
+  "error": null
+ },
+ "law-17283273": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17283273.xlsx",
+  "error": null
+ },
+ "law-17283239": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17283239.xlsx",
+  "error": null
+ },
+ "law-17283195": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17283195.xlsx",
+  "error": null
+ },
+ "law-18499515": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18499515.xlsx",
+  "error": null
+ },
+ "law-17283253": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17283253.xlsx",
+  "error": null
+ },
+ "law-17669839": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17669839.xlsx",
+  "error": null
+ },
+ "law-18618375": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18618375.xlsx",
+  "error": null
+ },
+ "law-17718127": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17718127.xlsx",
+  "error": null
+ },
+ "law-17718183": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17718183.xlsx",
+  "error": null
+ },
+ "law-18623373": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18623373.xlsx",
+  "error": null
+ },
+ "law-17283257": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17283257.xlsx",
+  "error": null
+ },
+ "law-17283289": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17283289.xlsx",
+  "error": null
+ },
+ "law-13930097": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13930097.xlsx",
+  "error": null
+ },
+ "law-18614761": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18614761.xlsx",
+  "error": null
+ },
+ "law-16532431": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16532431.xlsx",
+  "error": null
+ },
+ "law-18331161": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18331161.xlsx",
+  "error": null
+ },
+ "law-16444459": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16444459.xlsx",
+  "error": null
+ },
+ "law-16706201": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16706201.xlsx",
+  "error": null
+ },
+ "law-18500039": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18500039.xlsx",
+  "error": null
+ },
+ "law-18618087": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18618087.xlsx",
+  "error": null
+ },
+ "law-18551737": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18551737.xlsx",
+  "error": null
+ },
+ "law-17796335": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17796335.xlsx",
+  "error": null
+ },
+ "law-14300361": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-14300361.xlsx",
+  "error": null
+ },
+ "law-18618349": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18618349.xlsx",
+  "error": null
+ },
+ "law-18658735": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18658735.xlsx",
+  "error": null
+ },
+ "law-17718151": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17718151.xlsx",
+  "error": null
+ },
+ "law-17718155": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17718155.xlsx",
+  "error": null
+ },
+ "law-17283285": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17283285.xlsx",
+  "error": null
+ },
+ "law-17718169": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17718169.xlsx",
+  "error": null
+ },
+ "law-18499511": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18499511.xlsx",
+  "error": null
+ },
+ "law-18658701": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18658701.xlsx",
+  "error": null
+ },
+ "law-17669859": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17669859.xlsx",
+  "error": null
+ },
+ "law-18131863": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18131863.xlsx",
+  "error": null
+ },
+ "law-18292999": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18292999.xlsx",
+  "error": null
+ },
+ "law-18293005": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18293005.xlsx",
+  "error": null
+ },
+ "law-18020503": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18020503.xlsx",
+  "error": null
+ },
+ "law-18020513": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18020513.xlsx",
+  "error": null
+ },
+ "law-17345625": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17345625.xlsx",
+  "error": null
+ },
+ "law-17439527": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17439527.xlsx",
+  "error": null
+ },
+ "law-17345605": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17345605.xlsx",
+  "error": null
+ },
+ "law-17345627": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17345627.xlsx",
+  "error": null
+ },
+ "law-18679001": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18679001.xlsx",
+  "error": null
+ },
+ "law-18020509": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18020509.xlsx",
+  "error": null
+ },
+ "law-18679011": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18679011.xlsx",
+  "error": null
+ },
+ "law-17345607": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17345607.xlsx",
+  "error": null
+ },
+ "law-18646883": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18646883.xlsx",
+  "error": null
+ },
+ "law-17345589": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17345589.xlsx",
+  "error": null
+ },
+ "law-17345601": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17345601.xlsx",
+  "error": null
+ },
+ "law-18161189": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18161189.xlsx",
+  "error": null
+ },
+ "law-17175063": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17175063.xlsx",
+  "error": null
+ },
+ "law-18679045": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18679045.xlsx",
+  "error": null
+ },
+ "law-18002381": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18002381.xlsx",
+  "error": null
+ },
+ "law-18293001": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18293001.xlsx",
+  "error": null
+ },
+ "law-18646893": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18646893.xlsx",
+  "error": null
+ },
+ "law-13268417": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268417.xlsx",
+  "error": null
+ },
+ "law-18610747": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18610747.xlsx",
+  "error": null
+ },
+ "law-18020523": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18020523.xlsx",
+  "error": null
+ },
+ "law-18292997": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18292997.xlsx",
+  "error": null
+ },
+ "law-18646905": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18646905.xlsx",
+  "error": null
+ },
+ "law-18339411": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18339411.xlsx",
+  "error": null
+ },
+ "law-18281783": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18281783.xlsx",
+  "error": null
+ },
+ "law-17673357": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17673357.xlsx",
+  "error": null
+ },
+ "law-18020511": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18020511.xlsx",
+  "error": null
+ },
+ "law-18646887": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18646887.xlsx",
+  "error": null
+ },
+ "law-13268115": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268115.xlsx",
+  "error": null
+ },
+ "law-13268095": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268095.xlsx",
+  "error": null
+ },
+ "law-13268089": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268089.xlsx",
+  "error": null
+ },
+ "law-13268455": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268455.xlsx",
+  "error": null
+ },
+ "law-18646903": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18646903.xlsx",
+  "error": null
+ },
+ "law-13268113": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268113.xlsx",
+  "error": null
+ },
+ "law-18161195": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18161195.xlsx",
+  "error": null
+ },
+ "law-13268431": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268431.xlsx",
+  "error": null
+ },
+ "law-13268093": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268093.xlsx",
+  "error": null
+ },
+ "law-13268119": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268119.xlsx",
+  "error": null
+ },
+ "law-13268117": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268117.xlsx",
+  "error": null
+ },
+ "law-13268439": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268439.xlsx",
+  "error": null
+ },
+ "law-13268105": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268105.xlsx",
+  "error": null
+ },
+ "law-17131197": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17131197.xlsx",
+  "error": null
+ },
+ "law-13268129": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268129.xlsx",
+  "error": null
+ },
+ "law-13268433": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268433.xlsx",
+  "error": null
+ },
+ "law-13268111": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268111.xlsx",
+  "error": null
+ },
+ "law-13268131": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268131.xlsx",
+  "error": null
+ },
+ "law-13268413": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268413.xlsx",
+  "error": null
+ },
+ "law-13268085": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268085.xlsx",
+  "error": null
+ },
+ "law-13268451": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268451.xlsx",
+  "error": null
+ },
+ "law-18537893": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18537893.xlsx",
+  "error": null
+ },
+ "law-17996167": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17996167.xlsx",
+  "error": null
+ },
+ "law-18279361": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18279361.xlsx",
+  "error": null
+ },
+ "law-13268091": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-13268091.xlsx",
+  "error": null
+ },
+ "law-16420781": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16420781.xlsx",
+  "error": null
+ },
+ "law-16420779": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16420779.xlsx",
+  "error": null
+ },
+ "law-18569743": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18569743.xlsx",
+  "error": null
+ },
+ "law-18133207": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18133207.xlsx",
+  "error": null
+ },
+ "law-16337639": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16337639.xlsx",
+  "error": null
+ },
+ "law-18133107": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18133107.xlsx",
+  "error": null
+ },
+ "law-18098327": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18098327.xlsx",
+  "error": null
+ },
+ "law-16337623": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16337623.xlsx",
+  "error": null
+ },
+ "law-18348415": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18348415.xlsx",
+  "error": null
+ },
+ "law-16420809": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16420809.xlsx",
+  "error": null
+ },
+ "law-18098333": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18098333.xlsx",
+  "error": null
+ },
+ "law-18348435": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18348435.xlsx",
+  "error": null
+ },
+ "law-16337663": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16337663.xlsx",
+  "error": null
+ },
+ "law-17584819": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17584819.xlsx",
+  "error": null
+ },
+ "law-18133237": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18133237.xlsx",
+  "error": null
+ },
+ "law-16420811": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16420811.xlsx",
+  "error": null
+ },
+ "law-16337643": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16337643.xlsx",
+  "error": null
+ },
+ "law-16420795": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-16420795.xlsx",
+  "error": null
+ },
+ "law-18569747": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18569747.xlsx",
+  "error": null
+ },
+ "law-18570547": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18570547.xlsx",
+  "error": null
+ },
+ "law-18569755": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18569755.xlsx",
+  "error": null
+ },
+ "law-18133109": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18133109.xlsx",
+  "error": null
+ },
+ "law-18570449": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18570449.xlsx",
+  "error": null
+ },
+ "law-18570445": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18570445.xlsx",
+  "error": null
+ },
+ "law-18570447": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18570447.xlsx",
+  "error": null
+ },
+ "law-18570461": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18570461.xlsx",
+  "error": null
+ },
+ "law-18348421": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18348421.xlsx",
+  "error": null
+ },
+ "law-18133199": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18133199.xlsx",
+  "error": null
+ },
+ "law-18098331": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18098331.xlsx",
+  "error": null
+ },
+ "law-16337635": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16337635.xlsx",
+  "error": null
+ },
+ "law-18331197": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18331197.xlsx",
+  "error": null
+ },
+ "law-18339223": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18339223.xlsx",
+  "error": null
+ },
+ "law-18701353": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18701353.xlsx",
+  "error": null
+ },
+ "law-16375577": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16375577.xlsx",
+  "error": null
+ },
+ "law-18701341": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18701341.xlsx",
+  "error": null
+ },
+ "law-17914613": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17914613.xlsx",
+  "error": null
+ },
+ "law-18701243": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18701243.xlsx",
+  "error": null
+ },
+ "law-18014043": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18014043.xlsx",
+  "error": null
+ },
+ "law-17643371": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17643371.xlsx",
+  "error": null
+ },
+ "law-14767947": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-14767947.xlsx",
+  "error": null
+ },
+ "law-18133019": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18133019.xlsx",
+  "error": null
+ },
+ "law-18651949": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18651949.xlsx",
+  "error": null
+ },
+ "law-18651945": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18651945.xlsx",
+  "error": null
+ },
+ "law-18645843": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18645843.xlsx",
+  "error": null
+ },
+ "law-18648693": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18648693.xlsx",
+  "error": null
+ },
+ "law-18132483": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18132483.xlsx",
+  "error": null
+ },
+ "law-18648707": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18648707.xlsx",
+  "error": null
+ },
+ "law-18132517": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18132517.xlsx",
+  "error": null
+ },
+ "law-18132475": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18132475.xlsx",
+  "error": null
+ },
+ "law-18648711": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18648711.xlsx",
+  "error": null
+ },
+ "law-18648671": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18648671.xlsx",
+  "error": null
+ },
+ "law-18648433": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18648433.xlsx",
+  "error": null
+ },
+ "law-17998719": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17998719.xlsx",
+  "error": null
+ },
+ "law-18133023": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18133023.xlsx",
+  "error": null
+ },
+ "law-17954877": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17954877.xlsx",
+  "error": null
+ },
+ "law-18651957": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18651957.xlsx",
+  "error": null
+ },
+ "law-17954825": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17954825.xlsx",
+  "error": null
+ },
+ "law-17954817": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17954817.xlsx",
+  "error": null
+ },
+ "law-17954869": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17954869.xlsx",
+  "error": null
+ },
+ "law-18648647": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18648647.xlsx",
+  "error": null
+ },
+ "law-17954917": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17954917.xlsx",
+  "error": null
+ },
+ "law-17954929": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17954929.xlsx",
+  "error": null
+ },
+ "law-18132493": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18132493.xlsx",
+  "error": null
+ },
+ "law-18133015": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18133015.xlsx",
+  "error": null
+ },
+ "law-17954903": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17954903.xlsx",
+  "error": null
+ },
+ "law-17954901": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17954901.xlsx",
+  "error": null
+ },
+ "law-18657901": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18657901.xlsx",
+  "error": null
+ },
+ "law-18657917": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18657917.xlsx",
+  "error": null
+ },
+ "law-16366607": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-16366607.xlsx",
+  "error": null
+ },
+ "law-17954881": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17954881.xlsx",
+  "error": null
+ },
+ "law-18452431": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18452431.xlsx",
+  "error": null
+ },
+ "law-18415983": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18415983.xlsx",
+  "error": null
+ },
+ "law-17753087": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17753087.xlsx",
+  "error": null
+ },
+ "law-17954905": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17954905.xlsx",
+  "error": null
+ },
+ "law-18657887": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18657887.xlsx",
+  "error": null
+ },
+ "law-17858369": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17858369.xlsx",
+  "error": null
+ },
+ "law-17875823": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17875823.xlsx",
+  "error": null
+ },
+ "law-8082183": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-8082183.xlsx",
+  "error": null
+ },
+ "law-17858371": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17858371.xlsx",
+  "error": null
+ },
+ "law-8082184": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-8082184.xlsx",
+  "error": null
+ },
+ "law-17908641": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17908641.xlsx",
+  "error": null
+ },
+ "law-8082174": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-8082174.xlsx",
+  "error": null
+ },
+ "law-17908643": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17908643.xlsx",
+  "error": null
+ },
+ "law-17166837": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17166837.xlsx",
+  "error": null
+ },
+ "law-18543467": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18543467.xlsx",
+  "error": null
+ },
+ "law-18559919": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18559919.xlsx",
+  "error": null
+ },
+ "law-18530731": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18530731.xlsx",
+  "error": null
+ },
+ "law-18530725": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18530725.xlsx",
+  "error": null
+ },
+ "law-18194905": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18194905.xlsx",
+  "error": null
+ },
+ "law-18194909": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18194909.xlsx",
+  "error": null
+ },
+ "law-18194901": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18194901.xlsx",
+  "error": null
+ },
+ "law-18194899": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18194899.xlsx",
+  "error": null
+ },
+ "law-17657153": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17657153.xlsx",
+  "error": null
+ },
+ "law-18194437": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18194437.xlsx",
+  "error": null
+ },
+ "law-18137721": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18137721.xlsx",
+  "error": null
+ },
+ "law-18137751": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18137751.xlsx",
+  "error": null
+ },
+ "law-18137809": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18137809.xlsx",
+  "error": null
+ },
+ "law-18137811": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18137811.xlsx",
+  "error": null
+ },
+ "law-18137817": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18137817.xlsx",
+  "error": null
+ },
+ "law-18137855": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18137855.xlsx",
+  "error": null
+ },
+ "law-18137823": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18137823.xlsx",
+  "error": null
+ },
+ "law-17669131": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17669131.xlsx",
+  "error": null
+ },
+ "law-18194835": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-18194835.xlsx",
+  "error": null
+ },
+ "law-17913117": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17913117.xlsx",
+  "error": null
+ },
+ "law-18465117": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-18465117.xlsx",
+  "error": null
+ },
+ "law-17913125": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17913125.xlsx",
+  "error": null
+ },
+ "law-17913121": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17913121.xlsx",
+  "error": null
+ },
+ "law-17913129": {
+  "tier": "clean",
+  "file": "forms/xlsx/law-17913129.xlsx",
+  "error": null
+ },
+ "law-17913127": {
+  "tier": "rough",
+  "file": "forms/xlsx/law-17913127.xlsx",
+  "error": null
+ },
+ "ordin-2136197": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2136197.xlsx",
+  "error": null
+ },
+ "ordin-2148877": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2148877.xlsx",
+  "error": null
+ },
+ "ordin-2188467": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2188467.xlsx",
+  "error": null
+ },
+ "ordin-2179471": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2179471.xlsx",
+  "error": null
+ },
+ "ordin-2139295": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2139295.xlsx",
+  "error": null
+ },
+ "ordin-2099655": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2099655.xlsx",
+  "error": null
+ },
+ "ordin-2081965": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-2081965.xlsx",
+  "error": null
+ },
+ "ordin-2175973": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-2175973.xlsx",
+  "error": null
+ },
+ "ordin-2188107": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2091179": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2031949": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2031949.xlsx",
+  "error": null
+ },
+ "ordin-2161435": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2111849": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-2111849.xlsx",
+  "error": null
+ },
+ "ordin-2077623": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-2077623.xlsx",
+  "error": null
+ },
+ "ordin-2141585": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-1905965": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2113555": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2113555.xlsx",
+  "error": null
+ },
+ "ordin-2137431": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2137431.xlsx",
+  "error": null
+ },
+ "ordin-2137427": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2020639": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-2020639.xlsx",
+  "error": null
+ },
+ "ordin-2076005": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2149761": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2056655": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2159899": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2062905": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2062905.xlsx",
+  "error": null
+ },
+ "ordin-2008229": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2008229.xlsx",
+  "error": null
+ },
+ "ordin-1382228": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1382228.xlsx",
+  "error": null
+ },
+ "ordin-2082107": {
+  "tier": "reject",
+  "file": null,
+  "error": "표를 찾지 못함"
+ },
+ "ordin-2005759": {
+  "tier": "reject",
+  "file": null,
+  "error": "표를 찾지 못함"
+ },
+ "ordin-1579111": {
+  "tier": "reject",
+  "file": null,
+  "error": "표를 찾지 못함"
+ },
+ "ordin-2023655": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-2023655.xlsx",
+  "error": null
+ },
+ "ordin-2182741": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2182741.xlsx",
+  "error": null
+ },
+ "ordin-1851285": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1851285.xlsx",
+  "error": null
+ },
+ "ordin-2008193": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2008193.xlsx",
+  "error": null
+ },
+ "ordin-1862705": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1862705.xlsx",
+  "error": null
+ },
+ "ordin-2044723": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2044723.xlsx",
+  "error": null
+ },
+ "ordin-1615531": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1615531.xlsx",
+  "error": null
+ },
+ "ordin-1028090": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1028090.xlsx",
+  "error": null
+ },
+ "ordin-2014377": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2014377.xlsx",
+  "error": null
+ },
+ "ordin-1876737": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1876737.xlsx",
+  "error": null
+ },
+ "ordin-1694273": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1694273.xlsx",
+  "error": null
+ },
+ "ordin-2110487": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2110487.xlsx",
+  "error": null
+ },
+ "ordin-2082295": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2082295.xlsx",
+  "error": null
+ },
+ "ordin-2171031": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2171031.xlsx",
+  "error": null
+ },
+ "ordin-1928779": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1928779.xlsx",
+  "error": null
+ },
+ "ordin-2163655": {
+  "tier": "reject",
+  "file": null,
+  "error": "표를 찾지 못함"
+ },
+ "ordin-2137975": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2137975.xlsx",
+  "error": null
+ },
+ "ordin-1962051": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-1962051.xlsx",
+  "error": null
+ },
+ "ordin-2191829": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2191829.xlsx",
+  "error": null
+ },
+ "ordin-1686213": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1686213.xlsx",
+  "error": null
+ },
+ "ordin-1989025": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1989025.xlsx",
+  "error": null
+ },
+ "ordin-1680407": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1680407.xlsx",
+  "error": null
+ },
+ "ordin-2089443": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-1858535": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1858535.xlsx",
+  "error": null
+ },
+ "ordin-1998373": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2023533": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2023533.xlsx",
+  "error": null
+ },
+ "ordin-1701021": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1701021.xlsx",
+  "error": null
+ },
+ "ordin-1631295": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1631295.xlsx",
+  "error": null
+ },
+ "ordin-1084278": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1084278.xlsx",
+  "error": null
+ },
+ "ordin-2114407": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-2114407.xlsx",
+  "error": null
+ },
+ "ordin-1839007": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1839007.xlsx",
+  "error": null
+ },
+ "ordin-1841095": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1841095.xlsx",
+  "error": null
+ },
+ "ordin-2129461": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-1380912": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1380912.xlsx",
+  "error": null
+ },
+ "ordin-2063001": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2063001.xlsx",
+  "error": null
+ },
+ "ordin-2195385": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2195385.xlsx",
+  "error": null
+ },
+ "ordin-2022515": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2022515.xlsx",
+  "error": null
+ },
+ "ordin-1529311": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1529311.xlsx",
+  "error": null
+ },
+ "ordin-2147925": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2126879": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2126879.xlsx",
+  "error": null
+ },
+ "ordin-2059741": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2059741.xlsx",
+  "error": null
+ },
+ "ordin-2075859": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2075859.xlsx",
+  "error": null
+ },
+ "ordin-1980263": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1980263.xlsx",
+  "error": null
+ },
+ "ordin-2172519": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2172519.xlsx",
+  "error": null
+ },
+ "ordin-2115531": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2115531.xlsx",
+  "error": null
+ },
+ "ordin-2099609": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2099609.xlsx",
+  "error": null
+ },
+ "ordin-2092725": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2092725.xlsx",
+  "error": null
+ },
+ "ordin-2173433": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-1933393": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1933393.xlsx",
+  "error": null
+ },
+ "ordin-2003579": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-2003579.xlsx",
+  "error": null
+ },
+ "ordin-1796395": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1796395.xlsx",
+  "error": null
+ },
+ "ordin-2153357": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2153357.xlsx",
+  "error": null
+ },
+ "ordin-2166205": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2166205.xlsx",
+  "error": null
+ },
+ "ordin-1680915": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1680915.xlsx",
+  "error": null
+ },
+ "ordin-2030531": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2030531.xlsx",
+  "error": null
+ },
+ "ordin-2024899": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2024899.xlsx",
+  "error": null
+ },
+ "ordin-1947465": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1947465.xlsx",
+  "error": null
+ },
+ "ordin-2003577": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2003577.xlsx",
+  "error": null
+ },
+ "ordin-1956483": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-1956483.xlsx",
+  "error": null
+ },
+ "ordin-1596957": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-1596957.xlsx",
+  "error": null
+ },
+ "ordin-1353121": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1353121.xlsx",
+  "error": null
+ },
+ "ordin-1331565": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1331565.xlsx",
+  "error": null
+ },
+ "ordin-2188593": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2188593.xlsx",
+  "error": null
+ },
+ "ordin-2153095": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2153095.xlsx",
+  "error": null
+ },
+ "ordin-2130477": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2130477.xlsx",
+  "error": null
+ },
+ "ordin-1985399": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1985399.xlsx",
+  "error": null
+ },
+ "ordin-1270144": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1270144.xlsx",
+  "error": null
+ },
+ "ordin-2181575": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2181575.xlsx",
+  "error": null
+ },
+ "ordin-2135155": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2135155.xlsx",
+  "error": null
+ },
+ "ordin-2135129": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-2135129.xlsx",
+  "error": null
+ },
+ "ordin-2172025": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-2172025.xlsx",
+  "error": null
+ },
+ "ordin-2182291": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2182291.xlsx",
+  "error": null
+ },
+ "ordin-2094921": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2094921.xlsx",
+  "error": null
+ },
+ "ordin-2151593": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2089709": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2182329": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2182329.xlsx",
+  "error": null
+ },
+ "ordin-2186453": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2186453.xlsx",
+  "error": null
+ },
+ "ordin-1910591": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1910591.xlsx",
+  "error": null
+ },
+ "ordin-2192609": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-2192609.xlsx",
+  "error": null
+ },
+ "ordin-2137477": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2137477.xlsx",
+  "error": null
+ },
+ "ordin-2173147": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2150759": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2150759.xlsx",
+  "error": null
+ },
+ "ordin-2123983": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2123983.xlsx",
+  "error": null
+ },
+ "ordin-2170895": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2170895.xlsx",
+  "error": null
+ },
+ "ordin-2064653": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2064653.xlsx",
+  "error": null
+ },
+ "ordin-2033421": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2033421.xlsx",
+  "error": null
+ },
+ "ordin-2120883": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2150689": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2150689.xlsx",
+  "error": null
+ },
+ "ordin-2171457": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-1987267": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1987267.xlsx",
+  "error": null
+ },
+ "ordin-1533255": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1533255.xlsx",
+  "error": null
+ },
+ "ordin-2101033": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2101033.xlsx",
+  "error": null
+ },
+ "ordin-1828111": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2143699": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2143699.xlsx",
+  "error": null
+ },
+ "ordin-1933397": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1933397.xlsx",
+  "error": null
+ },
+ "ordin-2193245": {
+  "tier": "reject",
+  "file": null,
+  "error": "표를 찾지 못함"
+ },
+ "ordin-2180749": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2194285": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2194285.xlsx",
+  "error": null
+ },
+ "ordin-1907843": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1907843.xlsx",
+  "error": null
+ },
+ "ordin-1977573": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1977573.xlsx",
+  "error": null
+ },
+ "ordin-2045267": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2045267.xlsx",
+  "error": null
+ },
+ "ordin-2001621": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2136633": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2136633.xlsx",
+  "error": null
+ },
+ "ordin-1933205": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1933205.xlsx",
+  "error": null
+ },
+ "ordin-1923437": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-1923437.xlsx",
+  "error": null
+ },
+ "ordin-2074725": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2074725.xlsx",
+  "error": null
+ },
+ "ordin-2150089": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2134689": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2134689.xlsx",
+  "error": null
+ },
+ "ordin-2131763": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2131763.xlsx",
+  "error": null
+ },
+ "ordin-2176369": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2100099": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2100099.xlsx",
+  "error": null
+ },
+ "ordin-1985203": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-1985203.xlsx",
+  "error": null
+ },
+ "ordin-2092377": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2092377.xlsx",
+  "error": null
+ },
+ "ordin-1894095": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1894095.xlsx",
+  "error": null
+ },
+ "ordin-2179683": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2179683.xlsx",
+  "error": null
+ },
+ "ordin-2026769": {
+  "tier": "reject",
+  "file": null,
+  "error": "표를 찾지 못함"
+ },
+ "ordin-2079585": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2079585.xlsx",
+  "error": null
+ },
+ "ordin-2010093": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2100361": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2100361.xlsx",
+  "error": null
+ },
+ "ordin-2110393": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2110393.xlsx",
+  "error": null
+ },
+ "ordin-1987401": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1987401.xlsx",
+  "error": null
+ },
+ "ordin-1911217": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-1998215": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1998215.xlsx",
+  "error": null
+ },
+ "ordin-2060881": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2060881.xlsx",
+  "error": null
+ },
+ "ordin-2176055": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2176055.xlsx",
+  "error": null
+ },
+ "ordin-2186861": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2186861.xlsx",
+  "error": null
+ },
+ "ordin-2146121": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2146121.xlsx",
+  "error": null
+ },
+ "ordin-2195733": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2109021": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2109021.xlsx",
+  "error": null
+ },
+ "ordin-1993701": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1993701.xlsx",
+  "error": null
+ },
+ "ordin-2018675": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2018675.xlsx",
+  "error": null
+ },
+ "ordin-2047333": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2047333.xlsx",
+  "error": null
+ },
+ "ordin-2081933": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2081933.xlsx",
+  "error": null
+ },
+ "ordin-2072005": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2072005.xlsx",
+  "error": null
+ },
+ "ordin-2087167": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2087167.xlsx",
+  "error": null
+ },
+ "ordin-2028915": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2028915.xlsx",
+  "error": null
+ },
+ "ordin-2020155": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2020155.xlsx",
+  "error": null
+ },
+ "ordin-2029557": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2032093": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2032093.xlsx",
+  "error": null
+ },
+ "ordin-2139171": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2150235": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-1911231": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1911231.xlsx",
+  "error": null
+ },
+ "ordin-2133533": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2189151": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-2109347": {
+  "tier": "rough",
+  "file": "forms/xlsx/ordin-2109347.xlsx",
+  "error": null
+ },
+ "ordin-2119825": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-2119825.xlsx",
+  "error": null
+ },
+ "ordin-2190505": {
+  "tier": "reject",
+  "file": null,
+  "error": "HWPX(압축) 형식 — 변환 미지원"
+ },
+ "ordin-1972673": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-1972673.xlsx",
+  "error": null
+ },
+ "ordin-910161": {
+  "tier": "clean",
+  "file": "forms/xlsx/ordin-910161.xlsx",
+  "error": null
  }
 }

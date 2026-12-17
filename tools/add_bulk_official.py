@@ -91,7 +91,9 @@ def build_entries():
     ent = load_json(os.path.join(ROOT, "data/entries.json"), [])
     have = {e["id"] for e in ent}
     cand = {r["bylSeq"]: r for r in load_json(os.path.join(ROOT, "data/candidates.json"), [])}
+    cand.update({r["bylSeq"]: r for r in load_json(os.path.join(ROOT, "data/candidates4.json"), [])})
     cand3 = {r["bylSeq"]: r for r in load_json(os.path.join(ROOT, "data/candidates3.json"), [])}
+    cand3.update({r["bylSeq"]: r for r in load_json(os.path.join(ROOT, "data/candidates5.json"), [])})
 
     out, missing = [], []
     for s in sel:
@@ -242,7 +244,10 @@ def main():
     ap.add_argument("--convert", type=int, nargs="?", const=0, help="HWP→XLSX 변환")
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--sel", default="data/selection_bulk.json", help="선별 결과 파일")
     args = ap.parse_args()
+    global SEL
+    SEL = os.path.join(ROOT, args.sel)
     if args.verify is not None:
         return cmd_verify(args.verify, args.workers)
     if args.convert is not None:

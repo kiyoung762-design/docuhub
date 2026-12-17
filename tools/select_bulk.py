@@ -324,14 +324,23 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--ordin-scale", type=float, default=3.0)
+    ap.add_argument("--law-scale", type=float, default=1.0,
+                    help="분야별 상한(LAW_CAPS)에 곱할 값 — 후보가 남아돌 때 올립니다")
     ap.add_argument("--out", default="data/selection_bulk.json")
     args = ap.parse_args()
 
     ent = json.load(open(os.path.join(ROOT, "data/entries.json"), encoding="utf-8"))
-    cand = json.load(open(os.path.join(ROOT, "data/candidates.json"), encoding="utf-8"))
-    cand3 = json.load(open(os.path.join(ROOT, "data/candidates3.json"), encoding="utf-8"))
 
-    laws, skipped = law_selection(cand, ent, LAW_CAPS)
+    def pool(name):
+        path = os.path.join(ROOT, name)
+        return json.load(open(path, encoding="utf-8")) if os.path.isfile(path) else []
+
+    # 후보 풀: 1차 수확(candidates.json · candidates3.json) + 쪽 넘김 수확(candidates4 · 5)
+    cand = pool("data/candidates.json") + pool("data/candidates4.json")
+    cand3 = pool("data/candidates3.json") + pool("data/candidates5.json")
+    caps = {k: max(1, int(round(v * args.law_scale))) for k, v in LAW_CAPS.items()}
+
+    laws, skipped = law_selection(cand, ent, caps)
     ordins = ordin_selection(cand3, ent, args.ordin_scale)
 
     # 자치법규와 이름이 겹치는 법령 서식은 법령 쪽을 남깁니다

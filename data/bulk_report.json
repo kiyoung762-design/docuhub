@@ -1,21 +1,8 @@
 {
- "added": 1171,
- "before": 2394,
- "total": 3565,
+ "added": 1406,
+ "before": 3625,
+ "total": 5031,
  "dropped": [
-  {
-   "id": "law-3414271",
-   "name": "가족관계등록부의 작성 정정 신청서",
-   "bad": [
-    {
-     "type": "hwp",
-     "status": 200,
-     "why": "text/html;charset=UTF-8"
-    }
-   ],
-   "pageOk": true,
-   "pageStatus": 200
-  },
   {
    "id": "ordin-1878621",
    "name": "새마을소득사업자금대부신청서",
@@ -76,19 +63,6 @@
      "type": "hwp",
      "status": 200,
      "why": "txt/plain;;charset=UTF-8"
-    }
-   ],
-   "pageOk": true,
-   "pageStatus": 200
-  },
-  {
-   "id": "ordin-1893239",
-   "name": "건축물관리점검기관 등재신청서",
-   "bad": [
-    {
-     "type": "hwp",
-     "status": 200,
-     "why": "text/html;charset=UTF-8"
     }
    ],
    "pageOk": true,
