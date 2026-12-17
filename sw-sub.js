@@ -26,8 +26,8 @@
     //   자동결제(정기과금)는 결제위젯 키(gck)가 아니라 API 개별 연동 키(ck)를 쓴다.
     TOSS_CLIENT_KEY: "",
 
-    PRICE_MONTHLY: 1000,          // 월 구독료(원) — 그가 정한 가격
-    PRICE_YEARLY: 10000,          // 연 구독료(원) — 월 1,000원 × 10개월(2개월 무료)
+    PRICE_MONTHLY: 2500,          // 월 구독료(원) — 수수료 떼고 2,000원 받는 선 (2026-12-18)
+    PRICE_YEARLY: 25000,          // 연 구독료(원) — 월 2,500원 × 10개월(2개월 무료)
     PRODUCT_NAME: "서식왕 PRO",
     TRIAL_HOURS: 72,              // 가입 후 3일 무료 체험(출시 후 흐름)
     BILLING_CYCLE_DAYS: 30,

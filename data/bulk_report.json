@@ -1,21 +1,8 @@
 {
- "added": 1489,
- "before": 5031,
- "total": 6520,
+ "added": 1940,
+ "before": 6849,
+ "total": 8789,
  "dropped": [
-  {
-   "id": "law-3414271",
-   "name": "가족관계등록부의 작성 정정 신청서",
-   "bad": [
-    {
-     "type": "hwp",
-     "status": 200,
-     "why": "text/html;charset=UTF-8"
-    }
-   ],
-   "pageOk": true,
-   "pageStatus": 200
-  },
   {
    "id": "ordin-1878621",
    "name": "새마을소득사업자금대부신청서",

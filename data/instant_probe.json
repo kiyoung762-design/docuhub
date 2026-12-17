@@ -1,0 +1,378 @@
+{
+ "net-jeonip": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000305",
+  "title": "전입세대확인서 열람(발급) | 민원안내 및 신청 | 정부24",
+  "bytes": 222390,
+  "ctype": "text/html"
+ },
+ "net-jumin-chobon": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000015",
+  "title": "주민등록표 등본(초본) 발급 | 민원안내 및 신청 | 정부24",
+  "bytes": 226555,
+  "ctype": "text/html"
+ },
+ "net-jumin-deungbon": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000015",
+  "title": "주민등록표 등본(초본) 발급 | 민원안내 및 신청 | 정부24",
+  "bytes": 226555,
+  "ctype": "text/html"
+ },
+ "net-ingam": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000025",
+  "title": "인감증명서 발급 | 민원안내 및 신청 | 정부24",
+  "bytes": 222494,
+  "ctype": "text/html"
+ },
+ "net-bonin-seomyeong": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13110000048",
+  "title": "전자본인서명확인서 발급(열람) | 민원안내 및 신청 | 정부24",
+  "bytes": 216689,
+  "ctype": "text/html"
+ },
+ "net-gajok": {
+  "ok": true,
+  "status": 200,
+  "final": "https://efamily.scourt.go.kr/pt/PtFrrpApplrInfoInqW.do?menuFg=01",
+  "title": "가족관계등록부 신청인 정보 조회 | 가족관계증명서 | 가족관계등록부 | 증명서발급 | 전자가족관계등록시스템",
+  "bytes": 400000,
+  "ctype": "text/html"
+ },
+ "net-gibon": {
+  "ok": true,
+  "status": 200,
+  "final": "https://efamily.scourt.go.kr/pt/PtFrrpApplrInfoInqW.do?menuFg=03",
+  "title": "가족관계등록부 신청인 정보 조회 | 기본증명서 | 가족관계등록부 | 증명서발급 | 전자가족관계등록시스템",
+  "bytes": 400000,
+  "ctype": "text/html"
+ },
+ "net-honin": {
+  "ok": true,
+  "status": 200,
+  "final": "https://efamily.scourt.go.kr/pt/PtFrrpApplrInfoInqW.do?menuFg=04",
+  "title": "가족관계등록부 신청인 정보 조회 | 혼인관계증명서 | 가족관계등록부 | 증명서발급 | 전자가족관계등록시스템",
+  "bytes": 400000,
+  "ctype": "text/html"
+ },
+ "net-saeopja": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.hometax.go.kr",
+  "title": "국세청 홈택스",
+  "bytes": 4507,
+  "ctype": "text/html"
+ },
+ "net-ibyang": {
+  "ok": true,
+  "status": 200,
+  "final": "https://efamily.scourt.go.kr/index.jsp",
+  "title": "대한민국 법원 전자가족관계등록시스템",
+  "bytes": 400000,
+  "ctype": "text/html"
+ },
+ "net-hyupeop": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.hometax.go.kr",
+  "title": "국세청 홈택스",
+  "bytes": 4507,
+  "ctype": "text/html"
+ },
+ "net-pyeeop": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.hometax.go.kr",
+  "title": "국세청 홈택스",
+  "bytes": 4507,
+  "ctype": "text/html"
+ },
+ "net-jejeok": {
+  "ok": true,
+  "status": 200,
+  "final": "https://efamily.scourt.go.kr/index.jsp",
+  "title": "대한민국 법원 전자가족관계등록시스템",
+  "bytes": 400000,
+  "ctype": "text/html"
+ },
+ "net-napse": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.hometax.go.kr",
+  "title": "국세청 홈택스",
+  "bytes": 4507,
+  "ctype": "text/html"
+ },
+ "net-sodeuk": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.hometax.go.kr",
+  "title": "국세청 홈택스",
+  "bytes": 4507,
+  "ctype": "text/html"
+ },
+ "net-bugase": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.hometax.go.kr",
+  "title": "국세청 홈택스",
+  "bytes": 4507,
+  "ctype": "text/html"
+ },
+ "net-myeonse": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.hometax.go.kr",
+  "title": "국세청 홈택스",
+  "bytes": 4507,
+  "ctype": "text/html"
+ },
+ "net-pyojun": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.hometax.go.kr",
+  "title": "국세청 홈택스",
+  "bytes": 4507,
+  "ctype": "text/html"
+ },
+ "net-woncheon": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.hometax.go.kr",
+  "title": "국세청 홈택스",
+  "bytes": 4507,
+  "ctype": "text/html"
+ },
+ "net-jibangse-napse": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.wetax.go.kr/main.do",
+  "title": "WETAX",
+  "bytes": 57587,
+  "ctype": "text/html"
+ },
+ "net-semok": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.wetax.go.kr/main.do",
+  "title": "WETAX",
+  "bytes": 57587,
+  "ctype": "text/html"
+ },
+ "net-geonbo-jagyeok": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.nhis.or.kr/nhis/index.do",
+  "title": "국민건강보험",
+  "bytes": 353937,
+  "ctype": "text/html"
+ },
+ "net-geonbo-jagyeok-hwagin": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.nhis.or.kr/nhis/index.do",
+  "title": "국민건강보험",
+  "bytes": 353937,
+  "ctype": "text/html"
+ },
+ "net-geonbo-napbu": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.nhis.or.kr/nhis/index.do",
+  "title": "국민건강보험",
+  "bytes": 353937,
+  "ctype": "text/html"
+ },
+ "net-nps-gaip": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.nps.or.kr/gate.do",
+  "title": "국민연금공단",
+  "bytes": 10225,
+  "ctype": "text/html"
+ },
+ "net-sanjaes-wannap": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.4insure.or.kr/pbiz/main/main.do",
+  "title": "4대사회보험 정보연계센터",
+  "bytes": 71239,
+  "ctype": "text/html"
+ },
+ "net-gojong-pibohum": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.4insure.or.kr/pbiz/main/main.do",
+  "title": "4대사회보험 정보연계센터",
+  "bytes": 71239,
+  "ctype": "text/html"
+ },
+ "net-4insure": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.4insure.or.kr/pbiz/main/main.do",
+  "title": "4대사회보험 정보연계센터",
+  "bytes": 71239,
+  "ctype": "text/html"
+ },
+ "net-beobin-deunggi": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.iros.go.kr/index.jsp",
+  "title": "",
+  "bytes": 19684,
+  "ctype": "text/html"
+ },
+ "net-deunggi": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.iros.go.kr/index.jsp",
+  "title": "",
+  "bytes": 19684,
+  "ctype": "text/html"
+ },
+ "net-geonchukdaejang": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=15000000098",
+  "title": "건축물대장 등본(초본) 발급(열람) | 민원안내 및 신청 | 정부24",
+  "bytes": 220513,
+  "ctype": "text/html"
+ },
+ "net-tojidaejang": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000026",
+  "title": "토지(임야)대장 등본 발급(열람) | 민원안내 및 신청 | 정부24",
+  "bytes": 219590,
+  "ctype": "text/html"
+ },
+ "net-tojiyiyong": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=15000000013",
+  "title": "토지이용계획확인신청 | 민원안내 및 신청 | 정부24",
+  "bytes": 219451,
+  "ctype": "text/html"
+ },
+ "net-unjeon-gyeongryeok": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13200000049",
+  "title": "운전경력증명서 발급 신청 | 민원안내 및 신청 | 정부24",
+  "bytes": 216793,
+  "ctype": "text/html"
+ },
+ "net-gongsi": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.realtyprice.kr/notice/main/main.do",
+  "title": "부동산공시가격 알리미",
+  "bytes": 98539,
+  "ctype": "text/html"
+ },
+ "net-gyotongsago": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/portal/minwon/search",
+  "title": "중앙 민원 (기관별 민원) | 민원신청 | 민원24 | 정부24",
+  "bytes": 400000,
+  "ctype": "text/html"
+ },
+ "net-byeongjeok": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13000000016",
+  "title": "병적증명서 발급 | 민원안내 및 신청 | 정부24",
+  "bytes": 228385,
+  "ctype": "text/html"
+ },
+ "net-chulipguk": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12700000024",
+  "title": "출입국에 관한 사실증명 | 민원안내 및 신청 | 정부24",
+  "bytes": 229305,
+  "ctype": "text/html"
+ },
+ "net-beomjoe": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/portal/minwon/search",
+  "title": "중앙 민원 (기관별 민원) | 민원신청 | 민원24 | 정부24",
+  "bytes": 400000,
+  "ctype": "text/html"
+ },
+ "net-oegugin": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12700000027",
+  "title": "외국인등록 사실증명 | 민원안내 및 신청 | 정부24",
+  "bytes": 224069,
+  "ctype": "text/html"
+ },
+ "net-jangaein": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14600000273",
+  "title": "장애인증명서 발급 | 민원안내 및 신청 | 정부24",
+  "bytes": 215439,
+  "ctype": "text/html"
+ },
+ "net-sugeupja": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14600000280",
+  "title": "국민기초생활수급자 증명서 발급 | 민원안내 및 신청 | 정부24",
+  "bytes": 217708,
+  "ctype": "text/html"
+ },
+ "net-hanbumo": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=10601000001",
+  "title": "한부모가족 증명서 발급 | 민원안내 및 신청 | 정부24",
+  "bytes": 218969,
+  "ctype": "text/html"
+ },
+ "net-jolop": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.neis.go.kr/nxuiPortal/index.html",
+  "title": "",
+  "bytes": 11999,
+  "ctype": "text/html"
+ },
+ "net-yebangjeopjong": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14600000398",
+  "title": "예방접종증명 | 민원안내 및 신청 | 정부24",
+  "bytes": 219858,
+  "ctype": "text/html"
+ },
+ "net-geomjeong": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.neis.go.kr/nxuiPortal/index.html",
+  "title": "",
+  "bytes": 11999,
+  "ctype": "text/html"
+ },
+ "net-daehak": {
+  "ok": true,
+  "status": 200,
+  "final": "https://www.certpia.com/renewalType1/",
+  "title": "써트피아 | 전자증명서·대학교증명서 온라인 발급 플랫폼",
+  "bytes": 12521,
+  "ctype": "text/html"
+ }
+}

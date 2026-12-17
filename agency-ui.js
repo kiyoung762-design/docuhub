@@ -236,6 +236,16 @@
     view = next;
     paintViewTabs();
     showCats(next === 'topic');
+    if (next === 'instant') {
+      if (window.exitDept) window.exitDept();
+      state.group = '';
+      var r1 = $('result-section'); if (r1) r1.classList.add('hidden');
+      var d1 = $('dept-panel'); if (d1) d1.classList.add('hidden');
+      var a1 = $('agency-panel'); if (a1) a1.classList.add('hidden');
+      if (window.SWINSTANT) window.SWINSTANT.showPanel(true);
+      return;
+    }
+    if (window.SWINSTANT) window.SWINSTANT.showPanel(false);
     if (next === 'agency') {
       if (window.exitDept) window.exitDept();
       openGroup(key || state.group || (groups()[0] && groups()[0].key) || '');
@@ -270,6 +280,7 @@
     }
   }
   window.openAgencyGroup = openGroup;
+  window.__swSetView = function (v) { setView(v); if (v === 'topic') window.scrollTo({ top: 0, behavior: 'smooth' }); };
 
   function closeAgency() {
     if (!state.group) return;
@@ -311,6 +322,7 @@
         var want = b.getAttribute('data-view');
         if (want === 'dept') { if (state.group) { state.group = ''; render(); } setView('dept'); return; }
         if (want === 'agency') { if (view !== 'agency') showCats(false); setView('agency'); return; }
+        if (want === 'instant') { setView('instant'); return; }
         setView('topic');
         window.scrollTo({ top: 0, behavior: 'smooth' });
       });

@@ -400,6 +400,22 @@
       <div class="gold-rule h-1 w-full" aria-hidden="true"></div>
     </section>
 
+    <!-- ===================== 인터넷 즉시발급 (방문 없이 바로) ===================== -->
+    <section id="instant-strip" class="border-b border-[#e5e7eb] bg-[#f8fafc]">
+      <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3 sm:py-4">
+        <div class="flex items-end justify-between gap-2 mb-2">
+          <div class="min-w-0">
+            <h2 class="text-[13px] sm:text-[15px] font-bold text-[#0f172a]"><i class="fa-solid fa-globe text-[#1d4ed8] mr-1.5 text-[12px]"></i>인터넷 즉시발급 — 방문 없이 바로</h2>
+            <p class="mt-0.5 text-[10.5px] sm:text-[11.5px] text-[#64748b] leading-snug">주민등록등본·가족관계·등기부등본·사업자등록증명… 공식 사이트에서 바로 발급받는 <strong class="text-[#0f172a]">인터넷 발급 <span id="instant-strip-count">47</span>종</strong>입니다.</p>
+          </div>
+          <button type="button" data-instant-open class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-white border border-[#1e293b] text-[10.5px] font-bold text-[#1e293b] active:scale-95">
+            전체 보기 <i class="fa-solid fa-arrow-right text-[9px]"></i>
+          </button>
+        </div>
+        <div id="instant-strip-body"></div>
+      </div>
+    </section>
+
     <!-- ===================== 분류 진입 (주제별 · 부서별 · 관공서별) ===================== -->
     <section id="cat-strip" class="bg-[#ffffff]/95 border-b border-[#e5e7eb] sticky top-14 sm:top-16 z-30">
       <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
@@ -407,6 +423,7 @@
           <button type="button" role="tab" data-view="topic" aria-selected="true" class="seg-btn">주제별</button>
           <button type="button" role="tab" data-view="dept" aria-selected="false" class="seg-btn">부서별</button>
           <button type="button" role="tab" data-view="agency" aria-selected="false" class="seg-btn">관공서별</button>
+          <button type="button" role="tab" data-view="instant" aria-selected="false" class="seg-btn">🌐 인터넷 발급</button>
           <span class="ml-auto shrink-0 text-[10.5px] font-bold text-[#94a3b8] hidden sm:inline">기관이 낸 그대로</span>
         </div>
         <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-0.5 pb-2" id="category-tabs" role="tablist" aria-label="분야"></div>
@@ -449,8 +466,27 @@
       </div>
     </section>
 
+    <!-- ===================== 인터넷 즉시발급 전체 목록 (탭을 눌렀을 때) ===================== -->
+    <section id="instant-panel" class="hidden max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 py-5 sm:py-7">
+      <div class="rounded-lg border border-[#e5e7eb] bg-white overflow-hidden">
+        <div class="bg-[#f8fafc] px-3.5 sm:px-5 py-3.5 border-b border-[#e5e7eb]">
+          <div class="flex items-start justify-between gap-2">
+            <div class="min-w-0">
+              <h2 class="text-[15px] sm:text-lg font-bold text-[#0f172a]"><i class="fa-solid fa-globe text-[#1d4ed8] mr-1.5 text-[13px]"></i>인터넷 즉시발급 <span id="instant-count" class="text-[#1d4ed8]">47</span>종</h2>
+              <p class="mt-0.5 text-[11.5px] sm:text-xs text-[#64748b] leading-relaxed">관공서·은행에 가지 않고 정부24·홈택스·인터넷등기소·공단 사이트에서 바로 발급받는 서류만 모았습니다. 카드를 누르면 발급 페이지가 새 창으로 열립니다.</p>
+            </div>
+            <button type="button" data-instant-close class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1.5 rounded bg-white border border-[#d1d5db] text-[11px] font-bold text-[#334155] active:scale-95"><i class="fa-solid fa-xmark text-[10px]"></i>닫기</button>
+          </div>
+        </div>
+        <div id="instant-body" class="px-3.5 sm:px-5 py-3.5"></div>
+      </div>
+    </section>
+
     <!-- ===================== 결과 ===================== -->
     <section id="result-section" class="max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 py-5 sm:py-7">
+      <!-- 인터넷 즉시발급 — 검색어가 즉시발급 서류와 맞으면 결과 맨 위에 -->
+      <div id="instant-search-wrap" class="hidden mb-3.5"></div>
+
       <!-- 혼자하기 가이드 카드 (검색어가 가이드 주제와 맞으면 맨 위에) -->
       <div id="guide-hero" class="hidden mb-3.5"></div>
 
@@ -675,18 +711,19 @@
   </div>
 
   <script src="pkl-auth.js"></script>
-  <script src="company.js?v=202612180430"></script>
-  <script src="sw-sub.js?v=202612180430"></script>
-  <script src="forms.js?v=202612180430"></script>
-  <script src="bundles/manifest.js?v=202612180430"></script>
-  <script src="guides.js?v=202612180430"></script>
-  <script src="dept.js?v=202612180430"></script>
-  <script src="agency.js?v=202612180430"></script>
-  <script src="examples.js?v=202612180430"></script>
-  <script src="app.js?v=202612180430"></script>
-  <script src="rating.js?v=202612180430"></script>
-  <script src="agency-ui.js?v=202612180430"></script>
-  <script src="remake.js?v=202612180430"></script>
+  <script src="company.js?v=202612180515"></script>
+  <script src="sw-sub.js?v=202612180515"></script>
+  <script src="forms.js?v=202612180458"></script>
+  <script src="bundles/manifest.js?v=202612180515"></script>
+  <script src="guides.js?v=202612180515"></script>
+  <script src="instant.js?v=202612180515"></script>
+  <script src="dept.js?v=202612180515"></script>
+  <script src="agency.js?v=202612180515"></script>
+  <script src="examples.js?v=202612180515"></script>
+  <script src="app.js?v=202612180515"></script>
+  <script src="rating.js?v=202612180515"></script>
+  <script src="agency-ui.js?v=202612180515"></script>
+  <script src="remake.js?v=202612180515"></script>
   <script>
     // 인앱(카톡·네이버·인스타) 브라우저 판정 — 세 앱(급똥·산타박스·서식왕)이 같은 규칙을 쓴다.
     function getInAppEnv() {

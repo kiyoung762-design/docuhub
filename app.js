@@ -1095,6 +1095,18 @@
     else $('similar-wrap').classList.add('hidden');
     $('empty-state').classList.toggle('hidden', !empty);
     $('result-grid').classList.toggle('hidden', empty);
+    // 검색어가 인터넷 즉시발급 서류(등본·가족관계·등기부·자격득실…)와 맞으면 결과 맨 위에
+    var iw = $('instant-search-wrap');
+    if (iw) {
+      var ih = (q && window.SWINSTANT) ? window.SWINSTANT.searchHtml(q) : '';
+      iw.innerHTML = ih;
+      iw.classList.toggle('hidden', !ih);
+    }
+    // 즉시발급 전체 목록을 열어 둔 채로 검색하면 결과 화면으로 돌아옵니다
+    if (q && window.__swSetView) {
+      var ip = $('instant-panel');
+      if (ip && !ip.classList.contains('hidden')) window.__swSetView('topic');
+    }
     renderHint(q, list.length);
     // 혼자하기 가이드 — 검색어가 가이드 주제와 맞으면 결과 맨 위에 큰 카드로
     if (window.SEOGUIDE) {

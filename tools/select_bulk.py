@@ -340,8 +340,9 @@ def main():
     # 후보 풀: 1차 수확(candidates.json · candidates3.json) + 쪽 넘김 수확(candidates4 · 5)
     #           + 2026-12-18: 별표 위주로 모아 두고 쓰지 않던 candidates2·2b 도 법령 풀에 넣습니다
     cand = (pool("data/candidates.json") + pool("data/candidates4.json")
-            + pool("data/candidates2.json") + pool("data/candidates2b.json"))
-    cand3 = pool("data/candidates3.json") + pool("data/candidates5.json")
+            + pool("data/candidates2.json") + pool("data/candidates2b.json")
+            + pool("data/candidates6.json"))
+    cand3 = pool("data/candidates3.json") + pool("data/candidates5.json") + pool("data/candidates7.json")
     caps = {k: max(1, int(round(v * args.law_scale))) for k, v in LAW_CAPS.items()}
 
     laws, skipped = law_selection(cand, ent, caps)
