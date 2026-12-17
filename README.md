@@ -98,36 +98,30 @@ screens/                검증 캡처 (01~04 기존 화면, 05~10 서식왕·자
 - 아쉬운 점은 한 줄 의견으로 기존 요청 구글 폼에 보냅니다. 한 번 답하면 다시 묻지 않습니다(`RETRY_DAYS=0` — 30일 뒤 한 번 더 원하면 30).
 - 확인용: 주소에 `?rate=1` 을 붙이면 강제로 띄웁니다.
 
-## 구독·결제 뼈대 (sw-sub.js, 2026-12-15 · 테스트)
+## 구독·결제 뼈대 (sw-sub.js, 2026-12-17 개편 — 오픈 준비 중)
 
-「3일 무료 체험 → 월 1,000원 자동결제」 흐름을 토스페이먼츠 **테스트 키**로 미리 만들어 둔 것입니다.
-검색·미리보기는 무료, **다운로드(원본·엑셀·docx)가 구독 대상**입니다. 실제 결제는 아직 일어나지 않습니다.
+PG(토스페이먼츠) 심사 전이라 **결제는 열지 않고**, 요금제 안내와 결제수단 선택 화면만 세워 둔 상태입니다.
+**지금 모든 서식은 지금처럼 무료**이고, 결제가 열리기 전까지 다운로드를 막는 장치도 꺼져 있습니다.
 
-- **게이트**: `sw-sub.js` 가 `data-sw-dl` 속성이 붙은 내려받기 버튼을 문서 전체에서 가로채서, 미구독이면
-  구독 안내 창을 띄웁니다 — "3일 무료로 모든 서식 다운로드, 이후 월 1,000원". 버튼에 속성 하나만 붙이면 감시는 이 파일이 담당합니다.
-- **체험 로직**: 로그인한 사용자가 첫 「무료 체험 3일 시작하기」를 누르면 Firestore `users/{uid}/subscription/state` 에
-  `trialStartedAt` 을 기록하고 72시간 동안 프리미엄을 해금합니다. 상단 배너에 남은 시간을 표시하고,
-  비로그인이면 체험 시작 전 구글 로그인을 유도합니다. `SWPAY.status()` 는 `trialing / active / none` 입니다.
-- **결제 단계**: 토스페이먼츠 결제창 SDK(v2)의 `payment({customerKey}).requestBillingAuth({method:'CARD'})` 로
-  카드 등록창(빌링키 발급 첫 단계)을 띄우고, 성공·실패 리다이렉트(`?swpay=success/fail`)를 받아
-  구독 상태를 바꿉니다. **테스트 환경이라 실제로 돈이 나가지 않습니다.**
-- **구독·결제 내역**: 메뉴 → 「구독·결제」 — 상태·남은 시간·다음 결제일·해지 버튼(테스트에서는 상태만 변경).
+- **진입점**: 헤더 「💎 PRO」 알약 · 메뉴 「구독 안내」 → `SWPAY.openPlans()`. (옛 이름 `openAccount()` 도 같은 화면)
+- **화면**: 무료(0원 · 지금 그대로) vs PRO(월간 1,000원 / 연간 10,000원 — 2개월 무료, 월 833원꼴) + 결제수단 5종
+  (토스페이 · 신용·체크카드 · 삼성페이 · 애플페이 · 휴대폰 결제). 구글플레이 결제는 앱 출시 후 지원 안내만 둡니다.
+- **키가 비어 있을 때**: `TOSS_CLIENT_KEY = ''` — 결제 버튼을 눌러도 SDK를 부르지 않고
+  「정식 결제 오픈 준비 중입니다 (결제 심사 완료 후 바로 이용 가능)」만 표시합니다. 가짜 결제·콘솔 오류 없음.
+- **스위치**: `CONFIG.PAYWALL_ENABLED = false` — `data-sw-dl` 다운로드 게이트가 꺼져 있어 누구나 내려받습니다.
+  2026-12-15의 3일 무료 체험·체험 타이머·게이트 코드는 그대로 남아 있어, 출시 때 이 값만 `true` 로 켜면 됩니다.
 
-### 사업자 등록 후 바꿀 것 (체크리스트)
+### 결제를 여는 순서 (사업자등록 → PG 계약)
 
-1. `sw-sub.js` 맨 위 **`CONFIG`**: `TOSS_CLIENT_KEY` — 지금은 토스페이먼츠 문서의 공개 테스트 키(`test_ck_D5Fw…`).
-   자동결제(빌링)는 결제위젯 키(`test_gck`)가 아니라 **API 개별 연동 키**가 필요하니, 개발자 센터
-   (https://developers.tosspayments.com) 가입 후 API 키 메뉴에서 발급받은 `test_ck` 로 교체할 것.
-   공개 테스트 키로는 카드 등록창이 `NOT_SUPPORTED_METHOD` 로 거부될 수 있습니다.
-2. `CONFIG.TEST_MODE = false` — "테스트" 문구가 사라지고 실결제 문구로 바뀝니다.
-3. `PRICE_MONTHLY`(1,000원)·`PRODUCT_NAME`·`TRIAL_HOURS`(72)·`BILLING_CYCLE_DAYS`(30) 확인.
-4. **PG 계약(사업자등록 필요) → 시크릿 키는 Firebase Functions(Blaze 필요)에서만 사용**:
-   ① `successUrl` 로 돌아온 `authKey` → `POST /v1/billing/authorizations/issue` 로 빌링키 발급·저장
-   ② 매월 자동결제 승인 스케줄러(Functions scheduled)
-   ③ 웹훅으로 결제 성공·실패 상태 동기화 → `users/{uid}/subscription/state` 갱신.
-   현재 클라이언트는 등록 성공 여부만 확인하고 상태를 바꾸므로, 실서비스에서는 서버 검증으로 대체해야 합니다.
-5. 체험 시작 시각을 클라이언트 시계로 기록하고 있으므로, 서버 연결 후 Firestore `serverTimestamp` 로 바꿀 것.
-6. 워드(docx)·HTML 「바로 다시 만들기」의 **인쇄·PDF 저장 버튼은 아직 게이트 밖**입니다(화면 인쇄라 처리가 별개).
+1. `CONFIG.TOSS_CLIENT_KEY` 에 개발자 센터(https://developers.tosspayments.com)에서 발급한 **API 개별 연동 키**를 넣습니다.
+   자동결제(정기과금)는 결제위젯 키(`gck`)가 아니라 개별 연동 키(`ck`)가 필요합니다. 넣는 순간 버튼이 실제 결제창으로 넘어갑니다.
+2. `beginPayment(plan, method)` — `TossPayments(key).payment({customerKey}).requestBillingAuth({method, successUrl, failUrl})`.
+   수단 매핑: 토스페이 `TOSSPAY` · 카드/삼성페이/애플페이 `CARD`(기기 지원 시 결제창 안에서 선택) · 휴대폰 `MOBILE_PHONE`.
+3. 돌아온 `?swpay=success` 는 `authKey` 를 서버(Firebase Functions·시크릿 키)로 보내 **빌링키 발급 → 매월 승인**까지 서버가 맡습니다.
+   클라이언트는 등록 접수(`status: 'pending'`)만 기록하므로, 실서비스에서는 서버 검증 뒤 `active` 로 바꿔야 합니다.
+4. `PAYWALL_ENABLED = true` 로 게이트를 켜고, `TRIAL_HOURS`(72)·`PRICE_MONTHLY`(1,000)·`PRICE_YEARLY`(10,000)를 확정합니다.
+   체험 시작 시각은 지금 클라이언트 시계라 서버 연결 후 `serverTimestamp` 로 바꿀 것.
+5. 워드(docx)·HTML 「바로 다시 만들기」의 **인쇄·PDF 저장 버튼은 아직 게이트 밖**입니다(화면 인쇄라 처리가 별개).
 
 ## 아이콘
 

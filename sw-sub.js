@@ -1,167 +1,300 @@
 /* ============================================================================
- * 서식왕 구독·결제 (테스트) — 3일 무료 체험 → 월 1,000원 자동결제
+ * 서식왕 구독·결제 뼈대 — 「오픈 준비 중」 상태로 미리 붙여 둔 화면
  * ----------------------------------------------------------------------------
- * · 검색·미리보기는 무료. 다운로드(원본 파일·엑셀·docx)는 구독 대상.
- * · 로그인한 사용자가 첫 '체험 시작'을 누르면 users/{uid}/subscription/state 에
- *   시작 시각을 기록하고 72시간 동안 프리미엄을 해금한다.
- * · 체험이 끝나면 결제창(토스페이먼츠 자동결제·빌링) 카드 등록으로 이어진다.
- *   지금은 테스트 키·테스트 결제라 실제로 돈이 나가지 않는다.
- * · 실제 자동청구는 PG 계약 + 서버(Firebase Functions, Blaze) 이후:
- *   successUrl 로 돌아온 authKey → 빌링키 발급 API(서버, 시크릿 키) → 월 1회 청구 스케줄러.
- *   지금은 테스트로 카드 등록창 호출·성공/실패 콜백까지만 확인한다.
+ * 2026-12-17 개편: PG(토스페이먼츠) 심사 전이라 **결제는 열지 않고**,
+ *   요금제 안내(무료 vs PRO 월간·연간) + 결제수단 5종 선택 화면만 세워 둔다.
+ *   · TOSS_CLIENT_KEY 가 비어 있으면 결제를 시도하지 않고
+ *     "정식 결제 오픈 준비 중입니다 (결제 심사 완료 후 바로 이용 가능)" 만 보여 준다.
+ *   · 키를 꽂으면 beginPayment() 가 토스페이먼츠 SDK 로 넘어간다(아래 3단계 주석).
+ *   · 출시 전에는 다운로드를 막지 않는다 — PAYWALL_ENABLED = false.
+ *     (12-15에 만든 3일 체험·다운로드 게이트 코드는 그대로 남겨 두고 스위치만 내렸다.)
  *
- * ▣ 다른 앱 파일에서 부탁하는 일은 두 가지뿐
- *   1) 내려받는 버튼(앵커)에 data-sw-dl 속성 하나 — 감시는 이 파일이 알아서 한다.
- *   2) 메뉴에서 SWPAY.openAccount() — 구독·결제 내역 화면.
+ * ▣ 다른 앱 파일에서 부탁하는 일
+ *   1) 내려받는 버튼(앵커)에 data-sw-dl 속성 — 게이트 감시는 이 파일이 한다(지금은 꺼짐).
+ *   2) 진입점: 메뉴·헤더에서 SWPAY.openPlans()  (openAccount() 는 옛 이름, 같은 화면)
  * ==========================================================================*/
 (function () {
   "use strict";
 
   /* ════════════════════════════════════════════════════════════════════
-   * ▣ 설정 — 사업자 등록·PG 계약 후 바꿀 것 (README 「구독 결제 출시 체크리스트」)
+   * ▣ 설정 — 사업자 등록·PG 계약 뒤에 바꾸는 곳 (README 「구독·결제 뼈대」)
    * ════════════════════════════════════════════════════════════════════ */
   var CONFIG = {
-    // 토스페이먼츠 API 개별 연동 테스트 키(test_ck). 자동결제(빌링)는 결제위젯 키(test_gck)가 아니라
-    // 이 개별 연동 키를 쓴다. 지금은 토스페이먼츠 문서의 공개 테스트 키라 카드 등록창이
-    // NOT_SUPPORTED_METHOD 로 막힐 수 있다 → 개발자 센터(https://developers.tosspayments.com)
-    // 회원가입(이메일만) 후 API 키 메뉴에서 발급받은 test_ck 로 교체하면 테스트 결제내역·웹훅까지 열린다.
-    TOSS_CLIENT_KEY: "test_ck_D5FwaW9hcEUgXbkbZ1dN8RGZuvnO",
-    PRICE_MONTHLY: 1000,                 // 월 구독료(원) — 그가 정한 가격
-    PRODUCT_NAME: "서식왕 구독",          // PG 계약 후 상품 ID로 바꿀 것
-    TRIAL_HOURS: 72,                     // 무료 체험 — 3일
-    BILLING_CYCLE_DAYS: 30,              // 다음 결제일(테스트) — 실제는 Functions 스케줄러가 정한다
-    TEST_MODE: true                      // PG 계약 후 false → "테스트" 문구가 사라지고 실결제 문구로 바뀜
+    // 토스페이먼츠 클라이언트 키. 지금은 비어 있다(심사 전).
+    // PG 계약 후 개발자 센터(https://developers.tosspayments.com) → API 키 에서
+    //   라이브 키 "live_ck_..." 를 넣으면 이 화면의 결제 버튼이 실제 결제창으로 넘어간다.
+    //   자동결제(정기과금)는 결제위젯 키(gck)가 아니라 API 개별 연동 키(ck)를 쓴다.
+    TOSS_CLIENT_KEY: "",
+
+    PRICE_MONTHLY: 1000,          // 월 구독료(원) — 그가 정한 가격
+    PRICE_YEARLY: 10000,          // 연 구독료(원) — 월 1,000원 × 10개월(2개월 무료)
+    PRODUCT_NAME: "서식왕 PRO",
+    TRIAL_HOURS: 72,              // 가입 후 3일 무료 체험(출시 후 흐름)
+    BILLING_CYCLE_DAYS: 30,
+
+    // 다운로드 게이트. PG 심사·사업자등록 전에는 절대 켜지 않는다.
+    PAYWALL_ENABLED: false,
+    TEST_MODE: false              // PG 계약 전에는 테스트 문구도 쓰지 않는다
   };
 
+  /* ════════════════════════════════════════════════════════════════════
+   * ▣ 요금제·결제수단 정의 (화면과 결제 함수가 같은 표를 본다)
+   * ════════════════════════════════════════════════════════════════════ */
+  var PLANS = {
+    monthly: { id: "monthly", name: "월간", price: CONFIG.PRICE_MONTHLY, per: "월", note: "매월 자동결제" },
+    yearly:  { id: "yearly",  name: "연간", price: CONFIG.PRICE_YEARLY,  per: "년", note: "2개월 무료" }
+  };
+
+  /* method: 토스페이먼츠 결제창에 넘길 결제수단. 삼성페이·애플페이는 카드 결제창(CARD) 안에서
+     기기가 지원할 때 선택된다 — 그래서 값은 CARD 로 두고 안내 문구로 구분한다. */
+  var METHODS = [
+    { id: "tosspay", label: "토스페이",   sub: "토스 간편결제",      toss: "TOSSPAY",       badge: "toss" },
+    { id: "card",    label: "신용·체크카드", sub: "모든 카드",        toss: "CARD",          badge: "card" },
+    { id: "samsung", label: "삼성페이",   sub: "안드로이드",         toss: "CARD",          badge: "samsung" },
+    { id: "apple",   label: "애플페이",   sub: "아이폰·사파리",      toss: "CARD",          badge: "apple" },
+    { id: "phone",   label: "휴대폰 결제", sub: "통신사 요금 합산",   toss: "MOBILE_PHONE",  badge: "phone" }
+  ];
+  var selectedPlan = "monthly";
+  var selectedMethod = "tosspay";
+
   /* ── 상태 ─────────────────────────────────────────────────────────── */
-  var doc = null;            // users/{uid}/subscription/state 문서 값
-  var signedIn = false;
-  var pendingEl = null;      // 게이트를 통과해 기다리는 내려받기 버튼
-  var banner = null;
+  var doc = null;             // users/{uid}/subscription/state (출시 후 사용)
   var toastFn = null;
+  var overlay = null;
 
   function now() { return Date.now(); }
-  function trialEndsAt() {
-    var t = doc && doc.trialStartedAt;
-    return t ? t + CONFIG.TRIAL_HOURS * 3600 * 1000 : 0;
-  }
-  /* subscription: trialing / active / none — README·결제 내역 화면이 쓰는 그 값 */
+  function won(n) { return n.toLocaleString("ko-KR") + "원"; }
+  function keyReady() { return !!(CONFIG.TOSS_CLIENT_KEY && CONFIG.TOSS_CLIENT_KEY.length > 10); }
+  function trialEndsAt() { return doc && doc.trialStartedAt ? doc.trialStartedAt + CONFIG.TRIAL_HOURS * 3600 * 1000 : 0; }
+
+  /* 'trialing' | 'active' | 'none' — 출시 후 게이트가 쓰는 값 */
   function status() {
     if (doc && doc.status === "active") return "active";
     if (doc && doc.trialStartedAt && now() < trialEndsAt()) return "trialing";
     return "none";
   }
+  /* 게이트가 닫혀 있으면(출시 전) 누구나 통과 */
   function allowed() {
+    if (!CONFIG.PAYWALL_ENABLED) return true;
     var s = status();
     return s === "active" || s === "trialing";
   }
+
   function save(patch) {
-    var u = window.PKL && window.PKL.user();
+    var u = window.PKL && window.PKL.user && window.PKL.user();
     if (!u) return;
     doc = doc || {};
     for (var k in patch) if (Object.prototype.hasOwnProperty.call(patch, k)) doc[k] = patch[k];
     doc.updatedAt = now();
     try { window.PKL.put("subscription", "state", doc); } catch (e) {}
-    paintBanner();
   }
-
-  /* ── 로그인 감시 ───────────────────────────────────────────────────── */
-  function init() {
-    if (!window.PKL) return;
-    PKL.onUser(function (u) {
-      signedIn = !!u;
-      if (u) {
-        load().then(function () {
-          paintBanner();
-          // 로그인하느라 게이트에서 막혔던 내려받기가 있으면 이어서 실행
-          if (pendingEl && allowed()) { var el = pendingEl; pendingEl = null; el.click(); }
-        });
-      } else {
-        doc = null;
-        paintBanner();
-      }
-    });
-    ensureBanner();
-    handleRedirect();
-    setInterval(paintBanner, 30000);
-  }
-
   function load() {
-    return PKL.pull("subscription").then(function (map) {
+    if (!window.PKL || !window.PKL.pull) return Promise.resolve();
+    return window.PKL.pull("subscription").then(function (map) {
       doc = (map && map.state) ? map.state : {};
-      if (doc.trialStartedAt == null && window.localStorage) {
-        // 옛 캐시가 있으면 참고용으로만 — 원칙은 Firestore 값
-      }
     }).catch(function () { doc = {}; });
   }
 
-  /* ── 내려받기 감시 (capture 단계에서 가로챈다) ──────────────────────── */
-  document.addEventListener("click", function (e) {
-    var el = e.target && e.target.closest ? e.target.closest("[data-sw-dl]") : null;
-    if (!el) return;
-    if (allowed()) return;                       // 체험 중·구독 중이면 그냥 통과
-    e.preventDefault();
-    e.stopPropagation();
-    pendingEl = el;
-    openGate();
-  }, true);
-
-  /* ── 게이트 — 다운로드를 눌렀을 때의 안내 화면 ───────────────────────── */
-  function openGate() {
-    var u = PKL.user();
-    if (!u) {
-      sheet(
-        '<div class="sw-ic"><i class="fa-solid fa-gift"></i></div>' +
-        '<h3>3일 무료 체험이면 전부 내려받을 수 있어요</h3>' +
-        '<p>모든 서식 다운로드·엑셀이 3일간 무료, 이후 월 1,000원.</p>' +
-        '<p class="sw-sub">체험은 로그인한 분께 드려요 — 구글 계정으로 5초면 충분해요.</p>' +
-        '<button type="button" class="sw-btn-main" data-act="login"><svg width="14" height="14" viewBox="0 0 48 48" aria-hidden="true" style="flex:none;vertical-align:-2px"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.08 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-4.51 1.45-9.4.7-12.6-1.62H2.56C6.5 44.12 14.62 48 24 48z"/></svg> 구글로 로그인하고 체험하기</button>' +
-        '<button type="button" class="sw-btn-sub" data-act="close">나중에</button>'
-      );
-      return;
-    }
-    var s = status();
-    if (s === "none" && doc && doc.trialStartedAt) {
-      // 체험 만료 — 결제 단계로
-      sheet(
-        '<div class="sw-ic"><i class="fa-solid fa-crown"></i></div>' +
-        '<h3>무료 체험이 끝났어요</h3>' +
-        '<p>서식왕 구독 <b>월 ' + won(CONFIG.PRICE_MONTHLY) + '</b>이면 모든 서식 다운로드·엑셀을 계속 쓸 수 있어요.</p>' +
-        '<p class="sw-sub">카드를 등록하면 첫 결제는 등록 3일 뒤에 도는 구조예요. 언제든 해지 가능' +
-        (CONFIG.TEST_MODE ? ' · 지금은 테스트 결제라 돈이 나가지 않아요' : '') + '.</p>' +
-        '<button type="button" class="sw-btn-main" data-act="billing"><i class=\"fa-solid fa-credit-card\"></i> 카드 등록하고 계속 이용</button>' +
-        '<button type="button" class="sw-btn-sub" data-act="close">나중에</button>'
-      );
-      return;
-    }
-    // 첫 체험 시작
-    sheet(
-      '<div class="sw-ic"><i class="fa-solid fa-gift"></i></div>' +
-      '<h3>3일 무료로 모든 서식 다운로드</h3>' +
-      '<p>이후 월 ' + won(CONFIG.PRICE_MONTHLY) + ' 자동결제로 계속돼요.</p>' +
-      '<p class="sw-sub">지금 누르면 72시간 동안 모든 서식·엑셀이 열려요. 카드 등록은 체험 중에도, 끝나고도 할 수 있어요' +
-      (CONFIG.TEST_MODE ? ' · 테스트 환경' : '') + '.</p>' +
-      '<button type="button" class="sw-btn-main" data-act="trial">무료 체험 3일 시작하기</button>' +
-      '<button type="button" class="sw-btn-sub" data-act="close">나중에</button>'
-    );
+  /* ════════════════════════════════════════════════════════════════════
+   * ▣ 화면 — 요금제 안내 + 결제수단 선택
+   * ════════════════════════════════════════════════════════════════════ */
+  function badge(kind) {
+    if (kind === "toss")    return '<span class="swp-bd swp-bd-toss">T</span>';
+    if (kind === "card")    return '<span class="swp-bd swp-bd-card"><i class="fa-solid fa-credit-card"></i></span>';
+    if (kind === "samsung") return '<span class="swp-bd swp-bd-samsung">S</span>';
+    if (kind === "apple")   return '<span class="swp-bd swp-bd-apple"><i class="fa-brands fa-apple"></i></span>';
+    return '<span class="swp-bd swp-bd-phone"><i class="fa-solid fa-mobile-screen-button"></i></span>';
   }
 
-  /* ── 체험 시작 ─────────────────────────────────────────────────────── */
-  function startTrial() {
-    var u = PKL.user();
-    if (!u) return;
-    var t = now();
-    save({
-      subscription: "trialing",
-      status: "trialing",
-      trialStartedAt: t,
-      trialEndsAt: t + CONFIG.TRIAL_HOURS * 3600 * 1000
+  function planCard(id) {
+    var p = PLANS[id];
+    if (!p) return "";
+    var isPro = id === "yearly" || id === "monthly";
+    var price = p.id === "monthly" ? "월 " + won(CONFIG.PRICE_MONTHLY) : "연 " + won(CONFIG.PRICE_YEARLY);
+    var sub = p.id === "monthly" ? "매월 자동결제" : "월 " + won(Math.round(CONFIG.PRICE_YEARLY / 12)) + "꼴 · 2개월 무료";
+    return '<button type="button" class="swp-plan' + (selectedPlan === id ? " is-on" : "") + '" data-plan="' + id + '" aria-pressed="' + (selectedPlan === id ? "true" : "false") + '">' +
+      '<span class="swp-plan-t">' + (isPro ? "PRO " : "") + p.name + '</span>' +
+      '<span class="swp-plan-p">' + price + '</span>' +
+      '<span class="swp-plan-s">' + sub + '</span>' +
+      (selectedPlan === id ? '<span class="swp-plan-ck"><i class="fa-solid fa-circle-check"></i></span>' : "") +
+      '</button>';
+  }
+
+  function methodRow(m) {
+    var on = selectedMethod === m.id;
+    return '<button type="button" class="swp-m' + (on ? " is-on" : "") + '" data-method="' + m.id + '" role="radio" aria-checked="' + (on ? "true" : "false") + '">' +
+      badge(m.badge) +
+      '<span class="swp-m-tx"><span class="swp-m-n">' + m.label + '</span><span class="swp-m-s">' + m.sub + '</span></span>' +
+      '<span class="swp-m-dot" aria-hidden="true">' + (on ? '<i class="fa-solid fa-circle-check"></i>' : "") + '</span>' +
+      '</button>';
+  }
+
+  function bodyHTML() {
+    var p = PLANS[selectedPlan];
+    var m = METHODS.filter(function (x) { return x.id === selectedMethod; })[0] || METHODS[0];
+    return '' +
+      '<p class="swp-ready"><i class="fa-solid fa-circle-info"></i><span>정식 결제 <b>오픈 준비 중</b> — PG 심사가 끝나면 이 화면에서 바로 결제할 수 있어요. 그동안 모든 서식은 지금처럼 무료입니다.</span></p>' +
+
+      '<p class="swp-label">요금제</p>' +
+      '<div class="swp-plans">' +
+        '<div class="swp-plan is-free">' +
+          '<span class="swp-plan-t">무료</span>' +
+          '<span class="swp-plan-p">0원</span>' +
+          '<span class="swp-plan-s">지금 그대로</span>' +
+          '<span class="swp-plan-now">이용 중</span>' +
+        '</div>' +
+        planCard(selectedPlan) +
+      '</div>' +
+
+      '<div class="swp-toggle" role="group" aria-label="결제 주기">' +
+        '<button type="button" data-cycle="monthly" class="' + (selectedPlan === "monthly" ? "is-on" : "") + '">월간</button>' +
+        '<button type="button" data-cycle="yearly" class="' + (selectedPlan === "yearly" ? "is-on" : "") + '">연간 <b>2개월 무료</b></button>' +
+      '</div>' +
+
+      '<div class="swp-feats">' +
+        '<span><i class="fa-solid fa-check"></i> 모든 서식 다운로드 무제한 (HWP·PDF)</span>' +
+        '<span><i class="fa-solid fa-check"></i> 엑셀·워드 변환, 한글로 받기</span>' +
+        '<span><i class="fa-solid fa-check"></i> 가입 후 3일 무료 체험 · 언제든 해지</span>' +
+      '</div>' +
+
+      '<p class="swp-label">결제수단</p>' +
+      '<div class="swp-methods" role="radiogroup" aria-label="결제수단">' +
+        METHODS.map(methodRow).join("") +
+      '</div>' +
+      '<p class="swp-note"><i class="fa-brands fa-google-play"></i> 구글플레이 결제는 앱 출시 후 안드로이드 앱에서 지원할 예정이에요.</p>' +
+      '<p class="swp-note">삼성페이·애플페이는 카드 결제창에서 기기가 지원할 때 선택돼요.</p>' +
+
+      '<p class="swp-status" id="swp-status" role="status" aria-live="polite" hidden></p>' +
+      '<button type="button" class="swp-cta" id="swp-cta">' + m.label + '로 구독 시작 · ' + p.name + ' ' + won(p.price) + '</button>' +
+      '<p class="swp-fine">결제는 토스페이먼츠를 통해 이뤄집니다 · 구독은 언제든 해지할 수 있어요</p>';
+  }
+
+  function render() {
+    if (!overlay) return;
+    var body = overlay.querySelector(".swp-body");
+    if (body) body.innerHTML = bodyHTML();
+    bindBody();
+  }
+
+  function bindBody() {
+    var body = overlay.querySelector(".swp-body");
+    if (!body) return;
+
+    Array.prototype.forEach.call(body.querySelectorAll("[data-plan]"), function (b) {
+      b.addEventListener("click", function () { selectedPlan = b.getAttribute("data-plan"); render(); });
     });
-    showToast("무료 체험 시작! " + (CONFIG.TRIAL_HOURS / 24) + "일 동안 모든 서식이 열려 있어요");
-    if (pendingEl) { var el = pendingEl; pendingEl = null; el.click(); }
+    Array.prototype.forEach.call(body.querySelectorAll("[data-cycle]"), function (b) {
+      b.addEventListener("click", function () { selectedPlan = b.getAttribute("data-cycle"); render(); });
+    });
+    Array.prototype.forEach.call(body.querySelectorAll("[data-method]"), function (b) {
+      b.addEventListener("click", function () { selectedMethod = b.getAttribute("data-method"); render(); });
+    });
+    var cta = body.querySelector("#swp-cta");
+    if (cta) cta.addEventListener("click", function () { beginPayment(selectedPlan, selectedMethod); });
   }
 
-  /* ── 결제(테스트): 토스페이먼츠 자동결제 카드 등록창 ─────────────────── */
+  function openPlans(opts) {
+    opts = opts || {};
+    if (opts.cycle && PLANS[opts.cycle]) selectedPlan = opts.cycle;
+    closeSheet();
+
+    overlay = document.createElement("div");
+    overlay.className = "swp-ov";
+    overlay.setAttribute("role", "dialog");
+    overlay.setAttribute("aria-modal", "true");
+    overlay.setAttribute("aria-labelledby", "swp-title");
+    overlay.innerHTML =
+      '<div class="swp-sheet">' +
+        '<div class="swp-head">' +
+          '<div class="min-w-0">' +
+            '<p class="swp-eyebrow"><i class="fa-solid fa-gem"></i> 서식왕 PRO</p>' +
+            '<h2 class="swp-title" id="swp-title">구독 안내</h2>' +
+          '</div>' +
+          '<button type="button" class="swp-x" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>' +
+        '</div>' +
+        '<div class="swp-body"></div>' +
+      '</div>';
+    document.body.appendChild(overlay);
+    document.body.style.overflow = "hidden";
+
+    overlay.addEventListener("click", function (e) { if (e.target === overlay) closeSheet(); });
+    overlay.querySelector(".swp-x").addEventListener("click", closeSheet);
+    document.addEventListener("keydown", onKey);
+    render();
+    var x = overlay.querySelector(".swp-x");
+    if (x) { try { x.focus({ preventScroll: true }); } catch (e) {} }
+  }
+
+  function onKey(e) { if (e.key === "Escape") closeSheet(); }
+
+  function closeSheet() {
+    if (overlay && overlay.parentNode) overlay.parentNode.removeChild(overlay);
+    overlay = null;
+    document.body.style.overflow = "";
+    document.removeEventListener("keydown", onKey);
+  }
+
+  function showStatus(kind, title, sub) {
+    var el = overlay && overlay.querySelector("#swp-status");
+    if (!el) { showToast(title); return; }
+    el.className = "swp-status" + (kind === "ok" ? " is-ok" : "");
+    el.hidden = false;
+    el.innerHTML = '<b>' + title + '</b>' + (sub ? '<span>' + sub + '</span>' : "");
+    try { el.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (e) {}
+  }
+
+  /* ════════════════════════════════════════════════════════════════════
+   * ▣ 결제 진입 — 키가 없으면 안내만, 있으면 토스페이먼츠 결제창
+   *    1) loadToss() → window.TossPayments(CONFIG.TOSS_CLIENT_KEY)
+   *    2) payment({ customerKey }) → requestBillingAuth({ method, successUrl, failUrl })
+   *       (정기과금 = 빌링키 발급. 단건 결제로 열려면 requestPayment 로 바꾼다)
+   *    3) successUrl 로 돌아온 authKey → 서버(Functions, 시크릿 키)에서 빌링키 발급·매월 승인
+   * ════════════════════════════════════════════════════════════════════ */
+  function beginPayment(planId, methodId) {
+    var plan = PLANS[planId] || PLANS.monthly;
+    var method = METHODS.filter(function (x) { return x.id === methodId; })[0] || METHODS[0];
+
+    if (!keyReady()) {
+      showStatus(
+        "warn",
+        "정식 결제 오픈 준비 중입니다 (결제 심사 완료 후 바로 이용 가능)",
+        "지금은 " + method.label + "를 골라도 결제가 이뤄지지 않아요. 서식은 그대로 무료로 쓰실 수 있습니다."
+      );
+      return;
+    }
+
+    var u = (window.PKL && window.PKL.user && window.PKL.user()) || null;
+    if (!u) {
+      showStatus("warn", "로그인 후 결제할 수 있어요", "구글 계정으로 5초면 로그인됩니다.");
+      if (window.PKL && window.PKL.signIn) window.PKL.signIn();
+      return;
+    }
+
+    showStatus("ok", "결제창을 여는 중…", method.label + " · " + plan.name + " " + won(plan.price));
+    loadToss().then(function () {
+      try {
+        var tp = window.TossPayments(CONFIG.TOSS_CLIENT_KEY);
+        var pay = tp.payment({ customerKey: u.uid });
+        var base = location.origin + location.pathname;
+        var req = pay.requestBillingAuth({
+          method: method.toss,
+          successUrl: base + "?swpay=success&plan=" + plan.id,
+          failUrl: base + "?swpay=fail&plan=" + plan.id,
+          customerName: u.displayName || "서식왕 회원",
+          customerEmail: u.email || ""
+        });
+        if (req && typeof req.catch === "function") req.catch(function (err) {
+          showStatus("warn", "결제창이 열리지 않았어요",
+            ((err && (err.message || err.code)) || "키·계약 상태를 확인해 주세요"));
+        });
+      } catch (err) {
+        showStatus("warn", "결제창을 열지 못했어요", (err && err.message) || "키·계약 상태를 확인해 주세요");
+      }
+    }).catch(function () {
+      showStatus("warn", "결제 모듈을 불러오지 못했어요", "인터넷 연결을 확인한 뒤 다시 시도해 주세요.");
+    });
+  }
+
   function loadToss() {
     return new Promise(function (res, rej) {
       if (window.TossPayments) return res();
@@ -173,39 +306,7 @@
     });
   }
 
-  function openBilling() {
-    var u = PKL.user();
-    if (!u) { openGate(); return; }
-    showToast("결제창을 여는 중…");
-    loadToss().then(function () {
-      try {
-        var tp = window.TossPayments(CONFIG.TOSS_CLIENT_KEY);
-        var pay = tp.payment({ customerKey: u.uid });   // uid는 충분히 긴 무작위 값이라 customerKey 조건에 맞는다
-        var base = location.origin + location.pathname;
-        var p = pay.requestBillingAuth({
-          method: "CARD",
-          successUrl: base + "?swpay=success",
-          failUrl: base + "?swpay=fail",
-          customerName: u.displayName || "서식왕 회원",
-          customerEmail: u.email || ""
-        });
-        // 성공·실패는 리다이렉트로 돌아오고, 돌아오면 handleRedirect()가 처리한다.
-        // 실제 자동청구는 서버(Functions)가 authKey→빌링키 발급·매월 승인까지 맡은 뒤 연결한다.
-        // 테스트 키가 자동결제 계약이 없으면 SDK가 거부한다(NOT_SUPPORTED_METHOD 등) — 사용자에게 알려 준다.
-        if (p && typeof p.catch === "function") p.catch(function (err) {
-          showToast("결제창이 열리지 않았어요 — " +
-            ((err && (err.message || err.code)) || "키·계약 상태 확인 필요") +
-            (CONFIG.TEST_MODE ? " · 테스트 키를 개발자 센터 내 키로 바꾸면 해결돼요" : ""));
-        });
-      } catch (err) {
-        showToast("결제창을 열지 못했어요 — " + (err && err.message ? err.message : "키·계약 상태 확인 필요"));
-      }
-    }).catch(function () {
-      showToast("토스페이먼츠 SDK를 불러오지 못했어요 — 인터넷 연결을 확인해 주세요");
-    });
-  }
-
-  /* ── 리다이렉트로 돌아온 결제 결과 처리 ─────────────────────────────── */
+  /* 결제창에서 돌아왔을 때 (?swpay=success / fail) */
   function handleRedirect() {
     var q = new URLSearchParams(location.search);
     var r = q.get("swpay");
@@ -213,198 +314,142 @@
     var base = location.origin + location.pathname;
     history.replaceState(null, "", base);
     if (r === "success") {
-      // 테스트: authKey로 빌링키를 발급하려면 서버(시크릿 키)가 필요하다.
-      // 지금은 등록 성공만 확인하고 구독 상태를 active로 바꾼다 — 실제 청구는 Functions 이후.
-      save({
-        subscription: "active",
-        status: "active",
-        billingAuthAt: now(),
-        nextPaymentAt: now() + CONFIG.BILLING_CYCLE_DAYS * 24 * 3600 * 1000
-      });
-      showToast("카드 등록 완료! 구독이 활성화됐어요" + (CONFIG.TEST_MODE ? " (테스트)" : ""));
-    } else if (r === "fail") {
-      var code = q.get("code"), msg = q.get("message");
-      showToast("카드 등록이 취소됐어요" + (code ? " (" + code + ")" : "") + " — 나중에 다시 시도할 수 있어요");
-      if (msg) console.warn("[서식왕 결제] 실패:", code, msg);
-    }
-  }
-
-  /* ── 구독·결제 내역 화면 ───────────────────────────────────────────── */
-  function openAccount() {
-    var s = status();
-    var u = PKL.user();
-    var rows = "";
-    if (!u) {
-      rows = '<p class="sw-sub">로그인하면 무료 체험과 구독 상태가 여기에 표시돼요.</p>' +
-        '<button type="button" class="sw-btn-main" data-act="login">구글로 로그인</button>';
+      // 실제 청구는 서버가 authKey 로 빌링키를 발급한 뒤 매월 승인한다.
+      // 클라이언트는 등록 성공만 기록하고, 서버 붙기 전에는 active 로 두지 않는다.
+      save({ subscription: "pending", status: "pending", billingAuthAt: now() });
+      showToast("카드 등록이 접수됐어요 — 확인 후 구독이 시작됩니다");
     } else {
-      var st;
-      if (s === "trialing") {
-        st = '<span class="sw-pill sw-pill-trialing">체험 중</span> 남은 시간 <b>' + leftText(trialEndsAt()) + '</b>';
-      } else if (s === "active") {
-        st = '<span class="sw-pill sw-pill-active">구독 중</span>' +
-          (doc && doc.nextPaymentAt ? ' 다음 결제일 <b>' + ymd(doc.nextPaymentAt) + '</b>' : '') +
-          (CONFIG.TEST_MODE ? ' <span class="sw-test">테스트</span>' : '');
-      } else {
-        st = '<span class="sw-pill sw-pill-none">미구독</span>' +
-          (doc && doc.trialStartedAt ? ' 3일 무료 체험은 썼어요' : ' 아직 체험을 시작하지 않았어요');
-      }
-      rows =
-        '<div class="sw-row">' + st + '</div>' +
-        '<div class="sw-row">서식왕 구독 <b>월 ' + won(CONFIG.PRICE_MONTHLY) + '</b> · 모든 서식 다운로드·엑셀 포함</div>' +
-        (s === "none"
-          ? '<button type="button" class="sw-btn-main" data-act="' + (doc && doc.trialStartedAt ? "billing" : "trial") + '">' +
-            (doc && doc.trialStartedAt ? "카드 등록하고 구독" : "3일 무료 체험 시작") + '</button>'
-          : s === "trialing"
-          ? '<button type="button" class="sw-btn-main" data-act="billing"<i class="fa-solid fa-credit-card"></i> 미리 카드 등록하기</button>' +
-            '<button type="button" class="sw-btn-sub" data-act="cancel">해지 (테스트 — 상태만 변경)</button>'
-          : '<button type="button" class="sw-btn-sub" data-act="cancel">해지하기</button>');
-      if (s === "active" && CONFIG.TEST_MODE) {
-        rows += '<p class="sw-note">테스트 환경이에요 — 실제 결제는 일어나지 않고, 해지도 상태만 바꿉니다. 실제 자동청구는 PG 계약·서버 연결 후.</p>';
-      }
-    }
-    sheet(
-      '<div class="sw-ic"><i class="fa-solid fa-credit-card"></i></div>' +
-      '<h3>구독·결제 내역</h3>' +
-      rows, true
-    );
-  }
-
-  function cancelSub() {
-    save({ subscription: "none", status: "none", canceledAt: now() });
-    showToast("해지 처리했어요" + (CONFIG.TEST_MODE ? " (테스트 — 실제 빌링은 아직 없어요)" : ""));
-    closeSheet();
-    paintBanner();
-  }
-
-  /* ── 상단 배너 — 남은 시간·구독 상태 ────────────────────────────────── */
-  function ensureBanner() {
-    if (banner) return;
-    var header = document.querySelector("header");
-    banner = document.createElement("div");
-    banner.id = "swpay-banner";
-    banner.hidden = true;
-    banner.style.cssText = "position:sticky;top:56px;z-index:30;display:flex;align-items:center;gap:6px;" +
-      "padding:7px 12px;background:linear-gradient(90deg,#f8fafc,#fffbeb);color:#92400e;" +
-      "border-bottom:1px solid #e5e7eb;font:800 11.5px/1.45 -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;" +
-      "cursor:pointer;justify-content:center;text-align:center;letter-spacing:-.2px";
-    banner.addEventListener("click", openAccount);
-    if (header && header.parentNode) header.parentNode.insertBefore(banner, header.nextSibling);
-    else document.body.appendChild(banner);
-    paintBanner();
-  }
-
-  function paintBanner() {
-    if (!banner) return;
-    var s = status();
-    if (s === "trialing") {
-      banner.innerHTML = "무료 체험 중 — <b>" + leftText(trialEndsAt()) + "</b> 남음 · 모든 서식 다운로드 열려 있어요";
-      banner.hidden = false;
-    } else if (s === "active") {
-      banner.innerHTML = "서식왕 구독 중" + (doc && doc.nextPaymentAt ? " — 다음 결제일 " + ymd(doc.nextPaymentAt) : "") +
-        (CONFIG.TEST_MODE ? " <span style='font-weight:700;opacity:.7'>(테스트)</span>" : "");
-      banner.hidden = false;
-    } else {
-      banner.hidden = true;
+      var code = q.get("code");
+      showToast("카드 등록이 취소됐어요" + (code ? " (" + code + ")" : "") + " — 나중에 다시 할 수 있어요");
+      if (q.get("message")) console.warn("[서식왕 결제] 실패:", code, q.get("message"));
     }
   }
 
-  /* ── 작은 도우미 ───────────────────────────────────────────────────── */
-  function won(n) { return n.toLocaleString("ko-KR") + "원"; }
-  function ymd(ms) {
-    var d = new Date(ms);
-    return (d.getMonth() + 1) + "월 " + d.getDate() + "일";
+  /* ── 출시 후 켜는 다운로드 게이트 (지금은 꺼져 있음) ─────────────────── */
+  document.addEventListener("click", function (e) {
+    if (!CONFIG.PAYWALL_ENABLED) return;                 // 출시 전: 아무것도 막지 않는다
+    var el = e.target && e.target.closest ? e.target.closest("[data-sw-dl]") : null;
+    if (!el || allowed()) return;
+    e.preventDefault();
+    e.stopPropagation();
+    openPlans();
+  }, true);
+
+  /* ── 체험 시작 (출시 후 흐름 — 게이트를 켠 뒤에 쓰인다) ──────────────── */
+  function startTrial() {
+    var u = window.PKL && window.PKL.user && window.PKL.user();
+    if (!u) return;
+    var t = now();
+    save({
+      subscription: "trialing", status: "trialing",
+      trialStartedAt: t, trialEndsAt: t + CONFIG.TRIAL_HOURS * 3600 * 1000
+    });
+    showToast("무료 체험 시작! " + (CONFIG.TRIAL_HOURS / 24) + "일 동안 모든 서식이 열려 있어요");
   }
-  function leftText(endMs) {
-    var ms = Math.max(0, endMs - now());
-    var h = Math.floor(ms / 3600000), m = Math.floor((ms % 3600000) / 60000);
-    var d = Math.floor(h / 24);
-    if (d > 0) return d + "일 " + (h % 24) + "시간";
-    if (h > 0) return h + "시간 " + m + "분";
-    return m + "분";
-  }
+
+  /* ── 토스트 ─────────────────────────────────────────────────────────── */
   function showToast(msg) {
     if (toastFn) return toastFn(msg);
-    // shareToast 같은 앱 토스트가 아직 없을 때의 비상 표시
     try {
       var t = document.createElement("div");
       t.textContent = msg;
-      t.style.cssText = "position:fixed;left:50%;bottom:80px;transform:translateX(-50%);z-index:2147483000;" +
-        "background:#ffffff;color:#0f172a;border:1px solid #d1d5db;padding:10px 16px;border-radius:8px;font:600 12.5px/1.4 sans-serif;box-shadow: 0 1px 2px rgba(15,23,42,.28)";
+      t.style.cssText = "position:fixed;left:50%;bottom:80px;transform:translateX(-50%);z-index:2147483001;" +
+        "max-width:86vw;background:#ffffff;color:#0f172a;border:1px solid #d1d5db;padding:10px 16px;border-radius:8px;" +
+        "font:600 12.5px/1.4 sans-serif;box-shadow:0 2px 8px rgba(15,23,42,.18);text-align:center";
       document.body.appendChild(t);
       setTimeout(function () { t.remove(); }, 2600);
     } catch (e) {}
   }
 
-  /* ── 시트(창) — 화사한 서식왕 톤 ───────────────────────────────────── */
-  var overlay = null, closeCb = null;
-  function closeSheet() {
-    if (overlay && overlay.parentNode) overlay.parentNode.removeChild(overlay);
-    overlay = null; closeCb = null;
-    document.body.style.overflow = "";
+  /* ── 스타일 (앱의 흰 바탕·네이비 포인트에 맞춤) ─────────────────────── */
+  function injectCSS() {
+    if (document.getElementById("swp-css")) return;
+    var st = document.createElement("style");
+    st.id = "swp-css";
+    st.textContent = [
+      ".swp-ov{position:fixed;inset:0;z-index:2147483000;background:rgba(15,23,42,.55);backdrop-filter:blur(2px);display:flex;align-items:flex-end;justify-content:center}",
+      "@media(min-width:640px){.swp-ov{align-items:center;padding:16px}}",
+      ".swp-sheet{background:#fff;width:100%;max-width:430px;max-height:90vh;display:flex;flex-direction:column;overflow:hidden;border:1px solid #e5e7eb;border-bottom:0;border-radius:12px 12px 0 0;box-shadow:0 -12px 34px rgba(15,23,42,.18)}",
+      "@media(min-width:640px){.swp-sheet{border-radius:8px;border-bottom:1px solid #e5e7eb;box-shadow:0 18px 48px rgba(15,23,42,.22)}}",
+      ".swp-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;padding:15px 18px 12px;border-bottom:1px solid #e5e7eb;flex:none;background:#fff}",
+      ".swp-eyebrow{margin:0;font-size:10.5px;font-weight:800;letter-spacing:.02em;color:#92400e}",
+      ".swp-eyebrow i{color:#ca8a04;font-size:10px;margin-right:2px}",
+      ".swp-title{margin:2px 0 0;font-size:16px;font-weight:800;letter-spacing:-.3px;color:#0f172a}",
+      ".swp-x{flex:none;width:30px;height:30px;border:0;border-radius:50%;background:#f8fafc;color:#64748b;font-size:13px;cursor:pointer}",
+      ".swp-x:active{transform:scale(.95)}",
+      ".swp-body{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:14px 18px calc(18px + env(safe-area-inset-bottom));text-align:left}",
+      ".swp-ready{display:flex;gap:7px;margin:0 0 12px;padding:9px 11px;border:1px solid #fcd34d;background:#fffbeb;border-radius:6px;font-size:11.5px;font-weight:600;line-height:1.5;color:#92400e}",
+      ".swp-ready i{font-size:11px;margin-top:2px;color:#ca8a04}",
+      ".swp-ready b{font-weight:800}",
+      ".swp-label{margin:14px 0 6px;font-size:11px;font-weight:800;color:#64748b;letter-spacing:.01em}",
+      ".swp-plans{display:grid;grid-template-columns:1fr 1fr;gap:8px}",
+      ".swp-plan{position:relative;display:flex;flex-direction:column;gap:1px;text-align:left;padding:10px 11px;border:1px solid #e5e7eb;border-radius:6px;background:#fff;font-family:inherit;cursor:pointer}",
+      ".swp-plan.is-on{border-color:#1d4ed8;background:#f8fbff;box-shadow:0 0 0 2px rgba(29,78,216,.12)}",
+      ".swp-plan.is-free{background:#f8fafc;cursor:default}",
+      ".swp-plan-t{font-size:11px;font-weight:800;color:#334155;letter-spacing:.01em}",
+      ".swp-plan.is-pro .swp-plan-t{color:#1e3a8a}",
+      ".swp-plan-p{font-size:15px;font-weight:800;color:#0f172a;letter-spacing:-.3px}",
+      ".swp-plan-s{font-size:10px;font-weight:600;color:#64748b;line-height:1.35}",
+      ".swp-plan-now{position:absolute;right:8px;top:9px;font-size:9px;font-weight:800;color:#0f766e;background:#f0fdfa;border:1px solid #99f6e4;border-radius:10px;padding:1px 5px}",
+      ".swp-plan-ck{position:absolute;right:7px;top:7px;font-size:11px;color:#1d4ed8}",
+      ".swp-toggle{display:flex;gap:4px;margin-top:8px;padding:3px;background:#f8fafc;border:1px solid #e5e7eb;border-radius:6px}",
+      ".swp-toggle button{flex:1;padding:7px 4px;border:0;border-radius:4px;background:transparent;font-family:inherit;font-size:11.5px;font-weight:700;color:#475569;cursor:pointer}",
+      ".swp-toggle button.is-on{background:#fff;color:#0f172a;box-shadow:0 1px 2px rgba(15,23,42,.10)}",
+      ".swp-toggle button b{color:#1d4ed8;font-size:9.5px;font-weight:800}",
+      ".swp-feats{display:flex;flex-direction:column;gap:3px;margin-top:9px}",
+      ".swp-feats span{font-size:11px;font-weight:600;color:#475569;line-height:1.45}",
+      ".swp-feats i{color:#1d4ed8;font-size:9.5px;margin-right:5px}",
+      ".swp-methods{display:flex;flex-direction:column;gap:6px}",
+      ".swp-m{display:flex;align-items:center;gap:9px;width:100%;padding:8px 10px;border:1px solid #e5e7eb;border-radius:6px;background:#fff;font-family:inherit;text-align:left;cursor:pointer}",
+      ".swp-m.is-on{border-color:#1d4ed8;background:#f8fbff;box-shadow:0 0 0 2px rgba(29,78,216,.10)}",
+      ".swp-m-tx{display:flex;flex-direction:column;min-width:0;flex:1}",
+      ".swp-m-n{font-size:12.5px;font-weight:700;color:#0f172a;line-height:1.3}",
+      ".swp-m-s{font-size:10px;font-weight:600;color:#64748b;line-height:1.3}",
+      ".swp-m-dot{flex:none;width:18px;text-align:center;font-size:12px;color:#1d4ed8}",
+      ".swp-bd{flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:7px;font-size:12px;font-weight:800;color:#fff}",
+      ".swp-bd-toss{background:#3182f6}",
+      ".swp-bd-card{background:#1e3a8a}",
+      ".swp-bd-samsung{background:#1428a0}",
+      ".swp-bd-apple{background:#111827;font-size:14px}",
+      ".swp-bd-phone{background:#475569;font-size:11px}",
+      ".swp-note{margin:8px 0 0;font-size:10.5px;font-weight:600;color:#64748b;line-height:1.5}",
+      ".swp-note i{font-size:10px;margin-right:4px;color:#94a3b8}",
+      ".swp-status{margin:12px 0 0;padding:10px 12px;border-radius:6px;border:1px solid #fcd34d;background:#fffbeb;font-size:11.5px;font-weight:600;line-height:1.5;color:#92400e}",
+      ".swp-status b{display:block;margin-bottom:2px;font-size:12px;font-weight:800;color:#7c2d12}",
+      ".swp-status.is-ok{border-color:#99f6e4;background:#f0fdfa;color:#0f766e}",
+      ".swp-status.is-ok b{color:#115e59}",
+      ".swp-cta{display:block;width:100%;margin-top:12px;padding:13px 12px;border:0;border-radius:8px;background:#1d4ed8;color:#fff;font-family:inherit;font-size:13px;font-weight:800;letter-spacing:-.2px;cursor:pointer}",
+      ".swp-cta:hover{background:#1e3a8a}",
+      ".swp-cta:active{transform:scale(.99)}",
+      ".swp-fine{margin:8px 0 0;font-size:10px;font-weight:600;color:#94a3b8;line-height:1.5;text-align:center}"
+    ].join("\n");
+    document.head.appendChild(st);
   }
-  function sheet(inner, keepBody) {
-    closeSheet();
-    overlay = document.createElement("div");
-    overlay.style.cssText = "position:fixed;inset:0;z-index:2147483000;background:rgba(15,23,42,.42);" +
-      "display:flex;align-items:flex-end;justify-content:center;backdrop-filter:blur(4px)";
-    var box = document.createElement("div");
-    box.style.cssText = "background:#ffffff;width:100%;max-width:400px;border-radius: 8px 12px 0 0;" +
-      "border: 1px solid #e5e7eb;border-bottom:0;padding:22px 20px calc(18px + env(safe-area-inset-bottom));" +
-      "box-shadow:0 -10px 34px rgba(15,23,42,.15);text-align:center";
-    box.innerHTML = inner;
-    overlay.appendChild(box);
-    overlay.addEventListener("click", function (e) { if (e.target === overlay && !keepBody) closeSheet(); });
-    document.body.appendChild(overlay);
-    document.body.style.overflow = "hidden";
-    closeCb = closeSheet;
 
-    // 버튼 스타일·동작
-    var st = box.querySelector("h3"); if (st) st.style.cssText = "font-size:16.5px;font-weight:700;color:#0f172a;margin:2px 0 8px;letter-spacing:-.3px";
-    var ic = box.querySelector(".sw-ic"); if (ic) ic.style.cssText = "font-size:30px;line-height:1";
-    Array.prototype.forEach.call(box.querySelectorAll("p"), function (p) {
-      p.style.cssText = "font-size:12.5px;font-weight:700;color:#334155;line-height:1.6;margin:0 0 6px";
-      if (p.className === "sw-sub" || p.className === "sw-note") p.style.cssText += ";color:#64748b;font-weight:600;font-size:11px";
-      if (p.className === "sw-note") p.style.marginTop = "8px";
-    });
-    Array.prototype.forEach.call(box.querySelectorAll(".sw-row"), function (r) {
-      r.style.cssText = "font-size:12.5px;font-weight:700;color:#334155;line-height:1.7;margin:6px 0";
-    });
-    Array.prototype.forEach.call(box.querySelectorAll(".sw-pill"), function (p) {
-      p.style.cssText = "display:inline-block;padding:2px 9px;border-radius: 12px;font-size:10.5px;font-weight:700;margin-right:4px";
-      p.className.indexOf("sw-pill-active") >= 0 && (p.style.background = "#fffbeb", p.style.color = "#92400e", p.style.border = "1px solid #fcd34d");
-      p.className.indexOf("sw-pill-trialing") >= 0 && (p.style.background = "#fff1f2", p.style.color = "#be123c", p.style.border = "1px solid #fecdd3");
-      p.className.indexOf("sw-pill-none") >= 0 && (p.style.background = "#f1f5f9", p.style.color = "#8a8a92", p.style.border = "1px solid #e5e7eb");
-    });
-    var tt = box.querySelector(".sw-test");
-    if (tt) tt.style.cssText = "font-size:10px;font-weight:700;color:#92400e;background:#fffbeb;border:1px solid #e5e7eb;border-radius: 12px;padding:1px 6px";
-    Array.prototype.forEach.call(box.querySelectorAll("[data-act]"), function (b, i) {
-      var main = b.className === "sw-btn-main";
-      b.style.cssText = "display:block;width:100%;margin:8px 0 0;padding:12px;border-radius: 8px;cursor:pointer;" +
-        (main
-          ? "border:0;background:linear-gradient(90deg,#2563eb,#1e3a8a);color:#fff;font-size:13.5px;font-weight:700;box-shadow:0 2px 8px rgba(29,78,216,.22)"
-          : "border:1px solid #e5e7eb;background:#fff;color:#92400e;font-size:12px;font-weight:700") +
-        ";letter-spacing:-.2px";
-      b.addEventListener("click", function () {
-        var act = b.getAttribute("data-act");
-        if (act === "login") { closeSheet(); pendingEl = pendingEl || null; PKL.signIn(); return; }
-        if (act === "trial") { closeSheet(); startTrial(); return; }
-        if (act === "billing") { closeSheet(); openBilling(); return; }
-        if (act === "cancel") { cancelSub(); return; }
-        if (act === "close") { closeSheet(); return; }
+  /* ── 시작 ───────────────────────────────────────────────────────────── */
+  function init() {
+    injectCSS();
+    handleRedirect();
+    if (CONFIG.PAYWALL_ENABLED && window.PKL && window.PKL.onUser) {
+      window.PKL.onUser(function (u) {
+        if (u) load().then(function () { if (!allowed()) openPlans(); });
+        else doc = null;
       });
-    });
+    }
   }
 
-  /* ── 공개 API ─────────────────────────────────────────────────────── */
   window.SWPAY = {
-    status: status,                 // 'trialing' | 'active' | 'none'
-    allowed: allowed,               // 체험·구독 중인지
-    openAccount: openAccount,       // 메뉴 → 구독·결제 내역
-    openGate: openGate,
+    openPlans: openPlans,            // 진입점 — 요금제·결제수단 화면
+    openAccount: openPlans,          // 옛 이름(메뉴) 호환
+    beginPayment: beginPayment,      // 결제 진입(키 없으면 안내)
+    status: status,                  // 'trialing' | 'active' | 'none'
+    allowed: allowed,
     startTrial: startTrial,
-    openBilling: openBilling,       // 카드 등록창(테스트) 바로 열기
-    CONFIG: CONFIG,                 // 사업자 등록 후 바꾸는 상수
+    close: closeSheet,
+    CONFIG: CONFIG,
+    METHODS: METHODS,
+    PLANS: PLANS,
+    keyReady: keyReady,
     setToast: function (fn) { toastFn = fn; }
   };
 
