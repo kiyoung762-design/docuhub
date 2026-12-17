@@ -1102,10 +1102,9 @@
       iw.innerHTML = ih;
       iw.classList.toggle('hidden', !ih);
     }
-    // 즉시발급 전체 목록을 열어 둔 채로 검색하면 결과 화면으로 돌아옵니다
-    if (q && window.__swSetView) {
-      var ip = $('instant-panel');
-      if (ip && !ip.classList.contains('hidden')) window.__swSetView('topic');
+    // 즉시발급 전용 창을 열어 둔 채로 검색하면 창을 닫고 결과 화면으로 돌아옵니다
+    if (q && window.SWINSTANT && window.SWINSTANT.isOpen) {
+      try { if (window.SWINSTANT.isOpen()) window.SWINSTANT.closePanel(); } catch (e) {}
     }
     renderHint(q, list.length);
     // 혼자하기 가이드 — 검색어가 가이드 주제와 맞으면 결과 맨 위에 큰 카드로

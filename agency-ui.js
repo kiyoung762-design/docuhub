@@ -233,19 +233,11 @@
   }
 
   function setView(next, key) {
+    // 🌐 인터넷 즉시발급은 탭이 아니라 도구 줄 버튼 하나 → 전용 창. 화면(view)은 그대로 두고 창만 띄웁니다.
+    if (next === 'instant') { if (window.SWINSTANT) window.SWINSTANT.openPanel(); return; }
     view = next;
     paintViewTabs();
     showCats(next === 'topic');
-    if (next === 'instant') {
-      if (window.exitDept) window.exitDept();
-      state.group = '';
-      var r1 = $('result-section'); if (r1) r1.classList.add('hidden');
-      var d1 = $('dept-panel'); if (d1) d1.classList.add('hidden');
-      var a1 = $('agency-panel'); if (a1) a1.classList.add('hidden');
-      if (window.SWINSTANT) window.SWINSTANT.showPanel(true);
-      return;
-    }
-    if (window.SWINSTANT) window.SWINSTANT.showPanel(false);
     if (next === 'agency') {
       if (window.exitDept) window.exitDept();
       openGroup(key || state.group || (groups()[0] && groups()[0].key) || '');
