@@ -80,6 +80,13 @@
 
   function now() { return Date.now(); }
   function won(n) { return n.toLocaleString("ko-KR") + "원"; }
+  /* 받침에 맞는 조사 — "휴대폰으로", "토스페이로" */
+  function ro(word) {
+    var s = String(word || "");
+    var c = s.charCodeAt(s.length - 1);
+    if (!(c >= 0xAC00 && c <= 0xD7A3)) return "로";
+    return ((c - 0xAC00) % 28 === 0) ? "로" : "으로";
+  }
   function keyReady() { return !!(CONFIG.TOSS_CLIENT_KEY && CONFIG.TOSS_CLIENT_KEY.length > 10); }
   function trialEndsAt() { return doc && doc.trialStartedAt ? doc.trialStartedAt + CONFIG.TRIAL_HOURS * 3600 * 1000 : 0; }
 
@@ -184,7 +191,7 @@
       '<p class="swp-note">휴대폰 결제는 통신사 요금에 합산되고, 다음 달 요금에 청구돼요.</p>' +
 
       '<p class="swp-status" id="swp-status" role="status" aria-live="polite" hidden></p>' +
-      '<button type="button" class="swp-cta" id="swp-cta">' + (m.id === "phone" ? "휴대폰" : m.label) + '로 결제 · ' + p.name + ' 이용권 ' + won(p.price) + '</button>' +
+      '<button type="button" class="swp-cta" id="swp-cta">' + m.label + ro(m.label) + ' 결제 · ' + p.name + ' 이용권 ' + won(p.price) + '</button>' +
       '<p class="swp-fine">결제는 토스페이먼츠를 통해 이뤄집니다 · 이용권은 기간 동안 모든 서식을 열어 줘요</p>';
   }
 
