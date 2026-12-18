@@ -421,14 +421,14 @@
   "cat": "4대보험·연금",
   "issuer": "국민건강보험공단",
   "fee": "무료",
-  "hint": "민원여기요 → 개인민원 → 증명서 발급 → 자격득실확인서",
+  "hint": "직장·지역 가입 이력 — 페이지에서 발급하기 (로그인 필요)",
   "kw": [
    "자격득실",
    "건강보험",
    "건보",
    "득실"
   ],
-  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do"
+  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do?mode=view&articleNo=10945783"
  },
  {
   "id": "net-geonbo-jagyeok-hwagin",
@@ -436,14 +436,14 @@
   "cat": "4대보험·연금",
   "issuer": "국민건강보험공단",
   "fee": "무료",
-  "hint": "지금 직장·지역가입 자격만 확인",
+  "hint": "지금 직장·지역가입 자격만 확인 — 발급하기 (로그인 필요)",
   "kw": [
    "자격확인",
    "건강보험",
    "건보",
    "가입자"
   ],
-  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do"
+  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do?mode=view&articleNo=10945782"
  },
  {
   "id": "net-geonbo-napbu",
@@ -458,7 +458,7 @@
    "건보",
    "연말정산"
   ],
-  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do"
+  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do?mode=view&articleNo=10945785"
  },
  {
   "id": "net-geonbo-wannap",
@@ -472,22 +472,22 @@
    "건강보험료",
    "완납증명"
   ],
-  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do"
+  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do?mode=view&articleNo=10945784"
  },
  {
   "id": "net-nps-gaip",
   "name": "국민연금 가입자 가입증명",
   "cat": "4대보험·연금",
-  "issuer": "국민연금공단 · 정부24",
+  "issuer": "국민연금공단",
   "fee": "무료",
-  "hint": "국민연금 가입 이력 증명 — 정부24에서 발급",
+  "hint": "전자민원 → 증명서 발급 → 가입자 가입증명(국/영문)",
   "kw": [
    "국민연금",
    "가입증명",
    "연금",
    "가입자"
   ],
-  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14600000312"
+  "url": "https://nps.or.kr/elctcvlcpt/cfdcissu/getOHAC0020M0.do"
  },
  {
   "id": "net-nps-napbu",
@@ -495,59 +495,59 @@
   "cat": "4대보험·연금",
   "issuer": "국민연금공단",
   "fee": "무료",
-  "hint": "전자민원 → 납부확인서 — 연말정산·대출용",
+  "hint": "전자민원 → 증명서 발급 → 국민연금보험료 납부확인서",
   "kw": [
    "국민연금",
    "납부확인",
    "연금",
    "보험료"
   ],
-  "url": "https://www.nps.or.kr/gate.do"
+  "url": "https://nps.or.kr/elctcvlcpt/cfdcissu/getOHAC0078M0.do"
  },
  {
   "id": "net-4insure",
   "name": "4대사회보험 가입내역 확인서",
   "cat": "4대보험·연금",
-  "issuer": "4대사회보험 정보연계센터",
+  "issuer": "정부24 · 4대사회보험 정보연계센터",
   "fee": "무료",
-  "hint": "4대보험 가입 이력 한 번에 — 인증서 필요",
+  "hint": "국민연금·건강보험·고용·산재 가입 현황 한 번에 — 인증 후 발급",
   "kw": [
    "4대보험",
    "가입내역",
    "사회보험",
    "이력"
   ],
-  "url": "https://www.4insure.or.kr/pbiz/cert/insertBplcCerfAplyAncView.do"
+  "url": "https://www.gov.kr/portal/service/serviceInfo/B55201500032"
  },
  {
   "id": "net-gojong-pibohum",
   "name": "고용보험 피보험자격 이력내역서",
   "cat": "4대보험·연금",
-  "issuer": "4대사회보험 정보연계센터",
+  "issuer": "근로복지공단 · 정부24",
   "fee": "무료",
-  "hint": "실업급여·경력 증빙용 — 고용보험 이력 조회",
+  "hint": "실업급여·경력 증빙용 — 토탈서비스·정부24에서 발급",
   "kw": [
    "고용보험",
    "피보험자격",
    "이력",
    "실업급여"
   ],
-  "url": "https://www.4insure.or.kr/pbiz/cert/insertBplcCerfAplyAncView.do"
+  "url": "https://www.gov.kr/portal/service/serviceInfo/B49000100050"
  },
  {
   "id": "net-sanjaes-wannap",
   "name": "산재·고용보험 완납증명서",
   "cat": "4대보험·연금",
-  "issuer": "4대사회보험 정보연계센터",
+  "issuer": "근로복지공단 · 정부24",
   "fee": "무료",
-  "hint": "입찰·계약 때 제출 — 완납 사실 증명",
+  "hint": "사업장 고용·산재보험료 체납 없음 증명 — 토탈서비스·정부24",
   "kw": [
    "산재보험",
    "완납",
    "고용보험",
    "증명"
   ],
-  "url": "https://www.4insure.or.kr/pbiz/cert/insertBplcCerfAplyAncView.do"
+  "url": "https://www.gov.kr/portal/service/serviceInfo/B49000100052"
  },
  {
   "id": "net-comwel-jejeung",

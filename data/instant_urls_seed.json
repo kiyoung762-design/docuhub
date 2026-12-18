@@ -117,39 +117,39 @@
  },
  {
   "id": "net-geonbo-jagyeok",
-  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do"
+  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do?mode=view&articleNo=10945783"
  },
  {
   "id": "net-geonbo-jagyeok-hwagin",
-  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do"
+  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do?mode=view&articleNo=10945782"
  },
  {
   "id": "net-geonbo-napbu",
-  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do"
+  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do?mode=view&articleNo=10945785"
  },
  {
   "id": "net-geonbo-wannap",
-  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do"
+  "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do?mode=view&articleNo=10945784"
  },
  {
   "id": "net-nps-gaip",
-  "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14600000312"
+  "url": "https://nps.or.kr/elctcvlcpt/cfdcissu/getOHAC0020M0.do"
  },
  {
   "id": "net-nps-napbu",
-  "url": "https://www.nps.or.kr/gate.do"
+  "url": "https://nps.or.kr/elctcvlcpt/cfdcissu/getOHAC0078M0.do"
  },
  {
   "id": "net-4insure",
-  "url": "https://www.4insure.or.kr/pbiz/cert/insertBplcCerfAplyAncView.do"
+  "url": "https://www.gov.kr/portal/service/serviceInfo/B55201500032"
  },
  {
   "id": "net-gojong-pibohum",
-  "url": "https://www.4insure.or.kr/pbiz/cert/insertBplcCerfAplyAncView.do"
+  "url": "https://www.gov.kr/portal/service/serviceInfo/B49000100050"
  },
  {
   "id": "net-sanjaes-wannap",
-  "url": "https://www.4insure.or.kr/pbiz/cert/insertBplcCerfAplyAncView.do"
+  "url": "https://www.gov.kr/portal/service/serviceInfo/B49000100052"
  },
  {
   "id": "net-comwel-jejeung",
