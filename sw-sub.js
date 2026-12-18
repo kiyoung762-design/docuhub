@@ -13,6 +13,11 @@
  *     각각의 결제수단으로 열린다(SDK v2: 간편결제 = method CARD + card.easyPay).
  *     결제창(토스 iframe, z-index 9999999)이 구독 시트에 가리지 않도록
  *     .swp-ov z-index 를 2147483000 → 9500 으로 내렸다.
+ *   · 2026-12-18 (3차): 결제 승인 서버를 연결했다. 로그인한 사용자의 Firebase ID 토큰으로
+ *     prepare(주문 생성 — 금액은 서버가 정함) → 토스 결제창 → confirm(토스
+ *     /v1/payments/confirm 승인 + Firestore users/{uid}/subscription/state 기록) 순서다.
+ *     서버는 Google Apps Script 웹 앱(CONFIG.CONFIRM_URL, 프로젝트 「서식왕 결제 승인 서버」)이고,
+ *     시크릿 키는 그 서버의 스크립트 속성 TOSS_SECRET_KEY 에만 있다(이 파일에 없다).
  *   · 출시 전에는 다운로드를 막지 않는다 — PAYWALL_ENABLED = false.
  *     (12-15에 만든 3일 체험·다운로드 게이트 코드는 그대로 남겨 두고 스위치만 내렸다.)
  *
@@ -33,6 +38,11 @@
     //   라이브 키 "live_ck_..." 를 넣으면 이 화면의 결제 버튼이 실제 결제창으로 넘어간다.
     //   자동결제(정기과금)는 결제위젯 키(gck)가 아니라 API 개별 연동 키(ck)를 쓴다.
     TOSS_CLIENT_KEY: "test_ck_c19FAb0O985cLN9Z5M5I0dKaU3eiq7IpM3",
+
+    // 결제 승인 서버 — Google Apps Script 웹 앱 「서식왕 결제 승인 서버」(/exec).
+    //   prepare 로 주문을 만들고, 결제 성공 복귀 시 confirm 으로 토스 승인·이용권 기록을 한다.
+    //   (공개해도 되는 웹 앱 주소다. 시크릿 키는 이 서버의 스크립트 속성에만 있다.)
+    CONFIRM_URL: "https://script.google.com/macros/s/AKfycbwlaY_dWErUG7y9uyYPMP9RTAunxlsyBAGtAwAT2g1x6WZSy7m856xPlp7tMzbEMNZv/exec",
 
     PRICE_MONTHLY: 2500,          // 월 구독료(원) — 수수료 떼고 2,000원 받는 선 (2026-12-18)
     PRICE_YEARLY: 25000,          // 연 구독료(원) — 월 2,500원 × 10개월(2개월 무료)
@@ -92,9 +102,15 @@
 
   /* 'trialing' | 'active' | 'none' — 출시 후 게이트가 쓰는 값 */
   function status() {
-    if (doc && doc.status === "active") return "active";
+    if (doc && doc.status === "active" && (!doc.expiresAt || now() < Number(doc.expiresAt))) return "active";
     if (doc && doc.trialStartedAt && now() < trialEndsAt()) return "trialing";
     return "none";
+  }
+  function fmtDate(ms) {
+    if (!ms) return "";
+    var d = new Date(Number(ms));
+    if (isNaN(d.getTime())) return "";
+    return d.getFullYear() + "년 " + (d.getMonth() + 1) + "월 " + d.getDate() + "일";
   }
   /* 게이트가 닫혀 있으면(출시 전) 누구나 통과 */
   function allowed() {
@@ -116,6 +132,89 @@
     return window.PKL.pull("subscription").then(function (map) {
       doc = (map && map.state) ? map.state : {};
     }).catch(function () { doc = {}; });
+  }
+
+  /* ── 승인 서버와의 대화 ─────────────────────────────────────────────── */
+  var PENDING_KEY = "swpay_pending_order_v1";
+  function savePending(o) {
+    try { sessionStorage.setItem(PENDING_KEY, JSON.stringify(o)); } catch (e) {}
+  }
+  function takePending() {
+    try {
+      var s = sessionStorage.getItem(PENDING_KEY);
+      sessionStorage.removeItem(PENDING_KEY);
+      return s ? JSON.parse(s) : null;
+    } catch (e) { return null; }
+  }
+  function getIdToken(u) {
+    if (!u || typeof u.getIdToken !== "function") {
+      var e = new Error("로그인이 필요해요. 다시 로그인한 뒤 시도해 주세요.");
+      e.code = "NO_USER";
+      return Promise.reject(e);
+    }
+    return u.getIdToken().then(function (t) {
+      if (!t) throw new Error("로그인 토큰을 가져오지 못했어요.");
+      return t;
+    });
+  }
+  function postServer(payload) {
+    if (!CONFIG.CONFIRM_URL) {
+      return Promise.resolve({ ok: false, code: "NO_SERVER", message: "결제 승인 서버 주소가 설정되지 않았어요." });
+    }
+    // Content-Type 을 text/plain 으로 보내면 CORS 사전요청(OPTIONS) 없이 바로 간다.
+    // 서버(Apps Script)는 본문 문자열을 JSON 으로 읽는다.
+    return fetch(CONFIG.CONFIRM_URL, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload),
+      redirect: "follow"
+    }).then(function (resp) {
+      return resp.text();
+    }).then(function (text) {
+      try { return JSON.parse(text); }
+      catch (e) {
+        var err = new Error("서버 응답을 읽지 못했어요.");
+        err.code = "BAD_RESPONSE";
+        throw err;
+      }
+    });
+  }
+  function prepareOrder(planId, u) {
+    return getIdToken(u).then(function (idToken) {
+      return postServer({ action: "prepare", plan: planId, idToken: idToken });
+    }).then(function (res) {
+      if (!res || !res.ok || !res.orderId) {
+        var e = new Error((res && res.message) || "결제 준비에 실패했어요.");
+        e.code = (res && res.code) || "PREPARE_FAILED";
+        throw e;
+      }
+      return res;
+    });
+  }
+  function confirmOrder(u, pay) {
+    return getIdToken(u).then(function (idToken) {
+      return postServer({
+        action: "confirm", paymentKey: pay.paymentKey, orderId: pay.orderId,
+        amount: pay.amount, idToken: idToken
+      });
+    });
+  }
+  /* 토스 결제창에서 돌아오면 Firebase 로그인 상태가 아직 복원 중일 수 있어 잠시 기다린다. */
+  function waitForUser(timeoutMs) {
+    return new Promise(function (resolve) {
+      if (window.PKL && window.PKL.user && window.PKL.user()) return resolve(window.PKL.user());
+      if (!window.PKL || !window.PKL.onUser) return resolve(null);
+      var done = false, t = null;
+      function finish(u) {
+        if (done) return;
+        done = true;
+        if (t) clearTimeout(t);
+        resolve(u || null);
+      }
+      window.PKL.onUser(function (u) { if (u) finish(u); });
+      try { if (window.PKL.ready) window.PKL.ready().catch(function () {}); } catch (e) {}
+      t = setTimeout(function () { finish(window.PKL.user ? window.PKL.user() : null); }, timeoutMs || 9000);
+    });
   }
 
   /* ════════════════════════════════════════════════════════════════════
@@ -155,7 +254,13 @@
   function bodyHTML() {
     var p = PLANS[selectedPlan];
     var m = METHODS.filter(function (x) { return x.id === selectedMethod; })[0] || METHODS[0];
+    var active = (status() === "active" && doc) ? doc : null;
     return '' +
+      (active
+        ? '<p class="swp-active"><i class="fa-solid fa-circle-check"></i><span><b>서식왕 PRO 이용 중</b>' +
+            ((PLANS[active.plan] ? PLANS[active.plan].name : "") + " 이용권") +
+            (active.expiresAt ? " · " + fmtDate(active.expiresAt) + "까지" : "") + '</span></p>'
+        : '') +
       (testKey()
         ? '<p class="swp-ready"><i class="fa-solid fa-circle-info"></i><span><b>테스트 결제</b> 화면입니다 — 토스페이먼츠 테스트 상점이라 실제로 돈이 나가지 않아요. PG 계약·심사가 끝나면 같은 화면이 정식 결제가 됩니다.</span></p>'
         : '<p class="swp-ready"><i class="fa-solid fa-circle-info"></i><span>정식 결제 <b>오픈 준비 중</b> — PG 심사가 끝나면 이 화면에서 바로 결제할 수 있어요. 그동안 모든 서식은 지금처럼 무료입니다.</span></p>') +
@@ -265,7 +370,9 @@
     if (!el) { showToast(title); return; }
     el.className = "swp-status" + (kind === "ok" ? " is-ok" : "");
     el.hidden = false;
-    el.innerHTML = '<b>' + title + '</b>' + (sub ? '<span>' + sub + '</span>' : "");
+    el.textContent = "";
+    var b = document.createElement("b"); b.textContent = title || ""; el.appendChild(b);
+    if (sub) { var sp = document.createElement("span"); sp.textContent = sub; el.appendChild(sp); }
     try { el.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (e) {}
   }
 
@@ -308,11 +415,11 @@
     var r = Math.random().toString(36).slice(2, 8).toUpperCase();
     return "SW" + String(planId).charAt(0).toUpperCase() + "-" + t + "-" + r;
   }
-  function payParams(plan, method, orderId, base) {
+  function payParams(plan, method, order, base) {
     var p = {
-      amount: { currency: "KRW", value: plan.price },
-      orderId: orderId,
-      orderName: CONFIG.PRODUCT_NAME + " " + plan.name + " 이용권",
+      amount: { currency: "KRW", value: order.amount },
+      orderId: order.orderId,
+      orderName: order.orderName || (CONFIG.PRODUCT_NAME + " " + plan.name + " 이용권"),
       successUrl: base + "?swpay=success&plan=" + plan.id,
       failUrl: base + "?swpay=fail&plan=" + plan.id
     };
@@ -345,22 +452,33 @@
       return;
     }
 
-    showStatus("ok", "결제창을 여는 중…", method.label + " · " + plan.name + " 이용권 " + won(plan.price));
-    loadToss().then(function () {
-      try {
-        var tp = window.TossPayments(CONFIG.TOSS_CLIENT_KEY);
-        var pay = tp.payment({ customerKey: customerKeyFor(u) });
-        var req = pay.requestPayment(payParams(plan, method, newOrderId(plan.id), location.origin + location.pathname));
-        if (req && typeof req.catch === "function") req.catch(function (err) { payError(err); });
-        // 결제창이 화면 맨 위에 뜨므로 아래 시트는 뒤에 깔린다(닫지 않는다 — 창을 닫으면 바로 다시 시도).
-        setTimeout(function () {
-          showStatus("ok", "결제창에서 결제를 진행해 주세요", "창을 닫으면 이 화면으로 돌아옵니다. 다시 시도할 수 있어요.");
-        }, 900);
-      } catch (err) {
-        payError(err);
+    showStatus("ok", "결제를 준비하는 중…", method.label + " · " + plan.name + " 이용권 " + won(plan.price));
+    // 주문은 서버가 만든다 — 금액을 서버가 정하고 주문번호를 돌려준다.
+    prepareOrder(plan.id, u).then(function (order) {
+      savePending({ orderId: order.orderId, plan: order.plan || plan.id, amount: order.amount });
+      return loadToss().then(function () {
+        try {
+          var tp = window.TossPayments(CONFIG.TOSS_CLIENT_KEY);
+          var pay = tp.payment({ customerKey: customerKeyFor(u) });
+          var req = pay.requestPayment(payParams(plan, method, order, location.origin + location.pathname));
+          if (req && typeof req.catch === "function") req.catch(function (err) { payError(err); });
+          // 결제창이 화면 맨 위에 뜨므로 아래 시트는 뒤에 깔린다(닫지 않는다 — 창을 닫으면 바로 다시 시도).
+          setTimeout(function () {
+            showStatus("ok", "결제창에서 결제를 진행해 주세요", "창을 닫으면 이 화면으로 돌아옵니다. 다시 시도할 수 있어요.");
+          }, 900);
+        } catch (err) {
+          payError(err);
+        }
+      }, function () {
+        showStatus("warn", "결제 모듈을 불러오지 못했어요", "인터넷 연결을 확인한 뒤 다시 시도해 주세요.");
+      });
+    }).catch(function (err) {
+      var msg = [err && err.code, err && err.message].filter(Boolean).join(" · ");
+      if (/Failed to fetch|NetworkError|Load failed/i.test(String(err && err.message))) {
+        showStatus("warn", "결제 서버에 연결하지 못했어요", "인터넷 연결을 확인한 뒤 다시 시도해 주세요.");
+      } else {
+        showStatus("warn", "결제를 준비하지 못했어요", msg || "잠시 후 다시 시도해 주세요.");
       }
-    }).catch(function () {
-      showStatus("warn", "결제 모듈을 불러오지 못했어요", "인터넷 연결을 확인한 뒤 다시 시도해 주세요.");
     });
   }
 
@@ -395,28 +513,61 @@
     history.replaceState(null, "", base + location.hash);
 
     if (r === "success") {
+      var paymentKey = q.get("paymentKey") || "";
+      var orderId = q.get("orderId") || "";
       var paid = Number(q.get("amount") || 0);
-      if (paid !== plan.price) {
-        // 금액이 요청과 다르면 승인하지 않는다(클라이언트 금액 조작 방지).
+      var pending = takePending();
+      var planId = (pending && pending.plan && PLANS[pending.plan]) ? pending.plan : plan.id;
+      var expect = (pending && pending.plan === planId) ? Number(pending.amount) : ((PLANS[planId] || plan).price);
+
+      if (paid !== expect) {
+        // 금액이 주문과 다르면 승인 서버로 보내지 않는다(최종 대조는 서버가 주문 기록으로 한다).
         setTimeout(function () {
-          openPlans({ cycle: plan.id });
-          showStatus("warn", "결제 금액이 요청과 달라 승인하지 않았어요", won(paid) + " · 이용권 금액은 " + won(plan.price) + "입니다.");
+          openPlans({ cycle: planId });
+          showStatus("warn", "결제 금액이 요청과 달라 승인하지 않았어요", won(paid) + " · 이용권 금액은 " + won(expect) + "입니다.");
         }, 300);
         return;
       }
-      // 서버(시크릿 키)의 결제 승인 API 를 붙이기 전이라 이용권을 열지 않고 접수만 기록한다.
-      save({
-        subscription: "pending", status: "pending", plan: plan.id,
-        orderId: q.get("orderId") || "", paymentKey: q.get("paymentKey") || "",
-        paidAmount: paid, paidAt: now()
-      });
+      if (!paymentKey || !orderId) {
+        setTimeout(function () {
+          openPlans({ cycle: planId });
+          showStatus("warn", "결제 정보가 도착하지 않았어요", "다시 시도해 주세요.");
+        }, 300);
+        return;
+      }
+
+      // 승인 서버가 토스 /v1/payments/confirm 을 호출해 이용권을 연다.
       setTimeout(function () {
-        openPlans({ cycle: plan.id });
-        showStatus("ok", testKey() ? "테스트 결제 인증이 끝났어요" : "결제가 접수됐어요",
-          testKey()
-            ? "실제 청구는 없습니다. 결제 승인(서버) 단계를 붙이면 " + plan.name + " 이용권이 열려요."
-            : "확인 후 " + plan.name + " 이용권이 열려요.");
-      }, 300);
+        openPlans({ cycle: planId });
+        showStatus("ok", "결제를 확인하는 중…", "토스페이먼츠 승인을 기다리고 있어요. 잠시만요.");
+      }, 200);
+
+      waitForUser(9000).then(function (u) {
+        if (!u) {
+          var e = new Error("로그인 정보가 없어요. 다시 로그인한 뒤 시도해 주세요.");
+          e.code = "NO_USER";
+          throw e;
+        }
+        return confirmOrder(u, { paymentKey: paymentKey, orderId: orderId, amount: paid });
+      }).then(function (res) {
+        if (!res || !res.ok) {
+          var e2 = new Error((res && res.message) || "결제 승인에 실패했어요.");
+          e2.code = (res && res.code) || "CONFIRM_FAILED";
+          throw e2;
+        }
+        var sub = res.subscription || {};
+        var p2 = PLANS[sub.plan] || PLANS[planId] || PLANS.monthly;
+        return load().then(function () {
+          openPlans({ cycle: p2.id });
+          showStatus("ok", "결제가 완료됐어요",
+            "서식왕 PRO " + p2.name + " 이용권" + (sub.expiresAt ? " · " + fmtDate(sub.expiresAt) + "까지" : "") + " 이용할 수 있어요.");
+          showToast("서식왕 PRO " + p2.name + " 이용권이 시작됐어요");
+        });
+      }).catch(function (err) {
+        openPlans({ cycle: planId });
+        showStatus("warn", "결제 승인을 마치지 못했어요",
+          [err && err.code, err && err.message].filter(Boolean).join(" · ") || "잠시 후 다시 시도해 주세요.");
+      });
     } else {
       var code = q.get("code") || "";
       var msg = q.get("message") || "";
@@ -481,6 +632,9 @@
       ".swp-x{flex:none;width:30px;height:30px;border:0;border-radius:50%;background:#f8fafc;color:#64748b;font-size:13px;cursor:pointer}",
       ".swp-x:active{transform:scale(.95)}",
       ".swp-body{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:14px 18px calc(18px + env(safe-area-inset-bottom));text-align:left}",
+      ".swp-active{display:flex;gap:7px;margin:0 0 12px;padding:9px 11px;border:1px solid #99f6e4;background:#f0fdfa;border-radius:6px;font-size:11.5px;font-weight:600;line-height:1.5;color:#0f766e}",
+      ".swp-active i{font-size:11px;margin-top:2px;color:#0d9488}",
+      ".swp-active b{display:block;font-weight:800;color:#115e59}",
       ".swp-ready{display:flex;gap:7px;margin:0 0 12px;padding:9px 11px;border:1px solid #fcd34d;background:#fffbeb;border-radius:6px;font-size:11.5px;font-weight:600;line-height:1.5;color:#92400e}",
       ".swp-ready i{font-size:11px;margin-top:2px;color:#ca8a04}",
       ".swp-ready b{font-weight:800}",
@@ -533,10 +687,17 @@
   function init() {
     injectCSS();
     handleRedirect();
-    if (CONFIG.PAYWALL_ENABLED && window.PKL && window.PKL.onUser) {
+    if (window.PKL && window.PKL.onUser) {
       window.PKL.onUser(function (u) {
-        if (u) load().then(function () { if (!allowed()) openPlans(); });
-        else doc = null;
+        if (!u) { doc = null; return; }
+        load().then(function () {
+          if (overlay) {
+            // 승인 직후에는 handleRedirect 쪽에서 상태 문구를 띄운다 — 그 문구가 없을 때만 다시 그린다.
+            var el = overlay.querySelector("#swp-status");
+            if (!(el && !el.hidden)) render();
+          }
+          if (CONFIG.PAYWALL_ENABLED && !allowed()) openPlans();
+        });
       });
     }
   }

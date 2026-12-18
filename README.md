@@ -142,7 +142,7 @@ screens/                검증 캡처 (01~04 기존 화면, 05~10 서식왕·자
 - 아쉬운 점은 한 줄 의견으로 기존 요청 구글 폼에 보냅니다. 한 번 답하면 다시 묻지 않습니다(`RETRY_DAYS=0` — 30일 뒤 한 번 더 원하면 30).
 - 확인용: 주소에 `?rate=1` 을 붙이면 강제로 띄웁니다.
 
-## 구독·결제 뼈대 (sw-sub.js, 2026-12-18 — 테스트 결제창 연결)
+## 구독·결제 뼈대 (sw-sub.js, 2026-12-18 — 테스트 결제창 + 승인 서버 연결)
 
 PG(토스페이먼츠) 심사 전이라 **정식 결제는 아직 열지 않았고**, 지금은 다온소프트 테스트 상점의 테스트 키(`test_ck_...`)로
 **테스트 결제창만** 열립니다(실제 청구·카드 등록 없음). 모든 서식은 지금처럼 무료이고, `PAYWALL_ENABLED=false` 라 다운로드를 막는 장치도 꺼져 있습니다.
@@ -172,8 +172,9 @@ PG(토스페이먼츠) 심사 전이라 **정식 결제는 아직 열지 않았�
 
    `TOSSPAY`·`MOBILE_PHONE` 을 `requestBillingAuth` 에 넘기면 「method 파라미터에 사용할 수 없는 enum 값」 오류가 납니다(빌링키 발급은 카드 전용).
    이용권은 단건 결제라 `requestPayment` 를 씁니다. 미지원 기기(PC 크롬에서 애플페이 등)에서는 토스 오류 대신 「이 기기에서는 쓸 수 없어요」 안내를 보여 줍니다.
-3. 돌아온 `?swpay=success` — 쿼리 `amount` 가 요청 금액과 같은지 확인한 뒤 `paymentKey`·`orderId`·`paidAmount` 를 `status:'pending'` 으로 기록합니다.
-   결제 승인 API(시크릿 키)는 서버에 아직 없어서, 승인 전에는 이용권을 열지 않습니다. 실서비스에서는 서버 검증 뒤 `active` 로 바꿔야 합니다.
+3. **주문 생성 → 결제창 → 서버 승인** (2026-12-18 3차 추가) — 결제 전에 승인 서버(`CONFIG.CONFIRM_URL`, Google Apps Script 웹 앱 「서식왕 결제 승인 서버」)에 `action:"prepare"` 를 보내 주문번호·금액을 받습니다. 금액(월 2,500 / 연 25,000원)은 서버가 정해 Firestore `sw_orders/{orderId}` 에 `{uid, plan, amount, status:'pending'}` 로 남기고, 로그인 사용자의 **Firebase ID 토큰**으로 본인을 확인합니다.
+   결제 성공 복귀(`?swpay=success`)에서는 `paymentKey`·`orderId`·`amount` 를 `action:"confirm"` 으로 보내고, 서버가 토스페이먼츠 `POST /v1/payments/confirm`(시크릿 키는 서버 스크립트 속성 `TOSS_SECRET_KEY` 에만 있음)을 호출해 승인합니다. 응답이 `DONE` 이고 금액·주문번호가 주문 기록과 같을 때만 `users/{uid}/subscription/state` 를 `status:'active'`·`expiresAt`(월간 +1개월 / 연간 +12개월, 남은 기간이 있으면 이어 붙임)으로 쓰고 `users/{uid}/payments/{orderId}` 에 결제 내역을 남깁니다. 시트는 승인 뒤 「서식왕 PRO 이용 중 · ○년 ○월 ○일까지」 배너를 보여 줍니다.
+   승인 서버 소스·스크립트 속성·배포 주소 기록은 핸드오프 `💰-서식왕-결제-승인-서버-연결/backend/Code.gs` (Apps Script 프로젝트 「서식왕 결제 승인 서버」). 시크릿 키는 이 저장소에 없다.
 4. 결제창 가림 수정 — 토스 결제 iframe 은 `z-index: 9999999` 인데 시트가 `2147483000` 이라 결제창을 덮었습니다.
    `.swp-ov` 는 `9500`, 토스트는 `9600` 으로 내려 결제창이 항상 화면 맨 위에 옵니다. 결제 중에도 시트는 뒤에 남겨 두어, 창을 닫으면 바로 다시 시도할 수 있습니다.
 5. `PAYWALL_ENABLED = true` 로 게이트를 켜고, `TRIAL_HOURS`(72)·`PRICE_MONTHLY`(2,500)·`PRICE_YEARLY`(25,000)를 확정합니다.
