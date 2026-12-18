@@ -464,7 +464,7 @@
           if (req && typeof req.catch === "function") req.catch(function (err) { payError(err); });
           // 결제창이 화면 맨 위에 뜨므로 아래 시트는 뒤에 깔린다(닫지 않는다 — 창을 닫으면 바로 다시 시도).
           setTimeout(function () {
-            showStatus("ok", "결제창에서 결제를 진행해 주세요", "창을 닫으면 이 화면으로 돌아옵니다. 다시 시도할 수 있어요.");
+            showStatus("ok", "결제창에서 결제를 진행해 주세요", "주문번호 " + order.orderId + " · 창을 닫으면 이 화면으로 돌아옵니다. 다시 시도할 수 있어요.");
           }, 900);
         } catch (err) {
           payError(err);
