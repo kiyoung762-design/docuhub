@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v96'; // v96: 인터넷 즉시발급 47→84종(정부24·홈택스·efamily·등기소·4대보험·병무·교육 등 8분류, 수수료 배지) · v95: 인터넷 즉시발급을 띠·탭 → 도구 줄 버튼 하나 + 전용 창으로 정리 · v94: 가이드 211단계 서류표 전수 검사(누락 0) · v93: 법령 별지 248종 소관부처 재배정(법제처 1,365→1,117) · v92 헤더 전체 N종 칩 · v91 가이드 필요서류/발급경로 · v90 총 10,237종
+const CACHE = 'seosikwang-v97'; // v97: 서식왕 PRO 결제에 토스페이먼츠 테스트 키(test_ck) 연결 · v96: 인터넷 즉시발급 47→84종(정부24·홈택스·efamily·등기소·4대보험·병무·교육 등 8분류, 수수료 배지) · v95: 인터넷 즉시발급을 띠·탭 → 도구 줄 버튼 하나 + 전용 창으로 정리 · v94: 가이드 211단계 서류표 전수 검사(누락 0) · v93: 법령 별지 248종 소관부처 재배정(법제처 1,365→1,117) · v92 헤더 전체 N종 칩 · v91 가이드 필요서류/발급경로 · v90 총 10,237종
 const SHELL = ['./', './index.html', './requests.html', './app.js', './requests.js', './rating.js', './guides.js', './instant.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './company.js', './vendor/jszip.min.js', './pkl-auth.js', './sw-sub.js', './forms.js', './examples.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
