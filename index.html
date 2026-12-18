@@ -50,6 +50,12 @@
     ::selection { background: #dbeafe; color: #0f172a; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    /* 👀 오늘 방문자 수 — 무료 경량 카운터 */
+    .today { display: inline-flex; align-items: center; gap: 3px; padding: 2px 9px; border-radius: 999px;
+      background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; font-size: 10.5px; font-weight: 800;
+      white-space: nowrap; letter-spacing: -.01em; }
+    .today[hidden] { display: none; }
+    .today b { color: #1d4ed8; font-size: 11.5px; font-weight: 900; }
 
     /* 바탕 — 종이처럼 평평한 흰색. 위쪽에만 아주 옅은 회색 띠 */
     .page-bg { background-image: none; background-color: var(--paper); }
@@ -344,6 +350,9 @@
             <h1 class="text-[19px] sm:text-[30px] leading-tight font-bold tracking-tight text-[#0f172a]">
               <span class="text-[#1e3a8a]">원서식</span>을 <span class="text-[#1d4ed8]">한 곳에서</span>.
             </h1>
+            <div class="mt-1">
+              <span class="today" id="todayVisitors" hidden aria-live="polite" title="오늘 이 앱을 찾은 방문자 수">👀 오늘 방문자 <b id="todayCount">0</b>명</span>
+            </div>
             <p class="hidden sm:block mt-1 text-[13px] text-[#475569] leading-relaxed">
               카운터에서 반려되지 않게, <strong class="text-[#0f172a]">기관이 배포한 그 파일</strong>을 연결합니다. 근거 법령과 소관 기관도 함께 보여 드려요.
             </p>
@@ -863,6 +872,65 @@ document.addEventListener('keydown', function (e) { if (e.key === 'Escape') clos
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function () { navigator.serviceWorker.register('./sw.js').catch(function () {}); });
 }
+</script>
+
+<!-- 👀 오늘 방문자 수 — 무료 경량 카운터(하루 1회 +1, 이후 조회). 실패해도 앱은 그대로 동작 -->
+<script>
+(function () {
+  var VISIT_API = 'https://abacus.jasoncameron.dev';
+  var VISIT_NS = 'seosikwang-app';
+  var VISIT_KEY = 'seosikwang-daily-';
+  var VISIT_SAVED = 'seosikwang_visit_';
+  function dayKey() {
+    try {
+      return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    } catch (e) {
+      var d = new Date();
+      return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    }
+  }
+  async function initTodayVisitors() {
+    var pill = document.getElementById('todayVisitors'), num = document.getElementById('todayCount');
+    if (!pill || !num) return;
+    try {
+      if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+      var day = dayKey();
+      var key = VISIT_KEY + day, seenKey = VISIT_SAVED + day, seen = false;
+      try { seen = localStorage.getItem(seenKey) === '1'; } catch (e) {}
+      if (!seen) { try { seen = sessionStorage.getItem(seenKey) === '1'; } catch (e) {} }
+      var ctl = null, timer = null;
+      try {
+        if (typeof AbortController !== 'undefined') {
+          ctl = new AbortController();
+          timer = setTimeout(function () { try { ctl.abort(); } catch (e) {} }, 4500);
+        }
+      } catch (e) {}
+      var r;
+      try {
+        r = await fetch(VISIT_API + '/' + (seen ? 'get' : 'hit') + '/' + VISIT_NS + '/' + encodeURIComponent(key),
+          { method: 'GET', cache: 'no-store', keepalive: true, signal: ctl ? ctl.signal : undefined });
+      } finally {
+        if (timer) clearTimeout(timer);
+      }
+      if (!r || !r.ok) return;
+      var d = await r.json();
+      var n = Number(d && (d.value !== undefined ? d.value : d.count));
+      if (!isFinite(n) || n < 0) return;
+      num.textContent = n.toLocaleString('ko-KR');
+      pill.hidden = false;
+      if (!seen) {
+        try { localStorage.setItem(seenKey, '1'); } catch (e) {}
+        try { sessionStorage.setItem(seenKey, '1'); } catch (e) {}
+      }
+    } catch (e) { /* 오프라인·차단·실패 시에는 조용히 표시하지 않음 */ }
+  }
+  function schedule() {
+    var run = function () { setTimeout(initTodayVisitors, 3000); };
+    if (document.readyState === 'complete') run();
+    else window.addEventListener('load', run, { once: true });
+  }
+  schedule();
+})();
 </script>
 </body>
 </html>
