@@ -142,30 +142,43 @@ screens/                검증 캡처 (01~04 기존 화면, 05~10 서식왕·자
 - 아쉬운 점은 한 줄 의견으로 기존 요청 구글 폼에 보냅니다. 한 번 답하면 다시 묻지 않습니다(`RETRY_DAYS=0` — 30일 뒤 한 번 더 원하면 30).
 - 확인용: 주소에 `?rate=1` 을 붙이면 강제로 띄웁니다.
 
-## 구독·결제 뼈대 (sw-sub.js, 2026-12-17 개편 — 오픈 준비 중)
+## 구독·결제 뼈대 (sw-sub.js, 2026-12-18 — 테스트 결제창 연결)
 
-PG(토스페이먼츠) 심사 전이라 **결제는 열지 않고**, 요금제 안내와 결제수단 선택 화면만 세워 둔 상태입니다.
-**지금 모든 서식은 지금처럼 무료**이고, 결제가 열리기 전까지 다운로드를 막는 장치도 꺼져 있습니다.
+PG(토스페이먼츠) 심사 전이라 **정식 결제는 아직 열지 않았고**, 지금은 다온소프트 테스트 상점의 테스트 키(`test_ck_...`)로
+**테스트 결제창만** 열립니다(실제 청구·카드 등록 없음). 모든 서식은 지금처럼 무료이고, `PAYWALL_ENABLED=false` 라 다운로드를 막는 장치도 꺼져 있습니다.
 
 - **진입점**: 헤더 「💎 PRO」 알약 · 메뉴 「구독 안내」 → `SWPAY.openPlans()`. (옛 이름 `openAccount()` 도 같은 화면)
 - **화면**: 무료(0원 · 지금 그대로) vs PRO(월간 2,500원 / 연간 25,000원 — 2개월 무료, 월 2,083원꼴) + 결제수단 5종
   (토스페이 · 신용·체크카드 · 삼성페이 · 애플페이 · 휴대폰 결제). 구글플레이 결제는 앱 출시 후 지원 안내만 둡니다.
-- **키가 비어 있을 때**: `TOSS_CLIENT_KEY = ''` — 결제 버튼을 눌러도 SDK를 부르지 않고
-  「정식 결제 오픈 준비 중입니다 (결제 심사 완료 후 바로 이용 가능)」만 표시합니다. 가짜 결제·콘솔 오류 없음.
+- **테스트 안내**: 키가 `test_ck_`/`test_gck_` 로 시작하면 시트 맨 위에 「테스트 결제 — 실제로 돈이 나가지 않아요」가 뜹니다.
+  `live_ck_` 를 넣으면 그 문구가 사라지고 정식 결제 안내로 바뀝니다.
 - **스위치**: `CONFIG.PAYWALL_ENABLED = false` — `data-sw-dl` 다운로드 게이트가 꺼져 있어 누구나 내려받습니다.
   2026-12-15의 3일 무료 체험·체험 타이머·게이트 코드는 그대로 남아 있어, 출시 때 이 값만 `true` 로 켜면 됩니다.
 
-### 결제를 여는 순서 (사업자등록 → PG 계약)
+### 결제 흐름 (2026-12-18 — 이용권 결제 requestPayment 로 전환)
 
-1. `CONFIG.TOSS_CLIENT_KEY` 에 개발자 센터(https://developers.tosspayments.com)에서 발급한 **API 개별 연동 키**를 넣습니다.
-   자동결제(정기과금)는 결제위젯 키(`gck`)가 아니라 개별 연동 키(`ck`)가 필요합니다. 넣는 순간 버튼이 실제 결제창으로 넘어갑니다.
-2. `beginPayment(plan, method)` — `TossPayments(key).payment({customerKey}).requestBillingAuth({method, successUrl, failUrl})`.
-   수단 매핑: 토스페이 `TOSSPAY` · 카드/삼성페이/애플페이 `CARD`(기기 지원 시 결제창 안에서 선택) · 휴대폰 `MOBILE_PHONE`.
-3. 돌아온 `?swpay=success` 는 `authKey` 를 서버(Firebase Functions·시크릿 키)로 보내 **빌링키 발급 → 매월 승인**까지 서버가 맡습니다.
-   클라이언트는 등록 접수(`status: 'pending'`)만 기록하므로, 실서비스에서는 서버 검증 뒤 `active` 로 바꿔야 합니다.
-4. `PAYWALL_ENABLED = true` 로 게이트를 켜고, `TRIAL_HOURS`(72)·`PRICE_MONTHLY`(2,500)·`PRICE_YEARLY`(25,000)를 확정합니다.
+1. `CONFIG.TOSS_CLIENT_KEY` 에 개발자 센터(https://developers.tosspayments.com)의 **API 개별 연동 키**를 넣습니다.
+   지금은 테스트 상점 키(`test_ck_c19FAb0O...`)가 들어 있어 테스트 결제창만 열립니다.
+2. `beginPayment(plan, method)` — `TossPayments(key).payment({customerKey}).requestPayment({method, amount, orderId, orderName, successUrl, failUrl})`.
+   SDK v2 의 `method` enum 은 `CARD`·`VIRTUAL_ACCOUNT`·`MOBILE_PHONE`·`TRANSFER`·상품권뿐이라 **간편결제는 `CARD` + `card.easyPay`** 로 보냅니다.
+
+   | 화면 | 토스 파라미터 |
+   | --- | --- |
+   | 신용·체크카드 | `method: "CARD"` (통합 카드 결제창) |
+   | 토스페이 | `method: "CARD", card: { flowMode: "DIRECT", easyPay: "TOSSPAY" }` |
+   | 삼성페이 | `method: "CARD", card: { flowMode: "DIRECT", easyPay: "SAMSUNGPAY" }` (안드로이드만) |
+   | 애플페이 | `method: "CARD", card: { flowMode: "DIRECT", easyPay: "APPLEPAY" }` (아이폰·사파리만) |
+   | 휴대폰 결제 | `method: "MOBILE_PHONE"` |
+
+   `TOSSPAY`·`MOBILE_PHONE` 을 `requestBillingAuth` 에 넘기면 「method 파라미터에 사용할 수 없는 enum 값」 오류가 납니다(빌링키 발급은 카드 전용).
+   이용권은 단건 결제라 `requestPayment` 를 씁니다. 미지원 기기(PC 크롬에서 애플페이 등)에서는 토스 오류 대신 「이 기기에서는 쓸 수 없어요」 안내를 보여 줍니다.
+3. 돌아온 `?swpay=success` — 쿼리 `amount` 가 요청 금액과 같은지 확인한 뒤 `paymentKey`·`orderId`·`paidAmount` 를 `status:'pending'` 으로 기록합니다.
+   결제 승인 API(시크릿 키)는 서버에 아직 없어서, 승인 전에는 이용권을 열지 않습니다. 실서비스에서는 서버 검증 뒤 `active` 로 바꿔야 합니다.
+4. 결제창 가림 수정 — 토스 결제 iframe 은 `z-index: 9999999` 인데 시트가 `2147483000` 이라 결제창을 덮었습니다.
+   `.swp-ov` 는 `9500`, 토스트는 `9600` 으로 내려 결제창이 항상 화면 맨 위에 옵니다. 결제 중에도 시트는 뒤에 남겨 두어, 창을 닫으면 바로 다시 시도할 수 있습니다.
+5. `PAYWALL_ENABLED = true` 로 게이트를 켜고, `TRIAL_HOURS`(72)·`PRICE_MONTHLY`(2,500)·`PRICE_YEARLY`(25,000)를 확정합니다.
    체험 시작 시각은 지금 클라이언트 시계라 서버 연결 후 `serverTimestamp` 로 바꿀 것.
-5. 워드(docx)·HTML 「바로 다시 만들기」의 **인쇄·PDF 저장 버튼은 아직 게이트 밖**입니다(화면 인쇄라 처리가 별개).
+6. 워드(docx)·HTML 「바로 다시 만들기」의 **인쇄·PDF 저장 버튼은 아직 게이트 밖**입니다(화면 인쇄라 처리가 별개).
 
 ## 아이콘
 

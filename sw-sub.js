@@ -8,6 +8,11 @@
  *   · 키를 꽂으면 beginPayment() 가 토스페이먼츠 SDK 로 넘어간다(아래 3단계 주석).
  *   · 2026-12-18: 다온소프트 테스트 상점의 API 개별 연동 테스트 키(test_ck_...)를
  *     연결했다. 테스트 결제창만 열리고 실제 청구는 없다(라이브 키는 PG 계약 후).
+ *   · 2026-12-18 (2차): 카드 등록(빌링키) 전용이던 requestBillingAuth 를 **이용권 결제**
+ *     requestPayment 로 바꿨다. 이제 카드·토스페이·삼성페이·애플페이·휴대폰결제가
+ *     각각의 결제수단으로 열린다(SDK v2: 간편결제 = method CARD + card.easyPay).
+ *     결제창(토스 iframe, z-index 9999999)이 구독 시트에 가리지 않도록
+ *     .swp-ov z-index 를 2147483000 → 9500 으로 내렸다.
  *   · 출시 전에는 다운로드를 막지 않는다 — PAYWALL_ENABLED = false.
  *     (12-15에 만든 3일 체험·다운로드 게이트 코드는 그대로 남겨 두고 스위치만 내렸다.)
  *
@@ -48,14 +53,22 @@
     yearly:  { id: "yearly",  name: "연간", price: CONFIG.PRICE_YEARLY,  per: "년", note: "2개월 무료" }
   };
 
-  /* method: 토스페이먼츠 결제창에 넘길 결제수단. 삼성페이·애플페이는 카드 결제창(CARD) 안에서
-     기기가 지원할 때 선택된다 — 그래서 값은 CARD 로 두고 안내 문구로 구분한다. */
+  /* pay: requestPayment 에 그대로 넘기는 결제수단 파라미터(토스페이먼츠 SDK v2).
+     SDK v2 의 method enum 은 CARD·VIRTUAL_ACCOUNT·MOBILE_PHONE·TRANSFER·상품권뿐이라
+     간편결제(토스페이·삼성페이·애플페이)는 method "CARD" + card.easyPay 로 보낸다.
+     card.flowMode "DIRECT" = 그 간편결제의 자체창을 바로 연다.
+     (TOSSPAY 같은 값을 method 에 넣으면 "method 파라미터에 사용할 수 없는 enum 값" 오류가 난다.) */
   var METHODS = [
-    { id: "tosspay", label: "토스페이",   sub: "토스 간편결제",      toss: "TOSSPAY",       badge: "toss" },
-    { id: "card",    label: "신용·체크카드", sub: "모든 카드",        toss: "CARD",          badge: "card" },
-    { id: "samsung", label: "삼성페이",   sub: "안드로이드",         toss: "CARD",          badge: "samsung" },
-    { id: "apple",   label: "애플페이",   sub: "아이폰·사파리",      toss: "CARD",          badge: "apple" },
-    { id: "phone",   label: "휴대폰 결제", sub: "통신사 요금 합산",   toss: "MOBILE_PHONE",  badge: "phone" }
+    { id: "tosspay", label: "토스페이",     sub: "토스 간편결제",    toss: "CARD",         badge: "toss",
+      pay: { method: "CARD", card: { flowMode: "DIRECT", easyPay: "TOSSPAY" } } },
+    { id: "card",    label: "신용·체크카드", sub: "모든 카드",       toss: "CARD",         badge: "card",
+      pay: { method: "CARD" } },
+    { id: "samsung", label: "삼성페이",     sub: "안드로이드",       toss: "CARD",         badge: "samsung",
+      pay: { method: "CARD", card: { flowMode: "DIRECT", easyPay: "SAMSUNGPAY" } } },
+    { id: "apple",   label: "애플페이",     sub: "아이폰·사파리",    toss: "CARD",         badge: "apple",
+      pay: { method: "CARD", card: { flowMode: "DIRECT", easyPay: "APPLEPAY" } } },
+    { id: "phone",   label: "휴대폰 결제",   sub: "통신사 요금 합산", toss: "MOBILE_PHONE", badge: "phone",
+      pay: { method: "MOBILE_PHONE" } }
   ];
   var selectedPlan = "monthly";
   var selectedMethod = "tosspay";
@@ -114,7 +127,7 @@
     if (!p) return "";
     var isPro = id === "yearly" || id === "monthly";
     var price = p.id === "monthly" ? "월 " + won(CONFIG.PRICE_MONTHLY) : "연 " + won(CONFIG.PRICE_YEARLY);
-    var sub = p.id === "monthly" ? "매월 자동결제" : "월 " + won(Math.round(CONFIG.PRICE_YEARLY / 12)) + "꼴 · 2개월 무료";
+    var sub = p.id === "monthly" ? "1개월 이용권" : "월 " + won(Math.round(CONFIG.PRICE_YEARLY / 12)) + "꼴 · 2개월 무료";
     return '<button type="button" class="swp-plan' + (selectedPlan === id ? " is-on" : "") + '" data-plan="' + id + '" aria-pressed="' + (selectedPlan === id ? "true" : "false") + '">' +
       '<span class="swp-plan-t">' + (isPro ? "PRO " : "") + p.name + '</span>' +
       '<span class="swp-plan-p">' + price + '</span>' +
@@ -136,7 +149,9 @@
     var p = PLANS[selectedPlan];
     var m = METHODS.filter(function (x) { return x.id === selectedMethod; })[0] || METHODS[0];
     return '' +
-      '<p class="swp-ready"><i class="fa-solid fa-circle-info"></i><span>정식 결제 <b>오픈 준비 중</b> — PG 심사가 끝나면 이 화면에서 바로 결제할 수 있어요. 그동안 모든 서식은 지금처럼 무료입니다.</span></p>' +
+      (testKey()
+        ? '<p class="swp-ready"><i class="fa-solid fa-circle-info"></i><span><b>테스트 결제</b> 화면입니다 — 토스페이먼츠 테스트 상점이라 실제로 돈이 나가지 않아요. PG 계약·심사가 끝나면 같은 화면이 정식 결제가 됩니다.</span></p>'
+        : '<p class="swp-ready"><i class="fa-solid fa-circle-info"></i><span>정식 결제 <b>오픈 준비 중</b> — PG 심사가 끝나면 이 화면에서 바로 결제할 수 있어요. 그동안 모든 서식은 지금처럼 무료입니다.</span></p>') +
 
       '<p class="swp-label">요금제</p>' +
       '<div class="swp-plans">' +
@@ -165,11 +180,12 @@
         METHODS.map(methodRow).join("") +
       '</div>' +
       '<p class="swp-note"><i class="fa-brands fa-google-play"></i> 구글플레이 결제는 앱 출시 후 안드로이드 앱에서 지원할 예정이에요.</p>' +
-      '<p class="swp-note">삼성페이·애플페이는 카드 결제창에서 기기가 지원할 때 선택돼요.</p>' +
+      '<p class="swp-note">토스페이·삼성페이·애플페이는 각각의 결제창이 바로 열려요. 삼성페이는 안드로이드, 애플페이는 아이폰·사파리에서만 됩니다.</p>' +
+      '<p class="swp-note">휴대폰 결제는 통신사 요금에 합산되고, 다음 달 요금에 청구돼요.</p>' +
 
       '<p class="swp-status" id="swp-status" role="status" aria-live="polite" hidden></p>' +
-      '<button type="button" class="swp-cta" id="swp-cta">' + m.label + '로 구독 시작 · ' + p.name + ' ' + won(p.price) + '</button>' +
-      '<p class="swp-fine">결제는 토스페이먼츠를 통해 이뤄집니다 · 구독은 언제든 해지할 수 있어요</p>';
+      '<button type="button" class="swp-cta" id="swp-cta">' + (m.id === "phone" ? "휴대폰" : m.label) + '로 결제 · ' + p.name + ' 이용권 ' + won(p.price) + '</button>' +
+      '<p class="swp-fine">결제는 토스페이먼츠를 통해 이뤄집니다 · 이용권은 기간 동안 모든 서식을 열어 줘요</p>';
   }
 
   function render() {
@@ -249,10 +265,54 @@
   /* ════════════════════════════════════════════════════════════════════
    * ▣ 결제 진입 — 키가 없으면 안내만, 있으면 토스페이먼츠 결제창
    *    1) loadToss() → window.TossPayments(CONFIG.TOSS_CLIENT_KEY)
-   *    2) payment({ customerKey }) → requestBillingAuth({ method, successUrl, failUrl })
-   *       (정기과금 = 빌링키 발급. 단건 결제로 열려면 requestPayment 로 바꾼다)
-   *    3) successUrl 로 돌아온 authKey → 서버(Functions, 시크릿 키)에서 빌링키 발급·매월 승인
+   *    2) payment({ customerKey }) → requestPayment({ method, amount, orderId, orderName, successUrl, failUrl })
+   *       이용권(1개월·1년) 단건 결제다. 정기과금(빌링키)이 필요해지면
+   *       requestBillingAuth 로 갈아끼우면 되는데, 그때는 카드만 된다.
+   *    3) successUrl 로 돌아오면 paymentKey·orderId·amount 를 받는다.
+   *       서버(시크릿 키)의 결제 승인 API 를 붙이기 전까지는 pending 으로만 기록한다.
    * ════════════════════════════════════════════════════════════════════ */
+  function testKey() { return /^test_(ck|gck)_/.test(CONFIG.TOSS_CLIENT_KEY || ""); }
+
+  /* 기기가 그 결제수단을 열 수 있는지 — 카드·토스페이·휴대폰은 어디서나, 삼성페이는 안드로이드,
+     애플페이는 애플 기기(사파리)에서만 열린다. 미지원 기기에서 누르면 토스 오류 대신 안내를 보여 준다. */
+  function supportsMethod(id) {
+    var ua = navigator.userAgent || "";
+    if (id === "apple") {
+      var apple = /iPhone|iPad|iPod|Macintosh/.test(ua) && !/Android/.test(ua);
+      return apple && (typeof window.ApplePaySession !== "undefined" || !/Chrome|CriOS|Edg|SamsungBrowser/.test(ua));
+    }
+    if (id === "samsung") return /Android/.test(ua);
+    return true;
+  }
+  function altFor(id) {
+    if (id === "apple") return "아이폰·사파리에서 열리는 결제예요. 지금은 신용·체크카드나 토스페이로 결제해 주세요.";
+    if (id === "samsung") return "안드로이드 폰에서 열리는 결제예요. 지금은 신용·체크카드나 토스페이로 결제해 주세요.";
+    return "다른 결제수단을 골라 주세요.";
+  }
+
+  /* 토스 customerKey — 구매자 식별용. 22~255자, 영숫자와 - _ = . @ 만 쓴다. */
+  function customerKeyFor(u) {
+    var k = ("swpro-" + (u && u.uid ? u.uid : "guest")).replace(/[^A-Za-z0-9\-_=.@]/g, "");
+    while (k.length < 22) k += "0";
+    return k.slice(0, 255);
+  }
+  function newOrderId(planId) {
+    var t = Date.now().toString(36).toUpperCase();
+    var r = Math.random().toString(36).slice(2, 8).toUpperCase();
+    return "SW" + String(planId).charAt(0).toUpperCase() + "-" + t + "-" + r;
+  }
+  function payParams(plan, method, orderId, base) {
+    var p = {
+      amount: { currency: "KRW", value: plan.price },
+      orderId: orderId,
+      orderName: CONFIG.PRODUCT_NAME + " " + plan.name + " 이용권",
+      successUrl: base + "?swpay=success&plan=" + plan.id,
+      failUrl: base + "?swpay=fail&plan=" + plan.id
+    };
+    for (var k in method.pay) if (Object.prototype.hasOwnProperty.call(method.pay, k)) p[k] = method.pay[k];
+    return p;
+  }
+
   function beginPayment(planId, methodId) {
     var plan = PLANS[planId] || PLANS.monthly;
     var method = METHODS.filter(function (x) { return x.id === methodId; })[0] || METHODS[0];
@@ -273,29 +333,38 @@
       return;
     }
 
-    showStatus("ok", "결제창을 여는 중…", method.label + " · " + plan.name + " " + won(plan.price));
+    if (!supportsMethod(method.id)) {
+      showStatus("warn", "이 기기에서는 " + method.label + "를 쓸 수 없어요", altFor(method.id));
+      return;
+    }
+
+    showStatus("ok", "결제창을 여는 중…", method.label + " · " + plan.name + " 이용권 " + won(plan.price));
     loadToss().then(function () {
       try {
         var tp = window.TossPayments(CONFIG.TOSS_CLIENT_KEY);
-        var pay = tp.payment({ customerKey: u.uid });
-        var base = location.origin + location.pathname;
-        var req = pay.requestBillingAuth({
-          method: method.toss,
-          successUrl: base + "?swpay=success&plan=" + plan.id,
-          failUrl: base + "?swpay=fail&plan=" + plan.id,
-          customerName: u.displayName || "서식왕 회원",
-          customerEmail: u.email || ""
-        });
-        if (req && typeof req.catch === "function") req.catch(function (err) {
-          showStatus("warn", "결제창이 열리지 않았어요",
-            ((err && (err.message || err.code)) || "키·계약 상태를 확인해 주세요"));
-        });
+        var pay = tp.payment({ customerKey: customerKeyFor(u) });
+        var req = pay.requestPayment(payParams(plan, method, newOrderId(plan.id), location.origin + location.pathname));
+        if (req && typeof req.catch === "function") req.catch(function (err) { payError(err); });
+        // 결제창이 화면 맨 위에 뜨므로 아래 시트는 뒤에 깔린다(닫지 않는다 — 창을 닫으면 바로 다시 시도).
+        setTimeout(function () {
+          showStatus("ok", "결제창에서 결제를 진행해 주세요", "창을 닫으면 이 화면으로 돌아옵니다. 다시 시도할 수 있어요.");
+        }, 900);
       } catch (err) {
-        showStatus("warn", "결제창을 열지 못했어요", (err && err.message) || "키·계약 상태를 확인해 주세요");
+        payError(err);
       }
     }).catch(function () {
       showStatus("warn", "결제 모듈을 불러오지 못했어요", "인터넷 연결을 확인한 뒤 다시 시도해 주세요.");
     });
+  }
+
+  function payError(err) {
+    var code = (err && err.code) || "";
+    var msg = (err && (err.message || err.msg)) || "";
+    if (/USER_CANCEL|PAY_PROCESS_CANCELED/.test(code)) {
+      showStatus("warn", "결제를 취소했어요", "다시 시도할 수 있어요.");
+      return;
+    }
+    showStatus("warn", "결제창을 열지 못했어요", [code, msg].filter(Boolean).join(" · ") || "결제수단·키 상태를 확인해 주세요.");
   }
 
   function loadToss() {
@@ -314,17 +383,41 @@
     var q = new URLSearchParams(location.search);
     var r = q.get("swpay");
     if (!r) return;
+    var plan = PLANS[q.get("plan")] || PLANS.monthly;
     var base = location.origin + location.pathname;
-    history.replaceState(null, "", base);
+    history.replaceState(null, "", base + location.hash);
+
     if (r === "success") {
-      // 실제 청구는 서버가 authKey 로 빌링키를 발급한 뒤 매월 승인한다.
-      // 클라이언트는 등록 성공만 기록하고, 서버 붙기 전에는 active 로 두지 않는다.
-      save({ subscription: "pending", status: "pending", billingAuthAt: now() });
-      showToast("카드 등록이 접수됐어요 — 확인 후 구독이 시작됩니다");
+      var paid = Number(q.get("amount") || 0);
+      if (paid !== plan.price) {
+        // 금액이 요청과 다르면 승인하지 않는다(클라이언트 금액 조작 방지).
+        setTimeout(function () {
+          openPlans({ cycle: plan.id });
+          showStatus("warn", "결제 금액이 요청과 달라 승인하지 않았어요", won(paid) + " · 이용권 금액은 " + won(plan.price) + "입니다.");
+        }, 300);
+        return;
+      }
+      // 서버(시크릿 키)의 결제 승인 API 를 붙이기 전이라 이용권을 열지 않고 접수만 기록한다.
+      save({
+        subscription: "pending", status: "pending", plan: plan.id,
+        orderId: q.get("orderId") || "", paymentKey: q.get("paymentKey") || "",
+        paidAmount: paid, paidAt: now()
+      });
+      setTimeout(function () {
+        openPlans({ cycle: plan.id });
+        showStatus("ok", testKey() ? "테스트 결제 인증이 끝났어요" : "결제가 접수됐어요",
+          testKey()
+            ? "실제 청구는 없습니다. 결제 승인(서버) 단계를 붙이면 " + plan.name + " 이용권이 열려요."
+            : "확인 후 " + plan.name + " 이용권이 열려요.");
+      }, 300);
     } else {
-      var code = q.get("code");
-      showToast("카드 등록이 취소됐어요" + (code ? " (" + code + ")" : "") + " — 나중에 다시 할 수 있어요");
-      if (q.get("message")) console.warn("[서식왕 결제] 실패:", code, q.get("message"));
+      var code = q.get("code") || "";
+      var msg = q.get("message") || "";
+      if (msg) console.warn("[서식왕 결제] 실패:", code, msg);
+      setTimeout(function () {
+        openPlans({ cycle: plan.id });
+        showStatus("warn", "결제를 마치지 못했어요", [code, msg].filter(Boolean).join(" · ") || "다시 시도할 수 있어요.");
+      }, 300);
     }
   }
 
@@ -356,7 +449,7 @@
     try {
       var t = document.createElement("div");
       t.textContent = msg;
-      t.style.cssText = "position:fixed;left:50%;bottom:80px;transform:translateX(-50%);z-index:2147483001;" +
+      t.style.cssText = "position:fixed;left:50%;bottom:80px;transform:translateX(-50%);z-index:9600;" +
         "max-width:86vw;background:#ffffff;color:#0f172a;border:1px solid #d1d5db;padding:10px 16px;border-radius:8px;" +
         "font:600 12.5px/1.4 sans-serif;box-shadow:0 2px 8px rgba(15,23,42,.18);text-align:center";
       document.body.appendChild(t);
@@ -370,7 +463,7 @@
     var st = document.createElement("style");
     st.id = "swp-css";
     st.textContent = [
-      ".swp-ov{position:fixed;inset:0;z-index:2147483000;background:rgba(15,23,42,.55);backdrop-filter:blur(2px);display:flex;align-items:flex-end;justify-content:center}",
+      ".swp-ov{position:fixed;inset:0;z-index:9500;background:rgba(15,23,42,.55);backdrop-filter:blur(2px);display:flex;align-items:flex-end;justify-content:center}",
       "@media(min-width:640px){.swp-ov{align-items:center;padding:16px}}",
       ".swp-sheet{background:#fff;width:100%;max-width:430px;max-height:90vh;display:flex;flex-direction:column;overflow:hidden;border:1px solid #e5e7eb;border-bottom:0;border-radius:12px 12px 0 0;box-shadow:0 -12px 34px rgba(15,23,42,.18)}",
       "@media(min-width:640px){.swp-sheet{border-radius:8px;border-bottom:1px solid #e5e7eb;box-shadow:0 18px 48px rgba(15,23,42,.22)}}",
