@@ -127,7 +127,7 @@
         : "background:#fff;border:1px solid rgba(15,23,42,.09);color:#333;box-shadow:0 1px 2px rgba(15,23,42,.04);") +
       "font:600 11.5px/1 -apple-system,BlinkMacSystemFont,\"Apple SD Gothic Neo\",\"Malgun Gothic\",system-ui,sans-serif;" +
       "letter-spacing:-.2px;cursor:pointer;white-space:nowrap;vertical-align:middle";
-    btn.addEventListener("click", signIn);
+    btn.addEventListener("click", openLogin);
 
     var av = document.createElement("img");
     av.alt = "내 프로필";
@@ -144,11 +144,132 @@
     return { el: el };
   }
 
-  function signIn() {
+  /* ── 로그인 창 — 구글 계정(기본) + 이메일·비밀번호(심사용 테스트 계정) ───── */
+  function closeLogin() {
+    var el = document.getElementById("pklLogin");
+    if (el && el.parentNode) el.parentNode.removeChild(el);
+    document.removeEventListener("keydown", onLoginKey);
+  }
+  function onLoginKey(e) { if (e.key === "Escape") closeLogin(); }
+
+  function loginCSS() {
+    if (document.getElementById("pklLoginCss")) return;
+    var st = document.createElement("style");
+    st.id = "pklLoginCss";
+    st.textContent = [
+      "#pklLogin{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(15,23,42,.5)}",
+      "#pklLogin .pkl-card{background:#fff;width:100%;max-width:340px;border-radius:12px;border:1px solid #e5e7eb;box-shadow:0 18px 48px rgba(15,23,42,.24);overflow:hidden;text-align:left;font-family:-apple-system,BlinkMacSystemFont,\"Apple SD Gothic Neo\",\"Malgun Gothic\",system-ui,sans-serif}",
+      "#pklLogin .pkl-hd{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 10px;border-bottom:1px solid #f1f5f9}",
+      "#pklLogin .pkl-hd b{font-size:15px;font-weight:800;letter-spacing:-.2px;color:#0f172a}",
+      "#pklLogin .pkl-hd button{flex:none;width:28px;height:28px;border:0;border-radius:50%;background:#f1f5f9;color:#64748b;font-size:12px;line-height:1;cursor:pointer}",
+      "#pklLogin .pkl-bd{padding:14px 16px 18px}",
+      "#pklLogin .pkl-lead{margin:0 0 12px;font-size:11.5px;font-weight:600;line-height:1.55;color:#64748b}",
+      "#pklLogin .pkl-g{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:42px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:#1e293b;font-family:inherit;font-size:12.5px;font-weight:700;letter-spacing:-.2px;cursor:pointer;box-shadow:0 1px 2px rgba(15,23,42,.04)}",
+      "#pklLogin .pkl-g:active{transform:scale(.99)}",
+      "#pklLogin .pkl-or{margin:11px 0 0;text-align:center}",
+      "#pklLogin .pkl-or button{border:0;background:none;padding:4px 6px;color:#64748b;font-family:inherit;font-size:11px;font-weight:700;text-decoration:underline;text-underline-offset:2px;cursor:pointer}",
+      "#pklLogin .pkl-f{display:flex;flex-direction:column;gap:7px;margin-top:10px}",
+      "#pklLogin .pkl-f[hidden]{display:none}",
+      "#pklLogin .pkl-f input{width:100%;height:40px;padding:0 11px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:#0f172a;font-family:inherit;font-size:12.5px;font-weight:600;letter-spacing:-.1px;box-sizing:border-box;outline:none}",
+      "#pklLogin .pkl-f input:focus{border-color:#1d4ed8;box-shadow:0 0 0 2px rgba(29,78,216,.14)}",
+      "#pklLogin .pkl-err{margin:0;font-size:11px;font-weight:700;line-height:1.45;color:#b91c1c}",
+      "#pklLogin .pkl-go{height:40px;border:0;border-radius:8px;background:#0f172a;color:#fff;font-family:inherit;font-size:12.5px;font-weight:800;letter-spacing:-.2px;cursor:pointer}",
+      "#pklLogin .pkl-go:disabled{opacity:.6;cursor:default}",
+      "#pklLogin .pkl-go:active{transform:scale(.99)}"
+    ].join("\n");
+    document.head.appendChild(st);
+  }
+
+  function openLogin() {
+    if (document.getElementById("pklLogin")) return;
+    loginCSS();
+    var wrap = document.createElement("div");
+    wrap.id = "pklLogin";
+    wrap.setAttribute("role", "dialog");
+    wrap.setAttribute("aria-modal", "true");
+    wrap.setAttribute("aria-label", "로그인");
+    wrap.innerHTML =
+      '<div class="pkl-card">' +
+        '<div class="pkl-hd">' +
+          '<b>로그인</b>' +
+          '<button type="button" data-x aria-label="닫기">✕</button>' +
+        '</div>' +
+        '<div class="pkl-bd">' +
+          '<p class="pkl-lead">로그인하면 내 요청·도장·회사 정보가 기기 사이에 이어져요.</p>' +
+          '<button type="button" data-google class="pkl-g">' + G_ICON + '<span>구글 계정으로 로그인</span></button>' +
+          '<div class="pkl-or"><button type="button" data-toggle aria-expanded="false">이메일·비밀번호로 로그인</button></div>' +
+          '<form data-form class="pkl-f" hidden>' +
+            '<input type="email" data-email required autocomplete="username" inputmode="email" placeholder="이메일 (아이디)" aria-label="이메일 아이디">' +
+            '<input type="password" data-pw required autocomplete="current-password" placeholder="비밀번호" aria-label="비밀번호">' +
+            '<p data-err class="pkl-err" role="alert" hidden></p>' +
+            '<button type="submit" data-go class="pkl-go">로그인</button>' +
+          '</form>' +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(wrap);
+    document.addEventListener("keydown", onLoginKey);
+
+    wrap.addEventListener("click", function (e) { if (e.target === wrap) closeLogin(); });
+    wrap.querySelector("[data-x]").addEventListener("click", closeLogin);
+    wrap.querySelector("[data-google]").addEventListener("click", googleSignIn);
+
+    var form = wrap.querySelector("[data-form]");
+    var toggle = wrap.querySelector("[data-toggle]");
+    var emailEl = wrap.querySelector("[data-email]");
+    var errEl = wrap.querySelector("[data-err]");
+    var goBtn = wrap.querySelector("[data-go]");
+    toggle.addEventListener("click", function () {
+      var open = form.hidden;
+      form.hidden = !open;
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      if (open) { try { emailEl.focus(); } catch (e) {} }
+    });
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      emailSignIn(emailEl.value, wrap.querySelector("[data-pw]").value, errEl, goBtn);
+    });
+    try { toggle.focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function showEmailErr(el, msg) {
+    if (!el) { toast(msg); return; }
+    el.textContent = msg;
+    el.hidden = false;
+  }
+
+  function emailSignIn(email, pw, errEl, btn) {
+    email = String(email || "").trim();
+    if (!email || !pw) { showEmailErr(errEl, "이메일과 비밀번호를 모두 입력해 주세요."); return; }
+    if (errEl) { errEl.hidden = true; errEl.textContent = ""; }
+    if (btn) { btn.disabled = true; btn.textContent = "로그인 중…"; }
+    ensure().then(function (s) {
+      return s.authMod.signInWithEmailAndPassword(s.auth, email, pw).then(function (res) {
+        closeLogin();
+        var u = res && res.user;
+        var n = (u && (u.displayName || u.email)) || "";
+        toast(n ? (n + "님, 로그인했어요 · 내 목록이 기기 사이에 이어져요") : "로그인했어요 · 내 목록이 기기 사이에 이어져요");
+      }).catch(function (err) {
+        var code = (err && err.code) || "";
+        var msg = "아이디 또는 비밀번호가 맞지 않아요.";
+        if (code === "auth/invalid-email") msg = "이메일 주소 형식을 확인해 주세요.";
+        else if (code === "auth/too-many-requests") msg = "시도가 많아 잠시 막혔어요. 잠시 후 다시 시도해 주세요.";
+        else if (code === "auth/network-request-failed") msg = "인터넷 연결을 확인해 주세요.";
+        else if (code === "auth/operation-not-allowed") msg = "지금은 이메일 로그인을 쓸 수 없어요.";
+        showEmailErr(errEl, msg);
+        if (btn) { btn.disabled = false; btn.textContent = "로그인"; }
+      });
+    }).catch(function () {
+      showEmailErr(errEl, "로그인 기능을 불러오지 못했어요.");
+      if (btn) { btn.disabled = false; btn.textContent = "로그인"; }
+    });
+  }
+
+  function googleSignIn() {
     ensure().then(function (s) {
       var provider = new s.authMod.GoogleAuthProvider();
       provider.setCustomParameters({ prompt: "select_account" });
       return s.authMod.signInWithPopup(s.auth, provider).then(function (res) {
+        closeLogin();
         var n = res && res.user && res.user.displayName;
         toast(n ? (n + "님, 로그인했어요 · 내 목록이 기기 사이에 이어져요") : "로그인했어요 · 내 목록이 기기 사이에 이어져요");
       }).catch(function (err) {
@@ -163,6 +284,9 @@
       });
     }).catch(function () { toast("로그인 기능을 불러오지 못했어요"); });
   }
+
+  /* 다른 파일에서 부르는 진입점 — 이제 로그인 창을 연다 */
+  function signIn() { openLogin(); }
 
   function signOut() {
     if (!sdk) return;
@@ -300,6 +424,8 @@
   window.PKL = {
     mount: mount,
     signIn: signIn,
+    openLogin: openLogin,
+    closeLogin: closeLogin,
     signOut: signOut,
     user: function () { return user; },
     ready: function () { return ensure(); },

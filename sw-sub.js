@@ -442,7 +442,7 @@
 
     var u = (window.PKL && window.PKL.user && window.PKL.user()) || null;
     if (!u) {
-      showStatus("warn", "로그인 후 결제할 수 있어요", "구글 계정으로 5초면 로그인됩니다.");
+      showStatus("warn", "로그인 후 결제할 수 있어요", "구글 계정 또는 이메일로 로그인할 수 있어요.");
       if (window.PKL && window.PKL.signIn) window.PKL.signIn();
       return;
     }
