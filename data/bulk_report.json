@@ -1,20 +1,14 @@
 {
- "added": 1448,
- "before": 8789,
- "total": 10237,
+ "added": 1523,
+ "before": 10237,
+ "total": 11760,
  "dropped": [
   {
-   "id": "law-3414271",
-   "name": "가족관계등록부의 작성 정정 신청서",
-   "bad": [
-    {
-     "type": "hwp",
-     "status": 200,
-     "why": "text/html;charset=UTF-8"
-    }
-   ],
-   "pageOk": true,
-   "pageStatus": 200
+   "id": "law-18239429",
+   "name": "정수장 위생안전 인증, 재인증 신청서",
+   "bad": [],
+   "pageOk": false,
+   "pageStatus": 0
   },
   {
    "id": "ordin-1878621",

@@ -158,6 +158,7 @@ def build_entries():
     cand.update({r["bylSeq"]: r for r in load_json(os.path.join(ROOT, "data/candidates2.json"), [])})
     cand.update({r["bylSeq"]: r for r in load_json(os.path.join(ROOT, "data/candidates2b.json"), [])})
     cand.update({r["bylSeq"]: r for r in load_json(os.path.join(ROOT, "data/candidates6.json"), [])})
+    cand.update({r["bylSeq"]: r for r in load_json(os.path.join(ROOT, "data/candidates_law7.json"), [])})
 
     out, missing = [], []
     for s in sel:
