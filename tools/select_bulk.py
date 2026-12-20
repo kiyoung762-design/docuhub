@@ -353,7 +353,8 @@ def main():
     #           + 2026-12-18: 별표 위주로 모아 두고 쓰지 않던 candidates2·2b 도 법령 풀에 넣습니다
     cand = (pool("data/candidates.json") + pool("data/candidates4.json")
             + pool("data/candidates2.json") + pool("data/candidates2b.json")
-            + pool("data/candidates6.json") + pool("data/candidates_law7.json"))
+            + pool("data/candidates6.json") + pool("data/candidates_law7.json")
+            + pool("data/candidates_law8.json"))
     cand3 = pool("data/candidates3.json") + pool("data/candidates5.json") + pool("data/candidates7.json")
     caps = {k: max(1, int(round(v * args.law_scale))) for k, v in LAW_CAPS.items()}
 

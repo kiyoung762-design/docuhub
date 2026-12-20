@@ -71,6 +71,7 @@ def main():
     ap.add_argument("--query", action="append")
     ap.add_argument("--pages", type=int, default=5)
     ap.add_argument("--start", type=int, default=1, help="이 쪽부터 읽기 (이미 읽은 쪽 건너뛰기)")
+    ap.add_argument("--any", action="store_true", help="검색어 없이 전체 별표·서식 목록(빈 query)을 쪽별로 훑기")
     ap.add_argument("--ext", action="store_true", help="넓힌 검색어 묶음(LAW_QUERIES_EXT 등)도 함께")
     ap.add_argument("--sleep", type=float, default=0.8)
     ap.add_argument("--workers", type=int, default=1, help="동시 요청 수 (정부 사이트 부담을 보아 4 이하 권장)")
@@ -85,7 +86,9 @@ def main():
     found = {str(r["bylSeq"]) for r in saved}
 
     mod = HL if args.mode == "law" else HO
-    if args.query:
+    if args.any:
+        queries = [""]
+    elif args.query:
         queries = args.query
     elif args.mode == "law":
         queries = LAW_QUERIES + (LAW_QUERIES_EXT if args.ext else [])
