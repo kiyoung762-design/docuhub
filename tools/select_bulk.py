@@ -40,6 +40,16 @@ KEEP_SUF = ("신청서", "신고서", "확인서", "증명서", "계약서", "�
             "점검표", "보증서", "고지서", "영수증", "명세표", "통보서", "정산서", "납부서",
             "수령증", "확인원", "증명원", "신고필증", "인정서")
 
+# 2026-12-24(새벽 4차 배치): KEEP_SUF 밖 '형식'으로 걸러지던 실제 수요 서식 —
+# 기관·기업이 받아 쓰는 지정서·자격증·면허증·이수증·수료증·성적서·지정증·증서와
+# 본인이 내는 답변서·이의제기서·취하서·소명서·설명서·제안서·접수증·인수서·회신서·현황서·
+# 합의서·경위서·동의철회서·설립인가증·공정증서·확인필증까지.
+# (관리대장·대장·명부·자료·통지·결정서·명령서·회의록·삭제<…> 등 내부 행정·폐지 서식은 계속 제외)
+KEEP_SUF = KEEP_SUF + (
+    "지정서", "자격증", "면허증", "이수증", "수료증", "성적서", "확인필증", "지정증",
+    "동의철회서", "답변서", "이의제기서", "취하서", "소명서", "설명서", "제안서", "접수증", "인수서",
+    "공정증서", "설립인가증", "회신서", "증서", "현황서", "합의서", "경위서")
+
 # 2026-12-22(새벽 3차 배치): 너무 넓게 걸리던 낱말(시험·실적·현황·사업계획·심의·위원회·표지·지정서·
 # 대장·목록·회의·인계·수첩·번호판·공인·보수·연료·여비·정원·예산·결산·회계·감사·채용·포상)을 뺐습니다.
 # 이 낱말들은 응시원서·실적 증명서·건축물대장 신청서·등록수첩 재발급 신청서·장애인 주차표지 발급 신청서·
@@ -209,7 +219,16 @@ EXCLUDE_LAW_20261222 = (
     "민주화운동관련자", "동학농민혁명", "외국법자문사", "주민투표관리", "표준설계도서", "검사와 특별사법경찰관",
 )
 
-LAW_RULES = LAW_RULES_20261222 + LAW_RULES
+# 2026-12-24(새벽 4차 배치): 병역법·민방위기본법·예비군법 시행규칙 — 실제 국민이 내는 서식
+# (병역판정검사·병역복무 변경·면제·국외여행 기간연장 허가·민방위대 편입 신고·예비군 전출 신고·병적증명서 등)이
+# BAD_LAW·BAD_TITLE('병역·민방위·예비군·동원')에 막혀 있었습니다. 이 세 법령만 예외로 두고,
+# 이름의 '병역·민방위·예비군·동원' 낱말은 통과시킵니다(공무원·대장·표찰 등은 계속 제외).
+ALLOW_LAW_20261224 = ("병역법", "민방위기본법", "예비군법")
+MIL_WORDS_20261224 = ("병역", "민방위", "예비군", "동원")
+BAD_TITLE_MIL_20261224 = tuple(b for b in BAD_TITLE if b not in MIL_WORDS_20261224)
+LAW_RULES_20261224 = [("민원·증명", list(ALLOW_LAW_20261224))]
+
+LAW_RULES = LAW_RULES_20261224 + LAW_RULES_20261222 + LAW_RULES
 BAD_LAW = BAD_LAW + EXCLUDE_LAW_20261222
 
 TITLE_RULES = [
@@ -343,17 +362,21 @@ def law_selection(cand, ent, caps):
             skipped["별표"] += 1
             continue
         name = form_name(title)
-        if not name or len(name) < 4:
+        if not name or len(name) < 4 or name.startswith("("):
             skipped["이름"] += 1
+            continue
+        if "삭제 <" in name:
+            skipped["폐지"] += 1
             continue
         if not any(name.endswith(k) for k in KEEP_SUF):
             skipped["형식"] += 1
             continue
         flat = norm(name)
-        if any(b in flat for b in BAD_TITLE):
+        is_mil = any(a in r["law"] for a in ALLOW_LAW_20261224)
+        if any(b in flat for b in (BAD_TITLE_MIL_20261224 if is_mil else BAD_TITLE)):
             skipped["내부관리"] += 1
             continue
-        if any(b in r["law"] for b in BAD_LAW):
+        if not is_mil and any(b in r["law"] for b in BAD_LAW):
             skipped["법령제외"] += 1
             continue
         if flat in seen or flat in old_names:
