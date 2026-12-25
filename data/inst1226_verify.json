@@ -1,0 +1,688 @@
+{
+ "kca-10041557": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kca.go.kr/home/board/downloadlink.do?fno=10041557&bid=00000152&did=1003625146",
+    "size": 90112
+   },
+   {
+    "type": "docx",
+    "url": "https://www.kca.go.kr/home/board/downloadlink.do?fno=10041551&bid=00000152&did=1003625146",
+    "size": 43945
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "kca-10041554": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kca.go.kr/home/board/downloadlink.do?fno=10041554&bid=00000152&did=1003625146",
+    "size": 783872
+   },
+   {
+    "type": "docx",
+    "url": "https://www.kca.go.kr/home/board/downloadlink.do?fno=10041548&bid=00000152&did=1003625146",
+    "size": 156555
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "kca-10041555": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kca.go.kr/home/board/downloadlink.do?fno=10041555&bid=00000152&did=1003625146",
+    "size": 97792
+   },
+   {
+    "type": "docx",
+    "url": "https://www.kca.go.kr/home/board/downloadlink.do?fno=10041549&bid=00000152&did=1003625146",
+    "size": 60891
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "kca-10041552": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kca.go.kr/home/board/downloadlink.do?fno=10041552&bid=00000152&did=1003625146",
+    "size": 92672
+   },
+   {
+    "type": "docx",
+    "url": "https://www.kca.go.kr/home/board/downloadlink.do?fno=10041546&bid=00000152&did=1003625146",
+    "size": 48674
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "kca-10041553": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kca.go.kr/home/board/downloadlink.do?fno=10041553&bid=00000152&did=1003625146",
+    "size": 96768
+   },
+   {
+    "type": "docx",
+    "url": "https://www.kca.go.kr/home/board/downloadlink.do?fno=10041547&bid=00000152&did=1003625146",
+    "size": 53109
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "kca-10041556": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kca.go.kr/home/board/downloadlink.do?fno=10041556&bid=00000152&did=1003625146",
+    "size": 188928
+   },
+   {
+    "type": "docx",
+    "url": "https://www.kca.go.kr/home/board/downloadlink.do?fno=10041550&bid=00000152&did=1003625146",
+    "size": 57557
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "kca-10036756": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kca.go.kr/home/board/downloadlink.do?fno=10036756&bid=00000152&did=1003419054",
+    "size": 37376
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200,
+  "bad": [
+   {
+    "type": "docx",
+    "status": 200,
+    "why": "application/octet-stream"
+   }
+  ]
+ },
+ "kca-10041424": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kca.go.kr/home/board/downloadlink.do?fno=10041424&bid=00000152&did=1003419156",
+    "size": 850432
+   },
+   {
+    "type": "docx",
+    "url": "https://www.kca.go.kr/home/board/downloadlink.do?fno=10041425&bid=00000152&did=1003419156",
+    "size": 152361
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "fss-1": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?atchFileId=640d5076c3c3412e8cbd40b50eddd31d&fileSn=1",
+    "size": 59904
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?atchFileId=640d5076c3c3412e8cbd40b50eddd31d&fileSn=2",
+    "size": 401276
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "fss-7": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?atchFileId=640d5076c3c3412e8cbd40b50eddd31d&fileSn=7",
+    "size": 55808
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?atchFileId=640d5076c3c3412e8cbd40b50eddd31d&fileSn=8",
+    "size": 131418
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "fss-9": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?atchFileId=640d5076c3c3412e8cbd40b50eddd31d&fileSn=9",
+    "size": 54272
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?atchFileId=640d5076c3c3412e8cbd40b50eddd31d&fileSn=10",
+    "size": 120428
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "fss-3": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?atchFileId=640d5076c3c3412e8cbd40b50eddd31d&fileSn=3",
+    "size": 39424
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?atchFileId=640d5076c3c3412e8cbd40b50eddd31d&fileSn=4",
+    "size": 180732
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "reb-a05cb142": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.reb.or.kr/reb/cf/fileDownload.do?fileKey=a05cb142e0e45b32d747d01d071d8e52"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "reb-ff851b3d": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.reb.or.kr/reb/cf/fileDownload.do?fileKey=ff851b3d1a15594c73b8cc9d8b348466"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "reb-29e9ca4e": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.reb.or.kr/reb/cf/fileDownload.do?fileKey=29e9ca4ea0f6039565cdc7e71e4136db"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "reb-85195896": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.reb.or.kr/reb/cf/fileDownload.do?fileKey=851958967c4ba03aced258d537b43854"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "reb-a6592c12": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.reb.or.kr/reb/cf/fileDownload.do?fileKey=a6592c12f6d479a0fd596a91e3d3569f"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "reb-95dadfb5": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.reb.or.kr/reb/cf/fileDownload.do?fileKey=95dadfb5109c23126363029154bdc8f7"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "reb-5c328f99": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.reb.or.kr/reb/cf/fileDownload.do?fileKey=5c328f99618fcde24560597bc566ad65"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "reb-b8a9003b": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.reb.or.kr/reb/cf/fileDownload.do?fileKey=b8a9003b7193134ff66e36fc8b56a5ec"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "reb-cafaba46": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.reb.or.kr/reb/cf/fileDownload.do?fileKey=cafaba46c2be09581a5cb5824cdf3195"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "reb-5d156d99": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.reb.or.kr/reb/cf/fileDownload.do?fileKey=5d156d9913aa30df7a28676b4ef1aaae"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "reb-70fe4450": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.reb.or.kr/reb/cf/fileDownload.do?fileKey=70fe445031f534f5ed539d18c6b26850"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "reb-88f6eb07": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.reb.or.kr/reb/cf/fileDownload.do?fileKey=88f6eb07a2b7ac92803fd5c2db1ff01f"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "reb-c38a659f": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.reb.or.kr/reb/cf/fileDownload.do?fileKey=c38a659fbd8b321e0194b451aee2d68a"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-1": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=1&template_id=0000000001"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-2": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=2&template_id=0000000002"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-3": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=3&template_id=0000000003"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-4": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=4&template_id=0000000004"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-5": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=5&template_id=0000000005"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-6": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=6&template_id=0000000006"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-7": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=7&template_id=0000000007"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-8": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=8&template_id=0000000008"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-17": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=17&template_id=0000000017"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-18": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=18&template_id=0000000018"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-19": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=19&template_id=0000000019"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-20": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=20&template_id=0000000020"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-21": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=21&template_id=0000000021"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-22": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=22&template_id=0000000022"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-23": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=23&template_id=0000000023"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-24": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=24&template_id=0000000024"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-9": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=9&template_id=0000000009"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-10": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=10&template_id=0000000010"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-11": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=11&template_id=0000000011"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-12": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=12&template_id=0000000012"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-13": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=13&template_id=0000000013"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-14": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=14&template_id=0000000014"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-15": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=15&template_id=0000000015"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-16": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=16&template_id=0000000016"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-25": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=25&template_id=0000000025"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-26": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=26&template_id=0000000026"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-27": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=27&template_id=0000000027"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-28": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=28&template_id=0000000028"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-29": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=29&template_id=0000000029"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-30": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=30&template_id=0000000030"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-31": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=31&template_id=0000000031"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "adr-32": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://adrhome.reb.or.kr/adrhome/reb/userCommonFile/UserTemplateFileDownload.do?seq=32&template_id=0000000032"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "kotsa-avsec-kor": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.avsec365.or.kr/avsc/download/AVSEC_REPORT(Kor).hwp",
+    "size": 12800
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.avsec365.or.kr/avsc/download/AVSEC_REPORT(Kor).pdf",
+    "size": 34412
+   },
+   {
+    "type": "docx",
+    "url": "https://www.avsec365.or.kr/avsc/download/AVSEC_REPORT(Kor).docx",
+    "size": 14295
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "kotsa-avsec-eng": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.avsec365.or.kr/avsc/download/AVSEC_REPORT(Eng).hwp",
+    "size": 47616
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.avsec365.or.kr/avsc/download/AVSEC_REPORT(Eng).pdf",
+    "size": 32802
+   },
+   {
+    "type": "docx",
+    "url": "https://www.avsec365.or.kr/avsc/download/AVSEC_REPORT(Eng).docx",
+    "size": 22653
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ }
+}

@@ -12639,12 +12639,12 @@
   "file": "life-caregiver-fee.xlsx",
   "kind": "xlsx",
   "sheet": "간병비 정산서",
-  "max_row": 85,
-  "max_col": 20,
-  "merged": 390,
+  "max_row": 50,
+  "max_col": 12,
+  "merged": 118,
   "texts": 29,
   "formulas": 3,
-  "print_area": "'간병비 정산서'!$A$1:$T$85",
+  "print_area": "'간병비 정산서'!$A$1:$L$50",
   "problems": [],
   "dump": []
  },
@@ -12716,12 +12716,12 @@
   "file": "life-fieldtrip-settle.xlsx",
   "kind": "xlsx",
   "sheet": "현장체험학습 경비 정산서",
-  "max_row": 78,
-  "max_col": 20,
-  "merged": 244,
+  "max_row": 41,
+  "max_col": 12,
+  "merged": 76,
   "texts": 24,
   "formulas": 2,
-  "print_area": "'현장체험학습 경비 정산서'!$A$1:$T$78",
+  "print_area": "'현장체험학습 경비 정산서'!$A$1:$L$41",
   "problems": [],
   "dump": []
  },
@@ -13463,12 +13463,12 @@
   "file": "life-trip-plan.xlsx",
   "kind": "xlsx",
   "sheet": "여행 일정·경비 계획표",
-  "max_row": 81,
-  "max_col": 20,
-  "merged": 351,
+  "max_row": 44,
+  "max_col": 12,
+  "merged": 111,
   "texts": 27,
-  "formulas": 34,
-  "print_area": "'여행 일정·경비 계획표'!$A$1:$T$81",
+  "formulas": 10,
+  "print_area": "'여행 일정·경비 계획표'!$A$1:$L$44",
   "problems": [],
   "dump": []
  },
@@ -13495,12 +13495,990 @@
   "file": "life-trip-settle.xlsx",
   "kind": "xlsx",
   "sheet": "여행 경비 정산서",
-  "max_row": 81,
-  "max_col": 20,
-  "merged": 351,
+  "max_row": 44,
+  "max_col": 12,
+  "merged": 111,
   "texts": 27,
-  "formulas": 34,
-  "print_area": "'여행 경비 정산서'!$A$1:$T$81",
+  "formulas": 10,
+  "print_area": "'여행 경비 정산서'!$A$1:$L$44",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-abroad-emergency-plan.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 47,
+  "tables": 5,
+  "texts": 53,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-acting-delegation.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 45,
+  "tables": 5,
+  "texts": 53,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-association-audit-report.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 46,
+  "tables": 4,
+  "texts": 46,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-association-minutes.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 53,
+  "tables": 5,
+  "texts": 53,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-car-accident-statement.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 55,
+  "tables": 4,
+  "texts": 48,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-car-delivery-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "차량 탁송 신청서",
+  "max_row": 42,
+  "max_col": 12,
+  "merged": 50,
+  "texts": 27,
+  "formulas": 1,
+  "print_area": "'차량 탁송 신청서'!$A$1:$L$42",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-car-designated-driver-record.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 43,
+  "tables": 6,
+  "texts": 49,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-car-insurance-cancel.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 45,
+  "tables": 6,
+  "texts": 52,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-car-name-transfer-delegation.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 43,
+  "tables": 6,
+  "texts": 49,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-car-rental-check.xlsx",
+  "kind": "xlsx",
+  "sheet": "렌트카 인수·반납 확인서",
+  "max_row": 39,
+  "max_col": 12,
+  "merged": 48,
+  "texts": 25,
+  "formulas": 0,
+  "print_area": "'렌트카 인수·반납 확인서'!$A$1:$L$39",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-car-repair-quote-compare.xlsx",
+  "kind": "xlsx",
+  "sheet": "차량 수리 견적 비교표",
+  "max_row": 41,
+  "max_col": 12,
+  "merged": 74,
+  "texts": 26,
+  "formulas": 3,
+  "print_area": "'차량 수리 견적 비교표'!$A$1:$L$41",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-car-service-history.xlsx",
+  "kind": "xlsx",
+  "sheet": "자동차 정비·검사 이력 관리표",
+  "max_row": 71,
+  "max_col": 20,
+  "merged": 282,
+  "texts": 23,
+  "formulas": 1,
+  "print_area": "'자동차 정비·검사 이력 관리표'!$A$1:$T$71",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-car-transfer-delivery.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 46,
+  "tables": 6,
+  "texts": 54,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-car-used-checklist.xlsx",
+  "kind": "xlsx",
+  "sheet": "중고차 인수 체크리스트",
+  "max_row": 41,
+  "max_col": 14,
+  "merged": 115,
+  "texts": 90,
+  "formulas": 0,
+  "print_area": "'중고차 인수 체크리스트'!$A$1:$N$41",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-celebration-gift-confirm.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 43,
+  "tables": 4,
+  "texts": 47,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-club-dues-ledger.xlsx",
+  "kind": "xlsx",
+  "sheet": "동아리·학생회 회비 수입지출부",
+  "max_row": 43,
+  "max_col": 20,
+  "merged": 194,
+  "texts": 21,
+  "formulas": 0,
+  "print_area": "'동아리·학생회 회비 수입지출부'!$A$1:$T$43",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-club-monthly-ledger.xlsx",
+  "kind": "xlsx",
+  "sheet": "모임 회비 수입지출 내역서",
+  "max_row": 51,
+  "max_col": 20,
+  "merged": 206,
+  "texts": 19,
+  "formulas": 3,
+  "print_area": "'모임 회비 수입지출 내역서'!$A$1:$T$51",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-copyright-assignment.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 54,
+  "tables": 5,
+  "texts": 56,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-corp-card-misuse-explanation.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 49,
+  "tables": 4,
+  "texts": 53,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-donation-receipt-org.xlsx",
+  "kind": "xlsx",
+  "sheet": "단체 기부금 영수증",
+  "max_row": 36,
+  "max_col": 12,
+  "merged": 43,
+  "texts": 23,
+  "formulas": 1,
+  "print_area": "'단체 기부금 영수증'!$A$1:$L$36",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-dorm-application.xlsx",
+  "kind": "xlsx",
+  "sheet": "기숙사 입사 신청서",
+  "max_row": 34,
+  "max_col": 12,
+  "merged": 31,
+  "texts": 23,
+  "formulas": 0,
+  "print_area": "'기숙사 입사 신청서'!$A$1:$L$34",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-dorm-night-out.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 46,
+  "tables": 4,
+  "texts": 51,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-event-attendance-application.xlsx",
+  "kind": "xlsx",
+  "sheet": "행사 참석 신청서",
+  "max_row": 34,
+  "max_col": 12,
+  "merged": 50,
+  "texts": 27,
+  "formulas": 1,
+  "print_area": "'행사 참석 신청서'!$A$1:$L$34",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-event-budget-settlement.xlsx",
+  "kind": "xlsx",
+  "sheet": "행사 예산·정산표",
+  "max_row": 42,
+  "max_col": 12,
+  "merged": 99,
+  "texts": 26,
+  "formulas": 4,
+  "print_area": "'행사 예산·정산표'!$A$1:$L$42",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-event-plan-sheet.xlsx",
+  "kind": "xlsx",
+  "sheet": "행사 기획안·진행표",
+  "max_row": 43,
+  "max_col": 12,
+  "merged": 86,
+  "texts": 30,
+  "formulas": 0,
+  "print_area": "'행사 기획안·진행표'!$A$1:$L$43",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-event-safety-checklist.xlsx",
+  "kind": "xlsx",
+  "sheet": "행사 안전·진행 점검표",
+  "max_row": 31,
+  "max_col": 14,
+  "merged": 78,
+  "texts": 64,
+  "formulas": 0,
+  "print_area": "'행사 안전·진행 점검표'!$A$1:$N$31",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-event-sponsor-request.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 47,
+  "tables": 4,
+  "texts": 46,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-freelance-deliverable-acceptance.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 46,
+  "tables": 6,
+  "texts": 51,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-freelance-invoice.xlsx",
+  "kind": "xlsx",
+  "sheet": "프리랜서 용역대금 청구서",
+  "max_row": 37,
+  "max_col": 16,
+  "merged": 72,
+  "texts": 38,
+  "formulas": 5,
+  "print_area": "'프리랜서 용역대금 청구서'!$A$1:$P$37",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-freelance-nda.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 52,
+  "tables": 4,
+  "texts": 48,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-freelance-scope-change.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 47,
+  "tables": 5,
+  "texts": 48,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-grade-appeal.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 47,
+  "tables": 4,
+  "texts": 47,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-homestay-application.xlsx",
+  "kind": "xlsx",
+  "sheet": "유학생 홈스테이·기숙사 신청서",
+  "max_row": 32,
+  "max_col": 12,
+  "merged": 32,
+  "texts": 24,
+  "formulas": 0,
+  "print_area": "'유학생 홈스테이·기숙사 신청서'!$A$1:$L$32",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-interdept-request.xlsx",
+  "kind": "xlsx",
+  "sheet": "부서 간 업무 협조 요청서",
+  "max_row": 32,
+  "max_col": 12,
+  "merged": 32,
+  "texts": 22,
+  "formulas": 0,
+  "print_area": "'부서 간 업무 협조 요청서'!$A$1:$L$32",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-language-refund-request.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 44,
+  "tables": 6,
+  "texts": 53,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-outsource-privacy-consent.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 46,
+  "tables": 5,
+  "texts": 51,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-overseas-employment-cert.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 45,
+  "tables": 7,
+  "texts": 54,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-overseas-proxy-poA.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 47,
+  "tables": 6,
+  "texts": 53,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-overseas-residence-cert.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 43,
+  "tables": 5,
+  "texts": 45,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-pet-adoption-contract.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 55,
+  "tables": 7,
+  "texts": 59,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-pet-bite-report.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 54,
+  "tables": 4,
+  "texts": 46,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-pet-care-consent.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 45,
+  "tables": 7,
+  "texts": 52,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-pet-foster-agreement.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 52,
+  "tables": 6,
+  "texts": 54,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-pet-funeral.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 44,
+  "tables": 5,
+  "texts": 52,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-pet-handover.xlsx",
+  "kind": "xlsx",
+  "sheet": "반려동물 인수인계 확인서",
+  "max_row": 40,
+  "max_col": 12,
+  "merged": 53,
+  "texts": 27,
+  "formulas": 0,
+  "print_area": "'반려동물 인수인계 확인서'!$A$1:$L$40",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-pet-insurance-claim.xlsx",
+  "kind": "xlsx",
+  "sheet": "반려동물 보험금 청구서",
+  "max_row": 40,
+  "max_col": 12,
+  "merged": 60,
+  "texts": 30,
+  "formulas": 2,
+  "print_area": "'반려동물 보험금 청구서'!$A$1:$L$40",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-pet-registration-change.xlsx",
+  "kind": "xlsx",
+  "sheet": "반려동물 등록 변경·말소 신고서",
+  "max_row": 34,
+  "max_col": 12,
+  "merged": 49,
+  "texts": 28,
+  "formulas": 0,
+  "print_area": "'반려동물 등록 변경·말소 신고서'!$A$1:$L$34",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-pet-registration.xlsx",
+  "kind": "xlsx",
+  "sheet": "반려동물 등록 신청서",
+  "max_row": 40,
+  "max_col": 12,
+  "merged": 48,
+  "texts": 28,
+  "formulas": 0,
+  "print_area": "'반려동물 등록 신청서'!$A$1:$L$40",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-pet-sitter-checklist.xlsx",
+  "kind": "xlsx",
+  "sheet": "반려동물 맡김·인수 체크리스트",
+  "max_row": 37,
+  "max_col": 14,
+  "merged": 103,
+  "texts": 67,
+  "formulas": 0,
+  "print_area": "'반려동물 맡김·인수 체크리스트'!$A$1:$N$37",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-room-contract-checklist.xlsx",
+  "kind": "xlsx",
+  "sheet": "자취방 계약 전 체크리스트",
+  "max_row": 39,
+  "max_col": 14,
+  "merged": 106,
+  "texts": 69,
+  "formulas": 0,
+  "print_area": "'자취방 계약 전 체크리스트'!$A$1:$N$39",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-room-utility-split.xlsx",
+  "kind": "xlsx",
+  "sheet": "자취방 공과금·관리비 분담표",
+  "max_row": 37,
+  "max_col": 12,
+  "merged": 75,
+  "texts": 22,
+  "formulas": 4,
+  "print_area": "'자취방 공과금·관리비 분담표'!$A$1:$L$37",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-roommate-rules.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 52,
+  "tables": 4,
+  "texts": 56,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-scholarship-essay.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 59,
+  "tables": 3,
+  "texts": 48,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-service-contract-amendment.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 43,
+  "tables": 5,
+  "texts": 46,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-studyabroad-checklist.xlsx",
+  "kind": "xlsx",
+  "sheet": "유학·어학연수 출국 준비 체크리스트",
+  "max_row": 33,
+  "max_col": 14,
+  "merged": 88,
+  "texts": 71,
+  "formulas": 0,
+  "print_area": "'유학·어학연수 출국 준비 체크리스트'!$A$1:$N$33",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-studyabroad-remittance-log.xlsx",
+  "kind": "xlsx",
+  "sheet": "유학 경비 송금·환전 기록표",
+  "max_row": 48,
+  "max_col": 20,
+  "merged": 255,
+  "texts": 22,
+  "formulas": 3,
+  "print_area": "'유학 경비 송금·환전 기록표'!$A$1:$T$48",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-travel-expense-detail.xlsx",
+  "kind": "xlsx",
+  "sheet": "출장 경비 상세 정산서",
+  "max_row": 51,
+  "max_col": 20,
+  "merged": 241,
+  "texts": 24,
+  "formulas": 1,
+  "print_area": "'출장 경비 상세 정산서'!$A$1:$T$51",
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-univ-leave-application.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 44,
+  "tables": 5,
+  "texts": 51,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-univ-return-application.docx",
+  "kind": "docx",
+  "page_cm": [
+   21.0,
+   29.7
+  ],
+  "margin_cm": [
+   2.1,
+   1.7
+  ],
+  "paragraphs": 41,
+  "tables": 4,
+  "texts": 44,
+  "font": "맑은 고딕",
+  "size_pt": 10.0,
+  "problems": [],
+  "dump": []
+ },
+ {
+  "file": "life2-wfh-equipment-handover.xlsx",
+  "kind": "xlsx",
+  "sheet": "재택근무 장비 대여·반납 확인서",
+  "max_row": 37,
+  "max_col": 12,
+  "merged": 52,
+  "texts": 26,
+  "formulas": 0,
+  "print_area": "'재택근무 장비 대여·반납 확인서'!$A$1:$L$37",
   "problems": [],
   "dump": []
  },
