@@ -1,0 +1,132 @@
+{
+ "kosaf-21200": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kosaf.go.kr/ko/download.do?pPath=HP.BRD.UPLOAD&pSeq_No=21200&pFile_No=1",
+    "filename": "붙임. 자발적 상환 의사 확인서(양식).hwp",
+    "size": 229376
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kosaf.go.kr/ko/download.do?pPath=HP.BRD.UPLOAD&pSeq_No=21200&pFile_No=2",
+    "filename": "붙임. 자발적 상환 의사 확인서(양식).pdf",
+    "size": 83413
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "kosaf-18347": {
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.kosaf.go.kr/ko/download.do?pPath=HP.BRD.UPLOAD&pSeq_No=18347&pFile_No=1",
+    "filename": "붙임_제3자 서면동의 위임장(양식).pdf",
+    "size": 61990
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "kosaf-20091": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kosaf.go.kr/ko/download.do?pPath=HP.BRD.UPLOAD&pSeq_No=20091&pFile_No=2",
+    "filename": "제3자 자동이체계좌 등록 및 변경 서류(일반, 학점은행제 학습자, 농촌)_작성부분표기본.hwpx",
+    "size": 73313
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "kosaf-20637": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kosaf.go.kr/ko/download.do?pPath=HP.BRD.UPLOAD&pSeq_No=20637&pFile_No=1",
+    "filename": "일반분할상환_수기_자동이체필요서류.hwpx",
+    "size": 66504
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "kosaf-21049": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kosaf.go.kr/ko/download.do?pPath=HP.BRD.UPLOAD&pSeq_No=21049&pFile_No=1",
+    "filename": "붙임 2026년 2학기 농촌출신대학(원)생 학자금대출 보호자 확인서 양식.hwp",
+    "size": 49152
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "kosaf-13856": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kosaf.go.kr/ko/download.do?pPath=HP.BRD.UPLOAD&pSeq_No=13856&pFile_No=1",
+    "filename": "1. 입주생 등록카드.hwp",
+    "size": 65536
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kosaf.go.kr/ko/download.do?pPath=HP.BRD.UPLOAD&pSeq_No=13856&pFile_No=2",
+    "filename": "2. 입주생 등록카드.pdf",
+    "size": 144786
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "kosaf-11699": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kosaf.go.kr/ko/download.do?pPath=HP.BRD.UPLOAD&pSeq_No=11699&pFile_No=1",
+    "filename": "대학생_연합생활관(은행권_고양)_관생위원_지원_제출서류_양식2025.hwpx",
+    "size": 42598
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "kosaf-15375": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kosaf.go.kr/ko/download.do?pPath=HP.BRD.UPLOAD&pSeq_No=15375&pFile_No=1",
+    "filename": "붙임2. 멘토(팀) 활동계획서(멘토 작성용_팀별 1부).hwp",
+    "size": 88576
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "bokjiro-1283": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=1283GOWF16GOWF161283&atcflSn=1",
+    "filename": "학자금대출 거래약정서(일반상환).hwp"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ },
+ "bokjiro-1280": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=1280GOWF16GOWF161280&atcflSn=1",
+    "filename": "학자금대출 거래약정서(ICL).hwp"
+   }
+  ],
+  "pageOk": true,
+  "pageStatus": 200
+ }
+}
