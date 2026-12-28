@@ -12377,7 +12377,10 @@ window.DOCUHUB_FORMS = [
   "갱신",
   "재발급",
   "국제면허",
-  "신청서"
+  "신청서",
+  "국제운전면허",
+  "국제운전면허증",
+  "국제면허증"
  ],
  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18676633&lsiSeq=292555",
  "pageLabel": "법령 원문·서식 보기",
@@ -28698,7 +28701,12 @@ window.DOCUHUB_FORMS = [
  "source": "법제처 국가법령정보센터",
  "basis": "「도로교통법 시행규칙」 [서식 90]",
  "kw": [
-  "국제운전면허증"
+  "국제운전면허증",
+  "국제운전면허",
+  "국제면허",
+  "국제면허증",
+  "해외운전",
+  "국제운전면허증발급"
  ],
  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18676709&lsiSeq=292555",
  "pageLabel": "법령 원문·서식 보기",
@@ -28739,7 +28747,9 @@ window.DOCUHUB_FORMS = [
   "상호인정외국면허",
   "수시",
   "적성검사",
-  "신청서"
+  "신청서",
+  "국제면허",
+  "국제면허증"
  ],
  "page": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylSeq=18676671&lsiSeq=292555",
  "pageLabel": "법령 원문·서식 보기",

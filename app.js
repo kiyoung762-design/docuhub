@@ -319,6 +319,12 @@
       });
     });
     var hint = null, hintWord = '';
+    // 2026-12-28: '국제운전면허'·'국제면허'는 구체적인 이름이라 '운전면허→면허' 동의어로 넓히지 않는다
+    // (넓히면 등록면허세 같은 무관한 서식까지 100여 건이 섞인다)
+    if (nq.indexOf('국제운전면허') !== -1 || nq.indexOf('국제면허') !== -1) {
+      delete syn['면허'];
+      delete syn['운전면허'];
+    }
     for (var i = 0; i < FREE_FORM_HINTS.length; i++) {
       for (var j = 0; j < FREE_FORM_HINTS[i].words.length; j++) {
         var w = norm(FREE_FORM_HINTS[i].words[j]);
@@ -437,26 +443,29 @@
 
   // ---------- 렌더 ----------
   function renderChips() {
+    // 2026-12-28 메인 단순화 — 인기 검색 태그 6개를 앞에 두고, 나머지는 옆으로 스크롤
     var chips = [
-      { label: '임대차 신고', q: '임대차', color: '#0d9488' },
-      { label: '퇴직금', q: '퇴직', color: '#4f46e5' },
-      { label: '지급명령', q: '지급명령', color: '#e11d48' },
-      { label: '표준근로계약서', q: '근로계약서', color: '#4f46e5' },
-      { label: '사업자등록', q: '사업자등록', color: '#059669' },
-      { label: '정관', q: '정관', color: '#243043' },
-      { label: '부가가치세', q: '부가가치세', color: '#047857' },
-      { label: '4대보험', q: '4대보험', color: '#243043' },
-      { label: '대지급금', q: '대지급금', color: '#b45309' },
-      { label: '하도급', q: '하도급', color: '#4f46e5' },
-      { label: '장애인 등록', q: '장애인 등록', color: '#a855f7' },
-      { label: '예방접종증명', q: '예방접종', color: '#ec4899' },
-      { label: '검정고시', q: '검정고시', color: '#0ea5e9' },
-      { label: '상표출원', q: '상표등록출원', color: '#6366f1' },
-      { label: '견적서', q: '견적서', color: '#1e293b' }
+      { label: '임대차 신고', q: '임대차' },
+      { label: '근로계약서', q: '근로계약서' },
+      { label: '내용증명', q: '내용증명' },
+      { label: '퇴직금', q: '퇴직' },
+      { label: '지급명령', q: '지급명령' },
+      { label: '차용증', q: '차용증' },
+      { label: '사업자등록', q: '사업자등록' },
+      { label: '부가가치세', q: '부가가치세' },
+      { label: '4대보험', q: '4대보험' },
+      { label: '정관', q: '정관' },
+      { label: '견적서', q: '견적서' },
+      { label: '대지급금', q: '대지급금' },
+      { label: '하도급', q: '하도급' },
+      { label: '상표출원', q: '상표등록출원' },
+      { label: '장애인 등록', q: '장애인 등록' },
+      { label: '예방접종증명', q: '예방접종' },
+      { label: '검정고시', q: '검정고시' }
     ];
     $('quick-chips').innerHTML = chips.map(function (c) {
-      return '<button type="button" data-q="' + escapeHtml(c.q) + '" class="chip shrink-0 whitespace-nowrap px-3 py-1.5 rounded-full text-[11.5px] sm:text-xs font-semibold">' +
-        '<span style="color:' + c.color + '">#</span> ' + escapeHtml(c.label) + '</button>';
+      return '<button type="button" data-q="' + escapeHtml(c.q) + '" class="chip shrink-0 whitespace-nowrap px-3.5 py-1.5 rounded-full text-[11.5px] sm:text-xs font-semibold">' +
+        escapeHtml(c.label) + '</button>';
     }).join('');
     Array.prototype.forEach.call($('quick-chips').querySelectorAll('.chip'), function (b) {
       b.addEventListener('click', function () { setQuery(b.getAttribute('data-q')); });
@@ -472,12 +481,12 @@
       var t = theme(c);
       var active = state.cat === c;
       var style = active
-        ? 'background:#1e293b;color:#ffffff;border-color:#1e293b'
-        : 'background:#ffffff;color:#334155;border-color:#d1d5db';
+        ? 'background:linear-gradient(180deg,#24324d 0%,#0f172a 100%);color:#f7edcf;border-color:#d4af37'
+        : 'background:#ffffff;color:#475569;border-color:#e8e2d5';
       return '<button type="button" role="tab" aria-selected="' + active + '" data-cat="' + escapeHtml(c) + '" ' +
-        'class="shrink-0 px-3 sm:px-3.5 py-2 rounded-full text-[11.5px] sm:text-[12.5px] font-semibold border transition active:scale-95" ' +
+        'class="shrink-0 px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-full text-[11.5px] sm:text-[12.5px] font-semibold border transition active:scale-95" ' +
         'style="' + style + '">' + escapeHtml(c) +
-        ' <span style="opacity:.72;font-weight:700">' + n + '</span></button>';
+        ' <span style="opacity:.7;font-weight:700;font-size:.9em">' + n.toLocaleString('ko-KR') + '</span></button>';
     }).join('');
     Array.prototype.forEach.call($('category-tabs').querySelectorAll('.tab, [data-cat]'), function (b) {
       b.addEventListener('click', function () {
@@ -1089,7 +1098,7 @@
     var q = state.q.trim();
 
     $('result-grid').innerHTML = list.slice(0, 400).map(card).join('');
-    $('visible-count').textContent = list.length;
+    $('visible-count').textContent = list.length.toLocaleString('ko-KR');
     $('result-title').textContent = q
       ? (list.length ? '‘' + q + '’ 검색 결과' : '‘' + q + '’ 공식 서식 없음')
       : (state.cat === '전체' ? '전체 서식' : state.cat + ' 서식');
@@ -1504,7 +1513,7 @@
     render();
     renderDeptMode();
     if (!q) { input.focus(); return; }
-    showSearchToast(q, Number($('visible-count').textContent) || 0);
+    showSearchToast(q, Number(String($('visible-count').textContent).replace(/[^0-9]/g, '')) || 0);
     input.blur();
     setTimeout(function () {
       var sec = $('result-section');
@@ -1551,6 +1560,7 @@
     var civil = FORMS.filter(function (f) { return f.type === 'civil' || f.type === 'pptx'; }).length;
     $('stat-count').textContent = official;
     if ($('stat-total')) $('stat-total').textContent = FORMS.length.toLocaleString('ko-KR');
+    if ($('hero-total')) $('hero-total').textContent = FORMS.length.toLocaleString('ko-KR');
     if (free) {
       $('stat-free').textContent = free;
       $('stat-free-wrap').classList.remove('hidden');
@@ -1582,6 +1592,13 @@
     }
     render();
     if (shared.id) setTimeout(function () { revealSharedForm(shared.id); }, 60);
+
+    // ?guide=가이드id 바로가기 (예: ?guide=intl-license) — 혼자하기 가이드를 바로 연다
+    var guideParam = '';
+    try { guideParam = String(new URLSearchParams(location.search).get('guide') || '').trim(); } catch (e) {}
+    if (guideParam && window.SEOGUIDE) {
+      try { window.SEOGUIDE.open(guideParam, ''); } catch (e) {}
+    }
 
     // 부서별 패널 (칩을 눌렀을 때) + ?dept=경리부 링크
     bindDeptPanel();

@@ -219,9 +219,8 @@
     Array.prototype.forEach.call(box.querySelectorAll('[data-view]'), function (b) {
       var on = b.getAttribute('data-view') === view;
       b.setAttribute('aria-selected', on ? 'true' : 'false');
-      b.style.cssText = on
-        ? 'background:#1e293b;color:#ffffff;border-color:#1e293b'
-        : 'background:#fff;color:#334155;border-color:#d1d5db';
+      // 2026-12-28: 색은 CSS(.seg-btn[aria-selected])가 맡는다 — 인라인 스타일은 지운다
+      b.style.cssText = '';
     });
   }
 
@@ -229,7 +228,8 @@
     var el = $('category-tabs');
     if (el) el.classList.toggle('hidden', !on);
     var sec = $('cat-strip');
-    if (sec) sec.classList.toggle('pb-2', on);
+    // 2026-12-28: 분류 탭 줄 높이를 그대로 유지한다 (예전 pb-2 토글 제거)
+    if (sec) sec.classList.remove('pb-2');
   }
 
   function setView(next, key) {
