@@ -149,6 +149,20 @@
     .req-ok { background: #f0fdfa; color: #0f766e; border: 1px solid #99f6e4; }
     .req-warn { background: #fff1f2; color: #be123c; border: 1px solid #fecdd3; }
 
+    /* ── 검색 완료 토스트 (딥 네이비 + 로열 골드) — 엔터·찾기 버튼으로 검색했을 때만 잠깐 ── */
+    #search-toast {
+      position: fixed; left: 50%; bottom: calc(104px + env(safe-area-inset-bottom, 0px)); z-index: 70;
+      width: max-content; max-width: calc(100vw - 28px); padding: 11px 18px; border-radius: 16px;
+      background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+      border: 1px solid rgba(212, 175, 55, .62); color: #f7edcf;
+      font-size: 13px; font-weight: 700; letter-spacing: -.01em; line-height: 1.45; text-align: center;
+      word-break: keep-all; overflow-wrap: anywhere;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, .45);
+      opacity: 0; visibility: hidden; pointer-events: none; transform: translate(-50%, 10px);
+      transition: opacity .28s ease, transform .28s ease, visibility .28s;
+    }
+    #search-toast.on { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+
     /* ================= 2026-12-17 리디자인: 딥 네이비 + 로열 골드 ================= */
     body.page-bg {
       background-color: #f4f2ec !important;
@@ -864,6 +878,9 @@
 
   <!-- 공유 결과 알림 (짧게 떠 있다 사라짐) -->
   <div id="share-toast" class="hidden fixed left-1/2 -translate-x-1/2 bottom-24 z-[60] max-w-[86vw] px-4 py-2.5 rounded text-[#0f172a] text-[12px] font-semibold shadow-lg border border-[#d1d5db] text-center" style="background:#ffffff"></div>
+
+  <!-- 검색 완료 알림 (엔터·찾기 버튼으로 검색했을 때만 잠깐 떴다 사라짐) -->
+  <div id="search-toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
   <!-- ===================== 혼자하기 가이드 시트 ===================== -->
   <div id="guide-modal" class="hidden fixed inset-0 z-50 bg-[#0f172a]/55 modal-backdrop flex items-end sm:items-center justify-center p-0 sm:p-4" onclick="if(event.target===this)window.SEOGUIDE.close()">

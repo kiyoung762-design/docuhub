@@ -792,6 +792,21 @@
     console.log('[서식왕] ' + msg);
   }
 
+  /* 검색 완료 토스트 — 엔터·찾기 버튼으로 명시적으로 검색했을 때만 잠깐 띄운다 */
+  var searchToastTimer = null;
+  function showSearchToast(q, n) {
+    var t = $('search-toast');
+    if (!t) return;
+    t.textContent = n > 0
+      ? '✅ 「' + q + '」 검색되었습니다 (' + n.toLocaleString('ko-KR') + '건)'
+      : '「' + q + '」 검색 결과가 없습니다';
+    t.classList.remove('on');
+    void t.offsetWidth;
+    t.classList.add('on');
+    clearTimeout(searchToastTimer);
+    searchToastTimer = setTimeout(function () { t.classList.remove('on'); }, 2500);
+  }
+
   function copyFallbackShare(payload) {
     if (copyText(payload.text)) { shareToast('공유 문구를 복사했어요. 카카오톡에 붙여넣어 보내세요.'); return true; }
     shareToast('공유 링크: ' + payload.url);
@@ -1479,8 +1494,26 @@
   };
 
   window.runSearchNow = function () {
-    state.q = $('search-input').value;
+    var input = $('search-input');
+    var v = input.value;
+    var q = v.trim();
+    clearTimeout(timer);
+    if (q && state.dept) { state.dept = ''; renderTabs(); renderDeptMode(); }
+    if (q && state.cat !== '전체') { state.cat = '전체'; renderTabs(); }
+    state.q = v;
     render();
+    renderDeptMode();
+    if (!q) { input.focus(); return; }
+    showSearchToast(q, Number($('visible-count').textContent) || 0);
+    input.blur();
+    setTimeout(function () {
+      var sec = $('result-section');
+      if (!sec) return;
+      var hd = document.querySelector('header');
+      var cs = $('cat-strip');
+      var off = (hd ? hd.offsetHeight : 56) + (cs ? cs.offsetHeight : 0) + 8;
+      window.scrollTo({ top: Math.max(0, sec.getBoundingClientRect().top + window.scrollY - off), behavior: 'smooth' });
+    }, 80);
   };
 
   window.openInfo = function () { $('info-modal').classList.remove('hidden'); document.body.style.overflow = 'hidden'; };
@@ -1560,7 +1593,7 @@
 
     $('search-input').addEventListener('input', onInput);
     $('search-input').addEventListener('keydown', function (e) {
-      if (e.key === 'Enter') { e.preventDefault(); window.runSearchNow(); this.blur(); }
+      if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); window.runSearchNow(); this.blur(); }
       if (e.key === 'Escape') window.clearSearch();
     });
     document.addEventListener('keydown', function (e) {
