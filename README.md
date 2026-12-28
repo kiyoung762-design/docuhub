@@ -144,6 +144,16 @@ screens/                검증 캡처 (01~04 기존 화면, 05~10 서식왕·자
 
 ## 구독·결제 뼈대 (sw-sub.js, 2026-12-18 — 테스트 결제창 + 승인 서버 연결)
 
+### ★ 홍보·테스트 기간 «전체 무료 오픈» (2026-12-28, sw v113)
+
+- **스위치**: `sw-sub.js` → `CONFIG.PROMO_FREE_OPEN = true` (한 줄). 켜져 있으면
+  헤더 「💎 PRO」 알약과 메뉴 「구독 안내」(`data-swpay-entry`)를 CSS·DOM 양쪽에서 숨기고,
+  `SWPAY.openPlans()`·`beginPayment()` 는 아무것도 띄우지 않으며, `?swpay=` 복귀 처리와 잠금 게이트(`data-sw-dl`)도 꺼진다.
+  구독 상태를 읽는 Firestore 호출도 하지 않는다. 모든 서식(18,556종)·작성 예시·혼자하기 가이드·다운로드가 100% 무료.
+- **복귀 방법**: 출시 때 `PROMO_FREE_OPEN: false` 한 줄만 바꾸면 원래 유료/구독 모드(PRO 버튼·요금제 시트·토스페이먼츠 결제창)로 바로 돌아온다.
+  결제 코드(PRO·토스페이먼츠 `requestPayment`·승인 서버 `CONFIRM_URL`·`PAYWALL_ENABLED` 게이트·3일 체험 `startTrial`)는 하나도 지우지 않고 그대로 보존했다.
+  유료 잠금까지 켜려면 `PROMO_FREE_OPEN: false` 와 함께 `PAYWALL_ENABLED: true` (아래 5번).
+
 PG(토스페이먼츠) 심사 전이라 **정식 결제는 아직 열지 않았고**, 지금은 다온소프트 테스트 상점의 테스트 키(`test_ck_...`)로
 **테스트 결제창만** 열립니다(실제 청구·카드 등록 없음). 모든 서식은 지금처럼 무료이고, `PAYWALL_ENABLED=false` 라 다운로드를 막는 장치도 꺼져 있습니다.
 

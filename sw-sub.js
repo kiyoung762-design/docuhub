@@ -20,6 +20,12 @@
  *     시크릿 키는 그 서버의 스크립트 속성 TOSS_SECRET_KEY 에만 있다(이 파일에 없다).
  *   · 출시 전에는 다운로드를 막지 않는다 — PAYWALL_ENABLED = false.
  *     (12-15에 만든 3일 체험·다운로드 게이트 코드는 그대로 남겨 두고 스위치만 내렸다.)
+ *   · 2026-12-28: 홍보·테스트 기간 «전체 무료 오픈» — CONFIG.PROMO_FREE_OPEN = true.
+ *     PRO 버튼(헤더)·메뉴 「구독 안내」·요금제/토스 결제 시트·잠금 게이트를 모두 숨기고
+ *     모든 서식(18,556종)·작성 예시·혼자하기 가이드·다운로드를 100% 무료로 연다.
+ *     결제 코드는 하나도 지우지 않았으므로, 출시 때 이 한 줄만 false 로 바꾸면
+ *     (그리고 PAYWALL_ENABLED 를 원하는 값으로) 원래 유료/구독 모드로 바로 돌아온다.
+ *     숨길 진입점 버튼에는 HTML 에 data-swpay-entry 속성을 달아 둔다.
  *
  * ▣ 다른 앱 파일에서 부탁하는 일
  *   1) 내려받는 버튼(앵커)에 data-sw-dl 속성 — 게이트 감시는 이 파일이 한다(지금은 꺼짐).
@@ -49,6 +55,12 @@
     PRODUCT_NAME: "서식왕 PRO",
     TRIAL_HOURS: 72,              // 가입 후 3일 무료 체험(출시 후 흐름)
     BILLING_CYCLE_DAYS: 30,
+
+    // ★ 홍보·테스트 기간 «전체 무료 오픈» 스위치 (2026-12-28)
+    //   true  → 구독 안내·PRO 버튼·토스 테스트 결제 버튼·잠금 모달을 모두 숨기고 전체 기능 무료 개방.
+    //   false → 출시 때 원래 유료/구독 모드로 복귀(PRO 버튼·요금제 시트·토스페이먼츠 결제창이 그대로 다시 보인다).
+    //   이 값 하나만 바꾸면 된다 — 아래 결제·게이트 코드는 전부 보존돼 있다.
+    PROMO_FREE_OPEN: true,
 
     // 다운로드 게이트. PG 심사·사업자등록 전에는 절대 켜지 않는다.
     PAYWALL_ENABLED: false,
@@ -112,9 +124,12 @@
     if (isNaN(d.getTime())) return "";
     return d.getFullYear() + "년 " + (d.getMonth() + 1) + "월 " + d.getDate() + "일";
   }
-  /* 게이트가 닫혀 있으면(출시 전) 누구나 통과 */
+  /* 홍보·테스트 기간 전체 무료 오픈 — 이 기간에는 유료 UI·잠금을 모두 내린다 */
+  function promoFree() { return CONFIG.PROMO_FREE_OPEN === true; }
+
+  /* 게이트가 닫혀 있으면(출시 전·홍보 기간) 누구나 통과 */
   function allowed() {
-    if (!CONFIG.PAYWALL_ENABLED) return true;
+    if (promoFree() || !CONFIG.PAYWALL_ENABLED) return true;
     var s = status();
     return s === "active" || s === "trialing";
   }
@@ -325,6 +340,7 @@
   }
 
   function openPlans(opts) {
+    if (promoFree()) return;      // 홍보·테스트 기간: 구독·결제 시트를 띄우지 않는다
     opts = opts || {};
     if (opts.cycle && PLANS[opts.cycle]) selectedPlan = opts.cycle;
     closeSheet();
@@ -428,6 +444,7 @@
   }
 
   function beginPayment(planId, methodId) {
+    if (promoFree()) return;      // 홍보·테스트 기간: 토스 결제를 시작하지 않는다
     var plan = PLANS[planId] || PLANS.monthly;
     var method = METHODS.filter(function (x) { return x.id === methodId; })[0] || METHODS[0];
 
@@ -508,6 +525,11 @@
     var q = new URLSearchParams(location.search);
     var r = q.get("swpay");
     if (!r) return;
+    if (promoFree()) {
+      // 홍보·테스트 기간: 결제 결과 주소가 남아 있어도 시트를 띄우지 않고 주소만 정리한다
+      try { history.replaceState(null, "", location.origin + location.pathname + location.hash); } catch (e) {}
+      return;
+    }
     var plan = PLANS[q.get("plan")] || PLANS.monthly;
     var base = location.origin + location.pathname;
     history.replaceState(null, "", base + location.hash);
@@ -581,7 +603,7 @@
 
   /* ── 출시 후 켜는 다운로드 게이트 (지금은 꺼져 있음) ─────────────────── */
   document.addEventListener("click", function (e) {
-    if (!CONFIG.PAYWALL_ENABLED) return;                 // 출시 전: 아무것도 막지 않는다
+    if (promoFree() || !CONFIG.PAYWALL_ENABLED) return;  // 홍보 기간·출시 전: 아무것도 막지 않는다
     var el = e.target && e.target.closest ? e.target.closest("[data-sw-dl]") : null;
     if (!el || allowed()) return;
     e.preventDefault();
@@ -678,15 +700,31 @@
       ".swp-cta{display:block;width:100%;margin-top:12px;padding:13px 12px;border:0;border-radius:8px;background:#1d4ed8;color:#fff;font-family:inherit;font-size:13px;font-weight:800;letter-spacing:-.2px;cursor:pointer}",
       ".swp-cta:hover{background:#1e3a8a}",
       ".swp-cta:active{transform:scale(.99)}",
-      ".swp-fine{margin:8px 0 0;font-size:10px;font-weight:600;color:#94a3b8;line-height:1.5;text-align:center}"
+      ".swp-fine{margin:8px 0 0;font-size:10px;font-weight:600;color:#94a3b8;line-height:1.5;text-align:center}",
+      "/* 홍보·테스트 기간 전체 무료 오픈 — 구독·PRO 진입점 숨김 */",
+      (promoFree() ? "[data-swpay-entry]{display:none!important}" : "")
     ].join("\n");
     document.head.appendChild(st);
+  }
+
+  /* 홍보·테스트 기간에는 구독·PRO 진입점 버튼을 DOM 에서도 숨긴다(CSS 규칙이 못 닿는 경우 대비) */
+  function hidePromoEntries() {
+    if (!promoFree()) return;
+    try {
+      Array.prototype.forEach.call(document.querySelectorAll("[data-swpay-entry]"), function (el) {
+        el.hidden = true;
+        el.style.display = "none";
+        el.setAttribute("aria-hidden", "true");
+      });
+    } catch (e) {}
   }
 
   /* ── 시작 ───────────────────────────────────────────────────────────── */
   function init() {
     injectCSS();
+    hidePromoEntries();
     handleRedirect();
+    if (promoFree()) return;      // 홍보 기간: 구독 상태를 읽지도, 잠금 시트를 띄우지도 않는다
     if (window.PKL && window.PKL.onUser) {
       window.PKL.onUser(function (u) {
         if (!u) { doc = null; return; }
@@ -703,7 +741,8 @@
   }
 
   window.SWPAY = {
-    openPlans: openPlans,            // 진입점 — 요금제·결제수단 화면
+    promoFree: promoFree,            // 홍보·테스트 기간 전체 무료 오픈 여부
+    openPlans: openPlans,            // 진입점 — 요금제·결제수단 화면(홍보 기간에는 아무것도 띄우지 않음)
     openAccount: openPlans,          // 옛 이름(메뉴) 호환
     beginPayment: beginPayment,      // 결제 진입(키 없으면 안내)
     status: status,                  // 'trialing' | 'active' | 'none'
@@ -717,6 +756,8 @@
     setToast: function (fn) { toastFn = fn; }
   };
 
+  // 스타일은 바로 넣는다 — 홍보 기간 숨김 규칙이 첫 화면에 그려지기 전에 적용되도록
+  if (document.head) injectCSS();
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();
