@@ -9,6 +9,7 @@
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="icons/icon-32.png" sizes="32x32" />
   <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <script>/* 오프닝(경리 사무원 영상)을 이미 본 세션이면 깜빡임 없이 건너뛴다 */try{var _seen=sessionStorage.getItem('seosikwang_opening_v1')==='1';var _force=/(^|[?&])opening=1/.test(location.search);if(_seen&&!_force)document.documentElement.className+=' splash-skip';}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&family=Inter:wght@600;700;800;900&display=swap" rel="stylesheet" />
@@ -254,6 +255,72 @@
     .menu-item:hover { background: var(--gold-soft); }
     .gold-rule { background: linear-gradient(90deg, transparent, var(--gold), transparent) !important; height: 1px; }
     .search-input::placeholder { color: #9aa2b1 !important; }
+    /* ── 오프닝(스플래시): 컴퓨터 앞에서 일하는 경리 사무원 실사 영상(약 10초) ── */
+    #splash {
+      position: fixed; inset: 0; z-index: 9999; overflow: hidden;
+      background: #0a1322 url("opening/gyeongri-poster.jpg") 50% 25% / cover no-repeat;
+      color: #eef3fb; text-align: center; opacity: 1;
+      transition: opacity .55s ease;
+      -webkit-user-select: none; user-select: none; cursor: pointer; touch-action: manipulation;
+    }
+    #splash.is-leaving { opacity: 0; pointer-events: none; }
+    #splash.out { opacity: 0; pointer-events: none; transition: opacity .2s ease; }
+    html.splash-lock, html.splash-lock body { overflow: hidden; }
+    html.splash-skip #splash { display: none; }
+    #splash .splash-video {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; object-position: 50% 25%;
+      opacity: 0; transition: opacity .5s ease; pointer-events: none;
+    }
+    #splash.is-playing .splash-video { opacity: 1; }
+    #splash.is-reduced .splash-video { display: none; }
+    #splash .splash-title {
+      position: absolute; left: 0; right: 0; bottom: 0; z-index: 2;
+      padding: 120px 22px calc(34px + env(safe-area-inset-bottom, 0px));
+      background: linear-gradient(180deg, rgba(10,19,34,0) 0%, rgba(10,19,34,.5) 36%, rgba(10,19,34,.88) 76%, #0a1322 100%);
+      opacity: 0; transform: translateY(14px);
+      transition: opacity 1s ease, transform 1s cubic-bezier(.22,.9,.28,1);
+      pointer-events: none;
+    }
+    #splash.show-title .splash-title { opacity: 1; transform: none; }
+    #splash .splash-emblem {
+      width: 56px; height: 56px; margin: 0 auto 10px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      background: radial-gradient(circle at 50% 35%, rgba(212,175,55,.22), rgba(10,19,34,.6));
+      border: 1px solid rgba(212,175,55,.65);
+      box-shadow: 0 0 0 4px rgba(212,175,55,.08), 0 8px 24px rgba(0,0,0,.35);
+    }
+    #splash .splash-emblem img { width: 38px; height: 38px; object-fit: contain; display: block; }
+    #splash .splash-name {
+      margin: 0; font-size: clamp(38px, 11vw, 52px); font-weight: 900; line-height: 1.05;
+      letter-spacing: -.03em; color: #ffffff; text-shadow: 0 2px 22px rgba(0,0,0,.55);
+    }
+    #splash .splash-name b { color: #d4af37; font-weight: 900; }
+    #splash .splash-rule {
+      width: 64px; height: 1px; margin: 14px auto 12px;
+      background: linear-gradient(90deg, transparent, #d4af37, transparent);
+    }
+    #splash .splash-count {
+      margin: 0; font-size: clamp(14px, 3.9vw, 17px); font-weight: 700; color: #f7edcf; letter-spacing: -.01em;
+    }
+    #splash .splash-count strong { color: #f3d27a; font-weight: 900; }
+    #splash .splash-tag {
+      margin: 6px 0 0; font-size: clamp(13px, 3.6vw, 15px); font-weight: 500; color: #c9d2e3; letter-spacing: .01em;
+    }
+    #splash .splash-skip {
+      position: absolute; top: calc(14px + env(safe-area-inset-top, 0px)); right: 14px; z-index: 3;
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 8px 14px; border-radius: 999px;
+      border: 1px solid rgba(212,175,55,.55); background: rgba(10,19,34,.55);
+      -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+      color: #f7edcf; font-family: inherit; font-size: 12.5px; font-weight: 700; letter-spacing: -.01em;
+      line-height: 1.2; cursor: pointer; transition: background .15s ease, transform .1s ease;
+    }
+    #splash .splash-skip:hover { background: rgba(30,41,59,.85); }
+    #splash .splash-skip:active { transform: scale(.95); }
+    @media (prefers-reduced-motion: reduce) {
+      #splash, #splash .splash-video, #splash .splash-title, #splash .splash-skip { transition: none !important; }
+    }
     @media print {
       header, .no-print { display: none !important; }
       body { background: #fff; }
@@ -261,6 +328,113 @@
   </style>
 </head>
 <body class="min-h-screen flex flex-col page-bg">
+
+  <!-- ═══ 오프닝: 컴퓨터 앞에서 일하는 경리 사무원 실사 영상(약 10초) ═══ -->
+  <div id="splash" class="splash" role="status" aria-label="서식왕 — 18,556종 공식 서식 · 혼자서 쉽게">
+    <video id="splashVideo" class="splash-video" muted playsinline preload="metadata" poster="opening/gyeongri-poster.jpg" aria-hidden="true" tabindex="-1">
+      <source src="opening/gyeongri.mp4" type="video/mp4" />
+    </video>
+    <div class="splash-title" aria-hidden="true">
+      <div class="splash-emblem"><img src="icons/seosikwang-face.png" alt="" /></div>
+      <p class="splash-name">서식<b>왕</b></p>
+      <div class="splash-rule"></div>
+      <p class="splash-count"><strong>18,556종</strong> 공식 서식</p>
+      <p class="splash-tag">혼자서 쉽게</p>
+    </div>
+    <button type="button" class="splash-skip" id="splashSkip" aria-label="오프닝 건너뛰기">건너뛰기 <span aria-hidden="true">›</span></button>
+  </div>
+  <script>
+  /* 오프닝: 경리 사무원 실사 영상(약 10초) — 세션 1회, 누르거나 「건너뛰기」로 0.2초 만에 닫힌다 (app.js와 무관하게 동작) */
+  (function () {
+    var el = document.getElementById('splash'); if (!el) return;
+    var root = document.documentElement;
+    if (root.classList.contains('splash-skip')) { el.remove(); return; }
+    try { sessionStorage.setItem('seosikwang_opening_v1', '1'); } catch (e) {}
+    root.classList.add('splash-lock');
+
+    var reduced = false; try { reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+    var v = document.getElementById('splashVideo');
+    var timers = [], done = false, closed = false, fellBack = false;
+
+    function fireClosed(tap) {
+      if (closed) return; closed = true;
+      try { window.dispatchEvent(new CustomEvent('seosikwang:splash-closed', { detail: { tap: !!tap } })); } catch (e) {}
+    }
+    function clearTimers() { timers.forEach(clearTimeout); timers = []; }
+    function remove() {
+      if (done) return; done = true;
+      clearTimers();
+      window.removeEventListener('keydown', onKey);
+      try { if (v) v.pause(); } catch (e) {}
+      if (el.parentNode) el.remove();
+      root.classList.remove('splash-lock');
+    }
+    function close(byTap) {
+      if (done) return;
+      clearTimers();
+      fireClosed(byTap);
+      el.classList.add('out');
+      timers = [setTimeout(remove, 200)];
+    }
+    function onKey(e) { if (e.key === 'Escape' || e.key === ' ' || e.key === 'Enter') close(true); }
+    function showTitle() { el.classList.add('show-title'); }
+    function leaveWhenEnded() {
+      if (done) return;
+      clearTimers();
+      el.classList.add('is-leaving');
+      fireClosed(false);
+      timers = [setTimeout(remove, 600)];
+    }
+    /* 영상이 뜨지 못하면(오류·자동재생 차단) 포스터와 타이틀로 안전하게 마무리한다 */
+    function fallback() {
+      if (fellBack || done) return; fellBack = true;
+      clearTimers();
+      el.classList.add('is-fallback');
+      try { if (v) v.pause(); } catch (e) {}
+      timers.push(setTimeout(showTitle, 500));
+      timers.push(setTimeout(function () { leaveWhenEnded(); }, 3600));
+    }
+
+    el.addEventListener('click', function (e) {
+      if (e.target && e.target.closest && e.target.closest('#splashSkip')) return;
+      close(true);
+    });
+    var skip = document.getElementById('splashSkip');
+    if (skip) skip.addEventListener('click', function (e) { e.stopPropagation(); close(true); });
+    window.addEventListener('keydown', onKey);
+
+    if (reduced) {
+      /* 움직임 최소화 설정: 영상은 재생하지 않고 포스터+타이틀만 잠깐 보여준다 */
+      if (v) { try { v.pause(); v.removeAttribute('autoplay'); } catch (e) {} }
+      el.classList.add('is-reduced', 'is-fallback');
+      showTitle();
+      timers = [setTimeout(function () { leaveWhenEnded(); }, 2200)];
+      return;
+    }
+
+    if (!v) { fallback(); return; }
+    v.addEventListener('playing', function () {
+      clearTimers();
+      el.classList.add('is-playing');
+      /* 후반부(약 4.6초)에 타이틀을 은은하게 띄운다 */
+      timers.push(setTimeout(showTitle, 4600));
+      /* 영상 길이(10초) 뒤에는 ended가 안 와도 안전하게 닫는다 */
+      timers.push(setTimeout(function () { leaveWhenEnded(); }, 11200));
+    });
+    v.addEventListener('ended', function () { leaveWhenEnded(); });
+    v.addEventListener('error', fallback);
+
+    try {
+      v.preload = 'auto';
+      v.muted = true;
+      v.currentTime = 0;
+      var p = v.play();
+      if (p && p.catch) p.catch(function () { fallback(); });
+    } catch (e) { fallback(); }
+    /* 1.8초 안에 재생이 시작되지 않으면 포스터 폴백 */
+    timers.push(setTimeout(function () { if (!el.classList.contains('is-playing')) fallback(); }, 1800));
+  })();
+  </script>
 
   <!-- ===================== 인앱(카톡) 안내 바 ===================== -->
   <!-- 카톡으로 링크를 받은 사람이 처음 보는 것: 아이폰은 사파리, 안드로이드는 크롬으로 넘기는 버튼 -->
