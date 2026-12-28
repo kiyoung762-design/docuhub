@@ -332,8 +332,21 @@
     }
     #splash .splash-skip:hover { background: rgba(30,41,59,.85); }
     #splash .splash-skip:active { transform: scale(.95); }
+    #splash .splash-sound {
+      position: absolute; top: calc(14px + env(safe-area-inset-top, 0px)); left: 14px; z-index: 3;
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 8px 12px; border-radius: 999px;
+      border: 1px solid rgba(212,175,55,.55); background: rgba(10,19,34,.55);
+      -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+      color: #f7edcf; font-family: inherit; font-size: 12.5px; font-weight: 700; letter-spacing: -.01em;
+      line-height: 1.2; cursor: pointer; transition: background .15s ease, transform .1s ease;
+    }
+    #splash .splash-sound:hover { background: rgba(30,41,59,.85); }
+    #splash .splash-sound:active { transform: scale(.95); }
+    #splash .splash-sound .ico { font-size: 13px; line-height: 1; }
+    #splash.is-reduced .splash-sound { display: none; }
     @media (prefers-reduced-motion: reduce) {
-      #splash, #splash .splash-video, #splash .splash-title, #splash .splash-skip { transition: none !important; }
+      #splash, #splash .splash-video, #splash .splash-title, #splash .splash-skip, #splash .splash-sound { transition: none !important; }
     }
     /* ================= 2026-12-28 메인 단순화·시원한 개편 ================= */
     body.page-bg {
@@ -605,7 +618,7 @@
 </head>
 <body class="min-h-screen flex flex-col page-bg">
 
-  <!-- ═══ 오프닝: 컴퓨터 앞에서 일하는 경리 사무원 실사 영상(약 10초) ═══ -->
+  <!-- ═══ 오프닝: 컴퓨터 앞에서 일하는 경리 사무원 실사 영상(약 10초) + 잔잔한 피아노 음악 ═══ -->
   <div id="splash" class="splash" role="status" aria-label="서식왕 — 18,819종 공식 서식 · 혼자서 쉽게">
     <video id="splashVideo" class="splash-video" muted playsinline preload="metadata" poster="opening/gyeongri-poster.jpg" aria-hidden="true" tabindex="-1">
       <source src="opening/gyeongri.mp4" type="video/mp4" />
@@ -617,10 +630,14 @@
       <p class="splash-count"><strong>18,819종</strong> 공식 서식</p>
       <p class="splash-tag">혼자서 쉽게</p>
     </div>
+    <button type="button" class="splash-sound" id="splashSound" aria-label="오프닝 음악 끄기" aria-pressed="true"><span class="ico" id="splashSoundIcon" aria-hidden="true">🔊</span> <span id="splashSoundLabel">소리</span></button>
     <button type="button" class="splash-skip" id="splashSkip" aria-label="오프닝 건너뛰기">건너뛰기 <span aria-hidden="true">›</span></button>
   </div>
   <script>
-  /* 오프닝: 경리 사무원 실사 영상(약 10초) — 세션 1회, 누르거나 「건너뛰기」로 0.2초 만에 닫힌다 (app.js와 무관하게 동작) */
+  /* 오프닝: 경리 사무원 실사 영상(약 10초) + 잔잔한 피아노 음악(opening-bgm.mp3) — 세션 1회, 누르거나 「건너뛰기」로 0.2초 만에 닫힌다 (app.js와 무관하게 동작)
+     · <video>는 muted 유지(모바일 자동재생 안전) · 소리는 별도 Audio를 영상 currentTime에 맞춰 재생·드리프트 보정(0.5초 간격, 0.3초 초과 시 재정렬)
+     · 건너뛰기·탭·종료·오류 폴백 → 0.3초 페이드아웃 후 정지 · 자동재생 차단(NotAllowedError)은 조용히 무시(영상은 무음으로 정상 재생)
+     · 음소거 설정(localStorage seosikwang_sound_v1, 기본 켜짐) 존중 — 좌상단 🔊 버튼으로 켜고 끄기 · prefers-reduced-motion이면 영상·소리 모두 생략 */
   (function () {
     var el = document.getElementById('splash'); if (!el) return;
     var root = document.documentElement;
@@ -628,9 +645,135 @@
     try { sessionStorage.setItem('seosikwang_opening_v1', '1'); } catch (e) {}
     root.classList.add('splash-lock');
 
+    var SOUND_KEY = 'seosikwang_sound_v1';
+    var BGM_SRC = 'opening/opening-bgm.mp3';
+    function soundPrefOn() { try { return localStorage.getItem(SOUND_KEY) !== '0'; } catch (e) { return true; } }
+    function setSoundPref(on) { try { localStorage.setItem(SOUND_KEY, on ? '1' : '0'); } catch (e) {} }
+
     var reduced = false; try { reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
     var v = document.getElementById('splashVideo');
+    var soundBtn = document.getElementById('splashSound');
+    var soundIcon = document.getElementById('splashSoundIcon');
+    var soundLabel = document.getElementById('splashSoundLabel');
     var timers = [], done = false, closed = false, fellBack = false;
+
+    /* ── 오프닝 BGM (opening-bgm.mp3 · 10.03초 · 영상 시계와 동기) ── */
+    var bg = { audio: null, state: 'idle', plays: 0, lastError: '', fadeTimer: 0, syncTimer: 0 };
+    var bgPre = null;
+    function preloadBgm() {
+      /* 영상이 뜨기 전에 미리 불러 두어 첫 소절부터 영상과 맞춘다 */
+      if (bgPre || bg.audio || typeof Audio === 'undefined') return;
+      try { bgPre = new Audio(BGM_SRC); bgPre.preload = 'auto'; } catch (e) { bgPre = null; }
+    }
+    function bgClearTimers() {
+      if (bg.fadeTimer) { clearInterval(bg.fadeTimer); bg.fadeTimer = 0; }
+      if (bg.syncTimer) { clearInterval(bg.syncTimer); bg.syncTimer = 0; }
+    }
+    function bgStop(fadeMs) {
+      bgClearTimers();
+      var a = bg.audio;
+      if (!a) { bg.state = 'idle'; updateSoundBtn(); return; }
+      var playing = false;
+      try { playing = !a.paused && !a.ended; } catch (e) {}
+      if (!playing || !(fadeMs > 0)) {
+        try { a.pause(); } catch (e) {}
+        try { a.currentTime = 0; } catch (e) {}
+        try { a.volume = 1; } catch (e) {}
+        bg.state = 'idle';
+        updateSoundBtn();
+        return;
+      }
+      var v0 = a.volume, steps = Math.max(1, Math.round(fadeMs / 25)), i = 0;
+      bg.state = 'fading';
+      bg.fadeTimer = setInterval(function () {
+        i++;
+        try { a.volume = Math.max(0, v0 * (1 - i / steps)); } catch (e) {}
+        if (i >= steps) {
+          clearInterval(bg.fadeTimer); bg.fadeTimer = 0;
+          try { a.pause(); } catch (e) {}
+          try { a.currentTime = 0; } catch (e) {}
+          try { a.volume = 1; } catch (e) {}
+          bg.state = 'idle';
+          updateSoundBtn();
+        }
+      }, 25);
+    }
+    function bgPlay(offset) {
+      if (typeof Audio === 'undefined' || done) { bg.state = 'unsupported'; updateSoundBtn(); return; }
+      if (!soundPrefOn()) { bg.state = 'muted'; updateSoundBtn(); return; }
+      bgStop(0);
+      var a;
+      try { a = bgPre || new Audio(BGM_SRC); bgPre = null; } catch (e) { bg.state = 'error'; bg.lastError = String(e && e.message || e); updateSoundBtn(); return; }
+      a.preload = 'auto';
+      try { a.setAttribute('playsinline', ''); } catch (e) {}
+      try { a.muted = false; } catch (e) {}
+      a.volume = 1;
+      bg.audio = a; bg.lastError = '';
+      var off = Math.max(0, Number(offset) || 0);
+      if (off > 0.05) { try { a.currentTime = off; } catch (e) {} }
+      a.addEventListener('ended', function () { if (bg.audio === a) { bg.state = 'ended'; updateSoundBtn(); } });
+      bg.state = 'starting'; updateSoundBtn();
+      var pr;
+      try { pr = a.play(); } catch (e) { bg.state = 'blocked'; bg.lastError = String(e && e.message || e); updateSoundBtn(); return; }
+      if (pr && pr.then) {
+        pr.then(function () {
+          if (bg.audio !== a) return;
+          bg.state = 'playing'; bg.plays++; updateSoundBtn();
+        }).catch(function (err) {
+          if (bg.audio !== a) return;
+          bg.state = 'blocked';
+          bg.lastError = String((err && (err.name || err.message)) || err);
+          updateSoundBtn();
+        });
+      } else { bg.state = 'playing'; bg.plays++; updateSoundBtn(); }
+    }
+    function bgState() {
+      var a = bg.audio, playing = false;
+      try { playing = !!(a && !a.paused && !a.ended); } catch (e) {}
+      return {
+        src: a ? (a.src || '') : '', state: bg.state, plays: bg.plays, lastError: bg.lastError,
+        playing: playing, currentTime: a ? a.currentTime : 0,
+        duration: a && isFinite(a.duration) ? a.duration : 0,
+        volume: a ? a.volume : 0, soundPref: soundPrefOn()
+      };
+    }
+    function startSync() {
+      if (bg.syncTimer) clearInterval(bg.syncTimer);
+      bg.syncTimer = setInterval(function () {
+        var a = bg.audio, vv = v;
+        if (!a || done || closed || !vv || vv.paused || vv.ended) return;
+        if (bg.state !== 'playing') return;
+        var diff = a.currentTime - vv.currentTime;
+        if (Math.abs(diff) > 0.3) {
+          /* 시크(Range)를 지원하지 않는 서버·미버퍼 구간에서는 currentTime 대입이 0으로 되돌아갈 수 있어, 찾을 수 있을 때만 재정렬한다 */
+          var seekable = false;
+          try { seekable = a.seekable && a.seekable.length > 0 && a.seekable.end(a.seekable.length - 1) > vv.currentTime + 0.1; } catch (e) {}
+          if (seekable) {
+            try { a.currentTime = Math.max(0, Math.min(Math.max(0, (a.duration || 10) - 0.06), vv.currentTime)); } catch (e) {}
+          }
+        }
+      }, 500);
+    }
+    /* 영상이 실제 재생을 시작할 때 — 영상 시계에 맞춰 BGM 시작 + 드리프트 보정 */
+    function bgStartForVideo() {
+      if (!v || done || closed) return;
+      if (!soundPrefOn()) { bg.state = 'muted'; updateSoundBtn(); return; }
+      if (bg.audio && (bg.state === 'starting' || bg.state === 'playing' || bg.state === 'blocked' || bg.state === 'fading' || bg.state === 'ended')) return;
+      var off = 0;
+      try { off = Math.max(0, v.currentTime || 0); } catch (e) {}
+      if (off > 9.4) off = 0;
+      bgPlay(off);
+      startSync();
+    }
+    function updateSoundBtn() {
+      if (!soundBtn) return;
+      var on = soundPrefOn();
+      var blocked = on && (bg.state === 'blocked' || bg.state === 'error');
+      if (soundIcon) soundIcon.textContent = (!on || blocked) ? '🔇' : '🔊';
+      if (soundLabel) soundLabel.textContent = !on ? '소리 꺼짐' : blocked ? '소리 켜기' : '소리';
+      soundBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      soundBtn.setAttribute('aria-label', !on ? '오프닝 음악 켜기' : blocked ? '오프닝 음악 켜기 — 자동재생 차단됨' : '오프닝 음악 끄기');
+    }
 
     function fireClosed(tap) {
       if (closed) return; closed = true;
@@ -641,6 +784,7 @@
       if (done) return; done = true;
       clearTimers();
       window.removeEventListener('keydown', onKey);
+      if (bg.state !== 'fading') bgStop(0);
       try { if (v) v.pause(); } catch (e) {}
       if (el.parentNode) el.remove();
       root.classList.remove('splash-lock');
@@ -648,6 +792,7 @@
     function close(byTap) {
       if (done) return;
       clearTimers();
+      bgStop(300);
       fireClosed(byTap);
       el.classList.add('out');
       timers = [setTimeout(remove, 200)];
@@ -657,6 +802,7 @@
     function leaveWhenEnded() {
       if (done) return;
       clearTimers();
+      bgStop(300);
       el.classList.add('is-leaving');
       fireClosed(false);
       timers = [setTimeout(remove, 600)];
@@ -665,6 +811,7 @@
     function fallback() {
       if (fellBack || done) return; fellBack = true;
       clearTimers();
+      bgStop(0);
       el.classList.add('is-fallback');
       try { if (v) v.pause(); } catch (e) {}
       timers.push(setTimeout(showTitle, 500));
@@ -672,15 +819,43 @@
     }
 
     el.addEventListener('click', function (e) {
-      if (e.target && e.target.closest && e.target.closest('#splashSkip')) return;
+      if (e.target && e.target.closest && (e.target.closest('#splashSkip') || e.target.closest('#splashSound'))) return;
       close(true);
     });
     var skip = document.getElementById('splashSkip');
     if (skip) skip.addEventListener('click', function (e) { e.stopPropagation(); close(true); });
+    if (soundBtn) soundBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var on = soundPrefOn();
+      var blocked = on && (bg.state === 'blocked' || bg.state === 'error');
+      if (on && !blocked) { setSoundPref(false); bgStop(180); return; }
+      setSoundPref(true);
+      if (v && !v.paused && !v.ended && !done && !closed) { bgPlay(v.currentTime); startSync(); }
+      else updateSoundBtn();
+    });
     window.addEventListener('keydown', onKey);
+    updateSoundBtn();
+
+    /* QA·확인용 상태 창구 (읽기 위주) */
+    window.seosikwangOpening = {
+      state: function () {
+        return {
+          closed: closed, done: done, fellBack: fellBack,
+          video: v ? { currentTime: v.currentTime, duration: isFinite(v.duration) ? v.duration : 0, paused: v.paused, muted: v.muted } : null,
+          bgm: bgState()
+        };
+      },
+      soundOn: soundPrefOn,
+      setSound: function (on) {
+        setSoundPref(!!on);
+        if (on) { if (v && !v.paused && !v.ended && !done && !closed) { bgPlay(v.currentTime); startSync(); } }
+        else bgStop(150);
+      },
+      skip: function () { close(true); }
+    };
 
     if (reduced) {
-      /* 움직임 최소화 설정: 영상은 재생하지 않고 포스터+타이틀만 잠깐 보여준다 */
+      /* 움직임 최소화 설정: 영상·소리는 재생하지 않고 포스터+타이틀만 잠깐 보여준다 */
       if (v) { try { v.pause(); v.removeAttribute('autoplay'); } catch (e) {} }
       el.classList.add('is-reduced', 'is-fallback');
       showTitle();
@@ -689,9 +864,11 @@
     }
 
     if (!v) { fallback(); return; }
+    if (soundPrefOn()) preloadBgm();
     v.addEventListener('playing', function () {
       clearTimers();
       el.classList.add('is-playing');
+      bgStartForVideo();
       /* 후반부(약 4.6초)에 타이틀을 은은하게 띄운다 */
       timers.push(setTimeout(showTitle, 4600));
       /* 영상 길이(10초) 뒤에는 ended가 안 와도 안전하게 닫는다 */

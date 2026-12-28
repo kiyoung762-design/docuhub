@@ -1,5 +1,5 @@
 /* 서식왕 서비스 워커 — 앱 껍데기 캐시 + 설치 가능 요건 */
-const CACHE = 'seosikwang-v118'; // v118: 2026-12-29 새벽 정기 확장 — 한국주택금융공사 서식자료실 140 · 캠코 온비드 서식자료 63 · 생활 밀착 민간·회사 4차 60 (총 18,819종) · v117: 연출 업그레이드 — 친절한 경리 4종(① 상황별 말풍선 검색 칩 12종 — '보증금 안 줄 때' 등 사람 말로 1초 찾기, 검색 토스트 연결 · ② 혼자하기 가이드 준비물 체크박스(localStorage 저장)·진행률 바('N / N 챙겼어요')·전부 체크하면 '준비 완료! 접수 OK' 인주 도장 쾅 애니메이션 · ③ 카드 골드 엣지 강조·호버 리프트·'자세히' 파일철 펼침 모션·미리보기/가이드 모달 부드러운 등장·검색 결과 카드 짧은 스태거 · ④ '선배 경리 한 줄 팁' 말풍선(카드 자세히·미리보기 상단, 분야/서식 유형별 24종 자동 매칭) · prefers-reduced-motion 존중) · v116: 메인 화면 단순화·시원하게 개편
+const CACHE = 'seosikwang-v119'; // v119: 2026-12-29 오프닝 잔잔한 피아노 음악(opening/opening-bgm.mp3 · 10.03초 · 영상 currentTime 동기 · 건너뛰기/종료 0.3초 페이드아웃 · 좌상단 🔊 소리 토글 · 자동재생 차단 무해) · v118: 2026-12-29 새벽 정기 확장 — 한국주택금융공사 서식자료실 140 · 캠코 온비드 서식자료 63 · 생활 밀착 민간·회사 4차 60 (총 18,819종) · v117: 연출 업그레이드 — 친절한 경리 4종(① 상황별 말풍선 검색 칩 12종 — '보증금 안 줄 때' 등 사람 말로 1초 찾기, 검색 토스트 연결 · ② 혼자하기 가이드 준비물 체크박스(localStorage 저장)·진행률 바('N / N 챙겼어요')·전부 체크하면 '준비 완료! 접수 OK' 인주 도장 쾅 애니메이션 · ③ 카드 골드 엣지 강조·호버 리프트·'자세히' 파일철 펼침 모션·미리보기/가이드 모달 부드러운 등장·검색 결과 카드 짧은 스태거 · ④ '선배 경리 한 줄 팁' 말풍선(카드 자세히·미리보기 상단, 분야/서식 유형별 24종 자동 매칭) · prefers-reduced-motion 존중) · v116: 메인 화면 단순화·시원하게 개편
 const SHELL = ['./', './index.html', './privacy.html', './requests.html', './app.js', './requests.js', './rating.js', './guides.js', './instant.js', './dept.js', './agency.js', './agency-ui.js', './remake.js', './bundles/manifest.js', './company.js', './vendor/jszip.min.js', './pkl-auth.js', './sw-sub.js', './forms.js', './examples.js', './dojang.html', './verify.html', './vendor/qrcode.js', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
@@ -19,8 +19,8 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   // 외부 원본 파일(기관 HWP·PDF)과 구글 폼 전송은 항상 네트워크
   if (url.origin !== self.location.origin) return;
-  // 오프닝 영상(Range·media 요청)은 캐시에 넣지 않고 브라우저 기본 캐시에 맡긴다
-  if (e.request.headers.get('range') || e.request.destination === 'video') return;
+  // 오프닝 영상·음악(Range·media 요청)은 캐시에 넣지 않고 브라우저 기본 캐시에 맡긴다
+  if (e.request.headers.get('range') || e.request.destination === 'video' || e.request.destination === 'audio') return;
   // 색인·스크립트는 네트워크 우선(새 버전 바로 반영), 실패 시 캐시
   e.respondWith(
     fetch(e.request).then((res) => {
