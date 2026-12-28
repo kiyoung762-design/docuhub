@@ -4465,19 +4465,111 @@
   /* ============================================================
      4. 가이드 시트(모달)
      ============================================================ */
+  /* ---------- 준비물 체크 (localStorage 저장) + '준비 완료!' 도장 ---------- */
+  var PREP_PREFIX = 'seosikwang_prep_v1:';
+  var CURRENT = null;
+  function prepItems(g) {
+    var out = [];
+    (g.prep || []).forEach(function (p) {
+      (p.items || []).forEach(function (it) { out.push(it); });
+    });
+    return out;
+  }
+  function prepKey(g) { return PREP_PREFIX + g.id; }
+  function prepState(g) {
+    var n = prepItems(g).length, st = {};
+    try {
+      var raw = localStorage.getItem(prepKey(g));
+      if (raw) {
+        var o = JSON.parse(raw);
+        if (o && typeof o === 'object') {
+          for (var k in o) { if (o[k] && Number(k) >= 0 && Number(k) < n) st[k] = 1; }
+        }
+      }
+    } catch (e) {}
+    return st;
+  }
+  function prepSave(g, st) {
+    try { localStorage.setItem(prepKey(g), JSON.stringify(st)); } catch (e) {}
+  }
+  function prepCount(st) { var c = 0; for (var k in st) if (st[k]) c++; return c; }
+  function prepProgressHtml(g) {
+    var total = prepItems(g).length;
+    var done = prepCount(prepState(g));
+    var pct = total ? Math.round(done * 100 / total) : 0;
+    return '<div class="prep-progress' + (total && done === total ? ' is-done' : '') + '" data-prep-progress="' + total + '">' +
+      '<div class="flex items-center justify-between gap-2">' +
+        '<span class="text-[11px] font-bold text-[#0f766e]"><i class="fa-solid fa-square-check mr-1"></i>준비물 체크</span>' +
+        '<span class="text-[11px] font-extrabold text-[#0f172a]" data-prep-count>' + done + ' / ' + total + ' 챙겼어요</span>' +
+      '</div>' +
+      '<div class="prep-bar mt-1.5"><i data-prep-fill style="width:' + pct + '%"></i></div>' +
+    '</div>';
+  }
   function prepSection(g) {
+    var st = prepState(g);
+    var flat = 0;
     return (g.prep || []).map(function (p) {
-      var rows = p.items.map(function (it) {
-        return '<li class="flex gap-2 items-start py-1.5 border-b border-[#f8fafc] last:border-0">' +
-          '<i class="fa-solid fa-check text-[10px] text-[#0d9488] mt-1.5 shrink-0"></i>' +
-          '<span class="min-w-0"><span class="block text-[12.5px] font-bold text-[#0f172a] leading-snug">' + esc(it.n) + '</span>' +
-          '<span class="block text-[11px] text-[#475569] leading-snug">' + esc(it.d) + '</span>' +
-          '<span class="mt-1 flex flex-wrap items-center gap-1.5">' + issueBadge(it) + carryBadge(it) + '</span></span></li>';
+      var rows = (p.items || []).map(function (it) {
+        var idx = flat++;
+        var on = !!st[idx];
+        return '<li class="border-b border-[#f8fafc] last:border-0">' +
+          '<button type="button" class="prep-check" data-prep-check="' + idx + '" role="checkbox" aria-checked="' + (on ? 'true' : 'false') + '">' +
+            '<span class="prep-box" aria-hidden="true"><i class="fa-solid fa-check"></i></span>' +
+            '<span class="min-w-0 flex-1">' +
+              '<span class="prep-name block text-[12.5px] font-bold text-[#0f172a] leading-snug">' + esc(it.n) + '</span>' +
+              '<span class="block text-[11px] text-[#475569] leading-snug">' + esc(it.d) + '</span>' +
+              '<span class="mt-1 flex flex-wrap items-center gap-1.5">' + issueBadge(it) + carryBadge(it) + '</span>' +
+            '</span></button></li>';
       }).join('');
       return '<div class="rounded-md border border-[#e5e7eb] bg-white p-3 mb-2">' +
         '<p class="text-[11.5px] font-bold text-[#334155] flex items-center gap-1.5"><i class="fa-solid ' + esc(p.icon || 'fa-list') + ' text-[10px] text-[#cbd5e1]"></i>' + esc(p.method) + '</p>' +
-        '<ul class="mt-1">' + rows + '</ul></div>';
+        '<ul class="mt-0.5">' + rows + '</ul></div>';
     }).join('');
+  }
+
+  var stampTimer = null;
+  function slamStamp(total) {
+    var el = $('prep-stamp');
+    if (!el) {
+      el = document.createElement('div');
+      el.id = 'prep-stamp';
+      el.setAttribute('aria-hidden', 'true');
+      el.innerHTML = '<span class="stamp-top">준비 완료!</span><span class="stamp-rule"></span><span class="stamp-sub"></span>';
+      document.body.appendChild(el);
+    }
+    var sub = el.querySelector('.stamp-sub');
+    if (sub) sub.textContent = '접수 OK · ' + total + '개 챙김';
+    el.classList.remove('on');
+    void el.offsetWidth;
+    el.classList.add('on');
+    clearTimeout(stampTimer);
+    stampTimer = setTimeout(function () { el.classList.remove('on'); }, 1800);
+  }
+  function onPrepCheck(el) {
+    var modal = $('guide-modal');
+    var g = CURRENT;
+    if (!modal || !g) return;
+    var idx = String(el.getAttribute('data-prep-check'));
+    var total = prepItems(g).length;
+    var st = prepState(g);
+    var before = prepCount(st);
+    if (st[idx]) delete st[idx]; else st[idx] = 1;
+    var after = prepCount(st);
+    prepSave(g, st);
+    el.setAttribute('aria-checked', st[idx] ? 'true' : 'false');
+    var box = modal.querySelector('#guide-prep');
+    if (box) {
+      var pct = total ? Math.round(after * 100 / total) : 0;
+      var cnt = box.querySelector('[data-prep-count]');
+      if (cnt) cnt.textContent = after + ' / ' + total + ' 챙겼어요';
+      var fill = box.querySelector('[data-prep-fill]');
+      if (fill) fill.style.width = pct + '%';
+      var prog = box.querySelector('[data-prep-progress]');
+      if (prog) prog.classList.toggle('is-done', total > 0 && after >= total);
+      var live = box.querySelector('[data-prep-live]');
+      if (live) live.textContent = (total > 0 && after >= total) ? '준비물을 모두 챙겼어요. 준비 완료!' : (after + ' / ' + total + ' 챙겼어요');
+    }
+    if (total > 0 && after >= total && before < total) slamStamp(total);
   }
 
   function stepSection(g) {
@@ -4790,7 +4882,7 @@
     var modal = $('guide-modal');
     if (!modal) return;
     lastFocus = document.activeElement;
-    var html = '<div class="bg-white w-full sm:max-w-2xl rounded-t-lg sm:rounded-lg shadow-2xl border border-[#e5e7eb] max-h-[92vh] flex flex-col overflow-hidden">' +
+    var html = '<div class="bg-white w-full sm:max-w-2xl rounded-t-lg sm:rounded-lg shadow-2xl border border-[#e5e7eb] max-h-[92vh] flex flex-col overflow-hidden sheet-in">' +
       '<div class="px-4 sm:px-5 py-3.5 border-b border-[#e5e7eb] flex items-start justify-between gap-2 shrink-0 bg-[#ffffff]">' +
         '<div class="min-w-0">' +
           '<span class="inline-flex items-center gap-1 text-[10px] font-semibold text-[#1d4ed8]"><i class="fa-solid fa-route text-[9px]"></i> 혼자하기 가이드</span>' +
@@ -4809,7 +4901,9 @@
           '<p class="text-[13px] font-bold text-[#0f766e] flex items-center gap-1.5"><i class="fa-solid fa-bag-shopping"></i>' + esc(/^📋/.test(g.prepTitle || '') ? g.prepTitle : '📋 ' + (g.prepTitle || '필요 서류 · 준비물')) + '</p>' +
           (g.prepNote ? '<p class="mt-1 text-[11px] text-[#475569] leading-relaxed">' + esc(g.prepNote) + '</p>' : '') +
           issueSummary(g) +
+          prepProgressHtml(g) +
           '<div class="mt-2.5">' + prepSection(g) + '</div>' +
+          '<span class="sr-only" aria-live="polite" data-prep-live></span>' +
         '</div>' +
 
         bundleBox(g) +
@@ -4835,6 +4929,7 @@
         '<button type="button" data-guide-close="1" class="flex-1 py-2.5 rounded-full btn-gold text-xs font-bold">확인</button>' +
       '</div></div>';
     modal.querySelector('[data-guide-body]').innerHTML = html;
+    CURRENT = g;
     modal.classList.remove('hidden');
     document.body.style.overflow = 'hidden';
     if (mode === 'prep') {
@@ -4889,6 +4984,7 @@
     var modal = $('guide-modal');
     if (!modal) return;
     modal.classList.add('hidden');
+    CURRENT = null;
     document.body.style.overflow = '';
     if (lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch (e) {} }
   }
@@ -4940,7 +5036,7 @@
         zipChip(g) +
         '</div>';
     }).join('');
-    var html = '<div class="bg-white w-full sm:max-w-xl rounded-t-lg sm:rounded-lg shadow-2xl border border-[#e5e7eb] max-h-[90vh] flex flex-col overflow-hidden">' +
+    var html = '<div class="bg-white w-full sm:max-w-xl rounded-t-lg sm:rounded-lg shadow-2xl border border-[#e5e7eb] max-h-[90vh] flex flex-col overflow-hidden sheet-in">' +
       '<div class="px-4 sm:px-5 py-3.5 border-b border-[#e5e7eb] flex items-center justify-between shrink-0 bg-[#ffffff]">' +
         '<h3 class="text-[14px] font-bold text-[#0f172a] flex items-center gap-1.5"><i class="fa-solid fa-route text-[#b45309] text-xs"></i>혼자하기 가이드</h3>' +
         '<button type="button" data-guide-close="1" class="p-1.5 rounded-full text-[#64748b] hover:text-[#334155] hover:bg-[#f8fafc]" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>' +
@@ -4970,6 +5066,8 @@
      ============================================================ */
   function onClick(e) {
     var t = e.target;
+    var prep = t.closest ? t.closest('[data-prep-check]') : null;
+    if (prep) { e.preventDefault(); onPrepCheck(prep); return; }
     var el = t.closest ? t.closest('[data-guide-open],[data-guide-prep],[data-guide-calc],[data-guide-close],[data-guide-form],[data-guide-list]') : null;
     if (!el) return;
     if (el.hasAttribute('data-guide-close')) { e.preventDefault(); closeSheet(); return; }

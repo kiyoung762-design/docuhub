@@ -419,6 +419,184 @@
     #about-strip .today { background: #f1f5f9; border-color: #dbe3ee; color: #334155; }
     #about-strip .today b { color: #0f172a; }
 
+    /* ================= 2026-12-28 연출 업그레이드 — 친절한 경리 4종 ================= */
+    /* ① 💬 상황별 말풍선 검색 — 히어로의 인기 태그 아래 한 줄 */
+    #situation-chips { -webkit-overflow-scrolling: touch; }
+    .bubble-lead {
+      font-size: 10.5px; font-weight: 700; color: #b9c3d6; letter-spacing: -.01em; white-space: nowrap;
+      padding-right: 1px;
+    }
+    .bubble-chip {
+      --bub: #fffdf6;
+      position: relative; flex: none;
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 6px 12px; margin-bottom: 6px;
+      background: var(--bub); color: #1f2937;
+      border: 1px solid rgba(212, 175, 55, .55);
+      border-radius: 14px 14px 14px 4px;
+      font-size: 11.5px; font-weight: 700; letter-spacing: -.01em; line-height: 1.25;
+      white-space: nowrap; box-shadow: 0 3px 10px rgba(0, 0, 0, .22);
+      transition: transform .14s ease, background .14s ease, border-color .14s ease, box-shadow .14s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .bubble-chip::after {
+      content: ""; position: absolute; left: 9px; bottom: -6px; width: 10px; height: 6px;
+      background: var(--bub); clip-path: polygon(0 0, 100% 0, 6% 100%);
+      transition: background .14s ease;
+    }
+    .bubble-chip:hover { --bub: #f7edcf; border-color: #e2c15a; color: #3f3216; box-shadow: 0 5px 14px rgba(0, 0, 0, .28); }
+    .bubble-chip:active { transform: scale(.96) translateY(1px); }
+    .bubble-chip:focus-visible { outline: 2px solid #f3d27a; outline-offset: 2px; }
+
+    /* ② 🔴 혼자하기 가이드 준비물 체크 + 진행률 + '준비 완료!' 도장 */
+    .prep-progress {
+      margin-top: 10px; padding: 9px 11px 10px; border-radius: 10px;
+      background: #ffffff; border: 1px solid #d5ece7;
+      transition: border-color .2s ease, background .2s ease;
+    }
+    .prep-progress.is-done { border-color: #f2c2cc; background: #fff9fa; }
+    .prep-bar { height: 6px; border-radius: 999px; background: #d9f0eb; overflow: hidden; }
+    .prep-bar > i {
+      display: block; height: 100%; width: 0%; border-radius: 999px;
+      background: linear-gradient(90deg, #0d9488, #2dd4bf);
+      transition: width .32s cubic-bezier(.22, .9, .28, 1), background .2s ease;
+    }
+    .prep-progress.is-done .prep-bar { background: #f9dbe1; }
+    .prep-progress.is-done .prep-bar > i { background: linear-gradient(90deg, #be123c, #e11d48); }
+    .prep-progress.is-done [data-prep-count] { color: #be123c; }
+    .prep-check {
+      display: flex; gap: 8px; align-items: flex-start; width: 100%; text-align: left;
+      padding: 7px 5px; margin: 0 -5px; border-radius: 8px; background: transparent; border: 0; cursor: pointer;
+      transition: background .14s ease; -webkit-tap-highlight-color: transparent;
+    }
+    .prep-check:hover { background: #f0fdfa; }
+    .prep-check:active { transform: scale(.995); }
+    .prep-check:focus-visible { outline: 2px solid #5eead4; outline-offset: 1px; }
+    .prep-box {
+      flex: none; width: 18px; height: 18px; margin-top: 1px; border-radius: 5px;
+      border: 1.5px solid #94a3b8; background: #ffffff; color: #ffffff;
+      display: inline-flex; align-items: center; justify-content: center; font-size: 9px;
+      transition: background .16s ease, border-color .16s ease, transform .18s cubic-bezier(.3, 1.4, .5, 1);
+    }
+    .prep-box i { opacity: 0; transition: opacity .12s ease; }
+    .prep-check[aria-checked="true"] .prep-box { background: #0d9488; border-color: #0d9488; transform: scale(1.08); }
+    .prep-check[aria-checked="true"] .prep-box i { opacity: 1; }
+    .prep-check[aria-checked="true"] .prep-name { color: #64748b; }
+
+    #prep-stamp {
+      position: fixed; left: 50%; top: 45%; z-index: 90; pointer-events: none;
+      width: 152px; height: 152px; margin: -76px 0 0 -76px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      border-radius: 50%; color: #be123c; text-align: center;
+      border: 4px double #be123c;
+      background:
+        repeating-radial-gradient(circle at 32% 30%, rgba(190, 18, 60, .10) 0 1px, transparent 1px 5px),
+        repeating-radial-gradient(circle at 68% 72%, rgba(190, 18, 60, .08) 0 1px, transparent 1px 6px),
+        radial-gradient(circle at 50% 42%, rgba(255, 255, 255, .96) 0 56%, rgba(255, 244, 246, .90) 76%, rgba(255, 255, 255, .55) 100%);
+      box-shadow: inset 0 0 0 2px rgba(190, 18, 60, .35), inset 0 0 14px rgba(190, 18, 60, .18), 0 10px 28px rgba(127, 29, 29, .30);
+      -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 58%, rgba(0, 0, 0, .88) 78%, #000 100%);
+      mask-image: radial-gradient(circle at 50% 50%, #000 58%, rgba(0, 0, 0, .88) 78%, #000 100%);
+      opacity: 0; visibility: hidden; font-family: 'Noto Sans KR', sans-serif;
+    }
+    #prep-stamp::before {
+      content: ""; position: absolute; inset: -6px; border-radius: 50%;
+      border: 2px solid rgba(190, 18, 60, .45); opacity: 0;
+    }
+    #prep-stamp .stamp-top { font-size: 25px; font-weight: 900; letter-spacing: -1.5px; line-height: 1.05; }
+    #prep-stamp .stamp-rule { width: 44px; height: 1.5px; margin: 5px 0 4px; background: currentColor; opacity: .7; }
+    #prep-stamp .stamp-sub { font-size: 10px; font-weight: 800; letter-spacing: .1em; }
+    #prep-stamp.on { visibility: visible; animation: stampSlam 1.7s cubic-bezier(.2, .8, .25, 1) both; }
+    #prep-stamp.on::before { animation: stampRing .55s cubic-bezier(.2, .8, .25, 1) .2s both; }
+    @keyframes stampSlam {
+      0%   { opacity: 0; transform: scale(2.4) rotate(-16deg); }
+      40%  { opacity: 1; transform: scale(.92) rotate(-7deg); }
+      55%  { opacity: 1; transform: scale(1.04) rotate(-9deg); }
+      67%  { opacity: 1; transform: scale(1) rotate(-8deg); }
+      84%  { opacity: 1; transform: scale(1) rotate(-8deg); }
+      100% { opacity: 0; transform: scale(1.04) rotate(-8deg) translateY(-8px); }
+    }
+    @keyframes stampRing {
+      0% { opacity: .7; transform: scale(.84); }
+      100% { opacity: 0; transform: scale(1.28); }
+    }
+    @keyframes stampFade { 0% { opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; } }
+
+    /* ③ 📄 카드·미리보기 — 골드 엣지 + 파일철 촥 펼쳐지는 모션 + 스태거 */
+    .card {
+      position: relative;
+      transition: transform .18s cubic-bezier(.22, .9, .28, 1), box-shadow .18s ease, border-color .18s ease !important;
+    }
+    .card::after {
+      content: ""; position: absolute; inset: -1px; border-radius: 16px; pointer-events: none;
+      box-shadow: inset 0 0 0 1.5px rgba(212, 175, 55, .9), 0 0 0 4px rgba(212, 175, 55, .14);
+      opacity: 0; transition: opacity .2s ease;
+    }
+    .card:hover::after, .card:focus-within::after, .card:active::after, .card.is-shared::after { opacity: 1; }
+    .card:active { transform: translateY(-1px) scale(.997); }
+    @keyframes cardIn {
+      from { opacity: 0; transform: translateY(8px) scale(.985); }
+      to   { opacity: 1; transform: none; }
+    }
+    .card-in { animation: cardIn .34s cubic-bezier(.22, .9, .28, 1) backwards; animation-delay: var(--d, 0ms); }
+    @keyframes folderUnfold {
+      0%   { opacity: 0; transform: translateY(-6px) scaleY(.9); }
+      60%  { opacity: 1; }
+      100% { opacity: 1; transform: none; }
+    }
+    .card-more:not(.hidden) {
+      transform-origin: top center;
+      animation: folderUnfold .28s cubic-bezier(.22, .9, .28, 1) backwards;
+    }
+    .card-btn-more i { transition: transform .22s cubic-bezier(.22, .9, .28, 1); }
+    .card-btn-more.is-open i { transform: rotate(180deg); }
+    #pv-modal, #guide-modal { perspective: 1000px; }
+    @keyframes modalBackIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes sheetUnfold {
+      0%   { opacity: 0; transform: translateY(22px) scale(.96) rotateX(-6deg); }
+      100% { opacity: 1; transform: none; }
+    }
+    .sheet-in {
+      transform-origin: 50% 0%;
+      animation: sheetUnfold .32s cubic-bezier(.22, .9, .28, 1) backwards;
+      will-change: transform, opacity;
+    }
+    #pv-modal:not(.hidden), #guide-modal:not(.hidden) { animation: modalBackIn .2s ease-out backwards; }
+
+    /* ④ 🙋 선배 경리 한 줄 팁 말풍선 */
+    .tip-bubble {
+      --tip-bg: #fffaf0;
+      position: relative; margin: 0 0 10px; padding: 8px 11px 9px;
+      background: var(--tip-bg); border: 1px solid #f1dfb3;
+      border-radius: 12px 12px 12px 4px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, .04);
+    }
+    .tip-bubble::before {
+      content: ""; position: absolute; left: 10px; bottom: -5px; width: 9px; height: 5px;
+      background: var(--tip-bg); clip-path: polygon(0 0, 100% 0, 6% 100%);
+    }
+    .tip-who {
+      display: flex; align-items: center; gap: 4px;
+      font-size: 10px; font-weight: 800; color: #a16207; letter-spacing: -.01em; line-height: 1.2;
+    }
+    .tip-text {
+      margin-top: 2px; font-size: 11.5px; font-weight: 600; color: #4b3b18;
+      line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere;
+    }
+    #pv-tip {
+      padding: 7px 14px; background: #fffaf0; border-bottom: 1px solid #f1dfb3;
+      font-size: 11px; font-weight: 600; color: #4b3b18; line-height: 1.4; word-break: keep-all;
+    }
+    #pv-tip b { color: #a16207; font-weight: 800; margin-right: 5px; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .card-in, .card-more:not(.hidden), .sheet-in,
+      #pv-modal:not(.hidden), #guide-modal:not(.hidden),
+      #prep-stamp.on::before { animation: none !important; }
+      #prep-stamp.on { animation: stampFade 1.6s ease both !important; }
+      .card:hover, .card:active { transform: none !important; }
+      .card, .card::after, .bubble-chip, .prep-box, .prep-bar > i, .card-btn-more i { transition: none !important; }
+    }
+
     @media print {
       header, .no-print { display: none !important; }
       body { background: #fff; }
@@ -615,7 +793,7 @@
   <main class="flex-1">
     <!-- ===================== 검색 히어로 (첫 화면: 간결한 타이틀 + 큰 검색창 1개 + 인기 태그 1줄) ===================== -->
     <section class="relative overflow-hidden hero-navy">
-      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 sm:pt-9 pb-5 sm:pb-8">
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 sm:pt-9 pb-4 sm:pb-8">
         <div class="max-w-3xl lg:max-w-2xl lg:mx-auto">
           <h1 class="hero-title text-[18px] sm:text-[27px] leading-tight font-extrabold tracking-tight text-white">
             <span class="hero-brand">서식왕</span><span class="hero-sep" aria-hidden="true">·</span><span class="hero-total"><b id="hero-total">18,556</b>종 공식 서식</span>
@@ -637,7 +815,9 @@
             </div>
           </div>
 
-          <div class="mt-3 flex items-center gap-1.5 overflow-x-auto no-scrollbar" id="quick-chips" aria-label="많이 찾는 서식"></div>
+          <div class="mt-2.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar" id="quick-chips" aria-label="많이 찾는 서식"></div>
+          <!-- 💬 상황별 말풍선 검색 — 사람 말로 1초 찾기 -->
+          <div class="mt-1.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" id="situation-chips" aria-label="상황별로 찾기"></div>
         </div>
       </div>
       <div class="gold-rule h-px w-full" aria-hidden="true"></div>
@@ -993,12 +1173,12 @@
   <script src="sw-sub.js?v=202612281030"></script>
   <script src="forms.js?v=202612270359"></script>
   <script src="bundles/manifest.js?v=202612180540"></script>
-  <script src="guides.js?v=202612281030"></script>
+  <script src="guides.js?v=202612281100"></script>
   <script src="instant.js?v=202612181443"></script>
   <script src="dept.js?v=202612270400"></script>
   <script src="agency.js?v=202612270400"></script>
   <script src="examples.js?v=202612180540"></script>
-  <script src="app.js?v=202612281030"></script>
+  <script src="app.js?v=202612281100"></script>
   <script src="rating.js?v=202612180540"></script>
   <script src="agency-ui.js?v=202612281030"></script>
   <script src="remake.js?v=202612180540"></script>

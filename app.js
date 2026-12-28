@@ -472,6 +472,51 @@
     });
   }
 
+  // ---------- 💬 상황별 말풍선 검색 (사람 말로 1초 찾기) ----------
+  var SITUATIONS = [
+    { label: '보증금 안 줄 때', q: '임대차' },
+    { label: '알바·퇴사할 때', q: '알바' },
+    { label: '돈 떼였을 때', guide: 'payment-order' },
+    { label: '해외 운전할 때', guide: 'intl-license' },
+    { label: '가게 처음 열 때', guide: 'sole-prop' },
+    { label: '가족에게 재산 줄 때', q: '증여' },
+    { label: '아프고 쉬어야 할 때', q: '병가' },
+    { label: '차 사고 났을 때', q: '교통사고' },
+    { label: '월급 못 받았을 때', guide: 'unpaid-wages' },
+    { label: '이사 갈 때', guide: 'move-house' },
+    { label: '폐업할 때', guide: 'close-business' },
+    { label: '상표 내고 싶을 때', guide: 'trademark' }
+  ];
+  function guideTitleOf(id) {
+    var list = (window.SEOGUIDE && window.SEOGUIDE.data) || [];
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i].title;
+    return '';
+  }
+  function renderSituationChips() {
+    var box = $('situation-chips');
+    if (!box) return;
+    box.innerHTML = '<span class="bubble-lead shrink-0" aria-hidden="true">💬 이런 상황일 때</span>' +
+      SITUATIONS.map(function (c, i) {
+        return '<button type="button" data-sit="' + i + '" class="bubble-chip">' + escapeHtml(c.label) + '</button>';
+      }).join('');
+    Array.prototype.forEach.call(box.querySelectorAll('[data-sit]'), function (b) {
+      b.addEventListener('click', function () {
+        var c = SITUATIONS[Number(b.getAttribute('data-sit'))];
+        if (!c) return;
+        if (c.guide && window.SEOGUIDE) {
+          window.SEOGUIDE.open(c.guide, '');
+          showSearchToast('', 0, '✅ 「' + (guideTitleOf(c.guide) || c.label) + '」 가이드를 열었어요');
+          return;
+        }
+        var input = $('search-input');
+        if (!input) return;
+        input.value = c.q;
+        $('clear-btn').classList.remove('hidden');
+        window.runSearchNow();
+      });
+    });
+  }
+
   function renderTabs() {
     var counts = {};
     FORMS.forEach(function (f) { counts[f.cat] = (counts[f.cat] || 0) + 1; });
@@ -803,12 +848,12 @@
 
   /* 검색 완료 토스트 — 엔터·찾기 버튼으로 명시적으로 검색했을 때만 잠깐 띄운다 */
   var searchToastTimer = null;
-  function showSearchToast(q, n) {
+  function showSearchToast(q, n, customText) {
     var t = $('search-toast');
     if (!t) return;
-    t.textContent = n > 0
+    t.textContent = customText ? customText : (n > 0
       ? '✅ 「' + q + '」 검색되었습니다 (' + n.toLocaleString('ko-KR') + '건)'
-      : '「' + q + '」 검색 결과가 없습니다';
+      : '「' + q + '」 검색 결과가 없습니다');
     t.classList.remove('on');
     void t.offsetWidth;
     t.classList.add('on');
@@ -912,7 +957,61 @@
       '<i class="fa-solid fa-share-nodes text-[10px]"></i>공유</button>';
   }
 
-  function card(f) {
+  // ---------- 🙋 선배 경리 한 줄 팁 (자세히·미리보기 상단 말풍선) ----------
+  // 거짓 법령 단정 없이, 실무에서 바로 챙길 한 줄만. 서식 이름 → 분야 순서로 매칭한다(총 25종).
+  var SENIOR_TIPS = [
+    { re: /국제운전면허|국제면허/, tip: '반명함 말고 여권용 사진(3.5×4.5cm)만 돼요!' },
+    { re: /내용증명/, tip: '3통 출력해서 우체국에 가져가야 1통씩 보관·발송돼요' },
+    { re: /지급명령/, tip: '상대 주소를 모르면 지급명령이 어려워요 — 주민등록상 주소를 먼저 확인해 보세요' },
+    { re: /차용증|대여금청구/, tip: '원금·이자·갚을 날을 숫자로 적고, 송금 내역을 함께 남겨 두면 든든해요' },
+    { re: /확정일자|주택임대차|임대차.*(신고|해제|변경)|전입신고/, tip: '계약서 원본에 주소·주민등록번호가 빠짐없이 적혀 있어야 접수가 수월해요' },
+    { re: /근로계약서|근로계약/, tip: '시급·근무시간·휴일을 숫자로 꼭 적어 주세요 — 빠지면 나중에 다툼이 생겨요' },
+    { re: /부가가치세|부가세|종합소득세|연말정산|소득세/, tip: '홈택스의 매출·매입·영수증 자료와 한 번 대조하면 빠진 계산서를 찾기 쉬워요' },
+    { re: /사직서|사직원|퇴사|퇴직금|퇴직자/, tip: '퇴사 사실을 문자로 한 번 남겨 두면 나중에 증빙이 돼요' },
+    { re: /4대보험|자격상실|자격취득|건강보험.*신고|국민연금.*신고/, tip: '입사일·퇴사일과 신고서의 취득일·상실일을 한 번 더 맞춰 보세요' },
+    { re: /법인.*(설립|등기)|등기.*신청서|대표이사.*변경|본점.*이전|임원.*변경/, tip: '법인 이름·본점 주소·대표자 이름은 등기사항증명서와 한 글자도 다르지 않게!' },
+    { re: /상표|특허|실용신안|디자인.*등록/, tip: '출원 전에 KIPRIS에서 비슷한 상표·특허가 있는지 먼저 찾아보세요' },
+    { re: /사고.*합의|교통사고|차량.*사고|자동차.*사고/, tip: '쌍방 이름·연락처·차량번호·합의금을 모두 적고 서명까지 받아 두세요' },
+    { re: /자동차.*(이전|등록|말소)|중고차|자동차세/, tip: '매매계약서와 열쇠·서류를 넘길 때 영수증을 한 장 받아 두면 안전해요' },
+    { re: /진단서|소견서|의무기록|진료확인|입퇴원/, tip: '어디에 낼 용도인지 말하고, 몇 통 필요한지 미리 말해 두면 한 번에 받아요' },
+    { re: /실손|보험금|진료비.*(청구|영수증)/, tip: '영수증·세부내역서·진단서를 한 번에 사진으로 남겨 두면 청구가 빨라요' },
+    { re: /산업재해|산재|재해조사|요양급여/, tip: '다친 날짜·시간·장소와 목격자를 적어 두면 처리에 도움이 돼요' },
+    { re: /입찰|조달|하도급|건설|안전|공사|착공|준공|안전보건/, tip: '공고문·현장 서류는 마감 시간과 이름·날짜·서명을 먼저 확인하면 헛수고를 줄여요' },
+    { re: /위임장|동의서|확인서/, tip: '위임하는 사람의 서명이나 인장을 빠뜨리지 말고, 위임 범위를 구체적으로 적어 주세요' },
+    { re: /견적서|거래명세|세금계산서|급여명세|지출결의|매출.*표|정산서|대금청구서/, tip: '거래처 상호·사업자번호·대표자명을 사업자등록증과 똑같이 맞추면 정산이 편해요' },
+    { re: /회의록|업무보고|기안|공문|품의서|보고서|휴가|연차|반차|조퇴|출장/, tip: '날짜·담당자·기한을 숫자로 적고, 결재선과 대신할 사람을 먼저 확인하면 처리가 빨라요' },
+    { re: /계약서|합의서/, tip: '금액은 아라비아 숫자 옆에 한글로도 적으면 깔끔해요' }
+  ];
+  var SENIOR_TIPS_CAT = [
+    { cat: /^세무·사업자$/, tip: '사업자번호·발급일 한 번 더 맞춰 보면 반려 확 줄어요' },
+    { cat: /^법원·채권$/, tip: '사건번호·당사자 이름·주민번호 오타가 반려 1순위예요' },
+    { cat: /^민원·증명$/, tip: '서명 vs 도장, 신분증 지참 여부는 제출처에 꼭 한 번 확인!' }
+  ];
+  var SENIOR_TIP_DEFAULT = '제출처·마감일·서명 칸을 먼저 확인하고, 금액과 날짜는 숫자로 적어 두세요';
+  function seniorTip(f) {
+    if (!f) return '';
+    if (f.__swTip) return f.__swTip;
+    var name = String(f.name || '');
+    var cat = String(f.cat || '');
+    var hay = name + ' ' + cat;
+    var tip = '', i;
+    for (i = 0; i < SENIOR_TIPS.length; i++) {
+      if (SENIOR_TIPS[i].re.test(hay)) { tip = SENIOR_TIPS[i].tip; break; }
+    }
+    if (!tip) {
+      for (i = 0; i < SENIOR_TIPS_CAT.length; i++) {
+        if (SENIOR_TIPS_CAT[i].cat.test(cat)) { tip = SENIOR_TIPS_CAT[i].tip; break; }
+      }
+    }
+    if (!tip && /(신청서|신고서|확인서)$/.test(name)) tip = '서명 vs 도장, 신분증 지참 여부는 제출처에 꼭 한 번 확인!';
+    if (!tip) tip = SENIOR_TIP_DEFAULT;
+    try { f.__swTip = tip; } catch (e) {}
+    return tip;
+  }
+
+  function card(f, idx) {
+    var useStag = typeof idx === 'number' && idx >= 0;
+    var stagStyle = useStag ? '--d:' + (Math.min(idx, 7) * 30) + 'ms;' : '';
     var isPremium = f.type === 'premium';
     var isFree = f.type === 'free' || f.type === 'civil' || f.type === 'pptx' || isPremium;
     var t = theme(f.cat);
@@ -971,8 +1070,13 @@
       '<button type="button" data-card-more="1" aria-expanded="false" class="card-btn card-btn-more" title="파일 형식·공유·요청 보기">' +
         '<i class="fa-solid fa-chevron-down"></i>자세히</button>';
 
+    var tip = seniorTip(f);
     var detail =
       '<div class="card-more hidden mt-2.5 pt-2.5 border-t border-dashed border-[#e5e7eb]">' +
+        '<div class="tip-bubble" role="note">' +
+          '<p class="tip-who"><span aria-hidden="true">🙋</span> 선배 경리 한 줄 팁</p>' +
+          '<p class="tip-text">' + escapeHtml(tip) + '</p>' +
+        '</div>' +
         '<div class="flex flex-wrap items-center gap-1.5">' + sorted.map(function (x) { return fileBtn(x, f); }).join('') + pageBtn + shareBtn(f) + '</div>' +
         (hasHwp && !hasXlsx ? '<p class="mt-1.5 text-[10.5px] text-[#64748b]">엑셀판은 아직 없어요 · 필요하면 요청해 주세요</p>' : '') +
         (hasHwp && !hasXlsx ? '<div class="mt-1">' + requestBtn(f, 'excel') + '</div>' : '') +
@@ -985,8 +1089,8 @@
         (isFree ? '<div class="mt-1.5">' + requestBtn(f, 'free') + '</div>' : '') +
       '</div>';
 
-    return '<article id="form-' + escapeHtml(f.id) + '" class="card fade-in p-3.5 sm:p-4 flex flex-col gap-1.5 ' + (isFree ? 'card-free' : '') + '"' +
-        (isPremium ? ' style="border-color:#fcd34d"' : '') + '>' +
+    return '<article id="form-' + escapeHtml(f.id) + '" class="card ' + (useStag ? 'card-in' : 'fade-in') + ' p-3.5 sm:p-4 flex flex-col gap-1.5 ' + (isFree ? 'card-free' : '') + '"' +
+        ((isPremium || stagStyle) ? ' style="' + (isPremium ? 'border-color:#fcd34d;' : '') + stagStyle + '"' : '') + '>' +
       '<div class="flex items-center justify-between gap-2">' + head +
         '<span class="text-[10.5px] font-bold text-[#64748b] truncate max-w-[55%]" title="' + escapeHtml(f.agency) + '">' + escapeHtml(f.agency) + (f.subcat ? ' · ' + escapeHtml(f.subcat) : '') + '</span>' +
       '</div>' +
@@ -1096,8 +1200,10 @@
   function render() {
     var list = filtered();
     var q = state.q.trim();
+    var useStag = state.stagger !== false;
+    state.stagger = true;
 
-    $('result-grid').innerHTML = list.slice(0, 400).map(card).join('');
+    $('result-grid').innerHTML = list.slice(0, 400).map(function (f, i) { return card(f, useStag ? i : -1); }).join('');
     $('visible-count').textContent = list.length.toLocaleString('ko-KR');
     $('result-title').textContent = q
       ? (list.length ? '‘' + q + '’ 검색 결과' : '‘' + q + '’ 공식 서식 없음')
@@ -1490,7 +1596,7 @@
     if (v.trim() && state.cat !== '전체') { state.cat = '전체'; renderTabs(); }
     $('clear-btn').classList.toggle('hidden', !v);
     clearTimeout(timer);
-    timer = setTimeout(render, 90);
+    timer = setTimeout(function () { state.stagger = false; render(); }, 90);
   }
 
   window.clearSearch = function () {
@@ -1577,6 +1683,7 @@
     $('footer-verified').textContent = VERIFIED || '-';
     $('info-verified').textContent = VERIFIED || '-';
     renderChips();
+    renderSituationChips();
     renderTabs();
     renderSources();
     if (window.SEOGUIDE) {
@@ -1642,7 +1749,7 @@
       box.classList.toggle('hidden', !open);
       el.setAttribute('aria-expanded', open ? 'true' : 'false');
       var ic = el.querySelector('i');
-      if (ic) ic.className = 'fa-solid ' + (open ? 'fa-chevron-up' : 'fa-chevron-down');
+      if (ic) ic.className = 'fa-solid fa-chevron-down';
       if (open) el.classList.add('is-open');
       else el.classList.remove('is-open');
     });
@@ -1716,7 +1823,7 @@
     d.id = 'pv-modal';
     d.className = 'hidden fixed inset-0 z-[70] bg-[#0f172a]/60 modal-backdrop flex items-end sm:items-center justify-center p-0 sm:p-4';
     d.innerHTML =
-      '<div class="bg-white w-full sm:max-w-[880px] rounded-t-lg sm:rounded-lg shadow-2xl border border-[#e5e7eb] flex flex-col overflow-hidden" style="max-height:94vh">' +
+      '<div class="bg-white w-full sm:max-w-[880px] rounded-t-lg sm:rounded-lg shadow-2xl border border-[#e5e7eb] flex flex-col overflow-hidden sheet-in" style="max-height:94vh">' +
         '<div class="px-4 sm:px-5 py-2.5 border-b border-[#e5e7eb] flex items-center justify-between gap-2 shrink-0 bg-[#ffffff]">' +
           '<div class="min-w-0">' +
             '<h3 id="pv-title" class="text-[13.5px] font-bold text-[#0f172a] truncate">미리보기</h3>' +
@@ -1725,6 +1832,7 @@
           '<button type="button" id="pv-close" class="shrink-0 w-8 h-8 rounded-full text-[#64748b] hover:bg-[#fffbeb] flex items-center justify-center" aria-label="미리보기 닫기">' +
             '<i class="fa-solid fa-xmark"></i></button>' +
         '</div>' +
+        '<div id="pv-tip"><b>🙋 선배 경리 한 줄 팁</b><span id="pv-tip-text"></span></div>' +
         '<div id="pv-stage" class="relative overflow-hidden bg-[#eef2f6]" style="height:70vh;min-height:280px;flex:0 1 auto"></div>' +
         '<div id="pv-foot" class="px-4 sm:px-5 py-2.5 border-t border-[#e5e7eb] bg-[#ffffff] flex flex-wrap items-center gap-1.5 shrink-0"></div>' +
       '</div>';
@@ -1857,6 +1965,7 @@
     pvEl('#pv-title').textContent = f.name;
     var labels = (f.formats || []).map(function (x) { return FILE_LABEL[x.type] || String(x.type).toUpperCase(); });
     pvEl('#pv-sub').textContent = [f.agency, f.subcat, labels.join(' · ')].filter(Boolean).join(' · ');
+    if (pvEl('#pv-tip-text')) pvEl('#pv-tip-text').textContent = seniorTip(f);
     PV.el.classList.remove('hidden');
     document.body.style.overflow = 'hidden';
     pvBody(f);
@@ -1916,7 +2025,8 @@
     esc: escapeHtml,
     idOf: idOf,
     theme: theme,
-    bindCardMore: bindCardMore
+    bindCardMore: bindCardMore,
+    seniorTip: seniorTip
   };
 
   var _init = init;
