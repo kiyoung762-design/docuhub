@@ -601,6 +601,61 @@
     }
     #pv-tip b { color: #a16207; font-weight: 800; margin-right: 5px; }
 
+    /* ── 2026-12-29 첫 진입 특수기능 소개 슬라이드 배너 (딥 네이비 + 로열 골드) ── */
+    #feature-banner { padding: 10px 0 2px; }
+    #feature-banner.hidden { display: none !important; }
+    .swb-card {
+      position: relative; overflow: hidden; border-radius: 14px;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 62%, #2a3550 100%);
+      border: 1px solid rgba(212, 175, 55, .55);
+      box-shadow: 0 8px 20px rgba(15, 23, 42, .18);
+      touch-action: pan-y;
+    }
+    .swb-viewport { overflow: hidden; }
+    .swb-track { display: flex; transition: transform .45s cubic-bezier(.22, .9, .28, 1); will-change: transform; }
+    .swb-track.dragging { transition: none; }
+    .swb-slide {
+      flex: 0 0 100%; width: 100%; min-width: 100%; min-height: 96px;
+      display: flex; align-items: center; gap: 12px;
+      padding: 13px 40px 24px 14px;
+      background: transparent; border: 0; text-align: left; color: inherit;
+      font-family: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent;
+    }
+    .swb-slide:focus-visible { outline: 2px solid #d4af37; outline-offset: -3px; border-radius: 14px; }
+    .swb-ico {
+      flex: 0 0 auto; width: 42px; height: 42px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      background: radial-gradient(circle at 50% 35%, rgba(212, 175, 55, .28), rgba(15, 23, 42, .35));
+      border: 1px solid rgba(212, 175, 55, .65); color: #f3d27a; font-size: 17px;
+    }
+    .swb-text { min-width: 0; flex: 1 1 auto; display: block; }
+    .swb-title { display: block; font-size: 14.5px; font-weight: 800; color: #ffffff; letter-spacing: -.02em; line-height: 1.3; word-break: keep-all; }
+    .swb-sub { display: block; margin-top: 3px; font-size: 11.5px; font-weight: 600; color: #b9c3d6; line-height: 1.35; word-break: keep-all; }
+    .swb-go { flex: 0 0 auto; color: #d4af37; font-size: 11px; margin-left: 2px; }
+    .swb-close {
+      position: absolute; top: 7px; right: 7px; z-index: 3;
+      width: 28px; height: 28px; border-radius: 50%; border: 0; padding: 0;
+      background: rgba(255, 255, 255, .07); color: #c9d2e3;
+      display: flex; align-items: center; justify-content: center; font-size: 12px;
+      cursor: pointer; -webkit-tap-highlight-color: transparent;
+    }
+    .swb-close:hover { background: rgba(212, 175, 55, .24); color: #f7edcf; }
+    .swb-dots {
+      position: absolute; left: 0; right: 0; bottom: 2px; z-index: 2;
+      display: flex; align-items: center; justify-content: center;
+      pointer-events: none;
+    }
+    .swb-dot {
+      pointer-events: auto; position: relative; width: 18px; height: 18px; padding: 0; border: 0;
+      background: transparent; cursor: pointer; -webkit-tap-highlight-color: transparent;
+    }
+    .swb-dot::after {
+      content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+      width: 6px; height: 6px; border-radius: 999px; background: rgba(212, 175, 55, .38);
+      transition: width .25s ease, background .25s ease;
+    }
+    .swb-dot[aria-current="true"]::after { width: 16px; background: #d4af37; }
+
     @media (prefers-reduced-motion: reduce) {
       .card-in, .card-more:not(.hidden), .sheet-in,
       #pv-modal:not(.hidden), #guide-modal:not(.hidden),
@@ -608,10 +663,11 @@
       #prep-stamp.on { animation: stampFade 1.6s ease both !important; }
       .card:hover, .card:active { transform: none !important; }
       .card, .card::after, .bubble-chip, .prep-box, .prep-bar > i, .card-btn-more i { transition: none !important; }
+      .swb-track, .swb-dot::after { transition: none !important; }
     }
 
     @media print {
-      header, .no-print { display: none !important; }
+      header, .no-print, #feature-banner { display: none !important; }
       body { background: #fff; }
     }
   </style>
@@ -1000,6 +1056,40 @@
       <div class="gold-rule h-px w-full" aria-hidden="true"></div>
     </section>
 
+    <!-- ===================== 첫 진입 특수기능 소개 슬라이드 배너 (2026-12-29 · ✕ 닫으면 localStorage 저장 · ?banner=1 재노출) ===================== -->
+    <section id="feature-banner" class="hidden" aria-roledescription="carousel" aria-label="서식왕 특수기능 소개">
+      <div class="max-w-3xl lg:max-w-2xl lg:mx-auto mx-auto px-3 sm:px-6 lg:px-0">
+        <div class="swb-card">
+          <div class="swb-viewport" id="swbViewport">
+            <div class="swb-track" id="swbTrack">
+              <button type="button" class="swb-slide" data-swb-act="agency" aria-label="18,819종 공식 서식 원본 — 관공서·부서별로 바로 찾기. 관공서별 서식 열기">
+                <span class="swb-ico" aria-hidden="true"><i class="fa-solid fa-landmark"></i></span>
+                <span class="swb-text"><span class="swb-title">18,819종 공식 서식 원본</span><span class="swb-sub">관공서·부서별로 바로 찾기</span></span>
+                <i class="fa-solid fa-chevron-right swb-go" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="swb-slide" data-swb-act="guide" aria-label="혼자 해보기 가이드 — 준비물·순서·비용 한눈에. 가이드 목록 열기">
+                <span class="swb-ico" aria-hidden="true"><i class="fa-solid fa-route"></i></span>
+                <span class="swb-text"><span class="swb-title">혼자 해보기 가이드</span><span class="swb-sub">준비물·순서·비용 한눈에</span></span>
+                <i class="fa-solid fa-chevron-right swb-go" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="swb-slide" data-swb-act="example" aria-label="작성 예시 따라 쓰기 — 빈칸 채우는 법 예시 그대로 보고 쓰기. 표준근로계약서 작성 예시 열기">
+                <span class="swb-ico" aria-hidden="true"><i class="fa-solid fa-pen-to-square"></i></span>
+                <span class="swb-text"><span class="swb-title">작성 예시 따라 쓰기</span><span class="swb-sub">빈칸 채우는 법, 예시 그대로 보고 쓰기</span></span>
+                <i class="fa-solid fa-chevron-right swb-go" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="swb-slide" data-swb-act="dojang" aria-label="전자 도장·사인 만들기 — 이름 넣고 바로 PNG 도장 저장">
+                <span class="swb-ico" aria-hidden="true"><i class="fa-solid fa-stamp"></i></span>
+                <span class="swb-text"><span class="swb-title">전자 도장·사인 만들기</span><span class="swb-sub">이름 넣고 바로 PNG로 저장</span></span>
+                <i class="fa-solid fa-chevron-right swb-go" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+          <button type="button" class="swb-close" id="swbClose" aria-label="특수기능 배너 닫기"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+          <div class="swb-dots" id="swbDots" role="group" aria-label="특수기능 배너 페이지"></div>
+        </div>
+      </div>
+    </section>
+
     <!-- ===================== 분류 진입 (주제별 · 부서별 · 관공서별 / 한 줄) ===================== -->
     <section id="cat-strip" class="bg-white/95 backdrop-blur border-b border-[#e8e2d5] sticky top-12 sm:top-16 z-30">
       <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
@@ -1355,7 +1445,7 @@
   <script src="dept.js?v=202612290345"></script>
   <script src="agency.js?v=202612290345"></script>
   <script src="examples.js?v=202612180540"></script>
-  <script src="app.js?v=202612281100"></script>
+  <script src="app.js?v=202612290945"></script>
   <script src="rating.js?v=202612180540"></script>
   <script src="agency-ui.js?v=202612281030"></script>
   <script src="remake.js?v=202612180540"></script>
@@ -1553,6 +1643,135 @@ if ('serviceWorker' in navigator) {
     else window.addEventListener('load', run, { once: true });
   }
   schedule();
+})();
+</script>
+
+<!-- 🎞️ 첫 진입 특수기능 소개 슬라이드 배너 — 4.5초 자동 · 스와이프/드래그 · 점 4개 · ✕ 닫기 영구 저장(?banner=1 재노출) · prefers-reduced-motion이면 자동 전환 멈춤 -->
+<script>
+(function () {
+  var KEY = 'seosikwang_feature_banner_dismissed_v1';
+  var sec = document.getElementById('feature-banner');
+  if (!sec) return;
+  var track = document.getElementById('swbTrack'), vp = document.getElementById('swbViewport');
+  var dotsBox = document.getElementById('swbDots'), closeBtn = document.getElementById('swbClose');
+  var slides = track ? track.querySelectorAll('.swb-slide') : [];
+  var n = slides.length;
+  if (!n || !vp || !dotsBox || !closeBtn) return;
+
+  var force = false; try { force = /(^|[?&])banner=1(&|$)/.test(location.search); } catch (e) {}
+  var dismissed = false; try { dismissed = localStorage.getItem(KEY) === '1'; } catch (e) {}
+  if (dismissed && !force) return;   // 닫은 적 있으면 안 띄운다
+  sec.classList.remove('hidden');
+
+  var idx = 0, timer = 0, drag = null, suppressClickUntil = 0;
+  var reduce = false; try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+
+  var dots = [];
+  for (var i = 0; i < n; i++) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'swb-dot';
+    b.setAttribute('aria-label', (i + 1) + '번째 특수기능 보기');
+    b.addEventListener('click', (function (k) { return function () { go(k); start(); }; })(i));
+    dotsBox.appendChild(b); dots.push(b);
+  }
+
+  function render(off) {
+    track.style.transform = 'translate3d(calc(' + (-idx * 100) + '% + ' + (off || 0) + 'px),0,0)';
+    for (var k = 0; k < n; k++) {
+      dots[k].setAttribute('aria-current', k === idx ? 'true' : 'false');
+      slides[k].setAttribute('aria-hidden', k === idx ? 'false' : 'true');
+      slides[k].tabIndex = k === idx ? 0 : -1;
+    }
+  }
+  function go(k) { idx = ((k % n) + n) % n; render(0); }
+  function stop() { if (timer) { clearInterval(timer); timer = 0; } }
+  function start() {
+    stop();
+    if (reduce) return;   // 모션 줄이기 설정이면 자동으로 넘기지 않는다
+    timer = setInterval(function () { if (!document.hidden) go(idx + 1); }, 4500);
+  }
+
+  /* 좌우 스와이프·마우스 드래그 */
+  vp.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    drag = { id: e.pointerId, x: e.clientX, y: e.clientY, dx: 0, moved: false, cancel: false };
+    stop();
+  });
+  vp.addEventListener('pointermove', function (e) {
+    if (!drag || e.pointerId !== drag.id) return;
+    var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    if (!drag.moved) {
+      if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+      if (Math.abs(dy) > Math.abs(dx)) { drag.cancel = true; return; }   // 세로 스크롤은 그대로
+      drag.moved = true; track.classList.add('dragging');
+      try { vp.setPointerCapture(e.pointerId); } catch (err) {}
+    }
+    if (drag.cancel) return;
+    drag.dx = dx;
+    if ((idx === 0 && dx > 0) || (idx === n - 1 && dx < 0)) dx = dx * 0.35;
+    render(dx);
+  });
+  function endDrag(e) {
+    if (!drag || (e && e.pointerId !== undefined && e.pointerId !== drag.id)) return;
+    var d = drag; drag = null;
+    track.classList.remove('dragging');
+    if (!d.cancel && d.moved && Math.abs(d.dx) > 40) {
+      if (d.dx < 0) go(idx + 1); else go(idx - 1);
+      suppressClickUntil = Date.now() + 400;
+    } else render(0);
+    if (d.moved) suppressClickUntil = Date.now() + 400;
+    start();
+  }
+  vp.addEventListener('pointerup', endDrag);
+  vp.addEventListener('pointercancel', endDrag);
+  vp.addEventListener('mouseenter', stop);
+  vp.addEventListener('mouseleave', function () { if (!drag) start(); });
+
+  /* 카드 탭 — 실제 기능 연결 */
+  function act(kind) {
+    if (kind === 'agency') {
+      var cs = document.getElementById('cat-strip');
+      if (window.__swSetView) window.__swSetView('agency');
+      else if (cs) cs.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    } else if (kind === 'guide') {
+      if (window.SEOGUIDE && window.SEOGUIDE.list) window.SEOGUIDE.list();
+      else {
+        var ab = document.getElementById('about-strip');
+        if (ab) ab.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      }
+    } else if (kind === 'example') {
+      if (window.PREVIEW && window.PREVIEW.openExample) window.PREVIEW.openExample('labor-contract');
+      else if (window.PREVIEW && window.PREVIEW.open) window.PREVIEW.open('labor-contract');
+    } else if (kind === 'dojang') {
+      location.href = 'dojang.html';
+    }
+  }
+  Array.prototype.forEach.call(slides, function (sl) {
+    sl.addEventListener('click', function (e) {
+      if (Date.now() < suppressClickUntil) { e.preventDefault(); return; }
+      act(sl.getAttribute('data-swb-act'));
+    });
+  });
+
+  /* ✕ 닫기 — 다시 안 띄움 */
+  closeBtn.addEventListener('click', function (e) {
+    e.preventDefault(); e.stopPropagation();
+    try { localStorage.setItem(KEY, '1'); } catch (err) {}
+    stop(); sec.classList.add('hidden');
+  });
+
+  sec.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') { go(idx - 1); start(); }
+    else if (e.key === 'ArrowRight') { go(idx + 1); start(); }
+  });
+  sec.addEventListener('focusin', stop);
+  sec.addEventListener('focusout', function (e) { if (!sec.contains(e.relatedTarget)) start(); });
+
+  render(0);
+  /* 오프닝이 끝난 뒤 첫 장부터 자동 전환 시작 — 오프닝이 없는 세션이면 바로 시작 */
+  var splashEl = document.getElementById('splash');
+  if (splashEl) window.addEventListener('seosikwang:splash-closed', function () { go(0); start(); }, { once: true });
+  else start();
 })();
 </script>
 </body>

@@ -1950,7 +1950,7 @@
       '</div>';
   }
 
-  function pvOpen(id) {
+  function pvOpen(id, mode) {
     var f = idOf(id);
     if (!f) return;
     var plan = previewPlan(f);
@@ -1959,7 +1959,7 @@
       if (plan.kind === 'page') { window.open(plan.url, '_blank', 'noopener'); return; }
       if (plan.kind === 'none') return;
     }
-    PV.mode = (plan.kind === 'page' || plan.kind === 'none') ? 'ex' : 'blank';
+    PV.mode = (mode === 'ex' && hasEx) ? 'ex' : ((plan.kind === 'page' || plan.kind === 'none') ? 'ex' : 'blank');
     pvEnsure();
     PV.form = f;
     pvEl('#pv-title').textContent = f.name;
@@ -2017,7 +2017,7 @@
     if (e.key === 'Escape' && PV.el && !PV.el.classList.contains('hidden')) pvClose();
   });
 
-  window.PREVIEW = { open: pvOpen, close: pvClose, plan: previewPlan };
+  window.PREVIEW = { open: pvOpen, openExample: function (id) { pvOpen(id, 'ex'); }, close: pvClose, plan: previewPlan };
 
   window.DOCUHUB_UI = {
     forms: FORMS,
