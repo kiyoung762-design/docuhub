@@ -692685,72 +692685,6 @@
   ]
  },
  {
-  "id": "kodit-56-19",
-  "name": "M&A기본계획서(3억원 초과용)",
-  "cat": "금융·은행",
-  "agency": "신용보증기금",
-  "source": "신용보증기금 업무서식",
-  "basis": "신용보증기금 업무서식 · 보증용",
-  "kw": [
-   "A기본계획서",
-   "3억원",
-   "초과용",
-   "신용보증기금",
-   "신보",
-   "보증용",
-   "보증"
-  ],
-  "note": "신용보증기금 보증용 서식 · 2020.03.04",
-  "page": "https://www.kodit.co.kr/kodit/na/ntt/selectNttList.do?bbsId=56&mi=2662",
-  "pageLabel": "신용보증기금 업무서식",
-  "type": "kodit",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=e393ee1a8f3d92410e65abc4e0cf2bd8",
-    "filename": "(붙임12-2) M&A기본계획서(3억원 이하용).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=95fda103bc2f9299c2a1f24709cb0a7d",
-    "filename": "(붙임12-3) M&A기본계획서(3억원 이하용).pdf"
-   }
-  ]
- },
- {
-  "id": "kodit-56-19",
-  "name": "M&A기본계획서(3억원 이하용)",
-  "cat": "금융·은행",
-  "agency": "신용보증기금",
-  "source": "신용보증기금 업무서식",
-  "basis": "신용보증기금 업무서식 · 보증용",
-  "kw": [
-   "A기본계획서",
-   "3억원",
-   "이하용",
-   "신용보증기금",
-   "신보",
-   "보증용",
-   "보증"
-  ],
-  "note": "신용보증기금 보증용 서식 · 2020.03.04",
-  "page": "https://www.kodit.co.kr/kodit/na/ntt/selectNttList.do?bbsId=56&mi=2662",
-  "pageLabel": "신용보증기금 업무서식",
-  "type": "kodit",
-  "formats": [
-   {
-    "type": "hwp",
-    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=e393ee1a8f3d92410e65abc4e0cf2bd8",
-    "filename": "(붙임12-2) M&A기본계획서(3억원 이하용).hwp"
-   },
-   {
-    "type": "pdf",
-    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=95fda103bc2f9299c2a1f24709cb0a7d",
-    "filename": "(붙임12-3) M&A기본계획서(3억원 이하용).pdf"
-   }
-  ]
- },
- {
   "id": "kodit-56-18",
   "name": "사업계획서(예비창업가 육성보증용)",
   "cat": "금융·은행",
@@ -697171,5 +697105,71 @@
   "xlsxTier": null,
   "dept": "",
   "subcat": "공예·취미·작품 활동"
+ },
+ {
+  "id": "kodit-56-19-1",
+  "name": "M&A기본계획서(3억원 초과용)",
+  "cat": "금융·은행",
+  "agency": "신용보증기금",
+  "source": "신용보증기금 업무서식",
+  "basis": "신용보증기금 업무서식 · 보증용",
+  "kw": [
+   "A기본계획서",
+   "3억원",
+   "초과용",
+   "신용보증기금",
+   "신보",
+   "보증용",
+   "보증"
+  ],
+  "note": "신용보증기금 보증용 서식 · 2020.03.04",
+  "page": "https://www.kodit.co.kr/kodit/na/ntt/selectNttList.do?bbsId=56&mi=2662",
+  "pageLabel": "신용보증기금 업무서식",
+  "type": "kodit",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=9ae0e9b6f6ac71ba9db1af20b0385985",
+    "filename": "(붙임12) M&A기본계획서(3억원 초과용).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=f773f87c4c5a5ff8e36d96fadd8bd6a5",
+    "filename": "(붙임12-1) M&A기본계획서(3억원 초과용).pdf"
+   }
+  ]
+ },
+ {
+  "id": "kodit-56-19-2",
+  "name": "M&A기본계획서(3억원 이하용)",
+  "cat": "금융·은행",
+  "agency": "신용보증기금",
+  "source": "신용보증기금 업무서식",
+  "basis": "신용보증기금 업무서식 · 보증용",
+  "kw": [
+   "A기본계획서",
+   "3억원",
+   "이하용",
+   "신용보증기금",
+   "신보",
+   "보증용",
+   "보증"
+  ],
+  "note": "신용보증기금 보증용 서식 · 2020.03.04",
+  "page": "https://www.kodit.co.kr/kodit/na/ntt/selectNttList.do?bbsId=56&mi=2662",
+  "pageLabel": "신용보증기금 업무서식",
+  "type": "kodit",
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=e393ee1a8f3d92410e65abc4e0cf2bd8",
+    "filename": "(붙임12-2) M&A기본계획서(3억원 이하용).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=95fda103bc2f9299c2a1f24709cb0a7d",
+    "filename": "(붙임12-3) M&A기본계획서(3억원 이하용).pdf"
+   }
+  ]
  }
 ]

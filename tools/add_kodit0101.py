@@ -238,6 +238,9 @@ def build(raw, old_names):
             continue
         seen.add(k)
         eid = "kodit-" + r["bbs"] + "-" + r["num"]
+        if (r["bbs"], r["num"]) in SPLIT:
+            gi = [g[0] for g in SPLIT[(r["bbs"], r["num"])]].index(nm)
+            eid = eid + "-" + str(gi + 1)
         cat = r["cat"]
         kw = list(dict.fromkeys(toks(nm) + ["신용보증기금", "신보", r["board"]] + (["보증"] if cat == "금융·은행" else [])))
         note = "신용보증기금 %s 서식 · %s" % (r["board"], r["date"])

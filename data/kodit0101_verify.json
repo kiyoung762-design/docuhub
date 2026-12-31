@@ -1058,5 +1058,35 @@
    }
   ],
   "bad": []
+ },
+ "kodit-56-19-1": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=9ae0e9b6f6ac71ba9db1af20b0385985",
+    "filename": "(붙임12) M&A기본계획서(3억원 초과용).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=f773f87c4c5a5ff8e36d96fadd8bd6a5",
+    "filename": "(붙임12-1) M&A기본계획서(3억원 초과용).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-19-2": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=e393ee1a8f3d92410e65abc4e0cf2bd8",
+    "filename": "(붙임12-2) M&A기본계획서(3억원 이하용).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=95fda103bc2f9299c2a1f24709cb0a7d",
+    "filename": "(붙임12-3) M&A기본계획서(3억원 이하용).pdf"
+   }
+  ],
+  "bad": []
  }
 }
