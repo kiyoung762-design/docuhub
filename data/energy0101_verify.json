@@ -1,0 +1,142 @@
+{
+ "energy-1": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=33&fileSeq=1&boardMngNo=22",
+    "filename": "철금속가열로현황조사표.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=33&fileSeq=2&boardMngNo=22",
+    "filename": "철금속가열로현황조사표.pdf"
+   }
+  ],
+  "bad": []
+ },
+ "energy-2": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=34&fileSeq=1&boardMngNo=22",
+    "filename": "정부및공공기관_보일러_성능검사_신청서(비검사대상보일러_성능검사_신청하는_경우).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=34&fileSeq=2&boardMngNo=22",
+    "filename": "정부및공공기관_보일러_성능검사_신청서(비검사대상보일러_성능검사_신청하는_경우).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "energy-3": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=1&fileSeq=1&boardMngNo=22",
+    "filename": "에너지공단_검사대상기기_(용접,구조)_검사신청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=1&fileSeq=2&boardMngNo=22",
+    "filename": "에너지공단_검사대상기기_(용접,구조)_검사신청서.pdf"
+   }
+  ],
+  "bad": []
+ },
+ "energy-4": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=2&fileSeq=3&boardMngNo=22",
+    "filename": "검사대상기기_(설치검사,_개조검사,_설치장소_변경검사,_재사용검사,_계속사용검사,_검사연기)_신청서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "energy-5": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=3&fileSeq=1&boardMngNo=22",
+    "filename": "에너지공단_검사대상기기(폐기,사용중지)신고서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=3&fileSeq=2&boardMngNo=22",
+    "filename": "에너지공단_검사대상기기(폐기,사용중지)신고서.pdf"
+   }
+  ],
+  "bad": []
+ },
+ "energy-6": {
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=4&fileSeq=1&boardMngNo=22",
+    "filename": "에너지공단_감정신청서.pdf"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=4&fileSeq=2&boardMngNo=22",
+    "filename": "에너지공단_감정신청서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "energy-7": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=5&fileSeq=1&boardMngNo=22",
+    "filename": "열공급_사용전_검사신청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=5&fileSeq=2&boardMngNo=22",
+    "filename": "열공급_사용전_검사신청서.pdf"
+   }
+  ],
+  "bad": []
+ },
+ "energy-8": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=6&fileSeq=1&boardMngNo=22",
+    "filename": "열공급_정기_검사신청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=6&fileSeq=2&boardMngNo=22",
+    "filename": "열공급_정기_검사신청서.pdf"
+   }
+  ],
+  "bad": []
+ },
+ "energy-9": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=7&fileSeq=1&boardMngNo=22",
+    "filename": "검사대상기기관리자_(선임,해임,퇴직)_신고서체크.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "energy-10": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=8&fileSeq=1&boardMngNo=22",
+    "filename": "에너지공단_검사대상기기관리자_선임기한_연기승인서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.energy.or.kr/commonFile/fileDownload.do?fileNo=8&fileSeq=2&boardMngNo=22",
+    "filename": "에너지공단_검사대상기기관리자_선임기한_연기승인서.pdf"
+   }
+  ],
+  "bad": []
+ }
+}

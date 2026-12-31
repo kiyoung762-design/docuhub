@@ -1,0 +1,1062 @@
+{
+ "kodit-56-31": {
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=2f9103691bd709b0f7665d676ac6555e",
+    "filename": "2606_정보활용동의서.pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-30": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=4bdb91af1eaf22da6fec84717a0f27de",
+    "filename": "ESG 현황조사표.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=66bc15794bdb6d7d84de12b4caad6040",
+    "filename": "(붙임19) ESG 현황조사표.pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-29": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=c091ded62170258b30164fa8bcd4b5fa",
+    "filename": "확약서(예비창업가 육성보증용).hwpx"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=bcab2d1a6ebffd74f5ee068d9e36176f",
+    "filename": "확약서(예비창업가 육성보증용).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-27": {
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=15c83d9d86d5bd02e7a69d066852a8cf",
+    "filename": "보증료 환급계좌 등록 신청서.pdf"
+   },
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=df5e2785d67c16516cfc0b5ce9314a51",
+    "filename": "보증료 환급계좌 등록 신청서.hwpx"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-26": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=28519af050d014a6161aaa04274f6b37",
+    "filename": "기업개요표(작성예시).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=98b1ac1683af94f97c50193a9d0b58a9",
+    "filename": "(붙임18) 기업개요표(작성예시).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-25": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=b410771b9f58f42d83aee0d7177c5d99",
+    "filename": "기업개요표.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=0e4e4fb9b08c86ccfe286d50ec4576a8",
+    "filename": "(붙임17) 기업개요표.pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-24": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=8ba683bbdae111e0cdb1d13510592f00",
+    "filename": "기업개요표(기술역량평가표).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=0d39017baf21331b04a9e068558af31d",
+    "filename": "(붙임16) 기업개요표(기술역량평가표).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-23": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=721e47d4efaf48c7dc6a33eea28cf77b",
+    "filename": "자금사용 내역서(법인기업 입보면제 보증용).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=3990b899bb87a604ef4363cad10a7e21",
+    "filename": "(붙임15) 자금사용 내역서(법인기업 입보면제 보증용).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-21": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=9204ed5f7aa56ae326195c298960fac9",
+    "filename": "기업실태표(사회적경제기업 협동조합형).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=0dd779782fbb9af9ee2d026a2f843ed5",
+    "filename": "(붙임14) 기업실태표(사회적경제기업 협동조합형).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-20": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=e9f6bfc03c4c7a425930ebe72eec14f8",
+    "filename": "기업실태표(사회적경제기업 일반형).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=73ef0eb9dfa956634906446e8d6f57bd",
+    "filename": "(붙임13) 기업실태표(사회적경제기업 일반형).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-19": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=e393ee1a8f3d92410e65abc4e0cf2bd8",
+    "filename": "(붙임12-2) M&A기본계획서(3억원 이하용).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=95fda103bc2f9299c2a1f24709cb0a7d",
+    "filename": "(붙임12-3) M&A기본계획서(3억원 이하용).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-18": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=9b31890fe47969aab9f91f56dc378198",
+    "filename": "(붙임11) 사업계획서(예비창업가 육성보증용).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=79f75a954b7bacd61fbd189be1df9fcd",
+    "filename": "(붙임11-1) 사업계획서(예비창업가 육성보증용).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-17": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=e2749fee6d56e36d7b0efce17f55287f",
+    "filename": "(붙임10) 보증해지금액 조정 요청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=baf497aae6d983f1c1e07f4233ed9b7d",
+    "filename": "(붙임10-1) 보증해지금액 조정 요청서.pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-16": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=0d5d0afbf7b10fac12506a9600da06c8",
+    "filename": "(붙임9) 후취예상 유효담보가액 평가서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=1ae5a8d5a31b26b10fe895928e0b6eb1",
+    "filename": "(붙임9-1) 후취예상 유효담보가액 평가서.pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-15": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=94b170e9480635339d09179ac1390c0b",
+    "filename": "지식재산보증(자금사용내역서).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=884f4c9c03917c053e6de8fc37821059",
+    "filename": "(붙임8) 지식재산보증(자금사용내역서).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-14": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=9669971d73ce131105b7dca27fca128d",
+    "filename": "(붙임7) 지식재산보증(지식재산 보유 현황 및 판매계획).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=d30296c1ade57e3240e2f7625132b595",
+    "filename": "(붙임7-1) 지식재산보증(지식재산 보유 현황 및 판매계획).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-13": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=a5a4e61af26a03ce38999750b725b4f2",
+    "filename": "지식재산보증(RND 성과 보고서).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=eb22efa6e7c739c65db2ffaeb3196fc8",
+    "filename": "(붙임6) 지식재산보증(RND 성과 보고서).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-12": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=bd30ea6c9d15b63d4c647c82b53c9047",
+    "filename": "(붙임5) 지식재산보증(IP초기기업 지원 프로그램 사업계획서).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=6a5ac491737a5e2e87f8e7f036f437b9",
+    "filename": "(붙임5-1) 지식재산보증(IP초기기업 지원 프로그램 사업계획서).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-11": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=2a4deb27340d442094c341ed359cae31",
+    "filename": "중소기업 건강관리 신청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=17458b6e9dd6cfe1760cced150c99f3e",
+    "filename": "(붙임4) 중소기업 건강관리 신청서.pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-10": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=f5a1b18825006df09a3177fad66ab61c",
+    "filename": "사업계획서(고령친화기업 섬김 보증프로그램).HWP"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=20742a1b14a9d86a1c6ef6220e730440",
+    "filename": "(붙임3) 사업계획서(고령친화기업 섬김 보증프로그램).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-9": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=f05d84f440a825476d671b72e1ca64b3",
+    "filename": "사업계획서(나들가게).hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-8": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=26a30ab2a4481819db85192da1570514",
+    "filename": "사업계획서(1인창조기업).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=db785476fd59c33f93338633cd43179f",
+    "filename": "(붙임2) 사업계획서(1인창조기업).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-7": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=26ad449e0e0af4505a265e291a7d76cf",
+    "filename": "시설투자계획서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=2f08ce5ca5375026f368a6cc0d65591a",
+    "filename": "(붙임1) 시설투자계획서.pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-6": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=8a34f24bd0461ee0de7e96517cebe8d0",
+    "filename": "자금사용내역서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-5": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=37d6c0b0d2a8ce370921895c4b20308d",
+    "filename": "계약이행완료확인서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-4": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=9647f1ba490afc07dda7194a88a8d410",
+    "filename": "건설공사대금지급액확인서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-2": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=99b046025da91f801d079a95da07d8ce",
+    "filename": "신용보증조건변경신청서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-56-1": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=9fecaab3ecf1d84cdb8151ad8fc0c26c",
+    "filename": "금융거래확인서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-32": {
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=72e4f42b11d1552b3fdee46f7bbee1a6",
+    "filename": "신용보험용 기업(신용)정보 수집,이용,제공,조회 동의서(보험계약자).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-29": {
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=2d4e591f8f619b78ee66eab3689cf036",
+    "filename": "[필수] 개인 정보제공동의서_보험용 (계약자).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-28": {
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=49913fd5aca0682340ac98a1f2d06e2b",
+    "filename": "[선택] 개인 정보제공동의서_ 보험용 (계약자).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-27": {
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=65c6a83e2aece0e29eb55b2eeb0de279",
+    "filename": "기업 정보제공동의서_보험용 (구매자).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-26": {
+  "formats": [
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=24423cf7cfb2ddc89ed6f9c6b7c68401",
+    "filename": "개인 정보제공동의서_보험용 (구매자).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-25": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=30773f874f4db736b700cac379010f61",
+    "filename": "매출채권보험 청약서_00.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-24": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=a0137568881c7fb71786bb4a09926338",
+    "filename": "어음보험청약서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-23": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=0da2643d3374b09731e23c0cd002d14d",
+    "filename": "포괄어음보험 건별청약서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-22": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=aeb1579a6cb772ab05e7189ff2d02cae",
+    "filename": "개인신용정보 복구신청서_00.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-21": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=8014a800e7687840c978d5a055534a20",
+    "filename": "매출채권보험 약관교부 및 중요사항 설명 확인서_00.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-20": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=e5e48fb2f34518d4336fe15a0ebb8841",
+    "filename": "매출채권보험증권 재발행신청서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-19": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=24402fae1f4727312d83e9d9b126090e",
+    "filename": "보험해지신청서_00.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-18": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=95de2f4a950e127f711165d0dc436225",
+    "filename": "보험해지신청서(책임잔액 전환용)_00.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-17": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=b0eafc6579235e68f94e751356aa259b",
+    "filename": "보험 조기해지신청서(책임잔액 전환용)_00.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-16": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=16b92894b64f1568413f114f7ee67938",
+    "filename": "매출채권현황표(한사랑보험)_00.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-15": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=47397a11dd29e36db08d301724a1bfa3",
+    "filename": "매출채권현황표(다사랑보험)_00.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-14": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=c5f75e87e6c5c14ee2a2735bc85a12fa",
+    "filename": "보험금지급청구서(다사랑, 한사랑보험용).hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-13": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=a2d76b51f12623f3cba9ee11b46bc9f4",
+    "filename": "보험금지급청구서(어음보험용).hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-12": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=4927649605881c56a79281c7b22facdb",
+    "filename": "보험금지급청구서(하나보험용).hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-11": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=6d08979052a70ec43f6ea0f2db858694",
+    "filename": "보험금지급청구서(일석e조보험용).hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-58-10": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=5f70dfecb213988667002977db4c1eff",
+    "filename": "보험금 송금요청서(매출채권보험용)_00.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-59-5": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=cb4e09630e3f93090e3be7a5bf134e46",
+    "filename": "산업기반신용보증_금융거래확인서.hwpx"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-59-4": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=57d0b4cd31d9d4c57dcdbc27413ac2dd",
+    "filename": "고객정보_활용_동의서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-59-3": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=b94fca8e9af0f1a6c90f63fee1367612",
+    "filename": "산업기반신용보증 조건변경신청서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-59-2": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=0129ee46bc3276a79ce5990aa94d1461",
+    "filename": "산업기반신용보증신청서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-59-1": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=758d6ea9d9ede7c4eaf5c446706e9674",
+    "filename": "산업기반신용보증 기업개요표.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-60-19": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=93b45a6ab0db288856e83bcf9b8e5bdf",
+    "filename": "(예시) 조기 대위변제 동의서(새출발기금 신청차주용).hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-60-18": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=aee3cb5ad2feea1a11c7a9aad19c1118",
+    "filename": "보증채무이행청구서(상거래담보보증용).hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-60-17": {
+  "formats": [],
+  "bad": [
+   {
+    "type": "hwp",
+    "status": 200,
+    "why": "application/octet-stream"
+   }
+  ]
+ },
+ "kodit-60-15": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=3bb42d70e8b4bbd92a1621c84c28324f",
+    "filename": "신용보증부대출금리통지서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-60-14": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=28877b2de3474ef3ee9bc4e6fe95f922",
+    "filename": "어음보증용이행청구서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-60-13": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=2cb3e10ab883f65184e135b63d79c75f",
+    "filename": "어음금영수를증명하는계산서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-60-12": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=a0833f6808cd0cfeff0cb7791dfbd7bd",
+    "filename": "소기업담보부보증이행청구서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-60-10": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=807596d51187c6918e2270870aba9740",
+    "filename": "대위변제증서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-60-9": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=6164081b76a255f35c27589f46e8e06d",
+    "filename": "어음상권리양도증서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-60-8": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=9e58a90175da5de3f561d47f0b165fb7",
+    "filename": "지명채권양도통지서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-60-7": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=ec0be584a373f422f22e456f39c9b521",
+    "filename": "신용보증부실통지서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-60-6": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=af166f177ce02b6919ead6fdb377929a",
+    "filename": "신용보증부실정상화통지서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-60-5": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=27d050337b49cc272cfff6976f0798c5",
+    "filename": "보증채무이행청구서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-60-4": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=06e6df2d5add7a58200516eeface361e",
+    "filename": "송금요청서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-60-3": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=10073fb2fa0e9de020811f56d96e8ddf",
+    "filename": "산업기반신용보증실행(해지)통지서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-60-2": {
+  "formats": [],
+  "bad": [
+   {
+    "type": "hwp",
+    "status": 200,
+    "why": "application/octet-stream"
+   }
+  ]
+ },
+ "kodit-60-1": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=de760e20468a3081863fd214a3f3331f",
+    "filename": "신용보증부대출실행해지통지서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-57-2": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=6d43943aa4bdb23657537ec8da108ce8",
+    "filename": "신용정보정정신청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=6c8268987b164293fe1c136e7d862f89",
+    "filename": "신용정보정정신청서.pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-57-1": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=848198a41c80d2fcc638ddfe4322d270",
+    "filename": "신용정보열람신청서.hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=9262f35c9379cde8acbf0b8ba96b9e89",
+    "filename": "신용정보열람신청서.pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-264-18": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=2e62aa9e191f2d4030065e0a12ef09c2",
+    "filename": "(붙임29) 사업계획서(혁신스타트업).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=e8896b26e58fd8b046dd36c9368ff28e",
+    "filename": "(붙임29-1) 사업계획서(혁신스타트업).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-264-17": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=22b0bdbf55f8bb2e31d04226922e8854",
+    "filename": "사업계획서(창업기업용).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=5a0a4592aa9386506e50aea4b7c423f8",
+    "filename": "(붙임28) 사업계획서(창업기업용).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-264-15": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=b10dedb5e14453e264ee9230df50d230",
+    "filename": "고객정보활용동의서(청년창업재단_순수개인_재단제출).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=10a44f0dedec9cfbd60b4e64e55ad44f",
+    "filename": "(붙임26) 고객정보활용동의서(청년창업재단_순수개인_재단제출).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-264-14": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=eef38a50d8e325d766c42484a741e537",
+    "filename": "고객정보활용동의서(청년창업재단_법인기업_재단제출).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=0bffbbdeea6a384cfa2e9f71256f8dee",
+    "filename": "(붙임25) 고객정보활용동의서(청년창업재단_법인기업_재단제출).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-264-13": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=3074741b76c00056bbb1e67df9b11614",
+    "filename": "고객정보활용동의서(청년창업재단_개인기업_재단제출).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=a2eaade4fd4300ec0d0e371022b13f4c",
+    "filename": "(붙임24) 고객정보활용동의서(청년창업재단_개인기업_재단제출).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-264-12": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=7d728d963bc0ab9d78ccbf4e844f74d3",
+    "filename": "고객정보활용동의서(청년창업재단_순수개인_신보제출).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=06aa8062f342bcf499d606cbf2f396fd",
+    "filename": "(붙임23) 고객정보활용동의서(청년창업재단_순수개인_신보제출).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-264-11": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=5201590c2a23803cd7e47fe3b93d28fd",
+    "filename": "고객정보활용동의서(청년창업재단_법인기업_신보제출).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=efcdda454548392d60a410fe614fe42e",
+    "filename": "(붙임22) 고객정보활용동의서(청년창업재단_법인기업_신보제출).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-264-10": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=d704dba3c9fd9d55360d289599667a0a",
+    "filename": "고객정보활용동의서(청년창업재단_개인기업_신보제출).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=f142be97889b4cf6105f712b314ceb8a",
+    "filename": "(붙임21) 고객정보활용동의서(청년창업재단_개인기업_신보제출).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-264-9": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=938019f5aa588f96d1409560a0c8cbdc",
+    "filename": "사업계획서(은행권청년창업재단用).hwp"
+   },
+   {
+    "type": "pdf",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=28b8cdd85cf8f9a5e8d636a965b85a56",
+    "filename": "(붙임20) 사업계획서(은행권청년창업재단用).pdf"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-264-8": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=6bdf1af0a73e4281ffb479a288814900",
+    "filename": "사업계획서(청년창업특례보증).hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-264-7": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=61d58be9e63fd9ef21fa18c05742ea7e",
+    "filename": "사업계획서(Start-up보증).hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-264-6": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=6d70350e2f229a1483e4892628e4f704",
+    "filename": "창업스쿨수강신청서.hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-264-5": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=455e8a6916c22fc2169a449fece9e90d",
+    "filename": "법인설립신고 및 사업자등록신청서(창업기업용).hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-264-4": {
+  "formats": [],
+  "bad": [
+   {
+    "type": "hwp",
+    "status": 200,
+    "why": "application/octet-stream"
+   }
+  ]
+ },
+ "kodit-264-3": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=03b7127449621f069b0884b85612d252",
+    "filename": "사업자등록신청서(개인사업자용).hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-264-2": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=80906bfc68a946104ccf22fe53016c2e",
+    "filename": "주주등의명세(창업기업보증용).hwp"
+   }
+  ],
+  "bad": []
+ },
+ "kodit-264-1": {
+  "formats": [
+   {
+    "type": "hwp",
+    "url": "https://www.kodit.co.kr/common/nttFileDownload.do?fileKey=1e228d45c67b4ccc3ead4a1f3e038563",
+    "filename": "정관_창업기업보증용.hwp"
+   }
+  ],
+  "bad": []
+ }
+}
