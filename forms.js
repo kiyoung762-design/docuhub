@@ -697175,5 +697175,4800 @@ window.DOCUHUB_FORMS = [
    "filename": "(붙임12-3) M&A기본계획서(3억원 이하용).pdf"
   }
  ]
+},
+{
+ "id": "ksure-120",
+ "name": "단기글로벌매출보험(유동화) 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기글로벌매출보험(유동화)",
+ "kw": [
+  "단기글로벌매출보험",
+  "유동화",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 단기글로벌매출보험(유동화)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=120",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=120",
+   "filename": "단기글로벌매출보험(유동화)_보상심사_제출서류.hwpx",
+   "size": 153888
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=120",
+   "filename": "단기글로벌매출보험(유동화)_보상심사_제출서류.docx",
+   "size": 66501
+  }
+ ]
+},
+{
+ "id": "ksure-119-1",
+ "name": "수출신용보증(포괄매입) 은행별 포괄보증 특약 청약서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 수출신용보증(포괄매입) 은행별 포괄보증 특약",
+ "kw": [
+  "수출신용보증",
+  "포괄매입",
+  "은행별",
+  "포괄보증",
+  "특약",
+  "청약서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [기타서류] 수출신용보증(포괄매입) 은행별 포괄보증 특약",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=119",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=119",
+   "filename": "1._은행별_포괄보증_특약_청약서.hwpx",
+   "size": 45824
+  }
+ ]
+},
+{
+ "id": "ksure-119-2",
+ "name": "수출신용보증(포괄매입) 은행별 포괄보증 특약 전문",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 수출신용보증(포괄매입) 은행별 포괄보증 특약",
+ "kw": [
+  "수출신용보증",
+  "포괄매입",
+  "은행별",
+  "포괄보증",
+  "특약",
+  "전문",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [기타서류] 수출신용보증(포괄매입) 은행별 포괄보증 특약",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=119",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=119",
+   "filename": "2._수출신용보증(포괄매입)_은행별_포괄보증_특약_전문.hwpx",
+   "size": 73516
+  }
+ ]
+},
+{
+ "id": "ksure-119-3",
+ "name": "수출신용보증(포괄매입) 은행별 포괄보증 특약 신용보증약정서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 수출신용보증(포괄매입) 은행별 포괄보증 특약",
+ "kw": [
+  "수출신용보증",
+  "포괄매입",
+  "은행별",
+  "포괄보증",
+  "특약",
+  "신용보증약정서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [기타서류] 수출신용보증(포괄매입) 은행별 포괄보증 특약",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=119",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=119",
+   "filename": "3._은행별_포괄보증_특약_신용보증약정서.hwpx",
+   "size": 74671
+  }
+ ]
+},
+{
+ "id": "ksure-119-4",
+ "name": "수출신용보증(포괄매입) 은행별 포괄보증 특약 포괄보증한도 해지 신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 수출신용보증(포괄매입) 은행별 포괄보증 특약",
+ "kw": [
+  "수출신용보증",
+  "포괄매입",
+  "은행별",
+  "포괄보증",
+  "특약",
+  "포괄보증한도",
+  "해지",
+  "신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [기타서류] 수출신용보증(포괄매입) 은행별 포괄보증 특약",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=119",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=119",
+   "filename": "5._은행별_포괄보증_특약_포괄보증한도_해지_신청서.hwpx",
+   "size": 37665
+  }
+ ]
+},
+{
+ "id": "ksure-119-5",
+ "name": "수출신용보증(포괄매입) 은행별 포괄보증 특약 개별보증한도 해지 신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 수출신용보증(포괄매입) 은행별 포괄보증 특약",
+ "kw": [
+  "수출신용보증",
+  "포괄매입",
+  "은행별",
+  "포괄보증",
+  "특약",
+  "개별보증한도",
+  "해지",
+  "신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [기타서류] 수출신용보증(포괄매입) 은행별 포괄보증 특약",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=119",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=5&data_ty_cd=A&ntt_sn=119",
+   "filename": "6._은행별_포괄보증_특약_개별보증한도_해지_신청서.hwpx",
+   "size": 38828
+  }
+ ]
+},
+{
+ "id": "ksure-119-6",
+ "name": "수출신용보증(포괄매입) 은행별 포괄보증 특약 신용보증조건 변경 신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 수출신용보증(포괄매입) 은행별 포괄보증 특약",
+ "kw": [
+  "수출신용보증",
+  "포괄매입",
+  "은행별",
+  "포괄보증",
+  "특약",
+  "신용보증조건",
+  "변경",
+  "신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [기타서류] 수출신용보증(포괄매입) 은행별 포괄보증 특약",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=119",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=6&data_ty_cd=A&ntt_sn=119",
+   "filename": "7._은행별_포괄보증_특약_신용보증조건_변경_신청서.hwpx",
+   "size": 48613
+  }
+ ]
+},
+{
+ "id": "ksure-118",
+ "name": "책임경영이행약정서(신용보증용)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 책임경영이행약정서(신용보증용)",
+ "kw": [
+  "책임경영이행약정서",
+  "신용보증용",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [기타서류] 책임경영이행약정서(신용보증용)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=118",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=118",
+   "filename": "책임경영이행약정서(신용보증용).hwpx",
+   "size": 25967
+  }
+ ]
+},
+{
+ "id": "ksure-117",
+ "name": "책임경영이행약정서(수입보험용)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 책임경영이행약정서(수입보험용)",
+ "kw": [
+  "책임경영이행약정서",
+  "수입보험용",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [기타서류] 책임경영이행약정서(수입보험용)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=117",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=117",
+   "filename": "책임경영이행약정서(수입보험용).hwpx",
+   "size": 62562
+  }
+ ]
+},
+{
+ "id": "ksure-116",
+ "name": "서비스종합보험 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 서비스종합보험",
+ "kw": [
+  "서비스종합보험",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 서비스종합보험",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=116",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=116",
+   "filename": "서비스종합보험_보상심사_제출서류.hwpx",
+   "size": 39955
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=116",
+   "filename": "서비스종합보험_보상심사_제출서류.docx",
+   "size": 27149
+  }
+ ]
+},
+{
+ "id": "ksure-115",
+ "name": "해외사업금융보험 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 해외사업금융보험",
+ "kw": [
+  "해외사업금융보험",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 해외사업금융보험",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=115",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=115",
+   "filename": "해외사업금융보험_보상심사_제출서류.hwpx",
+   "size": 36206
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=115",
+   "filename": "해외사업금융보험_보상심사_제출서류.docx",
+   "size": 29392
+  }
+ ]
+},
+{
+ "id": "ksure-114",
+ "name": "중장기수출보험(선적전) 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 중장기수출보험 (선적전)",
+ "kw": [
+  "중장기수출보험",
+  "선적전",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 중장기수출보험 (선적전)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=114",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=114",
+   "filename": "중장기수출보험(선적전)_보상심사_제출서류.hwpx",
+   "size": 35203
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=114",
+   "filename": "중장기수출보험(선적전)_보상심사_제출서류.docx",
+   "size": 28383
+  }
+ ]
+},
+{
+ "id": "ksure-111-1",
+ "name": "수출자제출자료확인서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 국외기업 신용조사",
+ "kw": [
+  "수출자제출자료확인서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 국외기업 신용조사",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=111",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=111",
+   "filename": "수출자제출자료확인서.hwpx",
+   "size": 16460
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=111",
+   "filename": "수출자제출자료확인서.docx",
+   "size": 19479
+  }
+ ]
+},
+{
+ "id": "ksure-111-2",
+ "name": "신용조사수수료환급신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 국외기업 신용조사",
+ "kw": [
+  "신용조사수수료환급신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 국외기업 신용조사",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=111",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=111",
+   "filename": "신용조사수수료환급신청서.hwpx",
+   "size": 36840
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=111",
+   "filename": "신용조사수수료환급신청서.docx",
+   "size": 18704
+  }
+ ]
+},
+{
+ "id": "ksure-107-1",
+ "name": "(법인기업) 수출신용보증(선적후) 신규·증액 청약서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 선적후",
+ "kw": [
+  "법인기업",
+  "수출신용보증",
+  "선적후",
+  "신규",
+  "증액",
+  "청약서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신규 또는 증액 시 신청서류] 선적후",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=107",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=107",
+   "filename": "(법인기업)수출신용보증(선적후)신규증액청약서류.hwpx",
+   "size": 69558
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=107",
+   "filename": "(법인기업)수출신용보증(선적후)신규증액청약서류.docx",
+   "size": 61727
+  }
+ ]
+},
+{
+ "id": "ksure-107-2",
+ "name": "(개인기업) 수출신용보증(선적후) 신규·증액 청약서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 선적후",
+ "kw": [
+  "개인기업",
+  "수출신용보증",
+  "선적후",
+  "신규",
+  "증액",
+  "청약서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신규 또는 증액 시 신청서류] 선적후",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=107",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=107",
+   "filename": "(개인기업)수출신용보증(선적후)신규증액청약서류.hwpx",
+   "size": 65017
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=107",
+   "filename": "(개인기업)수출신용보증(선적후)신규증액청약서류.docx",
+   "size": 59864
+  }
+ ]
+},
+{
+ "id": "ksure-106-1",
+ "name": "수출통지내용변경 승인신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 선적후",
+ "kw": [
+  "수출통지내용변경",
+  "승인신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신용보증 조건변경 시 신청서류] 선적후",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=106",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=106",
+   "filename": "수출통지내용변경_승인신청서.hwpx",
+   "size": 21154
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=106",
+   "filename": "수출통지내용변경_승인신청서.docx",
+   "size": 23204
+  }
+ ]
+},
+{
+ "id": "ksure-106-2",
+ "name": "수출신용보증(선적후) 신용보증조건변경신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 선적후",
+ "kw": [
+  "수출신용보증",
+  "선적후",
+  "신용보증조건변경신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신용보증 조건변경 시 신청서류] 선적후",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=106",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=106",
+   "filename": "선적후_신용보증조건변경신청서.hwpx",
+   "size": 27091
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=106",
+   "filename": "선적후_신용보증조건변경신청서.docx",
+   "size": 29133
+  }
+ ]
+},
+{
+ "id": "ksure-102-1",
+ "name": "수출신용보증(매입) 신용보증조건변경신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 매입",
+ "kw": [
+  "수출신용보증",
+  "매입",
+  "신용보증조건변경신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신용보증 조건변경 신청서류] 매입",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=102",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=102",
+   "filename": "수출신용보증(매입)신용보증조건변경신청서.hwpx",
+   "size": 20335
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=102",
+   "filename": "수출신용보증(매입)신용보증조건변경신청서.docx",
+   "size": 22535
+  }
+ ]
+},
+{
+ "id": "ksure-102-2",
+ "name": "수출신용보증(매입) 보증상대방 변경확약서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 매입",
+ "kw": [
+  "수출신용보증",
+  "매입",
+  "보증상대방",
+  "변경확약서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신용보증 조건변경 신청서류] 매입",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=102",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=102",
+   "filename": "보증상대방변경확약서.hwpx",
+   "size": 19705
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=102",
+   "filename": "보증상대방변경확약서.docx",
+   "size": 21869
+  }
+ ]
+},
+{
+ "id": "ksure-99-1",
+ "name": "수출신용보증(포괄매입) 신용보증조건변경신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 포괄매입",
+ "kw": [
+  "수출신용보증",
+  "포괄매입",
+  "신용보증조건변경신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신용보증 조건변경 신청서류] 포괄매입",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=99",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=99",
+   "filename": "수출신용보증(포괄매입)신용보증조건변경신청서.hwpx",
+   "size": 18818
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=99",
+   "filename": "수출신용보증(포괄매입)신용보증조건변경신청서.docx",
+   "size": 20141
+  }
+ ]
+},
+{
+ "id": "ksure-99-2",
+ "name": "수출신용보증(포괄매입) 보증상대방 변경확약서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 포괄매입",
+ "kw": [
+  "수출신용보증",
+  "포괄매입",
+  "보증상대방",
+  "변경확약서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신용보증 조건변경 신청서류] 포괄매입",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=99",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=99",
+   "filename": "수출신용보증(포괄매입)보증상대방변경확약서.hwpx",
+   "size": 18797
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=99",
+   "filename": "수출신용보증(포괄매입)보증상대방변경확약서.docx",
+   "size": 21104
+  }
+ ]
+},
+{
+ "id": "ksure-94-1",
+ "name": "수출신용보증(Nego) 만기연장 승인신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · Nego",
+ "kw": [
+  "수출신용보증",
+  "Nego",
+  "만기연장",
+  "승인신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신용보증 조건변경 신청서류] Nego",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=94",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=94",
+   "filename": "만기연장승인신청서.hwpx",
+   "size": 44898
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=94",
+   "filename": "만기연장승인신청서.docx",
+   "size": 18259
+  }
+ ]
+},
+{
+ "id": "ksure-94-2",
+ "name": "수출신용보증(Nego) 신용보증조건변경신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · Nego",
+ "kw": [
+  "수출신용보증",
+  "Nego",
+  "신용보증조건변경신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신용보증 조건변경 신청서류] Nego",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=94",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=94",
+   "filename": "수출신용보증(Nego)신용보증조건변경신청서.hwpx",
+   "size": 57568
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=94",
+   "filename": "수출신용보증(Nego)신용보증조건변경신청서.docx",
+   "size": 24081
+  }
+ ]
+},
+{
+ "id": "ksure-93-1",
+ "name": "단기수출보험(선적후개별) 청약서(일반위탁가공)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(선적후 개별)",
+ "kw": [
+  "단기수출보험",
+  "선적후개별",
+  "청약서",
+  "일반위탁가공",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 단기수출보험(선적후 개별)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=93",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=93",
+   "filename": "단기수출보험(선적후개별)_청약서(일반위탁가공).hwpx",
+   "size": 27489
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=93",
+   "filename": "단기수출보험(선적후개별)_청약서(일반위탁가공).pdf",
+   "size": 176274
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=93",
+   "filename": "단기수출보험(선적후개별)_청약서(일반위탁가공).docx",
+   "size": 32546
+  }
+ ]
+},
+{
+ "id": "ksure-93-2",
+ "name": "단기수출보험(선적후개별) 청약서(중계무역)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(선적후 개별)",
+ "kw": [
+  "단기수출보험",
+  "선적후개별",
+  "청약서",
+  "중계무역",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 단기수출보험(선적후 개별)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=93",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=5&data_ty_cd=A&ntt_sn=93",
+   "filename": "단기수출보험(선적후개별)_청약서(중계무역).hwpx",
+   "size": 27109
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=6&data_ty_cd=A&ntt_sn=93",
+   "filename": "단기수출보험(선적후개별)_청약서(중계무역).pdf",
+   "size": 174644
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=93",
+   "filename": "단기수출보험(선적후개별)_청약서(중계무역).docx",
+   "size": 31182
+  }
+ ]
+},
+{
+ "id": "ksure-93-3",
+ "name": "단기수출보험(선적후개별) 청약서(재판매)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(선적후 개별)",
+ "kw": [
+  "단기수출보험",
+  "선적후개별",
+  "청약서",
+  "재판매",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 단기수출보험(선적후 개별)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=93",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=8&data_ty_cd=A&ntt_sn=93",
+   "filename": "단기수출보험(선적후개별)_청약서(재판매).hwpx",
+   "size": 27478
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=9&data_ty_cd=A&ntt_sn=93",
+   "filename": "단기수출보험(선적후개별)_청약서(재판매).pdf",
+   "size": 174901
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=7&data_ty_cd=A&ntt_sn=93",
+   "filename": "단기수출보험(선적후개별)_청약서(재판매).docx",
+   "size": 30852
+  }
+ ]
+},
+{
+ "id": "ksure-92-1",
+ "name": "단기수출보험(선적후) 포괄보험특약 가입신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(선적후 (준)포괄)",
+ "kw": [
+  "단기수출보험",
+  "선적후",
+  "포괄보험특약",
+  "가입신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [(준)포괄특약 가입신청서류] 단기수출보험(선적후 (준)포괄)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=92",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=92",
+   "filename": "포괄보험특약_가입신청서.hwpx",
+   "size": 31270
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=92",
+   "filename": "포괄보험특약_가입신청서.pdf",
+   "size": 211215
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=92",
+   "filename": "포괄보험특약_가입신청서.docx",
+   "size": 37578
+  }
+ ]
+},
+{
+ "id": "ksure-92-2",
+ "name": "단기수출보험(선적후) 준포괄보험특약 청약서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(선적후 (준)포괄)",
+ "kw": [
+  "단기수출보험",
+  "선적후",
+  "준포괄보험특약",
+  "청약서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [(준)포괄특약 가입신청서류] 단기수출보험(선적후 (준)포괄)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=92",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=5&data_ty_cd=A&ntt_sn=92",
+   "filename": "준포괄보험특약_청약서.hwpx",
+   "size": 24358
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=6&data_ty_cd=A&ntt_sn=92",
+   "filename": "준포괄보험특약_청약서.pdf",
+   "size": 162205
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=92",
+   "filename": "준포괄보험특약_청약서.docx",
+   "size": 27726
+  }
+ ]
+},
+{
+ "id": "ksure-91-1",
+ "name": "단기수출보험(선적후) 보상한도 신청서(일반위탁가공)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(선적후 (준)포괄)",
+ "kw": [
+  "단기수출보험",
+  "선적후",
+  "보상한도",
+  "신청서",
+  "일반위탁가공",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [포괄보험 한도 신청서] 단기수출보험(선적후 (준)포괄)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=91",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=91",
+   "filename": "보상한도신청서_일반위탁가공.hwpx",
+   "size": 27493
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=91",
+   "filename": "보상한도신청서_일반위탁가공.pdf",
+   "size": 176274
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=91",
+   "filename": "보상한도신청서_일반위탁가공.docx",
+   "size": 32592
+  }
+ ]
+},
+{
+ "id": "ksure-91-2",
+ "name": "단기수출보험(선적후) 보상한도 신청서(중계무역)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(선적후 (준)포괄)",
+ "kw": [
+  "단기수출보험",
+  "선적후",
+  "보상한도",
+  "신청서",
+  "중계무역",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [포괄보험 한도 신청서] 단기수출보험(선적후 (준)포괄)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=91",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=5&data_ty_cd=A&ntt_sn=91",
+   "filename": "보상한도신청서_중계무역.hwpx",
+   "size": 27107
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=6&data_ty_cd=A&ntt_sn=91",
+   "filename": "보상한도신청서_중계무역.pdf",
+   "size": 174644
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=91",
+   "filename": "보상한도신청서_중계무역.docx",
+   "size": 31137
+  }
+ ]
+},
+{
+ "id": "ksure-91-3",
+ "name": "단기수출보험(선적후) 보상한도 신청서(재판매)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(선적후 (준)포괄)",
+ "kw": [
+  "단기수출보험",
+  "선적후",
+  "보상한도",
+  "신청서",
+  "재판매",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [포괄보험 한도 신청서] 단기수출보험(선적후 (준)포괄)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=91",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=8&data_ty_cd=A&ntt_sn=91",
+   "filename": "보상한도신청서_재판매.hwpx",
+   "size": 27389
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=9&data_ty_cd=A&ntt_sn=91",
+   "filename": "보상한도신청서_재판매.pdf",
+   "size": 161580
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=7&data_ty_cd=A&ntt_sn=91",
+   "filename": "보상한도신청서_재판매.docx",
+   "size": 29882
+  }
+ ]
+},
+{
+ "id": "ksure-90-1",
+ "name": "단기수출보험(선적후) EDI 표준양식(코드포함)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(선적후 (준)포괄)",
+ "kw": [
+  "단기수출보험",
+  "선적후",
+  "EDI",
+  "표준양식",
+  "코드포함",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [EDI] 단기수출보험(선적후 (준)포괄)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=90",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=90",
+   "filename": "EDI표준양식(코드포함).xlsx",
+   "size": 40746
+  }
+ ]
+},
+{
+ "id": "ksure-90-2",
+ "name": "단기수출보험(선적후) EDI 확약서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(선적후 (준)포괄)",
+ "kw": [
+  "단기수출보험",
+  "선적후",
+  "EDI",
+  "확약서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [EDI] 단기수출보험(선적후 (준)포괄)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=90",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=90",
+   "filename": "확약서.hwpx",
+   "size": 11884
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=90",
+   "filename": "확약서.docx",
+   "size": 14255
+  }
+ ]
+},
+{
+ "id": "ksure-90-3",
+ "name": "단기수출보험(선적후) KTNET XML EDI양식",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(선적후 (준)포괄)",
+ "kw": [
+  "단기수출보험",
+  "선적후",
+  "KTNET",
+  "XML",
+  "EDI양식",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [EDI] 단기수출보험(선적후 (준)포괄)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=90",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=5&data_ty_cd=A&ntt_sn=90",
+   "filename": "KTNET_XML_EDI양식.xlsx",
+   "size": 177531
+  }
+ ]
+},
+{
+ "id": "ksure-87-1",
+ "name": "단기수출보험(중소중견Plus+) 청약서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(중소중견Plus+)",
+ "kw": [
+  "단기수출보험",
+  "중소중견Plus",
+  "청약서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 단기수출보험(중소중견Plus+)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=87",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=87",
+   "filename": "단기수출보험(중소중견Plus)청약서.hwpx",
+   "size": 88059
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=87",
+   "filename": "단기수출보험(중소중견Plus)청약서.docx",
+   "size": 41169
+  }
+ ]
+},
+{
+ "id": "ksure-87-2",
+ "name": "단기수출보험 보험금청구권 양수도 승인 신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(중소중견Plus+)",
+ "kw": [
+  "단기수출보험",
+  "보험금청구권",
+  "양수도",
+  "승인",
+  "신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 단기수출보험(중소중견Plus+)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=87",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=5&data_ty_cd=A&ntt_sn=87",
+   "filename": "단기수출보험_보험금청구권_양수도_승인_신청서.hwpx",
+   "size": 18200
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=87",
+   "filename": "단기수출보험_보험금청구권_양수도_승인_신청서.docx",
+   "size": 23722
+  }
+ ]
+},
+{
+ "id": "ksure-86-1",
+ "name": "단기수출보험(수출채권유동화) 매입통지서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(수출채권유동화)",
+ "kw": [
+  "단기수출보험",
+  "수출채권유동화",
+  "매입통지서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [기타서류] 단기수출보험(수출채권유동화)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=86",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=86",
+   "filename": "단기수출보험(수출채권유동화)매입통지서.hwpx",
+   "size": 19544
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=86",
+   "filename": "단기수출보험(수출채권유동화)매입통지서.pdf",
+   "size": 71392
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=86",
+   "filename": "단기수출보험(수출채권유동화)매입통지서.docx",
+   "size": 21216
+  }
+ ]
+},
+{
+ "id": "ksure-86-2",
+ "name": "단기수출보험(수출채권유동화) 보험계약자(매입은행) 변경신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(수출채권유동화)",
+ "kw": [
+  "단기수출보험",
+  "수출채권유동화",
+  "보험계약자",
+  "매입은행",
+  "변경신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [기타서류] 단기수출보험(수출채권유동화)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=86",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=86",
+   "filename": "단기수출보험(수출채권유동화)_보험계약자(매입은행)변경신청서.hwpx",
+   "size": 32856
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=6&data_ty_cd=A&ntt_sn=86",
+   "filename": "단기수출보험(수출채권유동화)_보험계약자(매입은행)변경신청서.pdf",
+   "size": 134437
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=5&data_ty_cd=A&ntt_sn=86",
+   "filename": "단기수출보험(수출채권유동화)_보험계약자(매입은행)변경신청서.docx",
+   "size": 34362
+  }
+ ]
+},
+{
+ "id": "ksure-85-1",
+ "name": "단기수출보험(수출채권유동화) 청약서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(수출채권유동화)",
+ "kw": [
+  "단기수출보험",
+  "수출채권유동화",
+  "청약서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [청약서] 단기수출보험(수출채권유동화)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=85",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=85",
+   "filename": "단기수출보험(수출채권유동화)청약서.hwpx",
+   "size": 25115
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=85",
+   "filename": "단기수출보험(수출채권유동화)청약서.pdf",
+   "size": 148359
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=85",
+   "filename": "단기수출보험(수출채권유동화)청약서.docx",
+   "size": 27611
+  }
+ ]
+},
+{
+ "id": "ksure-85-2",
+ "name": "단기수출보험(수출채권유동화) 재판매특약청약서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(수출채권유동화)",
+ "kw": [
+  "단기수출보험",
+  "수출채권유동화",
+  "재판매특약청약서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [청약서] 단기수출보험(수출채권유동화)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=85",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=85",
+   "filename": "단기수출보험(수출채권유동화)_재판매특약청약서.hwpx",
+   "size": 25325
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=6&data_ty_cd=A&ntt_sn=85",
+   "filename": "단기수출보험(수출채권유동화)_재판매특약청약서.pdf",
+   "size": 152269
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=5&data_ty_cd=A&ntt_sn=85",
+   "filename": "단기수출보험(수출채권유동화)_재판매특약청약서.docx",
+   "size": 27422
+  }
+ ]
+},
+{
+ "id": "ksure-83-1",
+ "name": "단기수출보험(선적전) 청약서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(선적전)",
+ "kw": [
+  "단기수출보험",
+  "선적전",
+  "청약서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청,기타 서류] 단기수출보험(선적전)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=83",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=83",
+   "filename": "단기수출보험(선적전)_청약서.hwpx",
+   "size": 27316
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=83",
+   "filename": "단기수출보험(선적전)_청약서.pdf",
+   "size": 447990
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=83",
+   "filename": "단기수출보험(선적전)_청약서.docx",
+   "size": 29605
+  }
+ ]
+},
+{
+ "id": "ksure-83-2",
+ "name": "단기수출보험(선적전) 수출이행통지서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(선적전)",
+ "kw": [
+  "단기수출보험",
+  "선적전",
+  "수출이행통지서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청,기타 서류] 단기수출보험(선적전)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=83",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=83",
+   "filename": "단기수출보험(선적전)_수출이행통지서.hwpx",
+   "size": 18509
+  },
+  {
+   "type": "pdf",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=6&data_ty_cd=A&ntt_sn=83",
+   "filename": "단기수출보험(선적전)_수출이행통지서.pdf",
+   "size": 103206
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=5&data_ty_cd=A&ntt_sn=83",
+   "filename": "단기수출보험(선적전)_수출이행통지서.docx",
+   "size": 20388
+  }
+ ]
+},
+{
+ "id": "ksure-81-1",
+ "name": "환변동보험 청약서(일반형-선물환)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 청약서",
+ "kw": [
+  "환변동보험",
+  "청약서",
+  "일반형",
+  "선물환",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 청약서",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=81",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=81",
+   "filename": "환변동보험 청약서(일반형-선물환).hwpx",
+   "size": 90282
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=81",
+   "filename": "환변동보험 청약서(일반형-선물환).docx",
+   "size": 16577
+  }
+ ]
+},
+{
+ "id": "ksure-81-2",
+ "name": "환변동보험 청약서(옵션형)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 청약서",
+ "kw": [
+  "환변동보험",
+  "청약서",
+  "옵션형",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 청약서",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=81",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=81",
+   "filename": "환변동보험 청약서(옵션형).hwpx",
+   "size": 106783
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=81",
+   "filename": "환변동보험 청약서(옵션형).docx",
+   "size": 17071
+  }
+ ]
+},
+{
+ "id": "ksure-80",
+ "name": "환변동보험 내용확인 및 추가위험고지문(공통)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 창구청약시 고객보호를 위한 추가서류",
+ "kw": [
+  "환변동보험",
+  "내용확인",
+  "추가위험고지문",
+  "공통",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 창구청약시 고객보호를 위한 추가서류",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=80",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=80",
+   "filename": "환변동보험_내용확인_및_추가위험고지문(공통).hwpx",
+   "size": 40366
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=80",
+   "filename": "환변동보험_내용확인_및_추가위험고지문(공통).docx",
+   "size": 14192
+  }
+ ]
+},
+{
+ "id": "ksure-78-1",
+ "name": "일반형선물환 조기결제신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 조기결제 신청시",
+ "kw": [
+  "일반형선물환",
+  "조기결제신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 조기결제 신청시",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=78",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=78",
+   "filename": "일반형선물환 조기결제신청서.hwpx",
+   "size": 71551
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=78",
+   "filename": "일반형선물환 조기결제신청서.docx",
+   "size": 13483
+  }
+ ]
+},
+{
+ "id": "ksure-78-2",
+ "name": "완전보장옵션형(조기결제형) 조기결제신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 조기결제 신청시",
+ "kw": [
+  "완전보장옵션형",
+  "조기결제형",
+  "조기결제신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 조기결제 신청시",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=78",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=78",
+   "filename": "완전보장옵션형(조기결제형) 조기결제신청서.hwpx",
+   "size": 52321
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=78",
+   "filename": "완전보장옵션형(조기결제형) 조기결제신청서.docx",
+   "size": 10966
+  }
+ ]
+},
+{
+ "id": "ksure-78-3",
+ "name": "환변동보험 조기결제신청에 따른 보험금수령동의서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 조기결제 신청시",
+ "kw": [
+  "환변동보험",
+  "조기결제신청에",
+  "따른",
+  "보험금수령동의서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 조기결제 신청시",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=78",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=6&data_ty_cd=A&ntt_sn=78",
+   "filename": "환변동보험 조기결제신청에 따른 보험금수령동의서.hwpx",
+   "size": 32529
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=5&data_ty_cd=A&ntt_sn=78",
+   "filename": "환변동보험 조기결제신청에 따른 보험금수령동의서.docx",
+   "size": 17422
+  }
+ ]
+},
+{
+ "id": "ksure-77",
+ "name": "환변동보험 분할상환계획서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 분할약정 체결시",
+ "kw": [
+  "환변동보험",
+  "분할상환계획서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 분할약정 체결시",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=77",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=77",
+   "filename": "분할상환계획서.hwpx",
+   "size": 43676
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=77",
+   "filename": "분할상환계획서.docx",
+   "size": 14767
+  }
+ ]
+},
+{
+ "id": "ksure-76",
+ "name": "환변동보험 연대보증인변경신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 연대보증인 변경시",
+ "kw": [
+  "환변동보험",
+  "연대보증인변경신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 연대보증인 변경시",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=76",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=76",
+   "filename": "환변동보험_연대보증인변경신청서.hwpx",
+   "size": 74640
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=76",
+   "filename": "환변동보험_연대보증인변경신청서.docx",
+   "size": 20656
+  }
+ ]
+},
+{
+ "id": "ksure-72",
+ "name": "해외자원개발펀드보험 내용변경승인신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 해외자원개발펀드보험",
+ "kw": [
+  "해외자원개발펀드보험",
+  "내용변경승인신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [내용변경 승인신청서] 해외자원개발펀드보험",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=72",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=72",
+   "filename": "해외자원개발펀드보험_내용변경승인신청서.hwpx",
+   "size": 11251
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=72",
+   "filename": "해외자원개발펀드보험_내용변경승인신청서.docx",
+   "size": 13870
+  }
+ ]
+},
+{
+ "id": "ksure-71",
+ "name": "해외자원개발펀드보험 보험료납부통지서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 해외자원개발펀드보험",
+ "kw": [
+  "해외자원개발펀드보험",
+  "보험료납부통지서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [보험료 납부통지서] 해외자원개발펀드보험",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=71",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=71",
+   "filename": "해외자원개발펀드보험_보험료납부통지서.hwpx",
+   "size": 12407
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=71",
+   "filename": "해외자원개발펀드보험_보험료납부통지서.docx",
+   "size": 14563
+  }
+ ]
+},
+{
+ "id": "ksure-70-1",
+ "name": "해외자원개발펀드보험 청약서(융자등)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 해외자원개발펀드보험",
+ "kw": [
+  "해외자원개발펀드보험",
+  "청약서",
+  "융자등",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [청약서류] 해외자원개발펀드보험",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=70",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=70",
+   "filename": "해외자원개발펀드보험(융자등).hwpx",
+   "size": 22480
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=70",
+   "filename": "해외자원개발펀드보험(융자등).docx",
+   "size": 26659
+  }
+ ]
+},
+{
+ "id": "ksure-70-2",
+ "name": "해외자원개발펀드보험 청약서(주식등)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 해외자원개발펀드보험",
+ "kw": [
+  "해외자원개발펀드보험",
+  "청약서",
+  "주식등",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [청약서류] 해외자원개발펀드보험",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=70",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=70",
+   "filename": "해외자원개발펀드보험(주식등).hwpx",
+   "size": 22118
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=70",
+   "filename": "해외자원개발펀드보험(주식등).docx",
+   "size": 26816
+  }
+ ]
+},
+{
+ "id": "ksure-70-3",
+ "name": "해외자원개발펀드보험 청약서(수익권등)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 해외자원개발펀드보험",
+ "kw": [
+  "해외자원개발펀드보험",
+  "청약서",
+  "수익권등",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [청약서류] 해외자원개발펀드보험",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=70",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=5&data_ty_cd=A&ntt_sn=70",
+   "filename": "해외자원개발펀드보험(수익권등).hwpx",
+   "size": 21708
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=6&data_ty_cd=A&ntt_sn=70",
+   "filename": "해외자원개발펀드보험(수익권등).docx",
+   "size": 25322
+  }
+ ]
+},
+{
+ "id": "ksure-62-1",
+ "name": "해외공사보험 청약서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 해외공사보험",
+ "kw": [
+  "해외공사보험",
+  "청약서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 해외공사보험",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=62",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=62",
+   "filename": "해외공사보험_청약서.hwpx",
+   "size": 18802
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=62",
+   "filename": "해외공사보험_청약서.docx",
+   "size": 24746
+  }
+ ]
+},
+{
+ "id": "ksure-62-2",
+ "name": "해외공사보험 내용변경승인신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 해외공사보험",
+ "kw": [
+  "해외공사보험",
+  "내용변경승인신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청서류] 해외공사보험",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=62",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=62",
+   "filename": "해외공사보험_내용변경승인신청서.hwpx",
+   "size": 16147
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=62",
+   "filename": "해외공사보험_내용변경승인신청서.docx",
+   "size": 20061
+  }
+ ]
+},
+{
+ "id": "ksure-60",
+ "name": "수출신용보증(선적전) 일반보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 수출신용보증 (선적전, 일반보상심사용)",
+ "kw": [
+  "수출신용보증",
+  "선적전",
+  "일반보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 수출신용보증 (선적전, 일반보상심사용)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=60",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=5&data_ty_cd=A&ntt_sn=60",
+   "filename": "수출신용보증(선적전)_일반보상심사_제출서류.hwpx",
+   "size": 95654
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=60",
+   "filename": "수출신용보증(선적전)_일반보상심사_제출서류.docx",
+   "size": 73054
+  }
+ ]
+},
+{
+ "id": "ksure-59",
+ "name": "수출신용보증(선적전) 간편보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 수출신용보증(선적전, 간편보상심사용)",
+ "kw": [
+  "수출신용보증",
+  "선적전",
+  "간편보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 수출신용보증(선적전, 간편보상심사용)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=59",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=59",
+   "filename": "수출신용보증(선적전)_간편보상심사_제출서류.hwpx",
+   "size": 83255
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=59",
+   "filename": "수출신용보증(선적전)_간편보상심사_제출서류.docx",
+   "size": 127153
+  }
+ ]
+},
+{
+ "id": "ksure-58",
+ "name": "수출신용보증(Nego) 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 수출신용보증 (Nego)",
+ "kw": [
+  "수출신용보증",
+  "Nego",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 수출신용보증 (Nego)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=58",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=58",
+   "filename": "수출신용보증(Nego)_보상심사_제출서류.hwp",
+   "size": 179712
+  }
+ ]
+},
+{
+ "id": "ksure-57-1",
+ "name": "수출신용보증(포괄매입) 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 수출신용보증(포괄매입)",
+ "kw": [
+  "수출신용보증",
+  "포괄매입",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 수출신용보증(포괄매입)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=57",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=57",
+   "filename": "수출신용보증(포괄매입)_보상심사_제출서류.hwpx",
+   "size": 99603
+  }
+ ]
+},
+{
+ "id": "ksure-57-2",
+ "name": "수출신용보증(포괄매입) 수출채권 매입내역",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 수출신용보증(포괄매입)",
+ "kw": [
+  "수출신용보증",
+  "포괄매입",
+  "수출채권",
+  "매입내역",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 수출신용보증(포괄매입)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=57",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=57",
+   "filename": "수출신용보증(포괄매입)_수출채권_매입내역.xlsx",
+   "size": 12470
+  }
+ ]
+},
+{
+ "id": "ksure-56",
+ "name": "수입보험(금융기관용·글로벌공급망) 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 수입보험 (금융기관용, 글로벌공급망)",
+ "kw": [
+  "수입보험",
+  "금융기관용",
+  "글로벌공급망",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 수입보험 (금융기관용, 글로벌공급망)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=56",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=56",
+   "filename": "수입보험_보상심사 제출서류.hwpx",
+   "size": 75733
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=56",
+   "filename": "수입보험_보상심사_제출서류.docx",
+   "size": 47216
+  }
+ ]
+},
+{
+ "id": "ksure-55-1",
+ "name": "수출보증보험 보험금 영수증서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 수출보증보험",
+ "kw": [
+  "수출보증보험",
+  "보험금",
+  "영수증서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 수출보증보험",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=55",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=55",
+   "filename": "수출보증보험_보험금_영수증서.hwpx",
+   "size": 11536
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=55",
+   "filename": "수출보증보험_보험금_영수증서.docx",
+   "size": 14207
+  }
+ ]
+},
+{
+ "id": "ksure-55-2",
+ "name": "수출보증보험 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 수출보증보험",
+ "kw": [
+  "수출보증보험",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 수출보증보험",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=55",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=55",
+   "filename": "수출보증보험_보상심사 제출서류.hwpx",
+   "size": 94070
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=4&data_ty_cd=A&ntt_sn=55",
+   "filename": "수출보증보험_보상심사_제출서류.docx",
+   "size": 52457
+  }
+ ]
+},
+{
+ "id": "ksure-53",
+ "name": "부품소재신뢰성보험 사고발생통지서 및 보험금청구서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 부품 · 소재신뢰성보험",
+ "kw": [
+  "부품소재신뢰성보험",
+  "사고발생통지서",
+  "보험금청구서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 부품 · 소재신뢰성보험",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=53",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=53",
+   "filename": "부품소재신뢰성보험_사고발생통지서_및_보험금청구서.hwp",
+   "size": 38912
+  }
+ ]
+},
+{
+ "id": "ksure-51",
+ "name": "단기수출보험(선적후) 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험 (선적후)",
+ "kw": [
+  "단기수출보험",
+  "선적후",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 단기수출보험 (선적후)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=51",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=51",
+   "filename": "단기수출보험(선적후)_보상심사_제출서류.hwp",
+   "size": 194560
+  }
+ ]
+},
+{
+ "id": "ksure-50",
+ "name": "단기수출보험(수출채권유동화) 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험 (수출채권유동화)",
+ "kw": [
+  "단기수출보험",
+  "수출채권유동화",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 단기수출보험 (수출채권유동화)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=50",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=50",
+   "filename": "단기수출보험(수출채권유동화)_보상심사_제출서류.hwp",
+   "size": 160256
+  }
+ ]
+},
+{
+ "id": "ksure-49",
+ "name": "단기수출보험(본지사금융) 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험 (본지사금융)",
+ "kw": [
+  "단기수출보험",
+  "본지사금융",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 단기수출보험 (본지사금융)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=49",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=49",
+   "filename": "단기수출보험(본지사금융)_보상심사_제출서류.hwp",
+   "size": 44032
+  }
+ ]
+},
+{
+ "id": "ksure-48",
+ "name": "중소중견Plus보험 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험 (중소중견Plus+)",
+ "kw": [
+  "중소중견Plus보험",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 단기수출보험 (중소중견Plus+)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=48",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=48",
+   "filename": "중소중견Plus보험_보상심사_제출서류.hwp",
+   "size": 195584
+  }
+ ]
+},
+{
+ "id": "ksure-47",
+ "name": "단기수출보험(단체보험) 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(단체보험)",
+ "kw": [
+  "단기수출보험",
+  "단체보험",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 단기수출보험(단체보험)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=47",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=47",
+   "filename": "단기수출보험(단체보험)_보상심사_제출서류.hwp",
+   "size": 184832
+  }
+ ]
+},
+{
+ "id": "ksure-46",
+ "name": "수출신용보증(선적후) 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 수출신용보증 (선적후)",
+ "kw": [
+  "수출신용보증",
+  "선적후",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 수출신용보증 (선적후)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=46",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=46",
+   "filename": "수출신용보증(선적후)_보상심사_제출서류.hwp",
+   "size": 163840
+  }
+ ]
+},
+{
+ "id": "ksure-45",
+ "name": "수출신용보증(매입) 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 수출신용보증(매입)",
+ "kw": [
+  "수출신용보증",
+  "매입",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 수출신용보증(매입)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=45",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=45",
+   "filename": "수출신용보증(매입)_보상심사_제출서류.hwp",
+   "size": 101376
+  }
+ ]
+},
+{
+ "id": "ksure-44",
+ "name": "단기수출보험(농수산물패키지) 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(농수산물패키지)",
+ "kw": [
+  "단기수출보험",
+  "농수산물패키지",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 단기수출보험(농수산물패키지)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=44",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=44",
+   "filename": "단기수출보험(농수산물패키지)_보상심사_제출서류.hwp",
+   "size": 196096
+  }
+ ]
+},
+{
+ "id": "ksure-43",
+ "name": "단기수출보험(농수산물패키지) 수입국 검역위험 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험 (농수산물패키지) 수입국 검역위험",
+ "kw": [
+  "단기수출보험",
+  "농수산물패키지",
+  "수입국",
+  "검역위험",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 단기수출보험 (농수산물패키지) 수입국 검역위험",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=43",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=43",
+   "filename": "단기수출보험(농수산물패키지)_수입국_검역위험_보상심사_제출서류.hwp",
+   "size": 158720
+  }
+ ]
+},
+{
+ "id": "ksure-42",
+ "name": "무역클레임 위험담보 특약 보험금청구서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 무역클레임 위험담보 특약",
+ "kw": [
+  "무역클레임",
+  "위험담보",
+  "특약",
+  "보험금청구서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 무역클레임 위험담보 특약",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=42",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=42",
+   "filename": "무역클레임_위험담보_특약_보험금청구서.hwp",
+   "size": 13824
+  }
+ ]
+},
+{
+ "id": "ksure-41",
+ "name": "중장기수출보험(공급자신용) 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 중장기수출보험 (공급자신용)",
+ "kw": [
+  "중장기수출보험",
+  "공급자신용",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 중장기수출보험 (공급자신용)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=41",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=41",
+   "filename": "중장기수출보험(공급자신용)_보상심사_제출서류.hwpx",
+   "size": 23766
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=41",
+   "filename": "중장기수출보험(공급자신용)_보상심사_제출서류.docx",
+   "size": 28774
+  }
+ ]
+},
+{
+ "id": "ksure-40",
+ "name": "중장기수출보험(구매자신용) 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 중장기수출보험 (구매자신용)",
+ "kw": [
+  "중장기수출보험",
+  "구매자신용",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 중장기수출보험 (구매자신용)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=40",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=40",
+   "filename": "중장기수출보험(구매자신용)_보상심사_제출서류.hwpx",
+   "size": 23034
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=40",
+   "filename": "중장기수출보험(구매자신용)_보상심사_제출서류.docx",
+   "size": 27685
+  }
+ ]
+},
+{
+ "id": "ksure-39",
+ "name": "해외공사보험 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 해외공사보험",
+ "kw": [
+  "해외공사보험",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 해외공사보험",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=39",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=39",
+   "filename": "해외공사보험_보상심사_제출서류.hwp",
+   "size": 20480
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=39",
+   "filename": "해외공사보험_보상심사_제출서류.docx",
+   "size": 28483
+  }
+ ]
+},
+{
+ "id": "ksure-38",
+ "name": "해외투자보험(주식·대출금·보증채무) 보상심사 제출서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 해외투자보험(주식, 대출금, 보증채무)",
+ "kw": [
+  "해외투자보험",
+  "주식",
+  "대출금",
+  "보증채무",
+  "보상심사",
+  "제출서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 해외투자보험(주식, 대출금, 보증채무)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=38",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=38",
+   "filename": "해외투자보험_보상심사_제출서류.hwp",
+   "size": 20480
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=38",
+   "filename": "해외투자보험_보상심사_제출서류.docx",
+   "size": 28468
+  }
+ ]
+},
+{
+ "id": "ksure-84-1",
+ "name": "단기수출보험(농수산물패키지) 청약서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 단기수출보험(농수산물패키지)",
+ "kw": [
+  "단기수출보험",
+  "농수산물패키지",
+  "청약서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · [신청,기타 서류] 단기수출보험(농수산물패키지)",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=84",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=2&data_ty_cd=A&ntt_sn=84",
+   "filename": "단기수출보험(농수산물패키지)청약서.hwpx",
+   "size": 85473
+  },
+  {
+   "type": "docx",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=84",
+   "filename": "단기수출보험(농수산물패키지)청약서.docx",
+   "size": 41601
+  }
+ ]
+},
+{
+ "id": "ksure-34",
+ "name": "해외채권 회수불능 확인신청서",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 해외채권 회수불능 확인",
+ "kw": [
+  "해외채권",
+  "회수불능",
+  "확인신청서",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 해외채권 회수불능 확인",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=34",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=34",
+   "filename": "해외채권회수불능확인신청서.hwp",
+   "size": 12288
+  }
+ ]
+},
+{
+ "id": "ksure-36",
+ "name": "해외채권 회수대행 채권 관련 서류",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 해외채권회수대행",
+ "kw": [
+  "해외채권",
+  "회수대행",
+  "채권",
+  "관련",
+  "서류",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 해외채권회수대행",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=36",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=1&data_ty_cd=A&ntt_sn=36",
+   "filename": "채권관련서류.hwp",
+   "size": 67072
+  }
+ ]
+},
+{
+ "id": "ksure-37-1",
+ "name": "채권양도증서(수출자 및 매입은행용)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 채권양도증서",
+ "kw": [
+  "채권양도증서",
+  "수출자",
+  "매입은행용",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 채권양도증서",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=37",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=3&data_ty_cd=A&ntt_sn=37",
+   "filename": "채권양도증서_수출자및매입은행용.hwp",
+   "size": 25600
+  }
+ ]
+},
+{
+ "id": "ksure-37-2",
+ "name": "채권양도증서(매입은행용)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 채권양도증서",
+ "kw": [
+  "채권양도증서",
+  "매입은행용",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 채권양도증서",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=37",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=5&data_ty_cd=A&ntt_sn=37",
+   "filename": "채권양도증서_매입은행용.hwp",
+   "size": 25088
+  }
+ ]
+},
+{
+ "id": "ksure-37-3",
+ "name": "채권양도증서(수출자용)",
+ "cat": "금융·은행",
+ "agency": "한국무역보험공사",
+ "source": "한국무역보험공사 신청서류",
+ "basis": "한국무역보험공사 신청서류 · 채권양도증서",
+ "kw": [
+  "채권양도증서",
+  "수출자용",
+  "한국무역보험공사",
+  "무역보험",
+  "K-SURE"
+ ],
+ "note": "한국무역보험공사 신청서류 · 채권양도증서",
+ "page": "https://www.ksure.or.kr/rh-kr/bbs/i-336/detail.do?ntt_sn=37",
+ "pageLabel": "한국무역보험공사 신청서류 보기",
+ "type": "ksure",
+ "formats": [
+  {
+   "type": "hwp",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-336/down.do?bbs_id=1012&atfile_sn=8&data_ty_cd=A&ntt_sn=37",
+   "filename": "채권양도증서_수출자용.hwp",
+   "size": 60416
+  }
+ ]
+},
+{
+ "id": "life6-payslip-error-objection",
+ "name": "급여명세서 오류 이의 신청서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "급여명세서",
+  "급여오류",
+  "급여이의",
+  "명세서오류",
+  "임금정정",
+  "급여차액",
+  "급여누락"
+ ],
+ "note": "급여명세서 오류 이의 신청서. 오류 항목·근거·정정 요청액·접수.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-payslip-error-objection.docx",
+   "size": 40923,
+   "filename": "life6-payslip-error-objection.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "직장·급여·복리후생"
+},
+{
+ "id": "life6-salary-account-change",
+ "name": "급여 이체 계좌 변경 신청서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "급여계좌",
+  "계좌변경",
+  "급여이체",
+  "통장변경",
+  "예금계좌",
+  "급여계좌변경",
+  "월급계좌"
+ ],
+ "note": "급여 이체 계좌 변경 신청서. 기존·변경 계좌·적용 월·서명.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-salary-account-change.docx",
+   "size": 39988,
+   "filename": "life6-salary-account-change.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "직장·급여·복리후생"
+},
+{
+ "id": "life6-side-job-approval",
+ "name": "겸업·부업 승인 신청서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "겸업",
+  "부업",
+  "부업신고",
+  "겸직",
+  "투잡",
+  "겸업승인",
+  "N잡"
+ ],
+ "note": "겸업·부업 승인 신청서. 겸업 업체·업무·시간·이해충돌 확인·서명.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-side-job-approval.docx",
+   "size": 40477,
+   "filename": "life6-side-job-approval.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "직장·급여·복리후생"
+},
+{
+ "id": "life6-overtime-preapproval",
+ "name": "연장·휴일근로 사전 승인 요청서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "연장근로",
+  "야근",
+  "휴일근무",
+  "잔업",
+  "사전승인",
+  "연장수당",
+  "특근"
+ ],
+ "note": "연장·휴일근로 사전 승인 요청서. 일자·시간·사유·승인·실적.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-overtime-preapproval.xlsx",
+   "size": 10722,
+   "filename": "life6-overtime-preapproval.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "직장·급여·복리후생"
+},
+{
+ "id": "life6-self-development-grant",
+ "name": "자기계발비·교육비 지원 신청서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "자기계발비",
+  "교육비지원",
+  "자기개발비",
+  "교육비청구",
+  "자격증지원",
+  "강의수강",
+  "학원비지원"
+ ],
+ "note": "자기계발비·교육비 지원 신청서. 과정·비용·증빙·승인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-self-development-grant.xlsx",
+   "size": 10775,
+   "filename": "life6-self-development-grant.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "직장·급여·복리후생"
+},
+{
+ "id": "life6-health-check-leave",
+ "name": "건강검진 휴가 신청서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "건강검진",
+  "검진휴가",
+  "건강검진휴가",
+  "종합검진",
+  "검진신청",
+  "반차",
+  "공가"
+ ],
+ "note": "건강검진 휴가 신청서. 검진 일시·기관·종류·휴가 구분·승인.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-health-check-leave.docx",
+   "size": 40044,
+   "filename": "life6-health-check-leave.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "직장·급여·복리후생"
+},
+{
+ "id": "life6-temp-staff-support",
+ "name": "업무 보조·대체인력 지원 요청서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "대체인력",
+  "업무대행",
+  "업무보조",
+  "인력지원",
+  "공백지원",
+  "업무백업",
+  "대체근무"
+ ],
+ "note": "업무 보조·대체인력 지원 요청서. 부재 기간·맡길 업무·인력 형태·승인.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-temp-staff-support.docx",
+   "size": 40603,
+   "filename": "life6-temp-staff-support.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "직장·급여·복리후생"
+},
+{
+ "id": "life6-job-duty-confirmation",
+ "name": "직무·업무 분장 확인서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "직무분장",
+  "업무분장",
+  "직무확인서",
+  "업무범위",
+  "담당업무",
+  "역할분담",
+  "직무기술"
+ ],
+ "note": "직무·업무 분장 확인서. 주·부수 업무·책임 범위·보고 선·서명.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-job-duty-confirmation.docx",
+   "size": 40399,
+   "filename": "life6-job-duty-confirmation.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "직장·급여·복리후생"
+},
+{
+ "id": "life6-transfer-request",
+ "name": "부서 이동·전보 희망 신청서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "전보희망",
+  "부서이동",
+  "부서이동신청",
+  "전보신청",
+  "순환근무",
+  "배치전환",
+  "희망부서"
+ ],
+ "note": "부서 이동·전보 희망 신청서. 희망 부서·시기·사유·역량·면담.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-transfer-request.docx",
+   "size": 40322,
+   "filename": "life6-transfer-request.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "직장·급여·복리후생"
+},
+{
+ "id": "life6-severance-mid-settlement",
+ "name": "퇴직금 중간정산 사유 확인서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "퇴직금중간정산",
+  "중간정산",
+  "퇴직금정산",
+  "퇴직금사유",
+  "주택구입퇴직금",
+  "전세퇴직금",
+  "요양퇴직금"
+ ],
+ "note": "퇴직금 중간정산 사유 확인서. 법정 사유·발생일·증빙·신청.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-severance-mid-settlement.xlsx",
+   "size": 10637,
+   "filename": "life6-severance-mid-settlement.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "직장·급여·복리후생"
+},
+{
+ "id": "life6-yearend-proof-tracker",
+ "name": "연말정산 공제 증빙 수집 정리표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "연말정산",
+  "공제증빙",
+  "증빙수집",
+  "의료비공제",
+  "교육비공제",
+  "기부금",
+  "간소화"
+ ],
+ "note": "연말정산 공제 증빙 수집 정리표. 공제 항목별 증빙·한도·제출 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-yearend-proof-tracker.xlsx",
+   "size": 13939,
+   "filename": "life6-yearend-proof-tracker.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "세무·연말정산·증빙 관리"
+},
+{
+ "id": "life6-tax-calendar",
+ "name": "월별 세금 납부 일정표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "세금일정",
+  "납부일정",
+  "세금달력",
+  "부가세일정",
+  "원천세일정",
+  "신고기한",
+  "납부기한"
+ ],
+ "note": "월별 세금 납부 일정표. 월별 신고 대상·기한·예상 세액·납부 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-tax-calendar.xlsx",
+   "size": 13373,
+   "filename": "life6-tax-calendar.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "세무·연말정산·증빙 관리"
+},
+{
+ "id": "life6-withholding-checklist",
+ "name": "원천세 신고·납부 준비 체크리스트",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "원천세",
+  "원천징수",
+  "원천세신고",
+  "지급명세서",
+  "원천세납부",
+  "프리랜서원천",
+  "3.3%"
+ ],
+ "note": "원천세 신고·납부 준비 체크리스트. 대상·집계·계산·신고·지급명세서.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-withholding-checklist.xlsx",
+   "size": 11734,
+   "filename": "life6-withholding-checklist.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "세무·연말정산·증빙 관리"
+},
+{
+ "id": "life6-business-expense-book",
+ "name": "사업소득 경비 정리 장부",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "사업소득",
+  "경리장부",
+  "경비장부",
+  "사업장부",
+  "프리랜서장부",
+  "수입지출",
+  "기장"
+ ],
+ "note": "사업소득 경비 정리 장부. 날짜·거래처·수입·경비·증빙·잔액.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-business-expense-book.xlsx",
+   "size": 13795,
+   "filename": "life6-business-expense-book.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "세무·연말정산·증빙 관리"
+},
+{
+ "id": "life6-freelancer-withholding",
+ "name": "프리랜서 원천징수 확인·정산표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "프리랜서",
+  "원천징수",
+  "3.3%",
+  "용역비",
+  "사업소득",
+  "원천징수영수증",
+  "프리랜서정산"
+ ],
+ "note": "프리랜서 원천징수 확인·정산표. 거래처별 지급액·원천세·실수령·신고 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-freelancer-withholding.xlsx",
+   "size": 13412,
+   "filename": "life6-freelancer-withholding.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "세무·연말정산·증빙 관리"
+},
+{
+ "id": "life6-income-tax-checklist",
+ "name": "종합소득세 신고 준비 체크리스트",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "종합소득세",
+  "종소세",
+  "5월신고",
+  "소득세신고",
+  "확정신고",
+  "종합소득",
+  "소득세"
+ ],
+ "note": "종합소득세 신고 준비 체크리스트. 대상·소득 자료·공제·신고·납부.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-income-tax-checklist.xlsx",
+   "size": 12374,
+   "filename": "life6-income-tax-checklist.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "세무·연말정산·증빙 관리"
+},
+{
+ "id": "life6-expense-receipt-organizer",
+ "name": "경비 증빙 영수증 정리표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "경비증빙",
+  "영수증정리",
+  "영수증정리표",
+  "경비처리",
+  "적격증빙",
+  "매입증빙",
+  "지출증빙"
+ ],
+ "note": "경비 증빙 영수증 정리표. 날짜·거래처·항목·증빙·용도·합계.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-expense-receipt-organizer.xlsx",
+   "size": 13736,
+   "filename": "life6-expense-receipt-organizer.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "세무·연말정산·증빙 관리"
+},
+{
+ "id": "life6-simple-book-ledger",
+ "name": "간편장부 수입·지출 기록부",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "간편장부",
+  "수입지출부",
+  "금전출납부",
+  "현금출납부",
+  "장부기록",
+  "매출장부",
+  "가계부사업"
+ ],
+ "note": "간편장부 수입·지출 기록부. 날짜·적요·수입·지출·잔액·결산.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-simple-book-ledger.xlsx",
+   "size": 13661,
+   "filename": "life6-simple-book-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "세무·연말정산·증빙 관리"
+},
+{
+ "id": "life6-tax-consult-memo",
+ "name": "세무 상담 준비 메모",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "세무상담",
+  "세무사상담",
+  "세금상담",
+  "상담메모",
+  "절세상담",
+  "세무질문",
+  "홈택스상담"
+ ],
+ "note": "세무 상담 준비 메모. 상황·질문·준비 서류·상담 결과.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-tax-consult-memo.docx",
+   "size": 40463,
+   "filename": "life6-tax-consult-memo.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "세무·연말정산·증빙 관리"
+},
+{
+ "id": "life6-housing-tax-deduction",
+ "name": "주택자금·월세액 공제 준비표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "주택자금공제",
+  "월세액공제",
+  "월세공제",
+  "전세자금",
+  "주택소득공제",
+  "연말정산월세",
+  "주택자금"
+ ],
+ "note": "주택자금·월세액 공제 준비표. 대상 요건·지출·증빙·공제 신청.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-housing-tax-deduction.xlsx",
+   "size": 12963,
+   "filename": "life6-housing-tax-deduction.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "세무·연말정산·증빙 관리"
+},
+{
+ "id": "life6-child-pickup-proxy",
+ "name": "자녀 등·하원 대리인 지정 동의서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "등하원",
+  "하원동의",
+  "대리인지정",
+  "픽업동의",
+  "원생동의서",
+  "인계동의",
+  "등원"
+ ],
+ "note": "자녀 등·하원 대리인 지정 동의서. 아동·대리인 정보·기간·서명.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-child-pickup-proxy.docx",
+   "size": 40357,
+   "filename": "life6-child-pickup-proxy.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "육아·자녀·학교 생활"
+},
+{
+ "id": "life6-parenting-role-division",
+ "name": "부부 육아 역할 분담표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "육아분담",
+  "역할분담",
+  "육아역할",
+  "집안일분담",
+  "육아계획",
+  "부부육아",
+  "아이돌봄분담"
+ ],
+ "note": "부부 육아 역할 분담표. 요일·시간별 담당·예외 규칙·점검·서명.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-parenting-role-division.xlsx",
+   "size": 12278,
+   "filename": "life6-parenting-role-division.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "육아·자녀·학교 생활"
+},
+{
+ "id": "life6-child-allowance-tracker",
+ "name": "자녀 용돈·생활비 관리 기록표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "용돈",
+  "용돈기입장",
+  "자녀용돈",
+  "용돈관리",
+  "아이용돈",
+  "용돈기록",
+  "생활비관리"
+ ],
+ "note": "자녀 용돈·생활비 관리 기록표. 용돈 약속·날짜별 수입·지출·저축·점검.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-child-allowance-tracker.xlsx",
+   "size": 13998,
+   "filename": "life6-child-allowance-tracker.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "육아·자녀·학교 생활"
+},
+{
+ "id": "life6-child-vaccine-medical",
+ "name": "자녀 예방접종·병원 진료 기록표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "예방접종",
+  "접종기록",
+  "영유아검진",
+  "병원진료",
+  "진료기록",
+  "아이병원",
+  "접종일정"
+ ],
+ "note": "자녀 예방접종·병원 진료 기록표. 접종 이력·진료·투약·다음 일정.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-child-vaccine-medical.xlsx",
+   "size": 14167,
+   "filename": "life6-child-vaccine-medical.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "육아·자녀·학교 생활"
+},
+{
+ "id": "life6-child-phone-agreement",
+ "name": "자녀 휴대폰 사용 규칙 약정서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "휴대폰규칙",
+  "스마트폰약속",
+  "휴대폰약정",
+  "자녀휴대폰",
+  "스마트폰사용",
+  "게임시간",
+  "미디어약속"
+ ],
+ "note": "자녀 휴대폰 사용 규칙 약정서. 사용 시간·장소·규칙·벌칙·서명.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-child-phone-agreement.docx",
+   "size": 40185,
+   "filename": "life6-child-phone-agreement.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "육아·자녀·학교 생활"
+},
+{
+ "id": "life6-child-support-agreement",
+ "name": "양육비 지급 합의서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "양육비",
+  "양육비합의",
+  "양육비지급",
+  "양육비약정",
+  "자녀양육비",
+  "양육비계좌",
+  "이혼양육비"
+ ],
+ "note": "양육비 지급 합의서. 부모·자녀·양육 담당·금액·기한·계좌·서명.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-child-support-agreement.docx",
+   "size": 40471,
+   "filename": "life6-child-support-agreement.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "육아·자녀·학교 생활"
+},
+{
+ "id": "life6-temp-childcare-consent",
+ "name": "아이 임시 보호 위탁 동의서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "임시보호",
+  "아이맡김",
+  "보육위탁",
+  "임시돌봄",
+  "베이비시터",
+  "아이돌봄동의",
+  "긴급돌봄"
+ ],
+ "note": "아이 임시 보호 위탁 동의서. 아동·수탁자·기간·응급 조치·서명.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-temp-childcare-consent.docx",
+   "size": 40390,
+   "filename": "life6-temp-childcare-consent.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "육아·자녀·학교 생활"
+},
+{
+ "id": "life6-tuition-autopay-cancel",
+ "name": "교습비 자동이체 해지·변경 요청서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "교습비",
+  "학원비",
+  "자동이체해지",
+  "학원해지",
+  "학원환불",
+  "교습비반환",
+  "학원자동이체"
+ ],
+ "note": "교습비 자동이체 해지·변경 요청서. 학원·결제 정보·정산·접수.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-tuition-autopay-cancel.docx",
+   "size": 40311,
+   "filename": "life6-tuition-autopay-cancel.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "육아·자녀·학교 생활"
+},
+{
+ "id": "life6-afterschool-care-checklist",
+ "name": "방과후·돌봄 신청 준비 체크리스트",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "방과후",
+  "돌봄교실",
+  "초등돌봄",
+  "다함께돌봄",
+  "방과후신청",
+  "돌봄신청",
+  "늘봄학교"
+ ],
+ "note": "방과후·돌봄 신청 준비 체크리스트. 일정·프로그램·서류·결과 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-afterschool-care-checklist.xlsx",
+   "size": 11865,
+   "filename": "life6-afterschool-care-checklist.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "육아·자녀·학교 생활"
+},
+{
+ "id": "life6-child-health-info",
+ "name": "자녀 건강 상태·응급 연락 안내서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "건강상태",
+  "응급연락",
+  "알레르기안내",
+  "아동건강",
+  "복용약",
+  "병력안내",
+  "건강안내서"
+ ],
+ "note": "자녀 건강 상태·응급 연락 안내서. 병력·알레르기·복용약·응급 조치·동의.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-child-health-info.docx",
+   "size": 40318,
+   "filename": "life6-child-health-info.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "육아·자녀·학교 생활"
+},
+{
+ "id": "life6-flight-hotel-change-request",
+ "name": "항공권·숙소 예약 취소·변경 요청서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "항공권취소",
+  "숙소취소",
+  "예약취소",
+  "항공권변경",
+  "호텔변경",
+  "예약변경",
+  "숙박취소"
+ ],
+ "note": "항공권·숙소 예약 취소·변경 요청서. 예약 정보·변경 내용·위약금·환불 계좌.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-flight-hotel-change-request.docx",
+   "size": 40310,
+   "filename": "life6-flight-hotel-change-request.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "여행·휴가·해외출장"
+},
+{
+ "id": "life6-trip-cancellation-fee",
+ "name": "여행 취소 위약금 계산표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "여행취소",
+  "위약금",
+  "위약금계산",
+  "여행환불",
+  "취소수수료",
+  "여행위약금",
+  "숙박위약금"
+ ],
+ "note": "여행 취소 위약금 계산표. 취소 시점·약관 기준·계산·이의.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-trip-cancellation-fee.xlsx",
+   "size": 10771,
+   "filename": "life6-trip-cancellation-fee.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "여행·휴가·해외출장"
+},
+{
+ "id": "life6-travel-insurance-check",
+ "name": "여행 보험 보장 확인표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "여행자보험",
+  "여행보험",
+  "해외여행보험",
+  "카드보험",
+  "보장확인",
+  "휴대품보험",
+  "배상책임"
+ ],
+ "note": "여행 보험 보장 확인표. 보장 항목·한도·면책·청구·비상 연락처.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-travel-insurance-check.xlsx",
+   "size": 11532,
+   "filename": "life6-travel-insurance-check.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "여행·휴가·해외출장"
+},
+{
+ "id": "life6-tour-complaint-claim",
+ "name": "패키지 여행 불만·보상 요청서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "패키지여행",
+  "여행불만",
+  "여행보상",
+  "여행사민원",
+  "여행피해",
+  "여행환불",
+  "일정변경"
+ ],
+ "note": "패키지 여행 불만·보상 요청서. 문제 내용·계약 차이·요구 금액·증빙.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-tour-complaint-claim.docx",
+   "size": 40633,
+   "filename": "life6-tour-complaint-claim.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "여행·휴가·해외출장"
+},
+{
+ "id": "life6-hotel-room-complaint",
+ "name": "숙소 객실 문제 신고·보상 요청서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "호텔불만",
+  "숙소불만",
+  "객실문제",
+  "숙소보상",
+  "호텔환불",
+  "숙박문제",
+  "펜션불만"
+ ],
+ "note": "숙소 객실 문제 신고·보상 요청서. 문제 내용·시각·조치·보상 요청·증빙.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-hotel-room-complaint.docx",
+   "size": 40469,
+   "filename": "life6-hotel-room-complaint.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "여행·휴가·해외출장"
+},
+{
+ "id": "life6-travel-cost-sharing",
+ "name": "여행 동행 비용 분담 합의서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "여행경비",
+  "비용분담",
+  "동행분담",
+  "여행정산",
+  "공동경비",
+  "여행비나누기",
+  "동행합의"
+ ],
+ "note": "여행 동행 비용 분담 합의서. 공동 경비·분담 기준·정산·서명.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-travel-cost-sharing.docx",
+   "size": 40592,
+   "filename": "life6-travel-cost-sharing.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "여행·휴가·해외출장"
+},
+{
+ "id": "life6-domestic-trip-packing",
+ "name": "국내 여행 짐 싸기 체크리스트",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "국내여행",
+  "짐싸기",
+  "여행준비물",
+  "캠핑준비물",
+  "차박준비",
+  "여행체크리스트",
+  "패킹"
+ ],
+ "note": "국내 여행 짐 싸기 체크리스트. 숙소·계절별 준비물·출발 전 점검.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-domestic-trip-packing.xlsx",
+   "size": 12622,
+   "filename": "life6-domestic-trip-packing.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "여행·휴가·해외출장"
+},
+{
+ "id": "life6-trip-itinerary-change",
+ "name": "여행 일정 변경 합의서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "일정변경",
+  "여행일정",
+  "동행변경",
+  "일정합의",
+  "여행변경",
+  "일정취소",
+  "여행계획변경"
+ ],
+ "note": "여행 일정 변경 합의서. 변경 전·후 일정·비용 부담·서명.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-trip-itinerary-change.docx",
+   "size": 40281,
+   "filename": "life6-trip-itinerary-change.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "여행·휴가·해외출장"
+},
+{
+ "id": "life6-rental-car-inspection",
+ "name": "렌터카 인수·반납 점검표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "렌터카",
+  "차량인수",
+  "차량반납",
+  "렌트카점검",
+  "렌터카반납",
+  "차량점검",
+  "렌트차량"
+ ],
+ "note": "렌터카 인수·반납 점검표. 외관·연료·부속품·사진·서명.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-rental-car-inspection.xlsx",
+   "size": 11828,
+   "filename": "life6-rental-car-inspection.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "여행·휴가·해외출장"
+},
+{
+ "id": "life6-leave-handover",
+ "name": "휴가 전 업무 인수인계서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "휴가인수인계",
+  "업무인수인계",
+  "휴가전정리",
+  "부재인계",
+  "출장인계",
+  "인수인계서",
+  "휴가대행"
+ ],
+ "note": "휴가 전 업무 인수인계서. 담당·진행 업무·긴급 연락·복귀 후 확인.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-leave-handover.docx",
+   "size": 40348,
+   "filename": "life6-leave-handover.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "여행·휴가·해외출장"
+},
+{
+ "id": "life6-tenant-repair-request",
+ "name": "임차인 수리·보수 요청서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "수리요청",
+  "보수요청",
+  "임차인수리",
+  "집주인수리",
+  "누수요청",
+  "보일러수리",
+  "하자수리"
+ ],
+ "note": "임차인 수리·보수 요청서. 고장 부위·내용·사진·요청 일정·접수.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-tenant-repair-request.docx",
+   "size": 40521,
+   "filename": "life6-tenant-repair-request.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "부동산·주거·임대 관리"
+},
+{
+ "id": "life6-lease-renewal-request",
+ "name": "임대차 계약 갱신 요청서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "갱신요청",
+  "임대차갱신",
+  "계약연장",
+  "재계약",
+  "갱신요구권",
+  "임대차연장",
+  "전세연장"
+ ],
+ "note": "임대차 계약 갱신 요청서. 만료일·갱신 기간·조건·요청·접수.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-lease-renewal-request.docx",
+   "size": 40172,
+   "filename": "life6-lease-renewal-request.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "부동산·주거·임대 관리"
+},
+{
+ "id": "life6-lease-renewal-refusal",
+ "name": "임대차 계약 갱신 거절·변경 통지서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "갱신거절",
+  "임대차거절",
+  "계약만료통지",
+  "갱신거부",
+  "임대차통지",
+  "명도통지",
+  "퇴거통지"
+ ],
+ "note": "임대차 계약 갱신 거절·변경 통지서. 거절 사유·변경 조건·명도 기한.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-lease-renewal-refusal.docx",
+   "size": 40284,
+   "filename": "life6-lease-renewal-refusal.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "부동산·주거·임대 관리"
+},
+{
+ "id": "life6-rent-payment-history",
+ "name": "전월세 납부 내역 확인서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "월세납부",
+  "전월세납부",
+  "임대료납부",
+  "납부확인서",
+  "월세내역",
+  "임대료내역",
+  "월세확인"
+ ],
+ "note": "전월세 납부 내역 확인서. 월별 납부·연체·확인 서명.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-rent-payment-history.xlsx",
+   "size": 10899,
+   "filename": "life6-rent-payment-history.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "부동산·주거·임대 관리"
+},
+{
+ "id": "life6-moveout-restoration",
+ "name": "임차인 퇴거 원상복구 확인서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "원상복구",
+  "퇴거확인서",
+  "보증금반환",
+  "체크아웃",
+  "임대차종료",
+  "집상태확인",
+  "퇴실확인"
+ ],
+ "note": "임차인 퇴거 원상복구 확인서. 점검 항목·파손 합의·보증금 반환·서명.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-moveout-restoration.docx",
+   "size": 40915,
+   "filename": "life6-moveout-restoration.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "부동산·주거·임대 관리"
+},
+{
+ "id": "life6-move-utility-settlement",
+ "name": "도시가스·전기·수도 이사 정산 확인표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "이사정산",
+  "공과금정산",
+  "전기정산",
+  "도시가스정산",
+  "수도정산",
+  "이사공과금",
+  "명의변경"
+ ],
+ "note": "도시가스·전기·수도 이사 정산 확인표. 검침·금액·명의 변경·정산·확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-move-utility-settlement.xlsx",
+   "size": 11477,
+   "filename": "life6-move-utility-settlement.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "부동산·주거·임대 관리"
+},
+{
+ "id": "life6-movein-moveout-report",
+ "name": "입주·퇴거 관리사무소 신고서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "입주신고",
+  "퇴거신고",
+  "관리사무소",
+  "입주관리",
+  "아파트입주",
+  "이사신고",
+  "전입"
+ ],
+ "note": "입주·퇴거 관리사무소 신고서. 세대·차량·시설·확인·접수.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-movein-moveout-report.docx",
+   "size": 40118,
+   "filename": "life6-movein-moveout-report.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "부동산·주거·임대 관리"
+},
+{
+ "id": "life6-rental-income-ledger",
+ "name": "주택 임대 수익·경비 관리표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "임대수익",
+  "임대소득",
+  "월세수입",
+  "임대경비",
+  "주택임대",
+  "임대관리",
+  "임대장부"
+ ],
+ "note": "주택 임대 수익·경비 관리표. 월별 월세·경비·순수익·연간 결산.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-rental-income-ledger.xlsx",
+   "size": 13494,
+   "filename": "life6-rental-income-ledger.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "부동산·주거·임대 관리"
+},
+{
+ "id": "life6-landlord-default-check",
+ "name": "임대인 체납·권리 확인 체크리스트",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "임대인체납",
+  "등기부확인",
+  "권리확인",
+  "전세위험",
+  "체납확인",
+  "집주인확인",
+  "신탁등기"
+ ],
+ "note": "임대인 체납·권리 확인 체크리스트. 등기부·체납·신분·보증금 비율 점검.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-landlord-default-check.xlsx",
+   "size": 11733,
+   "filename": "life6-landlord-default-check.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "부동산·주거·임대 관리"
+},
+{
+ "id": "life6-condo-fee-check",
+ "name": "공동주택 관리비 항목 점검표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "관리비",
+  "아파트관리비",
+  "관리비점검",
+  "관리비이의",
+  "공동주택관리비",
+  "관리비고지서",
+  "관리비확인"
+ ],
+ "note": "공동주택 관리비 항목 점검표. 항목별 전월 비교·사용량·이의·문의.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-condo-fee-check.xlsx",
+   "size": 12236,
+   "filename": "life6-condo-fee-check.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "부동산·주거·임대 관리"
+},
+{
+ "id": "life6-retirement-prep-checklist",
+ "name": "퇴직 준비 체크리스트",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "퇴직준비",
+  "퇴직체크리스트",
+  "은퇴준비",
+  "퇴직후",
+  "정년퇴직",
+  "명예퇴직",
+  "퇴직절차"
+ ],
+ "note": "퇴직 준비 체크리스트. 회사 정산·세금·보험·연금·생활 재설계.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-retirement-prep-checklist.xlsx",
+   "size": 11762,
+   "filename": "life6-retirement-prep-checklist.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "은퇴·노후·건강 관리"
+},
+{
+ "id": "life6-pension-irp-tracker",
+ "name": "연금저축·IRP 납입 관리표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "연금저축",
+  "IRP",
+  "퇴직연금",
+  "연금납입",
+  "세액공제연금",
+  "노후연금",
+  "개인연금"
+ ],
+ "note": "연금저축·IRP 납입 관리표. 월별 납입·세액공제·한도·연말 확인.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-pension-irp-tracker.xlsx",
+   "size": 13382,
+   "filename": "life6-pension-irp-tracker.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "은퇴·노후·건강 관리"
+},
+{
+ "id": "life6-retirement-budget",
+ "name": "노후 생활비 예산표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "노후생활비",
+  "노후예산",
+  "은퇴예산",
+  "노후자금",
+  "생활비예산",
+  "연금예산",
+  "은퇴생활비"
+ ],
+ "note": "노후 생활비 예산표. 연금 수입·고정 지출·의료비·월 수지·부족액.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-retirement-budget.xlsx",
+   "size": 12092,
+   "filename": "life6-retirement-budget.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "은퇴·노후·건강 관리"
+},
+{
+ "id": "life6-asset-account-overview",
+ "name": "내 자산·계좌·연금 정리표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "자산정리",
+  "계좌정리",
+  "재산정리",
+  "자산목록",
+  "내계좌",
+  "금융자산",
+  "자산현황"
+ ],
+ "note": "내 자산·계좌·연금 정리표. 자산·대출·보험·연금·비상 연락처.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-asset-account-overview.xlsx",
+   "size": 13482,
+   "filename": "life6-asset-account-overview.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "은퇴·노후·건강 관리"
+},
+{
+ "id": "life6-retirement-housing-plan",
+ "name": "은퇴 후 주거 계획표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "은퇴주거",
+  "노후주거",
+  "주거계획",
+  "다운사이징",
+  "시니어주택",
+  "노후집",
+  "이사계획"
+ ],
+ "note": "은퇴 후 주거 계획표. 희망 주거·비용·일정·가족 합의.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-retirement-housing-plan.xlsx",
+   "size": 10671,
+   "filename": "life6-retirement-housing-plan.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "은퇴·노후·건강 관리"
+},
+{
+ "id": "life6-health-check-results",
+ "name": "건강검진 항목별 결과 정리표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "건강검진결과",
+  "검진결과",
+  "검진수치",
+  "혈압",
+  "혈당",
+  "콜레스테롤",
+  "재검"
+ ],
+ "note": "건강검진 항목별 결과 정리표. 수치·판정·재검 일정·생활 습관.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-health-check-results.xlsx",
+   "size": 12617,
+   "filename": "life6-health-check-results.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "은퇴·노후·건강 관리"
+},
+{
+ "id": "life6-parent-support-agreement",
+ "name": "부모 부양비 분담 합의서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "부양비",
+  "부모부양",
+  "형제부양",
+  "부양분담",
+  "병원비분담",
+  "간병비분담",
+  "부모병원비"
+ ],
+ "note": "부모 부양비 분담 합의서. 부모·자녀 정보·비용·분담 비율·지급·서명.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-parent-support-agreement.docx",
+   "size": 40581,
+   "filename": "life6-parent-support-agreement.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "은퇴·노후·건강 관리"
+},
+{
+ "id": "life6-elder-care-prep",
+ "name": "부모 장기요양·요양원 입소 준비 체크리스트",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "장기요양",
+  "요양원",
+  "노인요양",
+  "부모간병",
+  "요양등급",
+  "재가요양",
+  "간병"
+ ],
+ "note": "부모 장기요양·요양원 입소 준비 체크리스트. 인정 신청·등급·서비스·비용.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-elder-care-prep.xlsx",
+   "size": 12074,
+   "filename": "life6-elder-care-prep.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "은퇴·노후·건강 관리"
+},
+{
+ "id": "life6-senior-home-safety",
+ "name": "고령자 주택 안전 점검표",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "고령자주택",
+  "노인안전",
+  "주택안전",
+  "낙상예방",
+  "어르신집",
+  "욕실안전",
+  "안전점검"
+ ],
+ "note": "고령자 주택 안전 점검표. 욕실·문턱·조명·가스·화재· 개선 조치.",
+ "formats": [
+  {
+   "type": "xlsx",
+   "url": "forms/life6/life6-senior-home-safety.xlsx",
+   "size": 11974,
+   "filename": "life6-senior-home-safety.xlsx",
+   "label": "엑셀"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "은퇴·노후·건강 관리"
+},
+{
+ "id": "life6-estate-finance-guide",
+ "name": "유고 대비 금융·계좌 안내서",
+ "cat": "민간·회사",
+ "agency": "서식왕 ",
+ "source": "서식왕 (직접 제작)",
+ "basis": "법정 서식 아님 · 서식왕 직접 제작(참고용)",
+ "kw": [
+  "유고대비",
+  "장례준비",
+  "유언",
+  "비상금융",
+  "가족안내서",
+  "장례희망",
+  "엔딩노트"
+ ],
+ "note": "유고 대비 금융·계좌 안내서. 금융·보험 목록·장례 희망·서류 위치·서명.",
+ "formats": [
+  {
+   "type": "docx",
+   "url": "forms/life6/life6-estate-finance-guide.docx",
+   "size": 40761,
+   "filename": "life6-estate-finance-guide.docx",
+   "label": "워드(DOCX)"
+  }
+ ],
+ "type": "civil",
+ "xlsxTier": null,
+ "dept": "",
+ "subcat": "은퇴·노후·건강 관리"
 }
 ];
